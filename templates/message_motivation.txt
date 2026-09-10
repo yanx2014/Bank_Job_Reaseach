@@ -1,0 +1,14 @@
+Objet : ${objet_email}
+
+Bonjour ${prenom},
+
+${ouverture_personnalisee}
+
+Ingénieur informatique diplômé de l’ECE Paris, j’ai travaillé deux ans chez Safran à l’interface des équipes métier et des outils data. J’y ai automatisé des processus avec Python et VBA, développé des tableaux de bord Power BI et contribué à des sujets de gouvernance, de risque et de conformité. Je souhaite aujourd’hui mettre cette expérience au service de ${domaine_cible}.
+
+${cta_personnalise}
+
+Bien cordialement,
+
+Yann-Emmanuel BROU
+07 63 74 88 36

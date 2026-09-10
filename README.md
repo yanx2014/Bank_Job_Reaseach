@@ -34,3 +34,14 @@ python scripts/select_cv_variant.py \
 Le script renvoie le fichier PDF recommandé. La décision finale doit être vérifiée avec l’intitulé, les missions obligatoires et la verticale de l’équipe.
 
 La source éditable des cinq variantes se trouve dans `cv/source/generate_cv_variants.py`. Définir `CV_VARIANT` avec l’une des cinq clés pour générer le DOCX correspondant ; les PDF validés restent dans `cv/pdf/`.
+
+## Personnalisation des messages
+
+- Le schéma des colonnes est documenté dans `docs/PERSONNALISATION_SCHEMA.md`.
+- Le modèle validé se trouve dans `templates/message_motivation.txt`.
+- `scripts/generate_motivation_messages.py` assemble les messages et bloque les lignes sans preuves, avec une confiance faible, un CV absent, plus de 120 mots ou une variable non résolue.
+- Les recherches sont menées individuellement, par lots opérationnels de 25 contacts.
+
+## Préparation aux entretiens
+
+La politique de recherche et la structure des dossiers sont définies dans `docs/INTERVIEW_RESEARCH_POLICY.md`. Les PDF seront rangés dans `interview/` par périmètre bancaire et famille de métier.
