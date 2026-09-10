@@ -1,0 +1,37 @@
+{
+  "BA Risk / Finance": {
+    "key": "finance_risques",
+    "label": "Finance et gestion des risques",
+    "interview_slug": "finance_risques"
+  },
+  "BA Risk IT / MOA Risques": {
+    "key": "finance_risques",
+    "label": "Business analysis Risk IT et MOA risques",
+    "interview_slug": "finance_risques"
+  },
+  "Risk Data Analyst": {
+    "key": "risk_data",
+    "label": "Données et reporting risques",
+    "interview_slug": "risk_data"
+  },
+  "Credit Risk Data / Risk Reporting": {
+    "key": "risk_data",
+    "label": "Données de risque de crédit et reporting",
+    "interview_slug": "risk_data"
+  },
+  "Process / Transformation Risk-Finance-Ops": {
+    "key": "transformation",
+    "label": "Transformation des opérations bancaires",
+    "interview_slug": "transformation_operations"
+  },
+  "BA Payments": {
+    "key": "paiements",
+    "label": "Moyens de paiement",
+    "interview_slug": "paiements"
+  },
+  "Operational Risk": {
+    "key": "risques_operationnels",
+    "label": "Risques opérationnels et contrôle permanent",
+    "interview_slug": "risques_operationnels"
+  }
+}

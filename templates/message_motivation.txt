@@ -4,7 +4,7 @@ Bonjour ${prenom},
 
 ${ouverture_personnalisee}
 
-Ingénieur informatique diplômé de l’ECE Paris, j’ai travaillé deux ans chez Safran à l’interface des équipes métier et des outils data. J’y ai automatisé des processus avec Python et VBA, développé des tableaux de bord Power BI et contribué à des sujets de gouvernance, de risque et de conformité. Je souhaite aujourd’hui mettre cette expérience au service de ${domaine_cible}.
+Ingénieur informatique diplômé de l’ECE Paris, j’ai travaillé deux ans chez Safran à l’interface entre les équipes métier et les outils data. ${pont_parcours} ${pourquoi_equipe}
 
 ${cta_personnalise}
 

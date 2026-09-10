@@ -15,8 +15,12 @@ Chaque ligne représente un contact distinct. L’analyse reste individuelle, m�
 | Fait groupe vérifié | Information utile sur le groupe ou l’entité. |
 | Fait profil vérifié | Élément public et factuel sur l’activité du contact. |
 | Enjeu concret vérifié | Problème ou responsabilité lié à l’activité, sans supposition présentée comme un fait. |
+| Pont parcours | Expérience Safran ou Technfirms réellement pertinente pour ce contact. |
+| Pourquoi cette équipe | Phrase qui relie le poste ciblé, l’équipe et l’enjeu concret. |
 | Sources | URL du groupe et URL du profil ou d’une publication professionnelle. |
 | Confiance | `Fort`, `Moyen` ou `Faible`. Une confiance faible bloque la génération. |
+| Statut email | `À vérifier`, `Vérifié`, `Catch-all`, `Invalide` ou `Absent`. |
+| Confiance email | `Fort`, `Moyen`, `Faible` ou vide. Seul `Fort` avec le statut `Vérifié` autorise la préparation à l’envoi. |
 
 ## Règles du message
 
@@ -28,6 +32,7 @@ Chaque ligne représente un contact distinct. L’analyse reste individuelle, m�
 - Aucun compliment générique, aucune expérience inventée et aucune variable non résolue.
 - Le CTA demande un échange de quinze minutes, sans exiger une réponse ni présumer un recrutement.
 - Le CV choisi doit correspondre aux missions recherchées dans l’équipe.
+- La génération d’un brouillon et l’autorisation d’envoi sont deux contrôles distincts.
 
 ## États
 
@@ -36,3 +41,7 @@ Chaque ligne représente un contact distinct. L’analyse reste individuelle, m�
 - `BLOQUÉ` : preuve insuffisante, email absent ou variable manquante.
 - `Prêt à relire` : message généré et contrôles automatiques réussis.
 - `Validé humainement` : texte relu avant préparation de l’envoi.
+
+## Barrières avant envoi
+
+Une ligne peut passer à `Prêt à relire` lorsque son message est complet, sourcé et inférieur à 120 mots. Elle ne peut passer à `Prêt à envoyer` que si le message a été validé humainement, que l’email est marqué `Vérifié` et que sa confiance est `Fort`. Aucun script du dépôt n’envoie d’email automatiquement.

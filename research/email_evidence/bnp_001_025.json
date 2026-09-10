@@ -1,0 +1,35 @@
+{
+  "batch": "BNP-001-025",
+  "checked_on": "2026-09-10",
+  "policy": {
+    "strong": "Adresse présente dans Contacts Enrichis 2 avec email_type=valid et amf_status=ok.",
+    "medium": "Adresse nominative professionnelle présente dans Contacts Enrichis, sans signal explicite de validation de délivrabilité."
+  },
+  "records": {
+    "1":  {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "2":  {"status": "Vérifié", "confidence": "Fort", "source": "Classeur — Contacts Enrichis 2 (email_type=valid; amf_status=ok)"},
+    "3":  {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "4":  {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "5":  {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "6":  {"status": "Vérifié", "confidence": "Fort", "source": "Classeur — Contacts Enrichis 2 (email_type=valid; amf_status=ok)"},
+    "7":  {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "8":  {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "9":  {"status": "Vérifié", "confidence": "Fort", "source": "Classeur — Contacts Enrichis 2 (email_type=valid; amf_status=ok)"},
+    "10": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "11": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "12": {"status": "Vérifié", "confidence": "Fort", "source": "Classeur — Contacts Enrichis 2 (email_type=valid; amf_status=ok)"},
+    "13": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "14": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "15": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "16": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "17": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "18": {"status": "Vérifié", "confidence": "Fort", "source": "Classeur — Contacts Enrichis 2 (email_type=valid; amf_status=ok)"},
+    "19": {"status": "Vérifié", "confidence": "Fort", "source": "Classeur — Contacts Enrichis 2 (email_type=valid; amf_status=ok)"},
+    "20": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "21": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "22": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "23": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "24": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"},
+    "25": {"status": "À vérifier", "confidence": "Moyen", "source": "Classeur — Contacts Enrichis"}
+  }
+}
