@@ -17,6 +17,10 @@ Chaque ligne représente un contact distinct. L’analyse reste individuelle, m�
 | Enjeu concret vérifié | Problème ou responsabilité lié à l’activité, sans supposition présentée comme un fait. |
 | Pont parcours | Expérience Safran ou Technfirms réellement pertinente pour ce contact. |
 | Pourquoi cette équipe | Phrase qui relie le poste ciblé, l’équipe et l’enjeu concret. |
+| Angle message | Angle rédactionnel choisi : enjeu métier, transfert de compétences ou compréhension du périmètre. |
+| Preuve LinkedIn brute | Extrait factuel conservé depuis la page Expérience publique. |
+| Statut vérification profil | Résultat du contrôle de la page source. |
+| Identifiant brouillon | Identifiant stable `BANK-001` à `BANK-500`. |
 | Sources | URL du groupe et URL du profil ou d’une publication professionnelle. |
 | Confiance | `Fort`, `Moyen` ou `Faible`. Une confiance faible bloque la génération. |
 | Statut email | `À vérifier`, `Vérifié`, `Catch-all`, `Invalide` ou `Absent`. |
@@ -33,6 +37,7 @@ Chaque ligne représente un contact distinct. L’analyse reste individuelle, m�
 - Le CTA demande un échange de quinze minutes, sans exiger une réponse ni présumer un recrutement.
 - Le CV choisi doit correspondre aux missions recherchées dans l’équipe.
 - La génération d’un brouillon et l’autorisation d’envoi sont deux contrôles distincts.
+- Une ligne de contact ne prouve pas l'existence d'une offre active ; le champ `Motif fallback` le rappelle explicitement.
 
 ## États
 

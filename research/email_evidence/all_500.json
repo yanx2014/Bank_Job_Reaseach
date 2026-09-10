@@ -1,0 +1,4005 @@
+{
+  "verified_on": "2026-09-10",
+  "records": [
+    {
+      "ID": "1",
+      "Contact": "Sophie Paul",
+      "Email": "sophie.paul@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "2",
+      "Contact": "Areta ELICE",
+      "Email": "ea@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "3",
+      "Contact": "Domenico Sandroni",
+      "Email": "domenico_sandroni@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "4",
+      "Contact": "Haitham SADDIKI",
+      "Email": "haitham.saddiki@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "5",
+      "Contact": "Avila BREME",
+      "Email": "avila.breme@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "6",
+      "Contact": "Gabriel Arnoux",
+      "Email": "ag@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "7",
+      "Contact": "Stephanie Lasne",
+      "Email": "stephanie.lasne@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "8",
+      "Contact": "Erwan Wagner",
+      "Email": "erwan.wagner@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "9",
+      "Contact": "Kevin Khammy",
+      "Email": "kevin.khammy@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "10",
+      "Contact": "Jocelyn BRUN",
+      "Email": "jocelyn.brun@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "11",
+      "Contact": "Marie-Eve Lamartinière",
+      "Email": "eve@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "12",
+      "Contact": "Filipe De Oliveira",
+      "Email": "filipe.oliveira@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "13",
+      "Contact": "Claire Krug",
+      "Email": "claire.krug@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "14",
+      "Contact": "Jean Heang",
+      "Email": "jean.heang@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "15",
+      "Contact": "Ozge Korukmez",
+      "Email": "ozge.korukmez@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "16",
+      "Contact": "Aurelie DESNOS",
+      "Email": "aurelie.desnos@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "17",
+      "Contact": "Bertrand Bezanger",
+      "Email": "bertrand.bezanger@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "18",
+      "Contact": "Gaël Le Roux",
+      "Email": "gael.leroux@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "19",
+      "Contact": "Cyril CHANARD",
+      "Email": "cyril.chanard@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "20",
+      "Contact": "Stephane Giovannoni",
+      "Email": "stephane.giovannoni@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "21",
+      "Contact": "Gaël Figuiere",
+      "Email": "gael.figuiere@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "22",
+      "Contact": "Laurent Minot",
+      "Email": "laurent.minot@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "23",
+      "Contact": "Nicole Zannotti Mangamba",
+      "Email": "nicole@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "24",
+      "Contact": "Laurence Beaumanoir Lereculey",
+      "Email": "laurence.beaumanoir@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "25",
+      "Contact": "Alexandra ZARRI",
+      "Email": "alexandra_zarri@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "26",
+      "Contact": "Anne de Limerville",
+      "Email": "anne@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "27",
+      "Contact": "Arnaud Garnier",
+      "Email": "arnaud.garnier@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "28",
+      "Contact": "Arnaud Tulipe",
+      "Email": "arnaud.tulipe@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "29",
+      "Contact": "Aurelie Dutang-Burfin",
+      "Email": "aurelie.burfin@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "30",
+      "Contact": "Aurélien CLEMENT",
+      "Email": "ac@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "31",
+      "Contact": "Boutkhil Alla",
+      "Email": "boutkhil.alla@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "32",
+      "Contact": "Bruno Charpentier",
+      "Email": "bruno.charpentier@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "33",
+      "Contact": "Cécile Wang",
+      "Email": "cecile.wang@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "34",
+      "Contact": "Cedric Albadoro",
+      "Email": "cedric_albadoro@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "35",
+      "Contact": "Corinne Millet",
+      "Email": "corinne_millet@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "36",
+      "Contact": "David Andujar",
+      "Email": "david.andujar@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "37",
+      "Contact": "Emilie Gotlib",
+      "Email": "emilie.gotlib@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "38",
+      "Contact": "Eric TROUSLARD",
+      "Email": "eric.trouslard@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "39",
+      "Contact": "Franck BAUDIER",
+      "Email": "franck.baudier@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "40",
+      "Contact": "François Tourrou",
+      "Email": "francois.tourrou@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "41",
+      "Contact": "Frederic Menou",
+      "Email": "frederic.menou@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "42",
+      "Contact": "Giovanni Cariello",
+      "Email": "giovanni.cariello@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "43",
+      "Contact": "Guillaume Monnet",
+      "Email": "guillaume.monnet@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "44",
+      "Contact": "Hélène Houee",
+      "Email": "helene_houee@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "45",
+      "Contact": "Isabelle Desormeaux",
+      "Email": "isabelle_desormeaux@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "46",
+      "Contact": "Jean-Denis Theron",
+      "Email": "theron@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "47",
+      "Contact": "Jean-Milan Givadinovitch",
+      "Email": "jean@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "48",
+      "Contact": "Jocelyn Sedes",
+      "Email": "jocelyn.sedes@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "49",
+      "Contact": "Julien Blair",
+      "Email": "julien.blair@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "50",
+      "Contact": "Laurence Winter",
+      "Email": "laurence.winter@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "51",
+      "Contact": "Lilia FAGNON",
+      "Email": "lilia.fagnon@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "52",
+      "Contact": "Mouhamadou Gueye",
+      "Email": "mouhamadou.gueye@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "53",
+      "Contact": "Nassim Berkane",
+      "Email": "nassim.berkane@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "54",
+      "Contact": "Nicolas Da Silva",
+      "Email": "nick@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "55",
+      "Contact": "Nicolas Gautier",
+      "Email": "nicolas.gautier@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "56",
+      "Contact": "Nicolas Oliveros",
+      "Email": "nicolas.oliveros@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "57",
+      "Contact": "olivier toche",
+      "Email": "olivier.toche@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "58",
+      "Contact": "Rachid Arab",
+      "Email": "rachid.arab@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "59",
+      "Contact": "REALE Olivier",
+      "Email": "olivier_reale@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "60",
+      "Contact": "Regis Morin",
+      "Email": "regis_morin@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "61",
+      "Contact": "Renaud Guillot",
+      "Email": "renaud_guillot@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "62",
+      "Contact": "Sebastien NEYRINCK",
+      "Email": "sebastien.neyrinck@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "63",
+      "Contact": "Stéphane AUBIN",
+      "Email": "stephane_aubin@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "64",
+      "Contact": "Thomas Pavie",
+      "Email": "thomas_pavie@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "65",
+      "Contact": "Xavier L.",
+      "Email": "xavier.lefort@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "66",
+      "Contact": "Yacine Seini",
+      "Email": "sy@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "67",
+      "Contact": "yasrine eljani",
+      "Email": "yasrine_eljani@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "68",
+      "Contact": "Anne Viole",
+      "Email": "anne_viole@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "69",
+      "Contact": "Arnaud de Saint Hippolyte",
+      "Email": "arnaud.desainthippolyte@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "70",
+      "Contact": "Carl Dossou-koko",
+      "Email": "carl.dossoukoko@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "71",
+      "Contact": "Caroline Merlet",
+      "Email": "caroline_merlet@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "72",
+      "Contact": "Céline Khamly",
+      "Email": "celine.khamly@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "73",
+      "Contact": "Corentin Herbinet",
+      "Email": "corentin.herbinet@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "74",
+      "Contact": "Fadoua EL HORFI",
+      "Email": "fadoua.elhorfi@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "75",
+      "Contact": "Gaelle Gondran-Tellier",
+      "Email": "gaelle.gondran-tellier@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "76",
+      "Contact": "Gilles Gellé",
+      "Email": "gilles.gelle@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "77",
+      "Contact": "Gobi Jules Ferry",
+      "Email": "ferry@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "78",
+      "Contact": "Guillaume Roche",
+      "Email": "guillaume.roche@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "79",
+      "Contact": "Hana Hasnaoui",
+      "Email": "hana_hasnaoui@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "80",
+      "Contact": "Jean-Louis Bourdevaire",
+      "Email": "jeanlouis.bourdevaire@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "81",
+      "Contact": "Julien Chamboredon",
+      "Email": "julien_chamboredon@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "82",
+      "Contact": "Julien Giraud",
+      "Email": "julien.giraud@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "83",
+      "Contact": "Laila Affani",
+      "Email": "laila.affani@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "84",
+      "Contact": "Linda Drini",
+      "Email": "linda.drini@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "85",
+      "Contact": "Luke Hill",
+      "Email": "hl@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "86",
+      "Contact": "Marina Legout",
+      "Email": "marina.legout@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "87",
+      "Contact": "Maxime Porquez",
+      "Email": "maxime.porquez@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "88",
+      "Contact": "Mehdi Benali",
+      "Email": "mehdi.benali@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "89",
+      "Contact": "Mira Harfouche",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "90",
+      "Contact": "Olivier MENARD",
+      "Email": "olivier@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "91",
+      "Contact": "Olivier Thillays",
+      "Email": "olivier.thillays@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "92",
+      "Contact": "Patrick Gracia",
+      "Email": "patrick.gracia@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "93",
+      "Contact": "Sébastien Tillier",
+      "Email": "sebastien.tillier@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "94",
+      "Contact": "Sharon HOSANA",
+      "Email": "sharon.hosana@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "95",
+      "Contact": "Simon Quénel",
+      "Email": "simon.quenel@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "96",
+      "Contact": "Sophie Fougeris",
+      "Email": "sophie.fougeris@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "97",
+      "Contact": "Sophie Testelin",
+      "Email": "sophie.testelin@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "98",
+      "Contact": "Sylvain RAMON",
+      "Email": "sylvain_ramon@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "99",
+      "Contact": "Yann Poëns",
+      "Email": "yann.poens@bnpparibas.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "100",
+      "Contact": "Zineb Akram",
+      "Email": "zineb.akram@bnpparibas.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "101",
+      "Contact": "Abdellatif Moutaouakil",
+      "Email": "abdellatif.moutaouakil@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "102",
+      "Contact": "Adrien Maurel",
+      "Email": "adrien.maurel@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "103",
+      "Contact": "Arnaud Poullaouec",
+      "Email": "arnaud.poullaouec@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "104",
+      "Contact": "Benoît Guillot-Le Goff",
+      "Email": "benoit.guillot-legoff@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "105",
+      "Contact": "Biki Monofila Foumena",
+      "Email": "biki.monofila-foumena@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "106",
+      "Contact": "Blaise Boucomont",
+      "Email": "blaise.boucomont@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "107",
+      "Contact": "Cairon Fabrice",
+      "Email": "fabrice.cairon@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "108",
+      "Contact": "Cedric Kalvelage",
+      "Email": "cedric.kalvelage@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "109",
+      "Contact": "Charlie Ferreux",
+      "Email": "charlie.ferreux@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "110",
+      "Contact": "Charlotte PAVIS",
+      "Email": "charlotte.pavis@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "111",
+      "Contact": "Christophe Lamiral",
+      "Email": "christophe.lamiral@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "112",
+      "Contact": "David DIGRIDI",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "113",
+      "Contact": "David GUILLAUMIN",
+      "Email": "david.guillaumin@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "114",
+      "Contact": "Doha EL ABDI",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "115",
+      "Contact": "Essi King",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "116",
+      "Contact": "Etienne CADO",
+      "Email": "etienne.cado@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "117",
+      "Contact": "Fabien Doux",
+      "Email": "fabien.doux@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "118",
+      "Contact": "Florence Katz",
+      "Email": "florence.katz@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "119",
+      "Contact": "Florent Buiret",
+      "Email": "florent.buiret@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "120",
+      "Contact": "genevieve filho",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "121",
+      "Contact": "Guillaume Leménager",
+      "Email": "guillaume.lemenager@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "122",
+      "Contact": "Julien Nguyen",
+      "Email": "julien.nguyen@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "123",
+      "Contact": "Kévin Boissel",
+      "Email": "kevin.boissel@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "124",
+      "Contact": "Ludovic Branger",
+      "Email": "ludovic.branger@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "125",
+      "Contact": "Marc LEOPOLD",
+      "Email": "marc.leopold@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "126",
+      "Contact": "Mathieu KNIEST",
+      "Email": "mathieu.kniest@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "127",
+      "Contact": "Maurice Muhieddine",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "128",
+      "Contact": "Narjess Cheikh",
+      "Email": "narjess.cheikh@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "129",
+      "Contact": "Nelly Carlin",
+      "Email": "nelly.carlin@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "130",
+      "Contact": "Olivier Guieu",
+      "Email": "olivier.guieu@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "131",
+      "Contact": "Romain Thiebaut",
+      "Email": "romain.thiebaut@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "132",
+      "Contact": "Sabrina Chobert",
+      "Email": "sabrina.chobert@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "133",
+      "Contact": "Sébastien Boutin",
+      "Email": "sebastien.boutin@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "134",
+      "Contact": "Sonia AZIZA",
+      "Email": "sonia.aziza@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "135",
+      "Contact": "Stéphanie Courtin",
+      "Email": "stephanie.courtin@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "136",
+      "Contact": "Thierry Blancheteau",
+      "Email": "thierry.blancheteau@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "137",
+      "Contact": "Yassine HAMDI, CFA",
+      "Email": "yassine.hamdi@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "138",
+      "Contact": "Adeline FEREC GUIET",
+      "Email": "adeline.ferec@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "139",
+      "Contact": "Alexandre Alves",
+      "Email": "alexandre.alves@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "140",
+      "Contact": "Alexandre Cosson",
+      "Email": "alexandre.cosson@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "141",
+      "Contact": "Alexandre La",
+      "Email": "alexandre.la@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "142",
+      "Contact": "Alix Paulze d'Ivoy",
+      "Email": "alix.paulzedivoy@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "143",
+      "Contact": "Amine BENNANI",
+      "Email": "amine.bennani@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "144",
+      "Contact": "Amos .J. I.",
+      "Email": "amos.j@ens.psl.eu",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "145",
+      "Contact": "Angelique Fraysse",
+      "Email": "angelique.fraysse@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "146",
+      "Contact": "Antoine Delestre",
+      "Email": "antoine.delestre@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "147",
+      "Contact": "Aubry Laurence",
+      "Email": "laurence.aubry@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "148",
+      "Contact": "Carine Clémence",
+      "Email": "carine.clemence@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "149",
+      "Contact": "Etienne Bonnefon",
+      "Email": "etienne.bonnefon@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "150",
+      "Contact": "Florence Bourjij",
+      "Email": "florence.bourjij@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "151",
+      "Contact": "François Dartout",
+      "Email": "francois.dartout@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "152",
+      "Contact": "Francois Majet",
+      "Email": "francois.majet@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "153",
+      "Contact": "Ghita EL HANY",
+      "Email": "ghita.elhany@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "154",
+      "Contact": "Guillaume Blanchin",
+      "Email": "guillaume.blanchin@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "155",
+      "Contact": "Gwénolé Le Com",
+      "Email": "gwenole.lecom@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "156",
+      "Contact": "Helene Gonzalez",
+      "Email": "helene.gonzalez@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "157",
+      "Contact": "Inès Maze-Sencier",
+      "Email": "ines.mazesencier@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "158",
+      "Contact": "Isabelle Motegi",
+      "Email": "isabelle.motegi@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "159",
+      "Contact": "Jerome Dezani",
+      "Email": "jerome.dezani@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "160",
+      "Contact": "Johan MERGUI",
+      "Email": "johan.mergui@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "161",
+      "Contact": "Julia KUMAR",
+      "Email": "julia.kumar@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "162",
+      "Contact": "Julia Stumpf-Théon",
+      "Email": "julia.stumpf-theon@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "163",
+      "Contact": "Julien Coudon",
+      "Email": "julien.coudon@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "164",
+      "Contact": "Julien Minot",
+      "Email": "julien.minot@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "165",
+      "Contact": "Julien Noble",
+      "Email": "julien.noble@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "166",
+      "Contact": "Laetitia Fournier",
+      "Email": "laetitia.fournier@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "167",
+      "Contact": "Laurent Francois",
+      "Email": "laurent.francois@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "168",
+      "Contact": "Laurent Fugoni",
+      "Email": "laurent.fugoni@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "169",
+      "Contact": "laurent nicoine",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "170",
+      "Contact": "Louis de VERDELON",
+      "Email": "vl@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "171",
+      "Contact": "Luiza Josuá Cabral",
+      "Email": "luiza.cabral@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "172",
+      "Contact": "Lynda MANSOURI",
+      "Email": "lynda.mansouri@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "173",
+      "Contact": "Mehdi Quarmochi",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "174",
+      "Contact": "Mirela Marin",
+      "Email": "mirela.marin@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "175",
+      "Contact": "Mohamed YAKOUBOU",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "176",
+      "Contact": "Nesrine Eddaikra",
+      "Email": "nesrine.eddaikra@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "177",
+      "Contact": "Nicolas Pessard",
+      "Email": "nicolas.pessard@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "178",
+      "Contact": "Nicolas S.",
+      "Email": "nicolas.stathopoulos@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "179",
+      "Contact": "Quentin COCQUIO",
+      "Email": "quentin.cocquio@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "180",
+      "Contact": "Ridha NOUAR",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "181",
+      "Contact": "Romain Brillaud",
+      "Email": "romain.brillaud@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "182",
+      "Contact": "Samir Haouach",
+      "Email": "samir.haouach@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "183",
+      "Contact": "Ségolène Walle",
+      "Email": "segolene.walle@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "184",
+      "Contact": "Solène Leconte",
+      "Email": "solene.leconte@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "185",
+      "Contact": "Sophia IICH",
+      "Email": "sophia.iich@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "186",
+      "Contact": "Sophie Ribaud",
+      "Email": "sophie.ribaud@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "187",
+      "Contact": "Stephane Caro",
+      "Email": "stephane.caro@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "188",
+      "Contact": "Yanick BAJAZET",
+      "Email": "yanick.bajazet@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "189",
+      "Contact": "Ye-Ha Quan",
+      "Email": "ye-ha.quan@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "190",
+      "Contact": "Biram THIOUB",
+      "Email": "biram.thioub@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "191",
+      "Contact": "Frederic Oster",
+      "Email": "frederic.oster@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "192",
+      "Contact": "Jean Sebastien Pourchet",
+      "Email": "jean-sebastien.pourchet@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "193",
+      "Contact": "Julien Varin",
+      "Email": "julien.varin@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "194",
+      "Contact": "Khateeja Elaheebucus",
+      "Email": "khateeja.elaheebucus@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "195",
+      "Contact": "Mathieu Postel",
+      "Email": "mathieu.postel@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "196",
+      "Contact": "Mickael Cohana",
+      "Email": "mickael.cohana@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "197",
+      "Contact": "Nicolas Sandré",
+      "Email": "nicolas.sandre@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "198",
+      "Contact": "Quoc-Bao Tran",
+      "Email": "quoc-bao.tran@natixis.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "199",
+      "Contact": "Sonia Gabriel",
+      "Email": "sonia.gabriel@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "200",
+      "Contact": "Thomas Le Moal",
+      "Email": "mthomas@natixis.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "201",
+      "Contact": "Abdelkrim DIAB",
+      "Email": "abdelkrim.diab@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "202",
+      "Contact": "Abdelnacer Bessaih",
+      "Email": "abdelnacer.bessaih@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "203",
+      "Contact": "Abirami Y.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "204",
+      "Contact": "Achraf BOUMGHAIT CHERGUI",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "205",
+      "Contact": "Alexis THIERY",
+      "Email": "alexis.thiery@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "206",
+      "Contact": "Anouar KOUROUT",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "207",
+      "Contact": "Archana GOVINDASSAMY",
+      "Email": "archana.govindassamy@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "208",
+      "Contact": "Aristide Buirette",
+      "Email": "aristide.buirette@protiviti.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "209",
+      "Contact": "Aurélie SAR",
+      "Email": "aurelie.sar@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "210",
+      "Contact": "Brahim ATMANI",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "211",
+      "Contact": "Christophe Couchi",
+      "Email": "christophe.couchi@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "212",
+      "Contact": "David SOULAT",
+      "Email": "david.soulat@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "213",
+      "Contact": "Divyanshu Gupta",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "214",
+      "Contact": "Donatien Guillon",
+      "Email": "donatien.guillon@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "215",
+      "Contact": "Dorian Beuscart",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "216",
+      "Contact": "Gautier Bariéty",
+      "Email": "gautier.bariety@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "217",
+      "Contact": "Hadya Ndieguene",
+      "Email": "hadya.ndieguene@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "218",
+      "Contact": "Hajar Nakiri",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "219",
+      "Contact": "Iris Dahan",
+      "Email": "iris.dahan@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "220",
+      "Contact": "JEAN YVES EBOUA",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "221",
+      "Contact": "Jean-Paul Bey",
+      "Email": "jeanpaul.bey@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "222",
+      "Contact": "Jimmy DIDON",
+      "Email": "jimmy.didon@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "223",
+      "Contact": "Joel Todomey KOUKPAKI",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "224",
+      "Contact": "Jonathan Mattheuws",
+      "Email": "jonathan.mattheuws@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "225",
+      "Contact": "Julien LEBSIR",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "226",
+      "Contact": "Karima T.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "227",
+      "Contact": "Laura Amram",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "228",
+      "Contact": "Majed BOURASSINE",
+      "Email": "mb@groupebpce.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "229",
+      "Contact": "Marine Langlois",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "230",
+      "Contact": "Nicolas Delin",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "231",
+      "Contact": "Nolann TEURNIER",
+      "Email": "nolann.teurnier@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "232",
+      "Contact": "Norden DAFIR",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "233",
+      "Contact": "patrick phengsy",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "234",
+      "Contact": "Ronan Chambe",
+      "Email": "ronan.chambe@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "235",
+      "Contact": "Sonia IMREK",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "236",
+      "Contact": "Souhaib MARZOUKI",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "237",
+      "Contact": "Stéphanie TARDIEUX",
+      "Email": "stephanie.tardieux@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "238",
+      "Contact": "Tetiana Bila",
+      "Email": "tetiana.bila@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "239",
+      "Contact": "Timothée Arby",
+      "Email": "tarby@kyc-consulting.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "240",
+      "Contact": "Véronique DAL",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "241",
+      "Contact": "Vincent Dai",
+      "Email": "vincent.dai@meritis.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "242",
+      "Contact": "Vincent Maze",
+      "Email": "vincent.maze@metrane.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "243",
+      "Contact": "Yamina BRUNEAU",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "244",
+      "Contact": "Yannick BRUNEAU",
+      "Email": "yannick.bruneau@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "245",
+      "Contact": "Yves-Marie Cosquer",
+      "Email": "yvesmarie.cosquer@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "246",
+      "Contact": "Alexandre FERNANDES",
+      "Email": "alexandre.fernandes@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "247",
+      "Contact": "Ameni BEN LETAIFA",
+      "Email": "ameni.benletaifa@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "248",
+      "Contact": "Anass Barrahhou",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "249",
+      "Contact": "Ariane A.",
+      "Email": "ariane.attali@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "250",
+      "Contact": "Aymeric LUCAS",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "251",
+      "Contact": "Bakari Bidanessy",
+      "Email": "bakari.bidanessy@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "252",
+      "Contact": "Camille COUSTAL",
+      "Email": "camille.coustal@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "253",
+      "Contact": "Catherine Guédon",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "254",
+      "Contact": "Christian Noumsi",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "255",
+      "Contact": "Dimitri Ghattas",
+      "Email": "dimitri.ghattas@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "256",
+      "Contact": "Emmanuel HESSEMANN",
+      "Email": "emmanuel.hessemann@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "257",
+      "Contact": "Fabien ANDRE",
+      "Email": "fabien.andre@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "258",
+      "Contact": "Fabrice Remondelli",
+      "Email": "fabrice.remondelli@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "259",
+      "Contact": "Farid Diaf",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "260",
+      "Contact": "Faycel Cheurfa",
+      "Email": "faycel.cheurfa@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "261",
+      "Contact": "Frédéric Debats",
+      "Email": "frederic.debats@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "262",
+      "Contact": "Frédéric VIROT",
+      "Email": "frederic.virot@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "263",
+      "Contact": "Guillaume Godart",
+      "Email": "guillaume.godart@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "264",
+      "Contact": "hajar elkhalifi",
+      "Email": "hajar.elkhalifi@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "265",
+      "Contact": "Hamza Ikni",
+      "Email": "hamza.ikni@bpce-si.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "266",
+      "Contact": "Houda El Moussafer",
+      "Email": "houda.elmoussafer@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "267",
+      "Contact": "Ibtissam Rmal",
+      "Email": "ibtissam.rmal@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "268",
+      "Contact": "Irina MIKHAILOVA",
+      "Email": "irina.mikhailova@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "269",
+      "Contact": "Isabelle Baux",
+      "Email": "isabelle.baux@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "270",
+      "Contact": "Jérôme Delamare",
+      "Email": "jerome.delamare@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "271",
+      "Contact": "José Franco",
+      "Email": "jose.franco@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "272",
+      "Contact": "Khalid Laksiouar",
+      "Email": "khalid.laksiouar@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "273",
+      "Contact": "Khalil FARTOUN",
+      "Email": "khalil.fartoun@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "274",
+      "Contact": "Latifa B.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "275",
+      "Contact": "Lotfi ZAHIR",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "276",
+      "Contact": "Madalina J.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "277",
+      "Contact": "marianne nyamsi",
+      "Email": "marianne.nyamsi@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "278",
+      "Contact": "Marine SCHÄFER",
+      "Email": "marine.schafer@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "279",
+      "Contact": "Mathieu Tartarin",
+      "Email": "mathieu.tartarin@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "280",
+      "Contact": "Maureen C.",
+      "Email": "maureen.corvo@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "281",
+      "Contact": "Mohammed Berrada",
+      "Email": "mohammed.berrada@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "282",
+      "Contact": "Morgane MERLAUT",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "283",
+      "Contact": "Nikolai Teschner",
+      "Email": "nikolai.teschner@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "284",
+      "Contact": "Noemie Hassan",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "285",
+      "Contact": "Ouafa Fikri Haberkorn",
+      "Email": "ouafa.haberkorn@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "286",
+      "Contact": "Ouidad ER-RAY (FRM®)",
+      "Email": "ro@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "287",
+      "Contact": "Raymond ZINGBE",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "288",
+      "Contact": "Sandrine D.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "289",
+      "Contact": "Sébastien Charpiot",
+      "Email": "sebastien.charpiot@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "290",
+      "Contact": "Sébastien Salliot",
+      "Email": "sebastien.salliot@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "291",
+      "Contact": "Stéphanie GARDE",
+      "Email": "stephanie.garde@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "292",
+      "Contact": "Tom Senoyer",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "293",
+      "Contact": "Valerie SOLTANI",
+      "Email": "valerie.soltani@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "294",
+      "Contact": "Vincent L.",
+      "Email": "vincent.lascaud@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "295",
+      "Contact": "Yassine E.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "296",
+      "Contact": "Yosr Moumen",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "297",
+      "Contact": "Youssef AIT TAHAR",
+      "Email": "youssef.ait-tahar@bpce.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "298",
+      "Contact": "Amine Lakhrissi",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "299",
+      "Contact": "catherine conte",
+      "Email": "catherine.conte@bpce.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "300",
+      "Contact": "Yousra BADJI",
+      "Email": "yousra.badji@quanteam.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "301",
+      "Contact": "Aboubacar TOURE, MBA - PMP®",
+      "Email": "aboubacar.toure@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "302",
+      "Contact": "Adja SY - LAM",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "303",
+      "Contact": "Alexandre LAUMONNIER",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "304",
+      "Contact": "Ana Catana",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "305",
+      "Contact": "Anass MARAH",
+      "Email": "amarah@ca-pfm.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "306",
+      "Contact": "Anne Perrault",
+      "Email": "anneperrault@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "307",
+      "Contact": "Anthony Simpson",
+      "Email": "anthony.simpson@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "308",
+      "Contact": "Arnaud GNAOULE",
+      "Email": "arnaud.gnaoule@credit-agricole-sa.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "309",
+      "Contact": "Arnaud Nujurally",
+      "Email": "arnaud.nujurally@ca-assurances.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "310",
+      "Contact": "Aurélie Toquet",
+      "Email": "atoquet@ca-pfm.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "311",
+      "Contact": "Aurore Coursière",
+      "Email": "acoursiere@ca-pfm.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "312",
+      "Contact": "Ayad Ouabbou",
+      "Email": "ayad.ouabbou@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "313",
+      "Contact": "Bertrand AYOUL",
+      "Email": "bertrandayoul@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "314",
+      "Contact": "Caroline L.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "315",
+      "Contact": "Caroline POULIN",
+      "Email": "caroline.poulin@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "316",
+      "Contact": "Chafiq ASSISSOU",
+      "Email": "assissou@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "317",
+      "Contact": "Christophe JOURDAN",
+      "Email": "christophe.jourdan@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "318",
+      "Contact": "Christophe Roques",
+      "Email": "christophe.roques@ca-assurances.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "319",
+      "Contact": "François Bourgade",
+      "Email": "francoisbourgade@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "320",
+      "Contact": "François Hoguet",
+      "Email": "francois.hoguet@credit-agricole-sa.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "321",
+      "Contact": "Grégory P.",
+      "Email": "gregory.philippe@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "322",
+      "Contact": "hervé hoarau",
+      "Email": "herve.hoarau@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "323",
+      "Contact": "Ilona Della Giusta",
+      "Email": "ilona@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "324",
+      "Contact": "Jacqueline TRANG",
+      "Email": "jacqueline.trang@credit-agricole-sa.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "325",
+      "Contact": "Jean Claude Callet",
+      "Email": "jeanclaude.c@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "326",
+      "Contact": "Jedidia Misanasolo",
+      "Email": "jedidiamisanasolo@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "327",
+      "Contact": "Josepha Muriel MBOM",
+      "Email": "josephamuriel.mbom@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "328",
+      "Contact": "Karine Capocci Marino",
+      "Email": "kcapocci@ca-pfm.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "329",
+      "Contact": "Ludovic PRUVOST",
+      "Email": "ludovicpruvost@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "330",
+      "Contact": "Meryem Bousebata, PhD",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "331",
+      "Contact": "pierre de witte",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "332",
+      "Contact": "Raquel Galarza López",
+      "Email": "raquel@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "333",
+      "Contact": "Stephane COULOMB",
+      "Email": "stephane.coulomb@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "334",
+      "Contact": "Timothée Lejeune",
+      "Email": "timothee.lejeune@ca-paris.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "335",
+      "Contact": "Vincent Janot",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "336",
+      "Contact": "Virginie Bui-Le",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "337",
+      "Contact": "Alexandre STOLL",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "338",
+      "Contact": "Alexis Z.",
+      "Email": "alexis.kohler@socgen.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "339",
+      "Contact": "Anis JAAFOURY",
+      "Email": "anis.jaafoury@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "340",
+      "Contact": "Arsène Djiroué",
+      "Email": "arsenedjiroue@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "341",
+      "Contact": "Brahim B.",
+      "Email": "brahim.b@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "342",
+      "Contact": "Christelle Mouafo Tambo",
+      "Email": "christelle.mouafo-tambo@ca-assurances.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "343",
+      "Contact": "Cindy Klaiany",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "344",
+      "Contact": "Claude OUALIBANGA-TOLO",
+      "Email": "claude@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "345",
+      "Contact": "Clément PAILLARD-GOULON",
+      "Email": "clement@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "346",
+      "Contact": "Cyril GOETZ",
+      "Email": "cyril.goetz@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "347",
+      "Contact": "Davys Tarer",
+      "Email": "dtarer@ca-pfm.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "348",
+      "Contact": "Elisabeth Tallard",
+      "Email": "elisabeth.tallard@ca-assurances.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "349",
+      "Contact": "Elodie Dachelet",
+      "Email": "elodie.dachelet@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "350",
+      "Contact": "Fabien Benoit",
+      "Email": "fabien.benoit@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "351",
+      "Contact": "Fabien Marembert",
+      "Email": "fabien.marembert@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "352",
+      "Contact": "Farida T.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "353",
+      "Contact": "Fatima Ez Zahrae BENNOUNES",
+      "Email": "fatima.ezzahraebennounes@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "354",
+      "Contact": "Fatima Z.",
+      "Email": "fatima.z@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "355",
+      "Contact": "Fiona Raquin",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "356",
+      "Contact": "Flore Poughon",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "357",
+      "Contact": "Franck Zié",
+      "Email": "franck.zie@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "358",
+      "Contact": "Gregory BONIFACE",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "359",
+      "Contact": "Hakim LOUNIS",
+      "Email": "hakim.lounis@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "360",
+      "Contact": "Hedia Falah",
+      "Email": "hedia.falah@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "361",
+      "Contact": "Ibrahima Berete",
+      "Email": "ibrahima.berete@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "362",
+      "Contact": "Ibrahima DIEYE",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "363",
+      "Contact": "Jean-Baptiste Cazarelly",
+      "Email": "jean-baptistecazarelly@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "364",
+      "Contact": "Jorge Ruiz",
+      "Email": "jorge.ruiz@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "365",
+      "Contact": "Kenza Ouazzani chahdi",
+      "Email": "kenza.ouazzani-chahdi@talan.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "366",
+      "Contact": "Laetitia AIT IGHIL",
+      "Email": "laetitia.ait-ighil@ca-ts.fr",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "367",
+      "Contact": "LAKHADER YOUSSEF",
+      "Email": "youssef.lakhader@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "368",
+      "Contact": "Lokman BOUIDER",
+      "Email": "lokmanbouider@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "369",
+      "Contact": "Lopez S.",
+      "Email": "slopez@pacificahost.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "370",
+      "Contact": "Marie-Immaculée A.",
+      "Email": "marie-immaculee.a@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "371",
+      "Contact": "Mariia Tolochko",
+      "Email": "mariia.tolochko@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "372",
+      "Contact": "Matteo Laguardia",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "373",
+      "Contact": "Melika KHELIL",
+      "Email": "melika.khelil@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "374",
+      "Contact": "Meriem Yasmine Aissi",
+      "Email": "meriemyasmineaissi@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "375",
+      "Contact": "Mohamed Lamine SOUMAH",
+      "Email": "mohamed.soumah@ca-lf.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "376",
+      "Contact": "Mohamed wajdi Boutiti",
+      "Email": "mohamedwajdi.boutiti@ca-cib.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "377",
+      "Contact": "Mohamoud D.",
+      "Email": "mohamoud.d@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "378",
+      "Contact": "Nadia Laribi",
+      "Email": "nadia.laribi@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "379",
+      "Contact": "Nakani CAMARA",
+      "Email": "nakani.camara@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "380",
+      "Contact": "Nesrine Nasri",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "381",
+      "Contact": "Omayma BEN ABOUBOU",
+      "Email": "omaymabenaboubou@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "382",
+      "Contact": "Paulin kamhoua",
+      "Email": "paulin.kamhoua@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "383",
+      "Contact": "Prabhjot Singh",
+      "Email": "prabhjot.singh@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "384",
+      "Contact": "Rafik Hocine",
+      "Email": "rhocine@ca-pfm.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "385",
+      "Contact": "Raphael Samama",
+      "Email": "raphael.samama@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "386",
+      "Contact": "Ricardo H.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "387",
+      "Contact": "Rihab BAKKALI KASMI",
+      "Email": "rihab@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "388",
+      "Contact": "Romain Antoni",
+      "Email": "romain.antoni@ca-assurances.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "389",
+      "Contact": "Sandie Valla-bourebia",
+      "Email": "sandie.valla-bourebia@ca-assurances.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "390",
+      "Contact": "Sarra Kachroudi",
+      "Email": "sarra.kachroudi@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "391",
+      "Contact": "Sawssen B",
+      "Email": "sawssen.b@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "392",
+      "Contact": "Stéphanie SALVIN",
+      "Email": "stephaniesalvin@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "393",
+      "Contact": "Steve Deramaux",
+      "Email": "steve.deramaux@ca-assurances.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "394",
+      "Contact": "Vanessa FONSECA",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "395",
+      "Contact": "Walid Zaim",
+      "Email": "walid.zaim@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "396",
+      "Contact": "william Fiore",
+      "Email": "william.fiore@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "397",
+      "Contact": "Yannis BIDEAU",
+      "Email": "yannisbideau@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "398",
+      "Contact": "Younes CHIBOUB",
+      "Email": "younes.chiboub@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "399",
+      "Contact": "Zakaria El Jedoui",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "400",
+      "Contact": "Sandrino Santangelo",
+      "Email": "sandrino.s@ca-cib.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "401",
+      "Contact": "Abass Atarigbe",
+      "Email": "abass.atarigbe@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "402",
+      "Contact": "Adnane Bekkali",
+      "Email": "adnane.bekkali@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "403",
+      "Contact": "Alexandra de Valroger",
+      "Email": "devalroger@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "404",
+      "Contact": "Alexandre SEGOUIN",
+      "Email": "alexandre.segouin@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "405",
+      "Contact": "Angélique Lesourd",
+      "Email": "angelique.lesourd@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "406",
+      "Contact": "Bunsary Lay",
+      "Email": "bunsary.lay@socgen.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "407",
+      "Contact": "Celine Alwardini",
+      "Email": "celine.alwardini@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "408",
+      "Contact": "Christine BALAN",
+      "Email": "christine.balan@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "409",
+      "Contact": "Christine Lecart",
+      "Email": "christine.lecart@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "410",
+      "Contact": "Clément Ménard",
+      "Email": "menard@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "411",
+      "Contact": "COCHET Sandra",
+      "Email": "sandra.cochet@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "412",
+      "Contact": "Dalia Khachab",
+      "Email": "dalia.khachab@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "413",
+      "Contact": "Davina Von Buch",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "414",
+      "Contact": "Dekie Pelding Liu",
+      "Email": "dekie.liu@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "415",
+      "Contact": "Djamel S.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "416",
+      "Contact": "Elitza Munera",
+      "Email": "elitza.munera@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "417",
+      "Contact": "Emmanuel LE BACON",
+      "Email": "emmanuel.lebacon@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "418",
+      "Contact": "Emmanuelle Porret",
+      "Email": "emmanuelle.porret@socgen.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "419",
+      "Contact": "Filipe Pereira",
+      "Email": "filipe.pereira@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "420",
+      "Contact": "Florence du Plessis Vaidiere (Martin-Renout)",
+      "Email": "duplessisvaidiere@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "421",
+      "Contact": "Francis W.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "422",
+      "Contact": "Frédéric LAURENT",
+      "Email": "frederic.laurent@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "423",
+      "Contact": "Harry Poels",
+      "Email": "poels@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "424",
+      "Contact": "Hugo Ferré",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "425",
+      "Contact": "Karine Hazard",
+      "Email": "karine.hazard@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "426",
+      "Contact": "Laurence Voinier",
+      "Email": "laurence.voinier@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "427",
+      "Contact": "Lilia Charrada",
+      "Email": "lilia.charrada@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "428",
+      "Contact": "Marie Lafleuriere",
+      "Email": "marie.lafleuriere@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "429",
+      "Contact": "MARQUES Nathalie",
+      "Email": "nathalie.marques@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "430",
+      "Contact": "Mouna Nazef",
+      "Email": "nazef@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "431",
+      "Contact": "Nathalie Bouchet",
+      "Email": "bouchet@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "432",
+      "Contact": "Nhat Linh TRAN",
+      "Email": "tran@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "433",
+      "Contact": "Nicolas Contamine",
+      "Email": "nicolas.contamine@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "434",
+      "Contact": "Paul Faucuit",
+      "Email": "faucuit@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "435",
+      "Contact": "Pierre Boisseau",
+      "Email": "pierre.boisseau@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "436",
+      "Contact": "Romain Hertzog",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "437",
+      "Contact": "Sergey Emelyanov",
+      "Email": "emelyanov@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "438",
+      "Contact": "Sylvain Torchin",
+      "Email": "sylvain.torchin@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "439",
+      "Contact": "Typhen NDOUNGOU",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "440",
+      "Contact": "Valérie ANDRIES",
+      "Email": "valerie.andries@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "441",
+      "Contact": "Valérie VERCOUTRE",
+      "Email": "valerie.vercoutre@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "442",
+      "Contact": "Wannes Hubloux",
+      "Email": "wannes.hubloux@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "443",
+      "Contact": "Wiss Audrey",
+      "Email": "audrey.wiss@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "444",
+      "Contact": "Xavier Chen",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "445",
+      "Contact": "Xavier Lambillotte",
+      "Email": "xavier.lambillotte@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "446",
+      "Contact": "ABDERRAHIME BAKHTI",
+      "Email": "bakhti@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "447",
+      "Contact": "Abou NDIONGUE",
+      "Email": "abou.ndiongue@socgen.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "448",
+      "Contact": "Afaf BENHAMOU",
+      "Email": "benhamou@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "449",
+      "Contact": "ANGE MANGA MABADA",
+      "Email": "ange@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "450",
+      "Contact": "Antoine Picard",
+      "Email": "picard@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "451",
+      "Contact": "Aurelle MENGUE MEYE",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "452",
+      "Contact": "Azza Louati",
+      "Email": "azzalouati@credit-agricole.net",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "453",
+      "Contact": "Bunyamin Yesil",
+      "Email": "yesil@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "454",
+      "Contact": "Celina H.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "455",
+      "Contact": "Cheikh MBOW",
+      "Email": "mbow@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "456",
+      "Contact": "Cyrille Champion",
+      "Email": "cyrille.champion@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "457",
+      "Contact": "Dany Volcy",
+      "Email": "volcy@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "458",
+      "Contact": "de Barbeyrac Gaël",
+      "Email": "gael.de-barbeyrac@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "459",
+      "Contact": "EL HOUCINE F.",
+      "Email": "fatah@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "460",
+      "Contact": "Ellias C.🛡️",
+      "Email": "ellias.chafi@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "461",
+      "Contact": "Elody BOTON",
+      "Email": "boton@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "462",
+      "Contact": "Elyes Cherif",
+      "Email": "cherif@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "463",
+      "Contact": "Emilie Bea",
+      "Email": "emilie.bea@socgen.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "464",
+      "Contact": "Gwenaëlle Abgrall",
+      "Email": "gwenaelle.abgrall@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "465",
+      "Contact": "Habib Diarra",
+      "Email": "diarra@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "466",
+      "Contact": "Harisson ABDOUL",
+      "Email": "abdoul@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "467",
+      "Contact": "Hichem BENDIA",
+      "Email": "bendia@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "468",
+      "Contact": "Isabelle Brouaux",
+      "Email": "isabelle.brouaux@socgen.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "469",
+      "Contact": "Jawad L.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "470",
+      "Contact": "Julien Auzillon",
+      "Email": "julien.auzillon@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "471",
+      "Contact": "Laetitia KOUNDE",
+      "Email": "kounde@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "472",
+      "Contact": "Loïc Ndebi",
+      "Email": "ndebi@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "473",
+      "Contact": "Mariane ALAPINI",
+      "Email": "alapini@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "474",
+      "Contact": "Maxime Thiriat",
+      "Email": "maxime.thiriat@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "475",
+      "Contact": "Meryem Touzani",
+      "Email": "touzani@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "476",
+      "Contact": "Mustapha GHEZAL - PMP®",
+      "Email": "ghezal@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "477",
+      "Contact": "Nasîm ARJI",
+      "Email": "nasim.arji@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "478",
+      "Contact": "Ndeye Awa Gueye",
+      "Email": "ndeye.gueye@socgen.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "479",
+      "Contact": "Olivia Porcheray Whettnall",
+      "Email": "olivia@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "480",
+      "Contact": "Olivier B.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "481",
+      "Contact": "Omar DHOUIB",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "482",
+      "Contact": "Oussama Ben Fadhel",
+      "Email": "fadhel@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "483",
+      "Contact": "Rabia Salma Bakir",
+      "Email": "bakir@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "484",
+      "Contact": "Rémi NHEAN",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "485",
+      "Contact": "Richard LAO",
+      "Email": "lao@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "486",
+      "Contact": "Rick-Loïck A.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "487",
+      "Contact": "Ridha ZRIBI",
+      "Email": "ridha.zribi@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "488",
+      "Contact": "Ronna FITOUSSI",
+      "Email": "ronna.fitoussi@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "489",
+      "Contact": "Ruth BRAMI",
+      "Email": "brami@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "490",
+      "Contact": "Rym Salhi",
+      "Email": "salhi@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "491",
+      "Contact": "Sana .C",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "492",
+      "Contact": "Sara JABEUR",
+      "Email": "sara.jabeur@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "493",
+      "Contact": "Thierry Assuied",
+      "Email": "thierry.assuied@socgen.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "494",
+      "Contact": "Yahya ALIOUI",
+      "Email": "yahya.alioui@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "495",
+      "Contact": "Yanis Madouri",
+      "Email": "yanis.madouri@socgen.com",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "496",
+      "Contact": "Yasmine H.",
+      "Email": "yasmine.hemdane@socgen.com",
+      "Statut email": "Vérifié",
+      "Confiance email": "Fort",
+      "Source email": "Contacts Enrichis 2 — email_type=valid, amf_status=ok"
+    },
+    {
+      "ID": "497",
+      "Contact": "Yemi Tito DJAKOPO",
+      "Email": "djakopo@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    },
+    {
+      "ID": "498",
+      "Contact": "Yohann C.",
+      "Email": "",
+      "Statut email": "Absent",
+      "Confiance email": "Faible",
+      "Source email": "Aucune adresse professionnelle conservée"
+    },
+    {
+      "ID": "499",
+      "Contact": "zagnon coulibaly",
+      "Email": "zagnon@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Faible",
+      "Source email": "Adresse présente dans le fichier canonique, sans preuve de validation conservée"
+    },
+    {
+      "ID": "500",
+      "Contact": "Zina Jlaiel",
+      "Email": "jlaiel@societegenerale.fr",
+      "Statut email": "À vérifier",
+      "Confiance email": "Moyen",
+      "Source email": "Contacts Enrichis — nominative@pro"
+    }
+  ]
+}

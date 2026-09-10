@@ -1,0 +1,51 @@
+{
+  "batch_id": "BNP-026-030",
+  "verified_on": "2026-09-10",
+  "records": [
+    {
+      "ID": "26",
+      "Contact": "Anne de Limerville",
+      "source_url": "https://www.linkedin.com/in/anne-de-limerville/details/experience/",
+      "current_role": "Consulting Manager at BNP Paribas Consulting & Transformation",
+      "current_employer": "BNP Paribas",
+      "evidence": "Program management d'un assistant IA Groupe et déploiement RAG ; stratégie IA et automatisation ; capacity planning ; Cloud Finance et FinOps.",
+      "verification_status": "Vérifié sur la page Expérience"
+    },
+    {
+      "ID": "27",
+      "Contact": "Arnaud Garnier",
+      "source_url": "https://www.linkedin.com/in/arnaud-garnier-266a91117/details/experience/",
+      "current_role": "Head of risk & regulatory reporting for French commercial banking",
+      "current_employer": "BNP Paribas",
+      "evidence": "Pilotage de la surveillance crédit Retail et Corporate, reportings réglementaires, RWA, Risk Appetite, qualité des données et chantiers Bâle 4.",
+      "verification_status": "Vérifié sur la page Expérience"
+    },
+    {
+      "ID": "28",
+      "Contact": "Arnaud Tulipe",
+      "source_url": "https://www.linkedin.com/in/arnaud-tulipe/details/experience/",
+      "current_role": "Team Leader - Credit risk & RWA calculation (Basel IV/CRR3)",
+      "current_employer": "BNP Paribas",
+      "evidence": "Lead Business Analyst sur les moteurs de calcul du RWA et du capital réglementaire crédit, approches standard et IRB.",
+      "verification_status": "Vérifié sur la page Expérience"
+    },
+    {
+      "ID": "29",
+      "Contact": "Aurelie Dutang-Burfin",
+      "source_url": "https://www.linkedin.com/in/aurelie-dutang-burfin-6068991b/details/experience/",
+      "current_role": "Program Director, CIB Global Markets, Global Services Consulting",
+      "current_employer": "BNP Paribas",
+      "evidence": "Stratégie et projets nearshoring/offshoring CIB Operations, target operating model, risques projet, performance financière et conduite du changement.",
+      "verification_status": "Vérifié sur la page Expérience"
+    },
+    {
+      "ID": "30",
+      "Contact": "Aurélien CLEMENT",
+      "source_url": "https://www.linkedin.com/in/aur%C3%A9lien-clement-4849b735/details/experience/",
+      "current_role": "Lead Data Analyst",
+      "current_employer": "BNP Paribas",
+      "evidence": "Déploiement de dashboards dans le risque opérationnel, formation des métiers à la data, facilitation des Data Analysts, SQL et analyse de données.",
+      "verification_status": "Vérifié sur la page Expérience"
+    }
+  ]
+}

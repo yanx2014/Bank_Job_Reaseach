@@ -40,14 +40,14 @@ La source éditable des cinq variantes se trouve dans `cv/source/generate_cv_var
 - Le schéma des colonnes est documenté dans `docs/PERSONNALISATION_SCHEMA.md`.
 - Le modèle validé se trouve dans `templates/message_motivation.txt`.
 - `scripts/generate_motivation_messages.py` assemble les messages et bloque les lignes sans preuves, avec une confiance faible, un CV absent, plus de 120 mots ou une variable non résolue.
-- Les recherches sont menées individuellement, par lots opérationnels de 25 contacts.
-- Les preuves de chaque lot sont conservées dans `research/batches/`.
+- Les 500 profils ont été vérifiés individuellement ; les captures factuelles sont conservées dans `research/linkedin_facts/` et le pilote dans `research/batches/`.
 - Le générateur peut aussi produire un manifeste de brouillons. Il ne réalise aucun envoi.
 
-État du pilote au 10 septembre 2026 : 25 profils BNP vérifiés individuellement,
-25 messages prêts à relire, 6 emails à confiance forte et 19 emails à confiance
-moyenne. Les 25 envois restent bloqués jusqu'à validation humaine ; les 475
-autres profils restent à analyser.
+État complet au 10 septembre 2026 : 500 profils vérifiés individuellement, 500
+messages prêts à relire, 87 emails à confiance forte, 311 à confiance moyenne
+et 102 à confiance faible ou absents. Les 500 envois restent bloqués jusqu'à
+validation humaine ; seuls les emails `Vérifié` avec confiance `Fort` peuvent
+ensuite devenir éligibles.
 
 Exemple de génération contrôlée :
 
@@ -57,9 +57,16 @@ python scripts/generate_motivation_messages.py \
   --output-dir build/drafts
 ```
 
+Pour générer les 500 brouillons hors messagerie :
+
+```bash
+python scripts/generate_motivation_messages.py --output-dir build/drafts
+```
+
 Le manifeste contient le texte, le CV à joindre et le statut d'envoi. Il ne crée
-pas de message dans une boîte mail et n'envoie rien.
+pas de message dans une boîte mail et n'envoie rien. Un contrôle global est
+disponible avec `python scripts/validate_campaign.py`.
 
 ## Préparation aux entretiens
 
-La politique de recherche et la structure des dossiers sont définies dans `docs/INTERVIEW_RESEARCH_POLICY.md`. Les PDF sont rangés dans `interview/` par périmètre bancaire et famille de métier. Le pilote BNP Paribas contient cinq dossiers vérifiés visuellement.
+La politique de recherche et la structure des dossiers sont définies dans `docs/INTERVIEW_RESEARCH_POLICY.md`. Les 25 PDF sont rangés dans `interview/` par périmètre bancaire et famille de métier.

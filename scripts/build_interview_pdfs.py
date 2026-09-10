@@ -1,10 +1,7 @@
 #!/usr/bin/env python3
-"""Génère les dossiers d'entretien du pilote BNP Paribas."""
-
-from __future__ import annotations
+"""Génère 25 dossiers d'entretien : 5 périmètres × 5 familles."""
 
 from pathlib import Path
-
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_LEFT
 from reportlab.lib.pagesizes import A4
@@ -14,110 +11,95 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import PageBreak, Paragraph, SimpleDocTemplate, Spacer
 
-
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "interview" / "bnp_paribas"
-
-SOURCES = {
-    "IQ": "https://www.interviewquery.com/guides/bnp-paribas-data-analyst",
-    "DF": "https://dataford.io/questions/lists/bnp-paribas-data-analyst-questions",
-    "BNP": "https://group.bnpparibas/",
-    "PAY": "https://group.bnpparibas/nos-engagements/innovation/solutions-de-paiement",
+OUT = ROOT / "interview"
+GROUPS = {
+    "bnp_paribas": ("BNP PARIBAS", "https://group.bnpparibas/"),
+    "natixis_cib": ("NATIXIS CIB", "https://natixis.groupebpce.com/"),
+    "bpce_hors_natixis": ("GROUPE BPCE HORS NATIXIS CIB", "https://www.groupebpce.com/le-groupe/profil/"),
+    "credit_agricole": ("GROUPE CRÉDIT AGRICOLE", "https://www.credit-agricole.com/notre-groupe/decouvrir-le-groupe-credit-agricole"),
+    "societe_generale": ("SOCIÉTÉ GÉNÉRALE", "https://www.societegenerale.com/fr"),
 }
-
-COMMON = [
-    ("Rapportée — BNP Paribas / Analyst", "Pourquoi souhaitez-vous rejoindre BNP Paribas et cette division ?", "Relier trois éléments : le caractère international et diversifié du Groupe ; l'activité précise de l'équipe ; mon passage de l'ingénierie et de la data vers les opérations bancaires et le risque. Éviter une réponse générique sur le prestige.", "IQ"),
-    ("Rapportée — BNP Paribas / Analyst", "Quelles qualités font un bon Business Analyst ?", "Écoute métier, reformulation, rigueur sur les données, priorisation, traçabilité des décisions et communication entre équipes. Illustrer avec Safran : besoin métier, automatisation Python/VBA, puis restitution Power BI.", "IQ"),
-    ("Rapportée — BNP Paribas / Analyst", "Présentez votre CV et vos aspirations.", "Fil conducteur : ECE Paris, deux ans chez Safran à l'interface métier-data, création de Technfirms et agents IA, puis projet ciblé vers les opérations bancaires et la gestion des risques. Conclure par l'envie d'apprendre et de prendre progressivement des responsabilités.", "IQ"),
-    ("Rapportée — BNP Paribas / Analyst", "Parlez-nous d'une entreprise que vous suivez.", "Choisir une entreprise réellement suivie avant l'entretien. Présenter son modèle, un fait récent vérifié, un risque et un indicateur à surveiller. Réponse en 60 à 90 secondes, sans improviser de chiffre.", "IQ"),
+COMPANY_QUESTIONS = [
+    ("Pourquoi souhaitez-vous rejoindre cette banque et ce périmètre ?", "Relier le modèle et les métiers du groupe à l'activité exacte de l'équipe, puis au projet de transition vers les opérations bancaires et le risque. Citer une source officielle vérifiée, sans réciter des chiffres."),
+    ("Que comprenez-vous de notre organisation et de nos métiers ?", "Présenter brièvement le groupe, l'entité du contact et la verticale ciblée. Montrer les interactions probables avec Finance, Risques, Data, IT ou Opérations, puis demander confirmation."),
+    ("Pourquoi une candidature spontanée auprès de notre équipe ?", "Expliquer que le profil du responsable révèle un périmètre cohérent avec les compétences métier-data. Ne pas affirmer qu'un poste est ouvert ; proposer un échange pour comprendre les besoins."),
+]
+FAMILIES = {
+    "finance_risques.pdf": ("Business Analyst Finance & Risques", "Finance, ALM-trésorerie, contrôle et interfaces Risk IT", [
+        ("Comment fiabiliser un besoin Finance ou Risque avant le développement ?", "Identifier utilisateurs et décideur, décrire le processus, formaliser règles et exceptions, définir critères d'acceptation, valider des cas représentatifs et tracer les arbitrages."),
+        ("Que contrôlez-vous avant de diffuser un reporting de risque ?", "Périmètre, date d'arrêté, complétude, rapprochements, règles de calcul, variations inhabituelles, piste d'audit et validation du propriétaire métier."),
+        ("Comment gérer un désaccord entre Finance et IT sur une règle ?", "Revenir à l'objectif et au risque couvert, documenter les interprétations, tester des cas réels, mesurer l'impact et faire décider le bon propriétaire."),
+        ("Pourquoi votre profil d'ingénieur est-il pertinent ?", "Je sais recueillir un besoin, automatiser de façon contrôlée, analyser des écarts et rendre un résultat compréhensible. Je compléterai rapidement les connaissances bancaires du périmètre."),
+    ]),
+    "paiements.pdf": ("Business Analyst Paiements", "Moyens de paiement, parcours client, incidents et conformité opérationnelle", [
+        ("Comment analyser un taux anormal de rejets de paiement ?", "Segmenter par canal, instrument, pays, heure et code retour ; vérifier les données ; isoler la rupture ; coordonner métier, IT et prestataire ; suivre le retour à la normale."),
+        ("Quels indicateurs suivriez-vous sur un parcours de paiement ?", "Taux d'autorisation, abandons, latence, disponibilité, rejets, fraude, chargebacks, réclamations, délais de résolution et coût par transaction."),
+        ("Comment concilier fluidité client et maîtrise du risque ?", "Segmenter le risque, appliquer des contrôles proportionnés, mesurer les faux positifs et la friction, prévoir une reprise manuelle et suivre les incidents."),
+        ("Comment préparer une recette fonctionnelle ?", "Couvrir scénarios nominaux, rejets, doublons, annulations, remboursements, délais, limites et indisponibilités, avec données attendues et critères d'acceptation."),
+    ]),
+    "risk_data.pdf": ("Risk Data Analyst", "Qualité de données, reporting risques, crédit et modèles", [
+        ("Comment valider les sorties d'un modèle de risque ?", "Contrôler données d'entrée et populations, comparer à une référence, analyser stabilité et dérive, tester les limites, documenter les écarts et définir des alertes."),
+        ("Comment diagnostiquer une requête SQL trop lente ?", "Lire le plan d'exécution, réduire les données tôt, vérifier jointures et cardinalités, examiner index et partitions, puis contrôler l'identité des résultats."),
+        ("Comment traiter une anomalie de qualité de données ?", "Qualifier l'impact, remonter à la source, reproduire, identifier le propriétaire, corriger ou contourner, documenter et surveiller la non-récurrence."),
+        ("Quels indicateurs suivre pour une initiative d'IA ?", "Valeur métier, erreurs, faux positifs, temps gagné, coût, latence, incidents, dérive et taux de reprise humaine, avec seuils et responsables."),
+    ]),
+    "risques_operationnels.pdf": ("Risques opérationnels", "Incidents, contrôles, qualité des processus et plans d'action", [
+        ("Comment qualifier un incident opérationnel ?", "Décrire événement, processus, date, impacts, clients, cause probable, contrôles existants, actions immédiates, propriétaire et échéance. Séparer faits et hypothèses."),
+        ("Comment vérifier l'efficacité d'un contrôle ?", "Relier le contrôle au risque, tester conception et exécution, échantillonner des preuves, mesurer les exceptions et suivre les remédiations."),
+        ("Un KPI reste vert mais les incidents augmentent : que faites-vous ?", "Questionner définition, seuil, fréquence et qualité des données ; segmenter les incidents ; rechercher un décalage ; proposer un indicateur avancé."),
+        ("Comment présenter un risque à un manager non technique ?", "Commencer par l'impact et la décision attendue, quantifier prudemment, montrer tendances et scénarios, puis proposer options, responsable et délai."),
+    ]),
+    "transformation_operations.pdf": ("Transformation des opérations bancaires", "Processus, conduite du changement, automatisation et amélioration continue", [
+        ("Comment cartographier un processus avant de l'automatiser ?", "Définir début et fin, acteurs, entrées, sorties, systèmes, décisions, exceptions, volumes, délais et contrôles, puis mesurer le point de départ."),
+        ("Quels processus ne faut-il pas automatiser immédiatement ?", "Un processus instable, rare, mal documenté, sans propriétaire, dominé par les exceptions ou porteur d'un risque non maîtrisé."),
+        ("Comment mesurer le succès d'une transformation ?", "Comparer délais, erreurs, reprises manuelles, coûts, satisfaction, incidents et respect des contrôles avant/après ; mesurer aussi l'adoption."),
+        ("Comment votre expérience Safran se transpose-t-elle ?", "J'ai recueilli des besoins, automatisé avec Python/VBA, maintenu des Power BI et travaillé avec les métiers. Rigueur, traçabilité et coordination sont transférables."),
+    ]),
+}
+BNP_REPORTED = [
+    ("Quelles qualités font un bon Business Analyst ?", "Écoute métier, reformulation, rigueur sur les données, priorisation, traçabilité et communication. Illustrer avec Safran."),
+    ("Présentez votre CV et vos aspirations.", "Fil conducteur : ECE Paris, Safran à l'interface métier-data, Technfirms et projet ciblé vers les opérations bancaires et le risque."),
 ]
 
-FAMILIES = {
-    "finance_risques.pdf": {
-        "title": "Business Analyst Finance & Risques",
-        "scope": "Finance, ALM-trésorerie, contrôle permanent et interfaces Risk IT.",
-        "questions": [
-            ("Secours métier — couple exact non trouvé", "Comment fiabiliseriez-vous un besoin métier avant de lancer le développement ?", "Identifier les utilisateurs et le décideur, décrire le processus actuel, formaliser règles et exceptions, définir critères d'acceptation, valider un jeu d'exemples et conserver la traçabilité des arbitrages.", "BNP"),
-            ("Secours métier — couple exact non trouvé", "Que contrôlez-vous avant de diffuser un reporting de risque ?", "Périmètre et date d'arrêté, complétude, rapprochements avec la source, règles de calcul, seuils d'alerte, variations inhabituelles, piste d'audit et validation du propriétaire métier.", "BNP"),
-            ("Secours métier — couple exact non trouvé", "Comment gérer un désaccord entre Finance et IT sur une règle ?", "Revenir à l'objectif et au risque couvert, documenter les deux interprétations, tester sur des cas réels, mesurer l'impact, faire décider le bon propriétaire et consigner la décision.", "BNP"),
-            ("Secours métier — couple exact non trouvé", "Pourquoi votre profil d'ingénieur est-il pertinent en Finance/Risques ?", "Ma valeur n'est pas de prétendre être déjà expert bancaire : je sais structurer un besoin, automatiser de façon contrôlée, analyser des écarts et rendre un résultat compréhensible. Je compléterai rapidement les connaissances réglementaires du périmètre.", "BNP"),
-        ],
-    },
-    "risk_data.pdf": {
-        "title": "Risk Data Analyst",
-        "scope": "Qualité de données, reporting risques, crédit et modèles.",
-        "questions": [
-            ("Récemment posée — BNP Paribas / Data Analyst", "Quelle différence entre clé primaire, clé étrangère et contrainte d'unicité ?", "La clé primaire identifie chaque ligne et interdit NULL ; la clé étrangère impose la cohérence avec une clé référencée ; l'unicité empêche les doublons sur une ou plusieurs colonnes. Donner un exemple client-compte-transaction.", "DF"),
-            ("Récemment posée — BNP Paribas / Data Analyst", "Comment valider les sorties d'un modèle utilisé dans une décision de risque ?", "Contrôler données d'entrée et populations, comparer à une référence, analyser stabilité et dérive, tester cas limites, documenter les écarts, définir seuils d'alerte et obtenir une revue indépendante adaptée à la criticité.", "DF"),
-            ("Récemment posée — BNP Paribas / Data Analyst", "Comment diagnostiquer une requête SQL de reporting trop lente ?", "Lire le plan d'exécution, réduire les données tôt, vérifier jointures et cardinalités, éviter calculs inutiles, examiner index et partitions, tester chaque changement et contrôler que le résultat reste identique.", "DF"),
-            ("Récemment posée — BNP Paribas / Data Analyst", "Comment arbitrer des priorités contradictoires entre parties prenantes ?", "Clarifier impact, urgence, risque et dépendances ; proposer un ordre transparent ; faire valider l'arbitrage ; communiquer les conséquences et réviser selon les faits nouveaux.", "DF"),
-            ("Récemment posée — BNP Paribas / Data Analyst", "Quels indicateurs choisir pour suivre une initiative d'IA ?", "Distinguer valeur métier, qualité du résultat, risque et exploitation : taux de traitement utile, erreurs, faux positifs, temps gagné, coût, latence, incidents, dérive et taux de reprise humaine.", "DF"),
-        ],
-    },
-    "paiements.pdf": {
-        "title": "Business Analyst Paiements",
-        "scope": "Moyens de paiement, parcours client, incidents et conformité opérationnelle.",
-        "questions": [
-            ("Secours métier — couple exact non trouvé", "Comment analyser un taux anormal de rejets de paiement ?", "Segmenter par canal, instrument, pays, heure, version et code retour ; vérifier la qualité des données ; comparer à une période normale ; isoler la rupture ; coordonner métier, IT et prestataire ; suivre le retour à la normale.", "PAY"),
-            ("Secours métier — couple exact non trouvé", "Quels indicateurs suivriez-vous sur un parcours de paiement ?", "Taux d'autorisation, abandons, latence, disponibilité, rejets par motif, fraude, chargebacks, réclamations, délais de résolution et coût par transaction, avec seuils et propriétaires.", "PAY"),
-            ("Secours métier — couple exact non trouvé", "Comment concilier fluidité client et maîtrise du risque ?", "Segmenter le risque, appliquer les contrôles proportionnés, mesurer faux positifs et friction, prévoir une reprise manuelle, tester avant généralisation et suivre les incidents après mise en production.", "PAY"),
-            ("Secours métier — couple exact non trouvé", "Comment préparer une recette fonctionnelle d'un nouveau moyen de paiement ?", "Construire les scénarios nominaux, rejets, doublons, annulations, remboursements, délais, limites et indisponibilités ; préciser données attendues, critères d'acceptation et preuves de test.", "PAY"),
-        ],
-    },
-    "risques_operationnels.pdf": {
-        "title": "Risques opérationnels",
-        "scope": "Incidents, contrôles, qualité des processus et plans d'action.",
-        "questions": [
-            ("Secours métier — couple exact non trouvé", "Comment qualifieriez-vous un incident opérationnel ?", "Décrire événement, processus, date, impact financier et non financier, clients, cause probable, contrôles existants, actions immédiates, propriétaire et échéance. Distinguer faits, hypothèses et décision.", "BNP"),
-            ("Secours métier — couple exact non trouvé", "Comment vérifier l'efficacité d'un contrôle ?", "Relier le contrôle au risque, tester conception et exécution, échantillonner des preuves, mesurer exceptions, examiner fréquence et indépendance, puis suivre les remédiations.", "BNP"),
-            ("Secours métier — couple exact non trouvé", "Un KPI reste vert mais les incidents augmentent : que faites-vous ?", "Questionner définition, seuil, fréquence et qualité de données ; segmenter les incidents ; rechercher un décalage temporel ; proposer un indicateur avancé et faire valider la nouvelle gouvernance.", "BNP"),
-            ("Secours métier — couple exact non trouvé", "Comment présenter un risque à un manager non technique ?", "Commencer par l'impact métier et la décision attendue, quantifier prudemment, montrer tendance et scénarios, expliquer les limites, puis proposer options, responsable et délai.", "BNP"),
-        ],
-    },
-    "transformation_operations.pdf": {
-        "title": "Transformation des opérations bancaires",
-        "scope": "Processus, conduite du changement, automatisation et amélioration continue.",
-        "questions": [
-            ("Secours métier — couple exact non trouvé", "Comment cartographier un processus avant de l'automatiser ?", "Définir début et fin, acteurs, entrées/sorties, systèmes, décisions, exceptions, volumes, délais et contrôles. Mesurer le point de départ avant de choisir la solution.", "BNP"),
-            ("Secours métier — couple exact non trouvé", "Quels processus ne faut-il pas automatiser immédiatement ?", "Un processus instable, rare, mal documenté, sans propriétaire, dominé par les exceptions ou porteur d'un risque non maîtrisé. Stabiliser et simplifier d'abord.", "BNP"),
-            ("Secours métier — couple exact non trouvé", "Comment mesurer le succès d'une transformation ?", "Comparer délais, erreurs, reprises manuelles, coûts, satisfaction utilisateur, incidents et respect des contrôles avant/après ; prévoir l'adoption, la formation et la soutenabilité.", "BNP"),
-            ("Secours métier — couple exact non trouvé", "Comment votre expérience Safran se transpose-t-elle aux opérations bancaires ?", "J'ai appris à recueillir le besoin, automatiser avec Python/VBA, maintenir des Power BI et restituer aux métiers. Le contexte change, mais rigueur, traçabilité et coordination restent directement transférables.", "BNP"),
-        ],
-    },
-}
-
-
-def register_fonts() -> tuple[str, str]:
+def fonts():
     regular = Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")
     bold = Path("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
     if regular.exists() and bold.exists():
-        pdfmetrics.registerFont(TTFont("CVRegular", str(regular)))
-        pdfmetrics.registerFont(TTFont("CVBold", str(bold)))
-        return "CVRegular", "CVBold"
+        pdfmetrics.registerFont(TTFont("BankRegular", str(regular)))
+        pdfmetrics.registerFont(TTFont("BankBold", str(bold)))
+        return "BankRegular", "BankBold"
     return "Helvetica", "Helvetica-Bold"
 
-
-def build(path: Path, title: str, scope: str, questions: list[tuple[str, str, str, str]]) -> None:
-    regular, bold = register_fonts()
-    doc = SimpleDocTemplate(str(path), pagesize=A4, rightMargin=18*mm, leftMargin=18*mm, topMargin=16*mm, bottomMargin=16*mm)
+def build(path, group, official, title, scope, family):
+    regular, bold = fonts()
+    doc = SimpleDocTemplate(str(path), pagesize=A4, rightMargin=18*mm, leftMargin=18*mm, topMargin=15*mm, bottomMargin=15*mm)
     styles = getSampleStyleSheet()
-    title_style = ParagraphStyle("Title2", parent=styles["Title"], fontName=bold, fontSize=18, leading=22, textColor=colors.black, alignment=TA_LEFT, spaceAfter=7*mm)
-    h_style = ParagraphStyle("H", parent=styles["Heading2"], fontName=bold, fontSize=10.5, leading=14, textColor=colors.black, spaceBefore=4*mm, spaceAfter=1.5*mm)
-    body = ParagraphStyle("Body2", parent=styles["BodyText"], fontName=regular, fontSize=9, leading=13, textColor=colors.black, spaceAfter=2.5*mm)
-    tag = ParagraphStyle("Tag", parent=body, fontName=bold, fontSize=7.5, leading=10, textColor=colors.HexColor("#444444"), spaceAfter=1*mm)
-    story = [Paragraph(f"BNP PARIBAS — {title}", title_style), Paragraph(f"<b>Périmètre :</b> {scope}", body), Paragraph("Ce dossier distingue les questions rapportées des questions de secours. Les réponses sont des trames à personnaliser, pas des textes à réciter.", body), Spacer(1, 2*mm)]
-    for index, (kind, question, answer, source) in enumerate(COMMON + questions, start=1):
-        story += [Paragraph(f"{index}. {question}", h_style), Paragraph(kind, tag), Paragraph(f"<b>Trame de réponse :</b> {answer}", body), Paragraph(f"Source : {SOURCES[source]}", tag)]
-    story += [PageBreak(), Paragraph("Checklist avant entretien", title_style), Paragraph("• Vérifier l'activité exacte de l'équipe et l'intitulé du poste.<br/>• Préparer deux exemples STAR issus de Safran et un exemple Technfirms.<br/>• Réviser les concepts métier indiqués dans l'offre.<br/>• Préparer trois questions sur les priorités, les données et la réussite à six mois.<br/>• Ne jamais inventer un chiffre ou une réglementation.", body), Paragraph("Recherche vérifiée le 10 septembre 2026. Détail des sources : research/interviews/bnp_paribas_pilot.md", tag)]
+    title_s = ParagraphStyle("T", parent=styles["Title"], fontName=bold, fontSize=17, leading=21, textColor=colors.black, alignment=TA_LEFT, spaceAfter=5*mm)
+    h = ParagraphStyle("H", parent=styles["Heading2"], fontName=bold, fontSize=10.2, leading=13, spaceBefore=3.5*mm, spaceAfter=1*mm)
+    body = ParagraphStyle("B", parent=styles["BodyText"], fontName=regular, fontSize=8.8, leading=12.5, textColor=colors.black, spaceAfter=2.2*mm)
+    tag = ParagraphStyle("Tag", parent=body, fontName=bold, fontSize=7.2, leading=9, textColor=colors.HexColor("#444444"), spaceAfter=0.8*mm)
+    story = [Paragraph(f"{group} — {title}", title_s), Paragraph(f"<b>Périmètre :</b> {scope}", body), Paragraph("Le contrôle documentaire n'a pas identifié de série publique suffisamment fiable pour ce couple exact banque–métier. Les questions sont donc signalées comme secours, sauf les questions BNP explicitement marquées comme rapportées.", body), Spacer(1, 1*mm), Paragraph("Questions sur l'entreprise", h)]
+    for question, answer in COMPANY_QUESTIONS:
+        story += [Paragraph(question, h), Paragraph("Secours entreprise", tag), Paragraph(f"<b>Trame :</b> {answer}", body), Paragraph(f"Source de préparation : {official}", tag)]
+    story += [Paragraph("Questions sur le poste", h)]
+    if path.parent.name == "bnp_paribas":
+        for question, answer in BNP_REPORTED:
+            story += [Paragraph(question, h), Paragraph("Rapportée — BNP Paribas / Analyst", tag), Paragraph(f"<b>Trame :</b> {answer}", body), Paragraph("Source : https://www.interviewquery.com/guides/bnp-paribas-data-analyst", tag)]
+    for question, answer in FAMILIES[family][2]:
+        story += [Paragraph(question, h), Paragraph("Secours métier", tag), Paragraph(f"<b>Trame :</b> {answer}", body), Paragraph("Source : cadre général du métier ; à adapter à l'offre et à l'équipe.", tag)]
+    story += [PageBreak(), Paragraph("Préparation personnelle", title_s), Paragraph("<b>Exemples à préparer :</b><br/>1. Safran — recueil d'un besoin métier et critères de réussite.<br/>2. Safran — automatisation Python/VBA et contrôle des résultats.<br/>3. Safran — création et maintenance de Power BI sur les impayés, demandes d'intervention et réparations.<br/>4. Technfirms — étude de marché, structuration d'une offre et développement d'agents IA.", body), Paragraph("<b>Questions à poser :</b><br/>• Quelles priorités occuperont la personne durant les six premiers mois ?<br/>• Quelles équipes sont les principales parties prenantes ?<br/>• Comment mesurez-vous la qualité des données ou du processus ?<br/>• Quelle marge d'apprentissage est prévue pour un profil junior ?", body), Paragraph(f"Recherche vérifiée le 10 septembre 2026. Source officielle : {official}", tag)]
     doc.build(story)
 
-
-def main() -> None:
-    OUT.mkdir(parents=True, exist_ok=True)
-    for filename, data in FAMILIES.items():
-        build(OUT / filename, data["title"], data["scope"], data["questions"])
-    print(f"PDF générés : {len(FAMILIES)}")
-
+def main():
+    count = 0
+    for slug, (group, official) in GROUPS.items():
+        directory = OUT / slug
+        directory.mkdir(parents=True, exist_ok=True)
+        for filename, (title, scope, _) in FAMILIES.items():
+            build(directory / filename, group, official, title, scope, filename)
+            count += 1
+    print(f"PDF générés : {count}")
 
 if __name__ == "__main__":
     main()
