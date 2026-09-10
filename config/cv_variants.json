@@ -1,0 +1,54 @@
+{
+  "default_variant": "finance_risques",
+  "selection_principle": "Choisir selon les missions de l'offre, pas seulement selon le titre du destinataire LinkedIn.",
+  "variants": {
+    "paiements": {
+      "priority": 1,
+      "target_title": "Business Analyst - Opérations bancaires et paiements",
+      "filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf",
+      "keywords": [
+        "paiement", "payments", "moyens de paiement", "cash management", "sepa",
+        "swift", "monétique", "carte bancaire", "instant payment", "flux de paiement"
+      ]
+    },
+    "risques_operationnels": {
+      "priority": 2,
+      "target_title": "Analyste - Risques opérationnels et contrôle permanent",
+      "filename": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf",
+      "keywords": [
+        "risque opérationnel", "operational risk", "contrôle permanent", "control framework",
+        "réglementation", "conformité", "grc", "incident", "perte opérationnelle",
+        "résilience opérationnelle", "dora", "rcci"
+      ]
+    },
+    "risk_data": {
+      "priority": 3,
+      "target_title": "Risk Data Analyst - Reporting risques et automatisation",
+      "filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+      "keywords": [
+        "risk data", "data analyst", "données de risque", "reporting réglementaire",
+        "risk reporting", "qualité des données", "data quality", "bcbs 239", "power bi",
+        "sql", "python", "data governance"
+      ]
+    },
+    "transformation": {
+      "priority": 4,
+      "target_title": "Business Analyst - Transformation des opérations bancaires",
+      "filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "keywords": [
+        "transformation", "amélioration continue", "process analyst", "processus",
+        "business analyst", "moa", "organisation", "change management", "automatisation",
+        "opérations bancaires", "banking operations"
+      ]
+    },
+    "finance_risques": {
+      "priority": 5,
+      "target_title": "Business Analyst - Finance et gestion des risques",
+      "filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf",
+      "keywords": [
+        "finance", "risque", "risk", "crédit", "credit risk", "market risk",
+        "alm", "liquidité", "trésorerie", "regulatory", "finance transformation"
+      ]
+    }
+  }
+}

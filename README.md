@@ -1,1 +1,36 @@
-# Bank_Job_Reaseach
+# Bank Job Research
+
+Dépôt de travail pour la recherche d’un poste junior dans les opérations bancaires, les risques, la data et la transformation.
+
+## Données
+
+- `data/contacts_bancaires.csv` est la source canonique des 500 contacts.
+- `data/Contacts_bancaires_consolides_2026-09-07.xlsx` conserve le classeur complet et ses feuilles d’analyse.
+- Toute modification poussée sur le CSV déclenche le workflow GitHub qui remplace les données de la feuille `Tous les contacts` dans le classeur Excel.
+- Pour synchroniser localement : `python scripts/sync_contacts_csv_to_xlsx.py`.
+
+Ne pas modifier directement la feuille `Tous les contacts` dans Excel : ses changements seraient écrasés lors de la prochaine synchronisation. Les autres feuilles du classeur sont préservées.
+
+## Variantes de CV
+
+| Clé | Cible | PDF |
+|---|---|---|
+| `paiements` | Opérations bancaires et paiements | `CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf` |
+| `risques_operationnels` | Risques opérationnels et contrôle permanent | `CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf` |
+| `finance_risques` | Finance et gestion des risques | `CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf` |
+| `risk_data` | Données et reporting risques | `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf` |
+| `transformation` | Transformation des opérations bancaires | `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf` |
+
+La sélection dépend des missions de l’offre, et non du seul intitulé LinkedIn du contact. Les règles sont dans `config/cv_variants.json`.
+
+Exemple :
+
+```bash
+python scripts/select_cv_variant.py \
+  --title "Business Analyst Moyens de paiement" \
+  --description "Transformation des flux SEPA et paiements instantanés"
+```
+
+Le script renvoie le fichier PDF recommandé. La décision finale doit être vérifiée avec l’intitulé, les missions obligatoires et la verticale de l’équipe.
+
+La source éditable des cinq variantes se trouve dans `cv/source/generate_cv_variants.py`. Définir `CV_VARIANT` avec l’une des cinq clés pour générer le DOCX correspondant ; les PDF validés restent dans `cv/pdf/`.
