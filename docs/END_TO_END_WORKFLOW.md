@@ -37,10 +37,15 @@ python scripts/generate_motivation_messages.py --output-dir build/drafts
 
 ## 5. Barrière d'envoi
 
-`Variables prêtes` ne signifie pas `Prêt à envoyer`. L'envoi demeure bloqué
-tant que le message n'a pas été généré et validé humainement et que l'adresse
-n'est pas à la fois `Vérifié` et `Fort`. Le dépôt ne contient aucun code
-d'envoi automatique.
+`Variables prêtes` ne signifie pas `Prêt à envoyer`. La politique active est
+centralisée dans `config/outreach_policy.json`. Une ligne dont `Email` est non
+vide est routée vers Gmail ou Outlook ; une ligne dont `Email` est vide est
+routée uniquement vers LinkedIn. La confiance email reste suivie dans les
+métriques mais ne détermine plus le canal. Avant tout envoi, le système doit
+générer le message, retrouver le bon CV, vérifier les variables, le format de
+l'adresse, le quota de la boîte, le statut de réponse et l'absence de doublon.
+L'envoi automatique reste désactivé tant que la machine d'état, l'idempotence
+et le test à blanc complet ne sont pas validés.
 
 ## 6. Entretien
 
