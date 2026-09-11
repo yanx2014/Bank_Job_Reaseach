@@ -3,9 +3,9 @@
   "timezone": "Europe/Paris",
   "channel": "LinkedIn",
   "daily_cap": 50,
-  "already_sent_today": 49,
-  "remaining_authorized_today": 1,
-  "status": "COMPLETED_49_OF_50_ONE_EMAIL_REQUIRED",
+  "already_sent_today": 50,
+  "remaining_authorized_today": 0,
+  "status": "COMPLETED_50_OF_50",
   "batches": [
     {
       "time": "12:15",
@@ -392,7 +392,8 @@
     "BANK-288",
     "BANK-292",
     "BANK-296",
-    "BANK-298"
+    "BANK-298",
+    "BANK-302"
   ],
   "batch_schedule_note": "Les lots historiques ci-dessous sont la planification initiale; consulter le journal réel avant tout envoi. Les rebonds invalides consomment le même quota, aucun doublon.",
   "pending_priority_message": {
@@ -401,14 +402,17 @@
     "earliest_safe_message_at": "2026-09-11T10:16:02.919Z",
     "status": "SENT_CONFIRMED"
   },
-  "remaining_invitation_ids": [
-    "BANK-295"
-  ],
+  "remaining_invitation_ids": [],
   "blocked_invitation_ids": [
     {
       "id": "BANK-295",
       "name": "Yassine E.",
       "reason": "LINKEDIN_EMAIL_REQUIRED_NO_EMAIL_AVAILABLE"
     }
-  ]
+  ],
+  "replacement_for_blocked_invitation": {
+    "blocked_id": "BANK-295",
+    "replacement_id": "BANK-302",
+    "reason": "LinkedIn demanded unavailable member email for BANK-295"
+  }
 }
