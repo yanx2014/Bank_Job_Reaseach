@@ -66,7 +66,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
 | Invitations envoyées à des lignes sans email | 5 | 100 % du pilote LinkedIn |
-| Invitations acceptées | 0 | 0,0 % |
+| Invitations acceptées | 1 confirmée | 20,0 % des 5 invitations enregistrées |
 | Messages de motivation envoyés après acceptation | 0 | Non applicable |
 | Réponses aux messages | 0 | Non applicable |
 | Follow-up 1 envoyés | 0 | Non applicable |
@@ -76,7 +76,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 | ID | Profil | Email dans la base | Statut |
 |---|---|---|---|
-| BANK-112 | David Digridi | Vide | Invitation envoyée — en attente |
+| BANK-112 | David Digridi | Vide | Acceptation confirmée dans le navigateur ; message initial non envoyé |
 | BANK-114 | Doha El Abdi | Vide | Invitation envoyée — en attente |
 | BANK-115 | Essi King | Vide | Invitation envoyée — en attente |
 | BANK-120 | Geneviève Filho | Vide | Invitation envoyée — en attente |
@@ -243,3 +243,8 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 Ces 4 contacts augmentent le stock LinkedIn de 82 à 86 ; ils ne s’ajoutent pas au plafond quotidien de 50. Le reliquat total enregistré passe de 77 à 81 contacts ; la marge du quota du jour reste 45 (5 / 50 déjà enregistrés). Aucun nouvel envoi LinkedIn n’est revendiqué.
 
 La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les retours avec la nouvelle règle de bascule. La détection Gmail existante reste active ; la réconciliation horaire applique la bascule pour les adresses invalides. Le délai LinkedIn exact de 10 minutes ne peut pas être assuré par le connecteur actuel ; une surveillance périodique ne constitue pas un horodatage d’acceptation.
+
+
+## Correction de l’accès LinkedIn — 2026-09-11T09:17:35.830Z
+
+À la demande explicite de Yann, utilisation du navigateur cloud. Compte Yann-Emmanuel Brou connecté et page Réseau accessible. LinkedIn affiche que David DIGRIDI a accepté l’invitation : BANK-112 accepté, heure exacte d’acceptation inconnue, aucun premier message envoyé lors de ce contrôle. Les quatre autres invitations du pilote restent à revérifier. Cette vérification remplace le diagnostic précédent d’accès LinkedIn globalement indisponible : seule la capacité du connecteur est limitée. La session navigateur est accessible ; l’exécution permanente et le délai exact accepted_at + 10 minutes ne sont pas validés. Aucun envoi d’invitation ajouté au compteur lors de cette vérification.
