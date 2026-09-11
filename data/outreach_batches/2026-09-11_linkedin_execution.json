@@ -776,9 +776,57 @@
       "at": "2026-09-11T13:06:24.584Z",
       "tab_id": "123",
       "result": "Page LinkedIn ouverte pour Mehdi par cette exécution fermée après vérification de l'envoi; aucun autre onglet manipulé."
+    },
+    {
+      "type": "HUMAN_REPLY_OBSERVED",
+      "at": "2026-09-11T13:37:37.000Z",
+      "contact_id": "BANK-115",
+      "name": "Essi King",
+      "profile_url": "https://www.linkedin.com/in/essi-king-106a1b9/",
+      "displayed_reply_time": "12:57",
+      "displayed_timezone_attested": false,
+      "classification": "HUMAN_REPLY_POSITIVE",
+      "result": "Essi indique rejoindre prochainement un cabinet de conseil pour développer son offre Contrôle de gestion et propose un appel lundi à 11 h.",
+      "sequence_effect": "STOP_ALL_LINKEDIN_FOLLOWUPS"
+    },
+    {
+      "type": "USER_REPLY_ALREADY_CONFIRMED",
+      "at": "2026-09-11T13:37:37.000Z",
+      "contact_id": "BANK-115",
+      "name": "Essi King",
+      "profile_url": "https://www.linkedin.com/in/essi-king-106a1b9/",
+      "displayed_send_time": "13:17",
+      "displayed_timezone_attested": false,
+      "result": "Réponse de Yann déjà visible dans le fil et confirmant l’appel lundi à 11 h; observation uniquement, aucun envoi effectué par ce contrôle.",
+      "counted_as_initial_or_followup": false
+    },
+    {
+      "type": "CALL_SCHEDULED",
+      "at": "2026-09-11T13:37:37.000Z",
+      "contact_id": "BANK-115",
+      "name": "Essi King",
+      "profile_url": "https://www.linkedin.com/in/essi-king-106a1b9/",
+      "scheduled_for": "2026-09-14T11:00:00+02:00",
+      "classification": "NETWORKING_CALL_NOT_FORMAL_INTERVIEW",
+      "result": "Appel proposé par Essi et confirmé par Yann dans le fil."
+    },
+    {
+      "type": "HOURLY_RECONCILIATION",
+      "at": "2026-09-11T13:37:37.000Z",
+      "new_acceptances_detected": 0,
+      "other_human_replies_detected": 0,
+      "followups_due": 0,
+      "messages_sent": 0,
+      "result": "Aucune acceptation postérieure à BANK-173; autres fils suivis sans nouvelle réponse; aucune relance échue; aucun CAPTCHA, avertissement, restriction ou perte de session."
+    },
+    {
+      "type": "OWNED_BROWSER_TAB_CLOSED",
+      "at": "2026-09-11T13:37:37.000Z",
+      "tab_id": "125",
+      "result": "Seule page LinkedIn ouverte par cette exécution fermée après contrôle; aucun autre onglet manipulé."
     }
   ],
-  "run_status": "RUNNING_AUTONOMOUS_AUTHORIZED",
+  "run_status": "HUMAN_REPLY_POSITIVE_CALL_SCHEDULED",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-09-11T13:06:24.584Z"
+  "updated_at": "2026-09-11T13:37:37.000Z"
 }
