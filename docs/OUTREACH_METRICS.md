@@ -32,7 +32,7 @@
 
 Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirme l’envoi, pas la livraison dans la boîte principale du destinataire.
 
-**Lot Outlook du jour :** 10 messages supplémentaires programmés à partir de 13 h 40. Statut actuel : programmé, non encore compté comme envoyé. Le compteur ne passera à `10 / 10` qu’après confirmation effective des dix envois.
+**Lot Outlook du jour :** demande d’envoi immédiat reçue ; 0 / 10 envois confirmés. Automatisation de 13 h 40 suspendue pour éviter un doublon. Blocage : la programmation native de BANK-011 n’est pas confirmée annulée ; le message apparaît dans Brouillons, sans CV. Aucun message du lot trouvé dans Éléments envoyés ; boîte d’envoi vide lors du contrôle. Aucun nouvel envoi tenté. Confirmer l’annulation dans Outlook avant de reprendre le lot avec les CV.
 
 ### Pilote email
 
@@ -74,7 +74,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 Après acceptation : envoyer le message de motivation pendant les heures ouvrées, puis Follow-up 1 après deux jours ouvrés et Follow-up 2 deux jours ouvrés plus tard. Arrêter dès qu’une réponse est reçue.
 
-**Reliquat du jour :** 45 invitations sans note sont préparées en deux lots de 20 à 12 h 15 et 25 à 17 h 30. Elles restent soumises à la confirmation immédiate exigée avant l’action LinkedIn et ne sont pas encore comptées comme envoyées.
+**Reliquat du jour :** 45 invitations sans note préparées ; compteur enregistré 5 / 50, non revérifiable en direct avec l’accès actuel. Nouvelle règle : compléter le quota chaque jour avant 15 h, heure de Paris, uniquement Email totalement vide, sans dépasser le stock éligible ni les restrictions LinkedIn. Créneaux prévus : 12 h 15 et 14 h. Les deux anciennes tâches sont suspendues : l’accès disponible permet la recherche de profils mais pas l’envoi ou la vérification des invitations. Aucun nouvel envoi effectué.
 
 ## Capacité et échéance
 
@@ -84,12 +84,14 @@ La base contient **418 lignes avec email** et **82 lignes avec une adresse email
 
 ### Montée en charge prévue
 
+Prévision théorique, non résultat réel : les blocages Outlook et LinkedIn empêchent actuellement son exécution. Le quota quotidien ne doit pas être forcé pour rattraper un retard.
+
 | Date | Gmail / Outlook | Total email | Invitations LinkedIn | Cumul contacts initiaux |
 |---|---:|---:|---:|---:|
 | Ven. 11 sept. | 10 / 10 | 20 | 50 | 70 |
-| Sam. 12 sept. | 20 / 20 | 40 | 0 | 110 |
-| Dim. 13 sept. | 40 / 40 | 80 | 0 | 190 |
-| Lun. 14 sept. | 50 / 50 | 100 | 32 | 322 |
+| Sam. 12 sept. | 20 / 20 | 40 | 32 | 142 |
+| Dim. 13 sept. | 40 / 40 | 80 | 0 | 222 |
+| Lun. 14 sept. | 50 / 50 | 100 | 0 | 322 |
 | Mar. 15 sept. | 50 / 50 | 100 | 0 | 422 |
 | Mer. 16 sept. | 39 / 39 | 78 | 0 | 500 |
 
@@ -100,7 +102,7 @@ Les 10 emails Gmail et les 5 invitations LinkedIn du pilote sont inclus dans la 
 - Email en semaine : 08 h 20, 09 h 20, 10 h 20, 13 h 40 et 14 h 40.
 - Email samedi : 09 h 30 et 10 h 45.
 - Email dimanche : 17 h 30, 18 h 30, 19 h 30 et 20 h 30.
-- LinkedIn : 12 h 15 et 17 h 30, par lots équilibrés, avec un maximum absolu de 50 invitations par jour.
+- LinkedIn : chaque jour, y compris le week-end, créneaux prévus à 12 h 15 et 14 h ; aucun envoi à partir de 15 h (Europe/Paris). Objectif 50 invitations/jour, invitations déjà envoyées incluses, limité au stock éligible et aux restrictions de la plateforme. Horaires enregistrés mais exécution bloquée.
 - Les envois Gmail et Outlook sont séquentiels, jamais simultanés.
 
 ### Protections obligatoires
@@ -158,8 +160,8 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 |---|---|---|
 | Réponses Gmail liées aux candidatures spontanées | À l’arrivée d’un email correspondant | Classer la réponse, mettre à jour les métriques, arrêter les relances prévues et notifier Yann |
 | Réponses Outlook liées aux candidatures spontanées | Vérification horaire | Classer les réponses, absences et rebonds, puis mettre à jour les métriques et les relances |
-| Lot initial Outlook du jour | 11 sept. 2026 à partir de 13 h 40 | Envoyer au maximum 10 messages validés, avec CV, séquentiellement et avec anti-doublon |
-| Acceptations et réponses LinkedIn | Jours ouvrés à 09 h et 17 h, heure de Paris | Vérifier les profils sans email, mettre à jour les métriques et notifier Yann |
+| Lot initial Outlook du jour | Suspendu | Attendre la vérification de l’annulation native de BANK-011 ; aucun envoi automatique actif |
+| Acceptations et réponses LinkedIn | Tâche existante : jours ouvrés à 09 h et 17 h, heure de Paris | Capacité non vérifiée : le connecteur actuel ne permet pas de lire ces statuts ; ne pas présenter cette surveillance comme opérationnelle |
 
 **État actuel :** les règles, plafonds et horaires d’envoi sont définis dans `config/outreach_policy.json`. L’automatisation d’envoi reste désactivée tant que la machine d’état, l’idempotence, les contrôles préalables et le test à blanc n’ont pas été validés.
 
