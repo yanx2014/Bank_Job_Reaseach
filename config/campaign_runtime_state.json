@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-09-11T12:57:00+02:00",
+  "timezone": "Europe/Paris",
+  "campaign_deadline": "2026-09-17T16:00:00+02:00",
+  "email_send_gate": {
+    "status": "PAUSED_HARD_BOUNCE_RATE",
+    "opened": false,
+    "observed_initial_emails": 20,
+    "confirmed_hard_bounces": 4,
+    "hard_bounce_rate": 0.2,
+    "policy_threshold": 0.05,
+    "minimum_sample_reached": true,
+    "automatic_reopen": false,
+    "reopen_requirements": [
+      "Brancher une vérification d’existence des boîtes pour la file restante ou fournir une liste d’adresses vérifiées",
+      "Exclure toutes les adresses invalides confirmées sans effacer la preuve source",
+      "Exécuter un lot canari validé avant la reprise de la montée en charge"
+    ],
+    "behavior": "Toutes les routines restent actives, mais aucun nouvel email initial n’est envoyé tant que ce verrou n’est pas OPEN."
+  },
+  "today": {
+    "date": "2026-09-11",
+    "email_sent_gmail": 10,
+    "email_sent_outlook": 10,
+    "linkedin_invitations_sent": 50,
+    "linkedin_acceptances_confirmed": 6,
+    "linkedin_initial_messages_sent": 4,
+    "unique_contacts_approached": 66
+  },
+  "linkedin": {
+    "status": "ACTIVE",
+    "pending_priority_initial_messages": [
+      "BANK-115 — Essi King",
+      "Hajar Nakiri — ID à réconcilier depuis le journal"
+    ],
+    "exact_acceptance_plus_10_min_supported": false,
+    "polling_frequency": "hourly",
+    "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté"
+  },
+  "idempotency": {
+    "key_fields": [
+      "contact_id",
+      "channel",
+      "sequence_step",
+      "thread_id"
+    ],
+    "lock_lease_seconds": 600,
+    "states": [
+      "RESERVED",
+      "SENT_CONFIRMED",
+      "SKIPPED_DUPLICATE",
+      "FAILED_REVIEW",
+      "PAUSED"
+    ],
+    "stop_if_github_persistence_fails": true
+  },
+  "cursors": {
+    "gmail_last_processed_message_id": null,
+    "outlook_last_processed_received_at": null,
+    "linkedin_last_reconciled_at": null
+  }
+}
