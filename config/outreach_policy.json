@@ -1,5 +1,5 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "population": {
@@ -90,6 +90,15 @@
         "réponse humaine ou refus",
         "échec de persistance GitHub"
       ]
+    },
+    "daily_action_window": {
+      "timezone": "Europe/Paris",
+      "acceptance_same_day_cutoff_exclusive": "16:30",
+      "daily_action_deadline_exclusive": "16:40",
+      "defer_rule": "Si accepted_at attesté est postérieur à 16:30, ou si accepted_at manque et first_observed_at est postérieur à 16:30, reporter toutes les actions LinkedIn restantes pour le contact au lendemain à 08:30.",
+      "resume_at": "08:30",
+      "resume_priority": "Les reports de la veille passent avant les autres messages, relances et invitations après nouvelle vérification du destinataire, du fil et de l'absence de réponse humaine.",
+      "hard_stop_rule": "Ne commencer ni envoyer aucune action LinkedIn à partir de 16:40."
     }
   },
   "safety": {
