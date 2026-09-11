@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-09-11T13:06:00+02:00",
+  "updated_at": "2026-09-11T13:03:13.642+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -35,14 +35,36 @@
     "unique_contacts_approached": 66
   },
   "linkedin": {
-    "status": "ACTIVE",
+    "status": "PAUSED_ACTION_CONFIRMATION_REQUIRED",
     "pending_priority_initial_messages": [
-      "BANK-115 — Essi King",
-      "Hajar Nakiri — ID à réconcilier depuis le journal"
+      "BANK-115 — Essi King — DUE_NOT_SENT",
+      "BANK-218 — Hajar Nakiri — DUE_NOT_SENT"
     ],
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
-    "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté"
+    "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
+    "last_preflight_at": "2026-09-11T11:02:16.094Z",
+    "last_preflight_result": {
+      "accepted_at_attested": false,
+      "first_observed_at": "2026-09-11T10:21:18.632Z",
+      "earliest_safe_message_at": "2026-09-11T10:31:18.632Z",
+      "relation_confirmed": [
+        "BANK-115",
+        "BANK-218"
+      ],
+      "empty_threads_confirmed": [
+        "BANK-115",
+        "BANK-218"
+      ],
+      "human_replies_detected": 0,
+      "messages_sent": 0,
+      "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED"
+    },
+    "priority_automation": {
+      "id": "6aa3b0916ed4819195e7d575d189e5a4",
+      "enabled": false,
+      "reason": "Communication LinkedIn représentative et transmission des coordonnées du modèle exigent une confirmation humaine au moment de l'action; l'exécution planifiée ne peut pas la recueillir."
+    }
   },
   "idempotency": {
     "key_fields": [
@@ -64,6 +86,6 @@
   "cursors": {
     "gmail_last_processed_message_id": null,
     "outlook_last_processed_received_at": null,
-    "linkedin_last_reconciled_at": null
+    "linkedin_last_reconciled_at": "2026-09-11T11:02:16.094Z"
   }
 }
