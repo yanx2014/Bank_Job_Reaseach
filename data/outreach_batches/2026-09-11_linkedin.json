@@ -1,0 +1,340 @@
+{
+  "date": "2026-09-11",
+  "timezone": "Europe/Paris",
+  "channel": "LinkedIn",
+  "daily_cap": 50,
+  "already_sent_today": 5,
+  "remaining_authorized_today": 45,
+  "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+  "batches": [
+    {
+      "time": "12:15",
+      "count": 20,
+      "ids": [
+        "BANK-089",
+        "BANK-169",
+        "BANK-173",
+        "BANK-175",
+        "BANK-180",
+        "BANK-203",
+        "BANK-204",
+        "BANK-206",
+        "BANK-210",
+        "BANK-213",
+        "BANK-215",
+        "BANK-218",
+        "BANK-220",
+        "BANK-223",
+        "BANK-225",
+        "BANK-226",
+        "BANK-227",
+        "BANK-229",
+        "BANK-230",
+        "BANK-232"
+      ]
+    },
+    {
+      "time": "17:30",
+      "count": 25,
+      "ids": [
+        "BANK-233",
+        "BANK-235",
+        "BANK-236",
+        "BANK-240",
+        "BANK-243",
+        "BANK-248",
+        "BANK-250",
+        "BANK-253",
+        "BANK-254",
+        "BANK-259",
+        "BANK-274",
+        "BANK-275",
+        "BANK-276",
+        "BANK-282",
+        "BANK-284",
+        "BANK-287",
+        "BANK-288",
+        "BANK-292",
+        "BANK-295",
+        "BANK-296",
+        "BANK-298",
+        "BANK-302",
+        "BANK-303",
+        "BANK-304",
+        "BANK-314"
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "BANK-089",
+      "name": "Mira Harfouche",
+      "linkedin_url": "https://www.linkedin.com/in/mira-harfouche-9b001714/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-169",
+      "name": "laurent nicoine",
+      "linkedin_url": "https://www.linkedin.com/in/laurent-nicoine-88804098/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-173",
+      "name": "Mehdi Quarmochi",
+      "linkedin_url": "https://www.linkedin.com/in/mehdi-quarmochi/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-175",
+      "name": "Mohamed YAKOUBOU",
+      "linkedin_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-180",
+      "name": "Ridha NOUAR",
+      "linkedin_url": "https://www.linkedin.com/in/ridha-nouar/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-203",
+      "name": "Abirami Y.",
+      "linkedin_url": "https://www.linkedin.com/in/abirami-y-4a7ab161/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-204",
+      "name": "Achraf BOUMGHAIT CHERGUI",
+      "linkedin_url": "https://www.linkedin.com/in/achraf-boumghait-chergui/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-206",
+      "name": "Anouar KOUROUT",
+      "linkedin_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-210",
+      "name": "Brahim ATMANI",
+      "linkedin_url": "https://www.linkedin.com/in/brahim-atmani-50469383/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-213",
+      "name": "Divyanshu Gupta",
+      "linkedin_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-215",
+      "name": "Dorian Beuscart",
+      "linkedin_url": "https://www.linkedin.com/in/dorian-beuscart-8197a250/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-218",
+      "name": "Hajar Nakiri",
+      "linkedin_url": "https://www.linkedin.com/in/hajar-nakiri-b62b0983/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-220",
+      "name": "JEAN YVES EBOUA",
+      "linkedin_url": "https://www.linkedin.com/in/jeanyveseboua/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-223",
+      "name": "Joel Todomey KOUKPAKI",
+      "linkedin_url": "https://www.linkedin.com/in/joel-todomey-koukpaki-a6087a/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-225",
+      "name": "Julien LEBSIR",
+      "linkedin_url": "https://www.linkedin.com/in/julien-lebsir-735a6aab/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-226",
+      "name": "Karima T.",
+      "linkedin_url": "https://www.linkedin.com/in/karima-t-94b970152/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-227",
+      "name": "Laura Amram",
+      "linkedin_url": "https://www.linkedin.com/in/laura-amram/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-229",
+      "name": "Marine Langlois",
+      "linkedin_url": "https://www.linkedin.com/in/marinelanglois/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-230",
+      "name": "Nicolas Delin",
+      "linkedin_url": "https://www.linkedin.com/in/nicolas-delin/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-232",
+      "name": "Norden DAFIR",
+      "linkedin_url": "https://www.linkedin.com/in/norden-dafir-49407a1aa/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-233",
+      "name": "patrick phengsy",
+      "linkedin_url": "https://www.linkedin.com/in/patrick-phengsy-b984a086/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-235",
+      "name": "Sonia IMREK",
+      "linkedin_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-236",
+      "name": "Souhaib MARZOUKI",
+      "linkedin_url": "https://www.linkedin.com/in/souhaib-marzouki-6ba4536a/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-240",
+      "name": "Véronique DAL",
+      "linkedin_url": "https://www.linkedin.com/in/v%C3%A9ronique-dal-5a25301b9/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-243",
+      "name": "Yamina BRUNEAU",
+      "linkedin_url": "https://www.linkedin.com/in/yamina-bruneau-a9bb7712a/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-248",
+      "name": "Anass Barrahhou",
+      "linkedin_url": "https://www.linkedin.com/in/anass-barrahhou-076a32ab/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-250",
+      "name": "Aymeric LUCAS",
+      "linkedin_url": "https://www.linkedin.com/in/aymeric-lucas-63619a28/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-253",
+      "name": "Catherine Guédon",
+      "linkedin_url": "https://www.linkedin.com/in/catherine-gu%C3%A9don-53b0b622/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-254",
+      "name": "Christian Noumsi",
+      "linkedin_url": "https://www.linkedin.com/in/christian-noumsi-63439294/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-259",
+      "name": "Farid Diaf",
+      "linkedin_url": "https://www.linkedin.com/in/farid-diaf-6ba60272/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-274",
+      "name": "Latifa B.",
+      "linkedin_url": "https://www.linkedin.com/in/latifa-b-5a7baa1b/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-275",
+      "name": "Lotfi ZAHIR",
+      "linkedin_url": "https://www.linkedin.com/in/lotfi-zahir-6917a93b/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-276",
+      "name": "Madalina J.",
+      "linkedin_url": "https://www.linkedin.com/in/madalina-j-16a70455/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-282",
+      "name": "Morgane MERLAUT",
+      "linkedin_url": "https://www.linkedin.com/in/morgane-merlaut-3a4aa7196/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-284",
+      "name": "Noemie Hassan",
+      "linkedin_url": "https://www.linkedin.com/in/noemie-hassan-a1b7013/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-287",
+      "name": "Raymond ZINGBE",
+      "linkedin_url": "https://www.linkedin.com/in/raymond-zingbe/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-288",
+      "name": "Sandrine D.",
+      "linkedin_url": "https://www.linkedin.com/in/sandrine-d-moa/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-292",
+      "name": "Tom Senoyer",
+      "linkedin_url": "https://www.linkedin.com/in/tom-senoyer-289a077b/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-295",
+      "name": "Yassine E.",
+      "linkedin_url": "https://www.linkedin.com/in/yassine-e-26306a22/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-296",
+      "name": "Yosr Moumen",
+      "linkedin_url": "https://www.linkedin.com/in/moumen-yosr/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-298",
+      "name": "Amine Lakhrissi",
+      "linkedin_url": "https://www.linkedin.com/in/amine-lakhrissi-a8402a200/details/experience/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-302",
+      "name": "Adja SY - LAM",
+      "linkedin_url": "https://www.linkedin.com/in/adjasylam1/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-303",
+      "name": "Alexandre LAUMONNIER",
+      "linkedin_url": "https://www.linkedin.com/in/alexandre-laumonnier-84467464/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-304",
+      "name": "Ana Catana",
+      "linkedin_url": "https://www.linkedin.com/in/ana-catana/",
+      "email_blank": true
+    },
+    {
+      "id": "BANK-314",
+      "name": "Caroline L.",
+      "linkedin_url": "https://www.linkedin.com/in/caroline-l-916688134/",
+      "email_blank": true
+    }
+  ]
+}
