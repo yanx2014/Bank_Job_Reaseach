@@ -74,6 +74,8 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 Après acceptation : envoyer le message de motivation pendant les heures ouvrées, puis Follow-up 1 après deux jours ouvrés et Follow-up 2 deux jours ouvrés plus tard. Arrêter dès qu’une réponse est reçue.
 
+**Reliquat du jour :** 45 invitations sans note sont préparées en deux lots de 20 à 12 h 15 et 25 à 17 h 30. Elles restent soumises à la confirmation immédiate exigée avant l’action LinkedIn et ne sont pas encore comptées comme envoyées.
+
 ## Capacité et échéance
 
 **Échéance des contacts initiaux : jeudi 17 septembre 2026 à 16 h, heure de Paris.**
