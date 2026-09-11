@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "updated_at": "2026-09-11T14:58:29+02:00",
+  "version": "1.2",
+  "updated_at": "2026-09-11T15:08:19+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -20,53 +20,34 @@
     "email_sent_outlook": 10,
     "linkedin_invitations_sent": 50,
     "linkedin_acceptances_confirmed": 7,
-    "linkedin_initial_messages_sent": 6,
+    "linkedin_initial_messages_sent": 7,
     "unique_contacts_approached": 66
   },
   "linkedin": {
-    "status": "ACTIVE_BROWSER_SESSION_VERIFIED",
-    "pending_priority_initial_messages": [
-      {
-        "contact_id": "BANK-173",
-        "name": "Mehdi Quarmochi",
-        "profile_url": "https://www.linkedin.com/in/mehdi-quarmochi/",
-        "accepted_at": null,
-        "first_observed_at": "2026-09-11T12:08:39.961Z",
-        "earliest_safe_message_at": "2026-09-11T12:18:39.961Z",
-        "minimum_delay_10_minutes_elapsed": true,
-        "status": "DUE_AWAITING_ACTION_TIME_CONFIRMATION",
-        "last_verified_at": "2026-09-11T12:43:57.000Z"
-      }
-    ],
+    "status": "ACTIVE_BROWSER_SESSION_VERIFIED_AUTONOMOUS_SEND_AUTHORIZED",
+    "pending_priority_initial_messages": [],
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-11T14:43:57+02:00",
+    "last_preflight_at": "2026-09-11T15:06:24+02:00",
     "last_preflight_result": {
       "recipients_confirmed": [
-        "BANK-115 — Essi King — Natixis CIB",
-        "BANK-218 — Hajar Nakiri — BPCE",
-        "BANK-173 — Mehdi Quarmochi — profil LinkedIn exact"
+        "BANK-173 — Mehdi Quarmochi — https://www.linkedin.com/in/mehdi-quarmochi/"
       ],
       "relation_confirmed": [
-        "BANK-115",
-        "BANK-218",
         "BANK-173"
       ],
       "existing_initial_messages_confirmed": [
-        "BANK-115",
-        "BANK-218"
-      ],
-      "empty_threads_confirmed": [
         "BANK-173"
       ],
-      "duplicate_avoided": [
-        "BANK-115",
-        "BANK-218"
+      "empty_threads_confirmed_before_send": [
+        "BANK-173"
       ],
+      "duplicate_avoided": [],
       "human_replies_detected": 0,
-      "messages_sent": 0,
-      "blocker": "BANK-173 est échu, mais la communication représentative exige une confirmation au moment de l’action; aucun texte saisi et aucun envoi tenté."
+      "messages_sent": 1,
+      "blocker": null,
+      "result": "INITIAL_MESSAGE_CONFIRMED"
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
@@ -77,8 +58,7 @@
       "CAPTCHA_OR_PLATFORM_RESTRICTION",
       "HUMAN_REPLY_REQUIRING_JUDGMENT",
       "MAILBOX_DISCONNECTION",
-      "LINKEDIN_SESSION_EXPIRY",
-      "ACTION_TIME_CONFIRMATION_WHEN_ENFORCED_BY_BROWSER"
+      "LINKEDIN_SESSION_EXPIRY"
     ],
     "last_confirmed_sends": [
       {
@@ -94,8 +74,37 @@
         "profile_url": "https://www.linkedin.com/in/hajar-nakiri-b62b0983/",
         "confirmed_at": "2026-09-11T11:28:12.831Z",
         "displayed_send_time": "11:27"
+      },
+      {
+        "contact_id": "BANK-173",
+        "name": "Mehdi Quarmochi",
+        "profile_url": "https://www.linkedin.com/in/mehdi-quarmochi/",
+        "confirmed_at": "2026-09-11T13:06:24.584Z",
+        "displayed_send_time": "13:05",
+        "displayed_timezone_attested": false
       }
-    ]
+    ],
+    "standing_send_authorization": {
+      "recorded_at": "2026-09-11T15:06:24+02:00",
+      "authorized": true,
+      "no_routine_reconfirmation": true,
+      "conditions": [
+        "BANK-ID et URL concordants",
+        "relation de premier niveau confirmée",
+        "fil sans message initial identique ni réponse humaine",
+        "délai minimal écoulé",
+        "modèle et variables validés"
+      ],
+      "stop_conditions": [
+        "CAPTCHA",
+        "avertissement ou restriction LinkedIn",
+        "perte d'authentification",
+        "destinataire ambigu",
+        "état d'envoi incertain",
+        "réponse humaine ou refus",
+        "échec de persistance GitHub"
+      ]
+    }
   },
   "idempotency": {
     "key_fields": [
@@ -117,7 +126,7 @@
   "cursors": {
     "gmail_last_processed_message_id": null,
     "outlook_last_processed_received_at": "2026-09-11T12:24:59Z",
-    "linkedin_last_reconciled_at": "2026-09-11T12:43:57.000Z",
+    "linkedin_last_reconciled_at": "2026-09-11T13:06:24.584Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH52B2UAAAA"
   },
   "outlook_returns_last_poll": {
