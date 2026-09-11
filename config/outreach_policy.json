@@ -1,5 +1,5 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "population": {
@@ -75,7 +75,22 @@
       "followups_due_without_human_reply",
       "new_invitations_remaining_daily_quota"
     ],
-    "priority_rule": "Les premiers messages dont le délai de dix minutes après acceptation est écoulé passent avant les invitations. Vérifier les acceptations avant chaque lot et interrompre les invitations pour les messages échus. Ne pas inventer accepted_at : conserver séparément l'heure de détection. Le quota de 50 invitations ne justifie jamais de retarder un message échu."
+    "priority_rule": "Les premiers messages dont le délai de dix minutes après acceptation est écoulé passent avant les invitations. Vérifier les acceptations avant chaque lot et interrompre les invitations pour les messages échus. Ne pas inventer accepted_at : conserver séparément l'heure de détection. Le quota de 50 invitations ne justifie jamais de retarder un message échu.",
+    "standing_send_authorization": {
+      "recorded_at": "2026-09-11T13:06:24.584Z",
+      "authorized_by": "Yann-Emmanuel Brou",
+      "rule": "Ne pas redemander de confirmation de routine. Envoyer automatiquement le message initial LinkedIn validé lorsque l'identité et l'URL du destinataire correspondent au registre, la relation de premier niveau est confirmée, le fil ne contient aucun message initial déjà envoyé ni réponse humaine, et le délai minimum de dix minutes après accepted_at attesté ou, à défaut, après first_observed_at est écoulé.",
+      "applies_to": "Messages initiaux issus de templates/message_motivation.md et des variables validées du contact; relances issues du modèle validé aux échéances prévues.",
+      "stop_conditions": [
+        "CAPTCHA",
+        "avertissement ou restriction LinkedIn",
+        "perte d'authentification",
+        "destinataire ambigu",
+        "état d'envoi incertain",
+        "réponse humaine ou refus",
+        "échec de persistance GitHub"
+      ]
+    }
   },
   "safety": {
     "idempotency_required": true,
