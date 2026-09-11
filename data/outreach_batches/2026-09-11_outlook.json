@@ -3,9 +3,9 @@
   "timezone": "Europe/Paris",
   "mailbox": "Outlook",
   "sender": "yann.brou222@outlook.com",
-  "scheduled_start": "13:40",
+  "scheduled_start": null,
   "daily_quota": 10,
-  "status": "SCHEDULED",
+  "status": "BLOCKED_SCHEDULE_STATE_UNCONFIRMED",
   "contacts": [
     {
       "id": "BANK-011",
@@ -84,5 +84,8 @@
     "attachment_required": true,
     "stop_on_unknown_outcome": true,
     "metrics_format": "Gmail / Outlook"
-  }
+  },
+  "send_automation_enabled": false,
+  "confirmed_sent": 0,
+  "blocker": "BANK-011 trouvé dans Brouillons sans pièce jointe, aucun email du lot dans Éléments envoyés et boîte d’envoi vide lors du contrôle. La suppression effective de la programmation native n’est pas vérifiable via les champs disponibles. Arrêt du lot conformément à stop_on_unknown_outcome; aucune nouvelle tentative d’envoi effectuée."
 }
