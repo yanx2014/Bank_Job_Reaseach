@@ -196,10 +196,17 @@
     },
     {
       "at": "2026-09-11T09:47:50.383Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-220",
       "profile_url": "https://www.linkedin.com/in/jeanyveseboua/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à JEAN YVES EBOUA\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à JEAN YVES EBOUA\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:48:14.780Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-223",
+      "profile_url": "https://www.linkedin.com/in/joel-todomey-koukpaki-a6087a/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Joel Todomey KOUKPAKI\":"
     }
   ],
   "run_status": "RUNNING",
