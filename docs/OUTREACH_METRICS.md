@@ -1,7 +1,7 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 11 septembre 2026**  
+**Dernière mise à jour : 11 septembre 2026 à 21 h 17 (Europe/Paris)**  
 **Phase : montée en charge — jour 1**
 
 ## Vue d’ensemble
@@ -66,8 +66,8 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
 | Invitations envoyées — email vide / invalide confirmé | 46 / 4 | 50 / 50 du quota du jour |
-| Invitations acceptées | 7 confirmées | 7 / 50 (14,0 %) |
-| Messages de motivation envoyés après acceptation | 7 | 7 / 7 acceptations |
+| Invitations acceptées | 9 confirmées | 9 / 50 (18,0 %) |
+| Messages de motivation envoyés après acceptation | 7 | 7 / 9 acceptations (77,8 %) |
 | Réponses aux messages | 1 | 1 / 7 (14,3 %) |
 | Follow-up 1 envoyés | 0 | Non applicable |
 | Follow-up 2 envoyés | 0 | Non applicable |
@@ -84,7 +84,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 Après acceptation : les messages initiaux échus sont prioritaires sur les invitations. Le suivi horaire est actif via le navigateur cloud, mais ne garantit pas un déclenchement exactement dix minutes après acceptation. Conserver séparément l'heure réelle d'acceptation et l'heure de détection. Relances après 48 heures excluant samedi et dimanche depuis l'envoi réel précédent, uniquement sans réponse humaine.
 
-**Résultat du jour :** 50 / 50 invitations confirmées. BANK-295 — Yassine E. est bloqué par l’exigence LinkedIn de saisir son adresse email ; aucune adresse n’est disponible dans la ligne. Il a été remplacé dans le quota par BANK-302 — Adja SY-LAM, invitation sans note confirmée. Sept messages confirmés : David DIGRIDI, Brahim ATMANI, Dorian Beuscart, Souhaib MARZOUKI, Essi King, Hajar Nakiri et Mehdi Quarmochi. Les sept acceptations confirmées ont reçu leur message initial.
+**Résultat du jour :** 50 / 50 invitations confirmées. BANK-295 — Yassine E. est bloqué par l’exigence LinkedIn de saisir son adresse email ; aucune adresse n’est disponible dans la ligne. Il a été remplacé dans le quota par BANK-302 — Adja SY-LAM, invitation sans note confirmée. Sept messages confirmés : David DIGRIDI, Brahim ATMANI, Dorian Beuscart, Souhaib MARZOUKI, Essi King, Hajar Nakiri et Mehdi Quarmochi. Sept acceptations ont reçu leur message initial. Deux nouvelles acceptations confirmées — BANK-206 Anouar KOUROUT et BANK-213 Divyanshu Gupta — ont été constatées après la fenêtre d’action et sont reportées au 12 septembre à 8 h 30, après nouveau contrôle du fil.
 
 ## Capacité et échéance
 
@@ -135,6 +135,31 @@ Les 10 emails Gmail et les 5 invitations LinkedIn du pilote sont inclus dans la 
 | Entretiens obtenus | 0 |
 | Opportunités concrètes identifiées | 0 |
 
+## Bilan réconcilié — 11 septembre 2026 à 21 h 17
+
+| Indicateur | Résultat | Taux / dénominateur correct |
+|---|---:|---:|
+| Emails initiaux envoyés — Gmail / Outlook | 10 / 10 | 100 % / 100 % du lot du jour |
+| Invitations LinkedIn envoyées | 50 | 50 / 50 (100 %) |
+| Acceptations LinkedIn | 9 | 9 / 50 (18,0 %) |
+| Messages LinkedIn initiaux | 7 | 7 / 9 acceptations (77,8 %) |
+| Relances email envoyées — Gmail / Outlook | 0 / 0 | 0 / 0 échue |
+| Relances LinkedIn envoyées | 0 | 0 / 0 échue |
+| Réponses humaines email — Gmail / Outlook | 0 / 0 | 0 / 20 emails (0,0 %) |
+| Réponses humaines LinkedIn | 1 contact unique | 1 / 7 messages (14,3 %) |
+| Redirections obtenues | 0 | 0 / 1 réponse humaine (0,0 %) |
+| Appels obtenus | 1 | 1 / 27 vrais messages (3,7 %) |
+| Entretiens formels obtenus | 0 | 0 / 27 vrais messages (0,0 %) |
+| Rebonds permanents — Gmail / Outlook | 2 / 2 | 2 / 10 (20,0 %) / 2 / 10 (20,0 %) |
+| Contacts uniques approchés | 66 | 66 / 500 (13,2 %) |
+
+- **Canal email : OPEN.** Les quatre rebonds restent comptés, mais ne suspendent pas globalement les envois.
+- BANK-002, BANK-006, BANK-011 et BANK-012 : seule leur séquence email est arrêtée ; la preuve est conservée et leur invitation LinkedIn a déjà été envoyée sans doublon.
+- **Actions échues/reportées :** BANK-206 — Anouar KOUROUT et BANK-213 — Divyanshu Gupta ont accepté ; `accepted_at` est inconnu, `first_observed_at` vaut 11 septembre à 21 h 17, donc leurs messages sont reportés au 12 septembre à 8 h 30.
+- Aucun nouveau retour Gmail ou Outlook lié à la campagne ; les derniers messages observés sur chaque boîte étaient hors campagne.
+- Aucun CAPTCHA, avertissement, restriction, déconnexion ni erreur de persistance observé.
+- Essi King a ajouté un message de courtoisie dans le même fil ; il ne crée ni nouvelle personne répondante ni nouvelle conversion.
+
 ## Définitions
 
 - **Progression globale** = contacts approchés / 500.
@@ -174,7 +199,7 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 | Acceptations et réponses LinkedIn | Contrôle horaire | Lire dans le navigateur cloud ; envoyer sans nouvelle confirmation de routine les messages initiaux et relances validés devenus éligibles ; arrêter sur réponse humaine ou blocage ; journaliser sur GitHub |
 | Invitations LinkedIn | 8 h 30 et 11 h Europe/Paris | Compléter le reliquat autorisé avant 13 h, messages prioritaires traités d'abord, plafond 50 / jour et 24 h glissantes |
 
-**État actuel :** invitations et messages LinkedIn confirmés via le navigateur cloud. Tâches LinkedIn activées et configuration sauvegardée dans config/linkedin_automations.json. Le contrôle horaire ne garantit pas le délai exact de dix minutes. Aucune relance n'est due aujourd'hui pour ces nouveaux messages. La campagne email n'a reçu aucun nouvel envoi pendant cette exécution LinkedIn.
+**État actuel :** invitations et messages LinkedIn confirmés via le navigateur cloud. Tâches LinkedIn activées et configuration sauvegardée dans config/linkedin_automations.json. Le contrôle horaire ne garantit pas le délai exact de dix minutes. Aucune relance n'est due aujourd'hui. Deux messages initiaux LinkedIn sont reportés au 12 septembre à 8 h 30. La campagne email n'a reçu aucun nouvel envoi pendant cette exécution LinkedIn.
 
 ## Règle de mise à jour
 
