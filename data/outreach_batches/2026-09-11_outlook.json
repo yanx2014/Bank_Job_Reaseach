@@ -86,20 +86,31 @@
     "metrics_format": "Gmail / Outlook"
   },
   "send_automation_enabled": false,
-  "confirmed_sent": 1,
+  "confirmed_sent": 2,
   "blocker": null,
   "previous_draft_resolution": "Utilisateur a supprimé le brouillon; disparition vérifiée avant envoi dans Brouillons et Boîte d’envoi, aucun doublon envoyé.",
   "send_log": [
     {
-      "id": "BANK-011",
-      "name": "Marie-Eve Lamartinière",
-      "email": "eve@bnpparibas.com",
-      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_JAAAA",
-      "sent_at": "2026-09-11T08:55:01Z",
-      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf",
       "attachment_verified": true,
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf",
+      "email": "eve@bnpparibas.com",
       "follow_up_1": "2026-09-15T08:55:01Z",
-      "follow_up_2": "2026-09-17T08:55:01Z"
+      "follow_up_2": "2026-09-17T08:55:01Z",
+      "id": "BANK-011",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_JAAAA",
+      "name": "Marie-Eve Lamartinière",
+      "sent_at": "2026-09-11T08:55:01Z"
+    },
+    {
+      "id": "BANK-012",
+      "name": "Filipe De Oliveira",
+      "email": "filipe.oliveira@bnpparibas.com",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_KAAAA",
+      "sent_at": "2026-09-11T08:56:42Z",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "attachment_verified": true,
+      "follow_up_1": "2026-09-15T08:56:42Z",
+      "follow_up_2": "2026-09-17T08:56:42Z"
     }
   ]
 }
