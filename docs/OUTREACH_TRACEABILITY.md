@@ -62,3 +62,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Identifiant Outlook : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH52B2UAAAA`.
 - Aucun lien cliqué ; Gmail non consulté ; aucun changement de contact, relance ou file LinkedIn.
 - Curseur Outlook persistant avancé à `2026-09-11T12:24:59Z`.
+
+## Autorisation permanente et envoi LinkedIn — 2026-09-11T15:06:24+02:00
+
+- Yann autorise explicitement l’envoi sans nouvelle confirmation de routine des messages LinkedIn déjà validés dès que l’identité et l’URL du destinataire, la relation de premier niveau, l’absence de message ou réponse dans le fil et le délai minimal de dix minutes sont tous vérifiés.
+- Cette autorisation couvre les messages initiaux assemblés depuis `templates/message_motivation.md` et les variables validées, ainsi que les relances issues de `templates/follow_up_messages.md` arrivées à échéance sans réponse humaine.
+- Les motifs d’arrêt restent : destinataire ambigu, CAPTCHA, avertissement ou restriction LinkedIn, perte d’authentification, résultat d’envoi incertain, réponse humaine/refus et échec de persistance GitHub.
+- BANK-173 — Mehdi Quarmochi — https://www.linkedin.com/in/mehdi-quarmochi/ : relation de premier niveau et destinataire exact vérifiés ; fil vide avant envoi ; `accepted_at` inconnu ; `first_observed_at` `2026-09-11T12:08:39.961Z` ; délai prudent écoulé.
+- Message initial confirmé dans le fil à 13:05 affiché par LinkedIn ; aucun CAPTCHA, avertissement ou restriction. L’heure affichée par l’interface n’est pas utilisée comme preuve du fuseau.
+- La page LinkedIn ouverte pour cette action a été fermée après vérification ; aucun autre onglet n’a été manipulé.
+- Preuve structurée : `data/outreach_batches/2026-09-11_linkedin_execution.json`.
+
