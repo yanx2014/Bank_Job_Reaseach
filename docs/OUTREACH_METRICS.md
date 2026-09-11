@@ -164,16 +164,17 @@ Les 10 emails Gmail et les 5 invitations LinkedIn du pilote sont inclus dans la 
 
 Chaque retour doit conserver : date, contact, catégorie, nature humaine ou automatique, effet sur les relances et prochaine action recommandée. Le même message ne doit être compté qu’une fois.
 
-## Automatisations actives — détection uniquement
+## Automatisations actives
 
 | Surveillance | Déclenchement | Action autorisée |
 |---|---|---|
 | Réponses Gmail liées aux candidatures spontanées | À l’arrivée d’un email correspondant | Classer la réponse, mettre à jour les métriques, arrêter les relances prévues et notifier Yann |
 | Réponses Outlook liées aux candidatures spontanées | Vérification horaire | Classer les réponses, absences et rebonds, puis mettre à jour les métriques et les relances |
 | Lot initial Outlook du jour | Terminé | 10 / 10 envois confirmés ; ancienne tâche désactivée |
-| Acceptations et réponses LinkedIn | Tâche existante : jours ouvrés à 09 h et 17 h, heure de Paris | Capacité non vérifiée : le connecteur actuel ne permet pas de lire ces statuts ; ne pas présenter cette surveillance comme opérationnelle |
+| Acceptations et réponses LinkedIn | Contrôle horaire | Lire dans le navigateur cloud, traiter les messages initiaux prioritaires, puis les relances échues sans réponse ; journaliser sur GitHub |
+| Invitations LinkedIn | 12 h 15 et 14 h Europe/Paris | Compléter le reliquat autorisé avant 15 h, messages prioritaires traités d'abord, plafond 50 / jour et 24 h glissantes |
 
-**État actuel :** les règles, plafonds et horaires d’envoi sont définis dans `config/outreach_policy.json`. L’automatisation d’envoi reste désactivée tant que la machine d’état, l’idempotence, les contrôles préalables et le test à blanc n’ont pas été validés.
+**État actuel :** invitations et messages LinkedIn confirmés via le navigateur cloud. Tâches LinkedIn activées et configuration sauvegardée dans config/linkedin_automations.json. Le contrôle horaire ne garantit pas le délai exact de dix minutes. Aucune relance n'est due aujourd'hui pour ces nouveaux messages. La campagne email n'a reçu aucun nouvel envoi pendant cette exécution LinkedIn.
 
 ## Règle de mise à jour
 
@@ -201,12 +202,12 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 
 | Contact | Boîte | Classement | Preuve | Action |
 |---|---|---|---|---|
-| BANK-002 — Areta Elice | Gmail | BOUNCE_DUR | 550 5.1.10 RecipientNotFound ; ID 1a08f63aa82b1aee | EMAIL_STOPPED; LINKEDIN_QUEUED_CAPABILITY_BLOCKED |
-| BANK-006 — Gabriel Arnoux | Gmail | BOUNCE_DUR | 550 5.1.10 RecipientNotFound ; ID 1a08f639b9881282 | EMAIL_STOPPED; LINKEDIN_QUEUED_CAPABILITY_BLOCKED |
+| BANK-002 — Areta Elice | Gmail | BOUNCE_DUR | 550 5.1.10 RecipientNotFound ; ID 1a08f63aa82b1aee | EMAIL_STOPPED; LINKEDIN_INVITATION_SENT |
+| BANK-006 — Gabriel Arnoux | Gmail | BOUNCE_DUR | 550 5.1.10 RecipientNotFound ; ID 1a08f639b9881282 | EMAIL_STOPPED; LINKEDIN_INVITATION_SENT |
 | BANK-003 — Domenico Sandroni | Gmail | AUTO_ABSENCE | Absence sans date de retour; réponse auto depuis domenico.sandroni@bnpparibas.com ; ID 1a08f63e18082158 | FOLLOWUPS_PAUSED_RETURN_UNKNOWN |
 | BANK-005 — Avila Breme | Gmail | AUTO_ABSENCE | Absente jusqu’au 11/09 inclus; premier jour ouvré possible de retour 14/09, non confirmé ; ID 1a08f63d2d001000 | FOLLOWUPS_PAUSED; reprise proposée au plus tôt 15/09, sous réserve de retour |
-| BANK-012 — Filipe De Oliveira | Outlook | BOUNCE_DUR | 554 5.1.0 / 550 5.1.10 RecipientNotFound ; ID AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5BhvlAAAA | EMAIL_STOPPED; LINKEDIN_QUEUED_CAPABILITY_BLOCKED |
-| BANK-011 — Marie-Eve Lamartinière | Outlook | BOUNCE_DUR | 554 5.1.0 / 550 5.1.10 RecipientNotFound ; ID AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5BhvkAAAA | EMAIL_STOPPED; LINKEDIN_QUEUED_CAPABILITY_BLOCKED |
+| BANK-012 — Filipe De Oliveira | Outlook | BOUNCE_DUR | 554 5.1.0 / 550 5.1.10 RecipientNotFound ; ID AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5BhvlAAAA | EMAIL_STOPPED; LINKEDIN_INVITATION_SENT |
+| BANK-011 — Marie-Eve Lamartinière | Outlook | BOUNCE_DUR | 554 5.1.0 / 550 5.1.10 RecipientNotFound ; ID AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5BhvkAAAA | EMAIL_STOPPED; LINKEDIN_INVITATION_SENT |
 
 ### État individuel des 20 envois
 
@@ -235,14 +236,14 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 
 ### File LinkedIn après adresse invalide
 
-- BANK-002 — Areta Elice : invitation sans note à effectuer après vérification du profil et de l’absence d’invitation existante ; capacité d’envoi indisponible.
-- BANK-006 — Gabriel Arnoux : invitation sans note à effectuer après vérification du profil et de l’absence d’invitation existante ; capacité d’envoi indisponible.
-- BANK-012 — Filipe De Oliveira : invitation sans note à effectuer après vérification du profil et de l’absence d’invitation existante ; capacité d’envoi indisponible.
-- BANK-011 — Marie-Eve Lamartinière : invitation sans note à effectuer après vérification du profil et de l’absence d’invitation existante ; capacité d’envoi indisponible.
+- BANK-002 — Areta Elice : invitation sans note envoyée et statut En attente confirmé le 11 septembre.
+- BANK-006 — Gabriel Arnoux : invitation sans note envoyée et statut En attente confirmé le 11 septembre.
+- BANK-012 — Filipe De Oliveira : invitation sans note envoyée et statut En attente confirmé le 11 septembre.
+- BANK-011 — Marie-Eve Lamartinière : invitation sans note envoyée et statut En attente confirmé le 11 septembre.
 
-Ces 4 contacts augmentent le stock LinkedIn de 82 à 86 ; ils ne s’ajoutent pas au plafond quotidien de 50. Le reliquat total enregistré passe de 77 à 81 contacts ; la marge du quota du jour reste 45 (5 / 50 déjà enregistrés). Aucun nouvel envoi LinkedIn n’est revendiqué.
+Ces 4 contacts portent le stock LinkedIn identifié à 86. Ils consomment le plafond de 50 et ne sont pas ajoutés au nombre de personnes uniques déjà approchées par email. Les résultats à jour figurent dans la vue d'ensemble et dans le journal d'exécution.
 
-La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les retours avec la nouvelle règle de bascule. La détection Gmail existante reste active ; la réconciliation horaire applique la bascule pour les adresses invalides. Le délai LinkedIn exact de 10 minutes ne peut pas être assuré par le connecteur actuel ; une surveillance périodique ne constitue pas un horodatage d’acceptation.
+La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les retours avec la nouvelle règle de bascule. La détection Gmail existante reste active ; la réconciliation horaire applique la bascule pour les adresses invalides. Le suivi LinkedIn passe par le navigateur cloud. Le contrôle horaire ne garantit pas le délai exact de dix minutes ; l'heure de détection ne constitue pas l'heure exacte d'acceptation.
 
 
 ## Correction de l’accès LinkedIn — 2026-09-11T09:17:35.830Z
