@@ -245,10 +245,17 @@
     },
     {
       "at": "2026-09-11T09:50:53.301Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-230",
       "profile_url": "https://www.linkedin.com/in/nicolas-delin/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Nicolas Delin\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Nicolas Delin\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:51:04.556Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-232",
+      "profile_url": "https://www.linkedin.com/in/norden-dafir-49407a1aa/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Norden DAFIR\":"
     }
   ],
   "run_status": "RUNNING",
