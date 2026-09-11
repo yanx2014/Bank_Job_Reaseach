@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "updated_at": "2026-09-11T13:30:00+02:00",
+  "updated_at": "2026-09-11T13:28:12+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -20,19 +20,16 @@
     "email_sent_outlook": 10,
     "linkedin_invitations_sent": 50,
     "linkedin_acceptances_confirmed": 6,
-    "linkedin_initial_messages_sent": 4,
+    "linkedin_initial_messages_sent": 6,
     "unique_contacts_approached": 66
   },
   "linkedin": {
     "status": "ACTIVE_BROWSER_SESSION_VERIFIED",
-    "pending_priority_initial_messages": [
-      "BANK-115 — Essi King — DUE_NOT_SENT",
-      "BANK-218 — Hajar Nakiri — DUE_NOT_SENT"
-    ],
+    "pending_priority_initial_messages": [],
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-11T13:30:00+02:00",
+    "last_preflight_at": "2026-09-11T13:28:12+02:00",
     "last_preflight_result": {
       "recipients_confirmed": [
         "BANK-115 — Essi King — Natixis CIB",
@@ -46,8 +43,12 @@
         "BANK-115",
         "BANK-218"
       ],
-      "messages_sent": 0,
-      "blocker": "ACTION_TIME_CONFIRMATION_NOT_RECEIVED"
+      "messages_sent": 2,
+      "sent_contacts": [
+        "BANK-115 — Essi King — visible dans le fil LinkedIn à 11:27",
+        "BANK-218 — Hajar Nakiri — visible dans le fil LinkedIn à 11:27"
+      ],
+      "blocker": null
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
@@ -60,6 +61,22 @@
       "MAILBOX_DISCONNECTION",
       "LINKEDIN_SESSION_EXPIRY",
       "ACTION_TIME_CONFIRMATION_WHEN_ENFORCED_BY_BROWSER"
+    ],
+    "last_confirmed_sends": [
+      {
+        "contact_id": "BANK-115",
+        "name": "Essi King",
+        "profile_url": "https://www.linkedin.com/in/essi-king-106a1b9/",
+        "confirmed_at": "2026-09-11T11:28:12.831Z",
+        "displayed_send_time": "11:27"
+      },
+      {
+        "contact_id": "BANK-218",
+        "name": "Hajar Nakiri",
+        "profile_url": "https://www.linkedin.com/in/hajar-nakiri-b62b0983/",
+        "confirmed_at": "2026-09-11T11:28:12.831Z",
+        "displayed_send_time": "11:27"
+      }
     ]
   },
   "idempotency": {
@@ -82,6 +99,6 @@
   "cursors": {
     "gmail_last_processed_message_id": null,
     "outlook_last_processed_received_at": null,
-    "linkedin_last_reconciled_at": "2026-09-11T11:02:16.094Z"
+    "linkedin_last_reconciled_at": "2026-09-11T11:28:12.831Z"
   }
 }
