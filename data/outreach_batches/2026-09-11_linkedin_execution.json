@@ -370,10 +370,17 @@
     },
     {
       "at": "2026-09-11T10:06:17.559Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-248",
       "profile_url": "https://www.linkedin.com/in/anass-barrahhou-076a32ab/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Anass Barrahhou\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Anass Barrahhou\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:06:33.708Z",
+      "type": "EXECUTION_ERROR",
+      "contact_id": "BANK-250",
+      "profile_url": "https://www.linkedin.com/in/aymeric-lucas-63619a28/",
+      "result": "This action was rejected due to unacceptable risk.\nReason: Cette invitation externe contourne le contrôle de priorité alors que Souhaib vient d’accepter et doit recevoir son message après le délai requis.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval."
     }
   ],
   "run_status": "RUNNING",
