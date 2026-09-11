@@ -5,7 +5,7 @@
   "sender": "yann.brou222@outlook.com",
   "scheduled_start": null,
   "daily_quota": 10,
-  "status": "SENDING",
+  "status": "SENT",
   "contacts": [
     {
       "id": "BANK-011",
@@ -86,7 +86,7 @@
     "metrics_format": "Gmail / Outlook"
   },
   "send_automation_enabled": false,
-  "confirmed_sent": 9,
+  "confirmed_sent": 10,
   "blocker": null,
   "previous_draft_resolution": "Utilisateur a supprimé le brouillon; disparition vérifiée avant envoi dans Brouillons et Boîte d’envoi, aucun doublon envoyé.",
   "send_log": [
@@ -179,15 +179,26 @@
       "sent_at": "2026-09-11T08:59:34Z"
     },
     {
-      "id": "BANK-019",
-      "name": "Cyril CHANARD",
+      "attachment_verified": true,
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
       "email": "cyril.chanard@bnpparibas.com",
+      "follow_up_1": "2026-09-15T08:59:54Z",
+      "follow_up_2": "2026-09-17T08:59:54Z",
+      "id": "BANK-019",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_RAAAA",
-      "sent_at": "2026-09-11T08:59:54Z",
+      "name": "Cyril CHANARD",
+      "sent_at": "2026-09-11T08:59:54Z"
+    },
+    {
+      "id": "BANK-020",
+      "name": "Stephane Giovannoni",
+      "email": "stephane.giovannoni@bnpparibas.com",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_SAAAA",
+      "sent_at": "2026-09-11T09:00:15Z",
       "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
       "attachment_verified": true,
-      "follow_up_1": "2026-09-15T08:59:54Z",
-      "follow_up_2": "2026-09-17T08:59:54Z"
+      "follow_up_1": "2026-09-15T09:00:15Z",
+      "follow_up_2": "2026-09-17T09:00:15Z"
     }
   ]
 }
