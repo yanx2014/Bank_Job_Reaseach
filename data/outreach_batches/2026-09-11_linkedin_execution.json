@@ -126,10 +126,17 @@
     },
     {
       "at": "2026-09-11T09:39:53.729Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-206",
       "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Anouar KOUROUT\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Anouar KOUROUT\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:40:17.976Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-210",
+      "profile_url": "https://www.linkedin.com/in/brahim-atmani-50469383/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Brahim ATMANI\":"
     }
   ],
   "timezone": "Europe/Paris"
