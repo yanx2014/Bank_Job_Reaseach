@@ -249,3 +249,16 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 ## Correction de l’accès LinkedIn — 2026-09-11T09:17:35.830Z
 
 À la demande explicite de Yann, utilisation du navigateur cloud. Compte Yann-Emmanuel Brou connecté et page Réseau accessible. LinkedIn affiche que David DIGRIDI a accepté l’invitation : BANK-112 accepté, heure exacte d’acceptation inconnue, aucun premier message envoyé lors de ce contrôle. Les quatre autres invitations du pilote restent à revérifier. Cette vérification remplace le diagnostic précédent d’accès LinkedIn globalement indisponible : seule la capacité du connecteur est limitée. La session navigateur est accessible ; l’exécution permanente et le délai exact accepted_at + 10 minutes ne sont pas validés. Aucun envoi d’invitation ajouté au compteur lors de cette vérification.
+
+
+## Configuration autonome — 11 septembre 2026
+
+- Détection Gmail : événementielle à l’arrivée d’un message pertinent.
+- Détection Outlook : horaire, avec curseur et déduplication.
+- LinkedIn : contrôle horaire prioritaire, invitations à 12 h 15 et 14 h jusqu’au 17 septembre.
+- Relances email : contrôle horaire à partir du 14 septembre, même boîte et même fil.
+- Lots email initiaux : tous les créneaux du 12 au 16 septembre sont configurés.
+- Bilan : réconciliation quotidienne à 21 h 15 jusqu’au 30 septembre.
+- Verrou central : `PAUSED_HARD_BOUNCE_RATE`, car 4 / 20 emails ont produit un rebond permanent, soit 20 %, contre un seuil de 5 %.
+
+Les routines d’envoi initial resteront sans effet tant que `config/campaign_runtime_state.json.email_send_gate.opened` n’est pas `true`. Cette barrière empêche la montée à 40, 80 puis 100 emails quotidiens avec une file dont l’existence des boîtes n’a pas été vérifiée.
