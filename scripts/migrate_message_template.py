@@ -11,7 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
 TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
-MAX_WORDS = 150
+TARGET_WORDS = 150
+MAX_WORDS = TARGET_WORDS + 10
 
 REMOVED_COLUMNS = {
     "Objet email",

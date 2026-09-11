@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
 TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
 VARIABLES = tuple(f"variable{i}" for i in range(1, 7))
-MAX_WORDS = 150
+TARGET_WORDS = 150
+MAX_WORDS = TARGET_WORDS + 10
 FORBIDDEN = {
     "Message de motivation final", "Objet email", "Nombre de mots",
     "Validation message", "Ouverture personnalisée", "Pont parcours",

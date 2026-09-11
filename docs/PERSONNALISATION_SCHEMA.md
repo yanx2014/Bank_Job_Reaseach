@@ -35,7 +35,8 @@ Chaque ligne représente un contact distinct. L’analyse reste individuelle, m�
 - Le template unique est `templates/message_motivation.md` et contient
   exclusivement les placeholders `[variable1]` à `[variable6]`.
 - Candidature spontanée : objet `Candidature spontanée – [variable1] – Yann-Emmanuel BROU`.
-- 150 mots maximum pour le message complet.
+- Cible de 150 mots pour le message complet, avec une tolérance absolue de
+  10 mots : aucun message ne peut dépasser 160 mots.
 - Exactement trois paragraphes courts dans le corps.
 - Ligne vide après la salutation, entre les paragraphes et avant la signature.
 - Premier paragraphe centré sur l’activité réelle du contact, son groupe et
@@ -65,7 +66,7 @@ Chaque ligne représente un contact distinct. L’analyse reste individuelle, m�
 
 Une ligne peut passer à `Variables prêtes` lorsque les six variables sont
 complètes et sourcées. Le générateur assemble ensuite le message hors du CSV et
-vérifie la limite de 150 mots. Elle ne peut passer à `Prêt à envoyer` que si
+vérifie la limite maximale de 160 mots. Elle ne peut passer à `Prêt à envoyer` que si
 le message a été validé humainement, que l’email est marqué `Vérifié` et que
 sa confiance est `Fort`. Aucun script du dépôt n’envoie d’email
 automatiquement.

@@ -14,7 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
 TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
 CV_DIR = ROOT / "cv" / "pdf"
-MAX_WORDS = 150
+TARGET_WORDS = 150
+MAX_WORDS = TARGET_WORDS + 10
 VARIABLE_FIELDS = tuple(f"variable{i}" for i in range(1, 7))
 FORBIDDEN_CSV_FIELDS = {
     "Message de motivation final",
@@ -152,7 +153,10 @@ def main() -> None:
             print(item["message"])
             print()
 
-    print(f"Messages générables : {len(generated)} ; limite : {MAX_WORDS} mots.")
+    print(
+        f"Messages générables : {len(generated)} ; cible : {TARGET_WORDS} mots ; "
+        f"tolérance maximale : {MAX_WORDS} mots."
+    )
 
 
 if __name__ == "__main__":

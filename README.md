@@ -42,7 +42,8 @@ La source éditable des cinq variantes se trouve dans `cv/source/generate_cv_var
 - Le CSV ne contient aucun message assemblé. Chaque ligne fournit uniquement
   `variable1` à `variable6`, reliées aux placeholders correspondants.
 - `scripts/generate_motivation_messages.py` assemble un message uniquement à
-  la demande et impose trois paragraphes et 150 mots maximum.
+  la demande et impose trois paragraphes, avec une cible de 150 mots et une
+  tolérance maximale de 160 mots.
 - Les 500 profils ont été vérifiés individuellement ; les captures factuelles
   sont conservées dans `research/linkedin_facts/`.
 
