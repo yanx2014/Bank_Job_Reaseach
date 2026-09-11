@@ -262,3 +262,12 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Verrou central : `PAUSED_HARD_BOUNCE_RATE`, car 4 / 20 emails ont produit un rebond permanent, soit 20 %, contre un seuil de 5 %.
 
 Les routines d’envoi initial resteront sans effet tant que `config/campaign_runtime_state.json.email_send_gate.opened` n’est pas `true`. Cette barrière empêche la montée à 40, 80 puis 100 emails quotidiens avec une file dont l’existence des boîtes n’a pas été vérifiée.
+
+## Contrôle prioritaire LinkedIn — 11 septembre 2026 à 13 h 02
+
+- BANK-115 — Essi King : relation de premier niveau et fil vide confirmés ; accepted_at non attesté ; first_observed_at 12 h 21 min 18 s ; message initial échu mais non envoyé.
+- BANK-218 — Hajar Nakiri : relation de premier niveau et fil vide confirmés ; accepted_at non attesté ; first_observed_at 12 h 21 min 18 s ; message initial échu mais non envoyé.
+- Réponses humaines détectées : 0.
+- Messages LinkedIn envoyés pendant ce contrôle : 0.
+- Total maintenu : 4 messages initiaux / 6 acceptations.
+- Blocage : la communication représentative et la transmission des coordonnées du modèle exigent une confirmation humaine au moment de l’action. La routine prioritaire a été suspendue pour éviter des exécutions répétées incapables d’envoyer.
