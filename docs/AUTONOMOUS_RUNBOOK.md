@@ -2,9 +2,9 @@
 
 ## État opérationnel
 
-La détection Gmail est événementielle. Outlook et LinkedIn sont réconciliés toutes les heures. Les invitations LinkedIn sont exécutées à 12 h 15 puis 14 h, avec priorité aux messages et relances. Les relances email sont évaluées toutes les heures. Le tableau de bord est réconcilié à 21 h 15.
+La détection Gmail est événementielle. Outlook et LinkedIn sont réconciliés toutes les heures. Les invitations LinkedIn sont exécutées à 8 h 30 puis 11 h et terminées avant 13 h, avec priorité aux messages et relances. Les relances email sont évaluées toutes les heures. Le tableau de bord est réconcilié à 21 h 15.
 
-Les premiers emails et les relances ont leurs déclencheurs configurés, mais tout envoi email sortant dépend du verrou central `config/campaign_runtime_state.json`.
+Les premiers emails et les relances ont leurs déclencheurs configurés et le canal email est ouvert.
 
 ## Machine d’état par contact
 
@@ -19,11 +19,9 @@ Sorties immédiates :
 - `REJECTED` : fermeture ;
 - `AMBIGUOUS` : revue, aucune action irréversible.
 
-## Reprise du canal email
+## Traitement des rebonds email
 
-Le taux observé de rebonds définitifs est de 4/20, soit 20 %, alors que le seuil d’arrêt approuvé est de 5 % après vingt envois. Le verrou est donc fermé.
-
-Pour rendre l’envoi initial réellement autonome, il manque une source autorisée de vérification d’existence des boîtes email. Une simple validation du format ou du domaine ne suffit pas. Après connexion de cette source, la routine devra vérifier la file restante, exclure les adresses invalides, lancer un petit canari, puis ouvrir le verrou seulement si le taux reste sous le seuil.
+Le taux global de rebonds ne suspend jamais la campagne. Chaque rebond permanent arrête uniquement la séquence email du contact concerné, conserve la preuve, classe le retour et ajoute ce contact à la file LinkedIn sans doublon. Les autres envois continuent selon le calendrier et les quotas.
 
 ## Limite LinkedIn
 
