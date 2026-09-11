@@ -3,9 +3,9 @@
   "timezone": "Europe/Paris",
   "channel": "LinkedIn",
   "daily_cap": 50,
-  "already_sent_today": 30,
-  "remaining_authorized_today": 20,
-  "status": "RUNNING_PRIORITY_MESSAGES_FIRST",
+  "already_sent_today": 35,
+  "remaining_authorized_today": 15,
+  "status": "AWAITING_ACTION_TIME_CONFIRMATION",
   "batches": [
     {
       "time": "12:15",
@@ -373,7 +373,35 @@
     "BANK-229",
     "BANK-230",
     "BANK-232",
-    "BANK-233"
+    "BANK-233",
+    "BANK-235",
+    "BANK-236",
+    "BANK-240",
+    "BANK-243",
+    "BANK-248"
   ],
-  "batch_schedule_note": "Les lots historiques ci-dessous sont la planification initiale; consulter le journal réel avant tout envoi. Les rebonds invalides consomment le même quota, aucun doublon."
+  "batch_schedule_note": "Les lots historiques ci-dessous sont la planification initiale; consulter le journal réel avant tout envoi. Les rebonds invalides consomment le même quota, aucun doublon.",
+  "pending_priority_message": {
+    "id": "BANK-236",
+    "name": "Souhaib MARZOUKI",
+    "earliest_safe_message_at": "2026-09-11T10:16:02.919Z",
+    "status": "READY_AWAITING_CONFIRMATION"
+  },
+  "remaining_invitation_ids": [
+    "BANK-250",
+    "BANK-253",
+    "BANK-254",
+    "BANK-259",
+    "BANK-274",
+    "BANK-275",
+    "BANK-276",
+    "BANK-282",
+    "BANK-284",
+    "BANK-287",
+    "BANK-288",
+    "BANK-292",
+    "BANK-295",
+    "BANK-296",
+    "BANK-298"
+  ]
 }
