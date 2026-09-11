@@ -38,16 +38,18 @@ La source éditable des cinq variantes se trouve dans `cv/source/generate_cv_var
 ## Personnalisation des messages
 
 - Le schéma des colonnes est documenté dans `docs/PERSONNALISATION_SCHEMA.md`.
-- Le modèle validé se trouve dans `templates/message_motivation.txt`.
-- `scripts/generate_motivation_messages.py` assemble les messages et bloque les lignes sans preuves, avec une confiance faible, un CV absent, plus de 120 mots ou une variable non résolue.
-- Les 500 profils ont été vérifiés individuellement ; les captures factuelles sont conservées dans `research/linkedin_facts/` et le pilote dans `research/batches/`.
-- Le générateur peut aussi produire un manifeste de brouillons. Il ne réalise aucun envoi.
+- Le modèle unique est `templates/message_motivation.md`.
+- Le CSV ne contient aucun message assemblé. Chaque ligne fournit uniquement
+  `variable1` à `variable5`, reliées aux placeholders correspondants.
+- `scripts/generate_motivation_messages.py` assemble un message uniquement à
+  la demande et impose trois paragraphes et 150 mots maximum.
+- Les 500 profils ont été vérifiés individuellement ; les captures factuelles
+  sont conservées dans `research/linkedin_facts/`.
 
-État complet au 10 septembre 2026 : 500 profils vérifiés individuellement, 500
-messages prêts à relire, 87 emails à confiance forte, 311 à confiance moyenne
-et 102 à confiance faible ou absents. Les 500 envois restent bloqués jusqu'à
-validation humaine ; seuls les emails `Vérifié` avec confiance `Fort` peuvent
-ensuite devenir éligibles.
+État : 500 jeux de variables, 87 emails à confiance forte, 311 à confiance
+moyenne et 102 à confiance faible ou absents. Aucun message n'est stocké dans
+le CSV et aucun envoi n'est autorisé sans génération, relecture et validation
+humaine.
 
 Exemple de génération contrôlée :
 
@@ -57,15 +59,16 @@ python scripts/generate_motivation_messages.py \
   --output-dir build/drafts
 ```
 
-Pour générer les 500 brouillons hors messagerie :
+Pour générer des fichiers Markdown séparés hors messagerie :
 
 ```bash
 python scripts/generate_motivation_messages.py --output-dir build/drafts
 ```
 
-Le manifeste contient le texte, le CV à joindre et le statut d'envoi. Il ne crée
-pas de message dans une boîte mail et n'envoie rien. Un contrôle global est
-disponible avec `python scripts/validate_campaign.py`.
+Le manifeste JSON ne contient pas le texte des messages : il référence les
+fichiers Markdown, le CV à joindre et le nombre de mots. Le générateur ne
+modifie jamais le CSV, ne crée rien dans une boîte mail et n'envoie rien. Un
+contrôle global est disponible avec `python scripts/validate_campaign.py`.
 
 ## Préparation aux entretiens
 

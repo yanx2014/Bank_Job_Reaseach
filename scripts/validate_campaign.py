@@ -1,24 +1,53 @@
 #!/usr/bin/env python3
-"""Valide le périmètre complet sans modifier les données."""
+"""Valide les 500 jeux de variables sans stocker les messages assemblés."""
 
 import csv
 import re
 from collections import Counter
 from pathlib import Path
 
+
 ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
+TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
+VARIABLES = tuple(f"variable{i}" for i in range(1, 6))
+MAX_WORDS = 150
+FORBIDDEN = {
+    "Message de motivation final", "Objet email", "Nombre de mots",
+    "Validation message", "Ouverture personnalisée", "Pont parcours",
+    "Pourquoi cette équipe", "CTA personnalisé",
+}
 REQUIRED = [
     "Prénom d'appel", "Verticale / activité", "Équipe / périmètre",
     "Fonction ciblée", "Variante CV", "Nom fichier CV", "Fait groupe vérifié",
     "Fait profil vérifié", "Source groupe", "Source profil", "Angle message",
-    "Identifiant brouillon", "Message de motivation final", "Dossier entretien",
+    "Identifiant brouillon", "Dossier entretien", *VARIABLES,
 ]
 
-def main():
+
+def render(template: str, row: dict[str, str]) -> str:
+    message = template.strip()
+    for field in VARIABLES:
+        message = message.replace(f"[{field}]", row.get(field, "").strip())
+    return message
+
+
+def word_count(message: str) -> int:
+    return len(re.findall(r"\b[\wÀ-ÿ’'-]+\b", message))
+
+
+def main() -> None:
+    template = TEMPLATE_PATH.read_text(encoding="utf-8")
+    if re.findall(r"\[(variable\d+)\]", template) != list(VARIABLES):
+        raise SystemExit("Template invalide : cinq variables numérotées attendues")
     with CSV_PATH.open(encoding="utf-8-sig", newline="") as stream:
-        rows = list(csv.DictReader(stream))
+        reader = csv.DictReader(stream)
+        rows = list(reader)
+        fields = set(reader.fieldnames or [])
     errors = []
+    forbidden = sorted(fields & FORBIDDEN)
+    if forbidden:
+        errors.append("Colonnes de message interdites : " + ", ".join(forbidden))
     ids = [row["ID"] for row in rows]
     if len(rows) != 500 or len(set(ids)) != 500:
         errors.append(f"Périmètre invalide : {len(rows)} lignes, {len(set(ids))} ID")
@@ -26,14 +55,14 @@ def main():
         missing = [field for field in REQUIRED if not row.get(field, "").strip()]
         if missing:
             errors.append(f"ID {row['ID']} : champs manquants {missing}")
-        message = row.get("Message de motivation final", "")
-        if "${" in message or re.search(r"\[[^\]]+\]", message):
+        message = render(template, row)
+        if re.search(r"\[variable\d+\]", message):
             errors.append(f"ID {row['ID']} : variable non résolue")
-        try:
-            if int(row.get("Nombre de mots", "999")) > 120:
-                errors.append(f"ID {row['ID']} : message trop long")
-        except ValueError:
-            errors.append(f"ID {row['ID']} : nombre de mots invalide")
+        if word_count(message) > MAX_WORDS:
+            errors.append(f"ID {row['ID']} : {word_count(message)} mots")
+        blocks = message.split("\n\n")
+        if len(blocks) < 6 or any(not block.strip() for block in blocks[2:5]):
+            errors.append(f"ID {row['ID']} : trois paragraphes attendus")
         if not (ROOT / "cv" / "pdf" / row.get("Nom fichier CV", "")).is_file():
             errors.append(f"ID {row['ID']} : CV absent")
         if not (ROOT / row.get("Dossier entretien", "")).is_file():
@@ -46,10 +75,11 @@ def main():
             errors.append(f"ID {row['ID']} : barrière d'envoi contournée")
     if errors:
         raise SystemExit("\n".join(errors[:30]))
-    print("VALIDATION OK — 500 contacts")
+    print("VALIDATION OK — 500 contacts, aucun message assemblé dans le CSV")
     print("Variantes CV :", dict(Counter(row["Variante CV"] for row in rows)))
     print("Confiance email :", dict(Counter(row["Confiance email"] for row in rows)))
     print("Aucun envoi autorisé automatiquement.")
+
 
 if __name__ == "__main__":
     main()

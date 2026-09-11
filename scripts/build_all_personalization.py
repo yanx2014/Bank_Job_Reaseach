@@ -121,31 +121,28 @@ def profile_claim(contact: str, role: str, activity_name: str, evidence: str) ->
     return f"Le profil public de {contact} mentionne la fonction « {role} ».", "Moyen"
 
 
-def message_parts(idx: int, role: str, activity_name: str, family: dict) -> tuple[str, str, str, str, str]:
+def message_variables(
+    role: str, activity_name: str, family: dict, group_name: str, first: str
+) -> tuple[str, str, str, str, str]:
     role_short = role if len(role) <= 76 else role[:73].rsplit(" ", 1)[0] + "…"
-    openings = [
-        f"Votre parcours sur le périmètre {activity_name.lower()} a retenu mon attention, notamment à travers votre fonction de {role_short}.",
-        f"Je m'intéresse à votre périmètre {activity_name.lower()}, sur lequel vous intervenez comme {role_short}.",
-        f"Votre fonction de {role_short} m'a conduit à regarder plus précisément les enjeux de {activity_name.lower()} de votre équipe.",
-    ]
-    bridges = [
-        "J'y ai recueilli des besoins, automatisé des traitements en Python et VBA, puis maintenu des reportings Power BI.",
-        "Cette expérience m'a appris à traduire un besoin métier en solution fiable, à contrôler les données et à restituer clairement les résultats.",
-        "J'ai notamment automatisé des processus et fiabilisé des restitutions avec Python, VBA et Power BI en lien direct avec les utilisateurs.",
-    ]
-    why = [
-        f"Je souhaite aujourd'hui mettre ces acquis au service de {family['domain']} et approfondir les pratiques propres à votre équipe.",
-        f"Ce poste cible correspond à mon projet : contribuer à {family['domain']} dans un environnement bancaire exigeant et formateur.",
-        f"Je souhaite rejoindre une équipe où cette rigueur peut contribuer à {family['domain']} tout en me permettant de progresser rapidement.",
-    ]
-    ctas = [
-        "Accepteriez-vous un échange de quinze minutes pour m'indiquer les besoins actuels de votre équipe pour un profil junior ?",
-        "Seriez-vous disponible quinze minutes afin d'échanger sur les compétences les plus utiles à votre équipe ?",
-        "Pourrions-nous échanger quinze minutes sur votre périmètre et les possibilités d'y contribuer avec un profil junior ?",
-    ]
-    angles = ["enjeu métier", "transfert de compétences", "compréhension du périmètre"]
-    pos = idx % 3
-    return openings[pos], bridges[pos], why[pos], ctas[pos], angles[pos]
+    introduction = (
+        f"Votre travail sur {activity_name.lower()} chez {group_name}, notamment "
+        f"dans votre fonction de {role_short}, a retenu mon attention. Je "
+        "m’intéresse particulièrement aux sujets concrets que votre équipe "
+        "traite et à leur impact sur les opérations."
+    )
+    experience = (
+        "Chez Safran, j’ai travaillé deux ans à l’interface entre les équipes "
+        "métier et la data, en automatisant des traitements et en fiabilisant "
+        "des reportings. Avec Technfirms, j’ai également conçu des agents IA "
+        f"et mené des analyses de marché. Ces acquis me semblent utiles pour {family['domain']}."
+    )
+    invitation = (
+        "Je serais heureux d’échanger quinze minutes avec vous pour comprendre "
+        "vos priorités et voir comment je pourrais contribuer à votre équipe. "
+        "Seriez-vous disponible prochainement ?"
+    )
+    return family["title"], first, introduction, experience, invitation
 
 
 def email_maps() -> tuple[dict[str, dict], dict[str, dict]]:
@@ -188,25 +185,29 @@ def main() -> None:
         variant = choose_variant(combined, row["Famille principale"])
         family, activity_name = FAMILIES[variant], activity(combined, variant)
         profile_fact, confidence = profile_claim(row["Contact"], role, activity_name, evidence)
-        opening, bridge, why, cta, angle = message_parts(idx, role, activity_name, family)
+        first = first_name(row["Contact"])
+        variables = message_variables(
+            role, activity_name, family, row["Périmètre de recherche"], first
+        )
         email = email_evidence(row, base_emails, strong_emails)
         role_short = role if len(role) <= 92 else role[:89].rsplit(" ", 1)[0] + "…"
         update = {
-            "ID": row["ID"], "Prénom d'appel": first_name(row["Contact"]), "Verticale / activité": activity_name,
+            "ID": row["ID"], "Prénom d'appel": first, "Verticale / activité": activity_name,
             "Équipe / périmètre": f"Périmètre {activity_name} — {role_short}", "Fonction ciblée": family["title"],
             "Domaine ciblé": family["domain"], "Variante CV": variant, "Nom fichier CV": CV_FILES[variant],
             "Fait groupe vérifié": group["fact"], "Fait profil vérifié": profile_fact, "Enjeu concret vérifié": family["issue"],
             "Source groupe": group["source"], "Source profil": clean(fact.get("source_url") or row["Source LinkedIn"]),
             "Date vérification personnalisation": VERIFIED_ON, "Confiance personnalisation": confidence,
-            "Objet email": f"Candidature spontanée – {family['title']} – Yann-Emmanuel BROU",
-            "Ouverture personnalisée": opening, "CTA personnalisé": cta, "Pont parcours": bridge,
-            "Pourquoi cette équipe": why, "Angle message": angle, "Preuve LinkedIn brute": evidence[:700],
+            "variable1": variables[0], "variable2": variables[1],
+            "variable3": variables[2], "variable4": variables[3],
+            "variable5": variables[4], "Angle message": "intérêt, compétences transférables, invitation",
+            "Preuve LinkedIn brute": evidence[:700],
             "Statut vérification profil": clean(fact.get("verification_status") or "PAGE_READ"),
             "Identifiant brouillon": f"BANK-{idx:03d}", "Type de candidature": "Spontanée",
             "Dossier entretien": f"interview/{group['slug']}/{family['pdf']}",
             "Motif fallback": "Contact qualifié ; aucune offre active n'est affirmée dans cette ligne.",
-            "Statut personnalisation": "Prêt à relire", "Statut brouillon": "Prêt à relire",
-            "Statut envoi": "BLOQUÉ — validation humaine requise", **email,
+            "Statut personnalisation": "Variables prêtes", "Statut brouillon": "Non généré",
+            "Statut envoi": "BLOQUÉ — génération et validation humaine requises", **email,
         }
         if idx <= 25:
             preserve_exclusions = {"Email", "Statut email", "Confiance email", "Source email", "Angle message", "Preuve LinkedIn brute", "Statut vérification profil", "Identifiant brouillon"}

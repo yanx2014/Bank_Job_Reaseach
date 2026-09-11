@@ -1,194 +1,153 @@
 #!/usr/bin/env python3
-"""Assemble et valide les messages de motivation depuis le CSV canonique."""
+"""Génère les messages à la demande sans les écrire dans le CSV canonique."""
 
 from __future__ import annotations
 
 import argparse
 import csv
+import json
 import re
-import subprocess
 from pathlib import Path
-from string import Template
 
 
 ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
-TEMPLATE_PATH = ROOT / "templates" / "message_motivation.txt"
+TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
 CV_DIR = ROOT / "cv" / "pdf"
-
-REQUIRED_FIELDS = (
-    "Prénom d'appel",
-    "Verticale / activité",
-    "Équipe / périmètre",
-    "Fonction ciblée",
-    "Domaine ciblé",
-    "Variante CV",
-    "Nom fichier CV",
-    "Fait groupe vérifié",
-    "Fait profil vérifié",
-    "Enjeu concret vérifié",
-    "Source groupe",
-    "Source profil",
-    "Confiance personnalisation",
+MAX_WORDS = 150
+VARIABLE_FIELDS = tuple(f"variable{i}" for i in range(1, 6))
+FORBIDDEN_CSV_FIELDS = {
+    "Message de motivation final",
+    "Objet email",
+    "Nombre de mots",
+    "Validation message",
     "Ouverture personnalisée",
     "Pont parcours",
     "Pourquoi cette équipe",
     "CTA personnalisé",
-)
+}
 
-OUTPUT_FIELDS = (
-    "Objet email",
-    "Message de motivation final",
-    "Nombre de mots",
-    "Validation message",
-    "Statut personnalisation",
-    "Statut brouillon",
-    "Statut envoi",
-)
+
+def placeholders(template: str) -> list[str]:
+    return re.findall(r"\[(variable\d+)\]", template)
+
+
+def render(template: str, row: dict[str, str]) -> str:
+    message = template.strip()
+    for field in VARIABLE_FIELDS:
+        message = message.replace(f"[{field}]", row.get(field, "").strip())
+    return message
 
 
 def word_count(message: str) -> int:
-    body = message.split("Bonjour ", 1)[-1]
-    body = body.split("Bien cordialement,", 1)[0]
-    return len(re.findall(r"\b[\wÀ-ÿ’'-]+\b", body))
+    return len(re.findall(r"\b[\wÀ-ÿ’'-]+\b", message))
 
 
-def validate(row: dict[str, str], message: str) -> list[str]:
-    errors = [field for field in REQUIRED_FIELDS if not row.get(field, "").strip()]
-    if errors:
-        return ["Champs manquants : " + ", ".join(errors)]
-    issues: list[str] = []
-    if row["Confiance personnalisation"].strip().lower() not in {"fort", "moyen"}:
-        issues.append("Confiance insuffisante")
-    if not (CV_DIR / row["Nom fichier CV"].strip()).is_file():
-        issues.append("Fichier CV introuvable")
-    if "${" in message or re.search(r"\[[^\]]+\]", message):
-        issues.append("Variable non résolue")
+def body_paragraphs(message: str) -> list[str]:
+    blocks = message.split("\n\n")
+    return blocks[2:5]
+
+
+def validate_template(template: str) -> None:
+    if placeholders(template) != list(VARIABLE_FIELDS):
+        raise ValueError(
+            "Le template doit contenir exactement [variable1] à [variable5], "
+            "dans cet ordre."
+        )
+
+
+def validate_row(row: dict[str, str], message: str) -> list[str]:
+    missing = [field for field in VARIABLE_FIELDS if not row.get(field, "").strip()]
+    errors = ["Variables manquantes : " + ", ".join(missing)] if missing else []
+    if re.search(r"\[variable\d+\]", message):
+        errors.append("Variable non résolue")
     count = word_count(message)
-    if count > 120:
-        issues.append(f"Message trop long : {count} mots")
-    paragraphs = message.split("\n\n")
-    if len(paragraphs) < 6:
-        issues.append("Espacement des paragraphes non conforme")
-    return issues
-
-
-def send_readiness(row: dict[str, str]) -> tuple[bool, str]:
-    if row.get("Statut personnalisation", "").strip() != "Validé humainement":
-        return False, "Message non validé humainement"
-    if row.get("Statut email", "").strip() != "Vérifié":
-        return False, "Email non vérifié"
-    if row.get("Confiance email", "").strip() != "Fort":
-        return False, "Confiance email insuffisante"
-    if not row.get("Email", "").strip():
-        return False, "Email absent"
-    return True, "Prêt à envoyer"
-
-
-def generate(row: dict[str, str], template: Template) -> tuple[str, str, int]:
-    subject = row.get("Objet email", "").strip() or (
-        f"Candidature spontanée – {row['Fonction ciblée'].strip()} – Yann-Emmanuel BROU"
-    )
-    message = template.substitute(
-        objet_email=subject,
-        prenom=row["Prénom d'appel"].strip(),
-        ouverture_personnalisee=row["Ouverture personnalisée"].strip(),
-        pont_parcours=row["Pont parcours"].strip(),
-        pourquoi_equipe=row["Pourquoi cette équipe"].strip(),
-        cta_personnalise=row["CTA personnalisé"].strip(),
-    )
-    return subject, message, word_count(message)
-
-
-def write_manifest(
-    rows: list[dict[str, str]], output_dir: Path, selected: set[str]
-) -> int:
-    output_dir.mkdir(parents=True, exist_ok=True)
-    manifest_path = output_dir / "draft_manifest.csv"
-    fields = [
-        "ID", "Email", "Objet email", "Message de motivation final",
-        "Nom fichier CV", "Nombre de mots", "Validation message",
-        "Statut brouillon", "Statut envoi",
-    ]
-    ready = [
-        row for row in rows
-        if row.get("Statut brouillon") == "Prêt à relire"
-        and (not selected or row.get("ID") in selected)
-    ]
-    with manifest_path.open("w", encoding="utf-8-sig", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields, extrasaction="ignore")
-        writer.writeheader()
-        writer.writerows(ready)
-    return len(ready)
+    if count > MAX_WORDS:
+        errors.append(f"Message trop long : {count} mots")
+    if len(body_paragraphs(message)) != 3 or any(
+        not paragraph.strip() for paragraph in body_paragraphs(message)
+    ):
+        errors.append("Le corps doit contenir exactement trois paragraphes")
+    cv_name = row.get("Nom fichier CV", "").strip()
+    if not cv_name or not (CV_DIR / cv_name).is_file():
+        errors.append("Fichier CV introuvable")
+    return errors
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--id", action="append", help="ID à traiter ; répétable")
-    parser.add_argument("--write", action="store_true", help="Écrire les messages validés")
-    parser.add_argument("--sync-xlsx", action="store_true")
+    parser.add_argument("--id", action="append", help="ID à générer ; répétable")
     parser.add_argument(
-        "--output-dir", type=Path,
-        help="Créer un manifeste de brouillons sans envoyer de message",
+        "--output-dir",
+        type=Path,
+        help=(
+            "Écrire un fichier Markdown séparé par message et un manifeste JSON "
+            "ne contenant pas le texte des messages"
+        ),
     )
     args = parser.parse_args()
 
-    template = Template(TEMPLATE_PATH.read_text(encoding="utf-8"))
+    template = TEMPLATE_PATH.read_text(encoding="utf-8")
+    validate_template(template)
     with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
         rows = list(reader)
-        fieldnames = list(reader.fieldnames or [])
+        csv_fields = set(reader.fieldnames or [])
 
-    for field in OUTPUT_FIELDS:
-        if field not in fieldnames:
-            fieldnames.append(field)
+    forbidden = sorted(csv_fields & FORBIDDEN_CSV_FIELDS)
+    if forbidden:
+        raise SystemExit(
+            "Colonnes de message interdites dans le CSV : " + ", ".join(forbidden)
+        )
 
     selected = set(args.id or [])
-    generated = 0
-    rejected = 0
+    generated: list[dict[str, str | int]] = []
+    failures: list[str] = []
     for row in rows:
         if selected and row.get("ID") not in selected:
             continue
-        missing = [field for field in REQUIRED_FIELDS if not row.get(field, "").strip()]
-        if missing:
-            row["Validation message"] = "BLOQUÉ — champs ou preuves manquants"
-            rejected += 1
-            continue
-        subject, message, count = generate(row, template)
-        issues = validate(row, message)
-        row["Objet email"] = subject
-        row["Nombre de mots"] = str(count)
+        message = render(template, row)
+        issues = validate_row(row, message)
         if issues:
-            row["Validation message"] = "BLOQUÉ — " + " ; ".join(issues)
-            rejected += 1
+            failures.append(f"ID {row.get('ID')}: {' ; '.join(issues)}")
             continue
-        row["Message de motivation final"] = message
-        row["Validation message"] = "VALIDÉ"
-        row["Statut personnalisation"] = "Prêt à relire"
-        row["Statut brouillon"] = "Prêt à relire"
-        can_send, send_status = send_readiness(row)
-        row["Statut envoi"] = "Prêt à envoyer" if can_send else f"BLOQUÉ — {send_status}"
-        generated += 1
+        generated.append(
+            {
+                "id": row["ID"],
+                "draft_id": row.get("Identifiant brouillon", ""),
+                "message": message,
+                "word_count": word_count(message),
+                "cv": row.get("Nom fichier CV", ""),
+            }
+        )
 
-    if args.write:
-        with CSV_PATH.open("w", encoding="utf-8-sig", newline="") as stream:
-            writer = csv.DictWriter(stream, fieldnames=fieldnames)
-            writer.writeheader()
-            writer.writerows(rows)
-        if args.sync_xlsx:
-            subprocess.run(
-                ["python", str(ROOT / "scripts" / "sync_contacts_csv_to_xlsx.py")],
-                check=True,
-            )
+    if failures:
+        raise SystemExit("\n".join(failures[:30]))
 
-    manifest_count = 0
     if args.output_dir:
-        manifest_count = write_manifest(rows, args.output_dir, selected)
+        args.output_dir.mkdir(parents=True, exist_ok=True)
+        manifest = []
+        for item in generated:
+            path = args.output_dir / f"{item['draft_id']}.md"
+            path.write_text(str(item["message"]) + "\n", encoding="utf-8")
+            manifest.append(
+                {
+                    "id": item["id"],
+                    "draft_id": item["draft_id"],
+                    "file": path.name,
+                    "word_count": item["word_count"],
+                    "cv": item["cv"],
+                }
+            )
+        (args.output_dir / "draft_manifest.json").write_text(
+            json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+    elif selected:
+        for item in generated:
+            print(item["message"])
+            print()
 
-    print(
-        f"Messages validés : {generated} ; lignes bloquées : {rejected} ; "
-        f"brouillons exportés : {manifest_count}"
-    )
+    print(f"Messages générables : {len(generated)} ; limite : {MAX_WORDS} mots.")
 
 
 if __name__ == "__main__":

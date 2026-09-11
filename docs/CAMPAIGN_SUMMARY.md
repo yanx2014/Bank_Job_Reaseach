@@ -27,5 +27,7 @@ réponse à une offre non vérifiée.
 | Société Générale | 8 | 69 | 23 | 100 |
 | **Total** | **87** | **311** | **102** | **500** |
 
-Les 500 messages sont au statut `Prêt à relire`. Aucun envoi n'est autorisé
-automatiquement ; la validation humaine est obligatoire.
+Les 500 lignes contiennent uniquement `variable1` à `variable5`. Les
+messages complets ont été retirés du CSV et sont reconstruits à la demande
+depuis `templates/message_motivation.md`. Aucun envoi n'est autorisé
+automatiquement ; la génération puis la validation humaine sont obligatoires.
