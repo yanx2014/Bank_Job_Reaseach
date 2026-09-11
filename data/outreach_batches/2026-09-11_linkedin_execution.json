@@ -639,8 +639,15 @@
       "profile_url": "https://www.linkedin.com/in/yassine-e-26306a22/",
       "result": "LinkedIn exige l’adresse e-mail du membre; bouton Envoyer sans note désactivé. Aucun email disponible dans la ligne. Invitation non envoyée.",
       "type": "INVITATION_BLOCKED_EMAIL_REQUIRED"
+    },
+    {
+      "at": "2026-09-11T10:46:12.991Z",
+      "contact_id": "BANK-302",
+      "profile_url": "https://www.linkedin.com/in/adjasylam1/",
+      "result": "Invitation sans note; statut En attente observé pour Adja SY - LAM. Invitation de remplacement après blocage email requis de BANK-295.",
+      "type": "INVITATION_CONFIRMED"
     }
   ],
-  "run_status": "COMPLETED_49_OF_50_ONE_EMAIL_REQUIRED",
+  "run_status": "COMPLETED_50_OF_50",
   "timezone": "Europe/Paris"
 }
