@@ -86,7 +86,7 @@
     "metrics_format": "Gmail / Outlook"
   },
   "send_automation_enabled": false,
-  "confirmed_sent": 3,
+  "confirmed_sent": 4,
   "blocker": null,
   "previous_draft_resolution": "Utilisateur a supprimé le brouillon; disparition vérifiée avant envoi dans Brouillons et Boîte d’envoi, aucun doublon envoyé.",
   "send_log": [
@@ -113,15 +113,26 @@
       "sent_at": "2026-09-11T08:56:42Z"
     },
     {
-      "id": "BANK-013",
-      "name": "Claire Krug",
+      "attachment_verified": true,
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf",
       "email": "claire.krug@bnpparibas.com",
+      "follow_up_1": "2026-09-15T08:57:14Z",
+      "follow_up_2": "2026-09-17T08:57:14Z",
+      "id": "BANK-013",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_LAAAA",
-      "sent_at": "2026-09-11T08:57:14Z",
+      "name": "Claire Krug",
+      "sent_at": "2026-09-11T08:57:14Z"
+    },
+    {
+      "id": "BANK-014",
+      "name": "Jean Heang",
+      "email": "jean.heang@bnpparibas.com",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_MAAAA",
+      "sent_at": "2026-09-11T08:57:49Z",
       "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf",
       "attachment_verified": true,
-      "follow_up_1": "2026-09-15T08:57:14Z",
-      "follow_up_2": "2026-09-17T08:57:14Z"
+      "follow_up_1": "2026-09-15T08:57:49Z",
+      "follow_up_2": "2026-09-17T08:57:49Z"
     }
   ]
 }
