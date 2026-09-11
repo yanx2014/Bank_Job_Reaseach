@@ -15,3 +15,11 @@ Toute exécution manuelle ou automatique de la campagne doit être consignée da
 
 Journal LinkedIn du 11 septembre : data/outreach_batches/2026-09-11_linkedin_execution.json.
 Les cinq invitations du pilote sont le solde initial et ne doivent pas être recomptées comme nouveaux événements.
+
+## Exécution LinkedIn prioritaire — 2026-09-11T11:02:16.094Z
+
+- BANK-115 — Essi King : profil exact et relation de premier niveau confirmés ; nouveau fil vide ; aucune réponse humaine ; accepted_at inconnu ; first_observed_at = 2026-09-11T10:21:18.632Z ; délai prudent de dix minutes écoulé.
+- BANK-218 — Hajar Nakiri : profil exact et relation de premier niveau confirmés ; nouveau fil vide ; aucune réponse humaine ; accepted_at inconnu ; first_observed_at = 2026-09-11T10:21:18.632Z ; délai prudent de dix minutes écoulé.
+- Résultat : aucun texte saisi et aucun message envoyé. Le navigateur impose une confirmation humaine au moment de la communication représentative et avant la transmission des coordonnées présentes dans le modèle.
+- Mesure de sécurité : arrêt sans contournement ; automation `6aa3b0916ed4819195e7d575d189e5a4` suspendue pour éviter des tentatives horaires vouées au même blocage.
+- Preuve détaillée : `data/outreach_batches/2026-09-11_linkedin_execution.json`.
