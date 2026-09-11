@@ -92,3 +92,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Identifiant Outlook : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH52B2VAAAA`.
 - Aucun lien cliqué ; Gmail non consulté ; aucun changement de contact, relance ou file LinkedIn.
 - Curseur Outlook persistant avancé à `2026-09-11T13:41:31Z`.
+
+## Nouvelle règle de report LinkedIn — 2026-09-11T16:03:00+02:00
+
+- Instruction de Yann : 16 h 30 Europe/Paris est la limite d’acceptation permettant un traitement potentiel le jour même ; toute acceptation observée après cette heure est reportée.
+- 16 h 40 Europe/Paris est l’arrêt absolu des actions LinkedIn de la journée.
+- Les actions restantes des contacts concernés sont marquées `DEFERRED_TO_NEXT_DAY_0830` et reprises le lendemain à 8 h 30 avant les autres actions, après contrôle du destinataire, du fil, du délai et de l’absence de réponse humaine.
+- L’automatisation horaire prioritaire démarre désormais à 8 h 30 afin de traiter ces reports au créneau demandé.
+- Les routines LinkedIn de 8 h 30 et 11 h portent la même règle ; leurs identifiants et leur état actif sont conservés.
+
