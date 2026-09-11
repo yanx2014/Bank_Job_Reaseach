@@ -2,7 +2,7 @@
 
 **Objectif total : 500 contacts qualifiés**  
 **Dernière mise à jour : 11 septembre 2026**  
-**Phase : pilote initial**
+**Phase : montée en charge — jour 1**
 
 ## Vue d’ensemble
 
@@ -31,6 +31,8 @@
 | Follow-up 2 envoyés | 0 | 0,0 % |
 
 Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirme l’envoi, pas la livraison dans la boîte principale du destinataire.
+
+**Lot Outlook du jour :** 10 messages supplémentaires programmés à partir de 13 h 40. Statut actuel : programmé, non encore compté comme envoyé. Le compteur ne passera à `10 / 10` qu’après confirmation effective des dix envois.
 
 ### Pilote email
 
@@ -153,6 +155,7 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 | Surveillance | Déclenchement | Action autorisée |
 |---|---|---|
 | Réponses Gmail liées aux candidatures spontanées | À l’arrivée d’un email correspondant | Classer la réponse, mettre à jour les métriques, arrêter les relances prévues et notifier Yann |
+| Lot initial Outlook du jour | 11 sept. 2026 à partir de 13 h 40 | Envoyer au maximum 10 messages validés, avec CV, séquentiellement et avec anti-doublon |
 | Acceptations et réponses LinkedIn | Jours ouvrés à 09 h et 17 h, heure de Paris | Vérifier les profils sans email, mettre à jour les métriques et notifier Yann |
 
 **État actuel :** les règles, plafonds et horaires d’envoi sont définis dans `config/outreach_policy.json`. L’automatisation d’envoi reste désactivée tant que la machine d’état, l’idempotence, les contrôles préalables et le test à blanc n’ont pas été validés.
