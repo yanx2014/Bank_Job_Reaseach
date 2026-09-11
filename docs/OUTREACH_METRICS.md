@@ -11,7 +11,7 @@
 | Contacts approchés, tous canaux | 66 | 66 / 500 (13,2 %) |
 | Emails initiaux envoyés | 20 | 20 / 500 (4,0 %) |
 | Invitations LinkedIn envoyées | 50 | 50 / 500 (10,0 %) |
-| Contacts ayant reçu un vrai message | 26 | 26 / 500 (5,2 %) |
+| Contacts ayant reçu un vrai message | 27 | 27 / 500 (5,4 %) |
 | Réponses reçues | 0 | 0,0 % des messages |
 | Mises en relation / redirections obtenues | 0 | 0,0 % des messages |
 | Entretiens obtenus | 0 | 0,0 % des messages |
@@ -67,7 +67,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 |---|---:|---:|
 | Invitations envoyées — email vide / invalide confirmé | 46 / 4 | 50 / 50 du quota du jour |
 | Invitations acceptées | 7 confirmées | 7 / 50 (14,0 %) |
-| Messages de motivation envoyés après acceptation | 6 | 6 / 7 acceptations |
+| Messages de motivation envoyés après acceptation | 7 | 7 / 7 acceptations |
 | Réponses aux messages | 0 | Non applicable |
 | Follow-up 1 envoyés | 0 | Non applicable |
 | Follow-up 2 envoyés | 0 | Non applicable |
@@ -84,7 +84,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 Après acceptation : les messages initiaux échus sont prioritaires sur les invitations. Le suivi horaire est actif via le navigateur cloud, mais ne garantit pas un déclenchement exactement dix minutes après acceptation. Conserver séparément l'heure réelle d'acceptation et l'heure de détection. Relances après 48 heures excluant samedi et dimanche depuis l'envoi réel précédent, uniquement sans réponse humaine.
 
-**Résultat du jour :** 50 / 50 invitations confirmées. BANK-295 — Yassine E. est bloqué par l’exigence LinkedIn de saisir son adresse email ; aucune adresse n’est disponible dans la ligne. Il a été remplacé dans le quota par BANK-302 — Adja SY-LAM, invitation sans note confirmée. Six messages confirmés : David DIGRIDI, Brahim ATMANI, Dorian Beuscart, Souhaib MARZOUKI, Essi King et Hajar Nakiri. Six des sept acceptations confirmées ont reçu leur message initial ; BANK-173 — Mehdi Quarmochi reste prioritaire, échu et non envoyé.
+**Résultat du jour :** 50 / 50 invitations confirmées. BANK-295 — Yassine E. est bloqué par l’exigence LinkedIn de saisir son adresse email ; aucune adresse n’est disponible dans la ligne. Il a été remplacé dans le quota par BANK-302 — Adja SY-LAM, invitation sans note confirmée. Sept messages confirmés : David DIGRIDI, Brahim ATMANI, Dorian Beuscart, Souhaib MARZOUKI, Essi King, Hajar Nakiri et Mehdi Quarmochi. Les sept acceptations confirmées ont reçu leur message initial.
 
 ## Capacité et échéance
 
@@ -171,7 +171,7 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 | Réponses Gmail liées aux candidatures spontanées | À l’arrivée d’un email correspondant | Classer la réponse, mettre à jour les métriques, arrêter les relances prévues et notifier Yann |
 | Réponses Outlook liées aux candidatures spontanées | Vérification horaire | Classer les réponses, absences et rebonds, puis mettre à jour les métriques et les relances |
 | Lot initial Outlook du jour | Terminé | 10 / 10 envois confirmés ; ancienne tâche désactivée |
-| Acceptations et réponses LinkedIn | Contrôle horaire | Lire dans le navigateur cloud, traiter les messages initiaux prioritaires, puis les relances échues sans réponse ; journaliser sur GitHub |
+| Acceptations et réponses LinkedIn | Contrôle horaire | Lire dans le navigateur cloud ; envoyer sans nouvelle confirmation de routine les messages initiaux et relances validés devenus éligibles ; arrêter sur réponse humaine ou blocage ; journaliser sur GitHub |
 | Invitations LinkedIn | 8 h 30 et 11 h Europe/Paris | Compléter le reliquat autorisé avant 13 h, messages prioritaires traités d'abord, plafond 50 / jour et 24 h glissantes |
 
 **État actuel :** invitations et messages LinkedIn confirmés via le navigateur cloud. Tâches LinkedIn activées et configuration sauvegardée dans config/linkedin_automations.json. Le contrôle horaire ne garantit pas le délai exact de dix minutes. Aucune relance n'est due aujourd'hui pour ces nouveaux messages. La campagne email n'a reçu aucun nouvel envoi pendant cette exécution LinkedIn.
@@ -311,3 +311,10 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Retours de campagne nouveaux : 0 ; réponses humaines, absences et rebonds nouveaux : 0 / 0 / 0.
 - Aucun contact ni calendrier de relance modifié ; aucun lien ouvert ; Gmail non consulté.
 - Curseur Outlook avancé à `2026-09-11T12:24:59Z` ; métriques de campagne inchangées.
+
+### Mise à jour LinkedIn — 2026-09-11 à 15 h 06 Europe/Paris
+
+- BANK-173 — Mehdi Quarmochi : message initial envoyé et confirmé dans le fil après le délai prudent de dix minutes ; aucune réponse humaine observée avant l’envoi.
+- Messages LinkedIn confirmés : 7 / 7 acceptations ; réponses humaines : 0 ; relances envoyées : 0.
+- Autorisation permanente enregistrée : aucune nouvelle confirmation de routine lorsque toutes les conditions d’identité, de fil, de délai et d’absence de réponse sont vérifiées.
+
