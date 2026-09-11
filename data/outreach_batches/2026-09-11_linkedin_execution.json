@@ -17,14 +17,21 @@
     },
     {
       "at": "2026-09-11T09:28:31.997Z",
-      "type": "BROWSER_RECOVERED",
-      "result": "Compte Yann-Emmanuel Brou authentifié dans un nouvel onglet."
+      "result": "Compte Yann-Emmanuel Brou authentifié dans un nouvel onglet.",
+      "type": "BROWSER_RECOVERED"
     },
     {
       "at": "2026-09-11T09:28:31.997Z",
-      "type": "INVITATION_SUBMITTED",
       "contact_id": "BANK-002",
-      "result": "Envoyer sans note cliqué; formulaire fermé; vérification du statut en attente."
+      "result": "Envoyer sans note cliqué; formulaire fermé; vérification du statut en attente.",
+      "type": "INVITATION_SUBMITTED"
+    },
+    {
+      "at": "2026-09-11T09:28:55.125Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-002",
+      "profile_url": "https://www.linkedin.com/in/areta-elice-41881038/",
+      "result": "En attente, cliquez pour retirer l’invitation envoyée à Areta ELICE"
     }
   ],
   "timezone": "Europe/Paris"
