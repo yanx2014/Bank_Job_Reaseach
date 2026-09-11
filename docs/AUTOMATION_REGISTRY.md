@@ -6,7 +6,7 @@ Mise à jour : 11 septembre 2026 — Europe/Paris.
 |---|---|---|---|
 | Classifier retours Gmail | Événement nouvel email Gmail | Active | Classer, arrêter/suspendre les relances, basculer les rebonds définitifs vers LinkedIn et tracer |
 | Classifier retours Outlook | Toutes les heures | Active | Même traitement pour Outlook, avec curseur anti-doublon |
-| Suivi prioritaire LinkedIn | Toutes les heures | Active | Acceptations, messages initiaux et relances validés envoyés sans confirmation de routine après vérification ; réponses surveillées ; aucun quota d’invitations |
+| Suivi prioritaire LinkedIn | Toutes les heures à partir de 8 h 30 | Active | Acceptations, messages initiaux et relances validés envoyés sans confirmation de routine après vérification ; réponses surveillées ; aucun quota d’invitations |
 | Invitations LinkedIn 8 h 30 | 8 h 30 du 12 au 17 septembre | Active | Messages échus d’abord, puis invitations éligibles |
 | Reliquat LinkedIn 11 h | 11 h du 12 au 17 septembre | Active | Compléter avant 13 h sans dépasser 50/24 h |
 | Lots email sécurisés | Créneaux approuvés du 12 au 16 septembre | Active | Envoyer les lots initiaux selon les quotas, contrôles et protections anti-doublon |
@@ -37,4 +37,11 @@ Un rebond permanent arrête uniquement les emails et relances du contact concern
 ## Autorisation LinkedIn permanente
 
 Depuis le 11 septembre 2026 à 15 h 06 Europe/Paris, Yann autorise l’envoi sans nouvelle confirmation de routine des messages initiaux et relances LinkedIn déjà validés lorsque l’identité/URL, la relation, le fil, l’absence de réponse humaine et l’échéance sont vérifiés. Les CAPTCHA, restrictions, pertes de session, ambiguïtés de destinataire ou d’envoi, réponses humaines et échecs de persistance restent bloquants.
+
+## Fenêtre quotidienne LinkedIn
+
+- Jusqu’à 16 h 30 Europe/Paris : une acceptation peut encore être traitée le jour même si le délai minimal et les autres contrôles permettent un envoi avant l’arrêt.
+- Après 16 h 30 : toute nouvelle acceptation est journalisée `DEFERRED_TO_NEXT_DAY_0830` et toutes ses actions restantes sont reportées au lendemain à 8 h 30.
+- À partir de 16 h 40 : aucune nouvelle action LinkedIn ne commence ni ne part.
+- À 8 h 30 : les reports de la veille sont repris en priorité, après vérification de l’identité, du fil et de l’absence de réponse humaine.
 
