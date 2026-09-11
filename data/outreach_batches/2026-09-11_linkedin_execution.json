@@ -354,10 +354,26 @@
     },
     {
       "at": "2026-09-11T10:05:39.390Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-243",
       "profile_url": "https://www.linkedin.com/in/yamina-bruneau-a9bb7712a/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Yamina BRUNEAU\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Yamina BRUNEAU\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "accepted_at": null,
+      "at": "2026-09-11T10:06:02.919Z",
+      "contact_id": "BANK-236",
+      "earliest_safe_message_at": "2026-09-11T10:16:02.919Z",
+      "profile_url": "https://www.linkedin.com/in/souhaib-marzouki-6ba4536a/",
+      "result": "Profil présent parmi les ajouts récents du compte.",
+      "type": "ACCEPTANCE_OBSERVED"
+    },
+    {
+      "at": "2026-09-11T10:06:17.559Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-248",
+      "profile_url": "https://www.linkedin.com/in/anass-barrahhou-076a32ab/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Anass Barrahhou\":"
     }
   ],
   "run_status": "RUNNING",
