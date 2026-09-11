@@ -112,14 +112,14 @@ Les 10 emails Gmail et les 5 invitations LinkedIn du pilote sont inclus dans la 
 - Email en semaine : 08 h 20, 09 h 20, 10 h 20, 13 h 40 et 14 h 40.
 - Email samedi : 09 h 30 et 10 h 45.
 - Email dimanche : 17 h 30, 18 h 30, 19 h 30 et 20 h 30.
-- LinkedIn : chaque jour, y compris le week-end, créneaux prévus à 12 h 15 et 14 h ; aucun envoi à partir de 15 h (Europe/Paris). Objectif 50 invitations/jour, invitations déjà envoyées incluses, limité au stock éligible et aux restrictions de la plateforme. Déclenchements activés : midi à partir du 12 septembre et reliquat à 14 h dès le 11 septembre.
+- LinkedIn : chaque jour, y compris le week-end, démarrage à 8 h 30 et contrôle du reliquat à 11 h ; toutes les nouvelles invitations doivent être terminées avant 13 h (Europe/Paris). Objectif 50 invitations/jour, invitations déjà envoyées incluses, limité au stock éligible et aux restrictions de la plateforme.
 - Les envois Gmail et Outlook sont séquentiels, jamais simultanés.
 
 ### Protections obligatoires
 
 - Compter les plafonds sur 24 heures glissantes et afficher systématiquement Gmail / Outlook avec une barre oblique.
 - Interdire tout doublon par contact, canal, étape et fil de discussion.
-- Suspendre une boîte en cas de limite fournisseur, problème d’authentification ou taux de rebond permanent atteignant 5 % après au moins 20 envois observés.
+- Un rebond permanent arrête uniquement les emails du contact concerné et le bascule vers LinkedIn ; le nombre ou le taux global d’adresses invalides ne suspend pas la campagne.
 - Arrêter LinkedIn au premier avertissement, CAPTCHA ou restriction.
 - Une relance doit partir de la même boîte et du même fil que l’email initial.
 
@@ -172,7 +172,7 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 | Réponses Outlook liées aux candidatures spontanées | Vérification horaire | Classer les réponses, absences et rebonds, puis mettre à jour les métriques et les relances |
 | Lot initial Outlook du jour | Terminé | 10 / 10 envois confirmés ; ancienne tâche désactivée |
 | Acceptations et réponses LinkedIn | Contrôle horaire | Lire dans le navigateur cloud, traiter les messages initiaux prioritaires, puis les relances échues sans réponse ; journaliser sur GitHub |
-| Invitations LinkedIn | 12 h 15 et 14 h Europe/Paris | Compléter le reliquat autorisé avant 15 h, messages prioritaires traités d'abord, plafond 50 / jour et 24 h glissantes |
+| Invitations LinkedIn | 8 h 30 et 11 h Europe/Paris | Compléter le reliquat autorisé avant 13 h, messages prioritaires traités d'abord, plafond 50 / jour et 24 h glissantes |
 
 **État actuel :** invitations et messages LinkedIn confirmés via le navigateur cloud. Tâches LinkedIn activées et configuration sauvegardée dans config/linkedin_automations.json. Le contrôle horaire ne garantit pas le délai exact de dix minutes. Aucune relance n'est due aujourd'hui pour ces nouveaux messages. La campagne email n'a reçu aucun nouvel envoi pendant cette exécution LinkedIn.
 
@@ -255,13 +255,13 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 
 - Détection Gmail : événementielle à l’arrivée d’un message pertinent.
 - Détection Outlook : horaire, avec curseur et déduplication.
-- LinkedIn : contrôle horaire prioritaire, invitations à 12 h 15 et 14 h jusqu’au 17 septembre.
+- LinkedIn : contrôle horaire prioritaire, invitations à 8 h 30 et reliquat à 11 h, terminés avant 13 h jusqu’au 17 septembre.
 - Relances email : contrôle horaire à partir du 14 septembre, même boîte et même fil.
 - Lots email initiaux : tous les créneaux du 12 au 16 septembre sont configurés.
 - Bilan : réconciliation quotidienne à 21 h 15 jusqu’au 30 septembre.
-- Verrou central : `PAUSED_HARD_BOUNCE_RATE`, car 4 / 20 emails ont produit un rebond permanent, soit 20 %, contre un seuil de 5 %.
-
-Les routines d’envoi initial resteront sans effet tant que `config/campaign_runtime_state.json.email_send_gate.opened` n’est pas `true`. Cette barrière empêche la montée à 40, 80 puis 100 emails quotidiens avec une file dont l’existence des boîtes n’a pas été vérifiée.
+- Canal email : `OPEN` ; aucun taux global de rebonds ne suspend la campagne.
+- Un rebond permanent arrête uniquement les emails du contact concerné, conserve la preuve et le bascule vers LinkedIn sans doublon.
+- Les 4 rebonds sur 20 restent enregistrés comme métrique, mais ne bloquent aucun autre contact.
 
 ## Contrôle prioritaire LinkedIn — 11 septembre 2026 à 13 h 02
 
@@ -271,3 +271,8 @@ Les routines d’envoi initial resteront sans effet tant que `config/campaign_ru
 - Messages LinkedIn envoyés pendant ce contrôle : 0.
 - Total maintenu : 4 messages initiaux / 6 acceptations.
 - Blocage : la communication représentative et la transmission des coordonnées du modèle exigent une confirmation humaine au moment de l’action. La routine prioritaire a été suspendue pour éviter des exécutions répétées incapables d’envoyer.
+
+
+## Correction de politique — 11 septembre 2026
+
+À la demande explicite de Yann-Emmanuel BROU, la coupure globale à 5 % de rebonds a été supprimée. Les envois email continuent quel que soit le nombre d’adresses invalides ; chaque adresse invalide arrête uniquement sa propre séquence et déclenche la classification puis la bascule LinkedIn sans doublon.
