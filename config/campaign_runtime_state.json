@@ -1,6 +1,6 @@
 {
-  "version": "1.2",
-  "updated_at": "2026-09-11T15:45:22+02:00",
+  "version": "1.3",
+  "updated_at": "2026-09-11T16:03:00+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -137,7 +137,21 @@
         "reason": "HUMAN_REPLY_POSITIVE",
         "all_future_followups_cancelled": true
       }
-    ]
+    ],
+    "daily_action_window": {
+      "timezone": "Europe/Paris",
+      "acceptance_same_day_cutoff_exclusive": "16:30",
+      "daily_action_deadline_exclusive": "16:40",
+      "defer_after_cutoff_to": "NEXT_DAY_08:30",
+      "deferred_status": "DEFERRED_TO_NEXT_DAY_0830",
+      "hard_stop_from": "16:40",
+      "resume_order": [
+        "deferred_from_previous_day",
+        "initial_messages_due",
+        "followups_due_without_human_reply",
+        "new_invitations"
+      ]
+    }
   },
   "idempotency": {
     "key_fields": [
