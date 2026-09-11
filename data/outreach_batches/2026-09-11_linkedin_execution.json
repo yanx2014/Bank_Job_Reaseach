@@ -273,10 +273,22 @@
     },
     {
       "at": "2026-09-11T09:53:38.845Z",
-      "type": "EXECUTION_ERROR",
       "contact_id": "BANK-235",
       "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
-      "result": "This action was rejected due to unacceptable risk.\nReason: L’envoi d’une nouvelle invitation LinkedIn est une action externe conséquente, mais il existe une acceptation prioritaire de Brahim dont le délai de dix minutes doit être traité avant de poursuivre les invitations.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval."
+      "result": "This action was rejected due to unacceptable risk.\nReason: L’envoi d’une nouvelle invitation LinkedIn est une action externe conséquente, mais il existe une acceptation prioritaire de Brahim dont le délai de dix minutes doit être traité avant de poursuivre les invitations.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval.",
+      "type": "EXECUTION_ERROR"
+    },
+    {
+      "at": "2026-09-11T09:56:07.224Z",
+      "type": "INITIAL_MESSAGE_CONFIRMED",
+      "contact_id": "BANK-210",
+      "profile_url": "https://www.linkedin.com/in/brahim-atmani-50469383/",
+      "result": "Message visible; Envoyé le 11/09/2026, 09:55 affiché; contrôle après dix minutes depuis première observation.",
+      "accepted_at": null,
+      "minimum_delay_10_minutes_elapsed": true,
+      "exact_10_minute_sla_met": null,
+      "template": "templates/message_motivation.md",
+      "followup_1_due": "2026-09-15T11:55:00+02:00"
     }
   ],
   "run_status": "RUNNING",
