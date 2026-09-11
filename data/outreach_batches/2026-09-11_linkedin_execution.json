@@ -534,8 +534,113 @@
       "result": "Message initial visible dans le fil après envoi confirmé.",
       "template": "templates/message_motivation.md",
       "type": "INITIAL_MESSAGE_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:24:30.000Z",
+      "contact_id": "BANK-250",
+      "profile_url": "https://www.linkedin.com/in/aymeric-lucas-63619a28/",
+      "result": "Invitation sans note; statut En attente observé pour Aymeric LUCAS.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:25:44.114Z",
+      "contact_id": "BANK-253",
+      "profile_url": "https://www.linkedin.com/in/catherine-gu%C3%A9don-53b0b622/",
+      "result": "Invitation sans note; statut En attente observé pour Catherine Guédon.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:34:39.573Z",
+      "contact_id": "BANK-254",
+      "profile_url": "https://www.linkedin.com/in/christian-noumsi-63439294/",
+      "result": "Invitation sans note; statut En attente observé pour Christian Noumsi.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:34:39.573Z",
+      "contact_id": "BANK-259",
+      "profile_url": "https://www.linkedin.com/in/farid-diaf-6ba60272/",
+      "result": "Invitation sans note; statut En attente observé pour Farid Diaf.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:34:39.573Z",
+      "contact_id": "BANK-274",
+      "profile_url": "https://www.linkedin.com/in/latifa-b-5a7baa1b/",
+      "result": "Invitation sans note; statut En attente observé pour Latifa B..",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:27:56.912Z",
+      "contact_id": "BANK-275",
+      "profile_url": "https://www.linkedin.com/in/lotfi-zahir-6917a93b/",
+      "result": "Invitation sans note; statut En attente observé pour Lotfi ZAHIR.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:28:07.254Z",
+      "contact_id": "BANK-276",
+      "profile_url": "https://www.linkedin.com/in/madalina-j-16a70455/",
+      "result": "Invitation sans note; statut En attente observé pour Madalina J..",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:28:33.614Z",
+      "contact_id": "BANK-282",
+      "profile_url": "https://www.linkedin.com/in/morgane-merlaut-3a4aa7196/",
+      "result": "Invitation sans note; statut En attente observé pour Morgane MERLAUT.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:30:24.566Z",
+      "contact_id": "BANK-284",
+      "profile_url": "https://www.linkedin.com/in/noemie-hassan-a1b7013/",
+      "result": "Invitation sans note; statut En attente observé pour Noemie Hassan.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:29:23.716Z",
+      "contact_id": "BANK-287",
+      "profile_url": "https://www.linkedin.com/in/raymond-zingbe/",
+      "result": "Invitation sans note; statut En attente observé pour Raymond ZINGBE.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:33:05.127Z",
+      "contact_id": "BANK-288",
+      "profile_url": "https://www.linkedin.com/in/sandrine-d-moa/",
+      "result": "Invitation sans note; statut En attente observé pour Sandrine D..",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:30:43.797Z",
+      "contact_id": "BANK-292",
+      "profile_url": "https://www.linkedin.com/in/tom-senoyer-289a077b/",
+      "result": "Invitation sans note; statut En attente observé pour Tom Senoyer.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:33:57.544Z",
+      "contact_id": "BANK-296",
+      "profile_url": "https://www.linkedin.com/in/moumen-yosr/",
+      "result": "Invitation sans note; statut En attente observé pour Yosr Moumen.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:32:21.835Z",
+      "contact_id": "BANK-298",
+      "profile_url": "https://www.linkedin.com/in/amine-lakhrissi-a8402a200/",
+      "result": "Invitation sans note; statut En attente observé pour Amine Lakhrissi.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:34:39.573Z",
+      "contact_id": "BANK-295",
+      "profile_url": "https://www.linkedin.com/in/yassine-e-26306a22/",
+      "result": "LinkedIn exige l’adresse e-mail du membre; bouton Envoyer sans note désactivé. Aucun email disponible dans la ligne. Invitation non envoyée.",
+      "type": "INVITATION_BLOCKED_EMAIL_REQUIRED"
     }
   ],
-  "run_status": "RUNNING",
+  "run_status": "COMPLETED_49_OF_50_ONE_EMAIL_REQUIRED",
   "timezone": "Europe/Paris"
 }
