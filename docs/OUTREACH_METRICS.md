@@ -333,3 +333,11 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Retours de campagne nouveaux : 0 ; réponses humaines, absences et rebonds nouveaux : 0 / 0 / 0.
 - Aucun contact ni calendrier de relance modifié ; aucun lien ouvert ; Gmail non consulté.
 - Curseur Outlook avancé à `2026-09-11T13:41:31Z` ; métriques de campagne inchangées.
+
+## Contrôle Outlook — 11 septembre 2026 à 17 h 04
+
+- Fenêtre contrôlée après `2026-09-11T13:41:31Z` : 2 nouveaux messages Outlook examinés.
+- Messages exclus : une communication promotionnelle Dropcontact et une invitation INSEAD à une masterclass sur la finance durable ; aucun lien avec les candidatures bancaires.
+- Retours de campagne nouveaux : 0 ; réponses humaines, absences et rebonds nouveaux : 0 / 0 / 0.
+- Aucun contact ni calendrier de relance modifié ; aucun lien ouvert ; Gmail non consulté.
+- Curseur Outlook avancé à `2026-09-11T14:18:03Z` ; métriques de campagne inchangées.
