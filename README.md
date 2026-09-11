@@ -40,11 +40,15 @@ La source éditable des cinq variantes se trouve dans `cv/source/generate_cv_var
 - Le schéma des colonnes est documenté dans `docs/PERSONNALISATION_SCHEMA.md`.
 - Le modèle unique est `templates/message_motivation.md`.
 - Le CSV ne contient aucun message assemblé. Chaque ligne fournit uniquement
-  `variable1` à `variable5`, reliées aux placeholders correspondants.
+  `variable1` à `variable6`, reliées aux placeholders correspondants.
 - `scripts/generate_motivation_messages.py` assemble un message uniquement à
   la demande et impose trois paragraphes et 150 mots maximum.
 - Les 500 profils ont été vérifiés individuellement ; les captures factuelles
   sont conservées dans `research/linkedin_facts/`.
+
+`variable3` désigne le domaine réel du contact et `variable6` explique son
+importance pour le groupe, sans reprendre l'intitulé exact du poste du
+destinataire.
 
 État : 500 jeux de variables, 87 emails à confiance forte, 311 à confiance
 moyenne et 102 à confiance faible ou absents. Aucun message n'est stocké dans

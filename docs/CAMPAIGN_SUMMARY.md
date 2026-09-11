@@ -1,6 +1,6 @@
 # Synthèse de la campagne
 
-Date de contrôle : 2026-09-10
+Date de contrôle : 2026-09-11
 
 Le fichier contient 500 contacts qualifiés, et non 500 offres d'emploi actives.
 La colonne `Variante CV` constitue le regroupement opérationnel par famille de
@@ -27,7 +27,7 @@ réponse à une offre non vérifiée.
 | Société Générale | 8 | 69 | 23 | 100 |
 | **Total** | **87** | **311** | **102** | **500** |
 
-Les 500 lignes contiennent uniquement `variable1` à `variable5`. Les
+Les 500 lignes contiennent uniquement `variable1` à `variable6`. Les
 messages complets ont été retirés du CSV et sont reconstruits à la demande
 depuis `templates/message_motivation.md`. Aucun envoi n'est autorisé
 automatiquement ; la génération puis la validation humaine sont obligatoires.

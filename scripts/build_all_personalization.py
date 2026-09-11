@@ -42,6 +42,14 @@ FAMILIES = {
     "transformation": {"title": "Business Analyst Transformation & Opérations", "domain": "la transformation des processus bancaires", "vertical": "Transformation et opérations bancaires", "issue": "Clarifier les processus, réduire les tâches manuelles et sécuriser l'adoption de solutions utiles aux équipes métier.", "pdf": "transformation_operations.pdf"},
 }
 
+IMPORTANCE_BY_VARIANT = {
+    "finance_risques": "fiabiliser le pilotage financier et renforcer la maîtrise des risques",
+    "risk_data": "donner aux équipes une vision fiable des risques et sécuriser leurs décisions",
+    "paiements": "garantir des paiements fiables, fluides et sûrs pour les clients",
+    "transformation": "rendre les opérations plus fiables et accompagner la transformation",
+    "risques_operationnels": "prévenir les incidents et renforcer la résilience des activités",
+}
+
 
 def norm(value: object) -> str:
     text = unicodedata.normalize("NFKD", str(value or ""))
@@ -122,27 +130,29 @@ def profile_claim(contact: str, role: str, activity_name: str, evidence: str) ->
 
 
 def message_variables(
-    role: str, activity_name: str, family: dict, group_name: str, first: str
-) -> tuple[str, str, str, str, str]:
-    role_short = role if len(role) <= 76 else role[:73].rsplit(" ", 1)[0] + "…"
-    introduction = (
-        f"Votre travail sur {activity_name.lower()} chez {group_name}, notamment "
-        f"dans votre fonction de {role_short}, a retenu mon attention. Je "
-        "m’intéresse particulièrement aux sujets concrets que votre équipe "
-        "traite et à leur impact sur les opérations."
-    )
+    variant: str, family: dict, group_name: str, first: str
+) -> tuple[str, str, str, str, str, str]:
     experience = (
-        "Chez Safran, j’ai travaillé deux ans à l’interface entre les équipes "
-        "métier et la data, en automatisant des traitements et en fiabilisant "
-        "des reportings. Avec Technfirms, j’ai également conçu des agents IA "
-        f"et mené des analyses de marché. Ces acquis me semblent utiles pour {family['domain']}."
+        "Chez Safran, j’ai travaillé deux ans entre métier et data, en "
+        "automatisant des traitements et en fiabilisant des "
+        "reportings. Chez Technfirms, j’ai conçu des agents IA et mené des "
+        "analyses de marché. Ces compétences transférables me semblent utiles "
+        f"pour {family['domain']}."
     )
     invitation = (
-        "Je serais heureux d’échanger quinze minutes avec vous pour comprendre "
-        "vos priorités et voir comment je pourrais contribuer à votre équipe. "
-        "Seriez-vous disponible prochainement ?"
+        "Je serais ravi d’échanger quinze minutes avec vous pour comprendre vos "
+        "priorités et voir comment je pourrais contribuer à votre équipe. "
+        "Auriez-vous un créneau prochainement ?"
     )
-    return family["title"], first, introduction, experience, invitation
+    importance = IMPORTANCE_BY_VARIANT[variant]
+    return (
+        family["title"],
+        first,
+        family["domain"],
+        experience,
+        invitation,
+        f"{importance} au sein de {group_name}",
+    )
 
 
 def email_maps() -> tuple[dict[str, dict], dict[str, dict]]:
@@ -187,7 +197,7 @@ def main() -> None:
         profile_fact, confidence = profile_claim(row["Contact"], role, activity_name, evidence)
         first = first_name(row["Contact"])
         variables = message_variables(
-            role, activity_name, family, row["Périmètre de recherche"], first
+            variant, family, row["Groupe bancaire"], first
         )
         email = email_evidence(row, base_emails, strong_emails)
         role_short = role if len(role) <= 92 else role[:89].rsplit(" ", 1)[0] + "…"
@@ -200,7 +210,8 @@ def main() -> None:
             "Date vérification personnalisation": VERIFIED_ON, "Confiance personnalisation": confidence,
             "variable1": variables[0], "variable2": variables[1],
             "variable3": variables[2], "variable4": variables[3],
-            "variable5": variables[4], "Angle message": "intérêt, compétences transférables, invitation",
+            "variable5": variables[4], "variable6": variables[5],
+            "Angle message": "intérêt, compétences transférables, invitation",
             "Preuve LinkedIn brute": evidence[:700],
             "Statut vérification profil": clean(fact.get("verification_status") or "PAGE_READ"),
             "Identifiant brouillon": f"BANK-{idx:03d}", "Type de candidature": "Spontanée",

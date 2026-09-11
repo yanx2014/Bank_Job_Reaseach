@@ -10,8 +10,8 @@ d'enrichissement et d'audit.
 ## 2. Preuves et personnalisation
 
 Chaque contact possède une URL LinkedIn, un rôle observé, une preuve brute, une
-verticale, un enjeu, deux sources datées et un niveau de confiance. Cinq
-colonnes, `variable1` à `variable5`, portent les seuls éléments destinés au
+verticale, un enjeu, deux sources datées et un niveau de confiance. Six
+colonnes, `variable1` à `variable6`, portent les seuls éléments destinés au
 template. Aucun message complet n'est conservé dans le CSV.
 
 ## 3. Choix du CV
@@ -23,9 +23,11 @@ Transformation des opérations. Le nom du PDF est inscrit dans chaque ligne.
 ## 4. Message
 
 `templates/message_motivation.md` contient les placeholders `[variable1]` à
-`[variable5]`. Le générateur remplace les placeholders à la demande, impose
+`[variable6]`. Le générateur remplace les placeholders à la demande, impose
 trois paragraphes et 150 mots maximum, contrôle le CV et interdit toute variable
-non résolue. La commande suivante crée des fichiers Markdown séparés, sans
+non résolue. Le premier paragraphe associe le domaine réel du contact à son
+importance pour le groupe sans citer son poste exact. La commande suivante crée
+des fichiers Markdown séparés, sans
 interaction avec une messagerie :
 
 ```bash
@@ -52,4 +54,5 @@ python scripts/validate_campaign.py
 ```
 
 Le contrôle vérifie les 500 ID, les champs obligatoires, le nombre de mots, les
-CV, les dossiers d'entretien, les variables non résolues et la barrière d'envoi.
+CV, les dossiers d'entretien, les variables non résolues, l'absence du poste
+exact dans l'introduction et la barrière d'envoi.

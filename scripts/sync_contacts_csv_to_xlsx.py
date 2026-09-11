@@ -56,6 +56,7 @@ def format_template_variables(sheet, headers: list[str], target_rows: int) -> No
         "variable3": 52,
         "variable4": 52,
         "variable5": 44,
+        "variable6": 48,
     }
     for field, width in widths.items():
         column_index = headers.index(field) + 1

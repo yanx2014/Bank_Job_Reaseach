@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Remplace les messages assemblés du CSV par cinq variables de template."""
+"""Remplace les messages assemblés du CSV par six variables de template."""
 
 from __future__ import annotations
 
@@ -24,17 +24,27 @@ REMOVED_COLUMNS = {
     "Validation message",
 }
 
+IMPORTANCE_BY_VARIANT = {
+    "finance_risques": (
+        "fiabiliser le pilotage financier et renforcer la maîtrise des risques"
+    ),
+    "risk_data": (
+        "donner aux équipes une vision fiable des risques et sécuriser leurs décisions"
+    ),
+    "paiements": (
+        "garantir des paiements fiables, fluides et sûrs pour les clients"
+    ),
+    "transformation": (
+        "rendre les opérations plus fiables et accompagner la transformation"
+    ),
+    "risques_operationnels": (
+        "prévenir les incidents et renforcer la résilience des activités"
+    ),
+}
+
 
 def clean(value: object) -> str:
     return re.sub(r"\s+", " ", str(value or "")).strip()
-
-
-def shorten(value: str, limit: int) -> str:
-    value = clean(value)
-    if len(value) <= limit:
-        return value
-    shortened = value[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:-")
-    return shortened + "…"
 
 
 def first_name(row: dict[str, str]) -> str:
@@ -47,34 +57,33 @@ def first_name(row: dict[str, str]) -> str:
 
 def variables_for(row: dict[str, str]) -> dict[str, str]:
     target = clean(row.get("Fonction ciblée")) or "Business Analyst"
-    group = clean(row.get("Périmètre de recherche") or row.get("Groupe bancaire"))
-    activity = clean(row.get("Verticale / activité") or row.get("Domaine ciblé"))
-    role = shorten(clean(row.get("Fonction déclarée sur LinkedIn")), 80)
+    group = clean(row.get("Groupe bancaire") or row.get("Périmètre de recherche"))
+    activity = clean(row.get("Verticale / activité"))
     domain = clean(row.get("Domaine ciblé")) or activity.lower()
-
-    role_clause = f", notamment dans votre fonction de {role}" if role else ""
-    variable3 = (
-        f"Votre travail sur {activity.lower()} chez {group}{role_clause}, "
-        "a retenu mon attention. Je m’intéresse particulièrement aux sujets "
-        "concrets que votre équipe traite et à leur impact sur les opérations."
+    variant = clean(row.get("Variante CV"))
+    importance = IMPORTANCE_BY_VARIANT.get(
+        variant,
+        "améliorer la fiabilité des opérations et soutenir les priorités du groupe",
     )
     variable4 = (
-        "Chez Safran, j’ai travaillé deux ans à l’interface entre les équipes "
-        "métier et la data, en automatisant des traitements et en fiabilisant "
-        "des reportings. Avec Technfirms, j’ai également conçu des agents IA "
-        f"et mené des analyses de marché. Ces acquis me semblent utiles pour {domain}."
+        "Chez Safran, j’ai travaillé deux ans entre métier et data, en "
+        "automatisant des traitements et en fiabilisant des "
+        "reportings. Chez Technfirms, j’ai conçu des agents IA et mené des "
+        "analyses de marché. Ces compétences transférables me semblent utiles "
+        f"pour {domain}."
     )
     variable5 = (
-        "Je serais heureux d’échanger quinze minutes avec vous pour comprendre "
-        "vos priorités et voir comment je pourrais contribuer à votre équipe. "
-        "Seriez-vous disponible prochainement ?"
+        "Je serais ravi d’échanger quinze minutes avec vous pour comprendre vos "
+        "priorités et voir comment je pourrais contribuer à votre équipe. "
+        "Auriez-vous un créneau prochainement ?"
     )
     return {
         "variable1": target,
         "variable2": first_name(row),
-        "variable3": variable3,
+        "variable3": domain,
         "variable4": variable4,
         "variable5": variable5,
+        "variable6": f"{importance} au sein de {group}",
     }
 
 
@@ -97,7 +106,9 @@ def main() -> None:
         source_fields = list(reader.fieldnames or [])
 
     fields = [field for field in source_fields if field not in REMOVED_COLUMNS]
-    for field in ("variable1", "variable2", "variable3", "variable4", "variable5"):
+    for field in (
+        "variable1", "variable2", "variable3", "variable4", "variable5", "variable6"
+    ):
         if field not in fields:
             fields.append(field)
 

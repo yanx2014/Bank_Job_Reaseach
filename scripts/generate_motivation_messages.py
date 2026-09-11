@@ -15,7 +15,7 @@ CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
 TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
 CV_DIR = ROOT / "cv" / "pdf"
 MAX_WORDS = 150
-VARIABLE_FIELDS = tuple(f"variable{i}" for i in range(1, 6))
+VARIABLE_FIELDS = tuple(f"variable{i}" for i in range(1, 7))
 FORBIDDEN_CSV_FIELDS = {
     "Message de motivation final",
     "Objet email",
@@ -49,10 +49,11 @@ def body_paragraphs(message: str) -> list[str]:
 
 
 def validate_template(template: str) -> None:
-    if placeholders(template) != list(VARIABLE_FIELDS):
+    found = placeholders(template)
+    if len(found) != len(VARIABLE_FIELDS) or set(found) != set(VARIABLE_FIELDS):
         raise ValueError(
-            "Le template doit contenir exactement [variable1] à [variable5], "
-            "dans cet ordre."
+            "Le template doit contenir exactement une fois chaque placeholder "
+            "de [variable1] à [variable6]."
         )
 
 
@@ -68,6 +69,10 @@ def validate_row(row: dict[str, str], message: str) -> list[str]:
         not paragraph.strip() for paragraph in body_paragraphs(message)
     ):
         errors.append("Le corps doit contenir exactement trois paragraphes")
+    introduction = body_paragraphs(message)[0] if body_paragraphs(message) else ""
+    exact_role = row.get("Fonction déclarée sur LinkedIn", "").strip()
+    if exact_role and len(exact_role) >= 10 and exact_role.casefold() in introduction.casefold():
+        errors.append("L’introduction ne doit pas citer le poste exact du destinataire")
     cv_name = row.get("Nom fichier CV", "").strip()
     if not cv_name or not (CV_DIR / cv_name).is_file():
         errors.append("Fichier CV introuvable")

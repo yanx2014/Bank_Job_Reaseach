@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
 TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
-VARIABLES = tuple(f"variable{i}" for i in range(1, 6))
+VARIABLES = tuple(f"variable{i}" for i in range(1, 7))
 MAX_WORDS = 150
 FORBIDDEN = {
     "Message de motivation final", "Objet email", "Nombre de mots",
@@ -38,8 +38,9 @@ def word_count(message: str) -> int:
 
 def main() -> None:
     template = TEMPLATE_PATH.read_text(encoding="utf-8")
-    if re.findall(r"\[(variable\d+)\]", template) != list(VARIABLES):
-        raise SystemExit("Template invalide : cinq variables numérotées attendues")
+    placeholders = re.findall(r"\[(variable\d+)\]", template)
+    if len(placeholders) != len(VARIABLES) or set(placeholders) != set(VARIABLES):
+        raise SystemExit("Template invalide : six variables numérotées attendues")
     with CSV_PATH.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
         rows = list(reader)
@@ -63,6 +64,10 @@ def main() -> None:
         blocks = message.split("\n\n")
         if len(blocks) < 6 or any(not block.strip() for block in blocks[2:5]):
             errors.append(f"ID {row['ID']} : trois paragraphes attendus")
+        introduction = blocks[2] if len(blocks) > 2 else ""
+        exact_role = row.get("Fonction déclarée sur LinkedIn", "").strip()
+        if exact_role and len(exact_role) >= 10 and exact_role.casefold() in introduction.casefold():
+            errors.append(f"ID {row['ID']} : poste exact cité dans l’introduction")
         if not (ROOT / "cv" / "pdf" / row.get("Nom fichier CV", "")).is_file():
             errors.append(f"ID {row['ID']} : CV absent")
         if not (ROOT / row.get("Dossier entretien", "")).is_file():
