@@ -182,10 +182,17 @@
     },
     {
       "at": "2026-09-11T09:46:29.664Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-218",
       "profile_url": "https://www.linkedin.com/in/hajar-nakiri-b62b0983/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Hajar Nakiri\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Hajar Nakiri\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:46:39.799Z",
+      "type": "EXECUTION_ERROR",
+      "contact_id": "BANK-220",
+      "profile_url": "https://www.linkedin.com/in/jeanyveseboua/",
+      "result": "Error: Timed out after 3000ms waiting for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]: Runtime.evaluate timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed.\nwaiting on click for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]\nLocator diagnostics: {\"kind\":\"action_failed\",\"action\":\"click\",\"locator\":\"internal:role=region[name=\\\"Contenu principal\\\"s] >> internal:role=button[name=\\\"Plus\\\"s]\",\"matchCount\":1,\"matches\":[{\"ariaLabel\":null,\"disabled\":false,\"role\":null,\"tag\":\"button\",\"text\":\"Plus\",\"type\":\"button\",\"visible\":true}],\"visibleCount\":1,\"truncated\":false}"
     }
   ],
   "run_status": "RUNNING",
