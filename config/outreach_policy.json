@@ -1,0 +1,122 @@
+{
+  "version": "1.0",
+  "timezone": "Europe/Paris",
+  "campaign_deadline": "2026-09-17T16:00:00+02:00",
+  "population": {
+    "total_contacts": 500,
+    "email_nonempty": 418,
+    "email_blank_linkedin": 82
+  },
+  "routing": {
+    "email": "Toute ligne dont la colonne Email est non vide, indépendamment du niveau de confiance. Le contrôle de format et les protections anti-rebond restent actifs.",
+    "linkedin": "Uniquement les lignes dont la colonne Email est littéralement vide."
+  },
+  "email": {
+    "mailboxes": [
+      "Gmail",
+      "Outlook"
+    ],
+    "per_mailbox_daily_ramp": [
+      10,
+      20,
+      40,
+      50
+    ],
+    "steady_state_daily_cap_per_mailbox": 50,
+    "counting_window": "rolling_24_hours",
+    "no_concurrent_sends": true,
+    "batch_size_per_mailbox": 10,
+    "weekday_batch_times": [
+      "08:20",
+      "09:20",
+      "10:20",
+      "13:40",
+      "14:40"
+    ],
+    "saturday_batch_times": [
+      "09:30",
+      "10:45"
+    ],
+    "sunday_batch_times": [
+      "17:30",
+      "18:30",
+      "19:30",
+      "20:30"
+    ],
+    "thread_rule": "Toute relance part de la même mailbox et du même fil que le message initial.",
+    "stop_on_human_reply": true,
+    "follow_up_1": "48 heures ouvrées après l’envoi initial",
+    "follow_up_2": "48 heures ouvrées après Follow-up 1"
+  },
+  "linkedin": {
+    "daily_invitation_cap": 50,
+    "initial_invitation_has_note": false,
+    "batch_times": [
+      "12:15",
+      "17:30"
+    ],
+    "route_only_when_email_blank": true,
+    "stop_on_platform_warning_captcha_or_restriction": true
+  },
+  "safety": {
+    "idempotency_required": true,
+    "stop_on_auth_or_provider_limit": true,
+    "pause_if_hard_bounce_rate_reaches": 0.05,
+    "hard_bounce_minimum_sample": 20,
+    "automatic_reply_does_not_count_as_human_reply": true,
+    "no_automatic_click_on_verification_links": true
+  },
+  "metrics": {
+    "mailbox_display_order": "Gmail / Outlook",
+    "delimiter": " / ",
+    "examples": [
+      "Emails envoyés : 10 / 0",
+      "Plafond du jour : 10 / 10"
+    ]
+  },
+  "planned_initial_contact_schedule": [
+    {
+      "date": "2026-09-11",
+      "email_gmail": 10,
+      "email_outlook": 10,
+      "email_total": 20,
+      "linkedin_total": 50,
+      "note": "Les 10 Gmail et 5 invitations LinkedIn du pilote sont inclus."
+    },
+    {
+      "date": "2026-09-12",
+      "email_gmail": 20,
+      "email_outlook": 20,
+      "email_total": 40,
+      "linkedin_total": 0
+    },
+    {
+      "date": "2026-09-13",
+      "email_gmail": 40,
+      "email_outlook": 40,
+      "email_total": 80,
+      "linkedin_total": 0
+    },
+    {
+      "date": "2026-09-14",
+      "email_gmail": 50,
+      "email_outlook": 50,
+      "email_total": 100,
+      "linkedin_total": 32
+    },
+    {
+      "date": "2026-09-15",
+      "email_gmail": 50,
+      "email_outlook": 50,
+      "email_total": 100,
+      "linkedin_total": 0
+    },
+    {
+      "date": "2026-09-16",
+      "email_gmail": 39,
+      "email_outlook": 39,
+      "email_total": 78,
+      "linkedin_total": 0
+    }
+  ]
+}
