@@ -32,3 +32,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - BANK-218 — Hajar Nakiri — profil vérifié : https://www.linkedin.com/in/hajar-nakiri-b62b0983/ — message personnalisé envoyé et visible dans le fil à 11:27 dans l’interface LinkedIn.
 - Aucun CAPTCHA, avertissement, restriction ni réponse humaine observé pendant ces deux envois.
 - Compteur consolidé : 6 / 6 messages initiaux après acceptation ; file prioritaire vide.
+
+
+## Contrôle des retours Outlook — 2026-09-11T13:41:32+02:00
+
+- Reprise sûre depuis le dernier contrôle documenté `2026-09-11T09:12:51.848Z`, car `outlook_last_processed_received_at` était nul.
+- Trois messages postérieurs inspectés et exclus comme hors campagne : rappel INSEAD, création du compte candidat Crédit Mutuel Arkéa et confirmation de modification de mot de passe.
+- Aucun retour humain, absence automatique, rebond, accusé ou rejet lié aux contacts `BANK-001` à `BANK-020`.
+- Aucun statut de contact ni calendrier de relance modifié ; aucune bascule LinkedIn nécessaire.
+- Aucun lien cliqué et aucun accès Gmail.
+- Curseur persistant : reçu à `2026-09-11T09:18:10Z`, identifiant Outlook `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5BhvqAAAA`.
