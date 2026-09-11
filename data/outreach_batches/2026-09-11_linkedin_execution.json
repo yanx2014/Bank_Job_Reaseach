@@ -677,8 +677,35 @@
         "BANK-218"
       ],
       "result": "Messages validés échus mais non saisis et non envoyés: le navigateur impose une confirmation humaine au moment d'une communication représentative et de la transmission des coordonnées contenues dans le modèle. Exécution arrêtée sans contournement; résultat certain: aucun message envoyé."
+    },
+    {
+      "type": "INITIAL_MESSAGE_CONFIRMED",
+      "at": "2026-09-11T11:28:12.831Z",
+      "displayed_send_time": "11:27",
+      "contact_id": "BANK-115",
+      "name": "Essi King",
+      "profile_url": "https://www.linkedin.com/in/essi-king-106a1b9/",
+      "first_observed_at": "2026-09-11T10:21:18.632Z",
+      "earliest_safe_message_at": "2026-09-11T10:31:18.632Z",
+      "minimum_delay_respected": true,
+      "result": "Message personnalisé visible dans le fil LinkedIn",
+      "confirmation": "USER_ACTION_TIME_CONFIRMATION_RECEIVED"
+    },
+    {
+      "type": "INITIAL_MESSAGE_CONFIRMED",
+      "at": "2026-09-11T11:28:12.831Z",
+      "displayed_send_time": "11:27",
+      "contact_id": "BANK-218",
+      "name": "Hajar Nakiri",
+      "profile_url": "https://www.linkedin.com/in/hajar-nakiri-b62b0983/",
+      "first_observed_at": "2026-09-11T10:21:18.632Z",
+      "earliest_safe_message_at": "2026-09-11T10:31:18.632Z",
+      "minimum_delay_respected": true,
+      "result": "Message personnalisé visible dans le fil LinkedIn",
+      "confirmation": "USER_ACTION_TIME_CONFIRMATION_RECEIVED"
     }
   ],
-  "run_status": "PAUSED_ACTION_CONFIRMATION_REQUIRED",
-  "timezone": "Europe/Paris"
+  "run_status": "COMPLETED_MESSAGES_CONFIRMED",
+  "timezone": "Europe/Paris",
+  "updated_at": "2026-09-11T11:28:12.831Z"
 }
