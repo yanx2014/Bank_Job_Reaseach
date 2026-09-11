@@ -133,10 +133,17 @@
     },
     {
       "at": "2026-09-11T09:40:17.976Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-210",
       "profile_url": "https://www.linkedin.com/in/brahim-atmani-50469383/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Brahim ATMANI\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Brahim ATMANI\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:41:02.134Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-213",
+      "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Divyanshu Gupta\":"
     }
   ],
   "timezone": "Europe/Paris"
