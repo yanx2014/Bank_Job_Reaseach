@@ -302,3 +302,12 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Fil Mehdi : aucun message antérieur ni réponse humaine observé ; destinataire exact confirmé.
 - Résultat : 0 envoi pendant ce contrôle ; 6 messages initiaux / 7 acceptations.
 - État : message initial de Mehdi échu, en attente d’une confirmation au moment de l’action ; aucun texte saisi et aucun envoi tenté.
+
+
+## Contrôle Outlook — 11 septembre 2026 à 14 h 58
+
+- Fenêtre contrôlée après `2026-09-11T09:18:10Z` : 1 nouveau message Outlook examiné.
+- Message exclu : IELTS Advantage — contenu promotionnel sans lien avec les candidatures bancaires.
+- Retours de campagne nouveaux : 0 ; réponses humaines, absences et rebonds nouveaux : 0 / 0 / 0.
+- Aucun contact ni calendrier de relance modifié ; aucun lien ouvert ; Gmail non consulté.
+- Curseur Outlook avancé à `2026-09-11T12:24:59Z` ; métriques de campagne inchangées.
