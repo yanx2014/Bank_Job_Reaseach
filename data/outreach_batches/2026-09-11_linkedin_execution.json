@@ -340,10 +340,17 @@
     },
     {
       "at": "2026-09-11T10:04:26.072Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-236",
       "profile_url": "https://www.linkedin.com/in/souhaib-marzouki-6ba4536a/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Souhaib MARZOUKI\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Souhaib MARZOUKI\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:05:23.148Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-240",
+      "profile_url": "https://www.linkedin.com/in/v%C3%A9ronique-dal-5a25301b9/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Véronique DAL\":"
     }
   ],
   "run_status": "RUNNING",
