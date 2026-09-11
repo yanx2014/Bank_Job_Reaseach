@@ -3,9 +3,9 @@
   "timezone": "Europe/Paris",
   "channel": "LinkedIn",
   "daily_cap": 50,
-  "already_sent_today": 5,
-  "remaining_authorized_today": 45,
-  "status": "BLOCKED_NO_INVITATION_CAPABILITY",
+  "already_sent_today": 30,
+  "remaining_authorized_today": 20,
+  "status": "RUNNING_PRIORITY_MESSAGES_FIRST",
   "batches": [
     {
       "time": "12:15",
@@ -339,5 +339,41 @@
   ],
   "daily_cutoff_exclusive": "15:00",
   "automation_enabled": false,
-  "blocker": "Le connecteur LinkedIn disponible expose la recherche de profils mais aucune action d’invitation ni lecture des invitations envoyées. Anciennes tâches 12:15 et 17:30 suspendues. Horaires demandés non actifs."
+  "blocker": "Le connecteur LinkedIn disponible expose la recherche de profils mais aucune action d’invitation ni lecture des invitations envoyées. Anciennes tâches 12:15 et 17:30 suspendues. Horaires demandés non actifs.",
+  "execution_log": "data/outreach_batches/2026-09-11_linkedin_execution.json",
+  "initial_pilot_sent": 5,
+  "fallback_invalid_email_ids": [
+    "BANK-002",
+    "BANK-006",
+    "BANK-011",
+    "BANK-012"
+  ],
+  "sent_in_current_execution": [
+    "BANK-002",
+    "BANK-006",
+    "BANK-011",
+    "BANK-012",
+    "BANK-089",
+    "BANK-169",
+    "BANK-173",
+    "BANK-175",
+    "BANK-180",
+    "BANK-203",
+    "BANK-204",
+    "BANK-206",
+    "BANK-210",
+    "BANK-213",
+    "BANK-215",
+    "BANK-218",
+    "BANK-220",
+    "BANK-223",
+    "BANK-225",
+    "BANK-226",
+    "BANK-227",
+    "BANK-229",
+    "BANK-230",
+    "BANK-232",
+    "BANK-233"
+  ],
+  "batch_schedule_note": "Les lots historiques ci-dessous sont la planification initiale; consulter le journal réel avant tout envoi. Les rebonds invalides consomment le même quota, aucun doublon."
 }
