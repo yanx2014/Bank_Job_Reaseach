@@ -86,6 +86,10 @@ contrôle global est disponible avec `python scripts/validate_campaign.py`.
 - La partie consacrée au parcours reste stable à 75–85 %, tandis que l’entreprise, les besoins de l’offre, la preuve pertinente et la contribution sont personnalisés.
 - Chaque offre doit être lue intégralement avant génération ; aucune lettre finale n’est stockée dans le CSV des contacts.
 
+## Règles du workflow de candidature
+
+La procédure canonique est documentée dans `docs/candidature_workflow/REGLES_CANDIDATURES_PERSONNALISEES.md`. Elle couvre la qualification des offres, l’adaptation du CV et de la lettre, la sécurité des connexions, les alertes et les validations obligatoires avant transmission et envoi.
+
 ## Préparation aux entretiens
 
 La politique de recherche et la structure des dossiers sont définies dans `docs/INTERVIEW_RESEARCH_POLICY.md`. Les 25 PDF sont rangés dans `interview/` par périmètre bancaire et famille de métier.
