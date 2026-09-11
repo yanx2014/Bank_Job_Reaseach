@@ -283,3 +283,13 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - BANK-115 — Essi King : destinataire et relation vérifiés, fil vide contrôlé, message personnalisé envoyé et visible dans la conversation LinkedIn.
 - BANK-218 — Hajar Nakiri : destinataire et relation vérifiés, fil vide contrôlé, message personnalisé envoyé et visible dans la conversation LinkedIn.
 - Résultat consolidé : 6 / 6 messages initiaux envoyés après les six acceptations confirmées ; aucune action prioritaire restante.
+
+
+## Contrôle Outlook — 11 septembre 2026 à 13 h 41
+
+- Fenêtre reprise après le dernier contrôle documenté du 11 septembre à 09:12:51 UTC, le curseur enregistré étant encore nul.
+- 3 nouveaux messages Outlook examinés ; 0 retour lié aux 20 candidatures de la campagne.
+- Les 3 messages exclus concernent INSEAD et la création/modification du compte candidat Crédit Mutuel Arkéa ; ils ne modifient aucun contact ni aucune relance.
+- Réponses humaines, absences et rebonds nouveaux : 0 / 0 / 0.
+- Aucun lien de vérification ouvert ; Gmail non consulté.
+- Curseur Outlook avancé à `2026-09-11T09:18:10Z` ; métriques de campagne inchangées.
