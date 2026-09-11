@@ -8,10 +8,10 @@
 
 | Indicateur | Résultat | Comparaison au total |
 |---|---:|---:|
-| Contacts approchés, tous canaux | 46 | 46 / 500 (9,2 %) |
+| Contacts approchés, tous canaux | 51 | 51 / 500 (10,2 %) |
 | Emails initiaux envoyés | 20 | 20 / 500 (4,0 %) |
-| Invitations LinkedIn envoyées | 30 | 30 / 500 (6,0 %) |
-| Contacts ayant reçu un vrai message | 22 | 22 / 500 (4,4 %) |
+| Invitations LinkedIn envoyées | 35 | 35 / 500 (7,0 %) |
+| Contacts ayant reçu un vrai message | 23 | 23 / 500 (4,6 %) |
 | Réponses reçues | 0 | 0,0 % des messages |
 | Mises en relation / redirections obtenues | 0 | 0,0 % des messages |
 | Entretiens obtenus | 0 | 0,0 % des messages |
@@ -65,9 +65,9 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
-| Invitations envoyées — email vide / invalide confirmé | 26 / 4 | 30 / 50 du quota du jour |
-| Invitations acceptées | 3 confirmées | 3 / 30 (10,0 %) |
-| Messages de motivation envoyés après acceptation | 2 | 2 / 3 acceptations |
+| Invitations envoyées — email vide / invalide confirmé | 31 / 4 | 35 / 50 du quota du jour |
+| Invitations acceptées | 4 confirmées | 4 / 35 (11,4 %) |
+| Messages de motivation envoyés après acceptation | 3 | 3 / 4 acceptations |
 | Réponses aux messages | 0 | Non applicable |
 | Follow-up 1 envoyés | 0 | Non applicable |
 | Follow-up 2 envoyés | 0 | Non applicable |
@@ -84,7 +84,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 Après acceptation : les messages initiaux échus sont prioritaires sur les invitations. Le suivi horaire est actif via le navigateur cloud, mais ne garantit pas un déclenchement exactement dix minutes après acceptation. Conserver séparément l'heure réelle d'acceptation et l'heure de détection. Relances après 48 heures excluant samedi et dimanche depuis l'envoi réel précédent, uniquement sans réponse humaine.
 
-**Reliquat du jour :** 20 invitations ; 30 / 50 confirmées. Envois en cours, avec priorité aux messages après acceptation. Deux messages confirmés (David DIGRIDI, Brahim ATMANI), Dorian Beuscart accepté et en attente du délai minimum. Journal : data/outreach_batches/2026-09-11_linkedin_execution.json. Les quatre adresses invalides ont reçu leur invitation sans note. Un même contact déjà approché par email n'est pas recompté dans le total unique.
+**Reliquat du jour :** 15 invitations ; 35 / 50 confirmées. Trois messages confirmés : David DIGRIDI, Brahim ATMANI et Dorian Beuscart. Souhaib MARZOUKI accepté, message prioritaire à envoyer dès le délai minimal vérifiable écoulé. Le contrôle automatique impose une pause des invitations pendant cette attente. Journal : data/outreach_batches/2026-09-11_linkedin_execution.json.
 
 ## Capacité et échéance
 
