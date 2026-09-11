@@ -167,13 +167,20 @@
       "type": "INITIAL_MESSAGE_CONFIRMED"
     },
     {
-      "at": "2026-09-11T09:45:02.448Z",
-      "type": "ACCEPTANCE_OBSERVED",
-      "contact_id": "BANK-210",
       "accepted_at": null,
+      "at": "2026-09-11T09:45:02.448Z",
+      "contact_id": "BANK-210",
       "earliest_safe_message_at": "2026-09-11T09:55:02.448Z",
-      "result": "Brahim ATMANI a accepté de rejoindre votre réseau, visible sur la page Réseau. Heure exacte non affichée; ne pas assimiler détection et acceptation."
+      "result": "Brahim ATMANI a accepté de rejoindre votre réseau, visible sur la page Réseau. Heure exacte non affichée; ne pas assimiler détection et acceptation.",
+      "type": "ACCEPTANCE_OBSERVED"
+    },
+    {
+      "at": "2026-09-11T09:46:12.335Z",
+      "type": "AUTOMATION_UPDATED",
+      "automation_id": "6aa3b0916ed4819195e7d575d189e5a4",
+      "result": "Suivi horaire actif; messages échus prioritaires; délai exact dix minutes non garanti."
     }
   ],
-  "timezone": "Europe/Paris"
+  "timezone": "Europe/Paris",
+  "run_status": "RUNNING"
 }
