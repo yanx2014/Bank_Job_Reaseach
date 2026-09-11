@@ -8,10 +8,10 @@
 
 | Indicateur | Résultat | Comparaison au total |
 |---|---:|---:|
-| Contacts approchés, tous canaux | 25 | 5,0 % des 500 |
-| Emails initiaux envoyés | 20 | 4,0 % des 500 |
-| Invitations LinkedIn envoyées | 5 | 1,0 % des 500 |
-| Contacts ayant reçu un vrai message | 20 | 4,0 % des 500 |
+| Contacts approchés, tous canaux | 46 | 46 / 500 (9,2 %) |
+| Emails initiaux envoyés | 20 | 20 / 500 (4,0 %) |
+| Invitations LinkedIn envoyées | 30 | 30 / 500 (6,0 %) |
+| Contacts ayant reçu un vrai message | 22 | 22 / 500 (4,4 %) |
 | Réponses reçues | 0 | 0,0 % des messages |
 | Mises en relation / redirections obtenues | 0 | 0,0 % des messages |
 | Entretiens obtenus | 0 | 0,0 % des messages |
@@ -39,17 +39,17 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 | ID | Destinataire | Statut | Follow-up 1 | Follow-up 2 |
 |---|---|---|---|---|
 | BANK-001 | Sophie Paul | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
-| BANK-002 | Areta Elice | Adresse invalide — LinkedIn en attente | Suspendue / arrêtée | Non planifiée |
+| BANK-002 | Areta Elice | Adresse invalide — invitation LinkedIn envoyée | Suspendue / arrêtée | Non planifiée |
 | BANK-003 | Domenico Sandroni | Absence automatique — relances suspendues | Suspendue / arrêtée | Non planifiée |
 | BANK-004 | Haitham Saddiki | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-005 | Avila Breme | Absence automatique — relances suspendues | Au plus tôt 15 sept., sous réserve de retour | Non planifiée |
-| BANK-006 | Gabriel Arnoux | Adresse invalide — LinkedIn en attente | Suspendue / arrêtée | Non planifiée |
+| BANK-006 | Gabriel Arnoux | Adresse invalide — invitation LinkedIn envoyée | Suspendue / arrêtée | Non planifiée |
 | BANK-007 | Stéphanie Lasne | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-008 | Erwan Wagner | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-009 | Kevin Khammy | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-010 | Jocelyn Brun | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
-| BANK-011 | Marie-Eve Lamartinière | Adresse invalide — LinkedIn en attente | Suspendue / arrêtée | Non planifiée |
-| BANK-012 | Filipe De Oliveira | Adresse invalide — LinkedIn en attente | Suspendue / arrêtée | Non planifiée |
+| BANK-011 | Marie-Eve Lamartinière | Adresse invalide — invitation LinkedIn envoyée | Suspendue / arrêtée | Non planifiée |
+| BANK-012 | Filipe De Oliveira | Adresse invalide — invitation LinkedIn envoyée | Suspendue / arrêtée | Non planifiée |
 | BANK-013 | Claire Krug | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-014 | Jean Heang | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-015 | Ozge Korukmez | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
@@ -65,9 +65,9 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
-| Invitations envoyées à des lignes sans email | 5 | 100 % du pilote LinkedIn |
-| Invitations acceptées | 1 confirmée | 20,0 % des 5 invitations enregistrées |
-| Messages de motivation envoyés après acceptation | 0 | Non applicable |
+| Invitations envoyées — email vide / invalide confirmé | 26 / 4 | 30 / 50 du quota du jour |
+| Invitations acceptées | 3 confirmées | 3 / 30 (10,0 %) |
+| Messages de motivation envoyés après acceptation | 2 | 2 / 3 acceptations |
 | Réponses aux messages | 0 | Non applicable |
 | Follow-up 1 envoyés | 0 | Non applicable |
 | Follow-up 2 envoyés | 0 | Non applicable |
@@ -76,15 +76,15 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 | ID | Profil | Email dans la base | Statut |
 |---|---|---|---|
-| BANK-112 | David Digridi | Vide | Acceptation confirmée dans le navigateur ; message initial non envoyé |
+| BANK-112 | David Digridi | Vide | Message initial envoyé et confirmé le 11 septembre ; relance 1 au plus tôt le 15 septembre |
 | BANK-114 | Doha El Abdi | Vide | Invitation envoyée — en attente |
 | BANK-115 | Essi King | Vide | Invitation envoyée — en attente |
 | BANK-120 | Geneviève Filho | Vide | Invitation envoyée — en attente |
 | BANK-127 | Maurice Muhieddine | Vide | Invitation envoyée — en attente |
 
-Après acceptation : premier message de motivation à accepted_at + 10 minutes (règle demandée, non active faute de capacité LinkedIn), puis Follow-up 1 après deux jours ouvrés et Follow-up 2 deux jours ouvrés plus tard. Arrêter dès qu’une réponse est reçue.
+Après acceptation : les messages initiaux échus sont prioritaires sur les invitations. Le suivi horaire est actif via le navigateur cloud, mais ne garantit pas un déclenchement exactement dix minutes après acceptation. Conserver séparément l'heure réelle d'acceptation et l'heure de détection. Relances après 48 heures excluant samedi et dimanche depuis l'envoi réel précédent, uniquement sans réponse humaine.
 
-**Reliquat du jour :** 45 invitations sans note préparées ; compteur enregistré 5 / 50, non revérifiable en direct avec l’accès actuel. Nouvelle règle : compléter le quota chaque jour avant 15 h, heure de Paris, Email totalement vide ou confirmé invalide par un rejet d’adresse inexistante, sans dépasser le stock éligible ni les restrictions LinkedIn. Créneaux prévus : 12 h 15 et 14 h. Les deux anciennes tâches sont suspendues : l’accès disponible permet la recherche de profils mais pas l’envoi ou la vérification des invitations. Aucun nouvel envoi effectué.
+**Reliquat du jour :** 20 invitations ; 30 / 50 confirmées. Envois en cours, avec priorité aux messages après acceptation. Deux messages confirmés (David DIGRIDI, Brahim ATMANI), Dorian Beuscart accepté et en attente du délai minimum. Journal : data/outreach_batches/2026-09-11_linkedin_execution.json. Les quatre adresses invalides ont reçu leur invitation sans note. Un même contact déjà approché par email n'est pas recompté dans le total unique.
 
 ## Capacité et échéance
 
@@ -94,7 +94,7 @@ La base contient **418 lignes avec email** et **82 lignes avec une adresse email
 
 ### Montée en charge prévue
 
-Prévision théorique, non résultat réel : le blocage LinkedIn et l’automatisation générale non validée empêchent actuellement son exécution complète. Le quota quotidien ne doit pas être forcé pour rattraper un retard.
+Prévision théorique, non résultat réel. Les actions LinkedIn sont désormais possibles via le navigateur cloud et leurs tâches sont actives. Les cumuls prévisionnels ci-dessous précèdent les rebonds : déduire les doublons de personnes lors du basculement email vers LinkedIn. Le quota quotidien reste subordonné aux messages prioritaires et aux restrictions réelles.
 
 | Date | Gmail / Outlook | Total email | Invitations LinkedIn | Cumul contacts initiaux |
 |---|---:|---:|---:|---:|
@@ -112,7 +112,7 @@ Les 10 emails Gmail et les 5 invitations LinkedIn du pilote sont inclus dans la 
 - Email en semaine : 08 h 20, 09 h 20, 10 h 20, 13 h 40 et 14 h 40.
 - Email samedi : 09 h 30 et 10 h 45.
 - Email dimanche : 17 h 30, 18 h 30, 19 h 30 et 20 h 30.
-- LinkedIn : chaque jour, y compris le week-end, créneaux prévus à 12 h 15 et 14 h ; aucun envoi à partir de 15 h (Europe/Paris). Objectif 50 invitations/jour, invitations déjà envoyées incluses, limité au stock éligible et aux restrictions de la plateforme. Horaires enregistrés mais exécution bloquée.
+- LinkedIn : chaque jour, y compris le week-end, créneaux prévus à 12 h 15 et 14 h ; aucun envoi à partir de 15 h (Europe/Paris). Objectif 50 invitations/jour, invitations déjà envoyées incluses, limité au stock éligible et aux restrictions de la plateforme. Déclenchements activés : midi à partir du 12 septembre et reliquat à 14 h dès le 11 septembre.
 - Les envois Gmail et Outlook sont séquentiels, jamais simultanés.
 
 ### Protections obligatoires
