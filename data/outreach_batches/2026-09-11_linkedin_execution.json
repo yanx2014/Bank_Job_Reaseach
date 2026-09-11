@@ -217,10 +217,17 @@
     },
     {
       "at": "2026-09-11T09:49:29.019Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-226",
       "profile_url": "https://www.linkedin.com/in/karima-t-94b970152/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Karima T.\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Karima T.\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:49:43.288Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-227",
+      "profile_url": "https://www.linkedin.com/in/laura-amram/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Laura Amram\":"
     }
   ],
   "run_status": "RUNNING",
