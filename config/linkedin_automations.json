@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-09-11T13:02:00+02:00",
+  "updated_at": "2026-09-11T15:08:19+02:00",
   "exact_ten_minute_trigger_supported": false,
   "automations": [
     {
@@ -10,12 +10,12 @@
       "is_enabled": true,
       "last_run_time": null,
       "next_run_time": null,
-      "prompt": "Exécute la campagne LinkedIn de Yann-Emmanuel Brou dans le navigateur cloud authentifié, sans utiliser le connecteur LinkedIn. Lis d'abord, dans le dépôt privé yanx2014/Bank_Job_Reaseach, config/outreach_policy.json, docs/OUTREACH_TRACEABILITY.md, docs/OUTREACH_METRICS.md et les journaux data/outreach_batches/*linkedin*.json. Respecte les autorisations utilisateur déjà données pour les invitations sans note et les messages validés. Ne redemande pas de confirmation de routine.\nPriorité absolue : messages initiaux échus après acceptation, puis relances échues sans réponse, puis nouvelles invitations. Vérifie les relations récemment ajoutées et les conversations suivies avant chaque lot et interromps les invitations dès qu'un message devient échu.\nVérifie le destinataire exact par ID et URL; aucune sélection de profils suggérés. Éligibles : Email littéralement vide OU adresse confirmée inexistante par une preuve de non-remise, jamais simplement faible confiance. Ignore les invitations déjà en attente et les personnes déjà contactées. Respecte 50 invitations maximum par jour ET par 24 heures glissantes, sans note, avant 15:00 Europe/Paris, dans le stock éligible.\nPour une acceptation, sépare accepted_at et first_observed_at. N'invente aucune heure. Le message devient éligible dix minutes après l'acceptation attestée; si l'heure exacte manque, dix minutes écoulées depuis la première observation donnent une borne prudente, sans prétendre respecter exactement le délai demandé. Envoie une seule fois le message validé assemblé depuis templates/message_motivation.md et les variableX du contact, sans objet email sur LinkedIn, après vérification du fil et absence de réponse humaine. Priorise tout message déjà échu. Relances1 puis2 via templates/follow_up_messages.md, chacune 48 heures excluant samedi et dimanche depuis le précédent envoi réel; jamais avant l'échéance, jamais après réponse humaine/refus.\nJournalise sur GitHub chaque acceptation, tentative, envoi confirmé, relance, réponse, erreur, report et doublon évité avec horodatage, ID, URL et preuve observée. Ne compte pas un clic comme un envoi. Conserve les traces et actualise les métriques; aucun message complet dans le CSV. Si sauvegarde échoue ou résultat est incertain, arrête les nouveaux envois et réconcilie avant de retenter. Relis et fusionne en cas de conflit; ne pas écraser des mises à jour concurrentes. Si une exécution est active et son journal a un événement de moins de dix minutes, ne lance aucune action externe concurrente; consigne le report. Arrête au premier avertissement LinkedIn, restriction, CAPTCHA ou perte d'authentification et signale le blocage sans le contourner. N'envoie aucun email.\nCette exécution traite les acceptations, messages initiaux, réponses et relances; ne lance pas de nouvelles invitations. Le contrôle est horaire et ne garantit pas un déclenchement exactement dix minutes après acceptation. Continue le suivi des contacts déjà invités après l'échéance des premiers contacts du 17 septembre.",
+      "prompt": "Exécute la campagne LinkedIn de Yann-Emmanuel Brou dans le navigateur cloud authentifié, sans utiliser le connecteur LinkedIn. Lis d’abord config/outreach_policy.json, config/campaign_runtime_state.json, docs/OUTREACH_TRACEABILITY.md, docs/OUTREACH_METRICS.md et tous les journaux LinkedIn du dépôt privé yanx2014/Bank_Job_Reaseach.\n\nAutorisation permanente enregistrée le 11 septembre 2026 : ne redemande pas de confirmation de routine pour un message initial ou une relance déjà validés. Lorsque le destinataire exact est vérifié par BANK-ID et URL, la relation de premier niveau est confirmée, le fil ne contient ni message identique déjà envoyé ni réponse humaine, et le délai minimal est écoulé, envoie directement le texte assemblé depuis les modèles et variables validés. Yann autorise l’utilisation dans ces messages de son parcours Safran/Technfirms et de ses coordonnées présentes dans le modèle.\n\nPriorité absolue : messages initiaux échus après acceptation, puis relances échues sans réponse, puis aucune nouvelle invitation dans cette routine. Vérifie les relations récemment ajoutées et les conversations suivies. Sépare accepted_at attesté de first_observed_at et n’invente jamais l’heure d’acceptation. Si accepted_at manque, attends dix minutes après first_observed_at. Envoie chaque message initial une seule fois depuis templates/message_motivation.md. Envoie les relances 1 puis 2 depuis templates/follow_up_messages.md, chacune 48 heures ouvrées après l’envoi réel précédent, jamais avant l’échéance et jamais après réponse humaine ou refus.\n\nJournalise sur GitHub chaque acceptation, contrôle de fil, envoi confirmé, relance, réponse, erreur, report et doublon évité avec horodatage, ID, URL et preuve observée. Ne compte jamais un clic comme un envoi. Si la sauvegarde échoue, le résultat est incertain, la session expire, le destinataire est ambigu, ou LinkedIn affiche CAPTCHA, avertissement ou restriction, arrête sans contourner et signale le blocage. Ne manipule que les pages ouvertes par cette exécution et ferme-les dès qu’elles ne servent plus. N’envoie aucun email. Le contrôle horaire ne garantit pas un déclenchement exactement dix minutes après l’acceptation.",
       "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Europe/Paris:20260911T130000\nRRULE:FREQ=HOURLY\nEND:VEVENT",
       "team_id": null,
       "timing_mode": "condition_watch",
       "title": "Suivi prioritaire LinkedIn",
-      "updated_at": "2026-09-11T10:55:30.071885+00:00"
+      "updated_at": "2026-09-11T13:08:19.694970+00:00"
     },
     {
       "conversation_id": "6aa3966f-bae0-83ed-a233-667e49f4a55b",
@@ -48,5 +48,18 @@
       "updated_at": "2026-09-11T10:55:28.082388+00:00"
     }
   ],
-  "runtime_state_file": "config/campaign_runtime_state.json"
+  "runtime_state_file": "config/campaign_runtime_state.json",
+  "standing_authorization": {
+    "recorded_at": "2026-09-11T15:06:24+02:00",
+    "rule": "Pas de nouvelle confirmation de routine pour les messages initiaux ou relances validés lorsque toutes les conditions d'identité, de fil, de délai et d'absence de réponse sont réunies.",
+    "exceptions": [
+      "CAPTCHA",
+      "restriction ou avertissement LinkedIn",
+      "perte de session",
+      "destinataire ambigu",
+      "état d'envoi incertain",
+      "réponse humaine ou refus",
+      "échec de sauvegarde GitHub"
+    ]
+  }
 }
