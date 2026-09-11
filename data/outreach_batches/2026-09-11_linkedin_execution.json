@@ -508,6 +508,32 @@
         }
       ],
       "warning": "Contrôle préalable uniquement; revérifier l'absence de doublon au moment d'envoyer."
+    },
+    {
+      "at": "2026-09-11T10:21:18.632Z",
+      "contact_id": "BANK-115",
+      "accepted_at": null,
+      "profile_url": "https://www.linkedin.com/in/essi-king-106a1b9/",
+      "result": "Profil visible dans les ajouts récents; relation de premier niveau confirmée le 11 septembre 2026.",
+      "type": "ACCEPTANCE_OBSERVED"
+    },
+    {
+      "at": "2026-09-11T10:21:18.632Z",
+      "contact_id": "BANK-218",
+      "accepted_at": null,
+      "profile_url": "https://www.linkedin.com/in/hajar-nakiri-b62b0983/",
+      "result": "Profil visible dans les ajouts récents; relation de premier niveau confirmée le 11 septembre 2026.",
+      "type": "ACCEPTANCE_OBSERVED"
+    },
+    {
+      "at": "2026-09-11T10:21:18.632Z",
+      "contact_id": "BANK-236",
+      "accepted_at": null,
+      "profile_url": "https://www.linkedin.com/in/souhaib-marzouki-6ba4536a/",
+      "minimum_delay_10_minutes_elapsed": true,
+      "result": "Message initial visible dans le fil après envoi confirmé.",
+      "template": "templates/message_motivation.md",
+      "type": "INITIAL_MESSAGE_CONFIRMED"
     }
   ],
   "run_status": "RUNNING",
