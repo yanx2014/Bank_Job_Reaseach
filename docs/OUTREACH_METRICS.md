@@ -325,3 +325,11 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - La réponse de Yann, déjà visible à 13 h 17, confirme cet appel ; elle n’est pas comptée comme un nouveau message initial ni comme une relance.
 - Toutes les relances LinkedIn de BANK-115 sont arrêtées. Aucun autre nouveau retour, aucune nouvelle acceptation et aucune relance échue n’ont été observés.
 - Bilan LinkedIn : 7 acceptations, 7 messages initiaux, 1 réponse humaine positive, 1 appel obtenu et 0 entretien formel.
+
+## Contrôle Outlook — 11 septembre 2026 à 15 h 45
+
+- Fenêtre contrôlée après `2026-09-11T12:24:59Z` : 1 nouveau message Outlook examiné.
+- Message exclu : Dropcontact — contenu promotionnel sur la fiabilité de ses résultats, sans lien avec les candidatures bancaires.
+- Retours de campagne nouveaux : 0 ; réponses humaines, absences et rebonds nouveaux : 0 / 0 / 0.
+- Aucun contact ni calendrier de relance modifié ; aucun lien ouvert ; Gmail non consulté.
+- Curseur Outlook avancé à `2026-09-11T13:41:31Z` ; métriques de campagne inchangées.
