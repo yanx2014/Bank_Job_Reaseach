@@ -23,3 +23,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Résultat : aucun texte saisi et aucun message envoyé. Le navigateur impose une confirmation humaine au moment de la communication représentative et avant la transmission des coordonnées présentes dans le modèle.
 - Mesure de sécurité : arrêt sans contournement ; automation `6aa3b0916ed4819195e7d575d189e5a4` suspendue pour éviter des tentatives horaires vouées au même blocage.
 - Preuve détaillée : `data/outreach_batches/2026-09-11_linkedin_execution.json`.
+
+
+## Exécution LinkedIn confirmée — 2026-09-11T13:28:12+02:00
+
+- Confirmation d’action reçue pour Essi King et Hajar Nakiri.
+- BANK-115 — Essi King — profil vérifié : https://www.linkedin.com/in/essi-king-106a1b9/ — message personnalisé envoyé et visible dans le fil à 11:27 dans l’interface LinkedIn.
+- BANK-218 — Hajar Nakiri — profil vérifié : https://www.linkedin.com/in/hajar-nakiri-b62b0983/ — message personnalisé envoyé et visible dans le fil à 11:27 dans l’interface LinkedIn.
+- Aucun CAPTCHA, avertissement, restriction ni réponse humaine observé pendant ces deux envois.
+- Compteur consolidé : 6 / 6 messages initiaux après acceptation ; file prioritaire vide.
