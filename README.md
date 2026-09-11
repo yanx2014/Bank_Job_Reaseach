@@ -79,6 +79,13 @@ fichiers Markdown, le CV à joindre et le nombre de mots du corps. Le générate
 modifie jamais le CSV, ne crée rien dans une boîte mail et n'envoie rien. Un
 contrôle global est disponible avec `python scripts/validate_campaign.py`.
 
+## Lettres de motivation
+
+- Le framework Business Analyst Finance & Risques est `templates/lettre_motivation_business_analyst.md`.
+- Il suit la structure France Travail « Vous – Moi – Nous » et utilise les placeholders `[variable1]` à `[variable12]`.
+- La partie consacrée au parcours reste stable à 75–85 %, tandis que l’entreprise, les besoins de l’offre, la preuve pertinente et la contribution sont personnalisés.
+- Chaque offre doit être lue intégralement avant génération ; aucune lettre finale n’est stockée dans le CSV des contacts.
+
 ## Préparation aux entretiens
 
 La politique de recherche et la structure des dossiers sont définies dans `docs/INTERVIEW_RESEARCH_POLICY.md`. Les 25 PDF sont rangés dans `interview/` par périmètre bancaire et famille de métier.
