@@ -39,17 +39,17 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 | ID | Destinataire | Statut | Follow-up 1 | Follow-up 2 |
 |---|---|---|---|---|
 | BANK-001 | Sophie Paul | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
-| BANK-002 | Areta Elice | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
-| BANK-003 | Domenico Sandroni | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
+| BANK-002 | Areta Elice | Adresse invalide — LinkedIn en attente | Suspendue / arrêtée | Non planifiée |
+| BANK-003 | Domenico Sandroni | Absence automatique — relances suspendues | Suspendue / arrêtée | Non planifiée |
 | BANK-004 | Haitham Saddiki | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
-| BANK-005 | Avila Breme | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
-| BANK-006 | Gabriel Arnoux | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
+| BANK-005 | Avila Breme | Absence automatique — relances suspendues | Au plus tôt 15 sept., sous réserve de retour | Non planifiée |
+| BANK-006 | Gabriel Arnoux | Adresse invalide — LinkedIn en attente | Suspendue / arrêtée | Non planifiée |
 | BANK-007 | Stéphanie Lasne | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-008 | Erwan Wagner | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-009 | Kevin Khammy | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-010 | Jocelyn Brun | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
-| BANK-011 | Marie-Eve Lamartinière | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
-| BANK-012 | Filipe De Oliveira | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
+| BANK-011 | Marie-Eve Lamartinière | Adresse invalide — LinkedIn en attente | Suspendue / arrêtée | Non planifiée |
+| BANK-012 | Filipe De Oliveira | Adresse invalide — LinkedIn en attente | Suspendue / arrêtée | Non planifiée |
 | BANK-013 | Claire Krug | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-014 | Jean Heang | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-015 | Ozge Korukmez | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
@@ -82,15 +82,15 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 | BANK-120 | Geneviève Filho | Vide | Invitation envoyée — en attente |
 | BANK-127 | Maurice Muhieddine | Vide | Invitation envoyée — en attente |
 
-Après acceptation : envoyer le message de motivation pendant les heures ouvrées, puis Follow-up 1 après deux jours ouvrés et Follow-up 2 deux jours ouvrés plus tard. Arrêter dès qu’une réponse est reçue.
+Après acceptation : premier message de motivation à accepted_at + 10 minutes (règle demandée, non active faute de capacité LinkedIn), puis Follow-up 1 après deux jours ouvrés et Follow-up 2 deux jours ouvrés plus tard. Arrêter dès qu’une réponse est reçue.
 
-**Reliquat du jour :** 45 invitations sans note préparées ; compteur enregistré 5 / 50, non revérifiable en direct avec l’accès actuel. Nouvelle règle : compléter le quota chaque jour avant 15 h, heure de Paris, uniquement Email totalement vide, sans dépasser le stock éligible ni les restrictions LinkedIn. Créneaux prévus : 12 h 15 et 14 h. Les deux anciennes tâches sont suspendues : l’accès disponible permet la recherche de profils mais pas l’envoi ou la vérification des invitations. Aucun nouvel envoi effectué.
+**Reliquat du jour :** 45 invitations sans note préparées ; compteur enregistré 5 / 50, non revérifiable en direct avec l’accès actuel. Nouvelle règle : compléter le quota chaque jour avant 15 h, heure de Paris, Email totalement vide ou confirmé invalide par un rejet d’adresse inexistante, sans dépasser le stock éligible ni les restrictions LinkedIn. Créneaux prévus : 12 h 15 et 14 h. Les deux anciennes tâches sont suspendues : l’accès disponible permet la recherche de profils mais pas l’envoi ou la vérification des invitations. Aucun nouvel envoi effectué.
 
 ## Capacité et échéance
 
 **Échéance des contacts initiaux : jeudi 17 septembre 2026 à 16 h, heure de Paris.**
 
-La base contient **418 lignes avec email** et **82 lignes avec une adresse email vide**. Les premières sont routées par email ; les secondes uniquement par LinkedIn.
+La base contient **418 lignes avec email** et **82 lignes avec une adresse email vide**. Routage initial : 418 par email et 82 par LinkedIn. Les adresses confirmées invalides après envoi basculent aussi dans la file LinkedIn, sans effacer leur Email source.
 
 ### Montée en charge prévue
 
@@ -156,7 +156,7 @@ Les 10 emails Gmail et les 5 invitations LinkedIn du pilote sont inclus dans la 
 | Absence automatique | Non | Suspendre ; reprendre un jour ouvré après la date de retour si elle est explicite |
 | Accusé de réception automatique | Non | Conserver le calendrier, sauf instruction contraire dans le message |
 | Rejet automatique du processus | Non | Arrêter les relances et enregistrer séparément le rejet automatique |
-| Rebond permanent | Non | Arrêter les emails et marquer l’adresse invalide |
+| Rebond permanent | Non | Arrêter les emails ; si adresse confirmée inexistante, ajouter le contact à la file LinkedIn sans doublon |
 | Rebond temporaire | Non | Suspendre ; vérifier avant toute nouvelle tentative |
 | Boîte non surveillée ou passerelle de sécurité | Non | Suspendre et effectuer une revue manuelle |
 | Défi de vérification ou antispam | Non | Ne cliquer sur aucun lien ; revue manuelle obligatoire |
@@ -184,3 +184,62 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 3. recalculer les taux avec les dénominateurs ci-dessus ;
 4. signaler les relances dues ou en retard ;
 5. présenter les résultats réels sans interpréter prématurément un échantillon trop faible.
+
+## Contrôle des retours — 2026-09-11T09:12:51.848Z
+
+| Indicateur | Gmail / Outlook |
+|---|---:|
+| Envois contrôlés | 10 / 10 |
+| Adresses invalides confirmées | 2 / 2 |
+| Réponses automatiques d’absence | 2 / 0 |
+| Réponses humaines détectées | 0 / 0 |
+| Aucun retour détecté à ce contrôle | 6 / 8 |
+
+**4 / 20 emails ont rebondi (20 % au total ; 20 % dans chaque boîte).** Aucun retour ne signifie pas livraison confirmée. Les 20 envois restent comptés comme envoyés, les 4 échecs sont séparés. Les contacts joints sur plusieurs canaux restent uniques dans le total de 500. Les métriques de réponse concernent uniquement les réponses humaines.
+
+### Retours et preuves
+
+| Contact | Boîte | Classement | Preuve | Action |
+|---|---|---|---|---|
+| BANK-002 — Areta Elice | Gmail | BOUNCE_DUR | 550 5.1.10 RecipientNotFound ; ID 1a08f63aa82b1aee | EMAIL_STOPPED; LINKEDIN_QUEUED_CAPABILITY_BLOCKED |
+| BANK-006 — Gabriel Arnoux | Gmail | BOUNCE_DUR | 550 5.1.10 RecipientNotFound ; ID 1a08f639b9881282 | EMAIL_STOPPED; LINKEDIN_QUEUED_CAPABILITY_BLOCKED |
+| BANK-003 — Domenico Sandroni | Gmail | AUTO_ABSENCE | Absence sans date de retour; réponse auto depuis domenico.sandroni@bnpparibas.com ; ID 1a08f63e18082158 | FOLLOWUPS_PAUSED_RETURN_UNKNOWN |
+| BANK-005 — Avila Breme | Gmail | AUTO_ABSENCE | Absente jusqu’au 11/09 inclus; premier jour ouvré possible de retour 14/09, non confirmé ; ID 1a08f63d2d001000 | FOLLOWUPS_PAUSED; reprise proposée au plus tôt 15/09, sous réserve de retour |
+| BANK-012 — Filipe De Oliveira | Outlook | BOUNCE_DUR | 554 5.1.0 / 550 5.1.10 RecipientNotFound ; ID AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5BhvlAAAA | EMAIL_STOPPED; LINKEDIN_QUEUED_CAPABILITY_BLOCKED |
+| BANK-011 — Marie-Eve Lamartinière | Outlook | BOUNCE_DUR | 554 5.1.0 / 550 5.1.10 RecipientNotFound ; ID AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5BhvkAAAA | EMAIL_STOPPED; LINKEDIN_QUEUED_CAPABILITY_BLOCKED |
+
+### État individuel des 20 envois
+
+| Contact | Dernier contrôle UTC | État |
+|---|---|---|
+| BANK-001 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-002 | 2026-09-11T09:12:51.848Z | BOUNCE_DUR |
+| BANK-003 | 2026-09-11T09:12:51.848Z | AUTO_ABSENCE |
+| BANK-004 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-005 | 2026-09-11T09:12:51.848Z | AUTO_ABSENCE |
+| BANK-006 | 2026-09-11T09:12:51.848Z | BOUNCE_DUR |
+| BANK-007 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-008 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-009 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-010 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-011 | 2026-09-11T09:12:51.848Z | BOUNCE_DUR |
+| BANK-012 | 2026-09-11T09:12:51.848Z | BOUNCE_DUR |
+| BANK-013 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-014 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-015 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-016 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-017 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-018 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-019 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+| BANK-020 | 2026-09-11T09:12:51.848Z | AUCUN_RETOUR_DETECTE — livraison non confirmée |
+
+### File LinkedIn après adresse invalide
+
+- BANK-002 — Areta Elice : invitation sans note à effectuer après vérification du profil et de l’absence d’invitation existante ; capacité d’envoi indisponible.
+- BANK-006 — Gabriel Arnoux : invitation sans note à effectuer après vérification du profil et de l’absence d’invitation existante ; capacité d’envoi indisponible.
+- BANK-012 — Filipe De Oliveira : invitation sans note à effectuer après vérification du profil et de l’absence d’invitation existante ; capacité d’envoi indisponible.
+- BANK-011 — Marie-Eve Lamartinière : invitation sans note à effectuer après vérification du profil et de l’absence d’invitation existante ; capacité d’envoi indisponible.
+
+Ces 4 contacts augmentent le stock LinkedIn de 82 à 86 ; ils ne s’ajoutent pas au plafond quotidien de 50. Le reliquat total enregistré passe de 77 à 81 contacts ; la marge du quota du jour reste 45 (5 / 50 déjà enregistrés). Aucun nouvel envoi LinkedIn n’est revendiqué.
+
+La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les retours avec la nouvelle règle de bascule. La détection Gmail existante reste active ; la réconciliation horaire applique la bascule pour les adresses invalides. Le délai LinkedIn exact de 10 minutes ne peut pas être assuré par le connecteur actuel ; une surveillance périodique ne constitue pas un horodatage d’acceptation.
