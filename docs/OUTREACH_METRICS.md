@@ -66,8 +66,8 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
 | Invitations envoyées — email vide / invalide confirmé | 46 / 4 | 50 / 50 du quota du jour |
-| Invitations acceptées | 6 confirmées | 6 / 50 (12,0 %) |
-| Messages de motivation envoyés après acceptation | 6 | 6 / 6 acceptations |
+| Invitations acceptées | 7 confirmées | 7 / 50 (14,0 %) |
+| Messages de motivation envoyés après acceptation | 6 | 6 / 7 acceptations |
 | Réponses aux messages | 0 | Non applicable |
 | Follow-up 1 envoyés | 0 | Non applicable |
 | Follow-up 2 envoyés | 0 | Non applicable |
@@ -84,7 +84,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 Après acceptation : les messages initiaux échus sont prioritaires sur les invitations. Le suivi horaire est actif via le navigateur cloud, mais ne garantit pas un déclenchement exactement dix minutes après acceptation. Conserver séparément l'heure réelle d'acceptation et l'heure de détection. Relances après 48 heures excluant samedi et dimanche depuis l'envoi réel précédent, uniquement sans réponse humaine.
 
-**Résultat du jour :** 50 / 50 invitations confirmées. BANK-295 — Yassine E. est bloqué par l’exigence LinkedIn de saisir son adresse email ; aucune adresse n’est disponible dans la ligne. Il a été remplacé dans le quota par BANK-302 — Adja SY-LAM, invitation sans note confirmée. Six messages confirmés : David DIGRIDI, Brahim ATMANI, Dorian Beuscart, Souhaib MARZOUKI, Essi King et Hajar Nakiri. Les six acceptations confirmées ont reçu leur message initial ; aucun message prioritaire ne reste en attente.
+**Résultat du jour :** 50 / 50 invitations confirmées. BANK-295 — Yassine E. est bloqué par l’exigence LinkedIn de saisir son adresse email ; aucune adresse n’est disponible dans la ligne. Il a été remplacé dans le quota par BANK-302 — Adja SY-LAM, invitation sans note confirmée. Six messages confirmés : David DIGRIDI, Brahim ATMANI, Dorian Beuscart, Souhaib MARZOUKI, Essi King et Hajar Nakiri. Six des sept acceptations confirmées ont reçu leur message initial ; BANK-173 — Mehdi Quarmochi reste prioritaire, échu et non envoyé.
 
 ## Capacité et échéance
 
@@ -293,3 +293,12 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Réponses humaines, absences et rebonds nouveaux : 0 / 0 / 0.
 - Aucun lien de vérification ouvert ; Gmail non consulté.
 - Curseur Outlook avancé à `2026-09-11T09:18:10Z` ; métriques de campagne inchangées.
+
+
+## Contrôle LinkedIn prioritaire — 11 septembre 2026 à 14 h 43
+
+- BANK-115 — Essi King et BANK-218 — Hajar Nakiri : messages initiaux déjà visibles à 11 h 27, aucune réponse humaine ; doublons évités.
+- BANK-173 — Mehdi Quarmochi : relation de premier niveau confirmée ; `accepted_at` inconnu ; `first_observed_at` = 11 septembre 2026 à 14 h 08 min 39 s (Europe/Paris) ; délai prudent de dix minutes écoulé.
+- Fil Mehdi : aucun message antérieur ni réponse humaine observé ; destinataire exact confirmé.
+- Résultat : 0 envoi pendant ce contrôle ; 6 messages initiaux / 7 acceptations.
+- État : message initial de Mehdi échu, en attente d’une confirmation au moment de l’action ; aucun texte saisi et aucun envoi tenté.
