@@ -56,10 +56,17 @@
     },
     {
       "at": "2026-09-11T09:33:55.481Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-089",
       "profile_url": "https://www.linkedin.com/in/mira-harfouche-9b001714/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Mira Harfouche\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Mira Harfouche\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:34:19.324Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-169",
+      "profile_url": "https://www.linkedin.com/in/laurent-nicoine-88804098/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à laurent nicoine\":"
     }
   ],
   "timezone": "Europe/Paris"
