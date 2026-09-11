@@ -8,10 +8,10 @@
 
 | Indicateur | Résultat | Comparaison au total |
 |---|---:|---:|
-| Contacts approchés, tous canaux | 15 | 3,0 % des 500 |
-| Emails initiaux envoyés | 10 | 2,0 % des 500 |
+| Contacts approchés, tous canaux | 16 | 3,2 % des 500 |
+| Emails initiaux envoyés | 11 | 2,2 % des 500 |
 | Invitations LinkedIn envoyées | 5 | 1,0 % des 500 |
-| Contacts ayant reçu un vrai message | 10 | 2,0 % des 500 |
+| Contacts ayant reçu un vrai message | 11 | 2,2 % des 500 |
 | Réponses reçues | 0 | 0,0 % des messages |
 | Mises en relation / redirections obtenues | 0 | 0,0 % des messages |
 | Entretiens obtenus | 0 | 0,0 % des messages |
@@ -22,7 +22,7 @@
 
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
-| Emails initiaux envoyés — Gmail / Outlook | 10 / 0 | 100 % / 0 % du pilote par boîte |
+| Emails initiaux envoyés — Gmail / Outlook | 10 / 1 | 100 % / 10 % du pilote par boîte |
 | Réponses | 0 | 0,0 % |
 | Réponses positives | 0 | 0,0 % |
 | Réponses négatives | 0 | 0,0 % |
@@ -32,7 +32,7 @@
 
 Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirme l’envoi, pas la livraison dans la boîte principale du destinataire.
 
-**Lot Outlook du jour :** demande d’envoi immédiat reçue ; 0 / 10 envois confirmés. Automatisation de 13 h 40 suspendue pour éviter un doublon. Blocage : la programmation native de BANK-011 n’est pas confirmée annulée ; le message apparaît dans Brouillons, sans CV. Aucun message du lot trouvé dans Éléments envoyés ; boîte d’envoi vide lors du contrôle. Aucun nouvel envoi tenté. Confirmer l’annulation dans Outlook avant de reprendre le lot avec les CV.
+**Lot Outlook du jour :** 1 / 10 envois confirmés dans Éléments envoyés avec le CV correspondant vérifié. En cours, envois séquentiels. Ancien brouillon supprimé par Yann et absence vérifiée avant reprise. Automatisation de 13 h 40 maintenue désactivée pour éviter tout doublon. Journal détaillé : data/outreach_batches/2026-09-11_outlook.json. Les dates de relance sont prévisionnelles, conditionnées aux réponses et à l’état de la séquence.
 
 ### Pilote email
 
@@ -48,6 +48,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 | BANK-008 | Erwan Wagner | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-009 | Kevin Khammy | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-010 | Jocelyn Brun | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
+| BANK-011 | Marie-Eve Lamartinière | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
 
 **Règle :** arrêter ou suspendre les relances selon la classification ci-dessous. Une réponse automatique ne doit jamais être traitée comme une réponse humaine.
 
@@ -84,7 +85,7 @@ La base contient **418 lignes avec email** et **82 lignes avec une adresse email
 
 ### Montée en charge prévue
 
-Prévision théorique, non résultat réel : les blocages Outlook et LinkedIn empêchent actuellement son exécution. Le quota quotidien ne doit pas être forcé pour rattraper un retard.
+Prévision théorique, non résultat réel : le blocage LinkedIn et l’automatisation générale non validée empêchent actuellement son exécution complète. Le quota quotidien ne doit pas être forcé pour rattraper un retard.
 
 | Date | Gmail / Outlook | Total email | Invitations LinkedIn | Cumul contacts initiaux |
 |---|---:|---:|---:|---:|
@@ -160,7 +161,7 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 |---|---|---|
 | Réponses Gmail liées aux candidatures spontanées | À l’arrivée d’un email correspondant | Classer la réponse, mettre à jour les métriques, arrêter les relances prévues et notifier Yann |
 | Réponses Outlook liées aux candidatures spontanées | Vérification horaire | Classer les réponses, absences et rebonds, puis mettre à jour les métriques et les relances |
-| Lot initial Outlook du jour | Suspendu | Attendre la vérification de l’annulation native de BANK-011 ; aucun envoi automatique actif |
+| Lot initial Outlook du jour | En cours | 1 / 10 envois confirmés ; ancienne tâche désactivée |
 | Acceptations et réponses LinkedIn | Tâche existante : jours ouvrés à 09 h et 17 h, heure de Paris | Capacité non vérifiée : le connecteur actuel ne permet pas de lire ces statuts ; ne pas présenter cette surveillance comme opérationnelle |
 
 **État actuel :** les règles, plafonds et horaires d’envoi sont définis dans `config/outreach_policy.json`. L’automatisation d’envoi reste désactivée tant que la machine d’état, l’idempotence, les contrôles préalables et le test à blanc n’ont pas été validés.
