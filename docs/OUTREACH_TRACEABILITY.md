@@ -83,3 +83,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Les heures 12:57 et 13:17 sont celles affichées par LinkedIn ; leur fuseau n’est pas attesté séparément. Aucun CAPTCHA, avertissement, restriction ou perte de session observé.
 - Contrôle des relations récentes : aucune acceptation postérieure à BANK-173 — Mehdi Quarmochi. Les autres fils suivis ne montrent aucune nouvelle réponse et aucune relance n’est échue.
 - Preuve structurée : `data/outreach_batches/2026-09-11_linkedin_execution.json`.
+
+## Contrôle des retours Outlook — 2026-09-11T15:45:22+02:00
+
+- Reprise exclusive après le curseur `2026-09-11T12:24:59Z`.
+- Un nouveau message reçu à `2026-09-11T13:41:31Z` a été examiné : Dropcontact, « ✅ Your first Dropcontact results - and what they reveal ».
+- Classement : exclu, sans lien avec la campagne `Bank_Job_Reaseach` ; aucune classification de retour de candidature et aucun effet sur une séquence.
+- Identifiant Outlook : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH52B2VAAAA`.
+- Aucun lien cliqué ; Gmail non consulté ; aucun changement de contact, relance ou file LinkedIn.
+- Curseur Outlook persistant avancé à `2026-09-11T13:41:31Z`.
