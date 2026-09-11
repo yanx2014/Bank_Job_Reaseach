@@ -1,0 +1,35 @@
+{
+  "account": "Yann-Emmanuel Brou",
+  "timezone": "Europe/Paris",
+  "run_status": "DEFERRED_CONCURRENT_EXECUTION",
+  "started_at": "2026-09-11T10:07:49Z",
+  "completed_at": "2026-09-11T10:07:49Z",
+  "scope": "acceptations, messages initiaux, réponses et relances; aucune nouvelle invitation",
+  "events": [
+    {
+      "at": "2026-09-11T10:07:49Z",
+      "type": "RUN_DEFERRED_CONCURRENT_EXECUTION",
+      "contact_id": null,
+      "profile_url": null,
+      "active_execution_log": "data/outreach_batches/2026-09-11_linkedin_execution.json",
+      "active_execution_blob_sha": "097e228058137aff7d038c4cfa05ee918b33e7d6",
+      "observed_run_status": "RUNNING",
+      "latest_event_at": "2026-09-11T10:06:33.708Z",
+      "latest_event_contact_id": "BANK-250",
+      "latest_event_profile_url": "https://www.linkedin.com/in/aymeric-lucas-63619a28/",
+      "event_age_seconds": 75.292,
+      "result": "Exécution RUNNING avec événement de moins de dix minutes. Aucun accès au navigateur ni action LinkedIn concurrente. Report conformément à la règle utilisateur. Ne modifie ni le verrou ni le journal de l'exécution active."
+    }
+  ],
+  "metrics_delta": {
+    "invitations": 0,
+    "initial_messages": 0,
+    "followup_1": 0,
+    "followup_2": 0,
+    "acceptances_observed_live": 0,
+    "human_replies_observed_live": 0
+  },
+  "metrics_note": "Aucun contrôle LinkedIn effectué dans ce passage; aucun compteur ajouté. Le document de métriques partagé reste à la charge de l'exécution active pour éviter une réécriture concurrente.",
+  "automation_disabled": false,
+  "automation_note": "Concurrence temporaire, pas de blocage permanent."
+}
