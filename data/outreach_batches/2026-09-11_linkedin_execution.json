@@ -105,10 +105,17 @@
     },
     {
       "at": "2026-09-11T09:38:30.875Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-180",
       "profile_url": "https://www.linkedin.com/in/ridha-nouar/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Ridha NOUAR\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Ridha NOUAR\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:38:55.317Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-203",
+      "profile_url": "https://www.linkedin.com/in/abirami-y-4a7ab161/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Abirami Y.\":"
     }
   ],
   "timezone": "Europe/Paris"
