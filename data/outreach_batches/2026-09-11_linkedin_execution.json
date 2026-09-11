@@ -238,10 +238,17 @@
     },
     {
       "at": "2026-09-11T09:50:12.770Z",
-      "type": "EXECUTION_ERROR",
       "contact_id": "BANK-230",
       "profile_url": "https://www.linkedin.com/in/nicolas-delin/",
-      "result": "Error: Timed out after 3000ms waiting for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]: Runtime.evaluate timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed.\nwaiting on click for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]\nLocator diagnostics: {\"kind\":\"action_failed\",\"action\":\"click\",\"locator\":\"internal:role=region[name=\\\"Contenu principal\\\"s] >> internal:role=button[name=\\\"Plus\\\"s]\",\"matchCount\":1,\"matches\":[{\"ariaLabel\":null,\"disabled\":false,\"role\":null,\"tag\":\"button\",\"text\":\"Plus\",\"type\":\"button\",\"visible\":true}],\"visibleCount\":1,\"truncated\":false}"
+      "result": "Error: Timed out after 3000ms waiting for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]: Runtime.evaluate timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed.\nwaiting on click for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]\nLocator diagnostics: {\"kind\":\"action_failed\",\"action\":\"click\",\"locator\":\"internal:role=region[name=\\\"Contenu principal\\\"s] >> internal:role=button[name=\\\"Plus\\\"s]\",\"matchCount\":1,\"matches\":[{\"ariaLabel\":null,\"disabled\":false,\"role\":null,\"tag\":\"button\",\"text\":\"Plus\",\"type\":\"button\",\"visible\":true}],\"visibleCount\":1,\"truncated\":false}",
+      "type": "EXECUTION_ERROR"
+    },
+    {
+      "at": "2026-09-11T09:50:53.301Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-230",
+      "profile_url": "https://www.linkedin.com/in/nicolas-delin/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Nicolas Delin\":"
     }
   ],
   "run_status": "RUNNING",
