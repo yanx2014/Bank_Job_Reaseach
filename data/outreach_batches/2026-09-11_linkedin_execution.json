@@ -160,12 +160,12 @@
       "exact_10_minute_sla_met": false,
       "followup_1_due": "2026-09-15T09:44:41.954Z",
       "followup_2_rule": "48 heures hors week-end après l'envoi réel de la première relance, seulement sans réponse humaine.",
+      "followup_due_basis": "Conservative confirmed_at + 48 hours excluding weekend; displayed send time lacks seconds.",
       "minimum_delay_10_minutes_elapsed": true,
       "profile_url": "https://www.linkedin.com/in/david-digridi/",
       "result": "Message visible dans le fil; LinkedIn affiche Envoyé le 11/09/2026, 09:43. Fuseau de l'interface non attesté.",
       "template": "templates/message_motivation.md",
-      "type": "INITIAL_MESSAGE_CONFIRMED",
-      "followup_due_basis": "Conservative confirmed_at + 48 hours excluding weekend; displayed send time lacks seconds."
+      "type": "INITIAL_MESSAGE_CONFIRMED"
     },
     {
       "accepted_at": null,
@@ -285,12 +285,12 @@
       "contact_id": "BANK-210",
       "exact_10_minute_sla_met": null,
       "followup_1_due": "2026-09-15T09:56:07.224Z",
+      "followup_due_basis": "Conservative confirmed_at + 48 hours excluding weekend; displayed send time lacks seconds.",
       "minimum_delay_10_minutes_elapsed": true,
       "profile_url": "https://www.linkedin.com/in/brahim-atmani-50469383/",
       "result": "Message visible; Envoyé le 11/09/2026, 09:55 affiché; contrôle après dix minutes depuis première observation.",
       "template": "templates/message_motivation.md",
-      "type": "INITIAL_MESSAGE_CONFIRMED",
-      "followup_due_basis": "Conservative confirmed_at + 48 hours excluding weekend; displayed send time lacks seconds."
+      "type": "INITIAL_MESSAGE_CONFIRMED"
     },
     {
       "at": "2026-09-11T09:56:55.397Z",
@@ -315,8 +315,21 @@
     },
     {
       "at": "2026-09-11T10:01:53.318Z",
-      "type": "CONFIGURATION_RECONCILED",
-      "result": "Politique, tâches, métriques et manifeste mis à jour. Précontrôles Gmail/Outlook réussis; contrôle partiel, aucun nouvel état de réponse extrapolé. Relance1 calculée depuis confirmation horodatée pour ne jamais partir en avance."
+      "result": "Politique, tâches, métriques et manifeste mis à jour. Précontrôles Gmail/Outlook réussis; contrôle partiel, aucun nouvel état de réponse extrapolé. Relance1 calculée depuis confirmation horodatée pour ne jamais partir en avance.",
+      "type": "CONFIGURATION_RECONCILED"
+    },
+    {
+      "at": "2026-09-11T10:03:55.064Z",
+      "type": "INITIAL_MESSAGE_CONFIRMED",
+      "contact_id": "BANK-215",
+      "profile_url": "https://www.linkedin.com/in/dorian-beuscart-8197a250/",
+      "result": "Message visible dans le fil; Envoyé le 11/09/2026, 10:03 affiché.",
+      "accepted_at": null,
+      "minimum_delay_10_minutes_elapsed": true,
+      "exact_10_minute_sla_met": null,
+      "template": "templates/message_motivation.md",
+      "followup_1_due": "2026-09-15T10:03:55.064Z",
+      "followup_due_basis": "Confirmation horodatée + 48 heures hors weekend."
     }
   ],
   "run_status": "RUNNING",
