@@ -63,10 +63,17 @@
     },
     {
       "at": "2026-09-11T09:34:19.324Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-169",
       "profile_url": "https://www.linkedin.com/in/laurent-nicoine-88804098/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à laurent nicoine\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à laurent nicoine\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:34:47.565Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-173",
+      "profile_url": "https://www.linkedin.com/in/mehdi-quarmochi/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Mehdi Quarmochi\":"
     }
   ],
   "timezone": "Europe/Paris"
