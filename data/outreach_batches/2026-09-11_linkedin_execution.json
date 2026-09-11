@@ -119,10 +119,17 @@
     },
     {
       "at": "2026-09-11T09:39:19.837Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-204",
       "profile_url": "https://www.linkedin.com/in/achraf-boumghait-chergui/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Achraf BOUMGHAIT CHERGUI\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Achraf BOUMGHAIT CHERGUI\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:39:53.729Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-206",
+      "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Anouar KOUROUT\":"
     }
   ],
   "timezone": "Europe/Paris"
