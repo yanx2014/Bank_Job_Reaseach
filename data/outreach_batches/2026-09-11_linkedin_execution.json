@@ -70,10 +70,17 @@
     },
     {
       "at": "2026-09-11T09:34:47.565Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-173",
       "profile_url": "https://www.linkedin.com/in/mehdi-quarmochi/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Mehdi Quarmochi\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Mehdi Quarmochi\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:35:08.158Z",
+      "type": "EXECUTION_ERROR",
+      "contact_id": "BANK-175",
+      "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
+      "result": "Error: Timed out after 3000ms waiting for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]: Runtime.evaluate timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed.\nwaiting on click for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]\nLocator diagnostics: {\"kind\":\"action_failed\",\"action\":\"click\",\"locator\":\"internal:role=region[name=\\\"Contenu principal\\\"s] >> internal:role=button[name=\\\"Plus\\\"s]\",\"matchCount\":1,\"matches\":[{\"ariaLabel\":null,\"disabled\":false,\"role\":null,\"tag\":\"button\",\"text\":\"Plus\",\"type\":\"button\",\"visible\":true}],\"visibleCount\":1,\"truncated\":false}"
     }
   ],
   "timezone": "Europe/Paris"
