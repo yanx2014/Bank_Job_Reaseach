@@ -8,10 +8,10 @@
 
 | Indicateur | Résultat | Comparaison au total |
 |---|---:|---:|
-| Contacts approchés, tous canaux | 19 | 3,8 % des 500 |
-| Emails initiaux envoyés | 14 | 2,8 % des 500 |
+| Contacts approchés, tous canaux | 20 | 4,0 % des 500 |
+| Emails initiaux envoyés | 15 | 3,0 % des 500 |
 | Invitations LinkedIn envoyées | 5 | 1,0 % des 500 |
-| Contacts ayant reçu un vrai message | 14 | 2,8 % des 500 |
+| Contacts ayant reçu un vrai message | 15 | 3,0 % des 500 |
 | Réponses reçues | 0 | 0,0 % des messages |
 | Mises en relation / redirections obtenues | 0 | 0,0 % des messages |
 | Entretiens obtenus | 0 | 0,0 % des messages |
@@ -22,7 +22,7 @@
 
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
-| Emails initiaux envoyés — Gmail / Outlook | 10 / 4 | 100 % / 40 % du pilote par boîte |
+| Emails initiaux envoyés — Gmail / Outlook | 10 / 5 | 100 % / 50 % du pilote par boîte |
 | Réponses | 0 | 0,0 % |
 | Réponses positives | 0 | 0,0 % |
 | Réponses négatives | 0 | 0,0 % |
@@ -32,7 +32,7 @@
 
 Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirme l’envoi, pas la livraison dans la boîte principale du destinataire.
 
-**Lot Outlook du jour :** 4 / 10 envois confirmés dans Éléments envoyés avec le CV correspondant vérifié. En cours, envois séquentiels. Ancien brouillon supprimé par Yann et absence vérifiée avant reprise. Automatisation de 13 h 40 maintenue désactivée pour éviter tout doublon. Journal détaillé : data/outreach_batches/2026-09-11_outlook.json. Les dates de relance sont prévisionnelles, conditionnées aux réponses et à l’état de la séquence.
+**Lot Outlook du jour :** 5 / 10 envois confirmés dans Éléments envoyés avec le CV correspondant vérifié. En cours, envois séquentiels. Ancien brouillon supprimé par Yann et absence vérifiée avant reprise. Automatisation de 13 h 40 maintenue désactivée pour éviter tout doublon. Journal détaillé : data/outreach_batches/2026-09-11_outlook.json. Les dates de relance sont prévisionnelles, conditionnées aux réponses et à l’état de la séquence.
 
 ### Pilote email
 
@@ -52,6 +52,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 | BANK-012 | Filipe De Oliveira | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-013 | Claire Krug | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-014 | Jean Heang | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
+| BANK-015 | Ozge Korukmez | Outlook envoyé avec CV | 15 sept. 2026 | 17 sept. 2026 |
 
 **Règle :** arrêter ou suspendre les relances selon la classification ci-dessous. Une réponse automatique ne doit jamais être traitée comme une réponse humaine.
 
@@ -164,7 +165,7 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 |---|---|---|
 | Réponses Gmail liées aux candidatures spontanées | À l’arrivée d’un email correspondant | Classer la réponse, mettre à jour les métriques, arrêter les relances prévues et notifier Yann |
 | Réponses Outlook liées aux candidatures spontanées | Vérification horaire | Classer les réponses, absences et rebonds, puis mettre à jour les métriques et les relances |
-| Lot initial Outlook du jour | En cours | 4 / 10 envois confirmés ; ancienne tâche désactivée |
+| Lot initial Outlook du jour | En cours | 5 / 10 envois confirmés ; ancienne tâche désactivée |
 | Acceptations et réponses LinkedIn | Tâche existante : jours ouvrés à 09 h et 17 h, heure de Paris | Capacité non vérifiée : le connecteur actuel ne permet pas de lire ces statuts ; ne pas présenter cette surveillance comme opérationnelle |
 
 **État actuel :** les règles, plafonds et horaires d’envoi sont définis dans `config/outreach_policy.json`. L’automatisation d’envoi reste désactivée tant que la machine d’état, l’idempotence, les contrôles préalables et le test à blanc n’ont pas été validés.
