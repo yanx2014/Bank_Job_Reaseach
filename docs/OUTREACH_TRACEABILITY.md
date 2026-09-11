@@ -52,3 +52,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun message antérieur et aucune réponse humaine observés pour BANK-173 ; aucun CAPTCHA, avertissement ou restriction.
 - Message initial non saisi et non envoyé : une confirmation au moment de l’action est requise. Résultat certain ; aucune tentative ambiguë.
 - Preuve détaillée : `data/outreach_batches/2026-09-11_linkedin_execution.json`.
+
+
+## Contrôle des retours Outlook — 2026-09-11T14:58:29+02:00
+
+- Reprise exclusive après le curseur `2026-09-11T09:18:10Z`.
+- Un nouveau message reçu à `2026-09-11T12:24:59Z` a été examiné : IELTS Advantage, « From stuck at 6.0 to a new life in Canada ».
+- Classement : exclu, sans lien avec la campagne `Bank_Job_Reaseach` ; aucune classification de retour de candidature et aucun effet sur une séquence.
+- Identifiant Outlook : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH52B2UAAAA`.
+- Aucun lien cliqué ; Gmail non consulté ; aucun changement de contact, relance ou file LinkedIn.
+- Curseur Outlook persistant avancé à `2026-09-11T12:24:59Z`.
