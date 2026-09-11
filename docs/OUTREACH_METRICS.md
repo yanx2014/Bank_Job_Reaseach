@@ -22,7 +22,7 @@
 
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
-| Emails initiaux envoyés | 10 | 100 % du pilote email |
+| Emails initiaux envoyés — Gmail / Outlook | 10 / 0 | 100 % / 0 % du pilote par boîte |
 | Réponses | 0 | 0,0 % |
 | Réponses positives | 0 | 0,0 % |
 | Réponses négatives | 0 | 0,0 % |
@@ -72,6 +72,41 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 Après acceptation : envoyer le message de motivation pendant les heures ouvrées, puis Follow-up 1 après deux jours ouvrés et Follow-up 2 deux jours ouvrés plus tard. Arrêter dès qu’une réponse est reçue.
 
+## Capacité et échéance
+
+**Échéance des contacts initiaux : jeudi 17 septembre 2026 à 16 h, heure de Paris.**
+
+La base contient **418 lignes avec email** et **82 lignes avec une adresse email vide**. Les premières sont routées par email ; les secondes uniquement par LinkedIn.
+
+### Montée en charge prévue
+
+| Date | Gmail / Outlook | Total email | Invitations LinkedIn | Cumul contacts initiaux |
+|---|---:|---:|---:|---:|
+| Ven. 11 sept. | 10 / 10 | 20 | 50 | 70 |
+| Sam. 12 sept. | 20 / 20 | 40 | 0 | 110 |
+| Dim. 13 sept. | 40 / 40 | 80 | 0 | 190 |
+| Lun. 14 sept. | 50 / 50 | 100 | 32 | 322 |
+| Mar. 15 sept. | 50 / 50 | 100 | 0 | 422 |
+| Mer. 16 sept. | 39 / 39 | 78 | 0 | 500 |
+
+Les 10 emails Gmail et les 5 invitations LinkedIn du pilote sont inclus dans la journée du 11 septembre. Le 17 septembre reste une journée tampon jusqu’à 16 h.
+
+### Heures d’envoi retenues
+
+- Email en semaine : 08 h 20, 09 h 20, 10 h 20, 13 h 40 et 14 h 40.
+- Email samedi : 09 h 30 et 10 h 45.
+- Email dimanche : 17 h 30, 18 h 30, 19 h 30 et 20 h 30.
+- LinkedIn : 12 h 15 et 17 h 30, par lots équilibrés, avec un maximum absolu de 50 invitations par jour.
+- Les envois Gmail et Outlook sont séquentiels, jamais simultanés.
+
+### Protections obligatoires
+
+- Compter les plafonds sur 24 heures glissantes et afficher systématiquement Gmail / Outlook avec une barre oblique.
+- Interdire tout doublon par contact, canal, étape et fil de discussion.
+- Suspendre une boîte en cas de limite fournisseur, problème d’authentification ou taux de rebond permanent atteignant 5 % après au moins 20 envois observés.
+- Arrêter LinkedIn au premier avertissement, CAPTCHA ou restriction.
+- Une relance doit partir de la même boîte et du même fil que l’email initial.
+
 ## Résultats utiles
 
 | Résultat | Nombre |
@@ -120,7 +155,7 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 | Réponses Gmail liées aux candidatures spontanées | À l’arrivée d’un email correspondant | Classer la réponse, mettre à jour les métriques, arrêter les relances prévues et notifier Yann |
 | Acceptations et réponses LinkedIn | Jours ouvrés à 09 h et 17 h, heure de Paris | Vérifier les profils sans email, mettre à jour les métriques et notifier Yann |
 
-**Interdiction actuelle :** ces automatisations ne créent et n’envoient aucun email, message LinkedIn, invitation ou follow-up. Les règles d’envoi seront définies et validées séparément.
+**État actuel :** les règles, plafonds et horaires d’envoi sont définis dans `config/outreach_policy.json`. L’automatisation d’envoi reste désactivée tant que la machine d’état, l’idempotence, les contrôles préalables et le test à blanc n’ont pas été validés.
 
 ## Règle de mise à jour
 
