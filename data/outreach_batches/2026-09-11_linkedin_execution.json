@@ -744,9 +744,41 @@
         "BANK-173"
       ],
       "result": "Message initial validé et échu, mais non saisi et non envoyé: confirmation requise au moment de la communication représentative. Résultat certain: aucun message envoyé."
+    },
+    {
+      "type": "USER_AUTHORIZATION_RECORDED",
+      "at": "2026-09-11T13:06:24.584Z",
+      "scope": "Tous les futurs messages initiaux LinkedIn assemblés depuis le modèle validé, après vérification de l'identité, de l'acceptation, du fil sans message/réponse et du délai minimal.",
+      "result": "Yann autorise l'envoi sans redemande de confirmation de routine lorsque toutes les règles sont satisfaites. Les CAPTCHA, restrictions, pertes de session, destinataires ambigus et réponses humaines restent des motifs d'arrêt."
+    },
+    {
+      "type": "INITIAL_MESSAGE_CONFIRMED",
+      "at": "2026-09-11T13:06:24.584Z",
+      "displayed_send_time": "13:05",
+      "displayed_timezone_attested": false,
+      "contact_id": "BANK-173",
+      "name": "Mehdi Quarmochi",
+      "profile_url": "https://www.linkedin.com/in/mehdi-quarmochi/",
+      "recipient_href": "/in/mehdi-quarmochi/",
+      "accepted_at": null,
+      "first_observed_at": "2026-09-11T12:08:39.961Z",
+      "earliest_safe_message_at": "2026-09-11T12:18:39.961Z",
+      "minimum_delay_respected": true,
+      "thread_preflight": "Relation de premier niveau, destinataire exact vérifié par URL, fil vide avant envoi, aucune réponse humaine.",
+      "result": "Message personnalisé visible dans le fil LinkedIn; aucun CAPTCHA, avertissement ou restriction.",
+      "template": "templates/message_motivation.md",
+      "confirmation": "USER_CURRENT_INSTRUCTION_AS_ACTION_TIME_AUTHORIZATION",
+      "followup_1_due": "2026-09-15T13:06:24.584Z",
+      "followup_2_rule": "48 heures ouvrées après l'envoi confirmé de la première relance, uniquement sans réponse humaine."
+    },
+    {
+      "type": "OWNED_BROWSER_TAB_CLOSED",
+      "at": "2026-09-11T13:06:24.584Z",
+      "tab_id": "123",
+      "result": "Page LinkedIn ouverte pour Mehdi par cette exécution fermée après vérification de l'envoi; aucun autre onglet manipulé."
     }
   ],
-  "run_status": "PRIORITY_MESSAGE_DUE_AWAITING_ACTION_TIME_CONFIRMATION",
+  "run_status": "RUNNING_AUTONOMOUS_AUTHORIZED",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-09-11T12:43:57.000Z"
+  "updated_at": "2026-09-11T13:06:24.584Z"
 }
