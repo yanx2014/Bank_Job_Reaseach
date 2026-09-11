@@ -189,10 +189,17 @@
     },
     {
       "at": "2026-09-11T09:46:39.799Z",
-      "type": "EXECUTION_ERROR",
       "contact_id": "BANK-220",
       "profile_url": "https://www.linkedin.com/in/jeanyveseboua/",
-      "result": "Error: Timed out after 3000ms waiting for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]: Runtime.evaluate timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed.\nwaiting on click for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]\nLocator diagnostics: {\"kind\":\"action_failed\",\"action\":\"click\",\"locator\":\"internal:role=region[name=\\\"Contenu principal\\\"s] >> internal:role=button[name=\\\"Plus\\\"s]\",\"matchCount\":1,\"matches\":[{\"ariaLabel\":null,\"disabled\":false,\"role\":null,\"tag\":\"button\",\"text\":\"Plus\",\"type\":\"button\",\"visible\":true}],\"visibleCount\":1,\"truncated\":false}"
+      "result": "Error: Timed out after 3000ms waiting for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]: Runtime.evaluate timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed.\nwaiting on click for selector internal:role=region[name=\"Contenu principal\"s] >> internal:role=button[name=\"Plus\"s]\nLocator diagnostics: {\"kind\":\"action_failed\",\"action\":\"click\",\"locator\":\"internal:role=region[name=\\\"Contenu principal\\\"s] >> internal:role=button[name=\\\"Plus\\\"s]\",\"matchCount\":1,\"matches\":[{\"ariaLabel\":null,\"disabled\":false,\"role\":null,\"tag\":\"button\",\"text\":\"Plus\",\"type\":\"button\",\"visible\":true}],\"visibleCount\":1,\"truncated\":false}",
+      "type": "EXECUTION_ERROR"
+    },
+    {
+      "at": "2026-09-11T09:47:50.383Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-220",
+      "profile_url": "https://www.linkedin.com/in/jeanyveseboua/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à JEAN YVES EBOUA\":"
     }
   ],
   "run_status": "RUNNING",
