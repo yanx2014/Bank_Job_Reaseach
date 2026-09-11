@@ -292,10 +292,24 @@
     },
     {
       "at": "2026-09-11T09:56:55.397Z",
-      "type": "EXECUTION_ERROR",
       "contact_id": "BANK-235",
       "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
-      "result": "This action was rejected due to unacceptable risk.\nReason: L’envoi d’une invitation LinkedIn est une action externe conséquente, et Dorian est encore prioritaire après son acceptation ; poursuivre Sonia viole cette règle explicite et le prérequis opérationnel.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval."
+      "result": "This action was rejected due to unacceptable risk.\nReason: L’envoi d’une invitation LinkedIn est une action externe conséquente, et Dorian est encore prioritaire après son acceptation ; poursuivre Sonia viole cette règle explicite et le prérequis opérationnel.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval.",
+      "type": "EXECUTION_ERROR"
+    },
+    {
+      "at": "2026-09-11T09:53:21.107Z",
+      "type": "ACCEPTANCE_OBSERVED",
+      "contact_id": "BANK-215",
+      "profile_url": "https://www.linkedin.com/in/dorian-beuscart-8197a250/",
+      "accepted_at": null,
+      "earliest_safe_message_at": "2026-09-11T10:03:21.107Z",
+      "result": "Profil observé dans Ajouts récents; relation de premier niveau reconfirmée."
+    },
+    {
+      "at": "2026-09-11T10:00:25.882Z",
+      "type": "PRIORITY_QUEUE_PAUSE",
+      "result": "Invitations suspendues à 30/50 jusqu'au message de Dorian; deux rejets automatiques d'invitation Sonia conservés. Correction d'une URL de navigation Dorian inexistante avec l'URL exacte du registre; aucun envoi sur l'URL erronée."
     }
   ],
   "run_status": "RUNNING",
