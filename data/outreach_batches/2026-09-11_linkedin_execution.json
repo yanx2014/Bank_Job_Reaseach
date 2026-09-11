@@ -42,10 +42,17 @@
     },
     {
       "at": "2026-09-11T09:32:03.211Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-011",
       "profile_url": "https://www.linkedin.com/in/marie-eve-lamartini%C3%A8re/",
-      "result": "Sans note, statut En attente observé."
+      "result": "Sans note, statut En attente observé.",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:33:07.237Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-012",
+      "profile_url": "https://www.linkedin.com/in/filipe-de-oliveira-750082281/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Filipe De Oliveira\":"
     }
   ],
   "timezone": "Europe/Paris"
