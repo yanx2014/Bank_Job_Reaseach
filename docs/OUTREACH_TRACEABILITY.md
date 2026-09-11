@@ -109,3 +109,19 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Dernier identifiant Outlook traité : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH52B2XAAAA`.
 - Aucun lien cliqué ; Gmail non consulté ; aucun changement de contact, relance ou file LinkedIn.
 - Curseur Outlook persistant avancé à `2026-09-11T14:18:03Z`.
+
+
+## Bilan quotidien réconcilié — 2026-09-11T21:17:30+02:00
+
+- Gmail : 10 envois initiaux confirmés ; 0 nouvelle réponse humaine ; 2 absences automatiques déjà classées ; 2 rebonds permanents déjà classés. Dernier message technique observé : `1a091dbfa33032b9`, promotion Tiege Hanley hors campagne.
+- Outlook : 10 envois initiaux confirmés ; 0 nouvelle réponse humaine ; 2 rebonds permanents déjà classés. Un message postérieur au curseur a été exclu : Reddit, « Looking for An agency », reçu à `2026-09-11T19:03:49Z`, identifiant `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH52FZOAAAA`.
+- LinkedIn : 50 invitations envoyées ; 9 acceptations confirmées ; 7 messages initiaux envoyés ; 0 relance échue ; 1 personne ayant répondu humainement.
+- BANK-206 — Anouar KOUROUT — https://www.linkedin.com/in/anouar-kourout-37101b76/ : relation de premier niveau confirmée ; `accepted_at` inconnu ; `first_observed_at` = `2026-09-11T21:17:30+02:00` ; aucun message envoyé après la fermeture quotidienne ; statut `DEFERRED_TO_NEXT_DAY_0830`, reprise prévue le 12 septembre à 08:30 Europe/Paris après contrôle du fil.
+- BANK-213 — Divyanshu Gupta — https://www.linkedin.com/in/divyanshu-gupta-380632131/ : relation de premier niveau confirmée ; `accepted_at` inconnu ; `first_observed_at` = `2026-09-11T21:17:30+02:00` ; aucun message envoyé après la fermeture quotidienne ; statut `DEFERRED_TO_NEXT_DAY_0830`, reprise prévue le 12 septembre à 08:30 Europe/Paris après contrôle du fil.
+- Leslie A. apparaît aussi parmi les relations du 11 septembre, mais aucune invitation de campagne ni BANK-ID correspondant n’a été retrouvé dans le journal LinkedIn du jour : elle n’est pas comptée dans les acceptations de campagne.
+- Essi King a envoyé un message additionnel de courtoisie affiché à 13:42 dans le même fil. La classification reste `HUMAN_REPLY_POSITIVE`, les relances restent arrêtées et le nombre de contacts répondants reste 1.
+- Taux réconciliés : acceptation LinkedIn 9 / 50 = 18,0 % ; messages après acceptation 7 / 9 = 77,8 % ; réponse LinkedIn 1 / 7 = 14,3 % ; réponse email 0 / 20 = 0,0 % ; entretiens 0 / 27 = 0,0 %.
+- Déduplication : 66 personnes uniques approchées. Les quatre contacts basculés d’email vers LinkedIn après rebond ne sont pas recomptés.
+- Rebonds permanents : 2 / 10 Gmail et 2 / 10 Outlook ; seule la séquence email de BANK-002, BANK-006, BANK-011 et BANK-012 est arrêtée. Les quatre preuves sont conservées et les quatre invitations LinkedIn sont déjà confirmées sans doublon.
+- Canal email : `OPEN`. Aucun taux de rebond global ne suspend les envois.
+- Blocages techniques réels : aucun ; session LinkedIn authentifiée, sans CAPTCHA, avertissement ni restriction pendant le contrôle. L’unique page ouverte pour ce bilan a été fermée après vérification.
