@@ -153,18 +153,26 @@
       "type": "INVITATION_CONFIRMED"
     },
     {
+      "acceptance_observed_before": "2026-09-11T09:24:24.095Z",
+      "accepted_at": null,
       "at": "2026-09-11T09:44:41.954Z",
-      "type": "INITIAL_MESSAGE_CONFIRMED",
       "contact_id": "BANK-112",
+      "exact_10_minute_sla_met": false,
+      "followup_1_due": "2026-09-15T11:43:00+02:00",
+      "followup_2_rule": "48 heures hors week-end après l'envoi réel de la première relance, seulement sans réponse humaine.",
+      "minimum_delay_10_minutes_elapsed": true,
       "profile_url": "https://www.linkedin.com/in/david-digridi/",
       "result": "Message visible dans le fil; LinkedIn affiche Envoyé le 11/09/2026, 09:43. Fuseau de l'interface non attesté.",
-      "accepted_at": null,
-      "acceptance_observed_before": "2026-09-11T09:24:24.095Z",
-      "minimum_delay_10_minutes_elapsed": true,
-      "exact_10_minute_sla_met": false,
       "template": "templates/message_motivation.md",
-      "followup_1_due": "2026-09-15T11:43:00+02:00",
-      "followup_2_rule": "48 heures hors week-end après l'envoi réel de la première relance, seulement sans réponse humaine."
+      "type": "INITIAL_MESSAGE_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:45:02.448Z",
+      "type": "ACCEPTANCE_OBSERVED",
+      "contact_id": "BANK-210",
+      "accepted_at": null,
+      "earliest_safe_message_at": "2026-09-11T09:55:02.448Z",
+      "result": "Brahim ATMANI a accepté de rejoindre votre réseau, visible sur la page Réseau. Heure exacte non affichée; ne pas assimiler détection et acceptation."
     }
   ],
   "timezone": "Europe/Paris"
