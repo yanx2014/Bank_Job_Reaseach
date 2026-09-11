@@ -1,20 +1,31 @@
 {
-  "date": "2026-09-11",
-  "timezone": "Europe/Paris",
   "account": "Yann-Emmanuel Brou",
-  "daily_cap": 50,
   "baseline_sent_today": 5,
+  "daily_cap": 50,
+  "date": "2026-09-11",
   "events": [
     {
       "at": "2026-09-11T09:24:24.095Z",
-      "type": "PREFLIGHT",
-      "result": "David DIGRIDI accepté; Doha, Essi, Genevieve et Maurice en attente; quatre invitations récentes observées, suivantes datant de deux semaines."
+      "result": "David DIGRIDI accepté; Doha, Essi, Genevieve et Maurice en attente; quatre invitations récentes observées, suivantes datant de deux semaines.",
+      "type": "PREFLIGHT"
     },
     {
       "at": "2026-09-11T09:24:24.095Z",
-      "type": "UI_LOCATOR_ERROR",
       "contact_id": "BANK-002",
-      "result": "Deux boutons identiques détectés avant clic; ciblage corrigé via barre d’outils; aucune invitation envoyée à ce stade."
+      "result": "Deux boutons identiques détectés avant clic; ciblage corrigé via barre d’outils; aucune invitation envoyée à ce stade.",
+      "type": "UI_LOCATOR_ERROR"
+    },
+    {
+      "at": "2026-09-11T09:28:31.997Z",
+      "type": "BROWSER_RECOVERED",
+      "result": "Compte Yann-Emmanuel Brou authentifié dans un nouvel onglet."
+    },
+    {
+      "at": "2026-09-11T09:28:31.997Z",
+      "type": "INVITATION_SUBMITTED",
+      "contact_id": "BANK-002",
+      "result": "Envoyer sans note cliqué; formulaire fermé; vérification du statut en attente."
     }
-  ]
+  ],
+  "timezone": "Europe/Paris"
 }
