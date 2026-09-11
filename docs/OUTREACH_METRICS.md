@@ -47,7 +47,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 | BANK-009 | Kevin Khammy | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
 | BANK-010 | Jocelyn Brun | Email initial envoyé | 15 sept. 2026 | 17 sept. 2026 |
 
-**Règle :** arrêter toutes les relances dès qu’une réponse est reçue.
+**Règle :** arrêter ou suspendre les relances selon la classification ci-dessous. Une réponse automatique ne doit jamais être traitée comme une réponse humaine.
 
 ## LinkedIn
 
@@ -93,6 +93,25 @@ Après acceptation : envoyer le message de motivation pendant les heures ouvrée
 - **Taux d’entretien** = entretiens obtenus / contacts ayant reçu un vrai message.
 - Une réponse automatique, un rebond ou une simple acceptation LinkedIn ne compte pas comme une réponse humaine.
 - Un même contact n’est compté qu’une fois dans les résultats globaux.
+
+## Classification des retours email
+
+| Catégorie | Compte comme réponse humaine ? | Traitement de la séquence |
+|---|---:|---|
+| Réponse positive ou entretien | Oui | Arrêter les relances et traiter en priorité |
+| Réponse neutre ou demande d’information | Oui | Suspendre les relances et effectuer une revue manuelle |
+| Refus humain | Oui | Arrêter définitivement les relances |
+| Redirection vers une autre personne | Oui | Arrêter sur le contact initial ; ne pas contacter automatiquement le nouveau contact |
+| Absence automatique | Non | Suspendre ; reprendre un jour ouvré après la date de retour si elle est explicite |
+| Accusé de réception automatique | Non | Conserver le calendrier, sauf instruction contraire dans le message |
+| Rejet automatique du processus | Non | Arrêter les relances et enregistrer séparément le rejet automatique |
+| Rebond permanent | Non | Arrêter les emails et marquer l’adresse invalide |
+| Rebond temporaire | Non | Suspendre ; vérifier avant toute nouvelle tentative |
+| Boîte non surveillée ou passerelle de sécurité | Non | Suspendre et effectuer une revue manuelle |
+| Défi de vérification ou antispam | Non | Ne cliquer sur aucun lien ; revue manuelle obligatoire |
+| Retour indéterminé | Non tant qu’il n’est pas qualifié | Ne prendre aucune décision irréversible ; revue manuelle |
+
+Chaque retour doit conserver : date, contact, catégorie, nature humaine ou automatique, effet sur les relances et prochaine action recommandée. Le même message ne doit être compté qu’une fois.
 
 ## Automatisations actives — détection uniquement
 
