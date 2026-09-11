@@ -101,3 +101,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - L’automatisation horaire prioritaire démarre désormais à 8 h 30 afin de traiter ces reports au créneau demandé.
 - Les routines LinkedIn de 8 h 30 et 11 h portent la même règle ; leurs identifiants et leur état actif sont conservés.
 
+## Contrôle des retours Outlook — 2026-09-11T17:04:39+02:00
+
+- Reprise exclusive après le curseur `2026-09-11T13:41:31Z` ; le message portant exactement ce curseur a été exclu comme déjà traité.
+- Deux nouveaux messages ont été examinés et exclus de la campagne : Dropcontact, « ✅ Your first Dropcontact results - and what they reveal », reçu à `2026-09-11T13:48:10Z`, et INSEAD Programmes Events, « Last chance: Explore the future of sustainable finance », reçu à `2026-09-11T14:18:03Z`.
+- Classement : hors campagne pour les deux messages ; aucune classification de retour de candidature et aucun effet sur une séquence.
+- Dernier identifiant Outlook traité : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH52B2XAAAA`.
+- Aucun lien cliqué ; Gmail non consulté ; aucun changement de contact, relance ou file LinkedIn.
+- Curseur Outlook persistant avancé à `2026-09-11T14:18:03Z`.
