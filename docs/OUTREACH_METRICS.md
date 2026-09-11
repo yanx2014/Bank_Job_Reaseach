@@ -155,6 +155,7 @@ Chaque retour doit conserver : date, contact, catégorie, nature humaine ou auto
 | Surveillance | Déclenchement | Action autorisée |
 |---|---|---|
 | Réponses Gmail liées aux candidatures spontanées | À l’arrivée d’un email correspondant | Classer la réponse, mettre à jour les métriques, arrêter les relances prévues et notifier Yann |
+| Réponses Outlook liées aux candidatures spontanées | Vérification horaire | Classer les réponses, absences et rebonds, puis mettre à jour les métriques et les relances |
 | Lot initial Outlook du jour | 11 sept. 2026 à partir de 13 h 40 | Envoyer au maximum 10 messages validés, avec CV, séquentiellement et avec anti-doublon |
 | Acceptations et réponses LinkedIn | Jours ouvrés à 09 h et 17 h, heure de Paris | Vérifier les profils sans email, mettre à jour les métriques et notifier Yann |
 
