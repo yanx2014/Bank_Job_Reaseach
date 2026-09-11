@@ -73,3 +73,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - La page LinkedIn ouverte pour cette action a été fermée après vérification ; aucun autre onglet n’a été manipulé.
 - Preuve structurée : `data/outreach_batches/2026-09-11_linkedin_execution.json`.
 
+## Réponse humaine LinkedIn — 2026-09-11T15:37:37+02:00
+
+- BANK-115 — Essi King — profil vérifié : https://www.linkedin.com/in/essi-king-106a1b9/.
+- Message humain entrant affiché à 12:57 dans le fil et observé à 15:37:37 Europe/Paris : Essi précise qu’elle rejoindra prochainement un cabinet de conseil pour développer son offre Contrôle de gestion et propose un appel lundi à 11 h.
+- Classement : `HUMAN_REPLY_POSITIVE` ; effet immédiat : arrêt définitif des relances LinkedIn pour BANK-115.
+- Échange obtenu : appel fixé au lundi 14 septembre 2026 à 11:00 Europe/Paris. Il n’est pas compté comme entretien formel.
+- Réponse de Yann déjà visible dans le fil à 13:17 : confirmation de l’appel. Aucun nouvel envoi n’a été effectué par ce contrôle.
+- Les heures 12:57 et 13:17 sont celles affichées par LinkedIn ; leur fuseau n’est pas attesté séparément. Aucun CAPTCHA, avertissement, restriction ou perte de session observé.
+- Contrôle des relations récentes : aucune acceptation postérieure à BANK-173 — Mehdi Quarmochi. Les autres fils suivis ne montrent aucune nouvelle réponse et aucune relance n’est échue.
+- Preuve structurée : `data/outreach_batches/2026-09-11_linkedin_execution.json`.
