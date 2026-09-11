@@ -33,3 +33,20 @@ Bien cordialement,
 
 Yann-Emmanuel BROU
 07 63 74 88 36
+
+## BANK-215 — Dorian Beuscart
+
+Envoi confirmé à 10:03 affiché par LinkedIn, après dix minutes depuis l'observation de l'acceptation.
+
+Bonjour Dorian,
+
+Votre profil a retenu mon attention, notamment parce que vous travaillez sur la donnée et le reporting de risque, un sujet essentiel pour donner aux équipes une vision fiable des risques et sécuriser leurs décisions au sein du Groupe BPCE. Son impact concret m’intéresse particulièrement.
+
+Chez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.
+
+Je serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?
+
+Bien cordialement,
+
+Yann-Emmanuel BROU
+07 63 74 88 36
