@@ -5,7 +5,7 @@
   "daily_cap": 50,
   "already_sent_today": 5,
   "remaining_authorized_today": 45,
-  "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+  "status": "BLOCKED_NO_INVITATION_CAPABILITY",
   "batches": [
     {
       "time": "12:15",
@@ -34,7 +34,7 @@
       ]
     },
     {
-      "time": "17:30",
+      "time": "14:00",
       "count": 25,
       "ids": [
         "BANK-233",
@@ -336,5 +336,8 @@
       "linkedin_url": "https://www.linkedin.com/in/caroline-l-916688134/",
       "email_blank": true
     }
-  ]
+  ],
+  "daily_cutoff_exclusive": "15:00",
+  "automation_enabled": false,
+  "blocker": "Le connecteur LinkedIn disponible expose la recherche de profils mais aucune action d’invitation ni lecture des invitations envoyées. Anciennes tâches 12:15 et 17:30 suspendues. Horaires demandés non actifs."
 }
