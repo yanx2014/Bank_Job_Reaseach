@@ -224,10 +224,17 @@
     },
     {
       "at": "2026-09-11T09:49:43.288Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-227",
       "profile_url": "https://www.linkedin.com/in/laura-amram/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Laura Amram\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Laura Amram\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:50:03.617Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-229",
+      "profile_url": "https://www.linkedin.com/in/marinelanglois/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Marine Langlois\":"
     }
   ],
   "run_status": "RUNNING",
