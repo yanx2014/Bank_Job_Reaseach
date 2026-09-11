@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "population": {
@@ -54,12 +54,12 @@
     "daily_invitation_cap": 50,
     "initial_invitation_has_note": false,
     "batch_times": [
-      "12:15",
-      "14:00"
+      "08:30",
+      "11:00"
     ],
     "route_only_when_email_blank": false,
     "stop_on_platform_warning_captcha_or_restriction": true,
-    "daily_send_cutoff_exclusive": "15:00",
+    "daily_send_cutoff_exclusive": "13:00",
     "active_days": "every_day",
     "target_rule": "Compléter jusqu’à 50 invitations quotidiennes, déjà envoyées incluses, dans la limite du stock éligible, du plafond glissant et des restrictions LinkedIn.",
     "execution_status": "AUTHENTICATED_BROWSER_SENDS_CONFIRMED_AUTOMATIONS_ENABLED",
@@ -80,13 +80,11 @@
   "safety": {
     "idempotency_required": true,
     "stop_on_auth_or_provider_limit": true,
-    "pause_if_hard_bounce_rate_reaches": 0.05,
-    "hard_bounce_minimum_sample": 20,
     "automatic_reply_does_not_count_as_human_reply": true,
     "no_automatic_click_on_verification_links": true,
-    "central_send_gate": "config/campaign_runtime_state.json.email_send_gate",
-    "current_email_gate_status": "PAUSED_HARD_BOUNCE_RATE_20_PERCENT",
-    "never_auto_reopen_without_mailbox_existence_validation": true
+    "global_pause_on_hard_bounce_rate": false,
+    "continue_campaign_regardless_of_invalid_email_count": true,
+    "hard_bounce_action": "Arrêter uniquement les emails et relances du contact concerné, conserver la preuve, classer le rebond et basculer le contact vers LinkedIn sans doublon."
   },
   "metrics": {
     "mailbox_display_order": "Gmail / Outlook",
@@ -152,10 +150,10 @@
     "outlook_returns": "hourly_polling",
     "linkedin_acceptances_messages_replies": "hourly_cloud_browser",
     "linkedin_invitations": [
-      "12:15",
-      "14:00"
+      "08:30",
+      "11:00"
     ],
-    "email_initial_batches": "exact_approved_slots_subject_to_email_send_gate",
+    "email_initial_batches": "exact_approved_slots",
     "email_followups": "hourly_due_check_from_2026-09-14",
     "metrics_reconciliation": "daily_21:15_through_2026-09-30",
     "registry_file": "docs/AUTOMATION_REGISTRY.md",
