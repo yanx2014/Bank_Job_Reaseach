@@ -703,9 +703,50 @@
       "minimum_delay_respected": true,
       "result": "Message personnalisé visible dans le fil LinkedIn",
       "confirmation": "USER_ACTION_TIME_CONFIRMATION_RECEIVED"
+    },
+    {
+      "type": "DUPLICATE_AVOIDED",
+      "at": "2026-09-11T12:43:57.000Z",
+      "affected_contacts": [
+        "BANK-115",
+        "BANK-218"
+      ],
+      "result": "Messages initiaux d’Essi King et Hajar Nakiri visibles dans leurs fils à 11:27; aucune réponse humaine; aucun renvoi."
+    },
+    {
+      "type": "ACCEPTANCE_OBSERVED",
+      "at": "2026-09-11T12:43:57.000Z",
+      "contact_id": "BANK-173",
+      "name": "Mehdi Quarmochi",
+      "profile_url": "https://www.linkedin.com/in/mehdi-quarmochi/",
+      "accepted_at": null,
+      "first_observed_at": "2026-09-11T12:08:39.961Z",
+      "earliest_safe_message_at": "2026-09-11T12:18:39.961Z",
+      "minimum_delay_10_minutes_elapsed": true,
+      "result": "Profil exact visible parmi les relations ajoutées récemment; relation de premier niveau confirmée le 11 septembre 2026. L’heure exacte d’acceptation n’est pas attestée."
+    },
+    {
+      "type": "PRIORITY_MESSAGE_PREFLIGHT",
+      "at": "2026-09-11T12:43:57.000Z",
+      "contact_id": "BANK-173",
+      "name": "Mehdi Quarmochi",
+      "profile_url": "https://www.linkedin.com/in/mehdi-quarmochi/",
+      "accepted_at": null,
+      "first_observed_at": "2026-09-11T12:08:39.961Z",
+      "earliest_safe_message_at": "2026-09-11T12:18:39.961Z",
+      "minimum_delay_10_minutes_elapsed": true,
+      "result": "Destinataire et relation de premier niveau confirmés; composition ciblée vide; aucun message antérieur ni réponse humaine observé; aucun CAPTCHA, avertissement ou restriction."
+    },
+    {
+      "type": "EXECUTION_BLOCKED_ACTION_CONFIRMATION_REQUIRED",
+      "at": "2026-09-11T12:43:57.000Z",
+      "affected_contacts": [
+        "BANK-173"
+      ],
+      "result": "Message initial validé et échu, mais non saisi et non envoyé: confirmation requise au moment de la communication représentative. Résultat certain: aucun message envoyé."
     }
   ],
-  "run_status": "COMPLETED_MESSAGES_CONFIRMED",
+  "run_status": "PRIORITY_MESSAGE_DUE_AWAITING_ACTION_TIME_CONFIRMATION",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-09-11T11:28:12.831Z"
+  "updated_at": "2026-09-11T12:43:57.000Z"
 }
