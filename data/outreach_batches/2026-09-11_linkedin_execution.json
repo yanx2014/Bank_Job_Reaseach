@@ -279,16 +279,23 @@
       "type": "EXECUTION_ERROR"
     },
     {
+      "accepted_at": null,
       "at": "2026-09-11T09:56:07.224Z",
-      "type": "INITIAL_MESSAGE_CONFIRMED",
       "contact_id": "BANK-210",
+      "exact_10_minute_sla_met": null,
+      "followup_1_due": "2026-09-15T11:55:00+02:00",
+      "minimum_delay_10_minutes_elapsed": true,
       "profile_url": "https://www.linkedin.com/in/brahim-atmani-50469383/",
       "result": "Message visible; Envoyé le 11/09/2026, 09:55 affiché; contrôle après dix minutes depuis première observation.",
-      "accepted_at": null,
-      "minimum_delay_10_minutes_elapsed": true,
-      "exact_10_minute_sla_met": null,
       "template": "templates/message_motivation.md",
-      "followup_1_due": "2026-09-15T11:55:00+02:00"
+      "type": "INITIAL_MESSAGE_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:56:55.397Z",
+      "type": "EXECUTION_ERROR",
+      "contact_id": "BANK-235",
+      "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
+      "result": "This action was rejected due to unacceptable risk.\nReason: L’envoi d’une invitation LinkedIn est une action externe conséquente, et Dorian est encore prioritaire après son acceptation ; poursuivre Sonia viole cette règle explicite et le prérequis opérationnel.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval."
     }
   ],
   "run_status": "RUNNING",
