@@ -646,8 +646,39 @@
       "profile_url": "https://www.linkedin.com/in/adjasylam1/",
       "result": "Invitation sans note; statut En attente observé pour Adja SY - LAM. Invitation de remplacement après blocage email requis de BANK-295.",
       "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "type": "PRIORITY_MESSAGE_PREFLIGHT",
+      "at": "2026-09-11T11:02:16.094Z",
+      "contact_id": "BANK-115",
+      "profile_url": "https://www.linkedin.com/in/essi-king-106a1b9/",
+      "accepted_at": null,
+      "first_observed_at": "2026-09-11T10:21:18.632Z",
+      "earliest_safe_message_at": "2026-09-11T10:31:18.632Z",
+      "minimum_delay_10_minutes_elapsed": true,
+      "result": "Relation de premier niveau confirmée; nouveau fil Essi King vide; aucun message antérieur ni réponse humaine observé; destinataire confirmé; aucun CAPTCHA, avertissement ou restriction."
+    },
+    {
+      "type": "PRIORITY_MESSAGE_PREFLIGHT",
+      "at": "2026-09-11T11:02:16.094Z",
+      "contact_id": "BANK-218",
+      "profile_url": "https://www.linkedin.com/in/hajar-nakiri-b62b0983/",
+      "accepted_at": null,
+      "first_observed_at": "2026-09-11T10:21:18.632Z",
+      "earliest_safe_message_at": "2026-09-11T10:31:18.632Z",
+      "minimum_delay_10_minutes_elapsed": true,
+      "result": "Relation de premier niveau confirmée; nouveau fil Hajar Nakiri vide; aucun message antérieur ni réponse humaine observé; destinataire confirmé; aucun CAPTCHA, avertissement ou restriction."
+    },
+    {
+      "type": "EXECUTION_BLOCKED_ACTION_CONFIRMATION_REQUIRED",
+      "at": "2026-09-11T11:02:16.094Z",
+      "affected_contacts": [
+        "BANK-115",
+        "BANK-218"
+      ],
+      "result": "Messages validés échus mais non saisis et non envoyés: le navigateur impose une confirmation humaine au moment d'une communication représentative et de la transmission des coordonnées contenues dans le modèle. Exécution arrêtée sans contournement; résultat certain: aucun message envoyé."
     }
   ],
-  "run_status": "COMPLETED_50_OF_50",
+  "run_status": "PAUSED_ACTION_CONFIRMATION_REQUIRED",
   "timezone": "Europe/Paris"
 }
