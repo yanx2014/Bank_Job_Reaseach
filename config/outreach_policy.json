@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "population": {
@@ -53,10 +53,14 @@
     "initial_invitation_has_note": false,
     "batch_times": [
       "12:15",
-      "17:30"
+      "14:00"
     ],
     "route_only_when_email_blank": true,
-    "stop_on_platform_warning_captcha_or_restriction": true
+    "stop_on_platform_warning_captcha_or_restriction": true,
+    "daily_send_cutoff_exclusive": "15:00",
+    "active_days": "every_day",
+    "target_rule": "Compléter jusqu’à 50 invitations quotidiennes, déjà envoyées incluses, dans la limite du stock éligible, du plafond glissant et des restrictions LinkedIn.",
+    "execution_status": "BLOCKED_NO_INVITATION_CAPABILITY"
   },
   "safety": {
     "idempotency_required": true,
@@ -88,7 +92,7 @@
       "email_gmail": 20,
       "email_outlook": 20,
       "email_total": 40,
-      "linkedin_total": 0
+      "linkedin_total": 32
     },
     {
       "date": "2026-09-13",
@@ -102,7 +106,7 @@
       "email_gmail": 50,
       "email_outlook": 50,
       "email_total": 100,
-      "linkedin_total": 32
+      "linkedin_total": 0
     },
     {
       "date": "2026-09-15",
