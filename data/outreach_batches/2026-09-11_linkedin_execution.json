@@ -203,10 +203,17 @@
     },
     {
       "at": "2026-09-11T09:48:14.780Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-223",
       "profile_url": "https://www.linkedin.com/in/joel-todomey-koukpaki-a6087a/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Joel Todomey KOUKPAKI\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Joel Todomey KOUKPAKI\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:48:42.561Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-225",
+      "profile_url": "https://www.linkedin.com/in/julien-lebsir-735a6aab/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Julien LEBSIR\":"
     }
   ],
   "run_status": "RUNNING",
