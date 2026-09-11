@@ -377,10 +377,137 @@
     },
     {
       "at": "2026-09-11T10:06:33.708Z",
-      "type": "EXECUTION_ERROR",
       "contact_id": "BANK-250",
       "profile_url": "https://www.linkedin.com/in/aymeric-lucas-63619a28/",
-      "result": "This action was rejected due to unacceptable risk.\nReason: Cette invitation externe contourne le contrôle de priorité alors que Souhaib vient d’accepter et doit recevoir son message après le délai requis.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval."
+      "result": "This action was rejected due to unacceptable risk.\nReason: Cette invitation externe contourne le contrôle de priorité alors que Souhaib vient d’accepter et doit recevoir son message après le délai requis.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval.",
+      "type": "EXECUTION_ERROR"
+    },
+    {
+      "at": "2026-09-11T10:11:21.673Z",
+      "type": "READ_ONLY_REMAINDER_PREFLIGHT",
+      "result": [
+        {
+          "connection_degree": "2e",
+          "id": "BANK-250",
+          "identity_verified": true,
+          "name": "Aymeric LUCAS",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/aymeric-lucas-63619a28/"
+        },
+        {
+          "connection_degree": "2e",
+          "id": "BANK-253",
+          "identity_verified": true,
+          "name": "Catherine Guédon",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/catherine-gu%C3%A9don-53b0b622/"
+        },
+        {
+          "connection_degree": "2e",
+          "id": "BANK-254",
+          "identity_verified": true,
+          "name": "Christian Noumsi",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/christian-noumsi-63439294/"
+        },
+        {
+          "connection_degree": "2e",
+          "id": "BANK-259",
+          "identity_verified": true,
+          "name": "Farid Diaf",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/farid-diaf-6ba60272/"
+        },
+        {
+          "connection_degree": "3e",
+          "id": "BANK-274",
+          "identity_verified": true,
+          "name": "Latifa B.",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/latifa-b-5a7baa1b/"
+        },
+        {
+          "connection_degree": "2e",
+          "id": "BANK-275",
+          "identity_verified": true,
+          "name": "Lotfi ZAHIR",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/lotfi-zahir-6917a93b/"
+        },
+        {
+          "connection_degree": "3e",
+          "id": "BANK-276",
+          "identity_verified": true,
+          "name": "Madalina J.",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/madalina-j-16a70455/"
+        },
+        {
+          "connection_degree": "2e",
+          "id": "BANK-282",
+          "identity_verified": true,
+          "name": "Morgane MERLAUT",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/morgane-merlaut-3a4aa7196/"
+        },
+        {
+          "connection_degree": "3e",
+          "id": "BANK-284",
+          "identity_verified": true,
+          "name": "Noemie Hassan",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/noemie-hassan-a1b7013/"
+        },
+        {
+          "connection_degree": "2e",
+          "id": "BANK-287",
+          "identity_verified": true,
+          "name": "Raymond ZINGBE",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/raymond-zingbe/"
+        },
+        {
+          "connection_degree": "3e",
+          "id": "BANK-288",
+          "identity_verified": true,
+          "name": "Sandrine D.",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/sandrine-d-moa/"
+        },
+        {
+          "connection_degree": "2e",
+          "id": "BANK-292",
+          "identity_verified": true,
+          "name": "Tom Senoyer",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/tom-senoyer-289a077b/"
+        },
+        {
+          "connection_degree": "3e",
+          "id": "BANK-295",
+          "identity_verified": true,
+          "name": "Yassine E.",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/yassine-e-26306a22/"
+        },
+        {
+          "connection_degree": "3e",
+          "id": "BANK-296",
+          "identity_verified": true,
+          "name": "Yosr Moumen",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/moumen-yosr/"
+        },
+        {
+          "connection_degree": "2e",
+          "id": "BANK-298",
+          "identity_verified": true,
+          "name": "Amine Lakhrissi",
+          "pending": false,
+          "url": "https://www.linkedin.com/in/amine-lakhrissi-a8402a200/"
+        }
+      ],
+      "warning": "Contrôle préalable uniquement; revérifier l'absence de doublon au moment d'envoyer."
     }
   ],
   "run_status": "RUNNING",
