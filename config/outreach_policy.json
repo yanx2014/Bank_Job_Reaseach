@@ -1,5 +1,5 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "population": {
@@ -83,7 +83,10 @@
     "pause_if_hard_bounce_rate_reaches": 0.05,
     "hard_bounce_minimum_sample": 20,
     "automatic_reply_does_not_count_as_human_reply": true,
-    "no_automatic_click_on_verification_links": true
+    "no_automatic_click_on_verification_links": true,
+    "central_send_gate": "config/campaign_runtime_state.json.email_send_gate",
+    "current_email_gate_status": "PAUSED_HARD_BOUNCE_RATE_20_PERCENT",
+    "never_auto_reopen_without_mailbox_existence_validation": true
   },
   "metrics": {
     "mailbox_display_order": "Gmail / Outlook",
@@ -142,5 +145,20 @@
     "policy_file": "docs/OUTREACH_TRACEABILITY.md",
     "per_action_github_log_required": true,
     "stop_new_sends_if_persistence_fails": true
+  },
+  "runtime_state_file": "config/campaign_runtime_state.json",
+  "automation": {
+    "gmail_returns": "webhook_message_event",
+    "outlook_returns": "hourly_polling",
+    "linkedin_acceptances_messages_replies": "hourly_cloud_browser",
+    "linkedin_invitations": [
+      "12:15",
+      "14:00"
+    ],
+    "email_initial_batches": "exact_approved_slots_subject_to_email_send_gate",
+    "email_followups": "hourly_due_check_from_2026-09-14",
+    "metrics_reconciliation": "daily_21:15_through_2026-09-30",
+    "registry_file": "docs/AUTOMATION_REGISTRY.md",
+    "runbook_file": "docs/AUTONOMOUS_RUNBOOK.md"
   }
 }
