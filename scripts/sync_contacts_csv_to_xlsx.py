@@ -10,6 +10,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 
 from openpyxl import load_workbook
+from openpyxl.styles import Alignment
 from openpyxl.utils import get_column_letter
 
 
@@ -47,6 +48,30 @@ def copy_cell_style(source, target) -> None:
     target.protection = copy(source.protection)
 
 
+def format_template_variables(sheet, headers: list[str], target_rows: int) -> None:
+    """Rend les variables lisibles sans assembler les messages dans le classeur."""
+    widths = {
+        "variable1": 32,
+        "variable2": 18,
+        "variable3": 52,
+        "variable4": 52,
+        "variable5": 44,
+    }
+    for field, width in widths.items():
+        column_index = headers.index(field) + 1
+        column_letter = get_column_letter(column_index)
+        sheet.column_dimensions[column_letter].width = width
+        for row_index in range(2, target_rows + 1):
+            cell = sheet.cell(row_index, column_index)
+            cell.alignment = Alignment(
+                horizontal="left", vertical="top", wrap_text=True
+            )
+    for row_index in range(2, target_rows + 1):
+        sheet.row_dimensions[row_index].height = max(
+            sheet.row_dimensions[row_index].height or 15, 90
+        )
+
+
 def sync(csv_path: Path, xlsx_path: Path) -> tuple[int, int]:
     rows = read_csv(csv_path)
     workbook = load_workbook(xlsx_path)
@@ -72,6 +97,8 @@ def sync(csv_path: Path, xlsx_path: Path) -> tuple[int, int]:
                 style_row = 1 if row_index == 1 else template_data_row
                 style_column = min(column_index, max(previous_columns, 1))
                 copy_cell_style(sheet.cell(style_row, style_column), cell)
+
+    format_template_variables(sheet, rows[0], target_rows)
 
     last_cell = f"{get_column_letter(target_columns)}{target_rows}"
     if sheet.auto_filter.ref:
