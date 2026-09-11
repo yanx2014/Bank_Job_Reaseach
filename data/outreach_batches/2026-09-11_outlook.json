@@ -86,7 +86,7 @@
     "metrics_format": "Gmail / Outlook"
   },
   "send_automation_enabled": false,
-  "confirmed_sent": 7,
+  "confirmed_sent": 8,
   "blocker": null,
   "previous_draft_resolution": "Utilisateur a supprimé le brouillon; disparition vérifiée avant envoi dans Brouillons et Boîte d’envoi, aucun doublon envoyé.",
   "send_log": [
@@ -157,15 +157,26 @@
       "sent_at": "2026-09-11T08:58:32Z"
     },
     {
-      "id": "BANK-017",
-      "name": "Bertrand Bezanger",
+      "attachment_verified": true,
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
       "email": "bertrand.bezanger@bnpparibas.com",
+      "follow_up_1": "2026-09-15T08:59:08Z",
+      "follow_up_2": "2026-09-17T08:59:08Z",
+      "id": "BANK-017",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_PAAAA",
-      "sent_at": "2026-09-11T08:59:08Z",
+      "name": "Bertrand Bezanger",
+      "sent_at": "2026-09-11T08:59:08Z"
+    },
+    {
+      "id": "BANK-018",
+      "name": "Gaël Le Roux",
+      "email": "gael.leroux@bnpparibas.com",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_QAAAA",
+      "sent_at": "2026-09-11T08:59:34Z",
       "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
       "attachment_verified": true,
-      "follow_up_1": "2026-09-15T08:59:08Z",
-      "follow_up_2": "2026-09-17T08:59:08Z"
+      "follow_up_1": "2026-09-15T08:59:34Z",
+      "follow_up_2": "2026-09-17T08:59:34Z"
     }
   ]
 }
