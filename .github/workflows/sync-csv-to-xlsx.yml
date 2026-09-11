@@ -9,6 +9,8 @@ on:
       - scripts/migrate_message_template.py
       - scripts/generate_motivation_messages.py
       - scripts/validate_campaign.py
+      - scripts/sync_contacts_csv_to_xlsx.py
+      - .github/workflows/sync-csv-to-xlsx.yml
   workflow_dispatch:
 
 permissions:
