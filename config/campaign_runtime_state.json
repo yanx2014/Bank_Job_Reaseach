@@ -1,29 +1,18 @@
 {
-  "version": "1.0",
-  "updated_at": "2026-09-11T13:03:13.642+02:00",
+  "version": "1.1",
+  "updated_at": "2026-09-11T13:15:00+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
-    "status": "PAUSED_HARD_BOUNCE_RATE",
-    "opened": false,
+    "status": "OPEN",
+    "opened": true,
     "observed_initial_emails": 20,
     "confirmed_hard_bounces": 4,
     "hard_bounce_rate": 0.2,
-    "policy_threshold": 0.05,
-    "minimum_sample_reached": true,
-    "automatic_reopen": false,
-    "reopen_requirements": [
-      "Brancher une vérification d’existence des boîtes pour la file restante ou fournir une liste d’adresses vérifiées",
-      "Exclure toutes les adresses invalides confirmées sans effacer la preuve source",
-      "Exécuter un lot canari validé avant la reprise de la montée en charge"
-    ],
-    "behavior": "Toutes les routines restent actives, mais aucun email sortant automatisé — initial ou relance — n’est envoyé tant que ce verrou n’est pas OPEN.",
-    "validation_dependency": {
-      "status": "NOT_CONNECTED",
-      "suggested_option": "Apollo.io",
-      "required_capability": "Vérification ou enrichissement fiable des adresses restantes; confirmer la capacité réelle après connexion",
-      "effect": "Le verrou ne peut pas se rouvrir automatiquement sans cette capacité ou une liste équivalente déjà vérifiée"
-    }
+    "global_pause_on_hard_bounce_rate": false,
+    "continue_regardless_of_invalid_email_count": true,
+    "behavior": "Les emails initiaux et les relances continuent selon le calendrier. Un rebond permanent arrête uniquement la séquence email du contact concerné et le bascule vers LinkedIn sans doublon.",
+    "opened_by": "Instruction explicite de Yann-Emmanuel BROU le 11 septembre 2026"
   },
   "today": {
     "date": "2026-09-11",
