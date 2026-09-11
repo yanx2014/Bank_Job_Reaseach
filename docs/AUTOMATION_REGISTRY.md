@@ -29,3 +29,7 @@ Mise à jour : 11 septembre 2026 — Europe/Paris.
 - Arrêt LinkedIn sur CAPTCHA, avertissement, limite ou perte de session.
 - Arrêt email sur limite fournisseur, pièce jointe non confirmée ou seuil de rebond.
 - Aucun premier contact après le 17 septembre 2026 à 16 h Europe/Paris.
+
+## Dépendance externe restante
+
+Une intégration de données de prospection a été proposée pour enrichir et contrôler les adresses restantes. Sa capacité exacte de vérification d’existence devra être confirmée après connexion. Tant qu’aucune source équivalente n’est connectée, le verrou des nouveaux emails reste fermé ; cela n’empêche pas Gmail/Outlook de classer les retours ni LinkedIn de poursuivre ses actions.
