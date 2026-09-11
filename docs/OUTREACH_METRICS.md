@@ -12,7 +12,7 @@
 | Emails initiaux envoyés | 20 | 20 / 500 (4,0 %) |
 | Invitations LinkedIn envoyées | 50 | 50 / 500 (10,0 %) |
 | Contacts ayant reçu un vrai message | 27 | 27 / 500 (5,4 %) |
-| Réponses reçues | 0 | 0,0 % des messages |
+| Réponses reçues | 1 | 1 / 27 (3,7 %) |
 | Mises en relation / redirections obtenues | 0 | 0,0 % des messages |
 | Entretiens obtenus | 0 | 0,0 % des messages |
 
@@ -68,7 +68,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 | Invitations envoyées — email vide / invalide confirmé | 46 / 4 | 50 / 50 du quota du jour |
 | Invitations acceptées | 7 confirmées | 7 / 50 (14,0 %) |
 | Messages de motivation envoyés après acceptation | 7 | 7 / 7 acceptations |
-| Réponses aux messages | 0 | Non applicable |
+| Réponses aux messages | 1 | 1 / 7 (14,3 %) |
 | Follow-up 1 envoyés | 0 | Non applicable |
 | Follow-up 2 envoyés | 0 | Non applicable |
 
@@ -78,7 +78,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 |---|---|---|---|
 | BANK-112 | David Digridi | Vide | Message initial envoyé et confirmé le 11 septembre ; relance 1 au plus tôt le 15 septembre |
 | BANK-114 | Doha El Abdi | Vide | Invitation envoyée — en attente |
-| BANK-115 | Essi King | Vide | Message initial envoyé et confirmé le 11 septembre à 13 h 27 (Europe/Paris) |
+| BANK-115 | Essi King | Vide | Réponse humaine positive le 11 septembre à 12 h 57 ; appel confirmé lundi 14 septembre à 11 h ; relances arrêtées |
 | BANK-120 | Geneviève Filho | Vide | Invitation envoyée — en attente |
 | BANK-127 | Maurice Muhieddine | Vide | Invitation envoyée — en attente |
 
@@ -127,11 +127,11 @@ Les 10 emails Gmail et les 5 invitations LinkedIn du pilote sont inclus dans la 
 
 | Résultat | Nombre |
 |---|---:|
-| Réponses positives | 0 |
+| Réponses positives | 1 |
 | Réponses neutres ou informatives | 0 |
 | Réponses négatives | 0 |
 | Redirections vers la bonne personne | 0 |
-| Appels ou échanges obtenus | 0 |
+| Appels ou échanges obtenus | 1 |
 | Entretiens obtenus | 0 |
 | Opportunités concrètes identifiées | 0 |
 
@@ -318,3 +318,10 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Messages LinkedIn confirmés : 7 / 7 acceptations ; réponses humaines : 0 ; relances envoyées : 0.
 - Autorisation permanente enregistrée : aucune nouvelle confirmation de routine lorsque toutes les conditions d’identité, de fil, de délai et d’absence de réponse sont vérifiées.
 
+## Réponse LinkedIn positive — 11 septembre 2026 à 15 h 37
+
+- BANK-115 — Essi King — https://www.linkedin.com/in/essi-king-106a1b9/ : réponse humaine positive affichée à 12 h 57 et observée lors du contrôle de 15 h 37.
+- Essi indique rejoindre prochainement un cabinet de conseil pour développer son offre Contrôle de gestion et propose un appel le lundi 14 septembre 2026 à 11 h.
+- La réponse de Yann, déjà visible à 13 h 17, confirme cet appel ; elle n’est pas comptée comme un nouveau message initial ni comme une relance.
+- Toutes les relances LinkedIn de BANK-115 sont arrêtées. Aucun autre nouveau retour, aucune nouvelle acceptation et aucune relance échue n’ont été observés.
+- Bilan LinkedIn : 7 acceptations, 7 messages initiaux, 1 réponse humaine positive, 1 appel obtenu et 0 entretien formel.
