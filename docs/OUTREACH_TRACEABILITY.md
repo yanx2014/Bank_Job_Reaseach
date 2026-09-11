@@ -42,3 +42,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun statut de contact ni calendrier de relance modifié ; aucune bascule LinkedIn nécessaire.
 - Aucun lien cliqué et aucun accès Gmail.
 - Curseur persistant : reçu à `2026-09-11T09:18:10Z`, identifiant Outlook `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5BhvqAAAA`.
+
+
+## Contrôle LinkedIn prioritaire — 2026-09-11T14:43:57+02:00
+
+- BANK-115 — Essi King et BANK-218 — Hajar Nakiri : leurs messages initiaux envoyés à 11:27 sont visibles ; aucune réponse humaine ; renvoi évité.
+- BANK-173 — Mehdi Quarmochi — profil vérifié : https://www.linkedin.com/in/mehdi-quarmochi/ — relation de premier niveau confirmée et fil de composition vide.
+- `accepted_at` : inconnu et non inventé ; `first_observed_at` : `2026-09-11T12:08:39.961Z` ; première heure sûre d’envoi : `2026-09-11T12:18:39.961Z` ; délai écoulé.
+- Aucun message antérieur et aucune réponse humaine observés pour BANK-173 ; aucun CAPTCHA, avertissement ou restriction.
+- Message initial non saisi et non envoyé : une confirmation au moment de l’action est requise. Résultat certain ; aucune tentative ambiguë.
+- Preuve détaillée : `data/outreach_batches/2026-09-11_linkedin_execution.json`.
