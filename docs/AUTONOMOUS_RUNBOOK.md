@@ -26,3 +26,11 @@ Le taux global de rebonds ne suspend jamais la campagne. Chaque rebond permanent
 ## Limite LinkedIn
 
 Le navigateur cloud permet les actions, mais l’horodatage exact d’acceptation n’est pas toujours fourni. La routine horaire utilise alors la borne prudente `first_observed_at + 10 minutes`. Un délai exact à la minute ne peut pas être garanti par un déclencheur limité à une vérification horaire.
+
+
+## Hygiène du navigateur cloud
+
+- Ne traiter que les pages ouvertes par l’automatisation dans le navigateur cloud.
+- Ne jamais consulter, modifier ni fermer les pages préexistantes appartenant à l’utilisateur.
+- Dès qu’une page ouverte par l’automatisation n’est plus nécessaire, la fermer après vérification et journalisation de l’action.
+- En cas d’incertitude sur l’origine d’une page, ne pas la manipuler.
