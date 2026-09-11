@@ -11,7 +11,7 @@
 | Contacts approchés, tous canaux | 66 | 66 / 500 (13,2 %) |
 | Emails initiaux envoyés | 20 | 20 / 500 (4,0 %) |
 | Invitations LinkedIn envoyées | 50 | 50 / 500 (10,0 %) |
-| Contacts ayant reçu un vrai message | 24 | 24 / 500 (4,8 %) |
+| Contacts ayant reçu un vrai message | 26 | 26 / 500 (5,2 %) |
 | Réponses reçues | 0 | 0,0 % des messages |
 | Mises en relation / redirections obtenues | 0 | 0,0 % des messages |
 | Entretiens obtenus | 0 | 0,0 % des messages |
@@ -67,7 +67,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 |---|---:|---:|
 | Invitations envoyées — email vide / invalide confirmé | 46 / 4 | 50 / 50 du quota du jour |
 | Invitations acceptées | 6 confirmées | 6 / 50 (12,0 %) |
-| Messages de motivation envoyés après acceptation | 4 | 4 / 6 acceptations |
+| Messages de motivation envoyés après acceptation | 6 | 6 / 6 acceptations |
 | Réponses aux messages | 0 | Non applicable |
 | Follow-up 1 envoyés | 0 | Non applicable |
 | Follow-up 2 envoyés | 0 | Non applicable |
@@ -78,13 +78,13 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 |---|---|---|---|
 | BANK-112 | David Digridi | Vide | Message initial envoyé et confirmé le 11 septembre ; relance 1 au plus tôt le 15 septembre |
 | BANK-114 | Doha El Abdi | Vide | Invitation envoyée — en attente |
-| BANK-115 | Essi King | Vide | Invitation envoyée — en attente |
+| BANK-115 | Essi King | Vide | Message initial envoyé et confirmé le 11 septembre à 13 h 27 (Europe/Paris) |
 | BANK-120 | Geneviève Filho | Vide | Invitation envoyée — en attente |
 | BANK-127 | Maurice Muhieddine | Vide | Invitation envoyée — en attente |
 
 Après acceptation : les messages initiaux échus sont prioritaires sur les invitations. Le suivi horaire est actif via le navigateur cloud, mais ne garantit pas un déclenchement exactement dix minutes après acceptation. Conserver séparément l'heure réelle d'acceptation et l'heure de détection. Relances après 48 heures excluant samedi et dimanche depuis l'envoi réel précédent, uniquement sans réponse humaine.
 
-**Résultat du jour :** 50 / 50 invitations confirmées. BANK-295 — Yassine E. est bloqué par l’exigence LinkedIn de saisir son adresse email ; aucune adresse n’est disponible dans la ligne. Il a été remplacé dans le quota par BANK-302 — Adja SY-LAM, invitation sans note confirmée. Quatre messages confirmés : David DIGRIDI, Brahim ATMANI, Dorian Beuscart et Souhaib MARZOUKI. Six acceptations confirmées au total ; Essi King et Hajar Nakiri restent en attente de leur message initial.
+**Résultat du jour :** 50 / 50 invitations confirmées. BANK-295 — Yassine E. est bloqué par l’exigence LinkedIn de saisir son adresse email ; aucune adresse n’est disponible dans la ligne. Il a été remplacé dans le quota par BANK-302 — Adja SY-LAM, invitation sans note confirmée. Six messages confirmés : David DIGRIDI, Brahim ATMANI, Dorian Beuscart, Souhaib MARZOUKI, Essi King et Hajar Nakiri. Les six acceptations confirmées ont reçu leur message initial ; aucun message prioritaire ne reste en attente.
 
 ## Capacité et échéance
 
@@ -276,3 +276,10 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 ## Correction de politique — 11 septembre 2026
 
 À la demande explicite de Yann-Emmanuel BROU, la coupure globale à 5 % de rebonds a été supprimée. Les envois email continuent quel que soit le nombre d’adresses invalides ; chaque adresse invalide arrête uniquement sa propre séquence et déclenche la classification puis la bascule LinkedIn sans doublon.
+
+
+## Résolution des messages prioritaires — 11 septembre 2026 à 13 h 27
+
+- BANK-115 — Essi King : destinataire et relation vérifiés, fil vide contrôlé, message personnalisé envoyé et visible dans la conversation LinkedIn.
+- BANK-218 — Hajar Nakiri : destinataire et relation vérifiés, fil vide contrôlé, message personnalisé envoyé et visible dans la conversation LinkedIn.
+- Résultat consolidé : 6 / 6 messages initiaux envoyés après les six acceptations confirmées ; aucune action prioritaire restante.
