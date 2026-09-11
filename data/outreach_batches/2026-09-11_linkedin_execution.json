@@ -140,10 +140,17 @@
     },
     {
       "at": "2026-09-11T09:41:02.134Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-213",
       "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Divyanshu Gupta\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Divyanshu Gupta\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:41:26.179Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-215",
+      "profile_url": "https://www.linkedin.com/in/dorian-beuscart-8197a250/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Dorian Beuscart\":"
     }
   ],
   "timezone": "Europe/Paris"
