@@ -39,6 +39,10 @@ La source éditable des cinq variantes se trouve dans `cv/source/generate_cv_var
 
 - Le schéma des colonnes est documenté dans `docs/PERSONNALISATION_SCHEMA.md`.
 - Le modèle unique est `templates/message_motivation.md`.
+- Les deux relances et leur cadence en jours ouvrés sont définies dans
+  `templates/follow_up_messages.md`.
+- `scripts/calculate_follow_up_schedule.py` calcule leurs échéances en sautant
+  le week-end, sans envoyer d'email.
 - Le CSV ne contient aucun message assemblé. Chaque ligne fournit uniquement
   `variable1` à `variable6`, reliées aux placeholders correspondants.
 - `scripts/generate_motivation_messages.py` assemble un message uniquement à
