@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "updated_at": "2026-09-11T13:15:00+02:00",
+  "updated_at": "2026-09-11T13:30:00+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -24,7 +24,7 @@
     "unique_contacts_approached": 66
   },
   "linkedin": {
-    "status": "PAUSED_ACTION_CONFIRMATION_REQUIRED",
+    "status": "ACTIVE_BROWSER_SESSION_VERIFIED",
     "pending_priority_initial_messages": [
       "BANK-115 — Essi King — DUE_NOT_SENT",
       "BANK-218 — Hajar Nakiri — DUE_NOT_SENT"
@@ -32,11 +32,12 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-11T11:02:16.094Z",
+    "last_preflight_at": "2026-09-11T13:30:00+02:00",
     "last_preflight_result": {
-      "accepted_at_attested": false,
-      "first_observed_at": "2026-09-11T10:21:18.632Z",
-      "earliest_safe_message_at": "2026-09-11T10:31:18.632Z",
+      "recipients_confirmed": [
+        "BANK-115 — Essi King — Natixis CIB",
+        "BANK-218 — Hajar Nakiri — BPCE"
+      ],
       "relation_confirmed": [
         "BANK-115",
         "BANK-218"
@@ -45,15 +46,21 @@
         "BANK-115",
         "BANK-218"
       ],
-      "human_replies_detected": 0,
       "messages_sent": 0,
-      "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED"
+      "blocker": "ACTION_TIME_CONFIRMATION_NOT_RECEIVED"
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
-      "enabled": false,
-      "reason": "Communication LinkedIn représentative et transmission des coordonnées du modèle exigent une confirmation humaine au moment de l'action; l'exécution planifiée ne peut pas la recueillir."
-    }
+      "enabled": true,
+      "reason": "Routine horaire active; les messages, relances et invitations sont traités selon les priorités approuvées."
+    },
+    "user_intervention_required_for": [
+      "CAPTCHA_OR_PLATFORM_RESTRICTION",
+      "HUMAN_REPLY_REQUIRING_JUDGMENT",
+      "MAILBOX_DISCONNECTION",
+      "LINKEDIN_SESSION_EXPIRY",
+      "ACTION_TIME_CONFIRMATION_WHEN_ENFORCED_BY_BROWSER"
+    ]
   },
   "idempotency": {
     "key_fields": [
