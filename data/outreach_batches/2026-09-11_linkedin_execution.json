@@ -319,17 +319,24 @@
       "type": "CONFIGURATION_RECONCILED"
     },
     {
+      "accepted_at": null,
       "at": "2026-09-11T10:03:55.064Z",
-      "type": "INITIAL_MESSAGE_CONFIRMED",
       "contact_id": "BANK-215",
+      "exact_10_minute_sla_met": null,
+      "followup_1_due": "2026-09-15T10:03:55.064Z",
+      "followup_due_basis": "Confirmation horodatée + 48 heures hors weekend.",
+      "minimum_delay_10_minutes_elapsed": true,
       "profile_url": "https://www.linkedin.com/in/dorian-beuscart-8197a250/",
       "result": "Message visible dans le fil; Envoyé le 11/09/2026, 10:03 affiché.",
-      "accepted_at": null,
-      "minimum_delay_10_minutes_elapsed": true,
-      "exact_10_minute_sla_met": null,
       "template": "templates/message_motivation.md",
-      "followup_1_due": "2026-09-15T10:03:55.064Z",
-      "followup_due_basis": "Confirmation horodatée + 48 heures hors weekend."
+      "type": "INITIAL_MESSAGE_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T10:04:16.243Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-235",
+      "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Sonia IMREK\":"
     }
   ],
   "run_status": "RUNNING",
