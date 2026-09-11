@@ -176,11 +176,18 @@
     },
     {
       "at": "2026-09-11T09:46:12.335Z",
-      "type": "AUTOMATION_UPDATED",
       "automation_id": "6aa3b0916ed4819195e7d575d189e5a4",
-      "result": "Suivi horaire actif; messages échus prioritaires; délai exact dix minutes non garanti."
+      "result": "Suivi horaire actif; messages échus prioritaires; délai exact dix minutes non garanti.",
+      "type": "AUTOMATION_UPDATED"
+    },
+    {
+      "at": "2026-09-11T09:46:29.664Z",
+      "type": "INVITATION_CONFIRMED",
+      "contact_id": "BANK-218",
+      "profile_url": "https://www.linkedin.com/in/hajar-nakiri-b62b0983/",
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Hajar Nakiri\":"
     }
   ],
-  "timezone": "Europe/Paris",
-  "run_status": "RUNNING"
+  "run_status": "RUNNING",
+  "timezone": "Europe/Paris"
 }
