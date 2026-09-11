@@ -4,7 +4,7 @@
 
 La détection Gmail est événementielle. Outlook et LinkedIn sont réconciliés toutes les heures. Les invitations LinkedIn sont exécutées à 12 h 15 puis 14 h, avec priorité aux messages et relances. Les relances email sont évaluées toutes les heures. Le tableau de bord est réconcilié à 21 h 15.
 
-Les premiers emails ont leurs créneaux configurés, mais leur exécution dépend du verrou central `config/campaign_runtime_state.json`.
+Les premiers emails et les relances ont leurs déclencheurs configurés, mais tout envoi email sortant dépend du verrou central `config/campaign_runtime_state.json`.
 
 ## Machine d’état par contact
 
