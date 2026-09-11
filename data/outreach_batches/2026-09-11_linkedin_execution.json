@@ -1,0 +1,20 @@
+{
+  "date": "2026-09-11",
+  "timezone": "Europe/Paris",
+  "account": "Yann-Emmanuel Brou",
+  "daily_cap": 50,
+  "baseline_sent_today": 5,
+  "events": [
+    {
+      "at": "2026-09-11T09:24:24.095Z",
+      "type": "PREFLIGHT",
+      "result": "David DIGRIDI accepté; Doha, Essi, Genevieve et Maurice en attente; quatre invitations récentes observées, suivantes datant de deux semaines."
+    },
+    {
+      "at": "2026-09-11T09:24:24.095Z",
+      "type": "UI_LOCATOR_ERROR",
+      "contact_id": "BANK-002",
+      "result": "Deux boutons identiques détectés avant clic; ciblage corrigé via barre d’outils; aucune invitation envoyée à ce stade."
+    }
+  ]
+}
