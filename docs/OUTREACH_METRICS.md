@@ -8,9 +8,9 @@
 
 | Indicateur | Résultat | Comparaison au total |
 |---|---:|---:|
-| Contacts approchés, tous canaux | 65 | 65 / 500 (13,0 %) |
+| Contacts approchés, tous canaux | 66 | 66 / 500 (13,2 %) |
 | Emails initiaux envoyés | 20 | 20 / 500 (4,0 %) |
-| Invitations LinkedIn envoyées | 49 | 49 / 500 (9,8 %) |
+| Invitations LinkedIn envoyées | 50 | 50 / 500 (10,0 %) |
 | Contacts ayant reçu un vrai message | 24 | 24 / 500 (4,8 %) |
 | Réponses reçues | 0 | 0,0 % des messages |
 | Mises en relation / redirections obtenues | 0 | 0,0 % des messages |
@@ -65,8 +65,8 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
-| Invitations envoyées — email vide / invalide confirmé | 45 / 4 | 49 / 50 du quota du jour |
-| Invitations acceptées | 6 confirmées | 6 / 49 (12,2 %) |
+| Invitations envoyées — email vide / invalide confirmé | 46 / 4 | 50 / 50 du quota du jour |
+| Invitations acceptées | 6 confirmées | 6 / 50 (12,0 %) |
 | Messages de motivation envoyés après acceptation | 4 | 4 / 6 acceptations |
 | Réponses aux messages | 0 | Non applicable |
 | Follow-up 1 envoyés | 0 | Non applicable |
@@ -84,7 +84,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 
 Après acceptation : les messages initiaux échus sont prioritaires sur les invitations. Le suivi horaire est actif via le navigateur cloud, mais ne garantit pas un déclenchement exactement dix minutes après acceptation. Conserver séparément l'heure réelle d'acceptation et l'heure de détection. Relances après 48 heures excluant samedi et dimanche depuis l'envoi réel précédent, uniquement sans réponse humaine.
 
-**Résultat du jour :** 49 / 50 invitations confirmées. Quatorze des quinze invitations restantes ont été envoyées. BANK-295 — Yassine E. est bloqué par l’exigence LinkedIn de saisir son adresse email ; aucune adresse n’est disponible dans la ligne, donc aucun envoi n’a été effectué. Quatre messages confirmés : David DIGRIDI, Brahim ATMANI, Dorian Beuscart et Souhaib MARZOUKI. Six acceptations confirmées au total ; Essi King et Hajar Nakiri restent en attente de leur message initial.
+**Résultat du jour :** 50 / 50 invitations confirmées. BANK-295 — Yassine E. est bloqué par l’exigence LinkedIn de saisir son adresse email ; aucune adresse n’est disponible dans la ligne. Il a été remplacé dans le quota par BANK-302 — Adja SY-LAM, invitation sans note confirmée. Quatre messages confirmés : David DIGRIDI, Brahim ATMANI, Dorian Beuscart et Souhaib MARZOUKI. Six acceptations confirmées au total ; Essi King et Hajar Nakiri restent en attente de leur message initial.
 
 ## Capacité et échéance
 
