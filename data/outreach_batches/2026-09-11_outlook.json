@@ -1,0 +1,88 @@
+{
+  "date": "2026-09-11",
+  "timezone": "Europe/Paris",
+  "mailbox": "Outlook",
+  "sender": "yann.brou222@outlook.com",
+  "scheduled_start": "13:40",
+  "daily_quota": 10,
+  "status": "SCHEDULED",
+  "contacts": [
+    {
+      "id": "BANK-011",
+      "name": "Marie-Eve Lamartinière",
+      "email": "eve@bnpparibas.com",
+      "subject": "Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf"
+    },
+    {
+      "id": "BANK-012",
+      "name": "Filipe De Oliveira",
+      "email": "filipe.oliveira@bnpparibas.com",
+      "subject": "Candidature spontanée – Process Analyst Opérations titres – Yann-Emmanuel BROU",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "id": "BANK-013",
+      "name": "Claire Krug",
+      "email": "claire.krug@bnpparibas.com",
+      "subject": "Candidature spontanée – Business Analyst Finance – Yann-Emmanuel BROU",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+    },
+    {
+      "id": "BANK-014",
+      "name": "Jean Heang",
+      "email": "jean.heang@bnpparibas.com",
+      "subject": "Candidature spontanée – Business Analyst Risk IT – Yann-Emmanuel BROU",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+    },
+    {
+      "id": "BANK-015",
+      "name": "Ozge Korukmez",
+      "email": "ozge.korukmez@bnpparibas.com",
+      "subject": "Candidature spontanée – Risk Data Analyst ALM – Yann-Emmanuel BROU",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "id": "BANK-016",
+      "name": "Aurelie DESNOS",
+      "email": "aurelie.desnos@bnpparibas.com",
+      "subject": "Candidature spontanée – Analyste risques opérationnels et data – Yann-Emmanuel BROU",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf"
+    },
+    {
+      "id": "BANK-017",
+      "name": "Bertrand Bezanger",
+      "email": "bertrand.bezanger@bnpparibas.com",
+      "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "id": "BANK-018",
+      "name": "Gaël Le Roux",
+      "email": "gael.leroux@bnpparibas.com",
+      "subject": "Candidature spontanée – Risk Data Analyst Crédit – Yann-Emmanuel BROU",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "id": "BANK-019",
+      "name": "Cyril CHANARD",
+      "email": "cyril.chanard@bnpparibas.com",
+      "subject": "Candidature spontanée – Business Analyst Data Finance et Risques – Yann-Emmanuel BROU",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "id": "BANK-020",
+      "name": "Stephane Giovannoni",
+      "email": "stephane.giovannoni@bnpparibas.com",
+      "subject": "Candidature spontanée – Business Analyst Data Finance et Risques – Yann-Emmanuel BROU",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    }
+  ],
+  "rules": {
+    "sequential": true,
+    "anti_duplicate": true,
+    "attachment_required": true,
+    "stop_on_unknown_outcome": true,
+    "metrics_format": "Gmail / Outlook"
+  }
+}
