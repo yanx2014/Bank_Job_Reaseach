@@ -147,10 +147,24 @@
     },
     {
       "at": "2026-09-11T09:41:26.179Z",
-      "type": "INVITATION_CONFIRMED",
       "contact_id": "BANK-215",
       "profile_url": "https://www.linkedin.com/in/dorian-beuscart-8197a250/",
-      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Dorian Beuscart\":"
+      "result": "    - link \"En attente, cliquez pour retirer l’invitation envoyée à Dorian Beuscart\":",
+      "type": "INVITATION_CONFIRMED"
+    },
+    {
+      "at": "2026-09-11T09:44:41.954Z",
+      "type": "INITIAL_MESSAGE_CONFIRMED",
+      "contact_id": "BANK-112",
+      "profile_url": "https://www.linkedin.com/in/david-digridi/",
+      "result": "Message visible dans le fil; LinkedIn affiche Envoyé le 11/09/2026, 09:43. Fuseau de l'interface non attesté.",
+      "accepted_at": null,
+      "acceptance_observed_before": "2026-09-11T09:24:24.095Z",
+      "minimum_delay_10_minutes_elapsed": true,
+      "exact_10_minute_sla_met": false,
+      "template": "templates/message_motivation.md",
+      "followup_1_due": "2026-09-15T11:43:00+02:00",
+      "followup_2_rule": "48 heures hors week-end après l'envoi réel de la première relance, seulement sans réponse humaine."
     }
   ],
   "timezone": "Europe/Paris"
