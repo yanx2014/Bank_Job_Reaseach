@@ -46,8 +46,8 @@ La source éditable des cinq variantes se trouve dans `cv/source/generate_cv_var
 - Le CSV ne contient aucun message assemblé. Chaque ligne fournit uniquement
   `variable1` à `variable6`, reliées aux placeholders correspondants.
 - `scripts/generate_motivation_messages.py` assemble un message uniquement à
-  la demande et impose trois paragraphes, avec une cible de 150 mots et une
-  tolérance maximale de 160 mots.
+  la demande et impose trois paragraphes comprenant entre 90 et 120 mots. Le
+  comptage exclut l'objet, la salutation et la signature.
 - Les 500 profils ont été vérifiés individuellement ; les captures factuelles
   sont conservées dans `research/linkedin_facts/`.
 
@@ -75,7 +75,7 @@ python scripts/generate_motivation_messages.py --output-dir build/drafts
 ```
 
 Le manifeste JSON ne contient pas le texte des messages : il référence les
-fichiers Markdown, le CV à joindre et le nombre de mots. Le générateur ne
+fichiers Markdown, le CV à joindre et le nombre de mots du corps. Le générateur ne
 modifie jamais le CSV, ne crée rien dans une boîte mail et n'envoie rien. Un
 contrôle global est disponible avec `python scripts/validate_campaign.py`.
 

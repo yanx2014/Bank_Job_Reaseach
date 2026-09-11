@@ -23,9 +23,9 @@ Transformation des opérations. Le nom du PDF est inscrit dans chaque ligne.
 ## 4. Message
 
 `templates/message_motivation.md` contient les placeholders `[variable1]` à
-`[variable6]`. Le générateur remplace les placeholders à la demande, impose
-trois paragraphes, vise 150 mots et tolère au maximum 160 mots. Il contrôle le
-CV et interdit toute variable
+`[variable6]`. Le générateur remplace les placeholders à la demande et impose
+entre 90 et 120 mots dans les trois paragraphes du corps. L'objet, la salutation
+et la signature ne sont pas comptés. Il contrôle le CV et interdit toute variable
 non résolue. Le premier paragraphe associe le domaine réel du contact à son
 importance pour le groupe sans citer son poste exact. La commande suivante crée
 des fichiers Markdown séparés, sans

@@ -11,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
 TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
-TARGET_WORDS = 150
-MAX_WORDS = TARGET_WORDS + 10
+MIN_BODY_WORDS = 90
+MAX_BODY_WORDS = 120
 
 REMOVED_COLUMNS = {
     "Objet email",
@@ -70,8 +70,8 @@ def variables_for(row: dict[str, str]) -> dict[str, str]:
         "Chez Safran, j’ai travaillé deux ans entre métier et data, en "
         "automatisant des traitements et en fiabilisant des "
         "reportings. Chez Technfirms, j’ai conçu des agents IA et mené des "
-        "analyses de marché. Ces compétences transférables me semblent utiles "
-        f"pour {domain}."
+        "analyses de marché. Ces compétences transférables me semblent "
+        "directement applicables à ce domaine."
     )
     variable5 = (
         "Je serais ravi d’échanger quinze minutes avec vous pour comprendre vos "
@@ -99,6 +99,11 @@ def word_count(message: str) -> int:
     return len(re.findall(r"\b[\wÀ-ÿ’'-]+\b", message))
 
 
+def body_word_count(message: str) -> int:
+    blocks = message.split("\n\n")
+    return word_count("\n\n".join(blocks[2:5]))
+
+
 def main() -> None:
     template = TEMPLATE_PATH.read_text(encoding="utf-8")
     with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as stream:
@@ -118,9 +123,12 @@ def main() -> None:
             row.pop(field, None)
         variables = variables_for(row)
         message = render(template, variables)
-        count = word_count(message)
-        if count > MAX_WORDS:
-            raise ValueError(f"ID {row.get('ID')}: {count} mots")
+        count = body_word_count(message)
+        if not MIN_BODY_WORDS <= count <= MAX_BODY_WORDS:
+            raise ValueError(
+                f"ID {row.get('ID')}: corps de {count} mots, "
+                f"attendu entre {MIN_BODY_WORDS} et {MAX_BODY_WORDS}"
+            )
         row.update(variables)
         row["Statut personnalisation"] = "Variables prêtes"
         row["Statut brouillon"] = "Non généré"

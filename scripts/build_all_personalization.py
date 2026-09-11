@@ -136,8 +136,8 @@ def message_variables(
         "Chez Safran, j’ai travaillé deux ans entre métier et data, en "
         "automatisant des traitements et en fiabilisant des "
         "reportings. Chez Technfirms, j’ai conçu des agents IA et mené des "
-        "analyses de marché. Ces compétences transférables me semblent utiles "
-        f"pour {family['domain']}."
+        "analyses de marché. Ces compétences transférables me semblent "
+        "directement applicables à ce domaine."
     )
     invitation = (
         "Je serais ravi d’échanger quinze minutes avec vous pour comprendre vos "

@@ -14,8 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
 TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
 CV_DIR = ROOT / "cv" / "pdf"
-TARGET_WORDS = 150
-MAX_WORDS = TARGET_WORDS + 10
+MIN_BODY_WORDS = 90
+MAX_BODY_WORDS = 120
 VARIABLE_FIELDS = tuple(f"variable{i}" for i in range(1, 7))
 FORBIDDEN_CSV_FIELDS = {
     "Message de motivation final",
@@ -49,6 +49,10 @@ def body_paragraphs(message: str) -> list[str]:
     return blocks[2:5]
 
 
+def body_word_count(message: str) -> int:
+    return word_count("\n\n".join(body_paragraphs(message)))
+
+
 def validate_template(template: str) -> None:
     found = placeholders(template)
     if len(found) != len(VARIABLE_FIELDS) or set(found) != set(VARIABLE_FIELDS):
@@ -63,9 +67,12 @@ def validate_row(row: dict[str, str], message: str) -> list[str]:
     errors = ["Variables manquantes : " + ", ".join(missing)] if missing else []
     if re.search(r"\[variable\d+\]", message):
         errors.append("Variable non résolue")
-    count = word_count(message)
-    if count > MAX_WORDS:
-        errors.append(f"Message trop long : {count} mots")
+    count = body_word_count(message)
+    if not MIN_BODY_WORDS <= count <= MAX_BODY_WORDS:
+        errors.append(
+            f"Corps hors plage : {count} mots "
+            f"(attendu {MIN_BODY_WORDS}–{MAX_BODY_WORDS})"
+        )
     if len(body_paragraphs(message)) != 3 or any(
         not paragraph.strip() for paragraph in body_paragraphs(message)
     ):
@@ -122,7 +129,7 @@ def main() -> None:
                 "id": row["ID"],
                 "draft_id": row.get("Identifiant brouillon", ""),
                 "message": message,
-                "word_count": word_count(message),
+                "word_count": body_word_count(message),
                 "cv": row.get("Nom fichier CV", ""),
             }
         )
@@ -154,8 +161,8 @@ def main() -> None:
             print()
 
     print(
-        f"Messages générables : {len(generated)} ; cible : {TARGET_WORDS} mots ; "
-        f"tolérance maximale : {MAX_WORDS} mots."
+        f"Messages générables : {len(generated)} ; corps attendu : "
+        f"{MIN_BODY_WORDS}–{MAX_BODY_WORDS} mots."
     )
 
 

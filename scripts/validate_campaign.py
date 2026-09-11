@@ -11,8 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
 TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
 VARIABLES = tuple(f"variable{i}" for i in range(1, 7))
-TARGET_WORDS = 150
-MAX_WORDS = TARGET_WORDS + 10
+MIN_BODY_WORDS = 90
+MAX_BODY_WORDS = 120
 FORBIDDEN = {
     "Message de motivation final", "Objet email", "Nombre de mots",
     "Validation message", "Ouverture personnalisée", "Pont parcours",
@@ -35,6 +35,11 @@ def render(template: str, row: dict[str, str]) -> str:
 
 def word_count(message: str) -> int:
     return len(re.findall(r"\b[\wÀ-ÿ’'-]+\b", message))
+
+
+def body_word_count(message: str) -> int:
+    blocks = message.split("\n\n")
+    return word_count("\n\n".join(blocks[2:5]))
 
 
 def main() -> None:
@@ -60,8 +65,12 @@ def main() -> None:
         message = render(template, row)
         if re.search(r"\[variable\d+\]", message):
             errors.append(f"ID {row['ID']} : variable non résolue")
-        if word_count(message) > MAX_WORDS:
-            errors.append(f"ID {row['ID']} : {word_count(message)} mots")
+        count = body_word_count(message)
+        if not MIN_BODY_WORDS <= count <= MAX_BODY_WORDS:
+            errors.append(
+                f"ID {row['ID']} : corps de {count} mots, "
+                f"attendu {MIN_BODY_WORDS}–{MAX_BODY_WORDS}"
+            )
         blocks = message.split("\n\n")
         if len(blocks) < 6 or any(not block.strip() for block in blocks[2:5]):
             errors.append(f"ID {row['ID']} : trois paragraphes attendus")
