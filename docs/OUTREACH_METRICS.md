@@ -94,6 +94,15 @@ Après acceptation : envoyer le message de motivation pendant les heures ouvrée
 - Une réponse automatique, un rebond ou une simple acceptation LinkedIn ne compte pas comme une réponse humaine.
 - Un même contact n’est compté qu’une fois dans les résultats globaux.
 
+## Automatisations actives — détection uniquement
+
+| Surveillance | Déclenchement | Action autorisée |
+|---|---|---|
+| Réponses Gmail liées aux candidatures spontanées | À l’arrivée d’un email correspondant | Classer la réponse, mettre à jour les métriques, arrêter les relances prévues et notifier Yann |
+| Acceptations et réponses LinkedIn | Jours ouvrés à 09 h et 17 h, heure de Paris | Vérifier les profils sans email, mettre à jour les métriques et notifier Yann |
+
+**Interdiction actuelle :** ces automatisations ne créent et n’envoient aucun email, message LinkedIn, invitation ou follow-up. Les règles d’envoi seront définies et validées séparément.
+
 ## Règle de mise à jour
 
 À chaque demande « donne-moi les métriques » ou « donne-moi la performance » :
