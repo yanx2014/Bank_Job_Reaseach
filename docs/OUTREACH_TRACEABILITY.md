@@ -157,3 +157,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contenu réel contrôlé : alerte emploi annonçant « IT Data Architect (F/H) » chez Natixis CIB France, sans réponse à un email d’outreach ni référence à une candidature envoyée.
 - Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune classification de retour de candidature et aucun effet sur une séquence.
 - Curseur Outlook avancé à `2026-09-12T06:24:34Z` ; aucun lien ouvert ; Gmail non consulté.
+
+
+## 2026-09-12T09:02:04+02:00 — Événement Gmail
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0946c12df1f6b5:message_added`.
+- Message réel récupéré : `1a0946c12df1f6b5`, fil `1a0946c12df1f6b5`, historique `9071857`.
+- Expéditeur : Tiege Hanley <info@tiege.com> ; objet : « The Routine No One Taught You ».
+- Contenu contrôlé : promotion commerciale pour une routine de soins de la peau, sans correspondance avec un contact, une candidature ou un envoi de `Bank_Job_Reaseach`.
+- Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune catégorie de retour attribuée et effet sur la séquence : `NONE`.
+- Aucun lien, notamment de désinscription, n’a été ouvert ; Outlook non consulté.
