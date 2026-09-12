@@ -440,3 +440,10 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 
 - Message `1a094c00fc07c398` — « Tic-tac... ces prix vont vous plaire😍 » d’Auchan : newsletter promotionnelle sans lien avec la campagne, exclue sans classification de retour.
 - Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
+
+
+## Contrôle des retours Outlook — 12 septembre 2026 à 10 h 36
+
+- Aucun message Outlook reçu après le curseur `2026-09-12T06:24:34Z` ; le dernier email visible est exactement celui déjà traité.
+- Aucun retour de campagne à classer ; compteurs, contacts et séquences inchangés.
+- Aucun lien ouvert et Gmail non consulté.
