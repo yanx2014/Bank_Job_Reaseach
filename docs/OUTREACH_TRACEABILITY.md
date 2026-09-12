@@ -125,3 +125,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Rebonds permanents : 2 / 10 Gmail et 2 / 10 Outlook ; seule la séquence email de BANK-002, BANK-006, BANK-011 et BANK-012 est arrêtée. Les quatre preuves sont conservées et les quatre invitations LinkedIn sont déjà confirmées sans doublon.
 - Canal email : `OPEN`. Aucun taux de rebond global ne suspend les envois.
 - Blocages techniques réels : aucun ; session LinkedIn authentifiée, sans CAPTCHA, avertissement ni restriction pendant le contrôle. L’unique page ouverte pour ce bilan a été fermée après vérification.
+
+
+## 2026-09-12T03:18:21+02:00 — Contrôle Outlook
+
+- Curseur de départ exclusif : `2026-09-11T19:03:49Z`.
+- Message examiné : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH52B2YAAAA` reçu le `2026-09-12T00:09:41Z`.
+- Expéditeur : `groupecreditagricole@profils.org` ; objet : « A new job matches your search criteria. ».
+- Décision : `EXCLUDED_NON_CAMPAIGN` — alerte d’offres, sans correspondance avec un email d’outreach envoyé.
+- Effet sur la séquence : aucun ; contacts, relances et métriques inchangés.
+- Curseur Outlook avancé à `2026-09-12T00:09:41Z` ; aucun lien ouvert ; Gmail non consulté.
