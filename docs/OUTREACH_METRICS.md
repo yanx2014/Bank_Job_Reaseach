@@ -1,7 +1,7 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 12 septembre 2026 à 8 h 52 (Europe/Paris)**  
+**Dernière mise à jour : 12 septembre 2026 à 9 h 02 (Europe/Paris)**  
 **Phase : montée en charge — jour 2**
 
 ## Vue d’ensemble
@@ -392,3 +392,9 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Il s’agit d’une alerte emploi pour « IT Data Architect (F/H) » chez Natixis CIB France, sans correspondance avec une candidature envoyée ; il est exclu de la campagne.
 - Aucune réponse, absence ou non-remise liée à la campagne n’a été détectée ; les compteurs et les séquences restent inchangés.
 - Aucun lien n’a été ouvert et Gmail n’a pas été consulté.
+
+
+## Contrôle Gmail — 12 septembre 2026 à 9 h 02
+
+- Message `1a0946c12df1f6b5` — « The Routine No One Taught You » de Tiege Hanley : email promotionnel sans lien avec la campagne, exclu sans classification de retour.
+- Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
