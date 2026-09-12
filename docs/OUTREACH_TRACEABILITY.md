@@ -213,3 +213,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contenu contrôlé : message promotionnel annonçant un faux gain et renvoyant vers un domaine de redirection sans rapport avec Lidl, sans correspondance avec un contact, une candidature ou un envoi de `Bank_Job_Reaseach`.
 - Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune catégorie de retour attribuée et effet sur la séquence : `NONE`.
 - Aucun lien de redirection n’a été ouvert ; Outlook non consulté.
+
+## 2026-09-12T10:00:51+02:00 — Événement Gmail
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a094a1fbd857af4:message_added`.
+- Message réel récupéré : `1a094a1fbd857af4`, fil `1a094a1fbd857af4`, historique `9072163`.
+- Expéditeur : L’Usine Digitale - Le Récap’ <usine-digitale@b2b.infopro-digital.com> ; objet : « Le meilleur de la semaine : Navier-Stokes : l’exploit d’OpenAI sous controverse ».
+- Contenu contrôlé : newsletter hebdomadaire sur l’actualité numérique et technologique, sans correspondance avec un contact, une candidature ou un envoi de `Bank_Job_Reaseach`.
+- Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune catégorie de retour attribuée et effet sur la séquence : `NONE`.
+- Aucun lien d’article n’a été ouvert ; Outlook non consulté.
