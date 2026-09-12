@@ -248,3 +248,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun message plus récent trouvé ; zéro retour lié à `Bank_Job_Reaseach` à classer.
 - Décision : `NO_NEW_MESSAGE` ; effet sur les séquences : `NONE` ; curseur inchangé.
 - Aucun lien de vérification ouvert ; Gmail non consulté.
+
+
+## 2026-09-12T10:55:01+02:00 — Classification groupée de trois retours Gmail
+
+- Événements traités une seule fois : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a094d0d882fb06a:message_added`, `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a094d0f26c56cae:message_added` et `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a094d116ab21ff0:message_added`.
+- BANK-023 — Nicole Zannotti Mangamba — https://www.linkedin.com/in/nicole-zannotti-mangamba-02203619b/details/experience/ — message `1a094d0d882fb06a`, fil `1a094d08f3a54993`, historique `9072719` : `BOUNCE_DUR`, preuve `550 5.1.10 RESOLVER.ADR.RecipientNotFound` pour `nicole@bnpparibas.com`; relances email définitivement arrêtées; contact ajouté à la file LinkedIn sans doublon.
+- BANK-026 — Anne de Limerville — https://www.linkedin.com/in/anne-de-limerville/details/experience/ — message `1a094d0f26c56cae`, fil `1a094d0a73befcf2`, historique `9072737` : `BOUNCE_DUR`, preuve `550 5.1.10 RESOLVER.ADR.RecipientNotFound` pour `anne@bnpparibas.com`; relances email définitivement arrêtées; contact ajouté à la file LinkedIn sans doublon.
+- BANK-030 — Aurélien CLEMENT — https://www.linkedin.com/in/aur%C3%A9lien-clement-4849b735/details/experience/ — message `1a094d116ab21ff0`, fil `1a094d0c93202586`, historique `9072780` : `BOUNCE_DUR`, preuve `550 5.1.10 RESOLVER.ADR.RecipientNotFound` pour `ac@bnpparibas.com`; relances email définitivement arrêtées; contact ajouté à la file LinkedIn sans doublon.
+- Nature : réponses automatiques de non-remise, aucune réponse humaine.
+- Actions LinkedIn : mise en file uniquement; aucune invitation ni aucun message envoyé pendant ce contrôle.
+- Liens de vérification : aucun lien cliqué. Outlook : non consulté.
+- Effet global : le canal email reste `OPEN`; le taux de rebond ne suspend pas les autres contacts. Curseur Gmail avancé à `1a094d116ab21ff0` / historique `9072780`.
