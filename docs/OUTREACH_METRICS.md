@@ -1,18 +1,18 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 12 septembre 2026 à 9 h 18 (Europe/Paris)**  
+**Dernière mise à jour : 12 septembre 2026 à 10 h 54 (Europe/Paris)**  
 **Phase : montée en charge — jour 2**
 
 ## Vue d’ensemble
 
 | Indicateur | Résultat | Comparaison au total |
 |---|---:|---:|
-| Contacts approchés, tous canaux | 66 | 66 / 500 (13,2 %) |
-| Emails initiaux envoyés | 20 | 20 / 500 (4,0 %) |
+| Contacts approchés, tous canaux | 76 | 76 / 500 (15,2 %) |
+| Emails initiaux envoyés | 30 | 30 / 500 (6,0 %) |
 | Invitations LinkedIn envoyées | 50 | 50 / 500 (10,0 %) |
-| Contacts ayant reçu un vrai message | 27 | 27 / 500 (5,4 %) |
-| Réponses reçues | 1 | 1 / 27 (3,7 %) |
+| Contacts ayant reçu un vrai message | 37 | 37 / 500 (7,4 %) |
+| Réponses reçues | 1 | 1 / 37 (2,7 %) |
 | Mises en relation / redirections obtenues | 0 | 0,0 % des messages |
 | Entretiens obtenus | 0 | 0,0 % des messages |
 
@@ -22,7 +22,7 @@
 
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
-| Emails initiaux envoyés — Gmail / Outlook | 10 / 10 | 100 % / 100 % du pilote par boîte |
+| Emails initiaux envoyés — Gmail / Outlook | 20 / 10 | 30 envois confirmés cumulés |
 | Réponses | 0 | 0,0 % |
 | Réponses positives | 0 | 0,0 % |
 | Réponses négatives | 0 | 0,0 % |
@@ -447,3 +447,14 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Aucun message Outlook reçu après le curseur `2026-09-12T06:24:34Z` ; le dernier email visible est exactement celui déjà traité.
 - Aucun retour de campagne à classer ; compteurs, contacts et séquences inchangés.
 - Aucun lien ouvert et Gmail non consulté.
+
+
+## Lot email initial — 12 septembre 2026 à 10 h 54
+
+- Gmail : **10 / 10 envois confirmés dans Envoyés**, BANK-021 à BANK-030, chacun avec le CV prévu et vérifié sous 3 Mo.
+- Outlook : **0 / 10 envoi confirmé** ; la première action, pour BANK-031, a été refusée avant toute transmission parce que l’autorisation disponible n’a pas été reconnue comme suffisamment explicite pour ce destinataire précis avec le CV et le numéro de téléphone.
+- Aucun message Outlook n’a été créé ; BANK-031 est en échec de revue et BANK-032 à BANK-040 ont été libérés en statut PAUSED.
+- L’automatisation de lots initiaux a été mise en pause pour éviter de répéter ce blocage ; les classificateurs de retours Gmail et Outlook restent actifs.
+- Totaux cumulés après ce lot : **20 / 10 emails Gmail / Outlook**, soit **30 emails initiaux confirmés**.
+- La règle de taux global de rebonds reste désactivée : seuls les contacts concernés par un rebond permanent sont arrêtés individuellement.
+- Journal détaillé : `data/outreach_batches/2026-09-12_email_1045.json`.
