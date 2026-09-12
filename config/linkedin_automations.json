@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-09-11T16:04:00+02:00",
+  "updated_at": "2026-09-12T08:34:40+02:00",
   "exact_ten_minute_trigger_supported": false,
   "automations": [
     {
@@ -22,15 +22,15 @@
       "default_timezone": "Europe/Paris",
       "display_schedule": null,
       "id": "6aa3bce9e81081919c2e1080572fba48",
-      "is_enabled": true,
-      "last_run_time": null,
+      "is_enabled": false,
+      "last_run_time": "2026-09-12T06:30:14+00:00",
       "next_run_time": null,
       "prompt": "Exécute la campagne LinkedIn de Yann-Emmanuel Brou dans le navigateur cloud authentifié, sans utiliser le connecteur LinkedIn. Lis d'abord, dans le dépôt privé yanx2014/Bank_Job_Reaseach, config/outreach_policy.json, docs/OUTREACH_TRACEABILITY.md, docs/OUTREACH_METRICS.md et les journaux data/outreach_batches/*linkedin*.json. Respecte les autorisations utilisateur déjà données pour les invitations sans note et les messages validés. Ne redemande pas de confirmation de routine.\nPriorité absolue : messages initiaux échus après acceptation, puis relances échues sans réponse, puis nouvelles invitations. Vérifie les relations récemment ajoutées et les conversations suivies avant chaque lot et interromps les invitations dès qu'un message devient échu.\nVérifie le destinataire exact par ID et URL; aucune sélection de profils suggérés. Éligibles : Email littéralement vide OU adresse confirmée inexistante par une preuve de non-remise, jamais simplement faible confiance. Ignore les invitations déjà en attente et les personnes déjà contactées. Respecte 50 invitations maximum par jour ET par 24 heures glissantes, sans note, avant 15:00 Europe/Paris, dans le stock éligible.\nPour une acceptation, sépare accepted_at et first_observed_at. N'invente aucune heure. Le message devient éligible dix minutes après l'acceptation attestée; si l'heure exacte manque, dix minutes écoulées depuis la première observation donnent une borne prudente, sans prétendre respecter exactement le délai demandé. Envoie une seule fois le message validé assemblé depuis templates/message_motivation.md et les variableX du contact, sans objet email sur LinkedIn, après vérification du fil et absence de réponse humaine. Priorise tout message déjà échu. Relances1 puis2 via templates/follow_up_messages.md, chacune 48 heures excluant samedi et dimanche depuis le précédent envoi réel; jamais avant l'échéance, jamais après réponse humaine/refus.\nJournalise sur GitHub chaque acceptation, tentative, envoi confirmé, relance, réponse, erreur, report et doublon évité avec horodatage, ID, URL et preuve observée. Ne compte pas un clic comme un envoi. Conserve les traces et actualise les métriques; aucun message complet dans le CSV. Si sauvegarde échoue ou résultat est incertain, arrête les nouveaux envois et réconcilie avant de retenter. Relis et fusionne en cas de conflit; ne pas écraser des mises à jour concurrentes. Si une exécution est active et son journal a un événement de moins de dix minutes, ne lance aucune action externe concurrente; consigne le report. Arrête au premier avertissement LinkedIn, restriction, CAPTCHA ou perte d'authentification et signale le blocage sans le contourner. N'envoie aucun email.\nComplète le reliquat quotidien dans la limite des plafonds et avant 15 heures. Après le 17 septembre 2026 à 16 heures Europe/Paris, ne démarre plus de premier contact sans nouvelle instruction. Respecte le stock restant, sans obligation d'atteindre 50 si le stock est épuisé.\n\nFenêtre quotidienne LinkedIn : 16:40 Europe/Paris est l’arrêt absolu des actions du jour. Toute acceptation dont accepted_at attesté est postérieur à 16:30, ou dont accepted_at est inconnu et first_observed_at est postérieur à 16:30, est journalisée DEFERRED_TO_NEXT_DAY_0830. Toutes les actions LinkedIn restantes pour ce contact sont reportées au lendemain à 08:30 et reprises alors en priorité après une nouvelle vérification du fil. Ne commence ni n’envoie aucune action LinkedIn à partir de 16:40.",
       "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Europe/Paris:20260912T083000\nRRULE:FREQ=DAILY;COUNT=6\nEND:VEVENT",
       "team_id": null,
       "timing_mode": "exact_schedule",
       "title": "Invitations LinkedIn 8h30",
-      "updated_at": "2026-09-11T14:02:57.445724+00:00"
+      "updated_at": "2026-09-12T06:34:39.996736+00:00"
     },
     {
       "conversation_id": "6aa3966f-bae0-83ed-a233-667e49f4a55b",
@@ -68,5 +68,12 @@
     "daily_action_deadline_exclusive": "16:40",
     "deferred_resume_at": "08:30",
     "deferred_event_type": "DEFERRED_TO_NEXT_DAY_0830"
+  },
+  "last_runtime_blocker": {
+    "observed_at": "2026-09-12T08:34:40+02:00",
+    "automation_id": "6aa3bce9e81081919c2e1080572fba48",
+    "code": "ACTION_TIME_CONFIRMATION_REQUIRED_BY_BROWSER_SAFETY",
+    "effect": "AUTOMATION_DISABLED_NO_EXTERNAL_ACTION_PERFORMED",
+    "evidence_file": "data/outreach_batches/2026-09-12_linkedin_execution.json"
   }
 }
