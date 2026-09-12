@@ -1,7 +1,7 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 12 septembre 2026 à 9 h 04 (Europe/Paris)**  
+**Dernière mise à jour : 12 septembre 2026 à 9 h 18 (Europe/Paris)**  
 **Phase : montée en charge — jour 2**
 
 ## Vue d’ensemble
@@ -403,3 +403,10 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 
 - Message `1a0946cb9fd489f4` — « de chômage à 116 000 € en 2 mois » de Loïc et Olga : email promotionnel sans lien avec la campagne, exclu sans classification de retour.
 - Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
+
+## Contrôle LinkedIn prioritaire — 12 septembre 2026 à 9 h 18
+
+- **BANK-206 — Anouar KOUROUT** : identité, URL et relation de premier niveau revérifiées ; fil exact ouvert avec destinataire sélectionné et éditeur vide.
+- **BANK-213 — Divyanshu Gupta** : identité, URL et relation de premier niveau revérifiées ; le fil exact n’a pas pu être rouvert, la politique d’URL du navigateur ayant bloqué l’accès.
+- **Messages envoyés : 0** ; **invitations envoyées : 0** ; aucun texte saisi, aucun compteur de campagne modifié.
+- Les deux messages prioritaires restent en attente. Le suivi horaire a été désactivé, car une exécution non interactive ne peut pas fournir la confirmation requise au moment de l’envoi.
