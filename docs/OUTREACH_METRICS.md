@@ -1,7 +1,7 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 12 septembre 2026 à 10 h 55 (Europe/Paris)**  
+**Dernière mise à jour : 12 septembre 2026 à 21 h 15 (Europe/Paris)**  
 **Phase : montée en charge — jour 2**
 
 ## Vue d’ensemble
@@ -491,3 +491,46 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Un nouveau message depuis le curseur précédent : rappel INSEAD « No need to complete your INSEAD application all at once. », reçu à `2026-09-12T08:52:15Z`.
 - Décision : hors campagne ; aucun retour de candidature bancaire à classer.
 - Effet sur les séquences et métriques : aucun ; curseur Outlook avancé, aucun lien ouvert et Gmail non consulté.
+
+
+## Bilan réconcilié — 12 septembre 2026 à 21 h 15
+
+| Indicateur | Résultat | Taux / dénominateur |
+|---|---:|---:|
+| Emails initiaux cumulés — Gmail / Outlook | 20 / 10 | 30 / 500 (6,0 %) |
+| Emails initiaux du jour — Gmail / Outlook | 10 / 0 | 10 / 20 prévus (50,0 %) |
+| Invitations LinkedIn cumulées / du jour | 50 / 0 | 50 / 500 (10,0 %) ; 0 / 50 aujourd’hui |
+| Acceptations LinkedIn | 9 | 9 / 50 (18,0 %) |
+| Messages LinkedIn initiaux | 7 | 7 / 9 acceptations (77,8 %) |
+| Relances email envoyées — Gmail / Outlook | 0 / 0 | 0 / 0 échue |
+| Relances LinkedIn envoyées | 0 | 0 / 0 échue |
+| Réponses humaines email — Gmail / Outlook | 0 / 0 | 0 / 20 ; 0 / 10 |
+| Réponses humaines LinkedIn | 1 contact unique | 1 / 7 messages (14,3 %) |
+| Absences automatiques — Gmail / Outlook | 2 / 0 | 2 / 30 emails (6,7 %) |
+| Redirections obtenues | 0 | 0 / 1 réponse humaine (0,0 %) |
+| Appels obtenus | 1 | 1 / 1 réponse humaine (100 %) |
+| Entretiens formels obtenus | 0 | 0 / 37 vrais messages (0,0 %) |
+| Rebonds permanents — Gmail / Outlook | 5 / 2 | 5 / 20 (25,0 %) ; 2 / 10 (20,0 %) |
+| Contacts uniques approchés | 76 | 76 / 500 (15,2 %) |
+
+### Déduplication et effets de séquence
+
+- Les **76 contacts uniques** correspondent à 30 contacts email + 50 invitations LinkedIn - 4 personnes déjà approchées par email puis invitées après rebond.
+- Les 7 rebonds n’arrêtent jamais globalement les envois : le canal email reste **OPEN**.
+- BANK-002, BANK-006, BANK-011 et BANK-012 : seule leur séquence email est arrêtée ; la preuve est conservée et l’invitation LinkedIn est déjà confirmée sans doublon.
+- BANK-023, BANK-026 et BANK-030 : seule leur séquence email est arrêtée ; la preuve `550 5.1.10 RecipientNotFound` est conservée et ils sont dans la file LinkedIn sans doublon, sans invitation envoyée pendant leur classement.
+
+### Actions échues et blocages techniques
+
+- **BANK-206 — Anouar KOUROUT** et **BANK-213 — Divyanshu Gupta** : messages initiaux échus depuis le 12 septembre à 8 h 30 ; aucun envoi confirmé, à reprendre au prochain créneau autorisé après contrôle du fil.
+- **Invitations LinkedIn du 12 septembre : 0 / 50** ; la fenêtre du jour est close depuis 16 h 40.
+- Les routines LinkedIn de 8 h 30, 11 h et de suivi prioritaire sont désactivées, car l’environnement demande une validation au moment de la communication ; cinq horodatages historiques empêchent aussi d’attester précisément la capacité sur 24 heures glissantes.
+- **Lot Outlook du 12 septembre : 0 / 10** ; la première tentative pour BANK-031 a été rejetée avant tout envoi externe, l’autorisation de transmettre le CV et le numéro n’ayant pas été reconnue comme suffisamment explicite.
+- Aucune relance email ou LinkedIn n’est échue à cette heure.
+
+### Contrôles de source
+
+- Gmail : 20 messages de campagne confirmés dans « Envoyés » ; aucun nouveau retour de campagne après le dernier rebond classé. Dernier message observé : `1a09709af824e8d4`, promotion Activision hors campagne.
+- Outlook : 10 messages de campagne confirmés dans « Éléments envoyés » ; aucun nouveau retour de campagne après le curseur précédent. Dernier message observé : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH6aCPxAAAA`, signal Technfirms hors campagne reçu à `2026-09-12T19:04:42Z`.
+- LinkedIn : session authentifiée ; 9 relations de campagne et 7 messages initiaux confirmés. Leslie A. a été exclue faute de BANK-ID ou d’invitation de campagne correspondante. Aucun CAPTCHA, avertissement ni restriction observé.
+- La page LinkedIn ouverte pour ce bilan a été fermée ; aucun onglet préexistant n’a été manipulé.
