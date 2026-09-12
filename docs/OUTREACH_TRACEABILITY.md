@@ -231,3 +231,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contenu contrôlé : demande d’activation du suivi des ouvertures afin de personnaliser les newsletters Brico Dépôt, sans correspondance avec un contact, une candidature ou un envoi de `Bank_Job_Reaseach`.
 - Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune catégorie de retour attribuée et effet sur la séquence : `NONE`.
 - Aucun lien de préférence ou de personnalisation n’a été ouvert ; Outlook non consulté.
+
+## 2026-09-12T10:34:19+02:00 — Événement Gmail
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a094c00fc07c398:message_added`.
+- Message réel récupéré : `1a094c00fc07c398`, fil `1a094c00fc07c398`, historique `9072341`.
+- Expéditeur : Auchan <newsauchan@newsletters.auchan.fr> ; objet : « Tic-tac... ces prix vont vous plaire😍 ».
+- Contenu contrôlé : catalogue et avantages fidélité Auchan pour la semaine suivante, sans correspondance avec un contact, une candidature ou un envoi de `Bank_Job_Reaseach`.
+- Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune catégorie de retour attribuée et effet sur la séquence : `NONE`.
+- Aucun lien de catalogue ou d’abonnement n’a été ouvert ; Outlook non consulté.
