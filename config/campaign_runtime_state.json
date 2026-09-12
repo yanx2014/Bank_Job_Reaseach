@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-12T09:04:02+02:00",
+  "updated_at": "2026-09-12T09:17:51+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -36,8 +36,8 @@
         "first_observed_at": "2026-09-11T21:17:30+02:00",
         "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
         "resume_at": "2026-09-12T08:30:00+02:00",
-        "reason": "Identité, relation de premier niveau, délai et fil vide vérifiés; aucune action externe effectuée car la confirmation au moment de l’action est requise.",
-        "last_checked_at": "2026-09-12T08:32:30+02:00",
+        "reason": "Identité et relation de premier niveau revérifiées; fil exact ouvert avec destinataire sélectionné et éditeur vide. Aucun texte saisi ni message envoyé, car une confirmation au moment de l’action est requise.",
+        "last_checked_at": "2026-09-12T09:17:51+02:00",
         "relation_confirmed": true,
         "thread_empty": true
       },
@@ -47,18 +47,18 @@
         "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
         "accepted_at": null,
         "first_observed_at": "2026-09-11T21:17:30+02:00",
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+        "status": "PENDING_THREAD_RECHECK_BLOCKED_BROWSER_URL_POLICY",
         "resume_at": "2026-09-12T08:30:00+02:00",
-        "reason": "Identité, relation de premier niveau, délai et fil vide vérifiés; aucune action externe effectuée car la confirmation au moment de l’action est requise.",
-        "last_checked_at": "2026-09-12T08:32:30+02:00",
+        "reason": "Identité et relation de premier niveau revérifiées sur le profil exact; l’ouverture du fil exact a été refusée par la politique d’URL du navigateur. L’absence de doublon ou de réponse n’a donc pas été revérifiée pendant ce passage; aucun texte saisi ni message envoyé.",
+        "last_checked_at": "2026-09-12T09:17:51+02:00",
         "relation_confirmed": true,
-        "thread_empty": true
+        "thread_empty": null
       }
     ],
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-12T08:32:30+02:00",
+    "last_preflight_at": "2026-09-12T09:17:51+02:00",
     "last_preflight_result": {
       "recipients_confirmed": [
         "BANK-206 — Anouar KOUROUT — https://www.linkedin.com/in/anouar-kourout-37101b76/",
@@ -69,8 +69,10 @@
         "BANK-213"
       ],
       "empty_new_message_views_confirmed": [
-        "BANK-206",
-        "BANK-213"
+        "BANK-206"
+      ],
+      "thread_recheck_blocked": [
+        "BANK-213 — BROWSER_URL_POLICY"
       ],
       "duplicate_avoided": [],
       "human_replies_detected": 0,
@@ -79,19 +81,20 @@
       "initial_messages_due": 2,
       "messages_sent": 0,
       "invitations_sent": 0,
-      "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED_BY_BROWSER_SAFETY",
-      "result": "TWO_INITIAL_MESSAGES_READY_NOT_SENT_INVITATIONS_NOT_STARTED",
+      "text_entered": false,
+      "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED_AND_BROWSER_URL_POLICY",
+      "result": "TWO_INITIAL_MESSAGES_REMAIN_PENDING_NO_EXTERNAL_ACTION",
       "tabs_opened_and_closed_by_run": [
-        "142",
-        "143",
-        "144"
+        "146",
+        "147"
       ],
       "unrelated_existing_tabs_touched": false
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
-      "enabled": true,
-      "reason": "Routine horaire active; les messages, relances et invitations sont traités selon les priorités approuvées."
+      "enabled": false,
+      "disabled_at": "2026-09-12T09:17:39+02:00",
+      "reason": "Passage non interactif incapable de fournir la confirmation requise au moment d’une communication LinkedIn; désactivé pour éviter des répétitions sans issue."
     },
     "user_intervention_required_for": [
       "CAPTCHA_OR_PLATFORM_RESTRICTION",
