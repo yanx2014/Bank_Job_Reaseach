@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-12T08:51:47.525Z",
+  "updated_at": "2026-09-12T08:52:52.835Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -470,10 +470,12 @@
         "lock_key": "BANK-031|outlook|initial_email|NEW_THREAD_PENDING",
         "name": "Boutkhil Alla",
         "email": "boutkhil.alla@bnpparibas.com",
-        "status": "RESERVED",
+        "status": "FAILED_REVIEW",
         "reserved_at": "2026-09-12T10:44:17+02:00",
         "lease_expires_at": "2026-09-12T10:54:17+02:00",
-        "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf",
+        "error": "SEND_OR_SENT_CONFIRMATION_FAILED",
+        "checked_at": "2026-09-12T08:52:52.835Z"
       },
       {
         "contact_id": "BANK-032",
@@ -593,8 +595,8 @@
         "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
       }
     ],
-    "status": "GMAIL_COMPLETED_OUTLOOK_PENDING",
-    "stop_reason": null,
+    "status": "OUTLOOK_STOPPED",
+    "stop_reason": "BANK-031: SEND_OR_SENT_CONFIRMATION_FAILED",
     "gmail_sent": 10,
     "gmail_completed_at": "2026-09-12T08:51:47.525Z"
   }
