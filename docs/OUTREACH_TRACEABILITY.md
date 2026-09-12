@@ -260,3 +260,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Actions LinkedIn : mise en file uniquement; aucune invitation ni aucun message envoyé pendant ce contrôle.
 - Liens de vérification : aucun lien cliqué. Outlook : non consulté.
 - Effet global : le canal email reste `OPEN`; le taux de rebond ne suspend pas les autres contacts. Curseur Gmail avancé à `1a094d116ab21ff0` / historique `9072780`.
+
+
+## 2026-09-12T11:05:45+02:00 — Reliquat LinkedIn de 11 h
+
+- Session LinkedIn authentifiée ; aucun CAPTCHA, avertissement ni restriction observé.
+- BANK-206 — Anouar KOUROUT — https://www.linkedin.com/in/anouar-kourout-37101b76/ : identité et relation « 1er » confirmées ; destinataire exact sélectionné dans une fenêtre « Nouveau message », éditeur vide, aucun message de campagne ni réponse humaine affiché ; décision `READY_AWAITING_ACTION_TIME_CONFIRMATION` ; aucun texte saisi et aucun envoi.
+- BANK-213 — Divyanshu Gupta — https://www.linkedin.com/in/divyanshu-gupta-380632131/ : identité et relation « 1er » confirmées ; destinataire exact sélectionné dans une fenêtre « Nouveau message », éditeur vide, aucun message de campagne ni réponse humaine affiché ; décision `READY_AWAITING_ACTION_TIME_CONFIRMATION` ; aucun texte saisi et aucun envoi.
+- Délai : `accepted_at` reste inconnu pour les deux contacts ; `first_observed_at=2026-09-11T21:17:30+02:00`, donc le délai minimal de dix minutes est dépassé sans inventer d’heure d’acceptation.
+- Relances échues : 0. Invitations : 0, car les deux messages initiaux prioritaires restent non envoyés.
+- Quota glissant : 45 invitations disposent d’horodatages exacts entre `2026-09-11T09:28:55.125Z` et `2026-09-11T10:46:12.991Z`; cinq invitations de référence n’ont pas d’heure exacte, donc capacité sûre retenue : 0 (`UNCERTAIN_BASELINE_TIMESTAMPS`).
+- Pages ouvertes et fermées par ce passage : `148`, `149` ; aucun onglet antérieur manipulé.
+- Effet : routine `6aa3bcebcff48191810a47acefb3749b` désactivée, car les exécutions non interactives ne peuvent pas satisfaire la validation exigée au moment exact de cette communication LinkedIn.
