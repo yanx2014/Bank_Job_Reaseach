@@ -176,3 +176,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contenu contrôlé : promotion d’un atelier et d’une activité de conciergerie immobilière, sans correspondance avec un contact, une candidature ou un envoi de `Bank_Job_Reaseach`.
 - Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune catégorie de retour attribuée et effet sur la séquence : `NONE`.
 - Aucun lien d’inscription ou de désinscription n’a été ouvert ; Outlook non consulté.
+
+## 2026-09-12T09:17:51+02:00 — Contrôle LinkedIn prioritaire
+
+- Priorité appliquée : messages initiaux reportés avant toute relance ou invitation.
+- `BANK-206` — Anouar KOUROUT — `https://www.linkedin.com/in/anouar-kourout-37101b76/` : nom, URL, Groupe BPCE et relation de premier niveau revérifiés. Le fil exact a été ouvert avec Anouar sélectionné ; l’éditeur était vide et aucun message de campagne ni réponse humaine n’était affiché.
+- `BANK-213` — Divyanshu Gupta — `https://www.linkedin.com/in/divyanshu-gupta-380632131/` : nom, URL, fonction Business Analyst | Consultant MOA, Groupe BPCE et relation de premier niveau revérifiés. L’ouverture du fil exact a été refusée par la politique d’URL du navigateur ; l’état du fil n’a donc pas été revérifié pendant ce passage.
+- Décision : aucune action irréversible ; aucun texte saisi, aucun message ni invitation envoyé. Le délai prudent fondé sur `first_observed_at` est écoulé, mais `accepted_at` reste inconnu pour les deux contacts.
+- Blocages : `ACTION_TIME_CONFIRMATION_REQUIRED` pour toute communication LinkedIn et `BROWSER_URL_POLICY` pour le contrôle du fil de BANK-213.
+- Pages ouvertes par ce passage puis fermées : onglets `146` et `147` ; aucun onglet préexistant manipulé.
+- Effet sur l’automatisation : `Suivi prioritaire LinkedIn` (`6aa3b0916ed4819195e7d575d189e5a4`) désactivée afin d’éviter des répétitions non interactives qui ne peuvent pas aboutir.
