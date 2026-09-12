@@ -1,7 +1,7 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 12 septembre 2026 à 8 h 34 (Europe/Paris)**  
+**Dernière mise à jour : 12 septembre 2026 à 8 h 52 (Europe/Paris)**  
 **Phase : montée en charge — jour 2**
 
 ## Vue d’ensemble
@@ -384,3 +384,11 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Les invitations nouvelles restent à 0 pour le 12 septembre : les deux messages initiaux non résolus sont prioritaires.
 - Les totaux cumulés restent inchangés : 50 invitations, 9 acceptations, 7 messages initiaux et 1 réponse humaine.
 - La routine « Invitations LinkedIn 8h30 » a été désactivée pour éviter de répéter une action externe bloquée ; le journal de preuve est `data/outreach_batches/2026-09-12_linkedin_execution.json`.
+
+
+## Contrôle des retours Outlook — 12 septembre 2026 à 8 h 52
+
+- Un nouveau message a été examiné : « Vos nouvelles offres BPCE », reçu à `2026-09-12T06:24:34Z`.
+- Il s’agit d’une alerte emploi pour « IT Data Architect (F/H) » chez Natixis CIB France, sans correspondance avec une candidature envoyée ; il est exclu de la campagne.
+- Aucune réponse, absence ou non-remise liée à la campagne n’a été détectée ; les compteurs et les séquences restent inchangés.
+- Aucun lien n’a été ouvert et Gmail n’a pas été consulté.
