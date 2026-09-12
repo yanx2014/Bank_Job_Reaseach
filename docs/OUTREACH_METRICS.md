@@ -1,7 +1,7 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 12 septembre 2026 à 10 h 54 (Europe/Paris)**  
+**Dernière mise à jour : 12 septembre 2026 à 10 h 55 (Europe/Paris)**  
 **Phase : montée en charge — jour 2**
 
 ## Vue d’ensemble
@@ -23,6 +23,7 @@
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
 | Emails initiaux envoyés — Gmail / Outlook | 20 / 10 | 30 envois confirmés cumulés |
+| Rebonds permanents confirmés — Gmail / Outlook | 5 / 2 | 25,0 % / 20,0 % ; 7 / 30 au total (23,3 %) |
 | Réponses | 0 | 0,0 % |
 | Réponses positives | 0 | 0,0 % |
 | Réponses négatives | 0 | 0,0 % |
@@ -458,3 +459,18 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Totaux cumulés après ce lot : **20 / 10 emails Gmail / Outlook**, soit **30 emails initiaux confirmés**.
 - La règle de taux global de rebonds reste désactivée : seuls les contacts concernés par un rebond permanent sont arrêtés individuellement.
 - Journal détaillé : `data/outreach_batches/2026-09-12_email_1045.json`.
+
+
+## Contrôle Gmail — 12 septembre 2026 à 10 h 55
+
+Trois retours automatiques liés au lot Gmail ont été classés une seule fois comme **rebonds permanents** :
+
+| Contact | Message Gmail | Preuve | Effet |
+|---|---|---|---|
+| BANK-023 — Nicole Zannotti Mangamba | `1a094d0d882fb06a` | `550 5.1.10 RecipientNotFound` pour `nicole@bnpparibas.com` | Séquence email arrêtée ; ajouté à la file LinkedIn sans doublon |
+| BANK-026 — Anne de Limerville | `1a094d0f26c56cae` | `550 5.1.10 RecipientNotFound` pour `anne@bnpparibas.com` | Séquence email arrêtée ; ajouté à la file LinkedIn sans doublon |
+| BANK-030 — Aurélien CLEMENT | `1a094d116ab21ff0` | `550 5.1.10 RecipientNotFound` pour `ac@bnpparibas.com` | Séquence email arrêtée ; ajouté à la file LinkedIn sans doublon |
+
+- Aucune réponse humaine détectée et aucun lien de vérification ouvert.
+- Aucune invitation LinkedIn n’a été envoyée pendant ce contrôle ; les trois contacts sont seulement mis en file.
+- Les rebonds permanents cumulés passent à **5 / 2 pour Gmail / Outlook**, soit **7 / 30 emails initiaux** ; le canal email reste `OPEN` et les autres contacts continuent normalement.
