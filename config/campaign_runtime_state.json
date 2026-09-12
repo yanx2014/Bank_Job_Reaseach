@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-12T08:51:40.107Z",
+  "updated_at": "2026-09-12T08:51:42.267Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -16,12 +16,12 @@
   },
   "today": {
     "date": "2026-09-12",
-    "email_sent_gmail": 7,
+    "email_sent_gmail": 8,
     "email_sent_outlook": 0,
     "linkedin_invitations_sent": 0,
     "linkedin_acceptances_confirmed": 0,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 7,
+    "unique_contacts_approached": 8,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0
   },
@@ -415,14 +415,18 @@
         "contact_id": "BANK-028",
         "channel": "gmail",
         "sequence_step": "initial_email",
-        "thread_id": "NEW_THREAD_PENDING",
+        "thread_id": "1a094d0b6e8c6749",
         "lock_key": "BANK-028|gmail|initial_email|NEW_THREAD_PENDING",
         "name": "Arnaud Tulipe",
         "email": "arnaud.tulipe@bnpparibas.com",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-12T10:44:17+02:00",
-        "lease_expires_at": "2026-09-12T10:54:17+02:00",
-        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+        "lease_expires_at": null,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "message_id": "1a094d0b6e8c6749",
+        "sent_at": "2026-09-12T08:51:42.267Z",
+        "attachment_verified": true,
+        "sent_folder_confirmed": true
       },
       {
         "contact_id": "BANK-029",
@@ -583,6 +587,6 @@
     ],
     "status": "GMAIL_IN_PROGRESS",
     "stop_reason": null,
-    "gmail_sent": 7
+    "gmail_sent": 8
   }
 }
