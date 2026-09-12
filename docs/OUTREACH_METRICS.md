@@ -415,3 +415,8 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 
 - Message `1a0947b625a55cfe` — « The far right rises | Saturday Edition from the Guardian » de Katharine Viner : newsletter éditoriale sans lien avec la campagne, exclue sans classification de retour.
 - Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
+
+## Contrôle Gmail — 12 septembre 2026 à 9 h 33
+
+- Message `1a09489044d09532` — « x6 sur son CA, +500K€ signés, 13M€ de projection » d’Alec — Entrepreneurs.com : newsletter promotionnelle sur l’acquisition commerciale, sans lien avec la campagne, exclue sans classification de retour.
+- Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
