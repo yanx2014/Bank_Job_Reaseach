@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-12T08:51:35.605Z",
+  "updated_at": "2026-09-12T08:51:37.888Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -16,12 +16,12 @@
   },
   "today": {
     "date": "2026-09-12",
-    "email_sent_gmail": 5,
+    "email_sent_gmail": 6,
     "email_sent_outlook": 0,
     "linkedin_invitations_sent": 0,
     "linkedin_acceptances_confirmed": 0,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 5,
+    "unique_contacts_approached": 6,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0
   },
@@ -381,14 +381,18 @@
         "contact_id": "BANK-026",
         "channel": "gmail",
         "sequence_step": "initial_email",
-        "thread_id": "NEW_THREAD_PENDING",
+        "thread_id": "1a094d0a73befcf2",
         "lock_key": "BANK-026|gmail|initial_email|NEW_THREAD_PENDING",
         "name": "Anne de Limerville",
         "email": "anne@bnpparibas.com",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-12T10:44:17+02:00",
-        "lease_expires_at": "2026-09-12T10:54:17+02:00",
-        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+        "lease_expires_at": null,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "message_id": "1a094d0a73befcf2",
+        "sent_at": "2026-09-12T08:51:37.888Z",
+        "attachment_verified": true,
+        "sent_folder_confirmed": true
       },
       {
         "contact_id": "BANK-027",
@@ -575,6 +579,6 @@
     ],
     "status": "GMAIL_IN_PROGRESS",
     "stop_reason": null,
-    "gmail_sent": 5
+    "gmail_sent": 6
   }
 }
