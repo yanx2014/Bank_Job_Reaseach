@@ -272,3 +272,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Quota glissant : 45 invitations disposent d’horodatages exacts entre `2026-09-11T09:28:55.125Z` et `2026-09-11T10:46:12.991Z`; cinq invitations de référence n’ont pas d’heure exacte, donc capacité sûre retenue : 0 (`UNCERTAIN_BASELINE_TIMESTAMPS`).
 - Pages ouvertes et fermées par ce passage : `148`, `149` ; aucun onglet antérieur manipulé.
 - Effet : routine `6aa3bcebcff48191810a47acefb3749b` désactivée, car les exécutions non interactives ne peuvent pas satisfaire la validation exigée au moment exact de cette communication LinkedIn.
+
+
+## 2026-09-12T11:47:49+02:00 — Contrôle Outlook
+
+- Reprise après le curseur exclusif `2026-09-12T06:24:34Z` ; le message portant exactement ce curseur a été exclu comme déjà traité.
+- Nouveau message examiné : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH6aCPvAAAA`, reçu le `2026-09-12T08:52:15Z`, expéditeur INSEAD Master Programmes <masters.programmes@info.insead.edu>, objet « No need to complete your INSEAD application all at once. ».
+- Contenu réel contrôlé : rappel invitant Yann-Emmanuel à reprendre une candidature à un programme de master INSEAD, sans réponse à un email d’outreach ni référence à un contact de `Bank_Job_Reaseach`.
+- Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune classification de retour de candidature et aucun effet sur une séquence.
+- Curseur Outlook avancé à `2026-09-12T08:52:15Z` ; aucun lien ouvert ; Gmail non consulté.
