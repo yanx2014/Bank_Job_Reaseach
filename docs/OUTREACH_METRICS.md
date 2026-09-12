@@ -1,8 +1,8 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 11 septembre 2026 à 21 h 17 (Europe/Paris)**  
-**Phase : montée en charge — jour 1**
+**Dernière mise à jour : 12 septembre 2026 à 8 h 34 (Europe/Paris)**  
+**Phase : montée en charge — jour 2**
 
 ## Vue d’ensemble
 
@@ -375,3 +375,12 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Retours de campagne nouveaux : 0 ; réponses humaines, absences et rebonds nouveaux : 0 / 0 / 0.
 - Aucun contact ni calendrier de relance modifié ; aucun lien ouvert ; Gmail non consulté.
 - Curseur Outlook avancé à `2026-09-12T00:09:41Z` ; métriques de campagne inchangées.
+
+
+## Contrôle LinkedIn — 12 septembre 2026 à 8 h 30
+
+- BANK-206 — Anouar KOUROUT et BANK-213 — Divyanshu Gupta : identité, URL exacte et relation de premier niveau vérifiées ; les écrans de nouveau message sont vides et aucune réponse humaine n’a été observée.
+- Les deux messages initiaux sont échus selon la borne prudente `first_observed_at + 10 minutes`, mais aucun message n’a été saisi ou envoyé : une confirmation au moment de l’action est requise pour cette communication LinkedIn.
+- Les invitations nouvelles restent à 0 pour le 12 septembre : les deux messages initiaux non résolus sont prioritaires.
+- Les totaux cumulés restent inchangés : 50 invitations, 9 acceptations, 7 messages initiaux et 1 réponse humaine.
+- La routine « Invitations LinkedIn 8h30 » a été désactivée pour éviter de répéter une action externe bloquée ; le journal de preuve est `data/outreach_batches/2026-09-12_linkedin_execution.json`.
