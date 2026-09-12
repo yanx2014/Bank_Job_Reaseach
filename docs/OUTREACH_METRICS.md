@@ -410,3 +410,8 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - **BANK-213 — Divyanshu Gupta** : identité, URL et relation de premier niveau revérifiées ; le fil exact n’a pas pu être rouvert, la politique d’URL du navigateur ayant bloqué l’accès.
 - **Messages envoyés : 0** ; **invitations envoyées : 0** ; aucun texte saisi, aucun compteur de campagne modifié.
 - Les deux messages prioritaires restent en attente. Le suivi horaire a été désactivé, car une exécution non interactive ne peut pas fournir la confirmation requise au moment de l’envoi.
+
+## Contrôle Gmail — 12 septembre 2026 à 9 h 18
+
+- Message `1a0947b625a55cfe` — « The far right rises | Saturday Edition from the Guardian » de Katharine Viner : newsletter éditoriale sans lien avec la campagne, exclue sans classification de retour.
+- Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
