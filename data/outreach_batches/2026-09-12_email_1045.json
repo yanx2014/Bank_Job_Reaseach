@@ -1,0 +1,266 @@
+{
+  "run_id": "EMAIL-2026-09-12T104417+0200",
+  "execution_type": "single_initial_batch",
+  "timezone": "Europe/Paris",
+  "started_at": "2026-09-12T10:44:17+02:00",
+  "stopped_at": "2026-09-12T10:54:36+02:00",
+  "status": "PARTIAL_SENT_OUTLOOK_BLOCKED",
+  "processing_order": [
+    "gmail",
+    "outlook"
+  ],
+  "limits": {
+    "max_per_mailbox": 10,
+    "gmail_target": 10,
+    "outlook_target": 10,
+    "rolling_24h_preflight": {
+      "gmail_capacity_remaining": 20,
+      "gmail_previous_sends": 0,
+      "outlook_capacity_remaining": 10,
+      "outlook_previous_sends": 10
+    }
+  },
+  "preflight": {
+    "identity_address_variables_verified": true,
+    "no_prior_send_or_reply_verified": true,
+    "cv_files_verified_under_3mb": true,
+    "no_global_bounce_rate_pause": true
+  },
+  "results": {
+    "gmail_confirmed_sent": 10,
+    "outlook_confirmed_sent": 0,
+    "outlook_attempted": 1
+  },
+  "gmail": [
+    {
+      "contact_id": "BANK-021",
+      "name": "Gaël Figuiere",
+      "email": "gael.figuiere@bnpparibas.com",
+      "message_id": "1a094d07df163617",
+      "thread_id": "1a094d07df163617",
+      "sent_at": "2026-09-12T08:51:27.109Z",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+      "attachment_verified": true,
+      "sent_folder_confirmed": true,
+      "status": "SENT_CONFIRMED"
+    },
+    {
+      "contact_id": "BANK-022",
+      "name": "Laurent Minot",
+      "email": "laurent.minot@bnpparibas.com",
+      "message_id": "1a094d0865fee370",
+      "thread_id": "1a094d0865fee370",
+      "sent_at": "2026-09-12T08:51:29.640Z",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "attachment_verified": true,
+      "sent_folder_confirmed": true,
+      "status": "SENT_CONFIRMED"
+    },
+    {
+      "contact_id": "BANK-023",
+      "name": "Nicole Zannotti Mangamba",
+      "email": "nicole@bnpparibas.com",
+      "message_id": "1a094d08f3a54993",
+      "thread_id": "1a094d08f3a54993",
+      "sent_at": "2026-09-12T08:51:31.576Z",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+      "attachment_verified": true,
+      "sent_folder_confirmed": true,
+      "status": "SENT_CONFIRMED"
+    },
+    {
+      "contact_id": "BANK-024",
+      "name": "Laurence Beaumanoir Lereculey",
+      "email": "laurence.beaumanoir@bnpparibas.com",
+      "message_id": "1a094d0954debae1",
+      "thread_id": "1a094d0954debae1",
+      "sent_at": "2026-09-12T08:51:33.583Z",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+      "attachment_verified": true,
+      "sent_folder_confirmed": true,
+      "status": "SENT_CONFIRMED"
+    },
+    {
+      "contact_id": "BANK-025",
+      "name": "Alexandra ZARRI",
+      "email": "alexandra_zarri@bnpparibas.com",
+      "message_id": "1a094d09d4312d93",
+      "thread_id": "1a094d09d4312d93",
+      "sent_at": "2026-09-12T08:51:35.605Z",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "attachment_verified": true,
+      "sent_folder_confirmed": true,
+      "status": "SENT_CONFIRMED"
+    },
+    {
+      "contact_id": "BANK-026",
+      "name": "Anne de Limerville",
+      "email": "anne@bnpparibas.com",
+      "message_id": "1a094d0a73befcf2",
+      "thread_id": "1a094d0a73befcf2",
+      "sent_at": "2026-09-12T08:51:37.888Z",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "attachment_verified": true,
+      "sent_folder_confirmed": true,
+      "status": "SENT_CONFIRMED"
+    },
+    {
+      "contact_id": "BANK-027",
+      "name": "Arnaud Garnier",
+      "email": "arnaud.garnier@bnpparibas.com",
+      "message_id": "1a094d0aed57527c",
+      "thread_id": "1a094d0aed57527c",
+      "sent_at": "2026-09-12T08:51:40.107Z",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+      "attachment_verified": true,
+      "sent_folder_confirmed": true,
+      "status": "SENT_CONFIRMED"
+    },
+    {
+      "contact_id": "BANK-028",
+      "name": "Arnaud Tulipe",
+      "email": "arnaud.tulipe@bnpparibas.com",
+      "message_id": "1a094d0b6e8c6749",
+      "thread_id": "1a094d0b6e8c6749",
+      "sent_at": "2026-09-12T08:51:42.267Z",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "attachment_verified": true,
+      "sent_folder_confirmed": true,
+      "status": "SENT_CONFIRMED"
+    },
+    {
+      "contact_id": "BANK-029",
+      "name": "Aurelie Dutang-Burfin",
+      "email": "aurelie.burfin@bnpparibas.com",
+      "message_id": "1a094d0c02faaa32",
+      "thread_id": "1a094d0c02faaa32",
+      "sent_at": "2026-09-12T08:51:44.613Z",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+      "attachment_verified": true,
+      "sent_folder_confirmed": true,
+      "status": "SENT_CONFIRMED"
+    },
+    {
+      "contact_id": "BANK-030",
+      "name": "Aurélien CLEMENT",
+      "email": "ac@bnpparibas.com",
+      "message_id": "1a094d0c93202586",
+      "thread_id": "1a094d0c93202586",
+      "sent_at": "2026-09-12T08:51:46.559Z",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf",
+      "attachment_verified": true,
+      "sent_folder_confirmed": true,
+      "status": "SENT_CONFIRMED"
+    }
+  ],
+  "outlook": [
+    {
+      "contact_id": "BANK-031",
+      "name": "Boutkhil Alla",
+      "email": "boutkhil.alla@bnpparibas.com",
+      "status": "FAILED_REVIEW",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf",
+      "error": "OUTLOOK_ACTION_REJECTED_BEFORE_SEND",
+      "pause_reason": null
+    },
+    {
+      "contact_id": "BANK-032",
+      "name": "Bruno Charpentier",
+      "email": "bruno.charpentier@bnpparibas.com",
+      "status": "PAUSED",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "error": null,
+      "pause_reason": "OUTLOOK_BATCH_STOPPED_AFTER_FIRST_ACTION_REJECTED"
+    },
+    {
+      "contact_id": "BANK-033",
+      "name": "Cécile Wang",
+      "email": "cecile.wang@bnpparibas.com",
+      "status": "PAUSED",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+      "error": null,
+      "pause_reason": "OUTLOOK_BATCH_STOPPED_AFTER_FIRST_ACTION_REJECTED"
+    },
+    {
+      "contact_id": "BANK-034",
+      "name": "Cedric Albadoro",
+      "email": "cedric_albadoro@bnpparibas.com",
+      "status": "PAUSED",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf",
+      "error": null,
+      "pause_reason": "OUTLOOK_BATCH_STOPPED_AFTER_FIRST_ACTION_REJECTED"
+    },
+    {
+      "contact_id": "BANK-035",
+      "name": "Corinne Millet",
+      "email": "corinne_millet@bnpparibas.com",
+      "status": "PAUSED",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "error": null,
+      "pause_reason": "OUTLOOK_BATCH_STOPPED_AFTER_FIRST_ACTION_REJECTED"
+    },
+    {
+      "contact_id": "BANK-036",
+      "name": "David Andujar",
+      "email": "david.andujar@bnpparibas.com",
+      "status": "PAUSED",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf",
+      "error": null,
+      "pause_reason": "OUTLOOK_BATCH_STOPPED_AFTER_FIRST_ACTION_REJECTED"
+    },
+    {
+      "contact_id": "BANK-037",
+      "name": "Emilie Gotlib",
+      "email": "emilie.gotlib@bnpparibas.com",
+      "status": "PAUSED",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "error": null,
+      "pause_reason": "OUTLOOK_BATCH_STOPPED_AFTER_FIRST_ACTION_REJECTED"
+    },
+    {
+      "contact_id": "BANK-038",
+      "name": "Eric TROUSLARD",
+      "email": "eric.trouslard@bnpparibas.com",
+      "status": "PAUSED",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "error": null,
+      "pause_reason": "OUTLOOK_BATCH_STOPPED_AFTER_FIRST_ACTION_REJECTED"
+    },
+    {
+      "contact_id": "BANK-039",
+      "name": "Franck BAUDIER",
+      "email": "franck.baudier@bnpparibas.com",
+      "status": "PAUSED",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "error": null,
+      "pause_reason": "OUTLOOK_BATCH_STOPPED_AFTER_FIRST_ACTION_REJECTED"
+    },
+    {
+      "contact_id": "BANK-040",
+      "name": "François Tourrou",
+      "email": "francois.tourrou@bnpparibas.com",
+      "status": "PAUSED",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "error": null,
+      "pause_reason": "OUTLOOK_BATCH_STOPPED_AFTER_FIRST_ACTION_REJECTED"
+    }
+  ],
+  "blocker": {
+    "contact_id": "BANK-031",
+    "external_message_created": false,
+    "reason": "Autorisation non reconnue comme suffisamment explicite au moment de l’action pour transmettre le CV et le numéro de téléphone à ce destinataire Outlook précis.",
+    "stage": "before_send"
+  },
+  "automation": {
+    "disabled_at": "2026-09-12T10:54:36+02:00",
+    "enabled": false,
+    "id": "6aa3de2344308191b6532d1d26753190",
+    "reason": "Blocage non transitoire de l’envoi Outlook; pause pour éviter des répétitions automatiques.",
+    "title": "Lots email sécurisés"
+  },
+  "notes": [
+    "Un statut Gmail SENT_CONFIRMED exige la présence du message dans Envoyés.",
+    "Aucun message Outlook n’a été créé ni envoyé pendant cette exécution.",
+    "Les réservations Outlook non traitées ont été libérées en statut PAUSED."
+  ]
+}
