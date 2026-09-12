@@ -1,7 +1,7 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 12 septembre 2026 à 9 h 02 (Europe/Paris)**  
+**Dernière mise à jour : 12 septembre 2026 à 9 h 04 (Europe/Paris)**  
 **Phase : montée en charge — jour 2**
 
 ## Vue d’ensemble
@@ -397,4 +397,9 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 ## Contrôle Gmail — 12 septembre 2026 à 9 h 02
 
 - Message `1a0946c12df1f6b5` — « The Routine No One Taught You » de Tiege Hanley : email promotionnel sans lien avec la campagne, exclu sans classification de retour.
+- Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
+
+## Contrôle Gmail — 12 septembre 2026 à 9 h 04
+
+- Message `1a0946cb9fd489f4` — « de chômage à 116 000 € en 2 mois » de Loïc et Olga : email promotionnel sans lien avec la campagne, exclu sans classification de retour.
 - Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
