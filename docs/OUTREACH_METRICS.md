@@ -435,3 +435,8 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 
 - Message `1a094b1ca95e53a7` — « Recevez des emails plus adaptés à vos projets » de Brico Dépôt : communication sur la personnalisation des newsletters, sans lien avec la campagne, exclue sans classification de retour.
 - Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
+
+## Contrôle Gmail — 12 septembre 2026 à 10 h 34
+
+- Message `1a094c00fc07c398` — « Tic-tac... ces prix vont vous plaire😍 » d’Auchan : newsletter promotionnelle sans lien avec la campagne, exclue sans classification de retour.
+- Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
