@@ -281,3 +281,19 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contenu réel contrôlé : rappel invitant Yann-Emmanuel à reprendre une candidature à un programme de master INSEAD, sans réponse à un email d’outreach ni référence à un contact de `Bank_Job_Reaseach`.
 - Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune classification de retour de candidature et aucun effet sur une séquence.
 - Curseur Outlook avancé à `2026-09-12T08:52:15Z` ; aucun lien ouvert ; Gmail non consulté.
+
+
+## Bilan quotidien réconcilié — 2026-09-12T21:15:20+02:00
+
+- Gmail : 20 envois initiaux cumulés, dont 10 le 12 septembre ; 0 nouvelle réponse humaine après le curseur de campagne ; 5 rebonds permanents cumulés. Le curseur technique passe au message `1a09709af824e8d4`, historique `9075019`, promotion Activision hors campagne.
+- Outlook : 10 envois initiaux cumulés, aucun nouvel envoi le 12 septembre ; 0 nouveau retour de campagne. Le message postérieur au curseur, `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH6aCPxAAAA`, « Looking for an agency », reçu à `2026-09-12T19:04:42Z` pour Technfirms, est exclu.
+- LinkedIn : 50 invitations cumulées ; 9 acceptations de campagne confirmées ; 7 messages initiaux confirmés ; 1 réponse humaine positive ; 1 appel obtenu ; 0 relance et 0 entretien formel.
+- Contrôle des relations récentes : Divyanshu Gupta, Anouar KOUROUT, Mehdi Quarmochi, Hajar Nakiri, Souhaib MARZOUKI, Dorian Beuscart, Essi King, Brahim ATMANI et David DIGRIDI correspondent aux 9 acceptations de campagne. Leslie A. est exclue faute de BANK-ID ou de preuve d’invitation de campagne.
+- BANK-206 et BANK-213 : messages initiaux échus depuis `2026-09-12T08:30:00+02:00`, mais aucun envoi confirmé. Prochaine reprise : créneau autorisé après contrôle du fil.
+- Invitations LinkedIn du 12 septembre : `0 / 50`; fenêtre close à 16 h 40. Les routines de 8 h 30, 11 h et de suivi prioritaire sont désactivées. Blocages réels : validation exigée au moment de la communication et cinq horodatages historiques insuffisamment précis pour le plafond glissant.
+- Lot Outlook du 12 septembre : `0 / 10`. La tentative BANK-031 a été rejetée avant création de message externe ; la routine de lot est désactivée.
+- Déduplication : 76 personnes uniques = 30 contacts email + 50 invitations LinkedIn - 4 personnes déjà approchées par email puis invitées après rebond.
+- Taux : acceptation LinkedIn `9 / 50 = 18,0 %` ; message après acceptation `7 / 9 = 77,8 %` ; réponse LinkedIn `1 / 7 = 14,3 %` ; réponses email Gmail / Outlook `0 / 20` et `0 / 10` ; rebonds Gmail / Outlook `5 / 20 = 25,0 %` et `2 / 10 = 20,0 %` ; entretiens `0 / 37 = 0,0 %`.
+- Rebonds permanents : seule la séquence email de BANK-002, BANK-006, BANK-011, BANK-012, BANK-023, BANK-026 et BANK-030 est arrêtée. Les quatre premiers ont déjà une invitation LinkedIn confirmée ; les trois derniers sont mis en file sans doublon. Le canal email reste `OPEN` et aucun seuil global de rebonds ne suspend les autres contacts.
+- Aucun CAPTCHA, avertissement LinkedIn, restriction ni déconnexion de messagerie observé pendant ce bilan. Aucun lien de vérification n’a été ouvert.
+- La page LinkedIn créée pour ce contrôle (onglet `16`) a été fermée ; aucun onglet préexistant n’a été manipulé.
