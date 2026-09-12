@@ -484,3 +484,10 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Fenêtre glissante : **45 invitations** ont un horodatage exact encore compris dans les dernières 24 heures ; **5 invitations de référence** n’ont pas d’heure exacte, donc la capacité résiduelle sûre est fixée à **0** pour ce passage.
 - Aucun CAPTCHA, avertissement ou défaut d’authentification observé ; les deux pages ouvertes pendant le contrôle ont été fermées.
 - La routine « Reliquat LinkedIn 11h » a été désactivée afin d’éviter de répéter quotidiennement une exécution entièrement bloquée.
+
+
+## Contrôle des retours Outlook — 12 septembre 2026 à 11 h 47
+
+- Un nouveau message depuis le curseur précédent : rappel INSEAD « No need to complete your INSEAD application all at once. », reçu à `2026-09-12T08:52:15Z`.
+- Décision : hors campagne ; aucun retour de candidature bancaire à classer.
+- Effet sur les séquences et métriques : aucun ; curseur Outlook avancé, aucun lien ouvert et Gmail non consulté.
