@@ -135,3 +135,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Décision : `EXCLUDED_NON_CAMPAIGN` — alerte d’offres, sans correspondance avec un email d’outreach envoyé.
 - Effet sur la séquence : aucun ; contacts, relances et métriques inchangés.
 - Curseur Outlook avancé à `2026-09-12T00:09:41Z` ; aucun lien ouvert ; Gmail non consulté.
+
+
+## 2026-09-12T08:30:14+02:00 — Contrôle LinkedIn prioritaire
+
+- BANK-206 — Anouar KOUROUT — https://www.linkedin.com/in/anouar-kourout-37101b76/ : URL exacte ouverte ; nom, Groupe BPCE et relation de premier niveau affichés ; `accepted_at` reste inconnu et `first_observed_at` reste `2026-09-11T21:17:30+02:00`.
+- Le destinataire Anouar KOUROUT a été sélectionné dans un écran « Nouveau message » ; éditeur vide, aucun message de campagne existant ni réponse humaine observés.
+- BANK-213 — Divyanshu Gupta — https://www.linkedin.com/in/divyanshu-gupta-380632131/ : URL exacte ouverte ; nom, fonction « Business Analyst | Consultant MOA », Groupe BPCE et relation de premier niveau affichés ; `accepted_at` reste inconnu et `first_observed_at` reste `2026-09-11T21:17:30+02:00`.
+- Le destinataire Divyanshu Gupta a été sélectionné dans un écran « Nouveau message » ; éditeur vide, aucun message de campagne existant ni réponse humaine observés.
+- Les deux messages initiaux sont échus, mais aucune saisie et aucun envoi n’ont été effectués : le navigateur exige une confirmation au moment de cette communication externe.
+- Aucune invitation n’a été lancée, car ces deux messages initiaux restent prioritaires. Aucun CAPTCHA, avertissement ou défaut de session n’a été observé.
+- Pages ouvertes par cette exécution : onglets `142`, `143` et `144` ; les trois ont été fermés. Aucun onglet préexistant n’a été manipulé.
+- Effet : `READY_AWAITING_ACTION_TIME_CONFIRMATION` pour BANK-206 et BANK-213 ; routine `6aa3bce9e81081919c2e1080572fba48` désactivée afin d’éviter des tentatives planifiées répétées impossibles à confirmer.
+- Preuve structurée : `data/outreach_batches/2026-09-12_linkedin_execution.json`.
