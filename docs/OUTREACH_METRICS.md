@@ -474,3 +474,13 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Aucune réponse humaine détectée et aucun lien de vérification ouvert.
 - Aucune invitation LinkedIn n’a été envoyée pendant ce contrôle ; les trois contacts sont seulement mis en file.
 - Les rebonds permanents cumulés passent à **5 / 2 pour Gmail / Outlook**, soit **7 / 30 emails initiaux** ; le canal email reste `OPEN` et les autres contacts continuent normalement.
+
+
+## Reliquat LinkedIn — 12 septembre 2026 à 11 h 04
+
+- **Messages initiaux échus : 2** — BANK-206 Anouar KOUROUT et BANK-213 Divyanshu Gupta ; identité, URL, relation de premier niveau et fenêtres de message vides revérifiées.
+- **Messages envoyés : 0** ; **relances envoyées : 0** ; **invitations envoyées : 0** ; aucun texte saisi et aucun compteur de campagne modifié.
+- Les messages prioritaires restent bloqués par la validation requise au moment exact de l’envoi ; les nouvelles invitations ne peuvent pas les dépasser.
+- Fenêtre glissante : **45 invitations** ont un horodatage exact encore compris dans les dernières 24 heures ; **5 invitations de référence** n’ont pas d’heure exacte, donc la capacité résiduelle sûre est fixée à **0** pour ce passage.
+- Aucun CAPTCHA, avertissement ou défaut d’authentification observé ; les deux pages ouvertes pendant le contrôle ont été fermées.
+- La routine « Reliquat LinkedIn 11h » a été désactivée afin d’éviter de répéter quotidiennement une exécution entièrement bloquée.
