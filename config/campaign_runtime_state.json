@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-12T03:18:21+02:00",
+  "updated_at": "2026-09-12T08:34:40+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -15,18 +15,18 @@
     "opened_by": "Instruction explicite de Yann-Emmanuel BROU le 11 septembre 2026"
   },
   "today": {
-    "date": "2026-09-11",
-    "email_sent_gmail": 10,
-    "email_sent_outlook": 10,
-    "linkedin_invitations_sent": 50,
-    "linkedin_acceptances_confirmed": 9,
-    "linkedin_initial_messages_sent": 7,
-    "unique_contacts_approached": 66,
-    "linkedin_human_replies_confirmed": 1,
-    "linkedin_calls_scheduled": 1
+    "date": "2026-09-12",
+    "email_sent_gmail": 0,
+    "email_sent_outlook": 0,
+    "linkedin_invitations_sent": 0,
+    "linkedin_acceptances_confirmed": 0,
+    "linkedin_initial_messages_sent": 0,
+    "unique_contacts_approached": 0,
+    "linkedin_human_replies_confirmed": 0,
+    "linkedin_calls_scheduled": 0
   },
   "linkedin": {
-    "status": "ACTIVE_BROWSER_SESSION_VERIFIED_AUTONOMOUS_SEND_AUTHORIZED",
+    "status": "BLOCKED_ACTION_TIME_CONFIRMATION_REQUIRED",
     "pending_priority_initial_messages": [
       {
         "contact_id": "BANK-206",
@@ -34,9 +34,12 @@
         "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
         "accepted_at": null,
         "first_observed_at": "2026-09-11T21:17:30+02:00",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
         "resume_at": "2026-09-12T08:30:00+02:00",
-        "reason": "Acceptation confirmée dans les relations LinkedIn après la limite quotidienne; fil à recontrôler avant envoi."
+        "reason": "Identité, relation de premier niveau, délai et fil vide vérifiés; aucune action externe effectuée car la confirmation au moment de l’action est requise.",
+        "last_checked_at": "2026-09-12T08:32:30+02:00",
+        "relation_confirmed": true,
+        "thread_empty": true
       },
       {
         "contact_id": "BANK-213",
@@ -44,15 +47,18 @@
         "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
         "accepted_at": null,
         "first_observed_at": "2026-09-11T21:17:30+02:00",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
         "resume_at": "2026-09-12T08:30:00+02:00",
-        "reason": "Acceptation confirmée dans les relations LinkedIn après la limite quotidienne; fil à recontrôler avant envoi."
+        "reason": "Identité, relation de premier niveau, délai et fil vide vérifiés; aucune action externe effectuée car la confirmation au moment de l’action est requise.",
+        "last_checked_at": "2026-09-12T08:32:30+02:00",
+        "relation_confirmed": true,
+        "thread_empty": true
       }
     ],
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-11T21:17:30+02:00",
+    "last_preflight_at": "2026-09-12T08:32:30+02:00",
     "last_preflight_result": {
       "recipients_confirmed": [
         "BANK-206 — Anouar KOUROUT — https://www.linkedin.com/in/anouar-kourout-37101b76/",
@@ -62,19 +68,25 @@
         "BANK-206",
         "BANK-213"
       ],
-      "existing_initial_messages_confirmed": [
-        "BANK-112",
-        "BANK-115",
-        "BANK-173",
-        "BANK-218"
+      "empty_new_message_views_confirmed": [
+        "BANK-206",
+        "BANK-213"
       ],
       "duplicate_avoided": [],
-      "human_replies_detected": 1,
-      "new_acceptances_detected": 2,
+      "human_replies_detected": 0,
+      "new_acceptances_detected": 0,
       "followups_due": 0,
+      "initial_messages_due": 2,
       "messages_sent": 0,
-      "blocker": "DAILY_ACTION_WINDOW_CLOSED",
-      "result": "TWO_ACCEPTANCES_DEFERRED_TO_NEXT_DAY_0830"
+      "invitations_sent": 0,
+      "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED_BY_BROWSER_SAFETY",
+      "result": "TWO_INITIAL_MESSAGES_READY_NOT_SENT_INVITATIONS_NOT_STARTED",
+      "tabs_opened_and_closed_by_run": [
+        "142",
+        "143",
+        "144"
+      ],
+      "unrelated_existing_tabs_touched": false
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
@@ -85,7 +97,8 @@
       "CAPTCHA_OR_PLATFORM_RESTRICTION",
       "HUMAN_REPLY_REQUIRING_JUDGMENT",
       "MAILBOX_DISCONNECTION",
-      "LINKEDIN_SESSION_EXPIRY"
+      "LINKEDIN_SESSION_EXPIRY",
+      "ACTION_TIME_CONFIRMATION_FOR_LINKEDIN_COMMUNICATION"
     ],
     "last_confirmed_sends": [
       {
@@ -171,6 +184,13 @@
         "followups_due_without_human_reply",
         "new_invitations"
       ]
+    },
+    "current_execution_automation": {
+      "id": "6aa3bce9e81081919c2e1080572fba48",
+      "title": "Invitations LinkedIn 8h30",
+      "enabled": false,
+      "disabled_at": "2026-09-12T08:34:40+02:00",
+      "reason": "Scheduled non-interactive execution cannot provide action-time confirmation for LinkedIn representational communications."
     }
   },
   "idempotency": {
@@ -193,7 +213,7 @@
   "cursors": {
     "gmail_last_processed_message_id": "1a091dbfa33032b9",
     "outlook_last_processed_received_at": "2026-09-12T00:09:41Z",
-    "linkedin_last_reconciled_at": "2026-09-11T19:17:30Z",
+    "linkedin_last_reconciled_at": "2026-09-12T06:32:30Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH52B2YAAAA"
   },
   "outlook_returns_last_poll": {
