@@ -1,14 +1,14 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-12T08:54:36.415Z",
+  "updated_at": "2026-09-12T08:57:37.598Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
     "status": "OPEN",
     "opened": true,
-    "observed_initial_emails": 20,
-    "confirmed_hard_bounces": 4,
-    "hard_bounce_rate": 0.2,
+    "observed_initial_emails": 30,
+    "confirmed_hard_bounces": 7,
+    "hard_bounce_rate": 0.23333333333333334,
     "global_pause_on_hard_bounce_rate": false,
     "continue_regardless_of_invalid_email_count": true,
     "behavior": "Les emails initiaux et les relances continuent selon le calendrier. Un rebond permanent arrête uniquement la séquence email du contact concerné et le bascule vers LinkedIn sans doublon.",
@@ -23,7 +23,8 @@
     "linkedin_initial_messages_sent": 0,
     "unique_contacts_approached": 10,
     "linkedin_human_replies_confirmed": 0,
-    "linkedin_calls_scheduled": 0
+    "linkedin_calls_scheduled": 0,
+    "gmail_hard_bounces_confirmed": 3
   },
   "linkedin": {
     "status": "BLOCKED_ACTION_TIME_CONFIRMATION_REQUIRED",
@@ -194,7 +195,42 @@
       "enabled": false,
       "disabled_at": "2026-09-12T08:34:40+02:00",
       "reason": "Scheduled non-interactive execution cannot provide action-time confirmation for LinkedIn representational communications."
-    }
+    },
+    "invalid_email_queue": [
+      {
+        "contact_id": "BANK-023",
+        "name": "Nicole Zannotti Mangamba",
+        "email": "nicole@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/nicole-zannotti-mangamba-02203619b/details/experience/",
+        "source": "gmail_permanent_bounce",
+        "source_message_id": "1a094d0d882fb06a",
+        "source_thread_id": "1a094d08f3a54993",
+        "added_at": "2026-09-12T10:57:37+02:00",
+        "status": "QUEUED_NO_INVITATION_SENT_THIS_RUN"
+      },
+      {
+        "contact_id": "BANK-026",
+        "name": "Anne de Limerville",
+        "email": "anne@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/anne-de-limerville/details/experience/",
+        "source": "gmail_permanent_bounce",
+        "source_message_id": "1a094d0f26c56cae",
+        "source_thread_id": "1a094d0a73befcf2",
+        "added_at": "2026-09-12T10:57:37+02:00",
+        "status": "QUEUED_NO_INVITATION_SENT_THIS_RUN"
+      },
+      {
+        "contact_id": "BANK-030",
+        "name": "Aurélien CLEMENT",
+        "email": "ac@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/aur%C3%A9lien-clement-4849b735/details/experience/",
+        "source": "gmail_permanent_bounce",
+        "source_message_id": "1a094d116ab21ff0",
+        "source_thread_id": "1a094d0c93202586",
+        "added_at": "2026-09-12T10:57:37+02:00",
+        "status": "QUEUED_NO_INVITATION_SENT_THIS_RUN"
+      }
+    ]
   },
   "idempotency": {
     "key_fields": [
@@ -214,11 +250,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a094c00fc07c398",
+    "gmail_last_processed_message_id": "1a094d116ab21ff0",
     "outlook_last_processed_received_at": "2026-09-12T06:24:34Z",
     "linkedin_last_reconciled_at": "2026-09-12T06:32:30Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH6ZRMvAAAA",
-    "gmail_last_processed_history_id": "9072341"
+    "gmail_last_processed_history_id": "9072780"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-12T10:36:10+02:00",
@@ -258,22 +294,32 @@
     "deduplication_note": "Les quatre contacts basculés après rebond restent comptés une seule fois parmi les personnes approchées."
   },
   "gmail_returns_last_event": {
-    "checked_at": "2026-09-12T10:34:19+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a094c00fc07c398:message_added",
-    "message_id": "1a094c00fc07c398",
-    "thread_id": "1a094c00fc07c398",
-    "history_id": "9072341",
-    "observed_at": "2026-09-12T08:33:31.870187Z",
-    "sender": "Auchan <newsauchan@newsletters.auchan.fr>",
-    "subject": "Tic-tac... ces prix vont vous plaire😍",
-    "campaign_match": false,
-    "decision": "EXCLUDED_NON_CAMPAIGN",
-    "reason": "Newsletter promotionnelle présentant les offres Auchan de la semaine suivante, sans lien avec une candidature, un contact ou un envoi de la campagne.",
-    "classification_applied": null,
-    "sequence_effect": "NONE",
+    "checked_at": "2026-09-12T10:57:37+02:00",
+    "batch_event_count": 3,
+    "message_ids": [
+      "1a094d0d882fb06a",
+      "1a094d0f26c56cae",
+      "1a094d116ab21ff0"
+    ],
+    "thread_ids": [
+      "1a094d08f3a54993",
+      "1a094d0a73befcf2",
+      "1a094d0c93202586"
+    ],
+    "history_id": "9072780",
+    "observed_at": "2026-09-12T08:51:35.371421Z",
+    "campaign_match": true,
+    "decision": "CLASSIFIED",
+    "classification_applied": "BOUNCE_DUR",
+    "contact_ids": [
+      "BANK-023",
+      "BANK-026",
+      "BANK-030"
+    ],
+    "sequence_effect": "STOP_EMAIL_FOLLOWUPS_FOR_3_CONTACTS_AND_QUEUE_LINKEDIN",
     "verification_links_clicked": false,
     "outlook_checked": false,
-    "result": "IGNORED_UNRELATED_EMAIL"
+    "result": "3_PERMANENT_BOUNCES_PROCESSED_ONCE"
   },
   "email_batch_active": {
     "run_id": "EMAIL-2026-09-12T104417+0200",
@@ -341,7 +387,12 @@
         "message_id": "1a094d08f3a54993",
         "sent_at": "2026-09-12T08:51:31.576Z",
         "attachment_verified": true,
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "PERMANENT_BOUNCE",
+        "email_sequence_status": "STOPPED",
+        "return_message_id": "1a094d0d882fb06a",
+        "return_classification": "BOUNCE_DUR",
+        "linkedin_queue_status": "QUEUED_NO_INVITATION_SENT_THIS_RUN"
       },
       {
         "contact_id": "BANK-024",
@@ -392,7 +443,12 @@
         "message_id": "1a094d0a73befcf2",
         "sent_at": "2026-09-12T08:51:37.888Z",
         "attachment_verified": true,
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "PERMANENT_BOUNCE",
+        "email_sequence_status": "STOPPED",
+        "return_message_id": "1a094d0f26c56cae",
+        "return_classification": "BOUNCE_DUR",
+        "linkedin_queue_status": "QUEUED_NO_INVITATION_SENT_THIS_RUN"
       },
       {
         "contact_id": "BANK-027",
@@ -460,7 +516,12 @@
         "message_id": "1a094d0c93202586",
         "sent_at": "2026-09-12T08:51:46.559Z",
         "attachment_verified": true,
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "PERMANENT_BOUNCE",
+        "email_sequence_status": "STOPPED",
+        "return_message_id": "1a094d116ab21ff0",
+        "return_classification": "BOUNCE_DUR",
+        "linkedin_queue_status": "QUEUED_NO_INVITATION_SENT_THIS_RUN"
       },
       {
         "contact_id": "BANK-031",
@@ -637,5 +698,105 @@
       "disabled_at": "2026-09-12T10:54:36+02:00",
       "reason": "Blocage non transitoire de l’envoi Outlook; pause pour éviter des répétitions automatiques."
     }
-  }
+  },
+  "gmail_returns_processed": [
+    {
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a094d0d882fb06a:message_added",
+      "message_id": "1a094d0d882fb06a",
+      "thread_id": "1a094d08f3a54993",
+      "history_id": "9072719",
+      "contact_id": "BANK-023",
+      "name": "Nicole Zannotti Mangamba",
+      "email": "nicole@bnpparibas.com",
+      "received_at": "Sat, 12 Sep 2026 10:51:42 +0200",
+      "observed_at": "2026-09-12T08:51:35.371421Z",
+      "classification": "BOUNCE_DUR",
+      "taxonomy_label": "rebond permanent",
+      "human": false,
+      "evidence": {
+        "smtp_status": "5.1.10",
+        "diagnostic": "550 5.1.10 RESOLVER.ADR.RecipientNotFound; Recipient not found by SMTP address lookup",
+        "sender": "<postmaster@sentcore.group.echonet.net.intra>",
+        "subject": "Undeliverable: [EXTERNAL] Candidature spontanée – Risk Data Analyst Crédit – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "EMAIL_STOPPED",
+      "linkedin_effect": "QUEUED_WITHOUT_DUPLICATE",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-12T10:57:37+02:00"
+    },
+    {
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a094d0f26c56cae:message_added",
+      "message_id": "1a094d0f26c56cae",
+      "thread_id": "1a094d0a73befcf2",
+      "history_id": "9072737",
+      "contact_id": "BANK-026",
+      "name": "Anne de Limerville",
+      "email": "anne@bnpparibas.com",
+      "received_at": "Sat, 12 Sep 2026 10:51:48 +0200",
+      "observed_at": "2026-09-12T08:51:35.371421Z",
+      "classification": "BOUNCE_DUR",
+      "taxonomy_label": "rebond permanent",
+      "human": false,
+      "evidence": {
+        "smtp_status": "5.1.10",
+        "diagnostic": "550 5.1.10 RESOLVER.ADR.RecipientNotFound; Recipient not found by SMTP address lookup",
+        "sender": "<postmaster@sentcore.group.echonet.net.intra>",
+        "subject": "Undeliverable: [EXTERNAL] Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "EMAIL_STOPPED",
+      "linkedin_effect": "QUEUED_WITHOUT_DUPLICATE",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-12T10:57:37+02:00"
+    },
+    {
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a094d116ab21ff0:message_added",
+      "message_id": "1a094d116ab21ff0",
+      "thread_id": "1a094d0c93202586",
+      "history_id": "9072780",
+      "contact_id": "BANK-030",
+      "name": "Aurélien CLEMENT",
+      "email": "ac@bnpparibas.com",
+      "received_at": "Sat, 12 Sep 2026 10:51:58 +0200",
+      "observed_at": "2026-09-12T08:51:35.371421Z",
+      "classification": "BOUNCE_DUR",
+      "taxonomy_label": "rebond permanent",
+      "human": false,
+      "evidence": {
+        "smtp_status": "5.1.10",
+        "diagnostic": "550 5.1.10 RESOLVER.ADR.RecipientNotFound; Recipient not found by SMTP address lookup",
+        "sender": "<postmaster@sentcore.group.echonet.net.intra>",
+        "subject": "Undeliverable: [EXTERNAL] Candidature spontanée – Analyste Risques Opérationnels – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "EMAIL_STOPPED",
+      "linkedin_effect": "QUEUED_WITHOUT_DUPLICATE",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-12T10:57:37+02:00"
+    }
+  ],
+  "email_sequence_stops": [
+    {
+      "contact_id": "BANK-023",
+      "channel": "email",
+      "stopped_at": "2026-09-12T10:57:37+02:00",
+      "reason": "PERMANENT_BOUNCE_550_5_1_10",
+      "return_message_id": "1a094d0d882fb06a",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-026",
+      "channel": "email",
+      "stopped_at": "2026-09-12T10:57:37+02:00",
+      "reason": "PERMANENT_BOUNCE_550_5_1_10",
+      "return_message_id": "1a094d0f26c56cae",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-030",
+      "channel": "email",
+      "stopped_at": "2026-09-12T10:57:37+02:00",
+      "reason": "PERMANENT_BOUNCE_550_5_1_10",
+      "return_message_id": "1a094d116ab21ff0",
+      "all_future_email_followups_cancelled": true
+    }
+  ]
 }
