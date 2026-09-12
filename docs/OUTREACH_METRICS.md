@@ -366,3 +366,12 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 - Retours de campagne nouveaux : 0 ; réponses humaines, absences et rebonds nouveaux : 0 / 0 / 0.
 - Aucun contact ni calendrier de relance modifié ; aucun lien ouvert ; Gmail non consulté.
 - Curseur Outlook avancé à `2026-09-11T14:18:03Z` ; métriques de campagne inchangées.
+
+
+## Contrôle Outlook — 12 septembre 2026 à 03 h 18
+
+- Fenêtre contrôlée après `2026-09-11T19:03:49Z` : 1 nouveau message Outlook examiné.
+- Message exclu : alerte d’offres Crédit Agricole — « A new job matches your search criteria. » ; aucun lien avec un envoi de la campagne.
+- Retours de campagne nouveaux : 0 ; réponses humaines, absences et rebonds nouveaux : 0 / 0 / 0.
+- Aucun contact ni calendrier de relance modifié ; aucun lien ouvert ; Gmail non consulté.
+- Curseur Outlook avancé à `2026-09-12T00:09:41Z` ; métriques de campagne inchangées.
