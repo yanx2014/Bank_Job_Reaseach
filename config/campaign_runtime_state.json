@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-12T10:00:51+02:00",
+  "updated_at": "2026-09-12T10:18:34+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -214,11 +214,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a094a1fbd857af4",
+    "gmail_last_processed_message_id": "1a094b1ca95e53a7",
     "outlook_last_processed_received_at": "2026-09-12T06:24:34Z",
     "linkedin_last_reconciled_at": "2026-09-12T06:32:30Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH6ZRMvAAAA",
-    "gmail_last_processed_history_id": "9072163"
+    "gmail_last_processed_history_id": "9072234"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-12T08:52:21+02:00",
@@ -260,17 +260,17 @@
     "deduplication_note": "Les quatre contacts basculés après rebond restent comptés une seule fois parmi les personnes approchées."
   },
   "gmail_returns_last_event": {
-    "checked_at": "2026-09-12T10:00:51+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a094a1fbd857af4:message_added",
-    "message_id": "1a094a1fbd857af4",
-    "thread_id": "1a094a1fbd857af4",
-    "history_id": "9072163",
-    "observed_at": "2026-09-12T08:00:40.914885Z",
-    "sender": "L'Usine Digitale - Le Récap' <usine-digitale@b2b.infopro-digital.com>",
-    "subject": "Le meilleur de la semaine : Navier-Stokes : l’exploit d’OpenAI sous controverse",
+    "checked_at": "2026-09-12T10:18:34+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a094b1ca95e53a7:message_added",
+    "message_id": "1a094b1ca95e53a7",
+    "thread_id": "1a094b1ca95e53a7",
+    "history_id": "9072234",
+    "observed_at": "2026-09-12T08:17:57.989154Z",
+    "sender": "Brico Dépôt <nepasrepondre@actu.bricodepot.com>",
+    "subject": "Recevez des emails plus adaptés à vos projets",
     "campaign_match": false,
     "decision": "EXCLUDED_NON_CAMPAIGN",
-    "reason": "Newsletter éditoriale hebdomadaire sur l’actualité numérique, sans lien avec une candidature, un contact ou un envoi de la campagne.",
+    "reason": "Communication de service sur les préférences de suivi et de personnalisation des newsletters Brico Dépôt, sans lien avec une candidature, un contact ou un envoi de la campagne.",
     "classification_applied": null,
     "sequence_effect": "NONE",
     "verification_links_clicked": false,
