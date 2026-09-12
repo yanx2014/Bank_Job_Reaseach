@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "run_id": "linkedin-20260912-0830",
+  "campaign": "yanx2014/Bank_Job_Reaseach",
+  "timezone": "Europe/Paris",
+  "started_at": "2026-09-12T08:30:14+02:00",
+  "completed_at": "2026-09-12T08:34:40+02:00",
+  "automation_id": "6aa3bce9e81081919c2e1080572fba48",
+  "mode": "cloud_browser_authenticated_no_linkedin_connector",
+  "priority_order": [
+    "INITIAL_MESSAGES_DUE",
+    "FOLLOWUPS_DUE",
+    "NEW_INVITATIONS"
+  ],
+  "events": [
+    {
+      "observed_at": "2026-09-12T08:31:00+02:00",
+      "contact_id": "BANK-206",
+      "name": "Anouar KOUROUT",
+      "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
+      "accepted_at": null,
+      "first_observed_at": "2026-09-11T21:17:30+02:00",
+      "relation_level": "1st",
+      "identity_evidence": "Exact campaign URL; profile title Anouar KOUROUT; Groupe BPCE; first-level relationship displayed.",
+      "thread_evidence": "Exact recipient selected in a new-message view; empty editor; no existing campaign message or human reply observed.",
+      "decision": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+      "external_action_performed": false
+    },
+    {
+      "observed_at": "2026-09-12T08:32:30+02:00",
+      "contact_id": "BANK-213",
+      "name": "Divyanshu Gupta",
+      "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
+      "accepted_at": null,
+      "first_observed_at": "2026-09-11T21:17:30+02:00",
+      "relation_level": "1st",
+      "identity_evidence": "Exact campaign URL; profile title Divyanshu Gupta; Business Analyst | Consultant MOA; Groupe BPCE; first-level relationship displayed.",
+      "thread_evidence": "Exact recipient selected in a new-message view; empty editor; no existing campaign message or human reply observed.",
+      "decision": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+      "external_action_performed": false
+    }
+  ],
+  "result": {
+    "initial_messages_due": 2,
+    "followups_due": 0,
+    "messages_sent": 0,
+    "invitations_sent": 0,
+    "reason_invitations_not_started": "Two higher-priority initial messages remained unresolved.",
+    "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED_BY_BROWSER_SAFETY",
+    "text_entered": false,
+    "captcha_or_platform_warning_observed": false,
+    "session_authenticated": true,
+    "tabs_opened_by_run": [
+      "142",
+      "143",
+      "144"
+    ],
+    "tabs_closed_by_run": [
+      "142",
+      "143",
+      "144"
+    ],
+    "unrelated_existing_tabs_touched": false
+  },
+  "automation_effect": {
+    "current_automation_disabled": true,
+    "reason": "Non-interactive scheduled runs cannot supply the required action-time confirmation for LinkedIn messages or invitations."
+  }
+}
