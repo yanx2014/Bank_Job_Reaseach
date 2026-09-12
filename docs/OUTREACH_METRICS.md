@@ -420,3 +420,8 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 
 - Message `1a09489044d09532` — « x6 sur son CA, +500K€ signés, 13M€ de projection » d’Alec — Entrepreneurs.com : newsletter promotionnelle sur l’acquisition commerciale, sans lien avec la campagne, exclue sans classification de retour.
 - Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
+
+## Contrôle Gmail — 12 septembre 2026 à 9 h 48
+
+- Message `1a094964b5b9ad68` — « 🎉 yannebrou Vous avez gagné (1) 🎁 Friteuse à Air Silvercrest » de « Lidl-fr® » : spam promotionnel usurpant une marque, sans lien avec la campagne, exclu sans classification de retour.
+- Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
