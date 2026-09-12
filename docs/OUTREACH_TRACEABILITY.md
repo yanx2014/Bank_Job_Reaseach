@@ -240,3 +240,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contenu contrôlé : catalogue et avantages fidélité Auchan pour la semaine suivante, sans correspondance avec un contact, une candidature ou un envoi de `Bank_Job_Reaseach`.
 - Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune catégorie de retour attribuée et effet sur la séquence : `NONE`.
 - Aucun lien de catalogue ou d’abonnement n’a été ouvert ; Outlook non consulté.
+
+
+## 2026-09-12T10:36:10+02:00 — Contrôle Outlook
+
+- Reprise après le curseur exclusif `2026-09-12T06:24:34Z` (message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH6ZRMvAAAA`).
+- Aucun message plus récent trouvé ; zéro retour lié à `Bank_Job_Reaseach` à classer.
+- Décision : `NO_NEW_MESSAGE` ; effet sur les séquences : `NONE` ; curseur inchangé.
+- Aucun lien de vérification ouvert ; Gmail non consulté.
