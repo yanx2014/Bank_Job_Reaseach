@@ -186,3 +186,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Blocages : `ACTION_TIME_CONFIRMATION_REQUIRED` pour toute communication LinkedIn et `BROWSER_URL_POLICY` pour le contrôle du fil de BANK-213.
 - Pages ouvertes par ce passage puis fermées : onglets `146` et `147` ; aucun onglet préexistant manipulé.
 - Effet sur l’automatisation : `Suivi prioritaire LinkedIn` (`6aa3b0916ed4819195e7d575d189e5a4`) désactivée afin d’éviter des répétitions non interactives qui ne peuvent pas aboutir.
+
+## 2026-09-12T09:18:44+02:00 — Événement Gmail
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0947b625a55cfe:message_added`.
+- Message réel récupéré : `1a0947b625a55cfe`, fil `1a0947b625a55cfe`, historique `9071987`.
+- Expéditeur : Katharine Viner <info@editorial.theguardian.com> ; objet : « The far right rises | Saturday Edition from the Guardian ».
+- Contenu contrôlé : newsletter éditoriale du Guardian sur l’actualité politique européenne, sans correspondance avec un contact, une candidature ou un envoi de `Bank_Job_Reaseach`.
+- Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune catégorie de retour attribuée et effet sur la séquence : `NONE`.
+- Aucun lien d’article, de soutien ou de désinscription n’a été ouvert ; Outlook non consulté.
