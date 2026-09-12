@@ -148,3 +148,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Pages ouvertes par cette exécution : onglets `142`, `143` et `144` ; les trois ont été fermés. Aucun onglet préexistant n’a été manipulé.
 - Effet : `READY_AWAITING_ACTION_TIME_CONFIRMATION` pour BANK-206 et BANK-213 ; routine `6aa3bce9e81081919c2e1080572fba48` désactivée afin d’éviter des tentatives planifiées répétées impossibles à confirmer.
 - Preuve structurée : `data/outreach_batches/2026-09-12_linkedin_execution.json`.
+
+
+## 2026-09-12T08:52:21+02:00 — Contrôle Outlook
+
+- Curseur de départ exclusif : `2026-09-12T00:09:41Z` ; le message portant exactement ce curseur a été exclu comme déjà traité.
+- Nouveau message examiné : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH6ZRMvAAAA`, reçu le `2026-09-12T06:24:34Z`, objet « Vos nouvelles offres BPCE ».
+- Contenu réel contrôlé : alerte emploi annonçant « IT Data Architect (F/H) » chez Natixis CIB France, sans réponse à un email d’outreach ni référence à une candidature envoyée.
+- Décision : `EXCLUDED_NON_CAMPAIGN` ; aucune classification de retour de candidature et aucun effet sur une séquence.
+- Curseur Outlook avancé à `2026-09-12T06:24:34Z` ; aucun lien ouvert ; Gmail non consulté.
