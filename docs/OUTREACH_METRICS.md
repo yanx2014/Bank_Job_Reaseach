@@ -425,3 +425,8 @@ La surveillance horaire vérifie désormais Gmail et Outlook et réconcilie les 
 
 - Message `1a094964b5b9ad68` — « 🎉 yannebrou Vous avez gagné (1) 🎁 Friteuse à Air Silvercrest » de « Lidl-fr® » : spam promotionnel usurpant une marque, sans lien avec la campagne, exclu sans classification de retour.
 - Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
+
+## Contrôle Gmail — 12 septembre 2026 à 10 h 00
+
+- Message `1a094a1fbd857af4` — « Le meilleur de la semaine : Navier-Stokes : l’exploit d’OpenAI sous controverse » de L’Usine Digitale : newsletter éditoriale sans lien avec la campagne, exclue sans classification de retour.
+- Effet sur les séquences et métriques : aucun ; aucun lien ouvert et Outlook non consulté.
