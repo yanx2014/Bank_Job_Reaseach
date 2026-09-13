@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T05:31:55.000Z",
+  "updated_at": "2026-09-13T05:38:04.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -281,11 +281,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a0992b382e36f8b",
+    "gmail_last_processed_message_id": "1a09945901b68249",
     "outlook_last_processed_received_at": "2026-09-12T19:43:39Z",
     "linkedin_last_reconciled_at": "2026-09-12T19:15:20.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH6aEkOAAAA",
-    "gmail_last_processed_history_id": "9075830"
+    "gmail_last_processed_history_id": "9075951"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T07:31:55+02:00",
@@ -882,17 +882,17 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T07:09:51+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0992b382e36f8b:message_added",
-    "message_id": "1a0992b382e36f8b",
-    "thread_id": "1a0992b382e36f8b",
-    "history_id": "9075830",
-    "observed_at": "2026-09-13T05:09:08.380124Z",
-    "sender": "Lumosity <info@notifications.lumosity.com>",
-    "subject": "Your Daily Training Reminder",
+    "checked_at": "2026-09-13T07:38:04+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09945901b68249:message_added",
+    "message_id": "1a09945901b68249",
+    "thread_id": "1a09945901b68249",
+    "history_id": "9075951",
+    "observed_at": "2026-09-13T05:37:50.193393Z",
+    "sender": "\"chronopost📦\" <ycjJjaRN@qsbgfqatu.us>",
+    "subject": "yannebrou,  Vous avez (1) colis en attente de livraison.",
     "campaign_related": false,
     "decision": "IGNORED_NON_CAMPAIGN",
-    "reason": "Rappel d’entraînement Lumosity sans correspondance avec un contact, un envoi, une candidature ou un retour de la campagne Bank_Job_Reaseach.",
+    "reason": "Faux avis de livraison Chronopost classé spam, sans correspondance avec un contact, un envoi, une candidature ou un retour de la campagne Bank_Job_Reaseach.",
     "sequence_effect": "NONE",
     "metrics_effect": "NONE",
     "verification_links_clicked": false,
