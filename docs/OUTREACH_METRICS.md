@@ -601,3 +601,10 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Message `1a09c7c2b86ba281` : newsletter de conseils relationnels hors campagne ; effet séquence `NONE`, métriques inchangées et aucun lien ouvert.
 - Le curseur Gmail avance au message `1a09c7c2b86ba281`, historique `9079295`.
+
+### Contrôle Outlook — 13 septembre 2026 à 23 h 13
+
+- Message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDGAAAA`, reçu à `2026-09-13T21:01:48Z` : newsletter edX « Ready, set, code » hors campagne bancaire.
+- Décision : `EXCLUDED_NON_CAMPAIGN` ; effet séquence `NONE`, métriques de campagne inchangées.
+- Le digest Reddit situé exactement sur l’ancien curseur n’a pas été compté une seconde fois ; le curseur Outlook avance à `2026-09-13T21:01:48Z`.
+- Gmail n’a pas été consulté et aucun lien n’a été ouvert.
