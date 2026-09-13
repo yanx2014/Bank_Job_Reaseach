@@ -608,3 +608,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Décision : `EXCLUDED_NON_CAMPAIGN` ; effet séquence `NONE`, métriques de campagne inchangées.
 - Le digest Reddit situé exactement sur l’ancien curseur n’a pas été compté une seconde fois ; le curseur Outlook avance à `2026-09-13T21:01:48Z`.
 - Gmail n’a pas été consulté et aucun lien n’a été ouvert.
+
+### Contrôle Gmail — 14 septembre 2026 à 0 h 15
+
+- Message `1a09ca12ae3eb307` : newsletter Momentum « soirée de folie » hors campagne bancaire ; décision `EXCLUDED_NON_CAMPAIGN`.
+- Effet séquence `NONE` ; métriques de campagne inchangées ; aucun lien ouvert.
+- Le curseur Gmail avance au message `1a09ca12ae3eb307`, historique `9079393`.
