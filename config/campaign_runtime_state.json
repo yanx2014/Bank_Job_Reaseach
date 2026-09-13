@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T17:19:53.000Z",
+  "updated_at": "2026-09-13T17:21:47.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -886,32 +886,33 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T19:19:53+02:00",
+    "checked_at": "2026-09-13T19:21:47+02:00",
     "batch_event_count": 1,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bc55adc9cf5b:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bbf76831011c:message_added"
     ],
     "message_ids": [
-      "1a09bc55adc9cf5b"
+      "1a09bbf76831011c"
     ],
     "thread_ids": [
-      "1a09bc55adc9cf5b"
+      "1a09bbf76831011c"
     ],
     "history_ids": [
-      "9078634"
+      "9078569"
     ],
     "observed_at": "2026-09-13T17:19:22.964327Z",
     "campaign_related_count": 0,
     "decision": "IGNORED_NON_CAMPAIGN",
+    "out_of_order_event": true,
     "excluded_messages": [
       {
-        "message_id": "1a09bc55adc9cf5b",
-        "thread_id": "1a09bc55adc9cf5b",
-        "history_id": "9078634",
-        "source_history_id": "9078634",
-        "sender": "\"Yann e’s Library\" <updates@academia-mail.com>",
-        "subject": "LE SUBCONSCIENT (from a paper you read or saved)",
-        "reason": "Recommandation de contenu Academia.edu, sans lien avec un envoi ou un retour de la campagne bancaire."
+        "message_id": "1a09bbf76831011c",
+        "thread_id": "1a09bbf76831011c",
+        "history_id": "9078569",
+        "source_history_id": "9078569",
+        "sender": "\"Bulk™\" <bulk_fr@news.bulk.com>",
+        "subject": "Remise exclusive SUPPLÉMENTAIRE de 20 € sur nos promotions…",
+        "reason": "Email promotionnel de nutrition sportive Bulk, sans lien avec un envoi ou un retour de la campagne bancaire."
       }
     ],
     "sequence_effect": "NONE",
@@ -921,6 +922,7 @@
     "cursor_advanced_to": {
       "message_id": "1a09bc55adc9cf5b",
       "history_id": "9078634"
-    }
+    },
+    "note": "Événement reçu hors ordre : son history_id est antérieur au curseur Gmail déjà enregistré; le curseur n'a pas été reculé."
   }
 }
