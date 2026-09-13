@@ -596,3 +596,8 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Message `1a09c62d849ae776` : alerte automatique cofondateurauchomage hors campagne ; effet séquence `NONE`, métriques inchangées et aucun lien ouvert.
 - Le curseur Gmail avance au message `1a09c62d849ae776`, historique `9079222`.
+
+### Contrôle Gmail — 13 septembre 2026 à 22 h 37
+
+- Message `1a09c7c2b86ba281` : newsletter de conseils relationnels hors campagne ; effet séquence `NONE`, métriques inchangées et aucun lien ouvert.
+- Le curseur Gmail avance au message `1a09c7c2b86ba281`, historique `9079295`.
