@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T08:08:09.000Z",
+  "updated_at": "2026-09-13T08:21:27.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -281,11 +281,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a099c97357ba5ef",
+    "gmail_last_processed_message_id": "1a099d1cd4581018",
     "outlook_last_processed_received_at": "2026-09-13T06:17:07Z",
     "linkedin_last_reconciled_at": "2026-09-12T19:15:20.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDEAAAA",
-    "gmail_last_processed_history_id": "9076696"
+    "gmail_last_processed_history_id": "9076789"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T09:19:20+02:00",
@@ -890,45 +890,32 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T10:08:09+02:00",
-    "batch_event_count": 2,
+    "checked_at": "2026-09-13T10:21:27+02:00",
+    "batch_event_count": 1,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a099c9719446521:message_added",
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a099c97357ba5ef:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a099d1cd4581018:message_added"
     ],
     "message_ids": [
-      "1a099c9719446521",
-      "1a099c97357ba5ef"
+      "1a099d1cd4581018"
     ],
     "thread_ids": [
-      "1a099c9719446521",
-      "1a099c97357ba5ef"
+      "1a099d1cd4581018"
     ],
     "history_ids": [
-      "9076606",
-      "9076696"
+      "9076789"
     ],
-    "observed_at": "2026-09-13T08:02:31.880007Z",
+    "observed_at": "2026-09-13T08:16:55.558864Z",
     "campaign_related_count": 0,
-    "decision": "IGNORED_NON_CAMPAIGN_BATCH",
+    "decision": "IGNORED_NON_CAMPAIGN",
     "excluded_messages": [
       {
-        "message_id": "1a099c9719446521",
-        "thread_id": "1a099c9719446521",
-        "history_id": "9076606",
-        "source_history_id": "9076606",
-        "sender": "Paula de Girlyboox <newsletter@numilog.com>",
-        "subject": "❤️ Nouveautés, secrets & romances à petit prix",
-        "reason": "Newsletter promotionnelle de livres numériques Girlyboox, sans lien avec la campagne."
-      },
-      {
-        "message_id": "1a099c97357ba5ef",
-        "thread_id": "1a099c97357ba5ef",
-        "history_id": "9076696",
-        "source_history_id": "9076696",
-        "sender": "Alec - Entrepreneurs.com <alec@entrepreneurs.com>",
-        "subject": "🚨Live Bonus ce soir 20h !",
-        "reason": "Invitation promotionnelle à un live de formation commerciale, sans lien avec la campagne."
+        "message_id": "1a099d1cd4581018",
+        "thread_id": "1a099d1cd4581018",
+        "history_id": "9076789",
+        "source_history_id": "9076789",
+        "sender": "ASOS <hello@official.asos.com>",
+        "subject": "-25 % sur une sélection",
+        "reason": "Newsletter promotionnelle ASOS pour les French Days, sans lien avec la campagne."
       }
     ],
     "sequence_effect": "NONE",
@@ -936,8 +923,8 @@
     "verification_links_clicked": false,
     "outlook_checked": false,
     "cursor_advanced_to": {
-      "message_id": "1a099c97357ba5ef",
-      "history_id": "9076696"
+      "message_id": "1a099d1cd4581018",
+      "history_id": "9076789"
     }
   }
 }
