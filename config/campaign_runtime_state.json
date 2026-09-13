@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T22:15:14.000Z",
+  "updated_at": "2026-09-13T22:17:14.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -321,11 +321,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a09ca12ae3eb307",
+    "gmail_last_processed_message_id": "1a09ca3f6e6368ee",
     "outlook_last_processed_received_at": "2026-09-13T21:01:48Z",
     "linkedin_last_reconciled_at": "2026-09-13T19:15:51.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDGAAAA",
-    "gmail_last_processed_history_id": "9079393"
+    "gmail_last_processed_history_id": "9079411"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-14T00:01:35+02:00",
@@ -961,34 +961,50 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-14T00:15:14+02:00",
-    "batch_event_count": 1,
+    "checked_at": "2026-09-14T00:17:14+02:00",
+    "batch_event_count": 2,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09ca12ae3eb307:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09c9ecb46ef536:message_added",
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09ca3f6e6368ee:message_added"
     ],
     "message_ids": [
-      "1a09ca12ae3eb307"
+      "1a09c9ecb46ef536",
+      "1a09ca3f6e6368ee"
     ],
     "thread_ids": [
-      "1a09ca12ae3eb307"
+      "1a09c9ecb46ef536",
+      "1a09ca3f6e6368ee"
     ],
     "history_ids": [
-      "9079393"
+      "9079373",
+      "9079411"
     ],
     "observed_at": "2026-09-13T21:20:05.879630Z",
     "campaign_related_count": 0,
     "decision": "IGNORED_NON_CAMPAIGN",
-    "out_of_order_event": false,
+    "out_of_order_event": true,
+    "out_of_order_message_ids": [
+      "1a09c9ecb46ef536"
+    ],
     "already_processed": false,
     "excluded_messages": [
       {
-        "message_id": "1a09ca12ae3eb307",
-        "thread_id": "1a09ca12ae3eb307",
-        "history_id": "9079393",
-        "source_history_id": "9079393",
-        "sender": "Jean & Jody <momentum@libertywebi.com>",
-        "subject": "soirée de folie",
-        "reason": "Newsletter Momentum sur un bootcamp IA et business en ligne, autonome et sans correspondance avec un contact, un envoi ou un retour de Bank_Job_Reaseach."
+        "message_id": "1a09c9ecb46ef536",
+        "thread_id": "1a09c9ecb46ef536",
+        "history_id": "9079373",
+        "source_history_id": "9079373",
+        "sender": "Carolin Arthaud <support@arthaudimmobilier.fr>",
+        "subject": "IN-CRO-YABLE !",
+        "reason": "Newsletter commerciale sur l’achat-revente immobilier et un appel stratégique, autonome et sans correspondance avec un contact, un envoi ou un retour de Bank_Job_Reaseach."
+      },
+      {
+        "message_id": "1a09ca3f6e6368ee",
+        "thread_id": "1a09ca3f6e6368ee",
+        "history_id": "9079411",
+        "source_history_id": "9079411",
+        "sender": "Indeed <donotreply@jobalert.indeed.com>",
+        "subject": "Alternant – Administration des infrastructures, réseaux et cybersécurité (F/H) à Ville de Clamart. 6 offres d'emploi supplémentaires réseau (Île-de-France)",
+        "reason": "Alerte emploi Indeed consacrée principalement à des offres de réseau et d’alternance, autonome et sans correspondance avec un envoi ou un retour de Bank_Job_Reaseach."
       }
     ],
     "sequence_effect": "NONE",
@@ -996,9 +1012,9 @@
     "verification_links_clicked": false,
     "outlook_checked": false,
     "cursor_advanced_to": {
-      "message_id": "1a09ca12ae3eb307",
-      "history_id": "9079393"
+      "message_id": "1a09ca3f6e6368ee",
+      "history_id": "9079411"
     },
-    "note": "Message réel récupéré et exclu comme hors campagne. Aucun lien ouvert, aucune catégorie de retour attribuée et aucune séquence ou métrique de campagne modifiée."
+    "note": "Deux messages réels récupérés et exclus comme hors campagne. Le premier événement, antérieur au dernier curseur, a été traité sans régression; le second a fait avancer le curseur. Aucun lien ouvert et aucune séquence ou métrique de campagne modifiée."
   }
 }
