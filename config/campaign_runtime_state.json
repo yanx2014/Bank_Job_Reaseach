@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T03:59:06.000Z",
+  "updated_at": "2026-09-13T04:50:34.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -281,11 +281,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a098397148a6fcd",
+    "gmail_last_processed_message_id": "1a0990b60b43fc35",
     "outlook_last_processed_received_at": "2026-09-12T19:43:39Z",
     "linkedin_last_reconciled_at": "2026-09-12T19:15:20.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH6aEkOAAAA",
-    "gmail_last_processed_history_id": "9075745"
+    "gmail_last_processed_history_id": "9075808"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T05:59:06+02:00",
@@ -882,17 +882,17 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T03:22:48+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a098397148a6fcd:message_added",
-    "message_id": "1a098397148a6fcd",
-    "thread_id": "1a098397148a6fcd",
-    "history_id": "9075745",
-    "observed_at": "2026-09-13T00:44:58.798758Z",
-    "sender": "groupecreditagricole@profils.org",
-    "subject": "Une nouvelle offre correspond à vos recherches",
+    "checked_at": "2026-09-13T06:50:34+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0990b60b43fc35:message_added",
+    "message_id": "1a0990b60b43fc35",
+    "thread_id": "1a0990b60b43fc35",
+    "history_id": "9075808",
+    "observed_at": "2026-09-13T04:34:16.636929Z",
+    "sender": "\"Decathlon©\" <Noreply-n67Pd7rg@n67pd7rgn67pd7rg.ca>",
+    "subject": "Re: [ yannebrou ] Réclamez votre gratuite Pack anniversaire QUECHUA – 50 ans.",
     "campaign_related": false,
     "decision": "IGNORED_NON_CAMPAIGN",
-    "reason": "Alerte d’offres d’emploi Crédit Agricole déclenchée par un abonnement, sans correspondance avec un contact, une candidature envoyée ou un retour d’outreach de Bank_Job_Reaseach.",
+    "reason": "Spam promotionnel Decathlon/QUECHUA sans correspondance avec un contact, un envoi, une candidature ou un retour de la campagne Bank_Job_Reaseach.",
     "sequence_effect": "NONE",
     "metrics_effect": "NONE",
     "verification_links_clicked": false,
