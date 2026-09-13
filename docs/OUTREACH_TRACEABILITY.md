@@ -363,3 +363,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Décision unique : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN` ; aucune catégorie de retour de campagne attribuée.
 - Effet séquence : `NONE` ; effet métriques : `NONE`. Le curseur Outlook avance à `2026-09-13T21:01:48Z` / `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDGAAAA`.
 - Aucun lien promotionnel, de désinscription ou de vérification ouvert ; Gmail non consulté.
+
+## 2026-09-14T00:15:14+02:00 — Événement Gmail
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09ca12ae3eb307:message_added`.
+- Message réel récupéré : `1a09ca12ae3eb307`, fil `1a09ca12ae3eb307`, historique `9079393` ; expéditeur Jean & Jody <momentum@libertywebi.com> ; objet « soirée de folie » ; reçu le 13 septembre 2026 à 21 h 16 min 41 s UTC.
+- Le contenu est une newsletter Momentum consacrée à un bootcamp IA et business en ligne, à un replay et à des ateliers ; le message est autonome, sans `In-Reply-To` ni `References`, et ne correspond à aucun contact ou envoi de `Bank_Job_Reaseach`.
+- Décision unique : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN` ; aucune catégorie de retour de campagne attribuée.
+- Effet sur la séquence : `NONE` ; effet sur les métriques : `NONE`. Le curseur Gmail avance à `1a09ca12ae3eb307` / `9079393`.
+- Aucun lien de replay, de communauté, de désinscription ou de vérification ouvert ; Outlook non consulté.
