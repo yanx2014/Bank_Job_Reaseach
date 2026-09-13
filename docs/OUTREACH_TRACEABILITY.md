@@ -312,3 +312,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Rebonds : seule la séquence email de BANK-002, BANK-006, BANK-011, BANK-012, BANK-023, BANK-026 et BANK-030 reste arrêtée. Les quatre premiers sont déjà invités sur LinkedIn ; les trois derniers sont en file sans doublon. Le canal email demeure `OPEN` ; le taux global `7 / 30 = 23,3 %` ne suspend aucun autre contact.
 - Aucune relance n’est échue le 13 septembre. Aucun lien de vérification n’a été ouvert.
 - Page LinkedIn ouverte par ce bilan : onglet `8`, fermé après contrôle ; aucun onglet préexistant manipulé.
+
+
+## 2026-09-13T21:33:00+02:00 — Événement Gmail
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bfdb7321d393:message_added`.
+- Message réel récupéré : `1a09bfdb7321d393`, fil `1a09bfdb7321d393`, historique `9078970` ; expéditeur Carolin Arthaud <support@arthaudimmobilier.fr> ; objet « Yann ce n'est pas le moment ».
+- Le contenu invite Yann à rejoindre un direct immobilier avec David Douillet ; le message est autonome (`In-Reply-To` et `References` absents) et ne correspond à aucun envoi ni contact de `Bank_Job_Reaseach`.
+- Décision idempotente : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN`. Le message avait déjà été exclu dans le bilan quotidien ; aucune catégorie de retour n’est attribuée une seconde fois.
+- Effet sur la séquence : `NONE` ; effet sur les métriques : `NONE`. Le curseur d’historique Gmail avance à `9078970` tandis que le dernier message déjà vu reste `1a09c0899d365128`.
+- Aucun lien de direct ou de désinscription ouvert ; Outlook non consulté.
