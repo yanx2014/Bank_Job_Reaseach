@@ -335,3 +335,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Idempotence : `1a09bef4fd8c4130`, `1a09c06c24427886` et `1a09c0899d365128` avaient déjà été exclus pendant le bilan quotidien ; aucune seconde classification ni aucun double comptage.
 - Effet séquence : `NONE` ; effet métriques : `NONE`. Le curseur Gmail est réconcilié à `1a09c0899d365128` / `9079129` sans régression.
 - Aucun lien de direct, promotion, désinscription ou vérification ouvert ; Outlook non consulté.
+
+## 2026-09-13T22:10:05+02:00 — Événement Gmail
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09c62d849ae776:message_added`.
+- Message réel récupéré : `1a09c62d849ae776`, fil `1a09c62d849ae776`, historique `9079222` ; expéditeur cofondateurauchomage <nouveau-profil@cofondateurauchomage.fr> ; objet « Nouveau profil Sales, Opérations ».
+- Le contenu signale automatiquement un profil entrepreneurial nommé Yohann. Il est autonome, sans `In-Reply-To` ni `References`, et ne correspond à aucun contact ou envoi de `Bank_Job_Reaseach`.
+- Décision unique : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN` ; aucune catégorie de retour de campagne attribuée.
+- Effet sur la séquence : `NONE` ; effet sur les métriques : `NONE`. Le curseur Gmail avance à `1a09c62d849ae776` / `9079222`.
+- Aucun lien de profil, de compte ou de désinscription ouvert ; Outlook non consulté.
