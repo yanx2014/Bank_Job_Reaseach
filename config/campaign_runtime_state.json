@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T13:00:20.000Z",
+  "updated_at": "2026-09-13T13:50:46.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -281,11 +281,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a09ac629646b8ae",
+    "gmail_last_processed_message_id": "1a09ae8b7ba3667e",
     "outlook_last_processed_received_at": "2026-09-13T06:17:07Z",
     "linkedin_last_reconciled_at": "2026-09-12T19:15:20.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDEAAAA",
-    "gmail_last_processed_history_id": "9077562"
+    "gmail_last_processed_history_id": "9077624"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T15:00:20+02:00",
@@ -882,32 +882,32 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T14:39:08+02:00",
+    "checked_at": "2026-09-13T15:50:46+02:00",
     "batch_event_count": 1,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09ac629646b8ae:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09ae8b7ba3667e:message_added"
     ],
     "message_ids": [
-      "1a09ac629646b8ae"
+      "1a09ae8b7ba3667e"
     ],
     "thread_ids": [
-      "1a09ac629646b8ae"
+      "1a09ae8b7ba3667e"
     ],
     "history_ids": [
-      "9077562"
+      "9077624"
     ],
-    "observed_at": "2026-09-13T12:38:26.157495Z",
+    "observed_at": "2026-09-13T13:44:04.257009Z",
     "campaign_related_count": 0,
     "decision": "IGNORED_NON_CAMPAIGN",
     "excluded_messages": [
       {
-        "message_id": "1a09ac629646b8ae",
-        "thread_id": "1a09ac629646b8ae",
-        "history_id": "9077562",
-        "source_history_id": "9077562",
-        "sender": "Google <no-reply@accounts.google.com>",
-        "subject": "Alerte de sécurité pour yanx2014@gmail.com",
-        "reason": "Alerte de sécurité de compte Google, sans lien avec un envoi ou un retour de la campagne bancaire."
+        "message_id": "1a09ae8b7ba3667e",
+        "thread_id": "1a09ae8b7ba3667e",
+        "history_id": "9077624",
+        "source_history_id": "9077624",
+        "sender": "Tekkit <contact-tekkit@tekkit.io>",
+        "subject": "Dompter l'IA avant 2030 : Cybersécurité, Data et recrutements massifs",
+        "reason": "Newsletter éditoriale et offres d’emploi générales Tekkit, sans lien avec un envoi ou un retour de la campagne bancaire."
       }
     ],
     "sequence_effect": "NONE",
@@ -915,8 +915,8 @@
     "verification_links_clicked": false,
     "outlook_checked": false,
     "cursor_advanced_to": {
-      "message_id": "1a09ac629646b8ae",
-      "history_id": "9077562"
+      "message_id": "1a09ae8b7ba3667e",
+      "history_id": "9077624"
     }
   }
 }
