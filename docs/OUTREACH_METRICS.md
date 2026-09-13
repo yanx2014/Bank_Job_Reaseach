@@ -585,3 +585,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 ### Contrôle Gmail — 13 septembre 2026 à 21 h 33
 
 - Message `1a09bfdb7321d393` : promotion immobilière hors campagne, déjà exclue pendant le bilan quotidien ; effet séquence `NONE`, métriques inchangées, aucun lien ouvert. Le curseur d’historique Gmail avance à `9078970` sans faire régresser le dernier message vu.
+
+### Contrôle Gmail groupé — 13 septembre 2026 à 21 h 34
+
+- Messages contrôlés : `5 / 5`, tous hors campagne — `1a09bef4fd8c4130`, `1a09bf704753ff02`, `1a09c0499bfd112d`, `1a09c06c24427886` et `1a09c0899d365128`.
+- Effet sur les séquences : `NONE` ; effet sur les métriques de campagne : `NONE`. Trois messages avaient déjà été exclus par le bilan quotidien et ne sont pas comptés une seconde fois.
+- Aucun lien ouvert. Le curseur Gmail est réconcilié au message `1a09c0899d365128`, historique `9079129`.
