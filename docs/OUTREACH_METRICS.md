@@ -1,8 +1,8 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 12 septembre 2026 à 21 h 15 (Europe/Paris)**  
-**Phase : montée en charge — jour 2**
+**Dernière mise à jour : 13 septembre 2026 à 21 h 15 (Europe/Paris)**  
+**Phase : montée en charge — jour 3**
 
 ## Vue d’ensemble
 
@@ -12,8 +12,8 @@
 | Emails initiaux envoyés | 30 | 30 / 500 (6,0 %) |
 | Invitations LinkedIn envoyées | 50 | 50 / 500 (10,0 %) |
 | Contacts ayant reçu un vrai message | 37 | 37 / 500 (7,4 %) |
-| Réponses reçues | 1 | 1 / 37 (2,7 %) |
-| Mises en relation / redirections obtenues | 0 | 0,0 % des messages |
+| Réponses reçues | 2 | 2 / 37 (5,4 %) |
+| Mises en relation / redirections obtenues | 0 | 0 / 2 réponses humaines (0,0 %) |
 | Entretiens obtenus | 0 | 0,0 % des messages |
 
 > Une invitation LinkedIn compte comme un contact approché, mais pas comme un message. Le message de motivation ne sera envoyé qu’après acceptation.
@@ -67,9 +67,9 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
 | Invitations envoyées — email vide / invalide confirmé | 46 / 4 | 50 / 50 du quota du jour |
-| Invitations acceptées | 9 confirmées | 9 / 50 (18,0 %) |
-| Messages de motivation envoyés après acceptation | 7 | 7 / 9 acceptations (77,8 %) |
-| Réponses aux messages | 1 | 1 / 7 (14,3 %) |
+| Invitations acceptées | 10 confirmées | 10 / 50 (20,0 %) |
+| Messages de motivation envoyés après acceptation | 7 | 7 / 10 acceptations (70,0 %) |
+| Réponses aux messages | 2 | 2 / 7 (28,6 %) |
 | Follow-up 1 envoyés | 0 | Non applicable |
 | Follow-up 2 envoyés | 0 | Non applicable |
 
@@ -534,3 +534,49 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Outlook : 10 messages de campagne confirmés dans « Éléments envoyés » ; aucun nouveau retour de campagne après le curseur précédent. Dernier message observé : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH6aCPxAAAA`, signal Technfirms hors campagne reçu à `2026-09-12T19:04:42Z`.
 - LinkedIn : session authentifiée ; 9 relations de campagne et 7 messages initiaux confirmés. Leslie A. a été exclue faute de BANK-ID ou d’invitation de campagne correspondante. Aucun CAPTCHA, avertissement ni restriction observé.
 - La page LinkedIn ouverte pour ce bilan a été fermée ; aucun onglet préexistant n’a été manipulé.
+
+
+## Bilan réconcilié — 13 septembre 2026 à 21 h 15
+
+| Indicateur | Résultat | Taux / dénominateur |
+|---|---:|---:|
+| Emails initiaux cumulés — Gmail / Outlook | 20 / 10 | 30 / 500 (6,0 %) |
+| Emails initiaux du jour — Gmail / Outlook | 0 / 0 | 0 / 40 ; 0 / 40 planifiés |
+| Invitations LinkedIn cumulées / du jour | 50 / 0 | 50 / 500 (10,0 %) ; 0 / 50 aujourd’hui |
+| Acceptations LinkedIn | 10 | 10 / 50 invitations (20,0 %) |
+| Messages LinkedIn initiaux | 7 | 7 / 10 acceptations (70,0 %) |
+| Relances email envoyées — Gmail / Outlook | 0 / 0 | 0 / 0 échue |
+| Relances LinkedIn envoyées | 0 | 0 / 0 échue |
+| Réponses humaines email — Gmail / Outlook | 0 / 0 | 0 / 20 ; 0 / 10 |
+| Réponses humaines LinkedIn | 2 contacts uniques | 2 / 7 messages (28,6 %) |
+| Absences automatiques — Gmail / Outlook | 2 / 0 | 2 / 30 emails (6,7 %) |
+| Redirections obtenues | 0 | 0 / 2 réponses humaines (0,0 %) |
+| Appels obtenus | 1 | 1 / 2 réponses humaines (50,0 %) |
+| Entretiens formels obtenus | 0 | 0 / 37 vrais messages (0,0 %) |
+| Rebonds permanents — Gmail / Outlook | 5 / 2 | 5 / 20 (25,0 %) ; 2 / 10 (20,0 %) |
+| Contacts uniques approchés | 76 | 76 / 500 (15,2 %) |
+
+### Nouveaux événements LinkedIn
+
+- **BANK-235 — Sonia IMREK** : nouvelle relation de premier niveau confirmée ; 10e acceptation de campagne. Le fil de nouveau message est vide. L’acceptation ayant été observée après la coupure, le message initial est reporté au **14 septembre à 8 h 30**, après un nouveau contrôle du fil.
+- **BANK-210 — Brahim ATMANI** : réponse humaine classée **neutre** (« actuellement en mission »), sans acceptation ni refus explicite. Les relances LinkedIn sont arrêtées pour ce contact ; le message de clarification déjà envoyé par Yann reste visible et n’est pas compté comme une relance automatique.
+
+### Déduplication et rebonds
+
+- Les **76 contacts uniques** correspondent à 30 contacts email + 50 invitations LinkedIn - 4 personnes déjà approchées par email puis invitées après rebond ; l’acceptation de BANK-235 ne crée pas un nouveau contact.
+- Les **7 rebonds permanents** restent une métrique : **7 / 30 = 23,3 %**. Le canal email reste **OPEN** et aucune pause globale n’est appliquée.
+- BANK-002, BANK-006, BANK-011, BANK-012, BANK-023, BANK-026 et BANK-030 ont uniquement leur séquence email arrêtée. La preuve est conservée ; les quatre premiers sont déjà invités sur LinkedIn et les trois derniers sont dans la file LinkedIn sans doublon.
+
+### Actions échues et blocages réels
+
+- **Premiers emails du 13 septembre — Gmail / Outlook : 0 / 0 sur 40 / 40 planifiés** ; aucun moteur actif de premier envoi n’a exécuté les quatre créneaux du dimanche.
+- **Invitations LinkedIn du 13 septembre : 0 / 50** ; la fenêtre est close. Les moteurs de premiers contacts LinkedIn ne sont pas actifs.
+- **BANK-206 — Anouar KOUROUT** et **BANK-213 — Divyanshu Gupta** : messages initiaux toujours échus depuis le 12 septembre à 8 h 30 et non envoyés.
+- Outlook conserve le blocage technique précédemment attesté pour BANK-031 ; aucun nouvel essai d’envoi n’a été effectué.
+- Aucune relance email ou LinkedIn n’est échue ce soir. Aucune déconnexion, aucun CAPTCHA, avertissement ou restriction LinkedIn n’a été observé.
+
+### Contrôles de source
+
+- Gmail : aucun envoi de campagne le 13 septembre ; quatre nouveaux messages après le précédent curseur, tous exclus comme newsletters ou promotions. Dernier message observé : `1a09c0899d365128`.
+- Outlook : aucun envoi de campagne depuis le 11 septembre ; un nouveau digest Reddit hors campagne a fait avancer le curseur à `2026-09-13T19:09:57Z`.
+- LinkedIn : session authentifiée ; 10 relations de campagne, 7 messages initiaux et 2 réponses humaines uniques confirmés. La page ouverte pour ce bilan a été fermée et aucun onglet préexistant n’a été manipulé.
