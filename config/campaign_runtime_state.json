@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T14:01:00.000Z",
+  "updated_at": "2026-09-13T14:07:13.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -281,11 +281,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a09b11cea44d332",
+    "gmail_last_processed_message_id": "1a09b17321115b30",
     "outlook_last_processed_received_at": "2026-09-13T06:17:07Z",
     "linkedin_last_reconciled_at": "2026-09-12T19:15:20.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDEAAAA",
-    "gmail_last_processed_history_id": "9077768"
+    "gmail_last_processed_history_id": "9077834"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T15:00:20+02:00",
@@ -882,32 +882,32 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T16:01:00+02:00",
+    "checked_at": "2026-09-13T16:07:13+02:00",
     "batch_event_count": 1,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09b11cea44d332:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09b17321115b30:message_added"
     ],
     "message_ids": [
-      "1a09b11cea44d332"
+      "1a09b17321115b30"
     ],
     "thread_ids": [
-      "1a09b11cea44d332"
+      "1a09b17321115b30"
     ],
     "history_ids": [
-      "9077768"
+      "9077834"
     ],
-    "observed_at": "2026-09-13T14:00:35.474942Z",
+    "observed_at": "2026-09-13T14:06:25.692026Z",
     "campaign_related_count": 0,
     "decision": "IGNORED_NON_CAMPAIGN",
     "excluded_messages": [
       {
-        "message_id": "1a09b11cea44d332",
-        "thread_id": "1a09b11cea44d332",
-        "history_id": "9077768",
-        "source_history_id": "9077768",
-        "sender": "Haroon <haroon@getprospect.com>",
-        "subject": "Your recent registration with GetProspect",
-        "reason": "Message commercial de suivi d’inscription à GetProspect, sans lien avec un envoi ou un retour de la campagne bancaire."
+        "message_id": "1a09b17321115b30",
+        "thread_id": "1a09b17321115b30",
+        "history_id": "9077834",
+        "source_history_id": "9077834",
+        "sender": "eToro <no-reply@connect.etoro.com>",
+        "subject": "7 Days of Market Action",
+        "reason": "Newsletter eToro sur les publications de résultats à venir, sans lien avec un envoi ou un retour de la campagne bancaire."
       }
     ],
     "sequence_effect": "NONE",
@@ -915,8 +915,8 @@
     "verification_links_clicked": false,
     "outlook_checked": false,
     "cursor_advanced_to": {
-      "message_id": "1a09b11cea44d332",
-      "history_id": "9077768"
+      "message_id": "1a09b17321115b30",
+      "history_id": "9077834"
     }
   }
 }
