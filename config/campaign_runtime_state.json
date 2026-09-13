@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T05:40:45.000Z",
+  "updated_at": "2026-09-13T06:09:02.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -281,11 +281,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a099479af619ef6",
+    "gmail_last_processed_message_id": "1a09961836e4489a",
     "outlook_last_processed_received_at": "2026-09-12T19:43:39Z",
     "linkedin_last_reconciled_at": "2026-09-12T19:15:20.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH6aEkOAAAA",
-    "gmail_last_processed_history_id": "9075970"
+    "gmail_last_processed_history_id": "9076048"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T07:31:55+02:00",
@@ -882,17 +882,17 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T07:40:45+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a099479af619ef6:message_added",
-    "message_id": "1a099479af619ef6",
-    "thread_id": "1a099479af619ef6",
-    "history_id": "9075970",
-    "observed_at": "2026-09-13T05:40:05.940231Z",
-    "sender": "Medium Daily Digest <noreply@medium.com>",
-    "subject": "How to Create Hope When You Feel Hopeless | Jason McBride in Zenite",
+    "checked_at": "2026-09-13T08:09:02+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09961836e4489a:message_added",
+    "message_id": "1a09961836e4489a",
+    "thread_id": "1a09961836e4489a",
+    "history_id": "9076048",
+    "observed_at": "2026-09-13T06:08:22.193056Z",
+    "sender": "Damien Lahmi <damienlahmi@substack.com>",
+    "subject": "229 milliards dorment. Une part est à vous",
     "campaign_related": false,
     "decision": "IGNORED_NON_CAMPAIGN",
-    "reason": "Digest éditorial Medium sans correspondance avec un contact, un envoi, une candidature ou un retour de la campagne Bank_Job_Reaseach.",
+    "reason": "Newsletter éditoriale Substack sur l’épargne et les taux, sans correspondance avec un contact, un envoi, une candidature ou un retour de la campagne Bank_Job_Reaseach.",
     "sequence_effect": "NONE",
     "metrics_effect": "NONE",
     "verification_links_clicked": false,
