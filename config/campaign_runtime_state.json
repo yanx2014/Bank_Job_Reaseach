@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T17:39:27.000Z",
+  "updated_at": "2026-09-13T17:47:17.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -281,11 +281,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a09bc55adc9cf5b",
+    "gmail_last_processed_message_id": "1a09bdfc01353322",
     "outlook_last_processed_received_at": "2026-09-13T13:15:50Z",
     "linkedin_last_reconciled_at": "2026-09-12T19:15:20.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDFAAAA",
-    "gmail_last_processed_history_id": "9078634"
+    "gmail_last_processed_history_id": "9078716"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T19:39:27+02:00",
@@ -886,33 +886,33 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T19:21:47+02:00",
+    "checked_at": "2026-09-13T19:47:17+02:00",
     "batch_event_count": 1,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bbf76831011c:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bdfc01353322:message_added"
     ],
     "message_ids": [
-      "1a09bbf76831011c"
+      "1a09bdfc01353322"
     ],
     "thread_ids": [
-      "1a09bbf76831011c"
+      "1a09bdfc01353322"
     ],
     "history_ids": [
-      "9078569"
+      "9078716"
     ],
-    "observed_at": "2026-09-13T17:19:22.964327Z",
+    "observed_at": "2026-09-13T17:46:37.134180Z",
     "campaign_related_count": 0,
     "decision": "IGNORED_NON_CAMPAIGN",
-    "out_of_order_event": true,
+    "out_of_order_event": false,
     "excluded_messages": [
       {
-        "message_id": "1a09bbf76831011c",
-        "thread_id": "1a09bbf76831011c",
-        "history_id": "9078569",
-        "source_history_id": "9078569",
-        "sender": "\"Bulk™\" <bulk_fr@news.bulk.com>",
-        "subject": "Remise exclusive SUPPLÉMENTAIRE de 20 € sur nos promotions…",
-        "reason": "Email promotionnel de nutrition sportive Bulk, sans lien avec un envoi ou un retour de la campagne bancaire."
+        "message_id": "1a09bdfc01353322",
+        "thread_id": "1a09bdfc01353322",
+        "history_id": "9078716",
+        "source_history_id": "9078716",
+        "sender": "\"Jean & Jody\" <momentum@libertywebi.com>",
+        "subject": "🔴 on est en direct !",
+        "reason": "Email promotionnel pour un bootcamp Momentum, sans lien avec un envoi ou un retour de la campagne bancaire."
       }
     ],
     "sequence_effect": "NONE",
@@ -920,9 +920,9 @@
     "verification_links_clicked": false,
     "outlook_checked": false,
     "cursor_advanced_to": {
-      "message_id": "1a09bc55adc9cf5b",
-      "history_id": "9078634"
+      "message_id": "1a09bdfc01353322",
+      "history_id": "9078716"
     },
-    "note": "Événement reçu hors ordre : son history_id est antérieur au curseur Gmail déjà enregistré; le curseur n'a pas été reculé."
+    "note": "Message sans lien avec la campagne bancaire; aucun lien ouvert et aucune séquence modifiée."
   }
 }
