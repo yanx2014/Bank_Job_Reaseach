@@ -890,44 +890,6 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T11:21:31+02:00",
-    "batch_event_count": 1,
-    "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09a10ea1913306:message_added"
-    ],
-    "message_ids": [
-      "1a09a10ea1913306"
-    ],
-    "thread_ids": [
-      "1a09a10ea1913306"
-    ],
-    "history_ids": [
-      "9077012"
-    ],
-    "observed_at": "2026-09-13T09:20:44.400868Z",
-    "campaign_related_count": 0,
-    "decision": "IGNORED_NON_CAMPAIGN",
-    "excluded_messages": [
-      {
-        "message_id": "1a09a10ea1913306",
-        "thread_id": "1a09a10ea1913306",
-        "history_id": "9077012",
-        "source_history_id": "9077012",
-        "sender": "Meetup <info@email.meetup.com>",
-        "subject": "📣 Nouvelle suggestion de groupe :  DuckDB - Paris Community",
-        "reason": "Suggestion automatisée de groupe Meetup, sans lien avec la campagne bancaire."
-      }
-    ],
-    "sequence_effect": "NONE",
-    "metrics_effect": "NONE",
-    "verification_links_clicked": false,
-    "outlook_checked": false,
-    "cursor_advanced_to": {
-      "message_id": "1a09a10ea1913306",
-      "history_id": "9077012"
-    }
-  },
-  "gmail_last_web_scan": {
     "checked_at": "2026-09-13T12:06:00+02:00",
     "batch_event_count": 1,
     "event_ids": [
