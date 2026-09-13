@@ -372,3 +372,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Décision unique : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN` ; aucune catégorie de retour de campagne attribuée.
 - Effet sur la séquence : `NONE` ; effet sur les métriques : `NONE`. Le curseur Gmail avance à `1a09ca12ae3eb307` / `9079393`.
 - Aucun lien de replay, de communauté, de désinscription ou de vérification ouvert ; Outlook non consulté.
+
+## 2026-09-14T00:17:14+02:00 — Événements Gmail groupés
+
+- Événements : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09c9ecb46ef536:message_added` et `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09ca3f6e6368ee:message_added`.
+- `1a09c9ecb46ef536` / historique `9079373` — Carolin Arthaud <support@arthaudimmobilier.fr> — objet « IN-CRO-YABLE ! » : newsletter ActiveCampaign sur l’achat-revente immobilier, un appel stratégique et une formation ; message autonome, sans `In-Reply-To` ni `References`, `EXCLUDED_NON_CAMPAIGN`.
+- `1a09ca3f6e6368ee` / historique `9079411` — Indeed <donotreply@jobalert.indeed.com> — objet « Alternant – Administration des infrastructures, réseaux et cybersécurité (F/H) à Ville de Clamart. 6 offres d'emploi supplémentaires réseau (Île-de-France) » : alerte automatique d’offres réseau et d’alternance, autonome, sans `In-Reply-To` ni `References`, `EXCLUDED_NON_CAMPAIGN`.
+- Aucun des deux messages ne correspond à un contact, un envoi ou un retour de `Bank_Job_Reaseach`; aucune catégorie de retour de campagne n’est attribuée.
+- Idempotence et ordre : l’événement `1a09c9ecb46ef536` est antérieur au curseur `9079373 < 9079393` mais n’avait pas été traité ; il est enregistré sans régression. Le curseur avance uniquement avec `1a09ca3f6e6368ee` à `9079411`.
+- Effet séquence : `NONE` ; effet métriques : `NONE`. Aucun lien d’offre, de candidature, de prise de rendez-vous, de désinscription ou de vérification ouvert ; Outlook non consulté.
