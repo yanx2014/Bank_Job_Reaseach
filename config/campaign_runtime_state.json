@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T19:15:51.000Z",
+  "updated_at": "2026-09-13T19:33:00.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -325,7 +325,7 @@
     "outlook_last_processed_received_at": "2026-09-13T19:09:57Z",
     "linkedin_last_reconciled_at": "2026-09-13T19:15:51.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsGAAAA",
-    "gmail_last_processed_history_id": "9078803"
+    "gmail_last_processed_history_id": "9078970"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T21:15:51+02:00",
@@ -967,33 +967,34 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T19:52:04+02:00",
+    "checked_at": "2026-09-13T21:33:00+02:00",
     "batch_event_count": 1,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09be4e3121ce65:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bfdb7321d393:message_added"
     ],
     "message_ids": [
-      "1a09be4e3121ce65"
+      "1a09bfdb7321d393"
     ],
     "thread_ids": [
-      "1a09be4e3121ce65"
+      "1a09bfdb7321d393"
     ],
     "history_ids": [
-      "9078803"
+      "9078970"
     ],
-    "observed_at": "2026-09-13T17:51:32.313939Z",
+    "observed_at": "2026-09-13T18:03:35.384396Z",
     "campaign_related_count": 0,
     "decision": "IGNORED_NON_CAMPAIGN",
-    "out_of_order_event": false,
+    "out_of_order_event": true,
+    "already_excluded_by_daily_reconciliation": true,
     "excluded_messages": [
       {
-        "message_id": "1a09be4e3121ce65",
-        "thread_id": "1a09be4e3121ce65",
-        "history_id": "9078803",
-        "source_history_id": "9078803",
-        "sender": "\"Alec - Entrepreneurs.com\" <alec@entrepreneurs.com>",
-        "subject": "🔴 Le live bonus démarre !",
-        "reason": "Email promotionnel pour la Semaine du Scaling, sans lien avec un envoi ou un retour de la campagne bancaire."
+        "message_id": "1a09bfdb7321d393",
+        "thread_id": "1a09bfdb7321d393",
+        "history_id": "9078970",
+        "source_history_id": "9078970",
+        "sender": "Carolin Arthaud <support@arthaudimmobilier.fr>",
+        "subject": "Yann ce n'est pas le moment",
+        "reason": "Invitation promotionnelle à un direct immobilier, sans correspondance avec un contact, un envoi ou un retour de Bank_Job_Reaseach."
       }
     ],
     "sequence_effect": "NONE",
@@ -1001,9 +1002,9 @@
     "verification_links_clicked": false,
     "outlook_checked": false,
     "cursor_advanced_to": {
-      "message_id": "1a09be4e3121ce65",
-      "history_id": "9078803"
+      "message_id": "1a09c0899d365128",
+      "history_id": "9078970"
     },
-    "note": "Message sans lien avec la campagne bancaire; aucun lien ouvert et aucune séquence modifiée."
+    "note": "Événement reçu après que le message avait déjà été exclu par la réconciliation quotidienne; aucune seconde classification, aucun lien ouvert et aucune séquence modifiée."
   }
 }
