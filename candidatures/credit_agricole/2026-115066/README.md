@@ -8,7 +8,7 @@
 - Publication : 28 août 2026
 - Dernière modification : 4 septembre 2026
 - Lien officiel : https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170473-122-inspecteur-rice-generaliste-hf-reference--2026-115066--/
-- Statut : documents prêts, aucune candidature transmise
+- Statut : documents prêts, aucune candidature transmise\n- Version documentaire : actualisée et vérifiée le 13 septembre 2026 (PDF d'une page)
 
 ## Analyse de compatibilité
 
