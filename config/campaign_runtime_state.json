@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T07:38:08.000Z",
+  "updated_at": "2026-09-13T08:08:09.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -281,11 +281,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a099af14eed5bd3",
+    "gmail_last_processed_message_id": "1a099c97357ba5ef",
     "outlook_last_processed_received_at": "2026-09-13T06:17:07Z",
     "linkedin_last_reconciled_at": "2026-09-12T19:15:20.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDEAAAA",
-    "gmail_last_processed_history_id": "9076529"
+    "gmail_last_processed_history_id": "9076696"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T09:19:20+02:00",
@@ -890,84 +890,45 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T09:38:08+02:00",
-    "batch_event_count": 5,
+    "checked_at": "2026-09-13T10:08:09+02:00",
+    "batch_event_count": 2,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a099919c4fe83c0:message_added",
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09991a5e017ce4:message_added",
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09992f39da88d5:message_added",
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a099a36327fdcef:message_added",
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a099af14eed5bd3:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a099c9719446521:message_added",
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a099c97357ba5ef:message_added"
     ],
     "message_ids": [
-      "1a099919c4fe83c0",
-      "1a09991a5e017ce4",
-      "1a09992f39da88d5",
-      "1a099a36327fdcef",
-      "1a099af14eed5bd3"
+      "1a099c9719446521",
+      "1a099c97357ba5ef"
     ],
     "thread_ids": [
-      "1a099919c4fe83c0",
-      "1a09991a5e017ce4",
-      "1a09992f39da88d5",
-      "1a099a36327fdcef",
-      "1a099af14eed5bd3"
+      "1a099c9719446521",
+      "1a099c97357ba5ef"
     ],
     "history_ids": [
-      "9076355",
-      "9076372",
-      "9076440",
-      "9076507",
-      "9076529"
+      "9076606",
+      "9076696"
     ],
-    "observed_at": "2026-09-13T07:00:36.139457Z",
+    "observed_at": "2026-09-13T08:02:31.880007Z",
     "campaign_related_count": 0,
     "decision": "IGNORED_NON_CAMPAIGN_BATCH",
     "excluded_messages": [
       {
-        "message_id": "1a099919c4fe83c0",
-        "thread_id": "1a099919c4fe83c0",
-        "history_id": "9076355",
-        "source_history_id": "9076313",
-        "sender": "Carolin Arthaud <agenda@arthaud-formations.fr>",
-        "subject": "Invitation (expéditeur inconnu): Pour Yann : Virtual Event EN DIRECT avec Carolin Arthaud",
-        "reason": "Invitation Google Agenda à une formation immobilière, sans lien avec la campagne."
+        "message_id": "1a099c9719446521",
+        "thread_id": "1a099c9719446521",
+        "history_id": "9076606",
+        "source_history_id": "9076606",
+        "sender": "Paula de Girlyboox <newsletter@numilog.com>",
+        "subject": "❤️ Nouveautés, secrets & romances à petit prix",
+        "reason": "Newsletter promotionnelle de livres numériques Girlyboox, sans lien avec la campagne."
       },
       {
-        "message_id": "1a09991a5e017ce4",
-        "thread_id": "1a09991a5e017ce4",
-        "history_id": "9076372",
-        "source_history_id": "9076372",
-        "sender": "ENGIE Particuliers <ENGIE@actus.particuliers.engie.fr>",
-        "subject": "Votre semaine remboursée",
-        "reason": "Communication promotionnelle ENGIE, sans lien avec la campagne."
-      },
-      {
-        "message_id": "1a09992f39da88d5",
-        "thread_id": "1a09992f39da88d5",
-        "history_id": "9076440",
-        "source_history_id": "9076440",
-        "sender": "Carolin Arthaud <support@arthaudimmobilier.fr>",
-        "subject": "Yann, confirme ton inscription",
-        "reason": "Communication de bootcamp immobilier, sans lien avec la campagne."
-      },
-      {
-        "message_id": "1a099a36327fdcef",
-        "thread_id": "1a099a36327fdcef",
-        "history_id": "9076507",
-        "source_history_id": "9076507",
-        "sender": "Carolin Arthaud <support@arthaudimmobilier.fr>",
-        "subject": "IMPORTANT : comment avoir de vrais résultats",
-        "reason": "Communication de bootcamp immobilier, sans lien avec la campagne."
-      },
-      {
-        "message_id": "1a099af14eed5bd3",
-        "thread_id": "1a099af14eed5bd3",
-        "history_id": "9076529",
-        "source_history_id": "9076529",
-        "sender": "GUESS <newsletter@official.guess.eu>",
-        "subject": "Vos sacs préférés avec - 80€ de réduction",
-        "reason": "Newsletter promotionnelle GUESS, sans lien avec la campagne."
+        "message_id": "1a099c97357ba5ef",
+        "thread_id": "1a099c97357ba5ef",
+        "history_id": "9076696",
+        "source_history_id": "9076696",
+        "sender": "Alec - Entrepreneurs.com <alec@entrepreneurs.com>",
+        "subject": "🚨Live Bonus ce soir 20h !",
+        "reason": "Invitation promotionnelle à un live de formation commerciale, sans lien avec la campagne."
       }
     ],
     "sequence_effect": "NONE",
@@ -975,8 +936,8 @@
     "verification_links_clicked": false,
     "outlook_checked": false,
     "cursor_advanced_to": {
-      "message_id": "1a099af14eed5bd3",
-      "history_id": "9076529"
+      "message_id": "1a099c97357ba5ef",
+      "history_id": "9076696"
     }
   }
 }
