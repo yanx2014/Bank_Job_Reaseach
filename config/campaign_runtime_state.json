@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T14:30:18.000Z",
+  "updated_at": "2026-09-13T14:32:20.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -281,11 +281,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a09b249e84ff4e3",
+    "gmail_last_processed_message_id": "1a09b2cdb91836cd",
     "outlook_last_processed_received_at": "2026-09-13T13:15:50Z",
     "linkedin_last_reconciled_at": "2026-09-12T19:15:20.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDFAAAA",
-    "gmail_last_processed_history_id": "9077912"
+    "gmail_last_processed_history_id": "9078048"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T16:18:41+02:00",
@@ -892,32 +892,45 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T16:30:18+02:00",
-    "batch_event_count": 1,
+    "checked_at": "2026-09-13T16:32:20+02:00",
+    "batch_event_count": 2,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09b249e84ff4e3:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09b28a23d02c2e:message_added",
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09b2cdb91836cd:message_added"
     ],
     "message_ids": [
-      "1a09b249e84ff4e3"
+      "1a09b28a23d02c2e",
+      "1a09b2cdb91836cd"
     ],
     "thread_ids": [
-      "1a09b249e84ff4e3"
+      "1a09b28a23d02c2e",
+      "1a09b2cdb91836cd"
     ],
     "history_ids": [
-      "9077912"
+      "9077978",
+      "9078048"
     ],
     "observed_at": "2026-09-13T14:29:57.156191Z",
     "campaign_related_count": 0,
     "decision": "IGNORED_NON_CAMPAIGN",
     "excluded_messages": [
       {
-        "message_id": "1a09b249e84ff4e3",
-        "thread_id": "1a09b249e84ff4e3",
-        "history_id": "9077912",
-        "source_history_id": "9077912",
-        "sender": "Marni (Your Wing Girl) <winggirl@winggirlmethod.com>",
-        "subject": "One line women respond to FAST",
-        "reason": "Email marketing de coaching relationnel, sans lien avec un envoi ou un retour de la campagne bancaire."
+        "message_id": "1a09b28a23d02c2e",
+        "thread_id": "1a09b28a23d02c2e",
+        "history_id": "9077978",
+        "source_history_id": "9077978",
+        "sender": "SeLoger <annonces@alertes.seloger.com>",
+        "subject": "1 nouvelle annonce : Hauts-de-Seine",
+        "reason": "Alerte immobilière SeLoger, sans lien avec un envoi ou un retour de la campagne bancaire."
+      },
+      {
+        "message_id": "1a09b2cdb91836cd",
+        "thread_id": "1a09b2cdb91836cd",
+        "history_id": "9078048",
+        "source_history_id": "9078048",
+        "sender": "Alec - Entrepreneurs.com <alec@entrepreneurs.com>",
+        "subject": "Vous vous remercierez, Yann-Emmanuel BROU",
+        "reason": "Email promotionnel de formation entrepreneuriale, sans lien avec un envoi ou un retour de la campagne bancaire."
       }
     ],
     "sequence_effect": "NONE",
@@ -925,8 +938,8 @@
     "verification_links_clicked": false,
     "outlook_checked": false,
     "cursor_advanced_to": {
-      "message_id": "1a09b249e84ff4e3",
-      "history_id": "9077912"
+      "message_id": "1a09b2cdb91836cd",
+      "history_id": "9078048"
     }
   }
 }
