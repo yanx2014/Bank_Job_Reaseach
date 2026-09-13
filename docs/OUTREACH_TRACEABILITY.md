@@ -353,3 +353,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Décision unique : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN` ; aucune catégorie de retour de campagne attribuée.
 - Effet sur la séquence : `NONE` ; effet sur les métriques : `NONE`. Le curseur Gmail avance à `1a09c7c2b86ba281` / `9079295`.
 - Aucun lien de formation, de rendez-vous ou de désinscription ouvert ; Outlook non consulté.
+
+## 2026-09-13T23:13:55+02:00 — Contrôle Outlook
+
+- Reprise après le curseur Outlook `2026-09-13T19:09:57Z` / `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsGAAAA`.
+- Le message situé exactement sur cette borne, déjà identifié comme digest Reddit hors campagne, a été ignoré comme doublon de frontière.
+- Nouveau message réel contrôlé : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDGAAAA`, reçu le `2026-09-13T21:01:48Z`, objet « Ready, set, code », expéditeur identifié par le contenu comme edX (adresse non exposée par le connecteur).
+- Le contenu promeut des formations Python, R, HTML/CSS et autres cours de code ; il ne correspond à aucun envoi, contact ou retour de `Bank_Job_Reaseach`.
+- Décision unique : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN` ; aucune catégorie de retour de campagne attribuée.
+- Effet séquence : `NONE` ; effet métriques : `NONE`. Le curseur Outlook avance à `2026-09-13T21:01:48Z` / `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDGAAAA`.
+- Aucun lien promotionnel, de désinscription ou de vérification ouvert ; Gmail non consulté.
