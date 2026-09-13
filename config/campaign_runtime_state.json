@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T15:44:33.000Z",
+  "updated_at": "2026-09-13T15:54:46.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -281,11 +281,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a09b6f91350eed7",
+    "gmail_last_processed_message_id": "1a09b737acf654cc",
     "outlook_last_processed_received_at": "2026-09-13T13:15:50Z",
     "linkedin_last_reconciled_at": "2026-09-12T19:15:20.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDFAAAA",
-    "gmail_last_processed_history_id": "9078319"
+    "gmail_last_processed_history_id": "9078323"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T17:29:08+02:00",
@@ -886,35 +886,32 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T17:44:33+02:00",
+    "checked_at": "2026-09-13T17:54:46+02:00",
     "batch_event_count": 1,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09b6f91350eed7:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09b737acf654cc:message_added"
     ],
     "message_ids": [
-      "1a09b6f91350eed7"
+      "1a09b737acf654cc"
     ],
     "thread_ids": [
-      "1a09b6f91350eed7"
+      "1a09b737acf654cc"
     ],
     "history_ids": [
-      "9078319"
+      "9078323"
     ],
-    "source_history_ids": [
-      "9078250"
-    ],
-    "observed_at": "2026-09-13T15:44:00.565690Z",
+    "observed_at": "2026-09-13T15:54:25.566601Z",
     "campaign_related_count": 0,
     "decision": "IGNORED_NON_CAMPAIGN",
     "excluded_messages": [
       {
-        "message_id": "1a09b6f91350eed7",
-        "thread_id": "1a09b6f91350eed7",
-        "history_id": "9078319",
-        "source_history_id": "9078250",
-        "sender": "Espace Client Bouygues Telecom <espaceclient@bouygues-telecom.fr>",
-        "subject": "Votre facture Bouygues Telecom est disponible",
-        "reason": "Notification de facture télécom, sans lien avec un envoi ou un retour de la campagne bancaire."
+        "message_id": "1a09b737acf654cc",
+        "thread_id": "1a09b737acf654cc",
+        "history_id": "9078323",
+        "source_history_id": "9078323",
+        "sender": "Carolin Arthaud <support@arthaudimmobilier.fr>",
+        "subject": "🚨 On commence dans 2h Yann",
+        "reason": "Invitation marketing à un bootcamp immobilier, sans lien avec un envoi ou un retour de la campagne bancaire."
       }
     ],
     "sequence_effect": "NONE",
@@ -922,8 +919,8 @@
     "verification_links_clicked": false,
     "outlook_checked": false,
     "cursor_advanced_to": {
-      "message_id": "1a09b6f91350eed7",
-      "history_id": "9078319"
+      "message_id": "1a09b737acf654cc",
+      "history_id": "9078323"
     }
   }
 }
