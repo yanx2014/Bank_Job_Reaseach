@@ -614,3 +614,10 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Message `1a09ca12ae3eb307` : newsletter Momentum « soirée de folie » hors campagne bancaire ; décision `EXCLUDED_NON_CAMPAIGN`.
 - Effet séquence `NONE` ; métriques de campagne inchangées ; aucun lien ouvert.
 - Le curseur Gmail avance au message `1a09ca12ae3eb307`, historique `9079393`.
+
+### Contrôle Gmail groupé — 14 septembre 2026 à 0 h 17
+
+- Messages contrôlés : `2 / 2`, tous hors campagne — `1a09c9ecb46ef536` (promotion immobilière Arthaud) et `1a09ca3f6e6368ee` (alerte Indeed réseau/alternance).
+- Décision : `EXCLUDED_NON_CAMPAIGN` pour les deux ; effet séquence `NONE`, métriques de campagne inchangées.
+- Le premier événement, historique `9079373`, a été traité hors ordre sans régression ; le curseur Gmail avance au message `1a09ca3f6e6368ee`, historique `9079411`.
+- Aucun lien ouvert ; Outlook non consulté.
