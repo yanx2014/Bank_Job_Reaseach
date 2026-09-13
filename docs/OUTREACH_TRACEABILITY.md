@@ -322,3 +322,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Décision idempotente : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN`. Le message avait déjà été exclu dans le bilan quotidien ; aucune catégorie de retour n’est attribuée une seconde fois.
 - Effet sur la séquence : `NONE` ; effet sur les métriques : `NONE`. Le curseur d’historique Gmail avance à `9078970` tandis que le dernier message déjà vu reste `1a09c0899d365128`.
 - Aucun lien de direct ou de désinscription ouvert ; Outlook non consulté.
+
+## 2026-09-13T21:34:56+02:00 — Événements Gmail groupés
+
+- Événements : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bef4fd8c4130:message_added`, `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bf704753ff02:message_added`, `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09c0499bfd112d:message_added`, `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09c06c24427886:message_added` et `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09c0899d365128:message_added`.
+- `1a09bef4fd8c4130` / historique `9078885` — Bulk™ <bulk_fr@news.bulk.com> — « Vous vouliez 24 g de protéines dans un shake de tous les jours… » : newsletter de nutrition sportive, `EXCLUDED_NON_CAMPAIGN`.
+- `1a09bf704753ff02` / historique `9078950` — Jean & Jody <momentum@libertywebi.com> — « ERRATUM : 🔴 on est en direct ! » : newsletter Momentum, `EXCLUDED_NON_CAMPAIGN`.
+- `1a09c0499bfd112d` / historique `9079038` — Jean & Jody <momentum@libertywebi.com> — « on accueille Russell Brunson » : newsletter Momentum, `EXCLUDED_NON_CAMPAIGN`.
+- `1a09c06c24427886` / historique `9079058` — Alec - Entrepreneurs.com <alec@entrepreneurs.com> — « Secrets d'entreprise - Épisode 1 enfin dévoilé » : newsletter Entrepreneurs.com, `EXCLUDED_NON_CAMPAIGN`.
+- `1a09c0899d365128` / historique `9079129` — Alec - Entrepreneurs.com <alec@entrepreneurs.com> — « 🔴 Dernière chance pour nous rejoindre en LIVE ! » : newsletter Entrepreneurs.com, `EXCLUDED_NON_CAMPAIGN`.
+- Les cinq messages sont autonomes, sans `In-Reply-To` ni `References`, et ne correspondent à aucun contact ou envoi de `Bank_Job_Reaseach`.
+- Idempotence : `1a09bef4fd8c4130`, `1a09c06c24427886` et `1a09c0899d365128` avaient déjà été exclus pendant le bilan quotidien ; aucune seconde classification ni aucun double comptage.
+- Effet séquence : `NONE` ; effet métriques : `NONE`. Le curseur Gmail est réconcilié à `1a09c0899d365128` / `9079129` sans régression.
+- Aucun lien de direct, promotion, désinscription ou vérification ouvert ; Outlook non consulté.
