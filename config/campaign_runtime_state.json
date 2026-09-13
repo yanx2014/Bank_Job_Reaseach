@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T17:17:02.000Z",
+  "updated_at": "2026-09-13T17:19:53.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -281,11 +281,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a09b8ae04b63955",
+    "gmail_last_processed_message_id": "1a09bc55adc9cf5b",
     "outlook_last_processed_received_at": "2026-09-13T13:15:50Z",
     "linkedin_last_reconciled_at": "2026-09-12T19:15:20.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDFAAAA",
-    "gmail_last_processed_history_id": "9078503"
+    "gmail_last_processed_history_id": "9078634"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T19:17:02+02:00",
@@ -886,45 +886,32 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T19:02:38+02:00",
-    "batch_event_count": 2,
+    "checked_at": "2026-09-13T19:19:53+02:00",
+    "batch_event_count": 1,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09b80ab92c1552:message_added",
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09b8ae04b63955:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bc55adc9cf5b:message_added"
     ],
     "message_ids": [
-      "1a09b80ab92c1552",
-      "1a09b8ae04b63955"
+      "1a09bc55adc9cf5b"
     ],
     "thread_ids": [
-      "1a09b80ab92c1552",
-      "1a09b8ae04b63955"
+      "1a09bc55adc9cf5b"
     ],
     "history_ids": [
-      "9078344",
-      "9078503"
+      "9078634"
     ],
-    "observed_at": "2026-09-13T16:12:47.348624Z",
+    "observed_at": "2026-09-13T17:19:22.964327Z",
     "campaign_related_count": 0,
     "decision": "IGNORED_NON_CAMPAIGN",
     "excluded_messages": [
       {
-        "message_id": "1a09b80ab92c1552",
-        "thread_id": "1a09b80ab92c1552",
-        "history_id": "9078344",
-        "source_history_id": "9078344",
-        "sender": "\"Alec - Entrepreneurs.com\" <alec@entrepreneurs.com>",
-        "subject": "Dans 2h, on se retrouve en direct !",
-        "reason": "Invitation promotionnelle à un live entrepreneurial, sans lien avec un envoi ou un retour de la campagne bancaire."
-      },
-      {
-        "message_id": "1a09b8ae04b63955",
-        "thread_id": "1a09b8ae04b63955",
-        "history_id": "9078503",
-        "source_history_id": "9078503",
-        "sender": "\"CBS News: Sunday Morning\" <reply@email.cbsnews.com>",
-        "subject": "America's depleted missile arsenal, warnings about AI, Diane von Furstenberg, and uncovering a Holocaust survival story",
-        "reason": "Newsletter d’actualité CBS News, sans lien avec un envoi ou un retour de la campagne bancaire."
+        "message_id": "1a09bc55adc9cf5b",
+        "thread_id": "1a09bc55adc9cf5b",
+        "history_id": "9078634",
+        "source_history_id": "9078634",
+        "sender": "\"Yann e’s Library\" <updates@academia-mail.com>",
+        "subject": "LE SUBCONSCIENT (from a paper you read or saved)",
+        "reason": "Recommandation de contenu Academia.edu, sans lien avec un envoi ou un retour de la campagne bancaire."
       }
     ],
     "sequence_effect": "NONE",
@@ -932,8 +919,8 @@
     "verification_links_clicked": false,
     "outlook_checked": false,
     "cursor_advanced_to": {
-      "message_id": "1a09b8ae04b63955",
-      "history_id": "9078503"
+      "message_id": "1a09bc55adc9cf5b",
+      "history_id": "9078634"
     }
   }
 }
