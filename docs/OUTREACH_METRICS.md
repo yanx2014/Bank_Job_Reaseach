@@ -580,3 +580,8 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Gmail : aucun envoi de campagne le 13 septembre ; quatre nouveaux messages après le précédent curseur, tous exclus comme newsletters ou promotions. Dernier message observé : `1a09c0899d365128`.
 - Outlook : aucun envoi de campagne depuis le 11 septembre ; un nouveau digest Reddit hors campagne a fait avancer le curseur à `2026-09-13T19:09:57Z`.
 - LinkedIn : session authentifiée ; 10 relations de campagne, 7 messages initiaux et 2 réponses humaines uniques confirmés. La page ouverte pour ce bilan a été fermée et aucun onglet préexistant n’a été manipulé.
+
+
+### Contrôle Gmail — 13 septembre 2026 à 21 h 33
+
+- Message `1a09bfdb7321d393` : promotion immobilière hors campagne, déjà exclue pendant le bilan quotidien ; effet séquence `NONE`, métriques inchangées, aucun lien ouvert. Le curseur d’historique Gmail avance à `9078970` sans faire régresser le dernier message vu.
