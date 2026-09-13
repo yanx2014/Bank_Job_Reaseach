@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-13T19:33:00.000Z",
+  "updated_at": "2026-09-13T19:34:56.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -325,7 +325,7 @@
     "outlook_last_processed_received_at": "2026-09-13T19:09:57Z",
     "linkedin_last_reconciled_at": "2026-09-13T19:15:51.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsGAAAA",
-    "gmail_last_processed_history_id": "9078970"
+    "gmail_last_processed_history_id": "9079129"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-13T21:15:51+02:00",
@@ -967,34 +967,90 @@
     "verification_links_clicked": false
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-13T21:33:00+02:00",
-    "batch_event_count": 1,
+    "checked_at": "2026-09-13T21:34:56+02:00",
+    "batch_event_count": 5,
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bfdb7321d393:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bef4fd8c4130:message_added",
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09bf704753ff02:message_added",
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09c0499bfd112d:message_added",
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09c06c24427886:message_added",
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09c0899d365128:message_added"
     ],
     "message_ids": [
-      "1a09bfdb7321d393"
+      "1a09bef4fd8c4130",
+      "1a09bf704753ff02",
+      "1a09c0499bfd112d",
+      "1a09c06c24427886",
+      "1a09c0899d365128"
     ],
     "thread_ids": [
-      "1a09bfdb7321d393"
+      "1a09bef4fd8c4130",
+      "1a09bf704753ff02",
+      "1a09c0499bfd112d",
+      "1a09c06c24427886",
+      "1a09c0899d365128"
     ],
     "history_ids": [
-      "9078970"
+      "9078885",
+      "9078950",
+      "9079038",
+      "9079058",
+      "9079129"
     ],
     "observed_at": "2026-09-13T18:03:35.384396Z",
     "campaign_related_count": 0,
     "decision": "IGNORED_NON_CAMPAIGN",
     "out_of_order_event": true,
-    "already_excluded_by_daily_reconciliation": true,
+    "already_excluded_by_daily_reconciliation_message_ids": [
+      "1a09bef4fd8c4130",
+      "1a09c06c24427886",
+      "1a09c0899d365128"
+    ],
     "excluded_messages": [
       {
-        "message_id": "1a09bfdb7321d393",
-        "thread_id": "1a09bfdb7321d393",
-        "history_id": "9078970",
-        "source_history_id": "9078970",
-        "sender": "Carolin Arthaud <support@arthaudimmobilier.fr>",
-        "subject": "Yann ce n'est pas le moment",
-        "reason": "Invitation promotionnelle à un direct immobilier, sans correspondance avec un contact, un envoi ou un retour de Bank_Job_Reaseach."
+        "message_id": "1a09bef4fd8c4130",
+        "thread_id": "1a09bef4fd8c4130",
+        "history_id": "9078885",
+        "source_history_id": "9078885",
+        "sender": "Bulk™ <bulk_fr@news.bulk.com>",
+        "subject": "Vous vouliez 24 g de protéines dans un shake de tous les jours…",
+        "reason": "Newsletter promotionnelle de nutrition sportive, autonome et sans correspondance avec un contact ou un envoi de Bank_Job_Reaseach."
+      },
+      {
+        "message_id": "1a09bf704753ff02",
+        "thread_id": "1a09bf704753ff02",
+        "history_id": "9078950",
+        "source_history_id": "9078950",
+        "sender": "Jean & Jody <momentum@libertywebi.com>",
+        "subject": "ERRATUM : 🔴 on est en direct !",
+        "reason": "Newsletter promotionnelle Momentum, autonome et sans correspondance avec un contact ou un envoi de Bank_Job_Reaseach."
+      },
+      {
+        "message_id": "1a09c0499bfd112d",
+        "thread_id": "1a09c0499bfd112d",
+        "history_id": "9079038",
+        "source_history_id": "9079038",
+        "sender": "Jean & Jody <momentum@libertywebi.com>",
+        "subject": "on accueille Russell Brunson",
+        "reason": "Newsletter promotionnelle Momentum, autonome et sans correspondance avec un contact ou un envoi de Bank_Job_Reaseach."
+      },
+      {
+        "message_id": "1a09c06c24427886",
+        "thread_id": "1a09c06c24427886",
+        "history_id": "9079058",
+        "source_history_id": "9079058",
+        "sender": "Alec - Entrepreneurs.com <alec@entrepreneurs.com>",
+        "subject": "Secrets d'entreprise - Épisode 1 enfin dévoilé",
+        "reason": "Newsletter Entrepreneurs.com, autonome et sans correspondance avec un contact ou un envoi de Bank_Job_Reaseach."
+      },
+      {
+        "message_id": "1a09c0899d365128",
+        "thread_id": "1a09c0899d365128",
+        "history_id": "9079129",
+        "source_history_id": "9079129",
+        "sender": "Alec - Entrepreneurs.com <alec@entrepreneurs.com>",
+        "subject": "🔴 Dernière chance pour nous rejoindre en LIVE !",
+        "reason": "Newsletter Entrepreneurs.com, autonome et sans correspondance avec un contact ou un envoi de Bank_Job_Reaseach."
       }
     ],
     "sequence_effect": "NONE",
@@ -1003,8 +1059,8 @@
     "outlook_checked": false,
     "cursor_advanced_to": {
       "message_id": "1a09c0899d365128",
-      "history_id": "9078970"
+      "history_id": "9079129"
     },
-    "note": "Événement reçu après que le message avait déjà été exclu par la réconciliation quotidienne; aucune seconde classification, aucun lien ouvert et aucune séquence modifiée."
+    "note": "Les cinq messages réels sont hors campagne. Trois avaient déjà été exclus par le bilan quotidien et ne sont pas reclassés; les deux autres sont exclus ici. Aucun lien ouvert, aucune séquence ou métrique de campagne modifiée et aucun curseur régressé."
   }
 }
