@@ -462,3 +462,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Idempotence : aucun verrou d’envoi acquis et aucun message envoyé. Les autres séquences restent ouvertes indépendamment du taux global de rebonds.
 - Curseurs avancés à Gmail `1a09f17b5f3ba8e6` / historique `9081137` et Outlook `2026-09-14T08:11:27Z`.
 - Aucun lien de vérification ouvert ; effet métriques : `NONE`.
+
+
+## 2026-09-14T10:57:00+02:00 — Préflight complet de la chaîne LinkedIn
+
+- Session LinkedIn authentifiée au nom de Yann-Emmanuel Brou.
+- BANK-206 — Anouar KOUROUT — https://www.linkedin.com/in/anouar-kourout-37101b76/ : identité, URL, relation de premier niveau et fil vide confirmés ; aucun message ni réponse humaine ; message échu réservé.
+- BANK-213 — Divyanshu Gupta — https://www.linkedin.com/in/divyanshu-gupta-380632131/ : identité, URL, relation de premier niveau et fil vide confirmés ; aucun message ni réponse humaine ; message échu réservé.
+- BANK-235 — Sonia IMREK — https://www.linkedin.com/in/sonia-imrek-371a6678/ : erreur technique LinkedIn récupérée après un rechargement ; identité, URL, relation de premier niveau et fil vide confirmés ; message échu réservé.
+- BANK-175 — Mohamed YAKOUBOU — https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/ : nouvelle relation datée du 14 septembre ; accepted_at inconnu ; first_observed_at=2026-09-14T10:57:00+02:00 ; envoi interdit avant 2026-09-14T09:07:00.077Z.
+- Conversations suivies contrôlées : aucune nouvelle réponse humaine de campagne ; aucune relance LinkedIn échue avant le 15 septembre.
+- Aucun texte saisi et aucun message ou invitation envoyé à ce stade ; confirmation d’action requise avant transmission.
