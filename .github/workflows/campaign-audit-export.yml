@@ -1,0 +1,26 @@
+name: Export campaign audit snapshot
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/campaign-audit-export.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: campaign-audit-snapshot
+          path: |
+            config/
+            data/contacts_bancaires.csv
+            data/outreach_batches/
+            cv/
+            templates/
+            docs/
+          retention-days: 1
+          if-no-files-found: error
