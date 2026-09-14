@@ -542,3 +542,10 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - La variante CV Paiements de BANK-034 a été corrigée avant l’envoi : rôle Technfirms « Responsable stratégie – entrepreneur individuel », dates Safran « oct. 2023 – sept. 2025 », retrait des formulations non validées et centres d’intérêt limités à « Football, jeux de société ». PDF A4 d’une page vérifié visuellement.
 - Compteurs du jour : premiers messages Gmail / Outlook = 10 / 10 ; tous messages sortants observés = 15 / 10. Canal email OPEN ; aucune pause globale liée aux rebonds.
 - Prochaine relance des nouveaux messages : pas avant le 16 septembre 2026, sous réserve d’absence de réponse, refus, absence active ou rebond.
+
+
+## 2026-09-14T13:42:00+02:00 — Absence automatique Outlook BANK-034
+
+- Message AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDNAAAA, reçu à 13:36:56 Europe/Paris de Cedric Albadoro.
+- Classement unique : AUTOMATIC_ABSENCE ; retour explicite le 28 septembre 2026.
+- Effet : aucune réponse humaine comptée ; relances Outlook de BANK-034 suspendues jusqu’au 29 septembre 2026. Les autres séquences restent actives.
