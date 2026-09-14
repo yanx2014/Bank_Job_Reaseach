@@ -452,3 +452,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Un incident transitoire isolé est reporté sans désactivation ; la routine reste active pour l’exécution suivante.
 - Suspension conservée uniquement après deux récupérations infructueuses ou en cas de CAPTCHA, avertissement/restriction LinkedIn, authentification nécessitant une intervention humaine, destinataire ou résultat d’envoi ambigu, ou échec de persistance GitHub.
 - Les quatre automatisations sont actives au moment du contrôle. Aucun message ni invitation n’a été envoyé lors de cette modification.
+
+## 2026-09-14T10:45:19+02:00 — Réconciliation des relances email
+
+- Gmail : neuf messages strictement plus récents que le curseur `1a09ec85ab0ff95e` ont été examinés ; aucun ne correspond à un envoi ou retour de la campagne. Le message `1a09f17b5f3ba8e6`, objet « CV », provient d’Aymen Dhahri et contient le CV de Khaoula Benouaret : message personnel autonome, exclu comme hors campagne.
+- Outlook : deux messages strictement plus récents que le curseur du 14 septembre 2026 à 07:30:00Z ont été examinés ; annonces Big Data & AI Paris et Forest Hill, toutes deux hors campagne.
+- Nouveaux retours de campagne : `0`. Aucun fil n’a reçu de réponse humaine, absence ou rebond supplémentaire.
+- Relances dues : Gmail / Outlook = `0 / 0` ; prochaine échéance enregistrée le 15 septembre 2026.
+- Idempotence : aucun verrou d’envoi acquis et aucun message envoyé. Les autres séquences restent ouvertes indépendamment du taux global de rebonds.
+- Curseurs avancés à Gmail `1a09f17b5f3ba8e6` / historique `9081137` et Outlook `2026-09-14T08:11:27Z`.
+- Aucun lien de vérification ouvert ; effet métriques : `NONE`.
