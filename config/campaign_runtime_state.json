@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-14T15:20:00Z",
+  "updated_at": "2026-09-15T01:16:00+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -2916,5 +2916,36 @@
     },
     "scheduled_linkedin_mode": "READ_CLASSIFY_PREPARE",
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
+  },
+  "bank_job_alerts_last_run": {
+    "checked_at": "2026-09-15T01:16:00+02:00",
+    "policy_version": "2.0",
+    "mode": "READ_CLASSIFY_PERSIST_ONLY",
+    "banks_checked": [
+      "BNP Paribas",
+      "BPCE",
+      "Natixis",
+      "Groupe Crédit Agricole",
+      "Société Générale",
+      "Crédit Mutuel Arkéa"
+    ],
+    "catalogue_counts": {
+      "bnp_paribas": 3782,
+      "bpce_natixis": 1570,
+      "groupe_credit_agricole": 1182,
+      "societe_generale": 1068,
+      "credit_mutuel_arkea": 122
+    },
+    "newly_classified_and_persisted": 11,
+    "deduplicated_existing": [
+      "Chargé-d-Etudes-Risques-9111|2026-09-14",
+      "XXX-9072|2026-09-15",
+      "DTE-RC-Paris-8897|2026-09-15"
+    ],
+    "admissible_new_offers": [],
+    "significant_blocker": null,
+    "notification": "SKIPPED_NO_NEW_ADMISSIBLE_OFFER",
+    "ats_actions": 0,
+    "registry_commit": "cd393e7dd0f7255a559f58074d924c321f1687fd"
   }
 }
