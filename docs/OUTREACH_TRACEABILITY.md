@@ -483,3 +483,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - BANK-175 — Mohamed YAKOUBOU reste en attente de la borne prudente de dix minutes après first_observed_at.
 - L’onglet `3`, créé par cette exécution, a été fermé. Aucun onglet préexistant n’a été manipulé.
 - Les automatisations LinkedIn restent actives ; aucune suspension appliquée.
+
+
+## 2026-09-14T11:08:53+02:00 — Suivi LinkedIn prioritaire
+
+- Session du navigateur cloud active et compte **Yann-Emmanuel Brou** authentifié ; aucun CAPTCHA, avertissement, restriction ou défaut de session observé.
+- BANK-206 — Anouar KOUROUT — https://www.linkedin.com/in/anouar-kourout-37101b76/ : identité, URL de campagne et relation de premier niveau confirmées ; fil de composition vide ; aucune réponse humaine ni message de campagne existant observé ; délai minimal écoulé.
+- BANK-213 — Divyanshu Gupta — https://www.linkedin.com/in/divyanshu-gupta-380632131/ : mêmes contrôles réussis ; fil vide ; délai minimal écoulé.
+- BANK-235 — Sonia IMREK — https://www.linkedin.com/in/sonia-imrek-371a6678/ : identité, URL et relation de premier niveau confirmées ; fil vide ; délai minimal écoulé.
+- BANK-175 — Mohamed YAKOUBOU — https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/ : `accepted_at` non attesté, `first_observed_at=2026-09-14T10:57:00+02:00` ; délai prudent de dix minutes écoulé à 11:07 ; identité, URL, relation de premier niveau et fil vide revérifiés.
+- Aucun texte saisi, aucun message ni invitation envoyé : la confirmation obligatoire au moment précis de cette communication externe n’était pas disponible dans l’exécution non interactive. Aucun envoi n’est comptabilisé ; aucun verrou idempotent d’envoi n’est conservé.
+- Les quatre messages initiaux restent prioritaires ; aucune relance n’est échue et aucune invitation n’a été lancée derrière ce blocage.
+- Onglet créé par l’exécution : `5`, fermé ; aucun onglet préexistant manipulé. Le connecteur LinkedIn n’a pas été utilisé et aucun email n’a été envoyé.
+- Routine prioritaire `6aa3b0916ed4819195e7d575d189e5a4` mise en pause afin d’éviter des tentatives non interactives répétées entièrement bloquées par cette validation.
