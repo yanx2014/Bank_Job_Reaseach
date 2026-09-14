@@ -428,3 +428,9 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - La routine horaire `Suivi prioritaire LinkedIn` (`6aa3b0916ed4819195e7d575d189e5a4`) a été réactivée pour retenter la connexion dans une nouvelle exécution.
 - Les messages en attente d’Anouar KOUROUT, Divyanshu Gupta et Sonia IMREK restent inchangés jusqu’à une vérification réussie de leur fil.
 
+## 2026-09-14T10:30:17+02:00 — Échec de reconnexion au navigateur LinkedIn
+
+- La tentative de reconnexion annoncée à 10:30:14 a été exécutée deux fois ; les deux démarrages ont échoué avant toute ouverture de page. Erreur finale attestée : `CLOUD_BROWSER_ENVIRONMENT_OFFLINE` / « Environment is not connected ».
+- Les contrôles en direct des fils de BANK-206, BANK-213 et BANK-235 n’ont pas pu être réalisés. Aucun connecteur LinkedIn utilisé, aucun onglet ouvert ou manipulé, aucun texte saisi, aucun message et aucune invitation envoyés.
+- Effet séquence : les trois messages initiaux restent en attente et les compteurs demeurent inchangés.
+- La routine `6aa3b0916ed4819195e7d575d189e5a4`, réactivée à 10:30:14, est de nouveau suspendue après cet échec confirmé afin d’éviter des tentatives aveugles répétées.
