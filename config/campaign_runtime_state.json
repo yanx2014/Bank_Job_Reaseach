@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-14T07:49:51.000Z",
+  "updated_at": "2026-09-14T08:00:01.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -322,32 +322,32 @@
   },
   "cursors": {
     "gmail_last_processed_message_id": "1a09ec85ab0ff95e",
-    "outlook_last_processed_received_at": "2026-09-14T07:03:57Z",
+    "outlook_last_processed_received_at": "2026-09-14T07:30:00Z",
     "linkedin_last_reconciled_at": "2026-09-13T19:15:51.000Z",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDJAAAA",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsHAAAA",
     "gmail_last_processed_history_id": "9080425"
   },
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-14T09:15:12+02:00",
-    "resume_basis": "Curseur Outlook enregistré 2026-09-14T06:17:17Z.",
-    "window_start_exclusive": "2026-09-14T06:17:17Z",
+    "checked_at": "2026-09-14T10:00:01+02:00",
+    "resume_basis": "Curseur Outlook enregistré 2026-09-14T07:03:57Z.",
+    "window_start_exclusive": "2026-09-14T07:03:57Z",
     "messages_examined": 1,
     "campaign_related_returns": 0,
     "excluded_non_campaign_messages": 1,
     "excluded_messages": [
       {
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDJAAAA",
-        "received_at": "2026-09-14T07:03:57Z",
-        "sender": "Microsoft Store <Microsoftstore@microsoftstore.microsoft.com>",
-        "subject": "Économisez sur Surface pour les entreprises",
-        "reason": "Newsletter promotionnelle Microsoft Surface sans correspondance avec un contact, un envoi ou un retour de la campagne d’outreach."
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsHAAAA",
+        "received_at": "2026-09-14T07:30:00Z",
+        "sender": "Denis de Dropcontact <dc@dropcontact.io>",
+        "subject": "🔍 Cold-email, the real cause of declining reply rates finally revealed",
+        "reason": "Newsletter commerciale sur la prospection à froid, sans correspondance avec un contact, un envoi ou un retour de la campagne."
       }
     ],
     "boundary_duplicate_message_ids": [
-      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDIAAAA"
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDJAAAA"
     ],
-    "cursor_advanced_to": "2026-09-14T07:03:57Z",
-    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDJAAAA",
+    "cursor_advanced_to": "2026-09-14T07:30:00Z",
+    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsHAAAA",
     "verification_links_clicked": false,
     "gmail_checked": false,
     "sequence_effect": "NONE",
