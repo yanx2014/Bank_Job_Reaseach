@@ -1,12 +1,12 @@
 {
-  "version": "1.7",
-  "updated_at": "2026-09-14T12:34:24Z",
+  "version": "1.8",
+  "updated_at": "2026-09-14T14:20:00Z",
   "timezone": "Europe/Paris",
-  "campaign_deadline": "2026-09-17T16:00:00+02:00",
+  "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
     "status": "OPEN",
     "opened": true,
-    "observed_initial_emails": 50,
+    "observed_initial_emails": 76,
     "confirmed_hard_bounces": 9,
     "hard_bounce_rate": 0.18,
     "global_pause_on_hard_bounce_rate": false,
@@ -16,18 +16,18 @@
   },
   "today": {
     "date": "2026-09-14",
-    "email_sent_gmail": 11,
+    "email_sent_gmail": 36,
     "email_sent_outlook": 10,
     "linkedin_invitations_sent": 0,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 21,
+    "unique_contacts_approached": 46,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 2
   },
   "linkedin": {
-    "status": "BLOCKED_ACTION_TIME_CONFIRMATION_REQUIRED",
+    "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
     "pending_priority_initial_messages": [
       {
         "contact_id": "BANK-206",
@@ -85,7 +85,7 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-14T11:08:53+02:00",
+    "last_preflight_at": "2026-09-14T16:18:00+02:00",
     "last_preflight_result": {
       "recipients_due": [
         "BANK-206",
@@ -94,29 +94,30 @@
         "BANK-175"
       ],
       "initial_messages_due": 4,
-      "new_acceptances_waiting_delay": [],
       "followups_due": 0,
       "browser_available": true,
       "linkedin_authenticated_as": "Yann-Emmanuel Brou",
-      "live_identity_relation_and_thread_recheck_completed": true,
-      "linkedin_connector_used": false,
+      "live_identity_and_first_degree_recheck_completed": true,
+      "invalid_email_invitation_queue_rechecked": [
+        "BANK-023",
+        "BANK-026",
+        "BANK-030",
+        "BANK-046",
+        "BANK-047"
+      ],
       "messages_sent": 0,
       "invitations_sent": 0,
       "text_entered": false,
-      "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED",
-      "result": "NO_EXTERNAL_ACTION_AUTOMATION_PAUSED",
-      "safety_signal_detected": false,
-      "session_recovery_required": false,
-      "tabs_opened_and_closed_by_run": [
-        "5"
-      ],
-      "unrelated_existing_tabs_touched": false
+      "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED_FOR_BROWSER_COMMUNICATION",
+      "safety_signal_detected": false
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
-      "enabled": false,
-      "disabled_at": "2026-09-14T11:09:43+02:00",
-      "reason": "Four due initial LinkedIn messages are fully preflighted, but the scheduled non-interactive run cannot obtain the mandatory action-time confirmation for this external communication. Paused to avoid repeated blocked attempts; no message text was entered."
+      "title": "Actions LinkedIn horaires",
+      "enabled": true,
+      "updated_at": "2026-09-14T16:14:00+02:00",
+      "schedule": "hourly from 09:00 Europe/Paris",
+      "reason": "Réponses, messages post-acceptation, relances puis invitations. Les communications sortantes via navigateur restent soumises à confirmation au moment de l’action."
     },
     "user_intervention_required_for": [
       "CAPTCHA_OR_PLATFORM_RESTRICTION",
@@ -220,24 +221,24 @@
     ],
     "daily_action_window": {
       "timezone": "Europe/Paris",
-      "acceptance_same_day_cutoff_exclusive": "16:30",
-      "daily_action_deadline_exclusive": "16:40",
+      "acceptance_same_day_cutoff_exclusive": "17:20",
+      "daily_action_deadline_exclusive": "17:30",
       "defer_after_cutoff_to": "NEXT_DAY_08:30",
       "deferred_status": "DEFERRED_TO_NEXT_DAY_0830",
-      "hard_stop_from": "16:40",
+      "hard_stop_from": "17:30",
       "resume_order": [
         "deferred_from_previous_day",
         "initial_messages_due",
         "followups_due_without_human_reply",
+        "invalid_email_invitations",
         "new_invitations"
       ]
     },
     "current_execution_automation": {
       "id": "6aa3bce9e81081919c2e1080572fba48",
-      "title": "Invitations LinkedIn 8h30",
-      "enabled": false,
-      "disabled_at": "2026-09-12T08:34:40+02:00",
-      "reason": "Scheduled non-interactive execution cannot provide action-time confirmation for LinkedIn representational communications."
+      "title": "Invitations LinkedIn 08h30",
+      "enabled": true,
+      "updated_at": "2026-09-14T16:14:00+02:00"
     },
     "invalid_email_queue": [
       {
@@ -298,10 +299,10 @@
     ],
     "remainder_automation": {
       "id": "6aa3bcebcff48191810a47acefb3749b",
-      "title": "Reliquat LinkedIn 11h",
+      "title": "Reliquat LinkedIn retiré",
       "enabled": false,
-      "disabled_at": "2026-09-12T11:05:45+02:00",
-      "reason": "Deux messages initiaux prioritaires restent bloqués par la validation requise au moment exact de l’envoi; le reliquat d’invitations ne peut pas passer devant eux. La capacité glissante est en outre indéterminée, car cinq invitations de référence n’ont pas d’horodatage exact."
+      "disabled_at": "2026-09-14T16:14:00+02:00",
+      "reason": "Routine remplacée par Actions LinkedIn horaires afin d’éviter les chevauchements et doublons."
     },
     "daily_reconciliation_last": {
       "checked_at": "2026-09-13T21:15:51+02:00",
@@ -432,6 +433,256 @@
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprtAAAA",
         "status": "SENT_CONFIRMED",
         "sent_at": "2026-09-14T11:35:47Z"
+      },
+      {
+        "contact_id": "BANK-052",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a0469273202d1",
+        "message_id": "1a0a0469273202d1",
+        "recipient": "mouhamadou.gueye@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:14-07:00"
+      },
+      {
+        "contact_id": "BANK-054",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a0469795409d4",
+        "message_id": "1a0a0469795409d4",
+        "recipient": "nick@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:15-07:00"
+      },
+      {
+        "contact_id": "BANK-056",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a0469a1da760b",
+        "message_id": "1a0a0469a1da760b",
+        "recipient": "nicolas.oliveros@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:16-07:00"
+      },
+      {
+        "contact_id": "BANK-057",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a0469dfb2dda4",
+        "message_id": "1a0a0469dfb2dda4",
+        "recipient": "olivier.toche@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:17-07:00"
+      },
+      {
+        "contact_id": "BANK-066",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046a18e0c3a7",
+        "message_id": "1a0a046a18e0c3a7",
+        "recipient": "sy@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:18-07:00"
+      },
+      {
+        "contact_id": "BANK-075",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046a59d53391",
+        "message_id": "1a0a046a59d53391",
+        "recipient": "gaelle.gondran-tellier@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:19-07:00"
+      },
+      {
+        "contact_id": "BANK-085",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046a9edbde24",
+        "message_id": "1a0a046a9edbde24",
+        "recipient": "hl@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:20-07:00"
+      },
+      {
+        "contact_id": "BANK-086",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046adb0e6b43",
+        "message_id": "1a0a046adb0e6b43",
+        "recipient": "marina.legout@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:21-07:00"
+      },
+      {
+        "contact_id": "BANK-090",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046b069e5d26",
+        "message_id": "1a0a046b069e5d26",
+        "recipient": "olivier@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:22-07:00"
+      },
+      {
+        "contact_id": "BANK-092",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046b5fe3cc2b",
+        "message_id": "1a0a046b5fe3cc2b",
+        "recipient": "patrick.gracia@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:23-07:00"
+      },
+      {
+        "contact_id": "BANK-095",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046b9cf677a2",
+        "message_id": "1a0a046b9cf677a2",
+        "recipient": "simon.quenel@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:24-07:00"
+      },
+      {
+        "contact_id": "BANK-100",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046bae5e58d1",
+        "message_id": "1a0a046bae5e58d1",
+        "recipient": "zineb.akram@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:25-07:00"
+      },
+      {
+        "contact_id": "BANK-101",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046c1a686cdd",
+        "message_id": "1a0a046c1a686cdd",
+        "recipient": "abdellatif.moutaouakil@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:26-07:00"
+      },
+      {
+        "contact_id": "BANK-105",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046c5a944288",
+        "message_id": "1a0a046c5a944288",
+        "recipient": "biki.monofila-foumena@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:27-07:00"
+      },
+      {
+        "contact_id": "BANK-109",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046c64cdebd3",
+        "message_id": "1a0a046c64cdebd3",
+        "recipient": "charlie.ferreux@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:28-07:00"
+      },
+      {
+        "contact_id": "BANK-111",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046ca5373bb4",
+        "message_id": "1a0a046ca5373bb4",
+        "recipient": "christophe.lamiral@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:29-07:00"
+      },
+      {
+        "contact_id": "BANK-117",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046cf238ba4a",
+        "message_id": "1a0a046cf238ba4a",
+        "recipient": "fabien.doux@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:30-07:00"
+      },
+      {
+        "contact_id": "BANK-124",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046d11353cc4",
+        "message_id": "1a0a046d11353cc4",
+        "recipient": "ludovic.branger@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:30-07:00"
+      },
+      {
+        "contact_id": "BANK-125",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046d4a56ba75",
+        "message_id": "1a0a046d4a56ba75",
+        "recipient": "marc.leopold@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:31-07:00"
+      },
+      {
+        "contact_id": "BANK-136",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046e107d5399",
+        "message_id": "1a0a046e107d5399",
+        "recipient": "thierry.blancheteau@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:32-07:00"
+      },
+      {
+        "contact_id": "BANK-144",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046e2037f957",
+        "message_id": "1a0a046e2037f957",
+        "recipient": "amos.j@ens.psl.eu",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:35-07:00"
+      },
+      {
+        "contact_id": "BANK-146",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046e6d6abf6a",
+        "message_id": "1a0a046e6d6abf6a",
+        "recipient": "antoine.delestre@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:36-07:00"
+      },
+      {
+        "contact_id": "BANK-149",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046eb9412a87",
+        "message_id": "1a0a046eb9412a87",
+        "recipient": "etienne.bonnefon@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:37-07:00"
+      },
+      {
+        "contact_id": "BANK-150",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046ee334bc6e",
+        "message_id": "1a0a046ee334bc6e",
+        "recipient": "florence.bourjij@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:38-07:00"
+      },
+      {
+        "contact_id": "BANK-155",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a046f26b5c06e",
+        "message_id": "1a0a046f26b5c06e",
+        "recipient": "gwenole.lecom@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T07:16:38-07:00"
       }
     ]
   },
@@ -1363,39 +1614,51 @@
   ],
   "email_initial_automations": {
     "status": "ENABLED",
-    "updated_at": "2026-09-14T13:41:00+02:00",
-    "architecture": "five_exact_daily_tasks_with_shared_github_idempotency",
+    "updated_at": "2026-09-14T16:14:00+02:00",
+    "architecture": "four_exact_daily_sessions_with_shared_github_idempotency",
     "slots": [
-      "08:20",
-      "09:20",
-      "10:20",
-      "13:40",
-      "14:40"
+      "08:30",
+      "09:30",
+      "10:30",
+      "11:30"
     ],
-    "active_through": "2026-09-16",
+    "cumulative_targets": [
+      25,
+      50,
+      75,
+      100
+    ],
+    "session_max_new": 25,
+    "combined_daily_and_rolling_cap": 100,
+    "per_mailbox_daily_and_rolling_cap": 50,
+    "active_through": "2026-09-17T17:30:00+02:00",
     "standing_authorization_applied": true,
-    "transient_indexing_delay_does_not_disable_tasks": true,
-    "confirmed_exclusions": [
-      "BANK-031",
-      "BANK-032",
-      "BANK-033",
-      "BANK-034",
-      "BANK-035",
-      "BANK-036",
-      "BANK-037",
-      "BANK-038",
-      "BANK-039",
-      "BANK-040",
-      "BANK-041",
-      "BANK-042",
-      "BANK-043",
-      "BANK-044",
-      "BANK-045",
-      "BANK-046",
-      "BANK-047",
-      "BANK-048",
-      "BANK-049",
-      "BANK-050"
+    "confirmed_immediate_session_2026_09_14": [
+      "BANK-052",
+      "BANK-054",
+      "BANK-056",
+      "BANK-057",
+      "BANK-066",
+      "BANK-075",
+      "BANK-085",
+      "BANK-086",
+      "BANK-090",
+      "BANK-092",
+      "BANK-095",
+      "BANK-100",
+      "BANK-101",
+      "BANK-105",
+      "BANK-109",
+      "BANK-111",
+      "BANK-117",
+      "BANK-124",
+      "BANK-125",
+      "BANK-136",
+      "BANK-144",
+      "BANK-146",
+      "BANK-149",
+      "BANK-150",
+      "BANK-155"
     ]
   },
   "email_sequence_suspensions": [
@@ -1408,6 +1671,24 @@
       "explicit_return_date": "2026-09-28",
       "followups_resume_on": "2026-09-29",
       "human_reply": false
+    },
+    {
+      "contact_id": "BANK-109",
+      "channel": "gmail",
+      "reason": "AUTOMATIC_ABSENCE_WITH_REDIRECTION",
+      "source_message_id": "1a0a04737504f32d",
+      "received_at": "2026-09-14T14:16:54Z",
+      "explicit_return_date": "2026-09-15",
+      "followups_resume_on": "2026-09-16",
+      "human_reply": false,
+      "redirections": [
+        "Brice Delsaut",
+        "Julien Pringuay"
+      ],
+      "gmail_labels": [
+        "Campagne/Absence automatique",
+        "Campagne/Redirection"
+      ]
     }
   ]
 }
