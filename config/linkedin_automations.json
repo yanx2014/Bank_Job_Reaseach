@@ -1,97 +1,71 @@
 {
-  "updated_at": "2026-09-14T10:46:22+02:00",
+  "version": "2.0",
+  "updated_at": "2026-09-14T17:55:00+02:00",
+  "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
+  "timezone": "Europe/Paris",
   "exact_ten_minute_trigger_supported": false,
-  "automations": [
+  "active_automation": {
+    "id": "6aa3b0916ed4819195e7d575d189e5a4",
+    "title": "Contrôle LinkedIn horaire",
+    "enabled": true,
+    "minute": 20,
+    "active_from": "2026-09-15T08:20:00+02:00",
+    "active_through": "2026-09-30T17:20:00+02:00",
+    "scheduled_mode": "READ_CLASSIFY_PREPARE",
+    "interactive_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
+  },
+  "invitation_rules": {
+    "no_note": true,
+    "eligible_when": [
+      "EMAIL_BLANK",
+      "EMAIL_PERMANENTLY_INVALID_WITH_DELIVERY_PROOF"
+    ],
+    "cap_calendar_day": 50,
+    "cap_rolling_24h": 50,
+    "soft_completion_target": "13:00",
+    "hard_stop": "17:30"
+  },
+  "acceptance_and_sequence": {
+    "opening_delay_minutes": 10,
+    "fallback_when_accepted_at_unknown": "first_observed_at_plus_10_minutes",
+    "execution": "first_hourly_check_after_due",
+    "follow_up_1": "2_business_days_after_opening_confirmed",
+    "follow_up_2": "2_business_days_after_follow_up_1_confirmed",
+    "third_follow_up": false,
+    "stop_on_human_reply_across_channels": true
+  },
+  "priority": [
+    "human_replies_and_interviews",
+    "deferred_openings",
+    "due_openings",
+    "due_follow_up_1_or_2",
+    "hard_bounce_invitations",
+    "blank_email_invitations"
+  ],
+  "retired_automations": [
     {
-      "conversation_id": "6aa3d2ae-e368-83eb-a457-1539706cd61d",
-      "default_timezone": "Europe/Paris",
-      "display_schedule": null,
-      "id": "6aa3b0916ed4819195e7d575d189e5a4",
-      "is_enabled": true,
-      "last_run_time": "2026-09-14T08:32:39.237567+00:00",
-      "next_run_time": null,
-      "prompt": "Exécute la campagne LinkedIn de Yann-Emmanuel Brou dans le navigateur cloud authentifié, sans utiliser le connecteur LinkedIn. Lis d’abord config/outreach_policy.json, config/campaign_runtime_state.json, docs/OUTREACH_TRACEABILITY.md, docs/OUTREACH_METRICS.md et tous les journaux LinkedIn du dépôt privé yanx2014/Bank_Job_Reaseach.\n\nAutorisation permanente enregistrée le 11 septembre 2026 : ne redemande pas de confirmation de routine pour un message initial ou une relance déjà validés. Lorsque le destinataire exact est vérifié par BANK-ID et URL, la relation de premier niveau est confirmée, le fil ne contient ni message identique déjà envoyé ni réponse humaine, et le délai minimal est écoulé, envoie directement le texte assemblé depuis les modèles et variables validés. Yann autorise l’utilisation dans ces messages de son parcours Safran/Technfirms et de ses coordonnées présentes dans le modèle.\n\nPriorité absolue : messages initiaux échus après acceptation, puis relances échues sans réponse, puis aucune nouvelle invitation dans cette routine. Vérifie les relations récemment ajoutées et les conversations suivies. Sépare accepted_at attesté de first_observed_at et n’invente jamais l’heure d’acceptation. Si accepted_at manque, attends dix minutes après first_observed_at. Envoie chaque message initial une seule fois depuis templates/message_motivation.md. Envoie les relances 1 puis 2 depuis templates/follow_up_messages.md, chacune 48 heures ouvrées après l’envoi réel précédent, jamais avant l’échéance et jamais après réponse humaine ou refus.\n\nJournalise sur GitHub chaque acceptation, contrôle de fil, envoi confirmé, relance, réponse, erreur, report et doublon évité avec horodatage, ID, URL et preuve observée. Ne compte jamais un clic comme un envoi. Si la sauvegarde échoue, le résultat est incertain, la session expire, le destinataire est ambigu, ou LinkedIn affiche CAPTCHA, avertissement ou restriction, arrête sans contourner et signale le blocage. Ne manipule que les pages ouvertes par cette exécution et ferme-les dès qu’elles ne servent plus. N’envoie aucun email. Le contrôle horaire ne garantit pas un déclenchement exactement dix minutes après l’acceptation.\n\nFenêtre quotidienne LinkedIn : 16:40 Europe/Paris est l’arrêt absolu des actions du jour. Si accepted_at attesté est postérieur à 16:30, ou si accepted_at est inconnu et first_observed_at est postérieur à 16:30, n’envoie aucun message ce jour-là : journalise DEFERRED_TO_NEXT_DAY_0830 et reporte toutes les actions LinkedIn restantes pour ce contact au lendemain à 08:30. À 08:30, reprends ces reports en priorité, revérifie l’identité, le fil et l’absence de réponse, puis applique la règle de délai. Ne commence ni n’envoie aucune action LinkedIn à partir de 16:40, même si une acceptation est détectée.\n\nRécupération de session LinkedIn avant toute suspension : si le navigateur cloud est hors ligne, si l’environnement n’est pas connecté, si un onglet est périmé, si la page reste vide, ou si une navigation échoue par délai technique, ne suspends pas la routine au premier incident. Ferme uniquement les onglets créés par l’exécution, puis effectue au maximum deux tentatives bornées de récupération : réacquiers ou redémarre la session du navigateur cloud, ouvre un nouvel onglet sur https://www.linkedin.com/feed/ et vérifie que le compte Yann-Emmanuel Brou est authentifié. Relis ensuite l’état GitHub et reprends à la prochaine action non confirmée, sans jamais répéter une action dont le résultat est incertain. Journalise chaque tentative, le diagnostic et le résultat.\n\nUn échec technique transitoire isolé doit produire un report journalisé, sans désactiver l’automatisation : laisse-la active pour l’exécution suivante. Ne suspends la routine qu’après l’échec des deux tentatives de récupération, ou immédiatement en cas de CAPTCHA, avertissement ou restriction LinkedIn, authentification réellement perdue nécessitant une intervention humaine, résultat d’envoi incertain, destinataire ambigu ou échec de persistance GitHub. Un redémarrage technique ne doit jamais servir à contourner une protection de LinkedIn.",
-      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Europe/Paris:20260912T083000\nRRULE:FREQ=HOURLY\nEND:VEVENT",
-      "team_id": null,
-      "timing_mode": "condition_watch",
-      "title": "Suivi prioritaire LinkedIn",
-      "updated_at": "2026-09-14T08:45:53.138332+00:00"
-    },
-    {
-      "conversation_id": "6aa4f175-2560-83eb-8423-b0c4e13f9911",
-      "default_timezone": "Europe/Paris",
-      "display_schedule": null,
       "id": "6aa3bce9e81081919c2e1080572fba48",
-      "is_enabled": true,
-      "last_run_time": "2026-09-12T06:36:26.780311+00:00",
-      "next_run_time": null,
-      "prompt": "Exécute la campagne LinkedIn de Yann-Emmanuel Brou dans le navigateur cloud authentifié, sans utiliser le connecteur LinkedIn. Lis d'abord, dans le dépôt privé yanx2014/Bank_Job_Reaseach, config/outreach_policy.json, config/campaign_runtime_state.json, docs/OUTREACH_TRACEABILITY.md, docs/OUTREACH_METRICS.md et les journaux data/outreach_batches/*linkedin*.json. Respecte les autorisations utilisateur déjà données pour les invitations sans note et les messages validés; ne redemande pas de confirmation de routine.\n\nPriorité absolue : messages initiaux échus après acceptation, puis relances échues sans réponse, puis nouvelles invitations. Vérifie les relations récemment ajoutées et les conversations suivies avant chaque lot et interromps les invitations dès qu'un message devient échu.\n\nVérifie le destinataire exact par ID et URL; aucune sélection de profils suggérés. Éligibles : email littéralement vide OU adresse confirmée inexistante par une preuve de non-remise, jamais simplement faible confiance. Ignore les invitations déjà en attente et les personnes déjà contactées. Respecte 50 invitations maximum par jour ET par 24 heures glissantes, sans note.\n\nPour une acceptation, sépare accepted_at et first_observed_at. N'invente aucune heure. Le message devient éligible dix minutes après l'acceptation attestée; si l'heure exacte manque, dix minutes écoulées depuis la première observation donnent une borne prudente. Envoie une seule fois le message validé depuis templates/message_motivation.md et les variables du contact, après vérification du fil et absence de réponse humaine. Relances 1 puis 2 via templates/follow_up_messages.md, chacune 48 heures ouvrées après l'envoi réel précédent; jamais après réponse humaine ou refus.\n\nCommence le traitement quotidien à 08:30 Europe/Paris. Après les messages prioritaires, envoie les nouvelles invitations éligibles de façon séquentielle afin que le quota soit terminé au plus tard à 13:00. Journalise sur GitHub chaque observation, envoi confirmé, erreur, report et doublon évité. Si la sauvegarde échoue, le résultat est incertain, la session expire, ou LinkedIn affiche CAPTCHA, avertissement ou restriction, arrête sans contourner. N'envoie aucun email. Après le 17 septembre 2026 à 16:00 Europe/Paris, ne démarre plus de premier contact.\n\nFenêtre quotidienne LinkedIn : 16:40 Europe/Paris est l’arrêt absolu des actions du jour. Toute acceptation dont accepted_at attesté est postérieur à 16:30, ou dont accepted_at est inconnu et first_observed_at est postérieur à 16:30, est journalisée DEFERRED_TO_NEXT_DAY_0830. Toutes les actions LinkedIn restantes pour ce contact sont reportées au lendemain à 08:30 et reprises alors en priorité après une nouvelle vérification du fil. Ne commence ni n’envoie aucune action LinkedIn à partir de 16:40.\n\nRécupération de session LinkedIn avant toute suspension : si le navigateur cloud est hors ligne, si l’environnement n’est pas connecté, si un onglet est périmé, si la page reste vide, ou si une navigation échoue par délai technique, ne suspends pas la routine au premier incident. Ferme uniquement les onglets créés par l’exécution, puis effectue au maximum deux tentatives bornées de récupération : réacquiers ou redémarre la session du navigateur cloud, ouvre un nouvel onglet sur https://www.linkedin.com/feed/ et vérifie que le compte Yann-Emmanuel Brou est authentifié. Relis ensuite l’état GitHub et reprends à la prochaine action non confirmée, sans jamais répéter une action dont le résultat est incertain. Journalise chaque tentative, le diagnostic et le résultat.\n\nUn échec technique transitoire isolé doit produire un report journalisé, sans désactiver l’automatisation : laisse-la active pour l’exécution suivante. Ne suspends la routine qu’après l’échec des deux tentatives de récupération, ou immédiatement en cas de CAPTCHA, avertissement ou restriction LinkedIn, authentification réellement perdue nécessitant une intervention humaine, résultat d’envoi incertain, destinataire ambigu ou échec de persistance GitHub. Un redémarrage technique ne doit jamais servir à contourner une protection de LinkedIn.",
-      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Europe/Paris:20260912T083000\nRRULE:FREQ=DAILY;COUNT=6\nEND:VEVENT",
-      "team_id": null,
-      "timing_mode": "exact_schedule",
-      "title": "Invitations LinkedIn 8h30",
-      "updated_at": "2026-09-14T08:45:50.499984+00:00"
+      "title": "Ancien préflight LinkedIn retiré",
+      "enabled": false,
+      "reason": "REDUNDANT_WITH_HOURLY_CONTROL"
     },
     {
-      "conversation_id": "6aa5147c-93e0-83eb-adad-5d59a58fa2e3",
-      "default_timezone": "Europe/Paris",
-      "display_schedule": null,
       "id": "6aa3bcebcff48191810a47acefb3749b",
-      "is_enabled": true,
-      "last_run_time": "2026-09-12T09:06:38.446299+00:00",
-      "next_run_time": null,
-      "prompt": "Exécute le reliquat quotidien LinkedIn de la campagne Yann-Emmanuel Brou dans le navigateur cloud authentifié, sans utiliser le connecteur LinkedIn. Lis d'abord config/outreach_policy.json, config/campaign_runtime_state.json, docs/OUTREACH_TRACEABILITY.md, docs/OUTREACH_METRICS.md et les journaux LinkedIn du dépôt privé yanx2014/Bank_Job_Reaseach.\n\nÀ 11:00, réconcilie toutes les actions déjà confirmées depuis 08:30. Priorité absolue : messages initiaux échus après acceptation, puis relances échues sans réponse, puis nouvelles invitations. Complète uniquement le reliquat nécessaire pour atteindre au maximum 50 invitations par jour et par 24 heures glissantes, sans note, et termine les nouvelles invitations avant 13:00 Europe/Paris. N'envoie rien aux profils déjà contactés, déjà en attente ou non éligibles; sont éligibles uniquement les lignes dont l'email est littéralement vide ou confirmé invalide par une preuve de non-remise.\n\nPour chaque acceptation, attends au moins dix minutes après accepted_at attesté ou, si l'heure exacte est inconnue, après first_observed_at; n'invente jamais l'heure. Vérifie le fil et l'absence de réponse avant tout message ou relance. Utilise les templates validés et arrête les relances à toute réponse humaine ou refus.\n\nJournalise chaque action et preuve dans GitHub avec verrou anti-doublon. Si une exécution est déjà active, si la persistance échoue, si l'état est incertain, si la session expire ou si LinkedIn affiche CAPTCHA, avertissement ou restriction, arrête sans contourner. Si le quota ou le stock est épuisé, n'envoie rien. N'envoie aucun email. Après le 17 septembre 2026 à 16:00 Europe/Paris, ne démarre plus de premier contact.\n\nFenêtre quotidienne LinkedIn : 16:40 Europe/Paris est l’arrêt absolu des actions du jour. Toute acceptation dont accepted_at attesté est postérieur à 16:30, ou dont accepted_at est inconnu et first_observed_at est postérieur à 16:30, est journalisée DEFERRED_TO_NEXT_DAY_0830. Toutes les actions LinkedIn restantes pour ce contact sont reportées au lendemain à 08:30 et reprises alors en priorité après une nouvelle vérification du fil. Ne commence ni n’envoie aucune action LinkedIn à partir de 16:40.\n\nRécupération de session LinkedIn avant toute suspension : si le navigateur cloud est hors ligne, si l’environnement n’est pas connecté, si un onglet est périmé, si la page reste vide, ou si une navigation échoue par délai technique, ne suspends pas la routine au premier incident. Ferme uniquement les onglets créés par l’exécution, puis effectue au maximum deux tentatives bornées de récupération : réacquiers ou redémarre la session du navigateur cloud, ouvre un nouvel onglet sur https://www.linkedin.com/feed/ et vérifie que le compte Yann-Emmanuel Brou est authentifié. Relis ensuite l’état GitHub et reprends à la prochaine action non confirmée, sans jamais répéter une action dont le résultat est incertain. Journalise chaque tentative, le diagnostic et le résultat.\n\nUn échec technique transitoire isolé doit produire un report journalisé, sans désactiver l’automatisation : laisse-la active pour l’exécution suivante. Ne suspends la routine qu’après l’échec des deux tentatives de récupération, ou immédiatement en cas de CAPTCHA, avertissement ou restriction LinkedIn, authentification réellement perdue nécessitant une intervention humaine, résultat d’envoi incertain, destinataire ambigu ou échec de persistance GitHub. Un redémarrage technique ne doit jamais servir à contourner une protection de LinkedIn.",
-      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Europe/Paris:20260912T110000\nRRULE:FREQ=DAILY;COUNT=6\nEND:VEVENT",
-      "team_id": null,
-      "timing_mode": "exact_schedule",
-      "title": "Reliquat LinkedIn 11h",
-      "updated_at": "2026-09-14T08:45:48.451783+00:00"
+      "title": "Reliquat LinkedIn retiré",
+      "enabled": false,
+      "reason": "OBSOLETE_11_00_AND_13_00_LOGIC"
     }
   ],
-  "runtime_state_file": "config/campaign_runtime_state.json",
-  "standing_authorization": {
-    "recorded_at": "2026-09-11T15:06:24+02:00",
-    "rule": "Pas de nouvelle confirmation de routine pour les messages initiaux ou relances validés lorsque toutes les conditions d'identité, de fil, de délai et d'absence de réponse sont réunies.",
-    "exceptions": [
-      "CAPTCHA",
-      "restriction ou avertissement LinkedIn",
-      "perte de session",
-      "destinataire ambigu",
-      "état d'envoi incertain",
-      "réponse humaine ou refus",
-      "échec de sauvegarde GitHub"
-    ]
-  },
-  "daily_action_window": {
-    "timezone": "Europe/Paris",
-    "acceptance_same_day_cutoff_exclusive": "16:30",
-    "daily_action_deadline_exclusive": "16:40",
-    "deferred_resume_at": "08:30",
-    "deferred_event_type": "DEFERRED_TO_NEXT_DAY_0830"
-  },
-  "last_runtime_blocker": {
-    "observed_at": "2026-09-12T08:34:40+02:00",
-    "automation_id": "6aa3bce9e81081919c2e1080572fba48",
-    "code": "ACTION_TIME_CONFIRMATION_REQUIRED_BY_BROWSER_SAFETY",
-    "effect": "AUTOMATION_DISABLED_NO_EXTERNAL_ACTION_PERFORMED",
-    "evidence_file": "data/outreach_batches/2026-09-12_linkedin_execution.json"
-  },
-  "last_browser_reconnect_attempt": {
-    "at": "2026-09-14T10:46:22+02:00",
-    "result": "SUCCESS_AUTHENTICATED_LINKEDIN_FEED_VERIFIED",
-    "detail": "Session cloud redémarrée; accès authentifié au fil LinkedIn de Yann-Emmanuel Brou confirmé; onglet de contrôle fermé.",
-    "priority_automation_enabled": true
-  },
-  "browser_recovery_policy": {
+  "recovery": {
     "max_attempts_per_run": 2,
-    "transient_failure_action": "RESTART_SESSION_AND_RETRY_THEN_DEFER_WITH_AUTOMATION_ENABLED",
-    "suspend_only_for": [
-      "RECOVERY_FAILED_AFTER_TWO_ATTEMPTS",
+    "self_disable_on_incident": false,
+    "stop_on": [
       "CAPTCHA",
-      "LINKEDIN_WARNING_OR_RESTRICTION",
-      "AUTHENTICATION_REQUIRES_HUMAN_INTERVENTION",
-      "AMBIGUOUS_RECIPIENT_OR_SEND_RESULT",
-      "GITHUB_PERSISTENCE_FAILURE"
+      "PLATFORM_RESTRICTION",
+      "AUTHENTICATION_REQUIRED",
+      "AMBIGUOUS_RECIPIENT",
+      "UNCERTAIN_SEND",
+      "PERSISTENCE_FAILURE"
     ]
   }
 }
