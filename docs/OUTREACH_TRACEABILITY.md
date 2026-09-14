@@ -569,3 +569,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Outlook : aucun élément strictement plus récent que `2026-09-14T11:36:56Z`; la suspension automatique de BANK-034 jusqu’au 29 septembre reste inchangée.
 - Échéances ouvrées : aucune relance due avant le 15 septembre 2026. Aucun verrou idempotent acquis, aucun brouillon créé, aucun message envoyé et aucun lien ouvert.
 - Curseur Gmail avancé à `1a09fe2ba986ce34`, historique `9087185`; curseur Outlook inchangé.
+
+
+## 2026-09-14T16:20:00+02:00 — Session Gmail immédiate et réconciliation
+
+- 25 nouveaux emails Gmail ont été envoyés et confirmés individuellement, avec CV adapté et sans doublon détecté : BANK-052, BANK-054, BANK-056, BANK-057, BANK-066, BANK-075, BANK-085, BANK-086, BANK-090, BANK-092, BANK-095, BANK-100, BANK-101, BANK-105, BANK-109, BANK-111, BANK-117, BANK-124, BANK-125, BANK-136, BANK-144, BANK-146, BANK-149, BANK-150, BANK-155.
+- Compteurs du jour après envoi : Gmail 40 sortants observés au total, dont 36 premiers contacts externes de campagne ; Outlook 10 premiers contacts ; combiné 50 sortants. La session respecte le maximum de 25 nouveaux emails, 50 par boîte et 100 combinés.
+- BANK-109 — Charlie Ferreux : réponse automatique reçue à 16:16:54 Europe/Paris, absence jusqu’au 15 septembre ; redirections indiquées vers Brice Delsaut et Julien Pringuay. Classement Gmail appliqué : Campagne/Absence automatique + Campagne/Redirection. Aucune réponse humaine comptée ; relances de BANK-109 suspendues jusqu’au 16 septembre.
+- Aucun nouveau retour Outlook après l’absence automatique déjà classée de BANK-034. Aucune nouvelle réponse humaine par email.
+- Automatisations refondues : sessions email 08:30/09:30/10:30/11:30 avec objectifs cumulatifs 25/50/75/100 ; contrôles Gmail, Outlook et email horaires ; actions LinkedIn horaires ; clôture 16:45 ; arrêt absolu 17:30. Ancien lot 14:40 et reliquat LinkedIn 11:00 retirés.
+- LinkedIn : quatre relations de 1er niveau vérifiées et éligibles (BANK-206, BANK-213, BANK-235, BANK-175), ainsi que cinq profils de la file email invalide. Aucun texte saisi, message ou invitation envoyé : confirmation navigateur au moment de l’action encore requise.
