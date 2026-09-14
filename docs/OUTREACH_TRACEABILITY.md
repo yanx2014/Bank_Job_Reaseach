@@ -540,5 +540,5 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Gmail : BANK-041 à BANK-050 confirmés dans Envoyés entre 12:06:39 et 12:11:43, avec le CV attendu. BANK-046 et BANK-047 ont produit un rebond permanent 550 5.1.10 ; leurs séquences email sont arrêtées individuellement et ils sont ajoutés à la file LinkedIn sans doublon.
 - Outlook : BANK-031 à BANK-040 confirmés dans Envoyés avec pièce jointe. BANK-032 à BANK-040 ont été envoyés pendant cette reprise ; aucun résultat ambigu ne subsiste après l’indexation du dossier Envoyés.
 - La variante CV Paiements de BANK-034 a été corrigée avant l’envoi : rôle Technfirms « Responsable stratégie – entrepreneur individuel », dates Safran « oct. 2023 – sept. 2025 », retrait des formulations non validées et centres d’intérêt limités à « Football, jeux de société ». PDF A4 d’une page vérifié visuellement.
-- Compteurs du jour : premiers messages Gmail / Outlook = 10 / 10 ; tous messages sortants observés = 14 / 10. Canal email OPEN ; aucune pause globale liée aux rebonds.
+- Compteurs du jour : premiers messages Gmail / Outlook = 10 / 10 ; tous messages sortants observés = 15 / 10. Canal email OPEN ; aucune pause globale liée aux rebonds.
 - Prochaine relance des nouveaux messages : pas avant le 16 septembre 2026, sous réserve d’absence de réponse, refus, absence active ou rebond.
