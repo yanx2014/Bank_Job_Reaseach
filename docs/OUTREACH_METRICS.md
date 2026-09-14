@@ -1,8 +1,8 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 13 septembre 2026 à 21 h 15 (Europe/Paris)**  
-**Phase : montée en charge — jour 3**
+**Dernière mise à jour : 14 septembre 2026 à 9 h 49 (Europe/Paris)**  
+**Phase : montée en charge — jour 4**
 
 ## Vue d’ensemble
 
@@ -12,8 +12,8 @@
 | Emails initiaux envoyés | 30 | 30 / 500 (6,0 %) |
 | Invitations LinkedIn envoyées | 50 | 50 / 500 (10,0 %) |
 | Contacts ayant reçu un vrai message | 37 | 37 / 500 (7,4 %) |
-| Réponses reçues | 2 | 2 / 37 (5,4 %) |
-| Mises en relation / redirections obtenues | 0 | 0 / 2 réponses humaines (0,0 %) |
+| Réponses reçues | 3 | 3 / 37 (8,1 %) |
+| Mises en relation / redirections obtenues | 1 | 1 / 3 réponses humaines (33,3 %) |
 | Entretiens obtenus | 0 | 0,0 % des messages |
 
 > Une invitation LinkedIn compte comme un contact approché, mais pas comme un message. Le message de motivation ne sera envoyé qu’après acceptation.
@@ -24,10 +24,10 @@
 |---|---:|---:|
 | Emails initiaux envoyés — Gmail / Outlook | 20 / 10 | 30 envois confirmés cumulés |
 | Rebonds permanents confirmés — Gmail / Outlook | 5 / 2 | 25,0 % / 20,0 % ; 7 / 30 au total (23,3 %) |
-| Réponses | 0 | 0,0 % |
+| Réponses | 1 | 1 / 30 (3,3 %) |
 | Réponses positives | 0 | 0,0 % |
 | Réponses négatives | 0 | 0,0 % |
-| Redirections vers un recruteur ou manager | 0 | 0,0 % |
+| Redirections vers un recruteur ou manager | 1 | 1 / 30 (3,3 %) |
 | Follow-up 1 envoyés | 0 | 0,0 % |
 | Follow-up 2 envoyés | 0 | 0,0 % |
 
@@ -129,9 +129,9 @@ Les 10 emails Gmail et les 5 invitations LinkedIn du pilote sont inclus dans la 
 | Résultat | Nombre |
 |---|---:|
 | Réponses positives | 1 |
-| Réponses neutres ou informatives | 0 |
+| Réponses neutres ou informatives | 1 |
 | Réponses négatives | 0 |
-| Redirections vers la bonne personne | 0 |
+| Redirections vers la bonne personne | 1 |
 | Appels ou échanges obtenus | 1 |
 | Entretiens obtenus | 0 |
 | Opportunités concrètes identifiées | 0 |
@@ -633,3 +633,12 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Message `1a09d3378d0d19b0` : newsletter promotionnelle de conseils relationnels hors campagne bancaire ; décision `EXCLUDED_NON_CAMPAIGN`.
 - Effet séquence `NONE` ; métriques de campagne inchangées ; aucun lien ouvert.
 - Le curseur Gmail avance au message `1a09d3378d0d19b0`, historique `9079679` ; Outlook non consulté.
+
+
+## Mise à jour — 14 septembre 2026 à 9 h 49
+
+- BANK-027 — Arnaud Garnier : réponse humaine classée `REDIRECTION` ; le destinataire indique une erreur de personne et recommande `arnaud.g.garnier@bnpparibas.com` côté Risks.
+- Message Gmail `1a09ec85ab0ff95e`, fil `1a094d0aed57527c` ; les relances du destinataire initial sont arrêtées définitivement.
+- Aucun contact automatique du nouvel email indiqué ; revue préalable obligatoire.
+- Relances dues : Gmail / Outlook = `0 / 0`. Prochaine échéance : 15 septembre 2026.
+- Les autres séquences restent ouvertes ; les sept rebonds permanents n’entraînent aucune pause globale.
