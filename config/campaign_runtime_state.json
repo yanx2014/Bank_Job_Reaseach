@@ -1,6 +1,6 @@
 {
   "version": "1.8",
-  "updated_at": "2026-09-14T14:27:00Z",
+  "updated_at": "2026-09-14T14:28:00Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -1665,6 +1665,13 @@
       "id": "6aa80429c3948191b0eafd318ccc5453",
       "enabled": true,
       "schedule": "hourly from 08:00 Europe/Paris through 2026-09-17"
+    },
+    "one_time_catchup_2026_09_14": {
+      "title": "Rattrapage Gmail 17h15",
+      "enabled": true,
+      "max_new": 10,
+      "scheduled_for": "2026-09-14T17:15:00+02:00",
+      "hard_stop": "2026-09-14T17:30:00+02:00"
     }
   },
   "email_sequence_suspensions": [
