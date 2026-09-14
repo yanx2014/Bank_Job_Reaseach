@@ -1,6 +1,6 @@
 {
-  "version": "1.3",
-  "updated_at": "2026-09-14T08:23:12.000Z",
+  "version": "1.7",
+  "updated_at": "2026-09-14T10:30:14+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -27,7 +27,7 @@
     "gmail_hard_bounces_confirmed": 0
   },
   "linkedin": {
-    "status": "BLOCKED_CLOUD_BROWSER_UNAVAILABLE",
+    "status": "RECONNECT_RETRY_ENABLED_CURRENT_ENVIRONMENT_UNAVAILABLE",
     "pending_priority_initial_messages": [
       {
         "contact_id": "BANK-206",
@@ -94,9 +94,9 @@
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
-      "enabled": false,
+      "enabled": true,
       "disabled_at": "2026-09-14T10:23:12+02:00",
-      "reason": "Exécution sans accès au navigateur cloud authentifié; suspension de cette routine pour éviter des tentatives aveugles. Aucun message, aucune invitation et aucune saisie."
+      "reason": "Réactivée à la demande de Yann pour retenter automatiquement la connexion au navigateur cloud."
     },
     "user_intervention_required_for": [
       "CAPTCHA_OR_PLATFORM_RESTRICTION",
@@ -284,7 +284,15 @@
       "tab_closed_after_check": true,
       "unrelated_existing_tabs_touched": false
     },
-    "last_reconciled_at": "2026-09-13T19:15:51.000Z"
+    "last_reconciled_at": "2026-09-13T19:15:51.000Z",
+    "browser_reconnect": {
+      "attempted_at": "2026-09-14T10:30:14+02:00",
+      "connected": false,
+      "blocker": "exec-server initialize handshake timed out; browser-control capability absent in this execution",
+      "browser_pages_opened": 0,
+      "browser_pages_manipulated": 0,
+      "next_action": "La routine horaire prioritaire réactivée retentera la connexion dans une nouvelle exécution."
+    }
   },
   "idempotency": {
     "key_fields": [
