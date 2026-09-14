@@ -1,18 +1,26 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 14 septembre 2026 à 13 h 28 (Europe/Paris)**  
+**Dernière mise à jour : 14 septembre 2026 à 16 h 20 (Europe/Paris)**  
 **Phase : montée en charge — jour 4**
+
+## Point opérationnel du 14 septembre
+
+- Gmail : **40 sortants observés aujourd’hui**, dont **36 premiers contacts externes de campagne**.
+- Outlook : **10 premiers contacts confirmés aujourd’hui**.
+- Total combiné du jour : **50 / 100** ; plafond par boîte respecté (Gmail 40 / 50, Outlook 10 / 50).
+- Réponse nouvelle : BANK-109, **absence automatique avec redirection** ; aucune nouvelle réponse humaine.
+- LinkedIn : **0 invitation et 0 message envoyés aujourd’hui** à ce stade ; quatre messages éligibles et cinq invitations à emails invalides sont prêts mais attendent la confirmation navigateur au moment de l’action.
 
 ## Vue d’ensemble
 
 | Indicateur | Résultat | Comparaison au total |
 |---|---:|---:|
-| Contacts approchés, tous canaux | 77 | 77 / 500 (15,4 %) |
-| Emails initiaux envoyés | 31 | 31 / 500 (6,2 %) |
+| Contacts approchés, tous canaux | 122 | 122 / 500 (24,4 %) |
+| Emails initiaux envoyés | 76 | 76 / 500 (15,2 %) |
 | Invitations LinkedIn envoyées | 50 | 50 / 500 (10,0 %) |
-| Contacts ayant reçu un vrai message | 38 | 38 / 500 (7,6 %) |
-| Réponses reçues | 3 | 3 / 38 (7,9 %) |
+| Contacts ayant reçu un vrai message | 83 | 83 / 500 (16,6 %) |
+| Réponses reçues | 3 | 3 / 83 (3,6 %) |
 | Mises en relation / redirections obtenues | 1 | 1 / 3 réponses humaines (33,3 %) |
 | Entretiens obtenus | 0 | 0,0 % des messages |
 
@@ -22,12 +30,12 @@
 
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
-| Emails initiaux envoyés — Gmail / Outlook | 20 / 11 | 31 envois confirmés cumulés |
+| Emails initiaux envoyés — Gmail / Outlook | 56 / 20 | 76 envois confirmés cumulés |
 | Rebonds permanents confirmés — Gmail / Outlook | 5 / 2 | 25,0 % / 18,2 % ; 7 / 31 au total (22,6 %) |
-| Réponses | 1 | 1 / 31 (3,2 %) |
+| Réponses | 1 | 1 / 76 (1,3 %) |
 | Réponses positives | 0 | 0,0 % |
 | Réponses négatives | 0 | 0,0 % |
-| Redirections vers un recruteur ou manager | 1 | 1 / 31 (3,2 %) |
+| Redirections vers un recruteur ou manager | 2 | 2 / 76 (2,6 %) |
 | Follow-up 1 envoyés | 0 | 0,0 % |
 | Follow-up 2 envoyés | 0 | 0,0 % |
 
@@ -89,7 +97,7 @@ Après acceptation : les messages initiaux échus sont prioritaires sur les invi
 
 ## Capacité et échéance
 
-**Échéance des contacts initiaux : jeudi 17 septembre 2026 à 16 h, heure de Paris.**
+**Échéance des contacts initiaux : jeudi 17 septembre 2026 à 17 h 30, heure de Paris.**
 
 La base contient **418 lignes avec email** et **82 lignes avec une adresse email vide**. Routage initial : 418 par email et 82 par LinkedIn. Les adresses confirmées invalides après envoi basculent aussi dans la file LinkedIn, sans effacer leur Email source.
 
@@ -110,10 +118,10 @@ Les 10 emails Gmail et les 5 invitations LinkedIn du pilote sont inclus dans la 
 
 ### Heures d’envoi retenues
 
-- Email en semaine : 08 h 20, 09 h 20, 10 h 20, 13 h 40 et 14 h 40.
+- Email : 08 h 30, 09 h 30, 10 h 30 et 11 h 30, maximum 25 nouveaux envois par session, objectifs cumulatifs 25/50/75/100.
 - Email samedi : 09 h 30 et 10 h 45.
 - Email dimanche : 17 h 30, 18 h 30, 19 h 30 et 20 h 30.
-- LinkedIn : chaque jour, y compris le week-end, démarrage à 8 h 30 et contrôle du reliquat à 11 h ; toutes les nouvelles invitations doivent être terminées avant 13 h (Europe/Paris). Objectif 50 invitations/jour, invitations déjà envoyées incluses, limité au stock éligible et aux restrictions de la plateforme.
+- LinkedIn : lot principal à 08 h 30 puis contrôle horaire à partir de 09 h ; arrêt des actions sortantes à 17 h 30 (acceptations à partir de 17 h 20 reportées). Objectif maximum 50 invitations/jour et sur 24 h, limité au stock éligible et aux restrictions de la plateforme.
 - Les envois Gmail et Outlook sont séquentiels, jamais simultanés.
 
 ### Protections obligatoires
