@@ -1,6 +1,6 @@
 {
   "version": "1.8",
-  "updated_at": "2026-09-14T14:28:00Z",
+  "updated_at": "2026-09-14T14:36:00Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -20,51 +20,25 @@
     "email_sent_outlook": 10,
     "linkedin_invitations_sent": 0,
     "linkedin_acceptances_confirmed": 1,
-    "linkedin_initial_messages_sent": 0,
+    "linkedin_initial_messages_sent": 2,
     "unique_contacts_approached": 46,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 2
   },
   "linkedin": {
-    "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+    "status": "BLOCKED_TECHNICAL_DRAFT_PRESERVED",
     "pending_priority_initial_messages": [
-      {
-        "contact_id": "BANK-206",
-        "name": "Anouar KOUROUT",
-        "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
-        "accepted_at": null,
-        "first_observed_at": "2026-09-11T21:17:30+02:00",
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
-        "resume_at": "2026-09-12T08:30:00+02:00",
-        "reason": "Identity, exact campaign URL, first-level relationship, empty compose thread and elapsed minimum delay reverified live on 2026-09-14. No text entered and no message sent because action-time confirmation is mandatory for the external communication.",
-        "last_checked_at": "2026-09-14T11:08:53+02:00",
-        "relation_confirmed": true,
-        "thread_empty": true
-      },
-      {
-        "contact_id": "BANK-213",
-        "name": "Divyanshu Gupta",
-        "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
-        "accepted_at": null,
-        "first_observed_at": "2026-09-11T21:17:30+02:00",
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
-        "resume_at": "2026-09-12T08:30:00+02:00",
-        "reason": "Identity, exact campaign URL, first-level relationship, empty compose thread and elapsed minimum delay reverified live on 2026-09-14. No text entered and no message sent because action-time confirmation is mandatory for the external communication.",
-        "last_checked_at": "2026-09-14T11:08:53+02:00",
-        "relation_confirmed": true,
-        "thread_empty": true
-      },
       {
         "contact_id": "BANK-235",
         "name": "Sonia IMREK",
         "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
         "accepted_at": null,
         "first_observed_at": "2026-09-13T21:15:51+02:00",
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+        "status": "DRAFT_PRESERVED_SEND_NOT_CONFIRMED",
         "resume_at": "2026-09-14T08:30:00+02:00",
-        "reason": "Identity, exact campaign URL, first-level relationship, empty compose thread and elapsed minimum delay reverified live on 2026-09-14. No text entered and no message sent because action-time confirmation is mandatory for the external communication.",
-        "last_checked_at": "2026-09-14T11:08:53+02:00",
+        "reason": "LinkedIn a conservé le texte dans le brouillon après deux clics sémantiques sur Envoyer; aucun message envoyé n’apparaît dans un second contrôle du fil. Erreur React observée. Ne pas retenter avant réconciliation explicite du brouillon.",
+        "last_checked_at": "2026-09-14T16:35:00+02:00",
         "relation_confirmed": true,
         "thread_empty": true
       },
@@ -74,11 +48,11 @@
         "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
         "accepted_at": null,
         "first_observed_at": "2026-09-14T10:57:00+02:00",
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+        "status": "READY_NOT_ATTEMPTED_AFTER_TECHNICAL_STOP",
         "earliest_safe_message_at": "2026-09-14T11:07:00+02:00",
         "relation_confirmed": true,
         "reason": "Identity, exact campaign URL, first-level relationship, empty compose thread and elapsed minimum delay reverified live on 2026-09-14. No text entered and no message sent because action-time confirmation is mandatory for the external communication.",
-        "last_checked_at": "2026-09-14T11:08:53+02:00",
+        "last_checked_at": "2026-09-14T16:35:00+02:00",
         "thread_empty": true
       }
     ],
@@ -88,28 +62,31 @@
     "last_preflight_at": "2026-09-14T16:18:00+02:00",
     "last_preflight_result": {
       "recipients_due": [
-        "BANK-206",
-        "BANK-213",
         "BANK-235",
         "BANK-175"
       ],
-      "initial_messages_due": 4,
+      "initial_messages_due": 2,
       "followups_due": 0,
       "browser_available": true,
       "linkedin_authenticated_as": "Yann-Emmanuel Brou",
-      "live_identity_and_first_degree_recheck_completed": true,
-      "invalid_email_invitation_queue_rechecked": [
+      "messages_sent": 2,
+      "confirmed_sends": [
+        "BANK-206",
+        "BANK-213"
+      ],
+      "invitations_sent": 0,
+      "draft_preserved": "BANK-235",
+      "not_attempted_after_stop": [
+        "BANK-175",
         "BANK-023",
         "BANK-026",
         "BANK-030",
         "BANK-046",
         "BANK-047"
       ],
-      "messages_sent": 0,
-      "invitations_sent": 0,
-      "text_entered": false,
-      "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED_FOR_BROWSER_COMMUNICATION",
-      "safety_signal_detected": false
+      "blocker": "LINKEDIN_REACT_ERROR_DRAFT_PRESERVED_SEND_NOT_CONFIRMED",
+      "safety_signal_detected": false,
+      "stop_reason": "No duplicate retry after uncertain browser state."
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
@@ -148,6 +125,20 @@
         "confirmed_at": "2026-09-11T13:06:24.584Z",
         "displayed_send_time": "13:05",
         "displayed_timezone_attested": false
+      },
+      {
+        "contact_id": "BANK-206",
+        "name": "Anouar KOUROUT",
+        "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
+        "confirmed_at": "2026-09-14T16:32:00+02:00",
+        "displayed_send_time": "16:32"
+      },
+      {
+        "contact_id": "BANK-213",
+        "name": "Divyanshu Gupta",
+        "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
+        "confirmed_at": "2026-09-14T16:33:00+02:00",
+        "displayed_send_time": "16:33"
       }
     ],
     "standing_send_authorization": {
@@ -335,6 +326,16 @@
       "browser_pages_opened": 1,
       "browser_pages_manipulated": 1,
       "next_action": "Resume only in an interactive supervised run able to provide action-time confirmation, starting from GitHub state and rechecking each thread."
+    },
+    "action_time_authorization_2026_09_14": {
+      "confirmed": true,
+      "confirmed_at": "2026-09-14T16:30:00+02:00",
+      "scope": [
+        "all campaign LinkedIn messages",
+        "campaign invitations without note",
+        "campaign email sends"
+      ],
+      "note": "Autorisation utilisée pour cette exécution interactive; les protections de plateforme et les contrôles d’identité restent applicables."
     }
   },
   "idempotency": {
