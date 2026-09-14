@@ -642,3 +642,13 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Aucun contact automatique du nouvel email indiqué ; revue préalable obligatoire.
 - Relances dues : Gmail / Outlook = `0 / 0`. Prochaine échéance : 15 septembre 2026.
 - Les autres séquences restent ouvertes ; les sept rebonds permanents n’entraînent aucune pause globale.
+
+
+## Point de contrôle LinkedIn — 14 septembre 2026 à 11:08 (Europe/Paris)
+
+- Nouveaux messages LinkedIn confirmés dans ce contrôle : **0**.
+- Nouvelles invitations LinkedIn confirmées dans ce contrôle : **0**.
+- Acceptations prêtes pour message initial : **4** — BANK-206, BANK-213, BANK-235 et BANK-175.
+- Réponses humaines nouvelles : **0** ; relances échues : **0**.
+- Les compteurs cumulés restent inchangés : aucune action externe n’a été comptée sans preuve d’envoi visible.
+- Blocage : confirmation au moment précis de l’envoi indisponible dans l’exécution non interactive ; aucun signal de sécurité LinkedIn et aucune perte de session.
