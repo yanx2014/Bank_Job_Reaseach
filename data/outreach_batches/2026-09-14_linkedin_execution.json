@@ -4,7 +4,7 @@
   "campaign": "yanx2014/Bank_Job_Reaseach",
   "timezone": "Europe/Paris",
   "started_at": "2026-09-14T10:57:00+02:00",
-  "completed_at": null,
+  "completed_at": "2026-09-14T10:58:58+02:00",
   "mode": "cloud_browser_authenticated_no_linkedin_connector",
   "priority_order": [
     "INITIAL_MESSAGES_DUE",
@@ -114,10 +114,20 @@
       "text_entered": false,
       "messages_sent": 0,
       "result": "Preflight complete; browser safety requires confirmation immediately before transmitting messages containing Yann's professional background and telephone number."
+    },
+    {
+      "type": "ACTION_TIME_CONFIRMATION_NOT_RECEIVED",
+      "at": "2026-09-14T10:58:58+02:00",
+      "affected_contacts": [
+        "BANK-206",
+        "BANK-213",
+        "BANK-235"
+      ],
+      "result": "Confirmation control returned no user selection; no text entered and no message sent. Temporary reservations released; automations remain enabled."
     }
   ],
   "result": {
-    "status": "PREFLIGHT_COMPLETE_AWAITING_ACTION_TIME_CONFIRMATION",
+    "status": "BLOCKED_ACTION_TIME_CONFIRMATION_NOT_RECEIVED",
     "initial_messages_due": 3,
     "new_acceptances_waiting_delay": 1,
     "followups_due": 0,
@@ -126,7 +136,13 @@
     "text_entered": false,
     "captcha_or_platform_warning_observed": false,
     "session_authenticated": true,
-    "tab_opened_by_run": "3",
-    "unrelated_existing_tabs_touched": false
+    "tabs_opened_by_run": [
+      "3"
+    ],
+    "tabs_closed_by_run": [
+      "3"
+    ],
+    "unrelated_existing_tabs_touched": false,
+    "automations_left_enabled": true
   }
 }
