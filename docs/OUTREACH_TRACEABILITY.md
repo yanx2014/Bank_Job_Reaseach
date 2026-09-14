@@ -399,3 +399,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Décision unique : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN` ; aucune catégorie de retour de campagne attribuée.
 - Effet séquence : `NONE` ; effet métriques : `NONE`. Le curseur Gmail avance à `1a09d3378d0d19b0` / `9079679`.
 - Aucun lien de masterclass, de rendez-vous, de désinscription ou de vérification ouvert ; Outlook non consulté.
+
+
+## 2026-09-14T09:49:51+02:00 — Réconciliation des relances email
+
+- Gmail : réponse réelle `1a09ec85ab0ff95e`, fil `1a094d0aed57527c`, historique `9080425`, reçue le `2026-09-14T07:18:29Z` de GARNIER Arnaud <arnaud.garnier@bnpparibas.com>.
+- Correspondance : BANK-027 — Arnaud Garnier — message initial Gmail confirmé le 12 septembre 2026 à 08:51:40Z, objet « Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU ».
+- Contenu utile : le destinataire signale une erreur de personne et oriente vers son homonyme travaillant à la fonction Risks de BNP Paribas, `arnaud.g.garnier@bnpparibas.com`.
+- Classement unique : `REDIRECTION`, réponse humaine. Effet : `EMAIL_FOLLOWUPS_STOPPED` pour BANK-027 ; aucun contact automatique du nouvel email fourni.
+- Idempotence : identifiant de retour `1a09ec85ab0ff95e` enregistré ; aucun verrou d’envoi acquis, car aucune relance n’est due et aucun message n’a été envoyé.
+- Outlook : aucun nouveau retour de campagne depuis le curseur `2026-09-14T07:03:57Z`; le message Dropcontact à 07:30Z est hors campagne.
+- Relances dues : Gmail / Outlook = `0 / 0`; prochaine échéance le 15 septembre 2026. Les autres séquences restent ouvertes et aucun taux global de rebond ne les suspend.
+- Aucun lien de vérification ouvert.
