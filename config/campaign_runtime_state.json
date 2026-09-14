@@ -1,6 +1,6 @@
 {
   "version": "1.7",
-  "updated_at": "2026-09-14T10:30:14+02:00",
+  "updated_at": "2026-09-14T08:30:17.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -27,7 +27,7 @@
     "gmail_hard_bounces_confirmed": 0
   },
   "linkedin": {
-    "status": "RECONNECT_RETRY_ENABLED_CURRENT_ENVIRONMENT_UNAVAILABLE",
+    "status": "BLOCKED_CLOUD_BROWSER_ENVIRONMENT_OFFLINE",
     "pending_priority_initial_messages": [
       {
         "contact_id": "BANK-206",
@@ -72,7 +72,7 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-14T10:23:12+02:00",
+    "last_preflight_at": "2026-09-14T10:30:17+02:00",
     "last_preflight_result": {
       "recipients_due": [
         "BANK-206 — Anouar KOUROUT — https://www.linkedin.com/in/anouar-kourout-37101b76/",
@@ -81,22 +81,24 @@
       ],
       "initial_messages_due": 3,
       "followups_due": 0,
+      "browser_connection_attempts": 2,
       "browser_available": false,
       "live_identity_relation_and_thread_recheck_completed": false,
       "linkedin_connector_used": false,
       "messages_sent": 0,
       "invitations_sent": 0,
       "text_entered": false,
-      "blocker": "CLOUD_BROWSER_CAPABILITY_UNAVAILABLE",
-      "result": "THREE_INITIAL_MESSAGES_REMAIN_PENDING_NO_EXTERNAL_ACTION",
+      "blocker": "CLOUD_BROWSER_ENVIRONMENT_OFFLINE",
+      "provider_error": "Environment is not connected",
+      "result": "RECONNECT_FAILED_THREE_INITIAL_MESSAGES_REMAIN_PENDING_NO_EXTERNAL_ACTION",
       "tabs_opened_and_closed_by_run": [],
       "unrelated_existing_tabs_touched": false
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
-      "enabled": true,
-      "disabled_at": "2026-09-14T10:23:12+02:00",
-      "reason": "Réactivée à la demande de Yann pour retenter automatiquement la connexion au navigateur cloud."
+      "enabled": false,
+      "disabled_at": "2026-09-14T10:31:24+02:00",
+      "reason": "Deux tentatives de connexion au navigateur cloud ont échoué avant toute ouverture de page; routine suspendue pour éviter des tentatives aveugles répétées."
     },
     "user_intervention_required_for": [
       "CAPTCHA_OR_PLATFORM_RESTRICTION",
