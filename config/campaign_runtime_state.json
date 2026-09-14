@@ -1,6 +1,6 @@
 {
   "version": "1.7",
-  "updated_at": "2026-09-14T11:36:30Z",
+  "updated_at": "2026-09-14T11:41:00Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -1278,5 +1278,42 @@
       "added_at": "2026-09-14T12:16:00+02:00",
       "status": "QUEUED_NO_INVITATION_SENT_THIS_RUN"
     }
-  ]
+  ],
+  "email_initial_automations": {
+    "status": "ENABLED",
+    "updated_at": "2026-09-14T13:41:00+02:00",
+    "architecture": "five_exact_daily_tasks_with_shared_github_idempotency",
+    "slots": [
+      "08:20",
+      "09:20",
+      "10:20",
+      "13:40",
+      "14:40"
+    ],
+    "active_through": "2026-09-16",
+    "standing_authorization_applied": true,
+    "transient_indexing_delay_does_not_disable_tasks": true,
+    "confirmed_exclusions": [
+      "BANK-031",
+      "BANK-032",
+      "BANK-033",
+      "BANK-034",
+      "BANK-035",
+      "BANK-036",
+      "BANK-037",
+      "BANK-038",
+      "BANK-039",
+      "BANK-040",
+      "BANK-041",
+      "BANK-042",
+      "BANK-043",
+      "BANK-044",
+      "BANK-045",
+      "BANK-046",
+      "BANK-047",
+      "BANK-048",
+      "BANK-049",
+      "BANK-050"
+    ]
+  }
 }
