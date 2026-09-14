@@ -1,6 +1,6 @@
 {
   "version": "1.7",
-  "updated_at": "2026-09-14T08:58:58.334Z",
+  "updated_at": "2026-09-14T09:08:53.081Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -27,7 +27,7 @@
     "gmail_hard_bounces_confirmed": 0
   },
   "linkedin": {
-    "status": "OPEN_AWAITING_ACTION_TIME_CONFIRMATION",
+    "status": "BLOCKED_ACTION_TIME_CONFIRMATION_REQUIRED",
     "pending_priority_initial_messages": [
       {
         "contact_id": "BANK-206",
@@ -37,8 +37,8 @@
         "first_observed_at": "2026-09-11T21:17:30+02:00",
         "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
         "resume_at": "2026-09-12T08:30:00+02:00",
-        "reason": "Live preflight passed on 2026-09-14; action-time confirmation produced no user selection, so no text was entered and no message was sent.",
-        "last_checked_at": "2026-09-14T10:57:00+02:00",
+        "reason": "Identity, exact campaign URL, first-level relationship, empty compose thread and elapsed minimum delay reverified live on 2026-09-14. No text entered and no message sent because action-time confirmation is mandatory for the external communication.",
+        "last_checked_at": "2026-09-14T11:08:53+02:00",
         "relation_confirmed": true,
         "thread_empty": true
       },
@@ -50,8 +50,8 @@
         "first_observed_at": "2026-09-11T21:17:30+02:00",
         "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
         "resume_at": "2026-09-12T08:30:00+02:00",
-        "reason": "Live preflight passed on 2026-09-14; action-time confirmation produced no user selection, so no text was entered and no message was sent.",
-        "last_checked_at": "2026-09-14T10:57:00+02:00",
+        "reason": "Identity, exact campaign URL, first-level relationship, empty compose thread and elapsed minimum delay reverified live on 2026-09-14. No text entered and no message sent because action-time confirmation is mandatory for the external communication.",
+        "last_checked_at": "2026-09-14T11:08:53+02:00",
         "relation_confirmed": true,
         "thread_empty": true
       },
@@ -63,8 +63,8 @@
         "first_observed_at": "2026-09-13T21:15:51+02:00",
         "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
         "resume_at": "2026-09-14T08:30:00+02:00",
-        "reason": "Live preflight passed on 2026-09-14; action-time confirmation produced no user selection, so no text was entered and no message was sent.",
-        "last_checked_at": "2026-09-14T10:57:00+02:00",
+        "reason": "Identity, exact campaign URL, first-level relationship, empty compose thread and elapsed minimum delay reverified live on 2026-09-14. No text entered and no message sent because action-time confirmation is mandatory for the external communication.",
+        "last_checked_at": "2026-09-14T11:08:53+02:00",
         "relation_confirmed": true,
         "thread_empty": true
       },
@@ -74,44 +74,49 @@
         "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
         "accepted_at": null,
         "first_observed_at": "2026-09-14T10:57:00+02:00",
-        "status": "WAITING_MINIMUM_DELAY",
-        "earliest_safe_message_at": "2026-09-14T09:07:00.077Z",
+        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+        "earliest_safe_message_at": "2026-09-14T11:07:00+02:00",
         "relation_confirmed": true,
-        "reason": "Connexion datée du 14 septembre 2026; heure exacte non attestée. Première observation conservée; attente prudente de dix minutes."
+        "reason": "Identity, exact campaign URL, first-level relationship, empty compose thread and elapsed minimum delay reverified live on 2026-09-14. No text entered and no message sent because action-time confirmation is mandatory for the external communication.",
+        "last_checked_at": "2026-09-14T11:08:53+02:00",
+        "thread_empty": true
       }
     ],
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-14T10:58:58+02:00",
+    "last_preflight_at": "2026-09-14T11:08:53+02:00",
     "last_preflight_result": {
       "recipients_due": [
         "BANK-206",
         "BANK-213",
-        "BANK-235"
-      ],
-      "initial_messages_due": 3,
-      "new_acceptances_waiting_delay": [
+        "BANK-235",
         "BANK-175"
       ],
+      "initial_messages_due": 4,
+      "new_acceptances_waiting_delay": [],
       "followups_due": 0,
       "browser_available": true,
+      "linkedin_authenticated_as": "Yann-Emmanuel Brou",
       "live_identity_relation_and_thread_recheck_completed": true,
       "linkedin_connector_used": false,
       "messages_sent": 0,
       "invitations_sent": 0,
       "text_entered": false,
-      "blocker": "ACTION_TIME_CONFIRMATION_NOT_RECEIVED",
-      "result": "NO_EXTERNAL_ACTION_TEMPORARY_RESERVATIONS_RELEASED_AUTOMATIONS_LEFT_ENABLED",
+      "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED",
+      "result": "NO_EXTERNAL_ACTION_AUTOMATION_PAUSED",
+      "safety_signal_detected": false,
+      "session_recovery_required": false,
       "tabs_opened_and_closed_by_run": [
-        "3"
+        "5"
       ],
       "unrelated_existing_tabs_touched": false
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
-      "enabled": true,
-      "reason": "Browser session restored; full-chain run active."
+      "enabled": false,
+      "disabled_at": "2026-09-14T11:09:43+02:00",
+      "reason": "Four due initial LinkedIn messages are fully preflighted, but the scheduled non-interactive run cannot obtain the mandatory action-time confirmation for this external communication. Paused to avoid repeated blocked attempts; no message text was entered."
     },
     "user_intervention_required_for": [
       "CAPTCHA_OR_PLATFORM_RESTRICTION",
@@ -301,12 +306,12 @@
     },
     "last_reconciled_at": "2026-09-13T19:15:51.000Z",
     "browser_reconnect": {
-      "attempted_at": "2026-09-14T10:57:00+02:00",
+      "attempted_at": "2026-09-14T11:04:08+02:00",
       "connected": true,
       "blocker": null,
       "browser_pages_opened": 1,
       "browser_pages_manipulated": 1,
-      "next_action": "Continue after action-time confirmation."
+      "next_action": "Resume only in an interactive supervised run able to provide action-time confirmation, starting from GitHub state and rechecking each thread."
     }
   },
   "idempotency": {
