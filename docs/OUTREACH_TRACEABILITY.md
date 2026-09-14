@@ -579,3 +579,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun nouveau retour Outlook après l’absence automatique déjà classée de BANK-034. Aucune nouvelle réponse humaine par email.
 - Automatisations refondues : sessions email 08:30/09:30/10:30/11:30 avec objectifs cumulatifs 25/50/75/100 ; contrôles Gmail, Outlook et email horaires ; actions LinkedIn horaires ; clôture 16:45 ; arrêt absolu 17:30. Ancien lot 14:40 et reliquat LinkedIn 11:00 retirés.
 - LinkedIn : quatre relations de 1er niveau vérifiées et éligibles (BANK-206, BANK-213, BANK-235, BANK-175), ainsi que cinq profils de la file email invalide. Aucun texte saisi, message ou invitation envoyé : confirmation navigateur au moment de l’action encore requise.
+
+
+## 2026-09-14T16:36:00+02:00 — Reprise LinkedIn autorisée
+
+- Autorisation explicite reçue pour les messages, emails et actions LinkedIn de la campagne.
+- BANK-206 — Anouar KOUROUT : identité, URL, relation de 1er niveau et fil vérifiés ; message initial envoyé et confirmé dans le fil à 16:32.
+- BANK-213 — Divyanshu Gupta : identité, URL, relation de 1er niveau et fil vérifiés ; message initial envoyé et confirmé dans le fil à 16:33.
+- BANK-235 — Sonia IMREK : identité et relation de 1er niveau vérifiées. Après saisie, LinkedIn a conservé le texte dans le brouillon, désactivé le bouton puis affiché une erreur React dans les journaux. Un second onglet a confirmé l’absence de nouveau message dans le fil. Statut : DRAFT_PRESERVED_SEND_NOT_CONFIRMED ; aucune nouvelle tentative afin d’éviter un doublon.
+- BANK-175 et les cinq invitations de la file email invalide n’ont pas été tentés après ce stop technique. Aucun CAPTCHA, avertissement ou restriction de quota n’a été observé.
+- Contrôle email simultané : aucun nouveau rebond permanent, aucune nouvelle réponse humaine, aucun nouveau retour Outlook après 16:16. BANK-109 reste classé absence automatique avec redirection.
