@@ -698,3 +698,10 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Les vingt envois BANK-031 à BANK-050 sont confirmés dans Envoyés avec pièce jointe. Aucune relance n’est due aujourd’hui.
 
 - BANK-034 — Cedric Albadoro : absence automatique jusqu’au 28 septembre ; relances suspendues jusqu’au 29 septembre, sans compter ce retour comme réponse humaine.
+
+
+## Contrôle Outlook — 14 septembre 2026 à 14 h 06
+
+- Aucun message strictement plus récent que le curseur `2026-09-14T11:36:56Z`.
+- Retours de campagne, réponses humaines, absences et rebonds nouveaux : **0**.
+- Compteurs, séquences et file LinkedIn inchangés ; Gmail non consulté et aucun lien ouvert.
