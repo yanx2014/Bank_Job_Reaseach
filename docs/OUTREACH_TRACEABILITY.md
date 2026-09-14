@@ -390,3 +390,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Décision unique : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN` ; aucune catégorie de retour de campagne attribuée.
 - Effet séquence : `NONE` ; effet métriques : `NONE`. Le curseur Gmail avance à `1a09d11b1b0e4b68` / `9079615`.
 - Aucun lien d’offre, de candidature, de désinscription ou de vérification ouvert ; Outlook non consulté.
+
+## 2026-09-14T02:53:50+02:00 — Événement Gmail
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09d3378d0d19b0:message_added`.
+- Message réel récupéré : `1a09d3378d0d19b0`, fil `1a09d3378d0d19b0`, historique `9079679` ; expéditeur Marni (Your Wing Girl) <winggirl@winggirlmethod.com> ; objet « She didn’t feel the spark… » ; reçu le 14 septembre 2026 à 1 h 56 min 30 s (Europe/Paris).
+- Le contenu promeut une masterclass consacrée aux relations et une séance stratégique ; le message est autonome, sans `In-Reply-To` ni `References`, et ne correspond à aucun contact, envoi ou retour de `Bank_Job_Reaseach`.
+- Décision unique : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN` ; aucune catégorie de retour de campagne attribuée.
+- Effet séquence : `NONE` ; effet métriques : `NONE`. Le curseur Gmail avance à `1a09d3378d0d19b0` / `9079679`.
+- Aucun lien de masterclass, de rendez-vous, de désinscription ou de vérification ouvert ; Outlook non consulté.
