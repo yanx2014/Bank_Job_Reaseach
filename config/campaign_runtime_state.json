@@ -1226,7 +1226,7 @@
     "outlook_initial_sent": 10,
     "referred_gmail_send": 1,
     "mailbox_outbound_observed_today": {
-      "gmail_all": 14,
+      "gmail_all": 15,
       "outlook_all": 10
     },
     "contacts_sent": [
