@@ -652,3 +652,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Réponses humaines nouvelles : **0** ; relances échues : **0**.
 - Les compteurs cumulés restent inchangés : aucune action externe n’a été comptée sans preuve d’envoi visible.
 - Blocage : confirmation au moment précis de l’envoi indisponible dans l’exécution non interactive ; aucun signal de sécurité LinkedIn et aucune perte de session.
+
+
+## Contrôle technique Outlook — 14 septembre 2026 à 11:28 (Europe/Paris)
+
+- Messages nouveaux depuis le curseur : **1**.
+- Retours liés à la campagne : **0**.
+- Messages hors campagne exclus : **1**.
+- Effet sur les compteurs, séquences et file LinkedIn : **aucun**.
