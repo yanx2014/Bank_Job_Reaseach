@@ -549,3 +549,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Message AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDNAAAA, reçu à 13:36:56 Europe/Paris de Cedric Albadoro.
 - Classement unique : AUTOMATIC_ABSENCE ; retour explicite le 28 septembre 2026.
 - Effet : aucune réponse humaine comptée ; relances Outlook de BANK-034 suspendues jusqu’au 29 septembre 2026. Les autres séquences restent actives.
+
+
+## 2026-09-14T14:06:03+02:00 — Contrôle Outlook
+
+- Curseur de départ exclusif : `2026-09-14T11:36:56Z`.
+- Aucun message Outlook strictement plus récent ; l’élément situé sur la borne est déjà classé et n’a pas été traité une seconde fois.
+- Résultat : `NO_NEW_MESSAGES` ; effet séquence `NONE`, effet métriques `NONE`.
+- Gmail non consulté ; aucun lien de vérification ouvert.
