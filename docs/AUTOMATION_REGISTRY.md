@@ -1,17 +1,34 @@
 # Registre des automatisations de campagne
 
-Mise à jour : 11 septembre 2026 — Europe/Paris.
+Mise à jour : 14 septembre 2026, contrôle de 10 h 02 à 10 h 07 — Europe/Paris.
 
-| Routine | Déclenchement | État | Rôle |
+**État réel constaté auprès du service : les quatre moteurs de premiers envois email et LinkedIn sont désactivés. Les contrôles de retours, les relances email, le bilan et l’alerte emploi restent activés. Cette mise à jour est documentaire : aucune tâche n’a été activée ou désactivée pendant cet audit.**
+
+| Routine | Déclenchement configuré | État réel au contrôle | Rôle |
 |---|---|---|---|
 | Classifier retours Gmail | Événement nouvel email Gmail | Active | Classer, arrêter/suspendre les relances, basculer les rebonds définitifs vers LinkedIn et tracer |
 | Classifier retours Outlook | Toutes les heures | Active | Même traitement pour Outlook, avec curseur anti-doublon |
-| Suivi prioritaire LinkedIn | Toutes les heures à partir de 8 h 30 | Active | Acceptations, messages initiaux et relances validés envoyés sans confirmation de routine après vérification ; réponses surveillées ; aucun quota d’invitations |
-| Invitations LinkedIn 8 h 30 | 8 h 30 du 12 au 17 septembre | Active | Messages échus d’abord, puis invitations éligibles |
-| Reliquat LinkedIn 11 h | 11 h du 12 au 17 septembre | Active | Compléter avant 13 h sans dépasser 50/24 h |
-| Lots email sécurisés | Créneaux approuvés du 12 au 16 septembre | Active | Envoyer les lots initiaux selon les quotas, contrôles et protections anti-doublon |
+| Suivi prioritaire LinkedIn | Toutes les heures à partir de 8 h 30 | Désactivée depuis le 12 septembre | Acceptations, messages initiaux et relances validés ; aucune reprise automatique tant que la routine reste désactivée |
+| Invitations LinkedIn 8 h 30 | 8 h 30 du 12 au 17 septembre | Désactivée depuis le 12 septembre | Messages échus d’abord, puis invitations éligibles ; aucun départ automatique actuellement |
+| Reliquat LinkedIn 11 h | 11 h du 12 au 17 septembre | Désactivée depuis le 12 septembre | Compléter avant 13 h sans dépasser 50/24 h ; aucun départ automatique actuellement |
+| Lots email sécurisés | Créneaux approuvés du 12 au 16 septembre | Désactivée depuis le 12 septembre | Lots initiaux selon les quotas, contrôles et protections anti-doublon ; aucun départ automatique actuellement |
 | Relances email dues | Toutes les heures à partir du 14 septembre | Active | Relancer dans le fil, avec arrêt sur réponse/rebond/absence |
 | Bilan campagne quotidien | 21 h 15 jusqu’au 30 septembre | Active | Réconcilier les canaux et mettre à jour les métriques |
+| Alertes banques junior | Toutes les heures | Active | Veille sur BNP Paribas, Natixis, BPCE, Groupe Crédit Agricole, Société Générale et Crédit Mutuel Arkéa ; préparation sans soumission de candidature |
+
+## Preuve et limites du contrôle du 14 septembre
+
+Audit détaillé : [docs/audits/2026-09-14_execution_progress_1007.md](audits/2026-09-14_execution_progress_1007.md).
+
+- État réel des routines lu directement dans le service. Un calendrier configuré ou un statut email OPEN ne prouve pas qu’un moteur d’envoi est actif.
+- Gmail / Outlook : 20 / 10 emails initiaux cumulés vérifiés ; 0 / 0 email envoyé ce lundi au contrôle.
+- LinkedIn : dernier bilan documenté du 13 septembre, 50 invitations, 10 acceptations et 7 messages. Fils non revérifiés en direct pendant cet audit.
+- BANK-206 et BANK-213 restent signalés non envoyés depuis leur échéance du 12 septembre à 8 h 30 ; BANK-235 depuis le 14 septembre à 8 h 30.
+- Les motifs historiques de confirmation d’envoi n’ont pas été reproduits aujourd’hui ; aucune exigence actuelle de plateforme n’est déduite d’un ancien journal.
+- L’ancienne tâche ponctuelle Envoyer lot Outlook 10 reste désactivée normalement : son lot BANK-011 à BANK-020 a déjà été envoyé. Ne pas la réactiver pour le rattrapage.
+- Anomalies non corrigées pendant cet audit : états descriptifs LinkedIn obsolètes dans outreach_policy.json ; section today du runtime encore datée du 13 septembre ; prompt de veille contenant CDI ou CDD malgré la consigne enregistrée CDI uniquement.
+- Le 17 septembre est une journée tampon prévue au plan, mais aucun créneau de lot email initial n’y figure actuellement dans la routine.
+- Aucun envoi ni changement d’autorisation, de quota, de calendrier ou d’état de tâche effectué pendant cet audit.
 
 ## Priorités
 
@@ -44,4 +61,3 @@ Depuis le 11 septembre 2026 à 15 h 06 Europe/Paris, Yann autorise l’envoi san
 - Après 16 h 30 : toute nouvelle acceptation est journalisée `DEFERRED_TO_NEXT_DAY_0830` et toutes ses actions restantes sont reportées au lendemain à 8 h 30.
 - À partir de 16 h 40 : aucune nouvelle action LinkedIn ne commence ni ne part.
 - À 8 h 30 : les reports de la veille sont repris en priorité, après vérification de l’identité, du fil et de l’absence de réponse humaine.
-
