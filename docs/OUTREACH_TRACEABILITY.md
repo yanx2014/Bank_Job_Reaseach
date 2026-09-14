@@ -515,3 +515,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun nouveau retour de campagne, refus, absence ou rebond permanent. Les arrêts existants restent inchangés : sept rebonds permanents au niveau contact et une réponse humaine/redirection.
 - Calcul des échéances en heures ouvrées : aucune relance Gmail ou Outlook due avant le **15 septembre 2026**.
 - Aucun verrou idempotent acquis, aucun brouillon créé, aucun message envoyé et aucun lien ouvert. Les curseurs avancent à `1a09f5353e60fcc1` pour Gmail et `2026-09-14T09:48:36Z` pour Outlook.
+
+
+## 2026-09-14T12:22:35+02:00 — Contrôle Outlook
+
+- Curseur de départ exclusif : `2026-09-14T09:48:36Z`.
+- Aucun message Outlook strictement plus récent ; le message situé exactement sur la borne a été identifié comme déjà traité et n’a pas été classé une seconde fois.
+- Résultat : `NO_NEW_MESSAGES` ; effet séquence `NONE`, effet métriques `NONE`.
+- Gmail non consulté et aucun lien ouvert.
