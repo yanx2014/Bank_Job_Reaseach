@@ -1,6 +1,6 @@
 {
   "version": "1.7",
-  "updated_at": "2026-09-14T08:45:19.000Z",
+  "updated_at": "2026-09-14T08:57:00.077Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -15,19 +15,19 @@
     "opened_by": "Instruction explicite de Yann-Emmanuel BROU le 11 septembre 2026"
   },
   "today": {
-    "date": "2026-09-13",
+    "date": "2026-09-14",
     "email_sent_gmail": 0,
     "email_sent_outlook": 0,
     "linkedin_invitations_sent": 0,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
     "unique_contacts_approached": 0,
-    "linkedin_human_replies_confirmed": 1,
+    "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 0
   },
   "linkedin": {
-    "status": "BLOCKED_CLOUD_BROWSER_ENVIRONMENT_OFFLINE",
+    "status": "OPEN_PREFLIGHT_COMPLETE",
     "pending_priority_initial_messages": [
       {
         "contact_id": "BANK-206",
@@ -35,12 +35,13 @@
         "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
         "accepted_at": null,
         "first_observed_at": "2026-09-11T21:17:30+02:00",
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+        "status": "RESERVED_AWAITING_ACTION_TIME_CONFIRMATION",
         "resume_at": "2026-09-12T08:30:00+02:00",
-        "reason": "Identité, URL et relation de premier niveau revérifiées; fenêtre Nouveau message ouverte avec le destinataire exact et éditeur vide. Aucun texte saisi ni message envoyé, car une validation au moment exact de la communication LinkedIn est requise.",
-        "last_checked_at": "2026-09-12T11:05:45+02:00",
+        "reason": "Exact BANK-ID and URL, first-level relation, empty compose thread and absence of human reply verified live.",
+        "last_checked_at": "2026-09-14T10:57:00+02:00",
         "relation_confirmed": true,
-        "thread_empty": true
+        "thread_empty": true,
+        "reserved_until": "2026-09-14T09:07:00.077Z"
       },
       {
         "contact_id": "BANK-213",
@@ -48,12 +49,13 @@
         "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
         "accepted_at": null,
         "first_observed_at": "2026-09-11T21:17:30+02:00",
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+        "status": "RESERVED_AWAITING_ACTION_TIME_CONFIRMATION",
         "resume_at": "2026-09-12T08:30:00+02:00",
-        "reason": "Identité, URL et relation de premier niveau revérifiées; fenêtre Nouveau message ouverte avec le destinataire exact et éditeur vide. Aucun texte saisi ni message envoyé, car une validation au moment exact de la communication LinkedIn est requise.",
-        "last_checked_at": "2026-09-12T11:05:45+02:00",
+        "reason": "Exact BANK-ID and URL, first-level relation, empty compose thread and absence of human reply verified live.",
+        "last_checked_at": "2026-09-14T10:57:00+02:00",
         "relation_confirmed": true,
-        "thread_empty": true
+        "thread_empty": true,
+        "reserved_until": "2026-09-14T09:07:00.077Z"
       },
       {
         "contact_id": "BANK-235",
@@ -61,44 +63,57 @@
         "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
         "accepted_at": null,
         "first_observed_at": "2026-09-13T21:15:51+02:00",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "RESERVED_AWAITING_ACTION_TIME_CONFIRMATION",
         "resume_at": "2026-09-14T08:30:00+02:00",
-        "reason": "Nouvelle relation de premier niveau confirmée après la coupure de 16:30; fenêtre Nouveau message ouverte avec le destinataire exact, éditeur vide et aucun échange existant. Aucun texte saisi ni message envoyé.",
-        "last_checked_at": "2026-09-13T21:15:51+02:00",
+        "reason": "Exact BANK-ID and URL, first-level relation, empty compose thread and absence of human reply verified live.",
+        "last_checked_at": "2026-09-14T10:57:00+02:00",
         "relation_confirmed": true,
-        "thread_empty": true
+        "thread_empty": true,
+        "reserved_until": "2026-09-14T09:07:00.077Z"
+      },
+      {
+        "contact_id": "BANK-175",
+        "name": "Mohamed YAKOUBOU",
+        "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
+        "accepted_at": null,
+        "first_observed_at": "2026-09-14T10:57:00+02:00",
+        "status": "WAITING_MINIMUM_DELAY",
+        "earliest_safe_message_at": "2026-09-14T09:07:00.077Z",
+        "relation_confirmed": true,
+        "reason": "Connexion datée du 14 septembre 2026; heure exacte non attestée. Première observation conservée; attente prudente de dix minutes."
       }
     ],
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-14T10:30:17+02:00",
+    "last_preflight_at": "2026-09-14T10:57:00+02:00",
     "last_preflight_result": {
       "recipients_due": [
-        "BANK-206 — Anouar KOUROUT — https://www.linkedin.com/in/anouar-kourout-37101b76/",
-        "BANK-213 — Divyanshu Gupta — https://www.linkedin.com/in/divyanshu-gupta-380632131/",
-        "BANK-235 — Sonia IMREK — https://www.linkedin.com/in/sonia-imrek-371a6678/"
+        "BANK-206",
+        "BANK-213",
+        "BANK-235"
       ],
       "initial_messages_due": 3,
+      "new_acceptances_waiting_delay": [
+        "BANK-175"
+      ],
       "followups_due": 0,
-      "browser_connection_attempts": 2,
-      "browser_available": false,
-      "live_identity_relation_and_thread_recheck_completed": false,
+      "browser_connection_attempts": 1,
+      "browser_available": true,
+      "live_identity_relation_and_thread_recheck_completed": true,
       "linkedin_connector_used": false,
       "messages_sent": 0,
       "invitations_sent": 0,
       "text_entered": false,
-      "blocker": "CLOUD_BROWSER_ENVIRONMENT_OFFLINE",
-      "provider_error": "Environment is not connected",
-      "result": "RECONNECT_FAILED_THREE_INITIAL_MESSAGES_REMAIN_PENDING_NO_EXTERNAL_ACTION",
+      "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED",
+      "result": "PREFLIGHT_COMPLETE_NO_EXTERNAL_ACTION_YET",
       "tabs_opened_and_closed_by_run": [],
       "unrelated_existing_tabs_touched": false
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
-      "enabled": false,
-      "disabled_at": "2026-09-14T10:31:24+02:00",
-      "reason": "Deux tentatives de connexion au navigateur cloud ont échoué avant toute ouverture de page; routine suspendue pour éviter des tentatives aveugles répétées."
+      "enabled": true,
+      "reason": "Browser session restored; full-chain run active."
     },
     "user_intervention_required_for": [
       "CAPTCHA_OR_PLATFORM_RESTRICTION",
@@ -288,12 +303,12 @@
     },
     "last_reconciled_at": "2026-09-13T19:15:51.000Z",
     "browser_reconnect": {
-      "attempted_at": "2026-09-14T10:30:14+02:00",
-      "connected": false,
-      "blocker": "exec-server initialize handshake timed out; browser-control capability absent in this execution",
-      "browser_pages_opened": 0,
-      "browser_pages_manipulated": 0,
-      "next_action": "La routine horaire prioritaire réactivée retentera la connexion dans une nouvelle exécution."
+      "attempted_at": "2026-09-14T10:57:00+02:00",
+      "connected": true,
+      "blocker": null,
+      "browser_pages_opened": 1,
+      "browser_pages_manipulated": 1,
+      "next_action": "Continue after action-time confirmation."
     }
   },
   "idempotency": {
