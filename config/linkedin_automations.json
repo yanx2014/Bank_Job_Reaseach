@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-09-12T08:34:40+02:00",
+  "updated_at": "2026-09-14T10:30:14+02:00",
   "exact_ten_minute_trigger_supported": false,
   "automations": [
     {
@@ -15,7 +15,7 @@
       "team_id": null,
       "timing_mode": "condition_watch",
       "title": "Suivi prioritaire LinkedIn",
-      "updated_at": "2026-09-11T14:02:45.612114+00:00"
+      "updated_at": "2026-09-14T08:29:54.373714+00:00"
     },
     {
       "conversation_id": "6aa3966f-bae0-83ed-a233-667e49f4a55b",
@@ -75,5 +75,11 @@
     "code": "ACTION_TIME_CONFIRMATION_REQUIRED_BY_BROWSER_SAFETY",
     "effect": "AUTOMATION_DISABLED_NO_EXTERNAL_ACTION_PERFORMED",
     "evidence_file": "data/outreach_batches/2026-09-12_linkedin_execution.json"
+  },
+  "last_browser_reconnect_attempt": {
+    "at": "2026-09-14T10:30:14+02:00",
+    "result": "CURRENT_EXECUTION_ENVIRONMENT_UNAVAILABLE_RETRY_AUTOMATION_ENABLED",
+    "detail": "Le démarrage de l'environnement de contrôle a expiré avant d'exposer le navigateur; aucune page manipulée.",
+    "priority_automation_enabled": true
   }
 }
