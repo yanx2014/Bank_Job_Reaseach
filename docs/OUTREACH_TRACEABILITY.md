@@ -442,3 +442,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Résultat : session cloud redémarrée et accès authentifié à `https://www.linkedin.com/feed/` confirmé ; titre observé « Fil d’actualité | LinkedIn » et profil affiché « Yann-Emmanuel Brou ».
 - Aucune conversation ni relation inspectée ; aucun texte saisi ; aucun message, invitation ou autre action LinkedIn envoyé.
 - L’unique onglet créé pour ce contrôle a été fermé ; aucun onglet préexistant n’a été manipulé.
+
+
+## 2026-09-14T10:46:22+02:00 — Politique de récupération des automatisations LinkedIn
+
+- Demande de Yann : redémarrer la session LinkedIn en cas de bug et éviter les suspensions inutiles.
+- Prompts mis à jour : `Suivi prioritaire LinkedIn` (`6aa3b0916ed4819195e7d575d189e5a4`), `Invitations LinkedIn 8h30` (`6aa3bce9e81081919c2e1080572fba48`), `Reliquat LinkedIn 11h` (`6aa3bcebcff48191810a47acefb3749b`) et `Bilan campagne quotidien` (`6aa3de2714f081918ed0abc544d8c1ff`).
+- Règle : au premier incident technique transitoire, fermer uniquement les onglets créés par l’exécution, puis tenter au maximum deux récupérations de la session cloud et vérifier le fil LinkedIn authentifié avant reprise.
+- Un incident transitoire isolé est reporté sans désactivation ; la routine reste active pour l’exécution suivante.
+- Suspension conservée uniquement après deux récupérations infructueuses ou en cas de CAPTCHA, avertissement/restriction LinkedIn, authentification nécessitant une intervention humaine, destinataire ou résultat d’envoi ambigu, ou échec de persistance GitHub.
+- Les quatre automatisations sont actives au moment du contrôle. Aucun message ni invitation n’a été envoyé lors de cette modification.
