@@ -13,5 +13,11 @@
   "sent_folder_confirmed": true,
   "attachment_verified": true,
   "followup_1_not_before": "2026-09-16T11:35:24Z",
-  "lock_key": "BANK-034|outlook|initial_email|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprnAAAA"
+  "lock_key": "BANK-034|outlook|initial_email|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprnAAAA",
+  "response_status": "AUTOMATIC_ABSENCE",
+  "response_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDNAAAA",
+  "response_received_at": "2026-09-14T11:36:56Z",
+  "explicit_return_date": "2026-09-28",
+  "followups_suspended_until": "2026-09-29",
+  "human_reply": false
 }
