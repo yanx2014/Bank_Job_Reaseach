@@ -1,7 +1,7 @@
 {
   "version": "1.8",
   "timezone": "Europe/Paris",
-  "campaign_deadline": "2026-09-17T16:00:00+02:00",
+  "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "population": {
     "total_contacts": 500,
     "email_nonempty": 418,
@@ -47,7 +47,7 @@
     "follow_up_1": "48 heures ouvrées après l’envoi initial",
     "follow_up_2": "48 heures ouvrées après Follow-up 1",
     "response_checks": "Contrôler et classifier Gmail et Outlook chaque heure, après chaque envoi et avant chaque relance. Les messages personnels, réponses et relances sortantes comptent dans le plafond combiné de 100.",
-    "invalid_address_action": "Arrêter définitivement les relances de cette adresse, conserver l’email source et la preuve du rejet, puis ajouter le contact identifié à la file LinkedIn sans doublon dans le plafond de 50 invitations. Aucune action sortante à partir de 16:00 Europe/Paris.",
+    "invalid_address_action": "Arrêter définitivement les relances de cette adresse, conserver l’email source et la preuve du rejet, puis ajouter le contact identifié à la file LinkedIn sans doublon dans le plafond de 50 invitations. Aucune action sortante à partir de 17:30 Europe/Paris.",
     "daily_combined_cap_gmail_outlook": 100,
     "session_size_combined": 25,
     "daily_cumulative_targets": [
@@ -56,8 +56,8 @@
       75,
       100
     ],
-    "daily_growth_rule": "Aux quatre sessions, viser successivement 25, 50, 75 puis 100 messages sortants cumulés Gmail+Outlook, uniquement avec des destinataires éligibles et sans jamais forcer un doublon, une adresse invalide ou une action après 16:00.",
-    "daily_action_deadline_exclusive": "16:00"
+    "daily_growth_rule": "Aux quatre sessions, viser successivement 25, 50, 75 puis 100 messages sortants cumulés Gmail+Outlook, uniquement avec des destinataires éligibles et sans jamais forcer un doublon, une adresse invalide ou une action après 17:30.",
+    "daily_action_deadline_exclusive": "17:30"
   },
   "linkedin": {
     "daily_invitation_cap": 50,
@@ -103,12 +103,12 @@
     },
     "daily_action_window": {
       "timezone": "Europe/Paris",
-      "acceptance_same_day_cutoff_exclusive": "15:50",
-      "daily_action_deadline_exclusive": "16:00",
-      "defer_rule": "Si accepted_at attesté est à partir de 15:50, ou si accepted_at manque et first_observed_at est à partir de 15:50, reporter au lendemain à 08:30.",
+      "acceptance_same_day_cutoff_exclusive": "17:20",
+      "daily_action_deadline_exclusive": "17:30",
+      "defer_rule": "Si accepted_at attesté est à partir de 17:20, ou si accepted_at manque et first_observed_at est à partir de 17:20, reporter au lendemain à 08:30.",
       "resume_at": "08:30",
       "resume_priority": "Messages acceptés et reports, puis relances, puis invitations pour emails invalides, puis invitations génériques.",
-      "hard_stop_rule": "Ne commencer, saisir ni envoyer aucune action LinkedIn à partir de 16:00."
+      "hard_stop_rule": "Ne commencer, saisir ni envoyer aucune action LinkedIn à partir de 17:30."
     }
   },
   "safety": {
@@ -180,16 +180,21 @@
   },
   "runtime_state_file": "config/campaign_runtime_state.json",
   "automation": {
-    "gmail_returns": "webhook_message_event",
+    "gmail_returns": "hourly_polling_plus_existing_event_detection",
     "outlook_returns": "hourly_polling",
-    "linkedin_acceptances_messages_replies": "hourly_cloud_browser",
+    "linkedin_acceptances_messages_replies": "hourly_cloud_browser_from_09:00",
     "linkedin_invitations": [
       "08:30",
-      "11:00"
+      "hourly_invalid_email_queue_until_17:30"
     ],
-    "email_initial_batches": "exact_approved_slots",
-    "email_followups": "hourly_due_check_from_2026-09-14",
-    "metrics_reconciliation": "daily_21:15_through_2026-09-30",
+    "email_initial_batches": [
+      "08:30",
+      "09:30",
+      "10:30",
+      "11:30"
+    ],
+    "email_followups": "hourly_due_check",
+    "metrics_reconciliation": "daily_16:45_before_17:30",
     "registry_file": "docs/AUTOMATION_REGISTRY.md",
     "runbook_file": "docs/AUTONOMOUS_RUNBOOK.md"
   }
