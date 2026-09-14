@@ -723,3 +723,14 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Outlook : aucun nouvel élément après le curseur `2026-09-14T11:36:56Z` ; l’absence automatique de BANK-034 reste suspendue jusqu’au 29 septembre.
 - Relances dues Gmail / Outlook : **0 / 0** ; prochaine échéance : **15 septembre 2026**. Aucun verrou acquis et aucun message envoyé.
 - L’échange personnel avec Essi King est exclu de la campagne bancaire. Aucun lien ouvert.
+
+## Clôture opérationnelle — 14 septembre 2026 à 17 h 03
+
+- **Quotas boîte remplis** : Gmail **50 / 50**, Outlook **50 / 50**, soit **100 / 100** messages sortants observés aujourd’hui.
+- Premiers contacts de campagne aujourd’hui : Gmail **46**, Outlook **50**, soit **96** ; cumul des emails initiaux confirmés : Gmail **66**, Outlook **60**, total **126**.
+- Dernier lot exécuté : **10 Gmail + 40 Outlook**, tous confirmés ; aucun doublon ni nouveau retour de campagne détecté après la réconciliation de 16 h 52.
+- LinkedIn aujourd’hui : **5 invitations sans note** confirmées « En attente » (BANK-023, BANK-026, BANK-030, BANK-046, BANK-047) et **4 messages initiaux** confirmés (BANK-206, BANK-213, BANK-175, BANK-235).
+- Messages d’ouverture dus : **0** après les envois de Mohamed YAKOUBOU à **17:01** et Sonia IMREK à **17:02**. Nouvelles réponses LinkedIn : **0**.
+- Contacts uniques approchés aujourd’hui : **99** après déduplication intercanaux ; cumul de campagne : **172 / 500**.
+- Rebonds permanents cumulés : **9 / 126 = 7,1 %** ; seules les séquences des contacts concernés sont arrêtées, sans pause globale.
+- Automatisation : les quatre sessions email 08:30/09:30/10:30/11:30, les contrôles Gmail/Outlook/email horaires, le préflight LinkedIn 08:30, le contrôle LinkedIn horaire et la clôture 16:45 restent actifs. Le rattrapage Gmail ponctuel a été retiré après exécution manuelle.
