@@ -419,3 +419,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Décision sûre : `CLOUD_BROWSER_CAPABILITY_UNAVAILABLE` ; aucun connecteur LinkedIn utilisé, aucun onglet ouvert ou manipulé, aucun texte saisi, aucun message et aucune invitation envoyés.
 - Effet séquence : les trois messages restent en attente sans modification de leurs preuves antérieures. Aucun compteur d’envoi n’est incrémenté et aucun email n’est envoyé.
 - La routine « Suivi prioritaire LinkedIn » (`6aa3b0916ed4819195e7d575d189e5a4`) est suspendue pour éviter des tentatives aveugles répétées ; reprise seulement lorsqu’une exécution dispose du navigateur cloud authentifié.
+
+## Tentative de reconnexion au navigateur cloud — 2026-09-14T10:30:14+02:00
+
+- Demande explicite de Yann : rétablir l’accès au navigateur cloud pour reprendre les actions LinkedIn en attente.
+- Résultat de cette exécution : connexion non établie ; le serveur d’exécution a dépassé son délai d’initialisation et aucune capacité de contrôle du navigateur n’a été exposée.
+- Aucun onglet ouvert ou manipulé ; aucune action LinkedIn tentée ; aucun message envoyé.
+- La routine horaire `Suivi prioritaire LinkedIn` (`6aa3b0916ed4819195e7d575d189e5a4`) a été réactivée pour retenter la connexion dans une nouvelle exécution.
+- Les messages en attente d’Anouar KOUROUT, Divyanshu Gupta et Sonia IMREK restent inchangés jusqu’à une vérification réussie de leur fil.
+
