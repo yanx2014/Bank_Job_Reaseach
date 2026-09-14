@@ -434,3 +434,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Les contrôles en direct des fils de BANK-206, BANK-213 et BANK-235 n’ont pas pu être réalisés. Aucun connecteur LinkedIn utilisé, aucun onglet ouvert ou manipulé, aucun texte saisi, aucun message et aucune invitation envoyés.
 - Effet séquence : les trois messages initiaux restent en attente et les compteurs demeurent inchangés.
 - La routine `6aa3b0916ed4819195e7d575d189e5a4`, réactivée à 10:30:14, est de nouveau suspendue après cet échec confirmé afin d’éviter des tentatives aveugles répétées.
+
+
+## 2026-09-14T10:38:25+02:00 — Reconnexion réussie au navigateur LinkedIn
+
+- Demande explicite de Yann : redémarrer la session du navigateur cloud.
+- Résultat : session cloud redémarrée et accès authentifié à `https://www.linkedin.com/feed/` confirmé ; titre observé « Fil d’actualité | LinkedIn » et profil affiché « Yann-Emmanuel Brou ».
+- Aucune conversation ni relation inspectée ; aucun texte saisi ; aucun message, invitation ou autre action LinkedIn envoyé.
+- L’unique onglet créé pour ce contrôle a été fermé ; aucun onglet préexistant n’a été manipulé.
