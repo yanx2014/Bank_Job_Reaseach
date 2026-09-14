@@ -1,18 +1,68 @@
 {
-  "updated_at": "2026-09-11T10:00:51.911Z",
-  "automation": {
-    "conversation_id": "6aa3966f-bae0-83ed-a233-667e49f4a55b",
-    "default_timezone": "Europe/Paris",
-    "display_schedule": null,
-    "id": "6aa3bcb929708191ba4fee972deff43f",
-    "is_enabled": true,
-    "last_run_time": null,
-    "next_run_time": null,
-    "prompt": "Vérifie dans les boîtes Gmail yannebrou@gmail.com et Outlook yann.brou222@outlook.com les nouveaux messages, réponses, rapports de non-remise et réponses automatiques liés aux candidatures spontanées de Yann-Emmanuel BROU depuis la dernière exécution. Utilise l’objet et le fil pour rattacher chaque retour au contact concerné. Évite tout double traitement grâce à la boîte et l’identifiant du message.\n\nClasse chaque retour dans une seule catégorie : HUMAIN_POSITIF, HUMAIN_ENTRETIEN, HUMAIN_NEUTRE, HUMAIN_NEGATIF, HUMAIN_REDIRECTION, AUTO_ABSENCE, AUTO_ACCUSE_RECEPTION, AUTO_REJET_PROCESSUS, BOUNCE_DUR, BOUNCE_TEMPORAIRE, AUTO_BOITE_NON_SURVEILLEE, AUTO_VERIFICATION ou INDETERMINE.\n\nApplique les mêmes règles que docs/OUTREACH_METRICS.md du dépôt yanx2014/Bank_Job_Reaseach : une réponse automatique ou un rebond ne compte jamais comme réponse humaine ; une réponse humaine arrête les relances ; une absence suspend la séquence jusqu’à un jour ouvré après le retour explicite ; un rebond dur arrête l’email ; un rebond temporaire suspend ; une vérification ou ambiguïté impose une revue. Mets à jour les métriques au format Gmail / Outlook et le statut du contact. Notifie Yann uniquement pour une réponse humaine, un rejet automatique, un rebond, une ambiguïté ou une action requise. N’envoie aucun email, ne crée aucun brouillon et ne clique sur aucun lien.\n\nÀ chaque exécution, rapprocher TOUS les contacts envoyés du registre GitHub de leurs retours, y compris les rebonds hors fil et les indésirables. Relire config/outreach_policy.json et appliquer la dernière règle utilisateur : une adresse confirmée inexistante (RecipientNotFound, 5.1.1/5.1.10 avec diagnostic explicite) arrête les relances de cette adresse et ajoute le contact à la file LinkedIn dans docs/OUTREACH_METRICS.md, même si Email est non vide. Cette règle remplace l’ancienne interdiction de bascule. Pour un autre rejet permanent, ne pas conclure adresse invalide sans diagnostic. Conserver l’adresse source, la preuve, la date et l’identifiant du retour. Une absence ou un rebond temporaire ne déclenche pas d’invitation. Réconcilier aussi les retours déjà classés par la détection Gmail : ne jamais compter deux fois un événement. Vérifier individuellement chaque envoi, consigner dernier contrôle et état, sans considérer l’absence de retour comme livraison. Ajouter les invitations à faire au reliquat, sans dépasser 50 par jour ni 15 h Europe/Paris. Les actions LinkedIn sont gérées par les tâches du navigateur cloud : ajouter seulement les contacts éligibles à leur file, sans envoyer d’invitation depuis cette tâche email. Les messages après acceptation sont prioritaires sur les invitations. Ne pas employer le connecteur LinkedIn. Le délai exact de dix minutes n'est pas garanti par le suivi horaire. Préserver les preuves existantes et ne pas écraser les mises à jour concurrentes GitHub.\nRespecter docs/OUTREACH_TRACEABILITY.md : consigner sur GitHub chaque contrôle significatif, classification, changement de statut, erreur et action recommandée avec ID, date, boîte et preuve; aucune donnée d’authentification. Ne pas présenter les vérifications partielles comme un contrôle exhaustif. Conserver les journaux LinkedIn et ne pas écraser leurs compteurs.",
-    "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Europe/Paris:20260911T120000\nRRULE:FREQ=HOURLY\nEND:VEVENT",
-    "team_id": null,
-    "timing_mode": "condition_watch",
-    "title": "Surveiller retours Gmail Outlook",
-    "updated_at": "2026-09-11T10:00:50.942516+00:00"
+  "version": "2.0",
+  "updated_at": "2026-09-14T17:55:00+02:00",
+  "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
+  "timezone": "Europe/Paris",
+  "monitoring_end": "2026-09-30T17:30:00+02:00",
+  "classifiers": [
+    {
+      "channel": "gmail",
+      "id": "6aa80429c3948191b0eafd318ccc5453",
+      "title": "Classification Gmail horaire",
+      "enabled": true,
+      "minute": 0,
+      "external_sends": false
+    },
+    {
+      "channel": "outlook",
+      "id": "6aa3bcb929708191ba4fee972deff43f",
+      "title": "Classification Outlook horaire",
+      "enabled": true,
+      "minute": 10,
+      "external_sends": false
+    }
+  ],
+  "followup_orchestrator": {
+    "id": "6aa3de25268c81918d6652086042f615",
+    "title": "Relances email horaires",
+    "enabled": true,
+    "minute": 40,
+    "follow_up_1": "2_business_days_after_initial_confirmed",
+    "follow_up_2": "2_business_days_after_follow_up_1_confirmed",
+    "third_follow_up": false,
+    "same_mailbox": true,
+    "same_thread": true,
+    "reserve_capacity_before_initials": true,
+    "templates_file": "templates/follow_up_messages.md"
+  },
+  "classifications": [
+    "HUMAN_POSITIVE_OR_INTERVIEW",
+    "HUMAN_NEUTRAL",
+    "HUMAN_NEGATIVE",
+    "HUMAN_REDIRECTION",
+    "AUTO_OUT_OF_OFFICE_WITH_DATE",
+    "AUTO_OUT_OF_OFFICE_WITHOUT_DATE",
+    "AUTO_ACKNOWLEDGEMENT",
+    "PROCESS_REJECTION",
+    "HARD_BOUNCE",
+    "SOFT_BOUNCE",
+    "UNMONITORED_INBOX",
+    "ANTISPAM_VERIFICATION",
+    "OFF_CAMPAIGN",
+    "INDETERMINATE"
+  ],
+  "cross_channel": {
+    "human_reply_stops_all_automated_followups": true,
+    "hard_bounce_queues_linkedin": true,
+    "hard_bounce_global_pause": false
+  },
+  "proof": {
+    "sent_confirmed_requires_provider_sent_item_or_thread": true,
+    "idempotency_key": "contact_id + channel + sequence_step + thread_id"
+  },
+  "recovery": {
+    "max_attempts_per_run": 2,
+    "self_disable_on_incident": false,
+    "never_retry_uncertain_send_without_reconciliation": true
   }
 }
