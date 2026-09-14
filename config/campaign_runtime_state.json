@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-14T05:24:02.000Z",
+  "updated_at": "2026-09-14T05:35:43.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -1009,5 +1009,47 @@
       "history_id": "9079679"
     },
     "note": "Message réel récupéré et exclu comme hors campagne. Aucun lien ouvert et aucune séquence ou métrique de campagne modifiée."
+  },
+  "email_followups_last_check": {
+    "checked_at": "2026-09-14T07:35:43+02:00",
+    "policy_version": "1.7",
+    "template_sha": "eace84c87dada7cd7ccaab72aa93e224377e5388",
+    "reconciliation": {
+      "gmail_checked": true,
+      "outlook_checked": true,
+      "new_human_replies": 0,
+      "existing_automatic_absences": 2,
+      "existing_permanent_bounces": 7,
+      "email_sequences_stopped_for_permanent_bounce": 7,
+      "global_pause_on_invalid_address_rate": false,
+      "verification_links_clicked": false
+    },
+    "initial_emails_confirmed": {
+      "gmail": 20,
+      "outlook": 10,
+      "total": 30
+    },
+    "future_eligible_sequences": {
+      "gmail": 13,
+      "outlook": 8,
+      "total": 21
+    },
+    "due_followups": {
+      "gmail": 0,
+      "outlook": 0,
+      "total": 0
+    },
+    "next_due_date": "2026-09-15",
+    "sent": {
+      "follow_up_1": 0,
+      "follow_up_2": 0
+    },
+    "idempotency_locks_acquired": [],
+    "gmail_cursor_modified": false,
+    "outlook_cursor_modified": false,
+    "metrics_effect": "NONE",
+    "trace_effect": "NONE",
+    "result": "NO_FOLLOWUPS_DUE",
+    "note": "Les relances du pilote sont planifiées au plus tôt le 15 septembre 2026. Les envois du 12 septembre ne sont pas encore à 48 heures ouvrées. Aucun envoi effectué; les retours existants et les arrêts individuels restent inchangés."
   }
 }
