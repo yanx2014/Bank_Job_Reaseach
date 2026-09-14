@@ -411,3 +411,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Outlook : aucun nouveau retour de campagne depuis le curseur `2026-09-14T07:03:57Z`; le message Dropcontact à 07:30Z est hors campagne.
 - Relances dues : Gmail / Outlook = `0 / 0`; prochaine échéance le 15 septembre 2026. Les autres séquences restent ouvertes et aucun taux global de rebond ne les suspend.
 - Aucun lien de vérification ouvert.
+
+## 2026-09-14T10:23:12+02:00 — Suivi prioritaire LinkedIn bloqué
+
+- Messages initiaux échus selon l’état GitHub : BANK-206 — Anouar KOUROUT — https://www.linkedin.com/in/anouar-kourout-37101b76/ ; BANK-213 — Divyanshu Gupta — https://www.linkedin.com/in/divyanshu-gupta-380632131/ ; BANK-235 — Sonia IMREK — https://www.linkedin.com/in/sonia-imrek-371a6678/.
+- Précondition manquante : cette exécution ne dispose d’aucune capacité d’accès au navigateur cloud authentifié. La relation de premier niveau, l’identité exacte et l’absence de réponse ou de doublon dans les fils n’ont donc pas pu être revérifiées en direct.
+- Décision sûre : `CLOUD_BROWSER_CAPABILITY_UNAVAILABLE` ; aucun connecteur LinkedIn utilisé, aucun onglet ouvert ou manipulé, aucun texte saisi, aucun message et aucune invitation envoyés.
+- Effet séquence : les trois messages restent en attente sans modification de leurs preuves antérieures. Aucun compteur d’envoi n’est incrémenté et aucun email n’est envoyé.
+- La routine « Suivi prioritaire LinkedIn » (`6aa3b0916ed4819195e7d575d189e5a4`) est suspendue pour éviter des tentatives aveugles répétées ; reprise seulement lorsqu’une exécution dispose du navigateur cloud authentifié.
