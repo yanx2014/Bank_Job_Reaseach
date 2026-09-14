@@ -1,6 +1,6 @@
 {
-  "version": "1.8",
-  "updated_at": "2026-09-14T15:10:00Z",
+  "version": "2.0",
+  "updated_at": "2026-09-14T15:20:00Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -12,7 +12,9 @@
     "global_pause_on_hard_bounce_rate": false,
     "continue_regardless_of_invalid_email_count": true,
     "behavior": "Les emails initiaux et les relances continuent selon le calendrier. Un rebond permanent arrête uniquement la séquence email du contact concerné et le bascule vers LinkedIn sans doublon.",
-    "opened_by": "Instruction explicite de Yann-Emmanuel BROU le 11 septembre 2026"
+    "opened_by": "Instruction explicite de Yann-Emmanuel BROU le 11 septembre 2026",
+    "address_eligibility": "VERIFIED_STRONG_OR_EXACT_HUMAN_REFERRAL",
+    "nonempty_email_alone_is_sufficient": false
   },
   "today": {
     "date": "2026-09-14",
@@ -2871,5 +2873,26 @@
     "linkedin_invitations_confirmed": 5,
     "global_pause": false,
     "outlook_new_returns": 0
+  },
+  "policy_version": "2.0",
+  "automation_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
+  "sequence_monitoring_end": "2026-09-30T17:30:00+02:00",
+  "automation_architecture_v2": {
+    "status": "POLICY_COMMITTED_AUTOMATION_UPDATE_PENDING",
+    "gmail_minute": 0,
+    "outlook_minute": 10,
+    "linkedin_minute": 20,
+    "email_followup_minute": 40,
+    "initial_email_sessions": [
+      "08:30",
+      "09:30",
+      "10:30",
+      "11:30"
+    ],
+    "closing_time": "16:45",
+    "hard_stop": "17:30",
+    "recurring_automations_self_disable": false,
+    "initial_contacts_end": "2026-09-17T17:30:00+02:00",
+    "monitoring_and_followups_end": "2026-09-30T17:30:00+02:00"
   }
 }

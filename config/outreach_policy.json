@@ -1,201 +1,103 @@
 {
-  "version": "1.8",
+  "version": "2.0",
+  "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
+  "effective_at": "2026-09-14T17:20:00+02:00",
   "timezone": "Europe/Paris",
-  "campaign_deadline": "2026-09-17T17:30:00+02:00",
-  "population": {
-    "total_contacts": 500,
-    "email_nonempty": 418,
-    "email_blank_linkedin": 82
+  "initial_contact_deadline": "2026-09-17T17:30:00+02:00",
+  "sequence_monitoring_end": "2026-09-30T17:30:00+02:00",
+  "execution_window": {
+    "hard_stop": "17:30",
+    "linkedin_acceptance_same_day_cutoff": "17:20",
+    "deferred_resume": "08:30"
   },
-  "routing": {
-    "email": "Toute ligne dont la colonne Email est non vide, indépendamment du niveau de confiance. Le contrôle de format et les protections anti-rebond restent actifs.",
-    "linkedin": "Email littéralement vide OU adresse confirmée invalide par un rapport de non-remise RecipientNotFound/adresse inexistante. Une faible confiance, une absence ou une erreur temporaire ne suffit pas."
+  "population": {
+    "total_contacts": 500
+  },
+  "eligibility": {
+    "initial_email": "Statut email=Vérifié AND Confiance email=Fort, or exact human referral; non-empty alone is insufficient",
+    "linkedin_invitation": "Email blank OR permanently invalid with explicit delivery evidence"
   },
   "email": {
-    "mailboxes": [
-      "Gmail",
-      "Outlook"
+    "caps": {
+      "gmail_daily_and_rolling_24h": 50,
+      "outlook_daily_and_rolling_24h": 50,
+      "combined_daily_and_rolling_24h": 100
+    },
+    "count_all_outbound": true,
+    "sessions": [
+      {
+        "time": "08:30",
+        "cumulative_target": 25,
+        "max_new": 25
+      },
+      {
+        "time": "09:30",
+        "cumulative_target": 50,
+        "max_new": 25
+      },
+      {
+        "time": "10:30",
+        "cumulative_target": 75,
+        "max_new": 25
+      },
+      {
+        "time": "11:30",
+        "cumulative_target": 100,
+        "max_new": 25
+      }
     ],
-    "per_mailbox_daily_ramp": [
-      10,
-      20,
-      40,
-      50
-    ],
-    "steady_state_daily_cap_per_mailbox": 50,
-    "counting_window": "calendar_day_Europe_Paris_and_rolling_24_hours",
+    "allocation": "dynamic_by_verified_stock_and_real_capacity",
+    "reserve_capacity_for_due_followups": true,
     "no_concurrent_sends": true,
-    "batch_size_per_mailbox": 25,
-    "weekday_batch_times": [
-      "08:30",
-      "09:30",
-      "10:30",
-      "11:30"
-    ],
-    "saturday_batch_times": [
-      "09:30",
-      "10:45"
-    ],
-    "sunday_batch_times": [
-      "17:30",
-      "18:30",
-      "19:30",
-      "20:30"
-    ],
-    "thread_rule": "Toute relance part de la même mailbox et du même fil que le message initial.",
-    "stop_on_human_reply": true,
-    "follow_up_1": "48 heures ouvrées après l’envoi initial",
-    "follow_up_2": "48 heures ouvrées après Follow-up 1",
-    "response_checks": "Contrôler et classifier Gmail et Outlook chaque heure, après chaque envoi et avant chaque relance. Les messages personnels, réponses et relances sortantes comptent dans le plafond combiné de 100.",
-    "invalid_address_action": "Arrêter définitivement les relances de cette adresse, conserver l’email source et la preuve du rejet, puis ajouter le contact identifié à la file LinkedIn sans doublon dans le plafond de 50 invitations. Aucune action sortante à partir de 17:30 Europe/Paris.",
-    "daily_combined_cap_gmail_outlook": 100,
-    "session_size_combined": 25,
-    "daily_cumulative_targets": [
-      25,
-      50,
-      75,
-      100
-    ],
-    "daily_growth_rule": "Aux quatre sessions, viser successivement 25, 50, 75 puis 100 messages sortants cumulés Gmail+Outlook, uniquement avec des destinataires éligibles et sans jamais forcer un doublon, une adresse invalide ou une action après 17:30.",
-    "daily_action_deadline_exclusive": "17:30"
+    "followups": {
+      "count": 2,
+      "delay_business_days": 2,
+      "same_mailbox": true,
+      "same_thread": true,
+      "third_followup_forbidden": true
+    },
+    "growth_rule": "increase only until 100; then hold at 100; never force volume"
   },
   "linkedin": {
-    "daily_invitation_cap": 50,
-    "initial_invitation_has_note": false,
-    "batch_times": [
-      "08:30",
-      "11:00"
+    "invitation_cap_daily_and_rolling_24h": 50,
+    "invitation_note": false,
+    "soft_completion_target": "13:00",
+    "hard_stop": "17:30",
+    "first_message_delay_minutes": 10,
+    "exact_minute_trigger_supported": false,
+    "followups": {
+      "count": 2,
+      "delay_business_days": 2
+    },
+    "scheduled_mode": "READ_CLASSIFY_PREPARE",
+    "interactive_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
+  },
+  "cross_channel": {
+    "any_human_reply_stops_all_automated_followups_for_contact": true
+  },
+  "hard_bounce": {
+    "global_pause": false,
+    "stop_contact_email_only": true,
+    "queue_linkedin_without_duplicate": true
+  },
+  "idempotency": {
+    "key": [
+      "contact_id",
+      "channel",
+      "sequence_step",
+      "thread_id"
     ],
-    "route_only_when_email_blank": false,
-    "stop_on_platform_warning_captcha_or_restriction": true,
-    "daily_send_cutoff_exclusive": "13:00",
-    "active_days": "every_day",
-    "target_rule": "Compléter jusqu’à 50 invitations quotidiennes, déjà envoyées incluses, dans la limite du stock éligible, du plafond glissant et des restrictions LinkedIn.",
-    "execution_status": "AUTHENTICATED_BROWSER_SENDS_CONFIRMED_AUTOMATIONS_ENABLED",
-    "route_when_email_blank_or_confirmed_invalid": true,
-    "first_message_delay_minutes_after_acceptance": 10,
-    "first_message_execution_status": "ENABLED_HOURLY_DUE_CHECK_MINIMUM_TEN_MINUTE_DELAY_EXACT_TRIGGER_UNSUPPORTED",
-    "first_message_rule": "Priorité sur les invitations : envoyer une seule fois le message validé après le délai minimum de dix minutes suivant l'acceptation. accepted_at reste inconnu si non attesté; first_observed_at est séparé. Si l'heure exacte est inconnue, first_observed_at + 10 minutes fournit une borne prudente, sans garantie du délai exact accepté + 10 min. Toujours vérifier l'absence de message déjà envoyé ou de réponse humaine. Le suivi automatique est horaire. Les relances partent de l'envoi réel confirmé; 15 h concerne seulement les invitations.",
-    "access_method": "cloud_browser",
-    "account_name_verified": "Yann-Emmanuel Brou",
-    "access_note": "Compte Yann-Emmanuel Brou authentifié; invitations et messages confirmés dans le navigateur cloud. Session susceptible de nécessiter reconnexion; arrêt au premier avertissement LinkedIn. Contrôles horaires et tâches quotidiennes activés, aucune garantie de délai exact de dix minutes.",
-    "action_priority": [
-      "initial_messages_due_after_acceptance",
-      "followups_due_without_human_reply",
-      "invalid_email_queue_invitations",
-      "new_invitations_remaining_daily_quota"
-    ],
-    "priority_rule": "Les premiers messages dont le délai de dix minutes après acceptation est écoulé passent avant les invitations. Vérifier les acceptations avant chaque lot et interrompre les invitations pour les messages échus. Ne pas inventer accepted_at : conserver séparément l'heure de détection. Le quota de 50 invitations ne justifie jamais de retarder un message échu.",
-    "standing_send_authorization": {
-      "recorded_at": "2026-09-11T13:06:24.584Z",
-      "authorized_by": "Yann-Emmanuel Brou",
-      "rule": "Ne pas redemander de confirmation de routine. Envoyer automatiquement le message initial LinkedIn validé lorsque l'identité et l'URL du destinataire correspondent au registre, la relation de premier niveau est confirmée, le fil ne contient aucun message initial déjà envoyé ni réponse humaine, et le délai minimum de dix minutes après accepted_at attesté ou, à défaut, après first_observed_at est écoulé.",
-      "applies_to": "Messages initiaux issus de templates/message_motivation.md et des variables validées du contact; relances issues du modèle validé aux échéances prévues.",
-      "stop_conditions": [
-        "CAPTCHA",
-        "avertissement ou restriction LinkedIn",
-        "perte d'authentification",
-        "destinataire ambigu",
-        "état d'envoi incertain",
-        "réponse humaine ou refus",
-        "échec de persistance GitHub"
-      ]
-    },
-    "daily_action_window": {
-      "timezone": "Europe/Paris",
-      "acceptance_same_day_cutoff_exclusive": "17:20",
-      "daily_action_deadline_exclusive": "17:30",
-      "defer_rule": "Si accepted_at attesté est à partir de 17:20, ou si accepted_at manque et first_observed_at est à partir de 17:20, reporter au lendemain à 08:30.",
-      "resume_at": "08:30",
-      "resume_priority": "Messages acceptés et reports, puis relances, puis invitations pour emails invalides, puis invitations génériques.",
-      "hard_stop_rule": "Ne commencer, saisir ni envoyer aucune action LinkedIn à partir de 17:30."
-    }
+    "sent_requires_provider_proof": true
   },
-  "safety": {
-    "idempotency_required": true,
-    "stop_on_auth_or_provider_limit": true,
-    "automatic_reply_does_not_count_as_human_reply": true,
-    "no_automatic_click_on_verification_links": true,
-    "global_pause_on_hard_bounce_rate": false,
-    "continue_campaign_regardless_of_invalid_email_count": true,
-    "hard_bounce_action": "Arrêter uniquement les emails et relances du contact concerné, conserver la preuve, classer le rebond et basculer le contact vers LinkedIn sans doublon."
+  "recovery": {
+    "max_attempts_per_run": 2,
+    "recurring_automations_self_disable": false,
+    "never_retry_uncertain_send_without_reconciliation": true
   },
-  "metrics": {
-    "mailbox_display_order": "Gmail / Outlook",
-    "delimiter": " / ",
-    "examples": [
-      "Emails envoyés : 10 / 0",
-      "Plafond du jour : 10 / 10"
-    ]
-  },
-  "planned_initial_contact_schedule": [
-    {
-      "date": "2026-09-11",
-      "email_gmail": 10,
-      "email_outlook": 10,
-      "email_total": 20,
-      "linkedin_total": 50,
-      "note": "Les 10 Gmail et 5 invitations LinkedIn du pilote sont inclus."
-    },
-    {
-      "date": "2026-09-12",
-      "email_gmail": 20,
-      "email_outlook": 20,
-      "email_total": 40,
-      "linkedin_total": 32
-    },
-    {
-      "date": "2026-09-13",
-      "email_gmail": 40,
-      "email_outlook": 40,
-      "email_total": 80,
-      "linkedin_total": 0
-    },
-    {
-      "date": "2026-09-14",
-      "email_gmail": 50,
-      "email_outlook": 50,
-      "email_total": 100,
-      "linkedin_total": 0
-    },
-    {
-      "date": "2026-09-15",
-      "email_gmail": 50,
-      "email_outlook": 50,
-      "email_total": 100,
-      "linkedin_total": 0
-    },
-    {
-      "date": "2026-09-16",
-      "email_gmail": 39,
-      "email_outlook": 39,
-      "email_total": 78,
-      "linkedin_total": 0
-    }
-  ],
   "traceability": {
-    "policy_file": "docs/OUTREACH_TRACEABILITY.md",
-    "per_action_github_log_required": true,
-    "stop_new_sends_if_persistence_fails": true
-  },
-  "runtime_state_file": "config/campaign_runtime_state.json",
-  "automation": {
-    "gmail_returns": "hourly_polling_plus_existing_event_detection",
-    "outlook_returns": "hourly_polling",
-    "linkedin_acceptances_messages_replies": "hourly_cloud_browser_from_09:00",
-    "linkedin_invitations": [
-      "08:30",
-      "hourly_invalid_email_queue_until_17:30"
-    ],
-    "email_initial_batches": [
-      "08:30",
-      "09:30",
-      "10:30",
-      "11:30"
-    ],
-    "email_followups": "hourly_due_check",
-    "metrics_reconciliation": "daily_16:45_before_17:30",
-    "registry_file": "docs/AUTOMATION_REGISTRY.md",
-    "runbook_file": "docs/AUTONOMOUS_RUNBOOK.md"
+    "runtime_state": "config/campaign_runtime_state.json",
+    "metrics": "docs/OUTREACH_METRICS.md",
+    "audit_log": "docs/OUTREACH_TRACEABILITY.md",
+    "stop_new_external_actions_if_policy_unavailable": true
   }
 }

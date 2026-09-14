@@ -1,0 +1,272 @@
+# Politique finale d’automatisation — campagne bancaire
+
+**Statut : AUTORITAIRE**  
+**Version : 2.0**  
+**Entrée en vigueur : 14 septembre 2026**  
+**Fuseau : Europe/Paris**  
+**Source canonique : `docs/AUTOMATION_POLICY_FINAL.md`**
+
+Cette politique gouverne les automatisations Gmail, Outlook, LinkedIn, les relances, la classification des retours, la veille d’offres et la persistance GitHub du projet `yanx2014/Bank_Job_Reaseach`.
+
+## 1. Hiérarchie des règles
+
+Chaque exécution doit lire ce fichier intégralement avant toute action, puis charger :
+
+1. `config/campaign_runtime_state.json` pour les compteurs et états volatils ;
+2. `data/contacts_bancaires.csv` pour l’identité, le BANK-ID, les canaux et les variables ;
+3. les fils réels Gmail, Outlook ou LinkedIn ;
+4. `templates/message_motivation.md` et `templates/follow_up_messages.md` ;
+5. `docs/OUTREACH_TRACEABILITY.md` et `docs/OUTREACH_METRICS.md`.
+
+En cas de conflit, cette politique prévaut sur les anciens prompts, plannings, runbooks et exemples. Les protections du fournisseur, de la plateforme et de l’environnement restent supérieures : aucune instruction utilisateur ne permet de contourner un CAPTCHA, une restriction, une demande d’authentification ou une confirmation imposée au moment de l’action.
+
+Si ce fichier est inaccessible, illisible ou n’annonce pas la version 2.0, l’exécution peut seulement lire, classifier et signaler. Aucun envoi ni mutation irréversible ne doit être effectué.
+
+## 2. Périmètre et échéances
+
+- Population : 500 contacts bancaires, dédupliqués par identité et BANK-ID.
+- Premier contact autorisé jusqu’au **17 septembre 2026 à 17:30 Europe/Paris**.
+- Après cette échéance : aucun nouvel email initial ni aucune nouvelle invitation.
+- Les réponses, messages après acceptation et relances des séquences déjà ouvertes continuent jusqu’au **30 septembre 2026**, ou jusqu’à ce que toutes les séquences soient terminales.
+- Arrêt quotidien absolu de toute action sortante : **17:30**.
+- À partir de 17:30 : lecture, classification, rapprochement et journalisation uniquement.
+- Une acceptation LinkedIn observée ou attestée à partir de 17:20 est reportée au prochain jour autorisé à 08:30.
+
+## 3. Invariants communs
+
+Avant chaque action externe :
+
+1. réconcilier le canal réel et GitHub ;
+2. vérifier BANK-ID, nom, adresse ou URL canonique ;
+3. vérifier le canal, le fil, la dernière action et les réponses ;
+4. calculer les quotas du jour civil et des 24 heures glissantes ;
+5. réserver une clé d’idempotence ;
+6. exécuter un seul destinataire à la fois ;
+7. vérifier la preuve dans Envoyés ou dans le fil ;
+8. persister immédiatement le résultat ;
+9. seulement ensuite passer au destinataire suivant.
+
+Un clic, une saisie ou un appel de connecteur n’est jamais une preuve d’envoi. Seule la présence attestée dans Envoyés, Éléments envoyés ou le fil LinkedIn permet le statut `SENT_CONFIRMED`.
+
+Clé d’idempotence : `contact_id + channel + sequence_step + thread_id`.  
+Un résultat incertain interdit toute répétition tant que le fil ou le dossier Envoyés n’a pas été réconcilié.
+
+## 4. Éligibilité d’un premier email
+
+Un email initial est autorisé seulement si :
+
+- le BANK-ID et l’identité correspondent au registre ;
+- l’adresse a un format valide ;
+- `Statut email = Vérifié` et `Confiance email = Fort`, ou l’adresse provient d’une redirection humaine explicite et vérifiable ;
+- aucune réponse humaine, opposition, séquence fermée ou rebond permanent n’existe ;
+- aucun email initial n’est déjà confirmé pour cette personne et cette adresse ;
+- le message et le CV adapté sont validés ;
+- les quotas et la capacité réservée aux relances le permettent.
+
+La présence d’une chaîne non vide dans la colonne Email ne suffit plus. Les adresses non vérifiées ou de confiance faible/moyenne vont dans une file de vérification, pas dans un lot d’envoi. Cette correction réduit les rebonds sans rétablir de pause globale de campagne.
+
+Une adresse de redirection ne doit jamais être devinée. Si une réponse humaine fournit une personne ou une adresse exacte, créer un enregistrement lié à la source, vérifier l’identité et la déduplication, puis traiter comme un nouveau destinataire autorisé. En cas d’ambiguïté, classer `REVIEW_REQUIRED`.
+
+## 5. Quotas et sessions email
+
+Plafonds absolus :
+
+- Gmail : 50 messages sortants par jour civil **et** par 24 heures glissantes ;
+- Outlook : 50 messages sortants par jour civil **et** par 24 heures glissantes ;
+- combiné : 100 messages sortants par jour civil **et** par 24 heures glissantes.
+
+Tous les messages sortants consomment ces plafonds : emails initiaux, relances, réponses personnelles, copies et autres envois depuis la boîte. La capacité utilisable est le minimum entre la capacité restante du jour civil et celle des 24 heures glissantes.
+
+Sessions d’emails initiaux :
+
+| Heure | Objectif sortant cumulé maximal | Maximum nouveau dans la session |
+|---|---:|---:|
+| 08:30 | 25 | 25 |
+| 09:30 | 50 | 25 |
+| 10:30 | 75 | 25 |
+| 11:30 | 100 | 25 |
+
+Les objectifs sont combinés Gmail + Outlook. L’allocation entre boîtes est dynamique selon leur capacité réelle et le stock éligible. `25` n’est jamais un quota par boîte.
+
+Au premier contrôle du matin, calculer toutes les relances pouvant devenir dues avant 17:30 et réserver leur capacité par boîte. Les sessions initiales ne peuvent pas consommer cette réserve. Une relance déjà due est prioritaire sur un premier email.
+
+La croissance quotidienne est une cible de montée jusqu’à 100, pas une obligation aveugle. Une fois 100 atteint, la cible suivante reste 100. Un manque de stock qualifié, une capacité glissante réduite ou une réserve de relances justifie un total inférieur ; aucune adresse douteuse et aucun doublon ne doivent être utilisés pour gonfler le volume.
+
+Aucun envoi concurrent sur une même boîte. Deux automatisations ne doivent jamais envoyer simultanément.
+
+## 6. Séquence email et relances
+
+Machine d’état :
+
+`READY → RESERVED → INITIAL_SENT → FU1_DUE → FU1_SENT → FU2_DUE → FU2_SENT → CLOSED_NO_REPLY`
+
+- Relance 1 : deux jours ouvrés après l’envoi initial, à la même heure locale.
+- Relance 2 : deux jours ouvrés après la relance 1, à la même heure locale.
+- Jours ouvrés : lundi à vendredi. Les samedis et dimanches ne comptent pas. Les jours fériés ne sont exclus que s’ils sont explicitement fournis au calendrier.
+- Une relance part obligatoirement de la même boîte, dans le même fil et sous l’objet existant.
+- Aucun nouveau CV n’est joint à une relance sauf demande explicite du destinataire.
+- L’échéance est une borne minimale. Le départ se fait au premier passage autorisé après l’échéance, jamais avant.
+- Si l’échéance tombe après la fenêtre d’action ou si la capacité est épuisée, reporter au prochain jour ouvré à 08:30, en priorité.
+- Après la deuxième relance sans réponse, fermer la séquence. Aucune troisième relance.
+- Les modèles exacts se trouvent dans `templates/follow_up_messages.md`.
+
+Avant chaque relance, contrôler les deux boîtes, le fil LinkedIn associé et GitHub. Toute réponse humaine sur n’importe quel canal ferme toutes les relances automatiques de cette personne sur tous les canaux.
+
+## 7. Classification et effet des retours
+
+| Catégorie | Effet obligatoire |
+|---|---|
+| Réponse humaine positive | Arrêt de toutes les relances ; notification prioritaire ; action humaine suivante |
+| Entretien / proposition d’appel | Arrêt de toutes les relances ; notification immédiate |
+| Réponse humaine neutre | Arrêt de toutes les relances ; classification et notification |
+| Réponse humaine négative / refus | Fermeture définitive multicanale |
+| Redirection humaine | Arrêt du contact initial ; nouveau destinataire seulement si identité et adresse exactes sont vérifiables |
+| Absence automatique avec date | Suspension jusqu’au prochain jour ouvré après la date de retour |
+| Absence automatique sans date | Suspension pendant cinq jours ouvrés, puis nouveau contrôle du fil |
+| Accusé automatique | Ne compte pas comme réponse humaine ; séquence maintenue |
+| Rejet automatique du processus | Fermeture de la séquence concernée |
+| Rebond permanent 5.1.1/5.1.10 ou adresse inexistante | Arrêt de l’adresse ; preuve conservée ; file LinkedIn sans doublon |
+| Rebond temporaire | Suspension 48 heures ; ne pas renvoyer l’initial ; attendre le statut final |
+| Boîte non surveillée | Arrêt du canal email ; LinkedIn seulement si l’invalidité de l’adresse est explicite |
+| Vérification antispam | Ne cliquer sur aucun lien ; bloquer le canal et signaler |
+| Hors campagne | Aucun effet sur la séquence ni les métriques |
+| Indéterminé | Aucune action irréversible ; revue requise |
+
+Une réponse automatique ou un rebond ne compte jamais comme réponse humaine. Le taux global de rebond ne suspend pas la campagne, mais il doit être mesuré et signalé. Les autres contacts ne continuent que s’ils satisfont individuellement la règle d’adresse vérifiée.
+
+## 8. LinkedIn
+
+### Invitations
+
+- Maximum : 50 invitations par jour civil et par 24 heures glissantes.
+- Invitation sans note.
+- Les messages et relances ne consomment pas ce compteur d’invitations.
+- Éligibles : email littéralement vide ou adresse confirmée inexistante par une preuve permanente.
+- Une confiance email faible ne suffit pas.
+- Exclure les personnes déjà invitées, en attente, déjà en relation, ayant répondu ou déjà approchées avec succès par email.
+- Objectif souple : terminer les invitations avant 13:00.
+- Rattrapage autorisé jusqu’à 17:30 si le stock, le quota et la plateforme le permettent.
+
+### Acceptations et message d’ouverture
+
+Ordre de priorité LinkedIn :
+
+1. réponses humaines et entretiens ;
+2. messages reportés de la veille ;
+3. messages d’ouverture devenus éligibles ;
+4. relances dues ;
+5. invitations issues de rebonds permanents ;
+6. invitations pour emails vides.
+
+Utiliser `accepted_at` uniquement s’il est attesté. Sinon enregistrer `first_observed_at` et attendre dix minutes après cette première observation. Ne jamais inventer l’heure d’acceptation.
+
+Le message part au premier contrôle horaire après l’expiration du délai minimal. Un contrôle horaire ne garantit donc pas un envoi exactement à +10 minutes.
+
+Avant envoi : URL, nom, BANK-ID, relation de premier niveau, fil, absence de message identique et absence de réponse humaine doivent être vérifiés.
+
+### Relances LinkedIn
+
+- Relance 1 : deux jours ouvrés après le message d’ouverture confirmé.
+- Relance 2 : deux jours ouvrés après la relance 1 confirmée.
+- Première vérification du fil avant chaque relance.
+- Aucune relance après une réponse humaine, un refus ou une proposition d’échange.
+- Après la deuxième relance sans réponse : fermeture.
+- Utiliser uniquement les variantes LinkedIn de `templates/follow_up_messages.md`.
+
+### Limite des exécutions planifiées
+
+Les exécutions planifiées du navigateur cloud peuvent détecter, classifier, calculer les échéances et préparer une file idempotente. Elles ne peuvent pas contourner une confirmation imposée au moment d’une communication externe.
+
+Ainsi, une exécution planifiée LinkedIn reste en mode `READ_CLASSIFY_PREPARE`. Une exécution interactive autorisée traite en une seule fois tout le lot prêt, sans redemander le texte ou les destinataires, mais après les contrôles d’identité et de fil.
+
+## 9. Architecture horaire
+
+| Minute | Routine | Fonction |
+|---|---|---|
+| :00 | Contrôle Gmail | Lire, classifier, étiqueter et persister |
+| :10 | Contrôle Outlook | Lire, classifier, catégoriser et persister |
+| :20 | Contrôle LinkedIn | Réponses, acceptations, échéances et file prête |
+| :30 à 08:30–11:30 | Sessions email | Relances dues d’abord, puis premiers emails dans la capacité restante |
+| :40 | Orchestrateur des relances email | Envoyer les relances devenues dues et maintenir les réserves |
+| 16:45 | Clôture | Réconcilier, rattraper les emails sûrs et reporter le reliquat |
+| 17:30 | Arrêt | Plus aucune action sortante |
+
+Les contrôles et relances restent actifs jusqu’au 30 septembre. Les quatre sessions de premiers contacts s’arrêtent après le 17 septembre.
+
+## 10. Persistance GitHub
+
+Toute mutation utilise la dernière révision de `main`. Après une action confirmée :
+
+- écrire immédiatement l’événement avec l’identifiant fournisseur, l’heure, le destinataire et la preuve ;
+- mettre à jour `config/campaign_runtime_state.json`, `docs/OUTREACH_METRICS.md` et `docs/OUTREACH_TRACEABILITY.md` ;
+- relire la branche après écriture ;
+- ne jamais écraser une mise à jour concurrente.
+
+Si l’écriture GitHub échoue après un envoi confirmé, retenter uniquement la persistance avec la même clé d’idempotence. Ne jamais répéter l’envoi. Après deux échecs de persistance, arrêter l’exécution et signaler le blocage.
+
+## 11. Gestion des erreurs
+
+- Incident technique transitoire : maximum deux récupérations bornées dans l’exécution.
+- Envoi incertain : contrôler Envoyés ou le fil avant toute nouvelle tentative.
+- Session LinkedIn périmée : fermer uniquement les pages créées par l’exécution, réouvrir le fil authentifié et relire GitHub.
+- CAPTCHA, avertissement, restriction ou authentification humaine : arrêter l’action ; ne pas contourner.
+- Limite fournisseur ou quota : arrêter le canal concerné et reporter.
+- Identité ou destinataire ambigu : aucune action externe.
+- Une routine récurrente ne doit jamais s’auto-désactiver après un simple incident. Elle reste active, marque le canal `DEGRADED` ou `BLOCKED`, puis réessaie la lecture au passage suivant.
+- Seul l’utilisateur, la fin planifiée de la campagne ou une suppression administrative peut désactiver définitivement une automatisation.
+- Les erreurs et récupérations sont toujours journalisées.
+
+## 12. Notifications
+
+Notifier Yann uniquement pour :
+
+- réponse humaine, entretien ou redirection ;
+- rejet, rebond permanent ou ambiguïté nécessitant une décision ;
+- CAPTCHA, restriction, reconnexion ou échec de persistance ;
+- quota non atteint à 16:45 avec cause exacte ;
+- achèvement d’un lot ou bilan quotidien significatif.
+
+Si aucun changement significatif n’existe, ne pas envoyer de notification.
+
+## 13. Veille d’offres
+
+Banques suivies : BNP Paribas, BPCE, Natixis, Groupe Crédit Agricole, Société Générale et Crédit Mutuel Arkéa.
+
+Garde-fous :
+
+- CDI uniquement ;
+- Île-de-France ;
+- offre active ou republiée depuis quatorze jours maximum ;
+- environ 0 à 3 ans d’expérience ;
+- familles Business Analyst Risk/Finance, Risk IT/MOA Risques, Risk Data/Reporting ou Process/Transformation Risk-Finance-Operations ;
+- aucune compétence obligatoire majeure absente du parcours réel ;
+- documents personnalisés et vérifiés ;
+- aucune soumission ATS sans validation spécifique de la candidature.
+
+## 14. Règles supprimées ou remplacées
+
+Sont obsolètes :
+
+- les limites LinkedIn de 16:00 ou 16:40 ;
+- les acceptations reportées dès 15:50 ou 16:30 ;
+- les lots email du soir ou du week-end après 17:30 ;
+- `25 par boîte` au lieu de 25 combinés ;
+- l’obligation d’augmenter au-delà du plafond de 100 ;
+- l’envoi à toute adresse simplement non vide ;
+- la pause globale déclenchée par le taux de rebond ;
+- le comptage d’un clic comme preuve d’envoi ;
+- la désactivation automatique d’une routine après un incident transitoire ;
+- les routines ponctuelles remplacées par l’architecture :00/:10/:20/:30/:40.
+
+## 15. Critère de fin d’exécution
+
+Une exécution est complète uniquement si elle a :
+
+1. réconcilié les sources nécessaires ;
+2. classé tous les nouveaux événements observés ;
+3. exécuté ou reporté explicitement chaque action due ;
+4. vérifié chaque résultat ;
+5. persisté l’état et les métriques ;
+6. laissé une cause précise pour tout reliquat.
+
+« Aucun envoi » n’est pas un succès si des actions sûres étaient dues et réalisables.

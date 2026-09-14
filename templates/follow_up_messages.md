@@ -1,26 +1,28 @@
-# Relances après une candidature spontanée
+# Relances de campagne — modèles autorisés
 
-## Cadence
+Source de règles : `docs/AUTOMATION_POLICY_FINAL.md` version 2.0.
 
-- Fuseau horaire : `Europe/Paris`.
-- Jours pris en compte : du lundi au vendredi.
-- Relance 1 : 48 heures ouvrées après l’envoi initial.
-- Relance 2 : 48 heures ouvrées après la relance 1.
-- L’heure d’envoi initiale est conservée.
-- Les heures du samedi et du dimanche ne sont pas comptabilisées.
-- La séquence s’arrête immédiatement si le destinataire répond.
+## Cadence commune
 
-| Envoi initial | Relance 1 | Relance 2 |
-|---|---|---|
-| Lundi | Mercredi | Vendredi |
-| Mardi | Jeudi | Lundi suivant |
-| Mercredi | Vendredi | Mardi suivant |
-| Jeudi | Lundi suivant | Mercredi suivant |
-| Vendredi | Mardi suivant | Jeudi suivant |
+- Relance 1 : deux jours ouvrés après l’envoi initial confirmé.
+- Relance 2 : deux jours ouvrés après la relance 1 confirmée.
+- Lundi à vendredi ; samedi et dimanche exclus.
+- Même boîte et même fil pour les emails.
+- Première vérification du fil et des réponses sur tous les canaux.
+- Toute réponse humaine arrête les deux séquences.
+- Aucune troisième relance.
 
-## Relance 1
+| Envoi précédent | Prochaine relance |
+|---|---|
+| Lundi | Mercredi, même heure |
+| Mardi | Jeudi, même heure |
+| Mercredi | Vendredi, même heure |
+| Jeudi | Lundi suivant, même heure |
+| Vendredi | Mardi suivant, même heure |
 
-**Objet :** Re: Candidature spontanée – [variable1] – Yann-Emmanuel BROU
+## Email — relance 1
+
+Répondre dans le fil existant ; ne pas créer un nouvel objet.
 
 Bonjour [variable2],
 
@@ -31,9 +33,9 @@ Bien cordialement,
 Yann-Emmanuel BROU  
 07 63 74 88 36
 
-## Relance 2
+## Email — relance 2
 
-**Objet :** Re: Candidature spontanée – [variable1] – Yann-Emmanuel BROU
+Répondre dans le fil existant ; ne pas créer un nouvel objet.
 
 Bonjour [variable2],
 
@@ -44,21 +46,27 @@ Bien cordialement,
 Yann-Emmanuel BROU  
 07 63 74 88 36
 
-## Variables utilisées
+## LinkedIn — relance 1
 
-- `[variable1]` : fonction ciblée par Yann.
-- `[variable2]` : prénom du destinataire.
-- `[variable3]` : domaine réel du destinataire, sans mention de son poste exact.
+Bonjour [variable2],
 
-Ces relances ne sont jamais ajoutées au CSV. Elles sont assemblées au moment de
-préparer la séquence, comme le message initial.
+Je me permets de revenir vers vous concernant mon précédent message. Votre activité autour de [variable3] m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.
 
-Les échéances peuvent être calculées avec :
+Bien cordialement,  
+Yann-Emmanuel
 
-```bash
-python scripts/calculate_follow_up_schedule.py \
-  --sent-at 2026-09-14T09:00:00+02:00
-```
+## LinkedIn — relance 2
 
-Le script calcule uniquement les dates. Il ne crée aucun brouillon et n’envoie
-aucun email.
+Bonjour [variable2],
+
+Je me permets un dernier message au sujet de ma démarche. Si mon profil peut être utile à votre équipe ou à un collègue, je serais ravi d’échanger quelques minutes. Dans le cas contraire, merci d’avoir pris le temps de me lire.
+
+Bien cordialement,  
+Yann-Emmanuel
+
+## Variables
+
+- `[variable2]` : prénom vérifié du destinataire.
+- `[variable3]` : domaine réel du destinataire, sans inventer son poste.
+
+Les relances sont assemblées au moment de l’action. Elles ne sont pas ajoutées au CSV. Le script `scripts/calculate_follow_up_schedule.py` calcule les échéances mais n’envoie rien.
