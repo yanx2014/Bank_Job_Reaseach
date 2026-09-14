@@ -1,6 +1,6 @@
 {
   "version": "1.8",
-  "updated_at": "2026-09-14T14:20:00Z",
+  "updated_at": "2026-09-14T14:27:00Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -1659,7 +1659,13 @@
       "BANK-149",
       "BANK-150",
       "BANK-155"
-    ]
+    ],
+    "gmail_classifier": {
+      "title": "Contrôle Gmail horaire",
+      "id": "6aa80429c3948191b0eafd318ccc5453",
+      "enabled": true,
+      "schedule": "hourly from 08:00 Europe/Paris through 2026-09-17"
+    }
   },
   "email_sequence_suspensions": [
     {
