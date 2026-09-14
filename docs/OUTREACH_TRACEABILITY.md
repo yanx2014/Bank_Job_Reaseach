@@ -496,3 +496,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Les quatre messages initiaux restent prioritaires ; aucune relance n’est échue et aucune invitation n’a été lancée derrière ce blocage.
 - Onglet créé par l’exécution : `5`, fermé ; aucun onglet préexistant manipulé. Le connecteur LinkedIn n’a pas été utilisé et aucun email n’a été envoyé.
 - Routine prioritaire `6aa3b0916ed4819195e7d575d189e5a4` mise en pause afin d’éviter des tentatives non interactives répétées entièrement bloquées par cette validation.
+
+
+## 2026-09-14T11:28:27+02:00 — Contrôle Outlook
+
+- Curseur de départ exclusif : `2026-09-14T08:11:27Z`.
+- Nouveau message examiné : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsIAAAA`, reçu le `2026-09-14T09:08:51Z`, objet « 🔍 Cold-email, the real cause of declining reply rates finally revealed », expéditeur Denis de Dropcontact <dc@dropcontact.io>.
+- Classement : **hors campagne** — newsletter commerciale générique sur la prospection à froid, sans correspondance avec un contact, un envoi ou un retour de candidature.
+- Effet sur les séquences et métriques : `NONE` ; Gmail non consulté ; aucun lien ouvert.
+- Curseur Outlook avancé à `2026-09-14T09:08:51Z`.
