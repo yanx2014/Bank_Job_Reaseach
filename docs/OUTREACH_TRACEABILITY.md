@@ -505,3 +505,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Classement : **hors campagne** — newsletter commerciale générique sur la prospection à froid, sans correspondance avec un contact, un envoi ou un retour de candidature.
 - Effet sur les séquences et métriques : `NONE` ; Gmail non consulté ; aucun lien ouvert.
 - Curseur Outlook avancé à `2026-09-14T09:08:51Z`.
+
+
+## 2026-09-14T11:56:05+02:00 — Réconciliation des relances email
+
+- Politique relue : `config/outreach_policy.json` version **1.7** ; modèles relus : `templates/follow_up_messages.md`, SHA `eace84c87dada7cd7ccaab72aa93e224377e5388`.
+- Gmail — curseur exclusif `1a09f17b5f3ba8e6` : cinq messages plus récents examinés (`1a09f2b6e6d01043`, `1a09f2dd160e5f2a`, `1a09f37405acd835`, `1a09f421bafd6449`, `1a09f5353e60fcc1`) ; tous classés `EXCLUDED_NON_CAMPAIGN`.
+- Outlook — curseur exclusif `2026-09-14T09:08:51Z` : message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDMAAAA`, reçu à `2026-09-14T09:48:36Z`, expéditeur `yannebrou@gmail.com`, destinataire `yann.brou222@outlook.com`, objet « Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU » ; classement `EXCLUDED_SELF_SENT_COPY`. Ce message n’est ni une réponse humaine ni une preuve d’envoi au contact visé.
+- Aucun nouveau retour de campagne, refus, absence ou rebond permanent. Les arrêts existants restent inchangés : sept rebonds permanents au niveau contact et une réponse humaine/redirection.
+- Calcul des échéances en heures ouvrées : aucune relance Gmail ou Outlook due avant le **15 septembre 2026**.
+- Aucun verrou idempotent acquis, aucun brouillon créé, aucun message envoyé et aucun lien ouvert. Les curseurs avancent à `1a09f5353e60fcc1` pour Gmail et `2026-09-14T09:48:36Z` pour Outlook.
