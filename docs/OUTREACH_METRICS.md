@@ -10,7 +10,7 @@
 - Outlook : **10 premiers contacts confirmés aujourd’hui**.
 - Total combiné du jour : **50 / 100** ; plafond par boîte respecté (Gmail 40 / 50, Outlook 10 / 50).
 - Réponse nouvelle : BANK-109, **absence automatique avec redirection** ; aucune nouvelle réponse humaine.
-- LinkedIn : **0 invitation et 0 message envoyés aujourd’hui** à ce stade ; quatre messages éligibles et cinq invitations à emails invalides sont prêts mais attendent la confirmation navigateur au moment de l’action.
+- LinkedIn : **0 invitation et 2 messages envoyés aujourd’hui** (BANK-206 et BANK-213). BANK-235 conserve un brouillon non confirmé après erreur d’interface; BANK-175 et cinq invitations restent en attente.
 
 ## Vue d’ensemble
 
@@ -76,7 +76,7 @@ Les dix envois ont été confirmés par Gmail le 11 septembre 2026. Cela confirm
 |---|---:|---:|
 | Invitations envoyées — email vide / invalide confirmé | 46 / 4 | 50 / 50 du quota du jour |
 | Invitations acceptées | 10 confirmées | 10 / 50 (20,0 %) |
-| Messages de motivation envoyés après acceptation | 7 | 7 / 10 acceptations (70,0 %) |
+| Messages de motivation envoyés après acceptation | 9 | 9 / 11 acceptations (81,8 %) |
 | Réponses aux messages | 2 | 2 / 7 (28,6 %) |
 | Follow-up 1 envoyés | 0 | Non applicable |
 | Follow-up 2 envoyés | 0 | Non applicable |
