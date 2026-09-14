@@ -627,3 +627,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Message `1a09d11b1b0e4b68` : alerte automatique d’offres du Groupe Crédit Agricole hors retours de campagne ; décision `EXCLUDED_NON_CAMPAIGN`.
 - Effet séquence `NONE` ; métriques de campagne inchangées ; aucun lien ouvert.
 - Le curseur Gmail avance au message `1a09d11b1b0e4b68`, historique `9079615` ; Outlook non consulté.
+
+### Contrôle Gmail — 14 septembre 2026 à 2 h 53
+
+- Message `1a09d3378d0d19b0` : newsletter promotionnelle de conseils relationnels hors campagne bancaire ; décision `EXCLUDED_NON_CAMPAIGN`.
+- Effet séquence `NONE` ; métriques de campagne inchangées ; aucun lien ouvert.
+- Le curseur Gmail avance au message `1a09d3378d0d19b0`, historique `9079679` ; Outlook non consulté.
