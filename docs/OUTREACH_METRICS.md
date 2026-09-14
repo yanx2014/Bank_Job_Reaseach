@@ -705,3 +705,13 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Aucun message strictement plus récent que le curseur `2026-09-14T11:36:56Z`.
 - Retours de campagne, réponses humaines, absences et rebonds nouveaux : **0**.
 - Compteurs, séquences et file LinkedIn inchangés ; Gmail non consulté et aucun lien ouvert.
+
+
+## Contrôle des relances email — 14 septembre 2026 à 14 h 34
+
+- Gmail : **29** éléments examinés depuis le curseur — **10** envois initiaux du lot déjà comptabilisés, **2** rebonds permanents et **17** messages hors campagne.
+- Rebonds inscrits une seule fois dans les arrêts canoniques : **BANK-046 — Jean-Denis Theron** et **BANK-047 — Jean-Milan Givadinovitch**, erreur `550 5.1.10 RecipientNotFound`.
+- Seules leurs séquences email sont arrêtées ; les deux contacts sont présents dans la file LinkedIn sans doublon et les autres séquences restent actives.
+- Outlook : aucun nouvel élément après le curseur `2026-09-14T11:36:56Z` ; l’absence automatique de BANK-034 reste suspendue jusqu’au 29 septembre.
+- Relances dues Gmail / Outlook : **0 / 0** ; prochaine échéance : **15 septembre 2026**. Aucun verrou acquis et aucun message envoyé.
+- L’échange personnel avec Essi King est exclu de la campagne bancaire. Aucun lien ouvert.
