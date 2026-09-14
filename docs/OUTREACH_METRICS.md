@@ -692,7 +692,7 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Premiers messages envoyés aujourd’hui — Gmail / Outlook : **10 / 10**.
 - Cumul des premiers messages canoniques — Gmail / Outlook : **30 / 20**.
 - Envoi de réorientation Gmail hors lot canonique : **1** vers l’adresse recommandée pour Arnaud Garnier.
-- Messages sortants observés aujourd’hui, tous types confondus — Gmail / Outlook : **14 / 10** ; capacité restante sous le plafond de 50 — **36 / 40**.
+- Messages sortants observés aujourd’hui, tous types confondus — Gmail / Outlook : **15 / 10** ; capacité restante sous le plafond de 50 — **35 / 40**.
 - Nouveaux rebonds permanents — Gmail / Outlook : **2 / 0** (BANK-046 et BANK-047) ; seuls ces contacts sont arrêtés et placés dans la file LinkedIn.
 - Contacts uniques approchés cumulés : **97 / 500** après déduplication intercanaux et prise en compte de la réorientation.
 - Les vingt envois BANK-031 à BANK-050 sont confirmés dans Envoyés avec pièce jointe. Aucune relance n’est due aujourd’hui.
