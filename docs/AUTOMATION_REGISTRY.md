@@ -66,3 +66,8 @@ Depuis le 11 septembre 2026 à 15 h 06 Europe/Paris, Yann autorise l’envoi san
 ## Correctif du 14 septembre 2026 — Lots email sécurisés
 
 La routine doit rester active après un refus de validation de routine déjà couvert par l’autorisation explicite de Yann ou après un délai transitoire d’indexation du dossier Envoyés. Elle effectue jusqu’à deux contrôles bornés de confirmation. En cas de résultat toujours incertain, elle arrête uniquement la boîte et le lot concernés, conserve la routine active pour le créneau suivant et reprend depuis l’état GitHub. Une suspension complète reste réservée à une perte d’authentification, une limite fournisseur, un conflit GitHub, un destinataire ambigu ou un résultat d’envoi non résolu.
+
+
+### Créneaux exacts du moteur de premiers emails — correctif du 14 septembre 2026
+
+Le moteur est réparti en cinq tâches actives et indépendantes utilisant le même verrou GitHub : 08:20, 09:20, 10:20, 13:40 et 14:40 Europe/Paris. Cette séparation remplace le calendrier RDATE qui ne calculait aucune prochaine exécution. Les créneaux se terminent le 16 septembre 2026 ; aucun premier contact n’est autorisé après le 17 septembre à 16:00. Toutes les tâches relisent Envoyés et l’état GitHub avant chaque lot, excluent BANK-031 à BANK-050 déjà confirmés et conservent le plafond glissant de 50 messages sortants par boîte.
