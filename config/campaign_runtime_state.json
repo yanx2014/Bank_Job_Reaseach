@@ -1,6 +1,6 @@
 {
   "version": "1.8",
-  "updated_at": "2026-09-14T14:36:00Z",
+  "updated_at": "2026-09-14T14:39:30Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -90,11 +90,12 @@
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
-      "title": "Actions LinkedIn horaires",
+      "title": "Contrôle LinkedIn horaire",
       "enabled": true,
       "updated_at": "2026-09-14T16:14:00+02:00",
       "schedule": "hourly from 09:00 Europe/Paris",
-      "reason": "Réponses, messages post-acceptation, relances puis invitations. Les communications sortantes via navigateur restent soumises à confirmation au moment de l’action."
+      "reason": "Réponses, messages post-acceptation, relances puis invitations. Les communications sortantes via navigateur restent soumises à confirmation au moment de l’action.",
+      "mode": "READ_CLASSIFY_PREPARE_ONLY_IN_SCHEDULED_RUNS"
     },
     "user_intervention_required_for": [
       "CAPTCHA_OR_PLATFORM_RESTRICTION",
@@ -227,9 +228,10 @@
     },
     "current_execution_automation": {
       "id": "6aa3bce9e81081919c2e1080572fba48",
-      "title": "Invitations LinkedIn 08h30",
+      "title": "Préflight LinkedIn 08h30",
       "enabled": true,
-      "updated_at": "2026-09-14T16:14:00+02:00"
+      "updated_at": "2026-09-14T16:14:00+02:00",
+      "mode": "READ_CLASSIFY_PREPARE_ONLY_IN_SCHEDULED_RUNS"
     },
     "invalid_email_queue": [
       {
