@@ -669,3 +669,10 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Les cinq messages Gmail sont hors campagne ; le message Outlook est une copie auto-adressée depuis l’adresse Gmail de Yann vers sa propre boîte Outlook, et non une réponse d’un contact.
 - Relances dues : Gmail / Outlook = **0 / 0** ; prochaine échéance : **15 septembre 2026**.
 - Aucun verrou d’envoi réservé, aucun message envoyé, aucune pause globale liée aux adresses invalides ; métriques de campagne inchangées.
+
+
+## Contrôle Outlook — 14 septembre 2026 à 12 h 22
+
+- Aucun message strictement plus récent que le curseur `2026-09-14T09:48:36Z`.
+- Retours de campagne, réponses humaines, absences et rebonds nouveaux : **0**.
+- Compteurs et séquences inchangés ; Gmail non consulté.
