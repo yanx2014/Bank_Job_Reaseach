@@ -1,14 +1,14 @@
 {
   "version": "1.7",
-  "updated_at": "2026-09-14T11:28:14Z",
+  "updated_at": "2026-09-14T11:36:30Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
     "status": "OPEN",
     "opened": true,
-    "observed_initial_emails": 31,
-    "confirmed_hard_bounces": 7,
-    "hard_bounce_rate": 0.22580645161290322,
+    "observed_initial_emails": 50,
+    "confirmed_hard_bounces": 9,
+    "hard_bounce_rate": 0.18,
     "global_pause_on_hard_bounce_rate": false,
     "continue_regardless_of_invalid_email_count": true,
     "behavior": "Les emails initiaux et les relances continuent selon le calendrier. Un rebond permanent arrête uniquement la séquence email du contact concerné et le bascule vers LinkedIn sans doublon.",
@@ -16,15 +16,15 @@
   },
   "today": {
     "date": "2026-09-14",
-    "email_sent_gmail": 0,
-    "email_sent_outlook": 1,
+    "email_sent_gmail": 11,
+    "email_sent_outlook": 10,
     "linkedin_invitations_sent": 0,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 1,
+    "unique_contacts_approached": 21,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
-    "gmail_hard_bounces_confirmed": 0
+    "gmail_hard_bounces_confirmed": 2
   },
   "linkedin": {
     "status": "BLOCKED_ACTION_TIME_CONFIRMATION_REQUIRED",
@@ -329,7 +329,89 @@
       "FAILED_REVIEW",
       "PAUSED"
     ],
-    "stop_if_github_persistence_fails": true
+    "stop_if_github_persistence_fails": true,
+    "email_initial_confirmed": [
+      {
+        "contact_id": "BANK-031",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprkAAAA",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T10:31:35Z"
+      },
+      {
+        "contact_id": "BANK-032",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprlAAAA",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T11:34:13Z"
+      },
+      {
+        "contact_id": "BANK-033",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprmAAAA",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T11:34:52Z"
+      },
+      {
+        "contact_id": "BANK-034",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprnAAAA",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T11:35:24Z"
+      },
+      {
+        "contact_id": "BANK-035",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BproAAAA",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T11:35:28Z"
+      },
+      {
+        "contact_id": "BANK-036",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprpAAAA",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T11:35:32Z"
+      },
+      {
+        "contact_id": "BANK-037",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprqAAAA",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T11:35:36Z"
+      },
+      {
+        "contact_id": "BANK-038",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprrAAAA",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T11:35:39Z"
+      },
+      {
+        "contact_id": "BANK-039",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprsAAAA",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T11:35:43Z"
+      },
+      {
+        "contact_id": "BANK-040",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprtAAAA",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-14T11:35:47Z"
+      }
+    ]
   },
   "cursors": {
     "gmail_last_processed_message_id": "1a09f5353e60fcc1",
@@ -370,11 +452,11 @@
     "note": "Un envoi initial Outlook à BANK-031 a été observé et réconcilié. Aucun retour entrant, aucune réponse humaine, absence ou non-remise. Gmail n’a pas été consulté."
   },
   "daily_reconciliation_last": {
-    "checked_at": "2026-09-13T21:15:51+02:00",
-    "gmail_initial_sent": 20,
-    "outlook_initial_sent": 10,
-    "gmail_initial_sent_today": 0,
-    "outlook_initial_sent_today": 0,
+    "checked_at": "2026-09-14T13:36:30+02:00",
+    "gmail_initial_sent": 30,
+    "outlook_initial_sent": 20,
+    "gmail_initial_sent_today": 10,
+    "outlook_initial_sent_today": 10,
     "linkedin_invitations_sent": 50,
     "linkedin_invitations_sent_today": 0,
     "linkedin_acceptances_confirmed": 10,
@@ -382,25 +464,23 @@
     "email_followups_sent_gmail": 0,
     "email_followups_sent_outlook": 0,
     "linkedin_followups_sent": 0,
-    "human_replies_email_gmail": 0,
+    "human_replies_email_gmail": 1,
     "human_replies_email_outlook": 0,
     "human_replies_linkedin": 2,
     "human_replies_unique_contacts": 2,
     "automatic_absences_gmail": 2,
     "automatic_absences_outlook": 0,
-    "redirections": 0,
+    "redirections": 1,
     "calls_scheduled": 1,
     "interviews": 0,
-    "hard_bounces_gmail": 5,
+    "hard_bounces_gmail": 7,
     "hard_bounces_outlook": 2,
-    "unique_contacts_approached": 76,
+    "unique_contacts_approached": 97,
     "email_channel_status": "OPEN",
     "followups_due": 0,
     "pending_actions": [
-      "BANK-206 et BANK-213 — messages LinkedIn initiaux échus depuis le 12 septembre 2026 à 08:30; toujours non envoyés.",
-      "BANK-235 — nouvelle acceptation LinkedIn observée après la coupure; message initial reporté au 14 septembre 2026 à 08:30 après nouveau contrôle du fil.",
-      "Premiers emails du 13 septembre — Gmail / Outlook : 0 / 0 sur 40 / 40 planifiés.",
-      "Invitations LinkedIn du 13 septembre — 0 / 50; fenêtre quotidienne close à 16:40."
+      "Relances dues à partir du 15 septembre 2026 pour les premiers lots, sous réserve d’absence de réponse, refus, absence active ou rebond.",
+      "Prochains premiers lots email à poursuivre dans la limite de 50 messages par boîte sur 24 heures glissantes et avant le 17 septembre 2026 à 16:00."
     ],
     "technical_blockers": [
       "Aucun moteur actif de premiers envois email n'a exécuté les créneaux du 13 septembre; le plan du jour est resté à 0 / 40 pour Gmail / Outlook.",
@@ -1138,5 +1218,65 @@
     "status": "SENT_CONFIRMED",
     "followup_1_not_before": "2026-09-16T10:31:35Z",
     "source": "OUTLOOK_SENT_ITEM"
-  }
+  },
+  "email_initial_resume_last": {
+    "checked_at": "2026-09-14T11:36:30Z",
+    "run_id": "EMAIL-2026-09-14-SUPERVISED-RESUME",
+    "gmail_initial_sent": 10,
+    "outlook_initial_sent": 10,
+    "referred_gmail_send": 1,
+    "mailbox_outbound_observed_today": {
+      "gmail_all": 14,
+      "outlook_all": 10
+    },
+    "contacts_sent": [
+      "BANK-031",
+      "BANK-032",
+      "BANK-033",
+      "BANK-034",
+      "BANK-035",
+      "BANK-036",
+      "BANK-037",
+      "BANK-038",
+      "BANK-039",
+      "BANK-040",
+      "BANK-041",
+      "BANK-042",
+      "BANK-043",
+      "BANK-044",
+      "BANK-045",
+      "BANK-046",
+      "BANK-047",
+      "BANK-048",
+      "BANK-049",
+      "BANK-050"
+    ],
+    "gmail_new_permanent_bounces": [
+      "BANK-046",
+      "BANK-047"
+    ],
+    "outlook_new_permanent_bounces": [],
+    "result": "COMPLETED_AND_SENT_FOLDER_CONFIRMED",
+    "next_followup_date": "2026-09-16"
+  },
+  "invalid_email_queue": [
+    {
+      "contact_id": "BANK-046",
+      "name": "Jean-Denis Theron",
+      "email": "theron@bnpparibas.com",
+      "source_message_id": "1a09f6694c69d387",
+      "source": "gmail_permanent_bounce",
+      "added_at": "2026-09-14T12:16:00+02:00",
+      "status": "QUEUED_NO_INVITATION_SENT_THIS_RUN"
+    },
+    {
+      "contact_id": "BANK-047",
+      "name": "Jean-Milan Givadinovitch",
+      "email": "jean@bnpparibas.com",
+      "source_message_id": "1a09f6ab18f2d025",
+      "source": "gmail_permanent_bounce",
+      "added_at": "2026-09-14T12:16:00+02:00",
+      "status": "QUEUED_NO_INVITATION_SENT_THIS_RUN"
+    }
+  ]
 }

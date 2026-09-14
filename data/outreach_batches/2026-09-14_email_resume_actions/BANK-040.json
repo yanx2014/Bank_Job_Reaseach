@@ -1,0 +1,17 @@
+{
+  "run_id": "EMAIL-2026-09-14-SUPERVISED-RESUME",
+  "contact_id": "BANK-040",
+  "channel": "outlook",
+  "sequence_step": "initial_email",
+  "email": "francois.tourrou@bnpparibas.com",
+  "name": "François Tourrou",
+  "status": "SENT_CONFIRMED",
+  "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprtAAAA",
+  "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprtAAAA",
+  "sent_at": "2026-09-14T11:35:47Z",
+  "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+  "sent_folder_confirmed": true,
+  "attachment_verified": true,
+  "followup_1_not_before": "2026-09-16T11:35:47Z",
+  "lock_key": "BANK-040|outlook|initial_email|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprtAAAA"
+}

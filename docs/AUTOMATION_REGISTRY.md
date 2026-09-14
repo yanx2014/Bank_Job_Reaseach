@@ -61,3 +61,8 @@ Depuis le 11 septembre 2026 à 15 h 06 Europe/Paris, Yann autorise l’envoi san
 - Après 16 h 30 : toute nouvelle acceptation est journalisée `DEFERRED_TO_NEXT_DAY_0830` et toutes ses actions restantes sont reportées au lendemain à 8 h 30.
 - À partir de 16 h 40 : aucune nouvelle action LinkedIn ne commence ni ne part.
 - À 8 h 30 : les reports de la veille sont repris en priorité, après vérification de l’identité, du fil et de l’absence de réponse humaine.
+
+
+## Correctif du 14 septembre 2026 — Lots email sécurisés
+
+La routine doit rester active après un refus de validation de routine déjà couvert par l’autorisation explicite de Yann ou après un délai transitoire d’indexation du dossier Envoyés. Elle effectue jusqu’à deux contrôles bornés de confirmation. En cas de résultat toujours incertain, elle arrête uniquement la boîte et le lot concernés, conserve la routine active pour le créneau suivant et reprend depuis l’état GitHub. Une suspension complète reste réservée à une perte d’authentification, une limite fournisseur, un conflit GitHub, un destinataire ambigu ou un résultat d’envoi non résolu.
