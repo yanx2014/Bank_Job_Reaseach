@@ -473,3 +473,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - BANK-175 — Mohamed YAKOUBOU — https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/ : nouvelle relation datée du 14 septembre ; accepted_at inconnu ; first_observed_at=2026-09-14T10:57:00+02:00 ; envoi interdit avant 2026-09-14T09:07:00.077Z.
 - Conversations suivies contrôlées : aucune nouvelle réponse humaine de campagne ; aucune relance LinkedIn échue avant le 15 septembre.
 - Aucun texte saisi et aucun message ou invitation envoyé à ce stade ; confirmation d’action requise avant transmission.
+
+
+## 2026-09-14T10:58:58+02:00 — Exécution LinkedIn arrêtée avant transmission
+
+- La demande d’autorisation au moment précis de l’envoi pour BANK-206, BANK-213 et BANK-235 n’a renvoyé aucun choix utilisateur.
+- Aucun texte saisi, aucun message envoyé et aucune invitation envoyée.
+- Les réservations temporaires ont été libérées ; les trois messages restent prêts après nouveau contrôle.
+- BANK-175 — Mohamed YAKOUBOU reste en attente de la borne prudente de dix minutes après first_observed_at.
+- L’onglet `3`, créé par cette exécution, a été fermé. Aucun onglet préexistant n’a été manipulé.
+- Les automatisations LinkedIn restent actives ; aucune suspension appliquée.
