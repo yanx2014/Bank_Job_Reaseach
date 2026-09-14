@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-14T07:15:12.000Z",
+  "updated_at": "2026-09-14T07:18:37.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -1011,12 +1011,14 @@
     "note": "Message réel récupéré et exclu comme hors campagne. Aucun lien ouvert et aucune séquence ou métrique de campagne modifiée."
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-14T07:35:43+02:00",
+    "checked_at": "2026-09-14T09:18:37+02:00",
     "policy_version": "1.7",
     "template_sha": "eace84c87dada7cd7ccaab72aa93e224377e5388",
     "reconciliation": {
       "gmail_checked": true,
       "outlook_checked": true,
+      "gmail_cursor_message_id": "1a09d3378d0d19b0",
+      "outlook_cursor_received_at": "2026-09-14T07:03:57Z",
       "new_human_replies": 0,
       "existing_automatic_absences": 2,
       "existing_permanent_bounces": 7,
@@ -1050,6 +1052,6 @@
     "metrics_effect": "NONE",
     "trace_effect": "NONE",
     "result": "NO_FOLLOWUPS_DUE",
-    "note": "Les relances du pilote sont planifiées au plus tôt le 15 septembre 2026. Les envois du 12 septembre ne sont pas encore à 48 heures ouvrées. Aucun envoi effectué; les retours existants et les arrêts individuels restent inchangés."
+    "note": "Les relances du pilote envoyé le vendredi 11 septembre deviennent dues au plus tôt le mardi 15 septembre 2026, le samedi et le dimanche étant exclus. Les envois du 12 septembre ne sont pas encore à 48 heures ouvrées. Aucun envoi effectué; les réponses, absences et arrêts individuels pour rebond permanent restent inchangés."
   }
 }
