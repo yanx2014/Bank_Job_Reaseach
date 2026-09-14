@@ -523,3 +523,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun message Outlook strictement plus récent ; le message situé exactement sur la borne a été identifié comme déjà traité et n’a pas été classé une seconde fois.
 - Résultat : `NO_NEW_MESSAGES` ; effet séquence `NONE`, effet métriques `NONE`.
 - Gmail non consulté et aucun lien ouvert.
+
+
+## 2026-09-14T13:28:14+02:00 — Contrôle Outlook
+
+- Curseur de départ exclusif : `2026-09-14T09:48:36Z`.
+- Élément examiné : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprkAAAA`, horodaté `2026-09-14T10:31:35Z`, expéditeur `yann.brou222@outlook.com`, destinataire `boutkhil.alla@bnpparibas.com`, objet « Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU ».
+- Rapprochement : **BANK-031 — Boutkhil Alla** ; message initial sortant visible dans Outlook, pièce jointe présente. Classification : `OUTBOUND_CAMPAIGN_INITIAL_SENT_ITEM`.
+- Ce message n’est pas un retour entrant : réponses humaines `0`, absences `0`, rebonds `0`. Effet séquence : `NONE` ; relance 1 interdite avant `2026-09-16T10:31:35Z` et toujours conditionnée à un nouveau contrôle du fil.
+- Curseur avancé à `2026-09-14T10:31:35Z` avec l’identifiant exact ci-dessus. Gmail non consulté ; aucun lien de vérification ouvert.
