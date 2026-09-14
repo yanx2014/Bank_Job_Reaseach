@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-14T07:18:37.000Z",
+  "updated_at": "2026-09-14T07:49:51.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -321,11 +321,11 @@
     "stop_if_github_persistence_fails": true
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a09d3378d0d19b0",
+    "gmail_last_processed_message_id": "1a09ec85ab0ff95e",
     "outlook_last_processed_received_at": "2026-09-14T07:03:57Z",
     "linkedin_last_reconciled_at": "2026-09-13T19:15:51.000Z",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDJAAAA",
-    "gmail_last_processed_history_id": "9079679"
+    "gmail_last_processed_history_id": "9080425"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-14T09:15:12+02:00",
@@ -591,7 +591,11 @@
         "message_id": "1a094d0aed57527c",
         "sent_at": "2026-09-12T08:51:40.107Z",
         "attachment_verified": true,
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "human_reply_received": true,
+        "reply_message_id": "1a09ec85ab0ff95e",
+        "reply_classification": "REDIRECTION",
+        "followups_cancelled": true
       },
       {
         "contact_id": "BANK-028",
@@ -897,6 +901,30 @@
       "linkedin_effect": "QUEUED_WITHOUT_DUPLICATE",
       "verification_links_clicked": false,
       "classified_at": "2026-09-12T10:57:37+02:00"
+    },
+    {
+      "event_id": "gmail_reconciliation:1a09ec85ab0ff95e",
+      "message_id": "1a09ec85ab0ff95e",
+      "thread_id": "1a094d0aed57527c",
+      "history_id": "9080425",
+      "contact_id": "BANK-027",
+      "name": "Arnaud Garnier",
+      "email": "arnaud.garnier@bnpparibas.com",
+      "received_at": "Mon, 14 Sep 2026 07:18:29 +0000",
+      "observed_at": "2026-09-14T07:49:51.000Z",
+      "classification": "REDIRECTION",
+      "taxonomy_label": "redirection",
+      "human": true,
+      "evidence": {
+        "sender": "GARNIER Arnaud <arnaud.garnier@bnpparibas.com>",
+        "subject": "RE: [EXTERNAL] Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
+        "summary": "Le destinataire signale une erreur de personne et oriente vers son homonyme travaillant à la fonction Risks de BNP Paribas.",
+        "referred_email": "arnaud.g.garnier@bnpparibas.com"
+      },
+      "sequence_effect": "EMAIL_FOLLOWUPS_STOPPED",
+      "next_action": "REVIEW_REFERRED_CONTACT_NO_AUTOMATIC_SEND",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-14T09:49:51+02:00"
     }
   ],
   "email_sequence_stops": [
@@ -922,6 +950,14 @@
       "stopped_at": "2026-09-12T10:57:37+02:00",
       "reason": "PERMANENT_BOUNCE_550_5_1_10",
       "return_message_id": "1a094d116ab21ff0",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-027",
+      "channel": "email",
+      "stopped_at": "2026-09-14T09:49:51+02:00",
+      "reason": "HUMAN_REPLY_REDIRECTION",
+      "return_message_id": "1a09ec85ab0ff95e",
       "all_future_email_followups_cancelled": true
     }
   ],
@@ -1011,18 +1047,20 @@
     "note": "Message réel récupéré et exclu comme hors campagne. Aucun lien ouvert et aucune séquence ou métrique de campagne modifiée."
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-14T09:18:37+02:00",
+    "checked_at": "2026-09-14T09:49:51+02:00",
     "policy_version": "1.7",
     "template_sha": "eace84c87dada7cd7ccaab72aa93e224377e5388",
     "reconciliation": {
       "gmail_checked": true,
       "outlook_checked": true,
-      "gmail_cursor_message_id": "1a09d3378d0d19b0",
+      "gmail_cursor_message_id": "1a09ec85ab0ff95e",
       "outlook_cursor_received_at": "2026-09-14T07:03:57Z",
-      "new_human_replies": 0,
+      "new_human_replies": 1,
+      "new_redirections": 1,
       "existing_automatic_absences": 2,
       "existing_permanent_bounces": 7,
       "email_sequences_stopped_for_permanent_bounce": 7,
+      "email_sequences_stopped_for_human_reply": 1,
       "global_pause_on_invalid_address_rate": false,
       "verification_links_clicked": false
     },
@@ -1032,9 +1070,9 @@
       "total": 30
     },
     "future_eligible_sequences": {
-      "gmail": 13,
+      "gmail": 12,
       "outlook": 8,
-      "total": 21
+      "total": 20
     },
     "due_followups": {
       "gmail": 0,
@@ -1047,11 +1085,23 @@
       "follow_up_2": 0
     },
     "idempotency_locks_acquired": [],
-    "gmail_cursor_modified": false,
+    "gmail_cursor_modified": true,
     "outlook_cursor_modified": false,
-    "metrics_effect": "NONE",
-    "trace_effect": "NONE",
-    "result": "NO_FOLLOWUPS_DUE",
-    "note": "Les relances du pilote envoyé le vendredi 11 septembre deviennent dues au plus tôt le mardi 15 septembre 2026, le samedi et le dimanche étant exclus. Les envois du 12 septembre ne sont pas encore à 48 heures ouvrées. Aucun envoi effectué; les réponses, absences et arrêts individuels pour rebond permanent restent inchangés."
-  }
+    "metrics_effect": "HUMAN_REPLY_AND_REDIRECTION_PLUS_ONE",
+    "trace_effect": "APPEND_BANK_027_REDIRECTION",
+    "result": "HUMAN_REDIRECTION_RECORDED_NO_FOLLOWUPS_DUE",
+    "note": "BANK-027 a répondu humainement pour signaler une erreur de destinataire et orienter vers arnaud.g.garnier@bnpparibas.com. Les relances du fil initial sont arrêtées. Aucun message n’est envoyé automatiquement au contact redirigé. Les autres séquences restent ouvertes; aucune pause globale liée aux rebonds."
+  },
+  "email_redirections": [
+    {
+      "contact_id": "BANK-027",
+      "original_name": "Arnaud Garnier",
+      "original_email": "arnaud.garnier@bnpparibas.com",
+      "referred_email": "arnaud.g.garnier@bnpparibas.com",
+      "source_message_id": "1a09ec85ab0ff95e",
+      "source_thread_id": "1a094d0aed57527c",
+      "received_at": "2026-09-14T07:18:29Z",
+      "status": "REVIEW_REQUIRED_NO_AUTOMATIC_CONTACT"
+    }
+  ]
 }
