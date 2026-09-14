@@ -1,14 +1,14 @@
 {
   "version": "1.8",
-  "updated_at": "2026-09-14T15:04:00Z",
+  "updated_at": "2026-09-14T15:10:00Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
     "status": "OPEN",
     "opened": true,
     "observed_initial_emails": 126,
-    "confirmed_hard_bounces": 9,
-    "hard_bounce_rate": 0.0714,
+    "confirmed_hard_bounces": 14,
+    "hard_bounce_rate": 0.1111,
     "global_pause_on_hard_bounce_rate": false,
     "continue_regardless_of_invalid_email_count": true,
     "behavior": "Les emails initiaux et les relances continuent selon le calendrier. Un rebond permanent arrête uniquement la séquence email du contact concerné et le bascule vers LinkedIn sans doublon.",
@@ -18,13 +18,13 @@
     "date": "2026-09-14",
     "email_sent_gmail": 46,
     "email_sent_outlook": 50,
-    "linkedin_invitations_sent": 5,
+    "linkedin_invitations_sent": 10,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 4,
     "unique_contacts_approached": 99,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
-    "gmail_hard_bounces_confirmed": 2
+    "gmail_hard_bounces_confirmed": 7
   },
   "linkedin": {
     "status": "ACTIVE_RECONCILED",
@@ -32,7 +32,7 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-14T17:03:00+02:00",
+    "last_preflight_at": "2026-09-14T17:10:00+02:00",
     "last_preflight_result": {
       "recipients_due": [],
       "initial_messages_due": 0,
@@ -46,13 +46,18 @@
         "BANK-175",
         "BANK-235"
       ],
-      "invitations_sent": 5,
+      "invitations_sent": 10,
       "confirmed_invitations": [
         "BANK-023",
         "BANK-026",
         "BANK-030",
         "BANK-046",
-        "BANK-047"
+        "BANK-047",
+        "BANK-052",
+        "BANK-054",
+        "BANK-066",
+        "BANK-085",
+        "BANK-090"
       ],
       "blocker": null,
       "safety_signal_detected": false,
@@ -277,6 +282,66 @@
         "added_at": "2026-09-14T14:34:24+02:00",
         "status": "INVITATION_SENT_CONFIRMED",
         "invitation_confirmed_at": "2026-09-14T17:03:00+02:00"
+      },
+      {
+        "contact_id": "BANK-052",
+        "name": "Mouhamadou Gueye",
+        "email": "mouhamadou.gueye@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/mouhamadou-gueye-77657163/",
+        "source": "gmail_permanent_bounce",
+        "source_message_id": "1a0a046e1c211a32",
+        "source_thread_id": "1a0a0469273202d1",
+        "added_at": "2026-09-14T17:05:00+02:00",
+        "status": "INVITATION_SENT_CONFIRMED",
+        "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+      },
+      {
+        "contact_id": "BANK-054",
+        "name": "Nicolas Da Silva",
+        "email": "nick@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/nicolas-da-silva-ba013a14b/",
+        "source": "gmail_permanent_bounce",
+        "source_message_id": "1a0a046ec5892139",
+        "source_thread_id": "1a0a0469795409d4",
+        "added_at": "2026-09-14T17:05:00+02:00",
+        "status": "INVITATION_SENT_CONFIRMED",
+        "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+      },
+      {
+        "contact_id": "BANK-066",
+        "name": "Yacine Seini",
+        "email": "sy@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/yacine-seini-753438a6/",
+        "source": "gmail_permanent_bounce",
+        "source_message_id": "1a0a047337e02a4a",
+        "source_thread_id": "1a0a046a18e0c3a7",
+        "added_at": "2026-09-14T17:05:00+02:00",
+        "status": "INVITATION_SENT_CONFIRMED",
+        "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+      },
+      {
+        "contact_id": "BANK-085",
+        "name": "Luke Hill",
+        "email": "hl@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/luke-hill-3322827b/",
+        "source": "gmail_permanent_bounce",
+        "source_message_id": "1a0a046e19b95b8f",
+        "source_thread_id": "1a0a046a9edbde24",
+        "added_at": "2026-09-14T17:05:00+02:00",
+        "status": "INVITATION_SENT_CONFIRMED",
+        "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+      },
+      {
+        "contact_id": "BANK-090",
+        "name": "Olivier MENARD",
+        "email": "olivier@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/olivier-menard-0aa0839a/",
+        "source": "gmail_permanent_bounce",
+        "source_message_id": "1a0a04b55d5f12ea",
+        "source_thread_id": "1a0a046b069e5d26",
+        "added_at": "2026-09-14T17:05:00+02:00",
+        "status": "INVITATION_SENT_CONFIRMED",
+        "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
       }
     ],
     "remainder_automation": {
@@ -299,7 +364,7 @@
       "deferred_initial_messages": [],
       "newly_confirmed_connection": "BANK-175 — Mohamed YAKOUBOU",
       "captcha_or_platform_warning": false,
-      "linkedin_invitations_confirmed_today": 5
+      "linkedin_invitations_confirmed_today": 10
     },
     "last_reconciled_at": "2026-09-14T15:03:00Z",
     "browser_reconnect": {
@@ -359,6 +424,46 @@
         "profile_url": "https://www.linkedin.com/in/jean-milan-givadinovitch-8ba24412/",
         "status": "PENDING_CONFIRMED",
         "confirmed_at": "2026-09-14T17:03:00+02:00",
+        "note_added": false
+      },
+      {
+        "contact_id": "BANK-052",
+        "name": "Mouhamadou Gueye",
+        "profile_url": "https://www.linkedin.com/in/mouhamadou-gueye-77657163/",
+        "status": "PENDING_CONFIRMED",
+        "confirmed_at": "2026-09-14T17:10:00+02:00",
+        "note_added": false
+      },
+      {
+        "contact_id": "BANK-054",
+        "name": "Nicolas Da Silva",
+        "profile_url": "https://www.linkedin.com/in/nicolas-da-silva-ba013a14b/",
+        "status": "PENDING_CONFIRMED",
+        "confirmed_at": "2026-09-14T17:10:00+02:00",
+        "note_added": false
+      },
+      {
+        "contact_id": "BANK-066",
+        "name": "Yacine Seini",
+        "profile_url": "https://www.linkedin.com/in/yacine-seini-753438a6/",
+        "status": "PENDING_CONFIRMED",
+        "confirmed_at": "2026-09-14T17:10:00+02:00",
+        "note_added": false
+      },
+      {
+        "contact_id": "BANK-085",
+        "name": "Luke Hill",
+        "profile_url": "https://www.linkedin.com/in/luke-hill-3322827b/",
+        "status": "PENDING_CONFIRMED",
+        "confirmed_at": "2026-09-14T17:10:00+02:00",
+        "note_added": false
+      },
+      {
+        "contact_id": "BANK-090",
+        "name": "Olivier MENARD",
+        "profile_url": "https://www.linkedin.com/in/olivier-menard-0aa0839a/",
+        "status": "PENDING_CONFIRMED",
+        "confirmed_at": "2026-09-14T17:10:00+02:00",
         "note_added": false
       }
     ]
@@ -1855,6 +1960,131 @@
       "linkedin_effect": "QUEUED_WITHOUT_DUPLICATE",
       "verification_links_clicked": false,
       "classified_at": "2026-09-14T14:34:24+02:00"
+    },
+    {
+      "event_id": "gmail_reconciliation:1a0a046e1c211a32",
+      "message_id": "1a0a046e1c211a32",
+      "thread_id": "1a0a0469273202d1",
+      "contact_id": "BANK-052",
+      "name": "Mouhamadou Gueye",
+      "email": "mouhamadou.gueye@bnpparibas.com",
+      "received_at": "2026-09-14T16:16:27+02:00",
+      "observed_at": "2026-09-14T15:05:51Z",
+      "classification": "BOUNCE_DUR",
+      "taxonomy_label": "rebond permanent",
+      "human": false,
+      "evidence": {
+        "smtp_status": "5.1.10",
+        "diagnostic": "Delivery failed: recipient address not found",
+        "subject": "Undeliverable: [EXTERNAL] Candidature spontanée – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "EMAIL_STOPPED",
+      "linkedin_effect": "INVITATION_SENT_CONFIRMED",
+      "verification_links_clicked": false,
+      "gmail_labels": [
+        "Campagne/Rebond permanent"
+      ],
+      "classified_at": "2026-09-14T17:05:51+02:00"
+    },
+    {
+      "event_id": "gmail_reconciliation:1a0a046ec5892139",
+      "message_id": "1a0a046ec5892139",
+      "thread_id": "1a0a0469795409d4",
+      "contact_id": "BANK-054",
+      "name": "Nicolas Da Silva",
+      "email": "nick@bnpparibas.com",
+      "received_at": "2026-09-14T16:16:30+02:00",
+      "observed_at": "2026-09-14T15:05:51Z",
+      "classification": "BOUNCE_DUR",
+      "taxonomy_label": "rebond permanent",
+      "human": false,
+      "evidence": {
+        "smtp_status": "5.1.10",
+        "diagnostic": "Delivery failed: recipient address not found",
+        "subject": "Undeliverable: [EXTERNAL] Candidature spontanée – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "EMAIL_STOPPED",
+      "linkedin_effect": "INVITATION_SENT_CONFIRMED",
+      "verification_links_clicked": false,
+      "gmail_labels": [
+        "Campagne/Rebond permanent"
+      ],
+      "classified_at": "2026-09-14T17:05:51+02:00"
+    },
+    {
+      "event_id": "gmail_reconciliation:1a0a047337e02a4a",
+      "message_id": "1a0a047337e02a4a",
+      "thread_id": "1a0a046a18e0c3a7",
+      "contact_id": "BANK-066",
+      "name": "Yacine Seini",
+      "email": "sy@bnpparibas.com",
+      "received_at": "2026-09-14T16:16:44+02:00",
+      "observed_at": "2026-09-14T15:05:51Z",
+      "classification": "BOUNCE_DUR",
+      "taxonomy_label": "rebond permanent",
+      "human": false,
+      "evidence": {
+        "smtp_status": "5.1.10",
+        "diagnostic": "Delivery failed: recipient address not found",
+        "subject": "Undeliverable: [EXTERNAL] Candidature spontanée – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "EMAIL_STOPPED",
+      "linkedin_effect": "INVITATION_SENT_CONFIRMED",
+      "verification_links_clicked": false,
+      "gmail_labels": [
+        "Campagne/Rebond permanent"
+      ],
+      "classified_at": "2026-09-14T17:05:51+02:00"
+    },
+    {
+      "event_id": "gmail_reconciliation:1a0a046e19b95b8f",
+      "message_id": "1a0a046e19b95b8f",
+      "thread_id": "1a0a046a9edbde24",
+      "contact_id": "BANK-085",
+      "name": "Luke Hill",
+      "email": "hl@bnpparibas.com",
+      "received_at": "2026-09-14T16:16:27+02:00",
+      "observed_at": "2026-09-14T15:05:51Z",
+      "classification": "BOUNCE_DUR",
+      "taxonomy_label": "rebond permanent",
+      "human": false,
+      "evidence": {
+        "smtp_status": "5.1.10",
+        "diagnostic": "Delivery failed: recipient address not found",
+        "subject": "Undeliverable: [EXTERNAL] Candidature spontanée – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "EMAIL_STOPPED",
+      "linkedin_effect": "INVITATION_SENT_CONFIRMED",
+      "verification_links_clicked": false,
+      "gmail_labels": [
+        "Campagne/Rebond permanent"
+      ],
+      "classified_at": "2026-09-14T17:05:51+02:00"
+    },
+    {
+      "event_id": "gmail_reconciliation:1a0a04b55d5f12ea",
+      "message_id": "1a0a04b55d5f12ea",
+      "thread_id": "1a0a046b069e5d26",
+      "contact_id": "BANK-090",
+      "name": "Olivier MENARD",
+      "email": "olivier@bnpparibas.com",
+      "received_at": "2026-09-14T16:21:01+02:00",
+      "observed_at": "2026-09-14T15:05:51Z",
+      "classification": "BOUNCE_DUR",
+      "taxonomy_label": "rebond permanent",
+      "human": false,
+      "evidence": {
+        "smtp_status": "5.1.10",
+        "diagnostic": "Delivery failed: recipient address not found",
+        "subject": "Undeliverable: [EXTERNAL] Candidature spontanée – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "EMAIL_STOPPED",
+      "linkedin_effect": "INVITATION_SENT_CONFIRMED",
+      "verification_links_clicked": false,
+      "gmail_labels": [
+        "Campagne/Rebond permanent"
+      ],
+      "classified_at": "2026-09-14T17:05:51+02:00"
     }
   ],
   "email_sequence_stops": [
@@ -1904,6 +2134,46 @@
       "stopped_at": "2026-09-14T14:34:24+02:00",
       "reason": "PERMANENT_BOUNCE_550_5_1_10",
       "return_message_id": "1a09f6ab18f2d025",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-052",
+      "channel": "email",
+      "stopped_at": "2026-09-14T17:05:51+02:00",
+      "reason": "PERMANENT_BOUNCE_550_5_1_10",
+      "return_message_id": "1a0a046e1c211a32",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-054",
+      "channel": "email",
+      "stopped_at": "2026-09-14T17:05:51+02:00",
+      "reason": "PERMANENT_BOUNCE_550_5_1_10",
+      "return_message_id": "1a0a046ec5892139",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-066",
+      "channel": "email",
+      "stopped_at": "2026-09-14T17:05:51+02:00",
+      "reason": "PERMANENT_BOUNCE_550_5_1_10",
+      "return_message_id": "1a0a047337e02a4a",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-085",
+      "channel": "email",
+      "stopped_at": "2026-09-14T17:05:51+02:00",
+      "reason": "PERMANENT_BOUNCE_550_5_1_10",
+      "return_message_id": "1a0a046e19b95b8f",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-090",
+      "channel": "email",
+      "stopped_at": "2026-09-14T17:05:51+02:00",
+      "reason": "PERMANENT_BOUNCE_550_5_1_10",
+      "return_message_id": "1a0a04b55d5f12ea",
       "all_future_email_followups_cancelled": true
     }
   ],
@@ -2138,6 +2408,56 @@
       "added_at": "2026-09-14T12:16:00+02:00",
       "status": "INVITATION_SENT_CONFIRMED",
       "invitation_confirmed_at": "2026-09-14T17:03:00+02:00"
+    },
+    {
+      "contact_id": "BANK-052",
+      "name": "Mouhamadou Gueye",
+      "email": "mouhamadou.gueye@bnpparibas.com",
+      "source_message_id": "1a0a046e1c211a32",
+      "source": "gmail_permanent_bounce",
+      "added_at": "2026-09-14T17:05:00+02:00",
+      "status": "INVITATION_SENT_CONFIRMED",
+      "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+    },
+    {
+      "contact_id": "BANK-054",
+      "name": "Nicolas Da Silva",
+      "email": "nick@bnpparibas.com",
+      "source_message_id": "1a0a046ec5892139",
+      "source": "gmail_permanent_bounce",
+      "added_at": "2026-09-14T17:05:00+02:00",
+      "status": "INVITATION_SENT_CONFIRMED",
+      "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+    },
+    {
+      "contact_id": "BANK-066",
+      "name": "Yacine Seini",
+      "email": "sy@bnpparibas.com",
+      "source_message_id": "1a0a047337e02a4a",
+      "source": "gmail_permanent_bounce",
+      "added_at": "2026-09-14T17:05:00+02:00",
+      "status": "INVITATION_SENT_CONFIRMED",
+      "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+    },
+    {
+      "contact_id": "BANK-085",
+      "name": "Luke Hill",
+      "email": "hl@bnpparibas.com",
+      "source_message_id": "1a0a046e19b95b8f",
+      "source": "gmail_permanent_bounce",
+      "added_at": "2026-09-14T17:05:00+02:00",
+      "status": "INVITATION_SENT_CONFIRMED",
+      "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+    },
+    {
+      "contact_id": "BANK-090",
+      "name": "Olivier MENARD",
+      "email": "olivier@bnpparibas.com",
+      "source_message_id": "1a0a04b55d5f12ea",
+      "source": "gmail_permanent_bounce",
+      "added_at": "2026-09-14T17:05:00+02:00",
+      "status": "INVITATION_SENT_CONFIRMED",
+      "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
     }
   ],
   "email_initial_automations": {
@@ -2485,6 +2805,71 @@
       "outlook": 0
     },
     "result": "DAILY_CAPS_FILLED_50_GMAIL_50_OUTLOOK",
-    "automation_catchup_disabled_after_manual_execution": true
+    "automation_catchup_disabled_after_manual_execution": true,
+    "late_discovered_permanent_bounces": [
+      "BANK-052",
+      "BANK-054",
+      "BANK-066",
+      "BANK-085",
+      "BANK-090"
+    ],
+    "confirmed_hard_bounces_cumulative": 14
+  },
+  "late_gmail_bounce_reconciliation_2026_09_14": {
+    "checked_at": "2026-09-14T17:05:51+02:00",
+    "count": 5,
+    "contacts": [
+      {
+        "contact_id": "BANK-052",
+        "name": "Mouhamadou Gueye",
+        "email": "mouhamadou.gueye@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/mouhamadou-gueye-77657163/",
+        "message_id": "1a0a046e1c211a32",
+        "thread_id": "1a0a0469273202d1",
+        "received_at": "2026-09-14T16:16:27+02:00"
+      },
+      {
+        "contact_id": "BANK-054",
+        "name": "Nicolas Da Silva",
+        "email": "nick@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/nicolas-da-silva-ba013a14b/",
+        "message_id": "1a0a046ec5892139",
+        "thread_id": "1a0a0469795409d4",
+        "received_at": "2026-09-14T16:16:30+02:00"
+      },
+      {
+        "contact_id": "BANK-066",
+        "name": "Yacine Seini",
+        "email": "sy@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/yacine-seini-753438a6/",
+        "message_id": "1a0a047337e02a4a",
+        "thread_id": "1a0a046a18e0c3a7",
+        "received_at": "2026-09-14T16:16:44+02:00"
+      },
+      {
+        "contact_id": "BANK-085",
+        "name": "Luke Hill",
+        "email": "hl@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/luke-hill-3322827b/",
+        "message_id": "1a0a046e19b95b8f",
+        "thread_id": "1a0a046a9edbde24",
+        "received_at": "2026-09-14T16:16:27+02:00"
+      },
+      {
+        "contact_id": "BANK-090",
+        "name": "Olivier MENARD",
+        "email": "olivier@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/olivier-menard-0aa0839a/",
+        "message_id": "1a0a04b55d5f12ea",
+        "thread_id": "1a0a046b069e5d26",
+        "received_at": "2026-09-14T16:21:01+02:00"
+      }
+    ],
+    "classification": "BOUNCE_DUR",
+    "sequence_effect": "EMAIL_STOPPED_PER_CONTACT_ONLY",
+    "gmail_label_applied": "Campagne/Rebond permanent",
+    "linkedin_invitations_confirmed": 5,
+    "global_pause": false,
+    "outlook_new_returns": 0
   }
 }

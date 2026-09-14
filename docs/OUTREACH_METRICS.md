@@ -734,3 +734,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Contacts uniques approchés aujourd’hui : **99** après déduplication intercanaux ; cumul de campagne : **172 / 500**.
 - Rebonds permanents cumulés : **9 / 126 = 7,1 %** ; seules les séquences des contacts concernés sont arrêtées, sans pause globale.
 - Automatisation : les quatre sessions email 08:30/09:30/10:30/11:30, les contrôles Gmail/Outlook/email horaires, le préflight LinkedIn 08:30, le contrôle LinkedIn horaire et la clôture 16:45 restent actifs. Le rattrapage Gmail ponctuel a été retiré après exécution manuelle.
+
+## Correction de retours tardivement réconciliés — 14 septembre 2026 à 17 h 10
+
+- Cinq rebonds permanents Gmail, reçus entre 16:16 et 16:21 mais découverts lors du contrôle final, sont classés **rebond permanent** : BANK-052, BANK-054, BANK-066, BANK-085 et BANK-090.
+- Le libellé Gmail **Campagne/Rebond permanent** a été créé et appliqué aux cinq messages. Leurs séquences email sont arrêtées individuellement ; aucune pause globale.
+- Les cinq contacts ont été basculés vers LinkedIn et leurs invitations sans note sont confirmées **En attente**. Total LinkedIn du jour : **10 invitations**.
+- Rebonds permanents cumulés corrigés : **14 / 126 = 11,1 %**. Le volume email reste inchangé : Gmail **50 / 50**, Outlook **50 / 50**, combiné **100 / 100**.
+- Aucun nouveau retour Outlook et aucun message d’ouverture LinkedIn supplémentaire à envoyer.

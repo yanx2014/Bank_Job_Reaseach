@@ -602,3 +602,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - BANK-235 — Sonia IMREK : relation de 1er niveau, délai écoulé et fil sans message initial ; le brouillon conservé dans l’ancien onglet n’a pas confirmé l’envoi, puis une composition fraîche et vérifiée a produit un message visible dans le fil à **17:02**. L’état du fil fait foi et interdit toute répétition.
 - Après réconciliation : aucun autre message d’ouverture n’est dû, aucune relance LinkedIn n’est échue et aucune nouvelle réponse LinkedIn n’est détectée.
 - Le rattrapage Gmail ponctuel `6aa8046277d48191ac7684a79421f6ee` est désactivé après exécution manuelle afin d’éviter un doublon à 17:15. Les routines récurrentes restent actives jusqu’à l’arrêt absolu des actions sortantes à 17:30 Europe/Paris.
+
+## 2026-09-14T17:10:00+02:00 — Réconciliation des rebonds Gmail et bascule LinkedIn
+
+- Cinq retours Gmail ont été rapprochés de leurs envois initiaux puis classés `BOUNCE_DUR` : BANK-052 — Mouhamadou Gueye — `1a0a046e1c211a32` ; BANK-054 — Nicolas Da Silva — `1a0a046ec5892139` ; BANK-066 — Yacine Seini — `1a0a047337e02a4a` ; BANK-085 — Luke Hill — `1a0a046e19b95b8f` ; BANK-090 — Olivier MENARD — `1a0a04b55d5f12ea`.
+- Preuve commune : notification `Undeliverable`, adresse destinataire introuvable et statut permanent 5.1.10. Le libellé Gmail `Campagne/Rebond permanent` est appliqué aux cinq messages.
+- Effet séquence : arrêt des relances email de ces cinq contacts uniquement. Le compteur cumulé passe à 14 rebonds permanents sur 126 emails initiaux confirmés ; le canal général reste ouvert.
+- Les URL LinkedIn exactes issues du registre ont été revérifiées en direct. Invitations sans note envoyées et état `En attente` confirmé pour BANK-052, BANK-054, BANK-066, BANK-085 et BANK-090.
+- Total invitations LinkedIn confirmées aujourd’hui : 10. Aucun CAPTCHA, avertissement, restriction ou résultat ambigu.
+- Contrôle Outlook après 16:51:42Z : aucun nouveau message entrant ; l’unique élément retourné est BANK-478 dans Éléments envoyés. Aucun retour Outlook à classer.
