@@ -1,5 +1,5 @@
 {
-  "version": "1.7",
+  "version": "1.8",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "population": {
@@ -23,15 +23,14 @@
       50
     ],
     "steady_state_daily_cap_per_mailbox": 50,
-    "counting_window": "rolling_24_hours",
+    "counting_window": "calendar_day_Europe_Paris_and_rolling_24_hours",
     "no_concurrent_sends": true,
-    "batch_size_per_mailbox": 10,
+    "batch_size_per_mailbox": 25,
     "weekday_batch_times": [
-      "08:20",
-      "09:20",
-      "10:20",
-      "13:40",
-      "14:40"
+      "08:30",
+      "09:30",
+      "10:30",
+      "11:30"
     ],
     "saturday_batch_times": [
       "09:30",
@@ -47,8 +46,18 @@
     "stop_on_human_reply": true,
     "follow_up_1": "48 heures ouvrées après l’envoi initial",
     "follow_up_2": "48 heures ouvrées après Follow-up 1",
-    "response_checks": "Contrôler après chaque envoi et avant chaque relance, puis surveillance horaire des deux boîtes et détection Gmail existante. L’absence de retour ne prouve pas la livraison.",
-    "invalid_address_action": "Arrêter définitivement les relances de cette adresse, conserver l’email source et la preuve du rejet, ajouter le contact identifié à la file LinkedIn sans doublon, dans les 50 invitations quotidiennes avant 15 h. Ne jamais effacer Email pour forcer le routage."
+    "response_checks": "Contrôler et classifier Gmail et Outlook chaque heure, après chaque envoi et avant chaque relance. Les messages personnels, réponses et relances sortantes comptent dans le plafond combiné de 100.",
+    "invalid_address_action": "Arrêter définitivement les relances de cette adresse, conserver l’email source et la preuve du rejet, puis ajouter le contact identifié à la file LinkedIn sans doublon dans le plafond de 50 invitations. Aucune action sortante à partir de 16:00 Europe/Paris.",
+    "daily_combined_cap_gmail_outlook": 100,
+    "session_size_combined": 25,
+    "daily_cumulative_targets": [
+      25,
+      50,
+      75,
+      100
+    ],
+    "daily_growth_rule": "Aux quatre sessions, viser successivement 25, 50, 75 puis 100 messages sortants cumulés Gmail+Outlook, uniquement avec des destinataires éligibles et sans jamais forcer un doublon, une adresse invalide ou une action après 16:00.",
+    "daily_action_deadline_exclusive": "16:00"
   },
   "linkedin": {
     "daily_invitation_cap": 50,
@@ -65,7 +74,7 @@
     "execution_status": "AUTHENTICATED_BROWSER_SENDS_CONFIRMED_AUTOMATIONS_ENABLED",
     "route_when_email_blank_or_confirmed_invalid": true,
     "first_message_delay_minutes_after_acceptance": 10,
-    "first_message_execution_status": "ENABLED_HOURLY_DUE_CHECK_EXACT_TEN_MINUTE_TRIGGER_UNSUPPORTED",
+    "first_message_execution_status": "ENABLED_HOURLY_DUE_CHECK_MINIMUM_TEN_MINUTE_DELAY_EXACT_TRIGGER_UNSUPPORTED",
     "first_message_rule": "Priorité sur les invitations : envoyer une seule fois le message validé après le délai minimum de dix minutes suivant l'acceptation. accepted_at reste inconnu si non attesté; first_observed_at est séparé. Si l'heure exacte est inconnue, first_observed_at + 10 minutes fournit une borne prudente, sans garantie du délai exact accepté + 10 min. Toujours vérifier l'absence de message déjà envoyé ou de réponse humaine. Le suivi automatique est horaire. Les relances partent de l'envoi réel confirmé; 15 h concerne seulement les invitations.",
     "access_method": "cloud_browser",
     "account_name_verified": "Yann-Emmanuel Brou",
@@ -73,6 +82,7 @@
     "action_priority": [
       "initial_messages_due_after_acceptance",
       "followups_due_without_human_reply",
+      "invalid_email_queue_invitations",
       "new_invitations_remaining_daily_quota"
     ],
     "priority_rule": "Les premiers messages dont le délai de dix minutes après acceptation est écoulé passent avant les invitations. Vérifier les acceptations avant chaque lot et interrompre les invitations pour les messages échus. Ne pas inventer accepted_at : conserver séparément l'heure de détection. Le quota de 50 invitations ne justifie jamais de retarder un message échu.",
@@ -93,12 +103,12 @@
     },
     "daily_action_window": {
       "timezone": "Europe/Paris",
-      "acceptance_same_day_cutoff_exclusive": "16:30",
-      "daily_action_deadline_exclusive": "16:40",
-      "defer_rule": "Si accepted_at attesté est postérieur à 16:30, ou si accepted_at manque et first_observed_at est postérieur à 16:30, reporter toutes les actions LinkedIn restantes pour le contact au lendemain à 08:30.",
+      "acceptance_same_day_cutoff_exclusive": "15:50",
+      "daily_action_deadline_exclusive": "16:00",
+      "defer_rule": "Si accepted_at attesté est à partir de 15:50, ou si accepted_at manque et first_observed_at est à partir de 15:50, reporter au lendemain à 08:30.",
       "resume_at": "08:30",
-      "resume_priority": "Les reports de la veille passent avant les autres messages, relances et invitations après nouvelle vérification du destinataire, du fil et de l'absence de réponse humaine.",
-      "hard_stop_rule": "Ne commencer ni envoyer aucune action LinkedIn à partir de 16:40."
+      "resume_priority": "Messages acceptés et reports, puis relances, puis invitations pour emails invalides, puis invitations génériques.",
+      "hard_stop_rule": "Ne commencer, saisir ni envoyer aucune action LinkedIn à partir de 16:00."
     }
   },
   "safety": {
