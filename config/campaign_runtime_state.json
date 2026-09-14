@@ -2464,7 +2464,7 @@
   ],
   "email_initial_automations": {
     "status": "ENABLED",
-    "updated_at": "2026-09-14T16:14:00+02:00",
+    "updated_at": "2026-09-14T17:55:00+02:00",
     "architecture": "four_exact_daily_sessions_with_shared_github_idempotency",
     "slots": [
       "08:30",
@@ -2511,10 +2511,10 @@
       "BANK-155"
     ],
     "gmail_classifier": {
-      "title": "Contrôle Gmail horaire",
+      "title": "Classification Gmail horaire",
       "id": "6aa80429c3948191b0eafd318ccc5453",
       "enabled": true,
-      "schedule": "hourly from 08:00 Europe/Paris through 2026-09-17"
+      "schedule": "hourly at minute 00 from 08:00 through 2026-09-30"
     },
     "one_time_catchup_2026_09_14": {
       "title": "Rattrapage Gmail exécuté manuellement",
@@ -2524,6 +2524,13 @@
       "hard_stop": "2026-09-14T17:30:00+02:00",
       "executed_at": "2026-09-14T16:52:00+02:00",
       "result": "10_GMAIL_SENT_CONFIRMED"
+    },
+    "followup_orchestrator": {
+      "title": "Relances email horaires",
+      "id": "6aa3de25268c81918d6652086042f615",
+      "enabled": true,
+      "schedule": "hourly at minute 40 from 08:40 through 2026-09-30",
+      "sequence": "FU1 and FU2, each after 2 business days"
     }
   },
   "email_sequence_suspensions": [
@@ -2878,7 +2885,7 @@
   "automation_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "sequence_monitoring_end": "2026-09-30T17:30:00+02:00",
   "automation_architecture_v2": {
-    "status": "POLICY_COMMITTED_AUTOMATION_UPDATE_PENDING",
+    "status": "ACTIVE_AND_VERIFIED",
     "gmail_minute": 0,
     "outlook_minute": 10,
     "linkedin_minute": 20,
@@ -2893,6 +2900,21 @@
     "hard_stop": "17:30",
     "recurring_automations_self_disable": false,
     "initial_contacts_end": "2026-09-17T17:30:00+02:00",
-    "monitoring_and_followups_end": "2026-09-30T17:30:00+02:00"
+    "monitoring_and_followups_end": "2026-09-30T17:30:00+02:00",
+    "activated_at": "2026-09-14T17:55:00+02:00",
+    "cloud_automation_ids": {
+      "gmail_classifier": "6aa80429c3948191b0eafd318ccc5453",
+      "outlook_classifier": "6aa3bcb929708191ba4fee972deff43f",
+      "linkedin_control": "6aa3b0916ed4819195e7d575d189e5a4",
+      "email_session_0830": "6aa7dd4130908191bbc58cedf9bb8ec6",
+      "email_session_0930": "6aa7dd434484819189735f3113eb2de0",
+      "email_session_1030": "6aa7dd45c50c8191ad2a631f41b4d7bd",
+      "email_session_1130": "6aa7dd47a734819185707005d6512c98",
+      "email_followups": "6aa3de25268c81918d6652086042f615",
+      "daily_closure": "6aa3de2714f081918ed0abc544d8c1ff",
+      "bank_job_alerts": "6aa3adcb255481918ceb9ffc239e3fbd"
+    },
+    "scheduled_linkedin_mode": "READ_CLASSIFY_PREPARE",
+    "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   }
 }
