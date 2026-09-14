@@ -381,3 +381,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun des deux messages ne correspond à un contact, un envoi ou un retour de `Bank_Job_Reaseach`; aucune catégorie de retour de campagne n’est attribuée.
 - Idempotence et ordre : l’événement `1a09c9ecb46ef536` est antérieur au curseur `9079373 < 9079393` mais n’avait pas été traité ; il est enregistré sans régression. Le curseur avance uniquement avec `1a09ca3f6e6368ee` à `9079411`.
 - Effet séquence : `NONE` ; effet métriques : `NONE`. Aucun lien d’offre, de candidature, de prise de rendez-vous, de désinscription ou de vérification ouvert ; Outlook non consulté.
+
+## 2026-09-14T02:51:44+02:00 — Événement Gmail
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09d11b1b0e4b68:message_added`.
+- Message réel récupéré : `1a09d11b1b0e4b68`, fil `1a09d11b1b0e4b68`, historique `9079615` ; expéditeur Groupe Crédit Agricole <groupecreditagricole@profils.org> ; objet « Une nouvelle offre correspond à vos recherches » ; reçu le 14 septembre 2026 à 1 h 19 min 37 s (Europe/Paris).
+- Le contenu est une alerte automatique Talentsoft issue d’un abonnement au site de recrutement Crédit Agricole et présente plusieurs offres ; le message est autonome, sans `In-Reply-To` ni `References`, et ne correspond à aucun contact, envoi ou retour de `Bank_Job_Reaseach`.
+- Décision unique : `EXCLUDED_NON_CAMPAIGN` / `IGNORED_NON_CAMPAIGN` ; aucune catégorie de retour de campagne attribuée.
+- Effet séquence : `NONE` ; effet métriques : `NONE`. Le curseur Gmail avance à `1a09d11b1b0e4b68` / `9079615`.
+- Aucun lien d’offre, de candidature, de désinscription ou de vérification ouvert ; Outlook non consulté.
