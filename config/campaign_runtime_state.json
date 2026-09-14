@@ -1,6 +1,6 @@
 {
   "version": "1.3",
-  "updated_at": "2026-09-14T08:00:01.000Z",
+  "updated_at": "2026-09-14T08:23:12.000Z",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T16:00:00+02:00",
   "email_send_gate": {
@@ -27,7 +27,7 @@
     "gmail_hard_bounces_confirmed": 0
   },
   "linkedin": {
-    "status": "BLOCKED_ACTION_TIME_CONFIRMATION_REQUIRED",
+    "status": "BLOCKED_CLOUD_BROWSER_UNAVAILABLE",
     "pending_priority_initial_messages": [
       {
         "contact_id": "BANK-206",
@@ -72,55 +72,38 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-12T11:05:45+02:00",
+    "last_preflight_at": "2026-09-14T10:23:12+02:00",
     "last_preflight_result": {
-      "recipients_confirmed": [
+      "recipients_due": [
         "BANK-206 — Anouar KOUROUT — https://www.linkedin.com/in/anouar-kourout-37101b76/",
-        "BANK-213 — Divyanshu Gupta — https://www.linkedin.com/in/divyanshu-gupta-380632131/"
+        "BANK-213 — Divyanshu Gupta — https://www.linkedin.com/in/divyanshu-gupta-380632131/",
+        "BANK-235 — Sonia IMREK — https://www.linkedin.com/in/sonia-imrek-371a6678/"
       ],
-      "relation_confirmed": [
-        "BANK-206",
-        "BANK-213"
-      ],
-      "empty_new_message_views_confirmed": [
-        "BANK-206",
-        "BANK-213"
-      ],
-      "duplicate_avoided": [],
-      "human_replies_detected": 0,
-      "new_acceptances_detected": 0,
+      "initial_messages_due": 3,
       "followups_due": 0,
-      "initial_messages_due": 2,
+      "browser_available": false,
+      "live_identity_relation_and_thread_recheck_completed": false,
+      "linkedin_connector_used": false,
       "messages_sent": 0,
       "invitations_sent": 0,
       "text_entered": false,
-      "rolling_24h": {
-        "exact_confirmed_invitations_with_timestamps": 45,
-        "interval": "2026-09-11T09:28:55.125Z/2026-09-11T10:46:12.991Z",
-        "baseline_invitations_without_exact_timestamps": 5,
-        "conservative_remaining_capacity": 0,
-        "status": "UNCERTAIN_BASELINE_TIMESTAMPS"
-      },
-      "blocker": "ACTION_TIME_CONFIRMATION_REQUIRED_AND_ROLLING_24H_BASELINE_TIMESTAMPS_UNCERTAIN",
-      "result": "TWO_INITIAL_MESSAGES_REMAIN_PENDING_NO_EXTERNAL_ACTION",
-      "tabs_opened_and_closed_by_run": [
-        "148",
-        "149"
-      ],
+      "blocker": "CLOUD_BROWSER_CAPABILITY_UNAVAILABLE",
+      "result": "THREE_INITIAL_MESSAGES_REMAIN_PENDING_NO_EXTERNAL_ACTION",
+      "tabs_opened_and_closed_by_run": [],
       "unrelated_existing_tabs_touched": false
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
       "enabled": false,
-      "disabled_at": "2026-09-12T09:17:39+02:00",
-      "reason": "Passage non interactif incapable de fournir la confirmation requise au moment d’une communication LinkedIn; désactivé pour éviter des répétitions sans issue."
+      "disabled_at": "2026-09-14T10:23:12+02:00",
+      "reason": "Exécution sans accès au navigateur cloud authentifié; suspension de cette routine pour éviter des tentatives aveugles. Aucun message, aucune invitation et aucune saisie."
     },
     "user_intervention_required_for": [
       "CAPTCHA_OR_PLATFORM_RESTRICTION",
       "HUMAN_REPLY_REQUIRING_JUDGMENT",
       "MAILBOX_DISCONNECTION",
       "LINKEDIN_SESSION_EXPIRY",
-      "ACTION_TIME_CONFIRMATION_FOR_LINKEDIN_COMMUNICATION"
+      "CLOUD_BROWSER_ACCESS_UNAVAILABLE"
     ],
     "last_confirmed_sends": [
       {
