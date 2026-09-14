@@ -557,3 +557,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun message Outlook strictement plus récent ; l’élément situé sur la borne est déjà classé et n’a pas été traité une seconde fois.
 - Résultat : `NO_NEW_MESSAGES` ; effet séquence `NONE`, effet métriques `NONE`.
 - Gmail non consulté ; aucun lien de vérification ouvert.
+
+
+## 2026-09-14T14:34:24+02:00 — Réconciliation des relances email
+
+- Politique relue : `config/outreach_policy.json` version **1.7** ; modèles relus : `templates/follow_up_messages.md`, SHA `eace84c87dada7cd7ccaab72aa93e224377e5388`.
+- Gmail — curseur exclusif `1a09f5353e60fcc1` : 29 éléments examinés ; 10 envois initiaux du lot déjà confirmés, 2 retours de campagne et 17 éléments hors campagne.
+- BANK-046 — Jean-Denis Theron — retour `1a09f6694c69d387`, fil `1a09f65012cf1738`, destinataire `theron@bnpparibas.com` : `BOUNCE_DUR`, statut SMTP `5.1.10`, diagnostic `550 5.1.10 RESOLVER.ADR.RecipientNotFound; Recipient not found by SMTP address lookup`. Séquence email arrêtée pour ce contact uniquement ; file LinkedIn vérifiée sans doublon.
+- BANK-047 — Jean-Milan Givadinovitch — retour `1a09f6ab18f2d025`, fil `1a09f6578ca1c0f4`, destinataire `jean@bnpparibas.com` : même classification et même diagnostic permanent. Séquence email arrêtée pour ce contact uniquement ; file LinkedIn vérifiée sans doublon.
+- L’échange Essi King, fil `1a09f53d5eb4c9d3`, est personnel et distinct de la campagne bancaire ; il n’affecte aucune séquence de campagne.
+- Outlook : aucun élément strictement plus récent que `2026-09-14T11:36:56Z`; la suspension automatique de BANK-034 jusqu’au 29 septembre reste inchangée.
+- Échéances ouvrées : aucune relance due avant le 15 septembre 2026. Aucun verrou idempotent acquis, aucun brouillon créé, aucun message envoyé et aucun lien ouvert.
+- Curseur Gmail avancé à `1a09fe2ba986ce34`, historique `9087185`; curseur Outlook inchangé.
