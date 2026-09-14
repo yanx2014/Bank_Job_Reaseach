@@ -12,7 +12,7 @@
   "template": "templates/message_motivation.md",
   "initial_automation_temporarily_disabled": "6aa3de2344308191b6532d1d26753190",
   "rolling_24h_observed_outbound": {
-    "gmail": 14,
+    "gmail": 15,
     "outlook": 10
   },
   "prior_initial_campaign_sends": {
