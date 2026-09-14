@@ -1,18 +1,18 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 14 septembre 2026 à 9 h 49 (Europe/Paris)**  
+**Dernière mise à jour : 14 septembre 2026 à 13 h 28 (Europe/Paris)**  
 **Phase : montée en charge — jour 4**
 
 ## Vue d’ensemble
 
 | Indicateur | Résultat | Comparaison au total |
 |---|---:|---:|
-| Contacts approchés, tous canaux | 76 | 76 / 500 (15,2 %) |
-| Emails initiaux envoyés | 30 | 30 / 500 (6,0 %) |
+| Contacts approchés, tous canaux | 77 | 77 / 500 (15,4 %) |
+| Emails initiaux envoyés | 31 | 31 / 500 (6,2 %) |
 | Invitations LinkedIn envoyées | 50 | 50 / 500 (10,0 %) |
-| Contacts ayant reçu un vrai message | 37 | 37 / 500 (7,4 %) |
-| Réponses reçues | 3 | 3 / 37 (8,1 %) |
+| Contacts ayant reçu un vrai message | 38 | 38 / 500 (7,6 %) |
+| Réponses reçues | 3 | 3 / 38 (7,9 %) |
 | Mises en relation / redirections obtenues | 1 | 1 / 3 réponses humaines (33,3 %) |
 | Entretiens obtenus | 0 | 0,0 % des messages |
 
@@ -22,12 +22,12 @@
 
 | Indicateur | Valeur | Taux |
 |---|---:|---:|
-| Emails initiaux envoyés — Gmail / Outlook | 20 / 10 | 30 envois confirmés cumulés |
-| Rebonds permanents confirmés — Gmail / Outlook | 5 / 2 | 25,0 % / 20,0 % ; 7 / 30 au total (23,3 %) |
-| Réponses | 1 | 1 / 30 (3,3 %) |
+| Emails initiaux envoyés — Gmail / Outlook | 20 / 11 | 31 envois confirmés cumulés |
+| Rebonds permanents confirmés — Gmail / Outlook | 5 / 2 | 25,0 % / 18,2 % ; 7 / 31 au total (22,6 %) |
+| Réponses | 1 | 1 / 31 (3,2 %) |
 | Réponses positives | 0 | 0,0 % |
 | Réponses négatives | 0 | 0,0 % |
-| Redirections vers un recruteur ou manager | 1 | 1 / 30 (3,3 %) |
+| Redirections vers un recruteur ou manager | 1 | 1 / 31 (3,2 %) |
 | Follow-up 1 envoyés | 0 | 0,0 % |
 | Follow-up 2 envoyés | 0 | 0,0 % |
 
@@ -676,3 +676,12 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Aucun message strictement plus récent que le curseur `2026-09-14T09:48:36Z`.
 - Retours de campagne, réponses humaines, absences et rebonds nouveaux : **0**.
 - Compteurs et séquences inchangés ; Gmail non consulté.
+
+
+## Contrôle Outlook — 14 septembre 2026 à 13 h 28
+
+- Un nouvel élément a été examiné depuis le curseur : l’envoi initial confirmé de **BANK-031 — Boutkhil Alla**, depuis Outlook vers `boutkhil.alla@bnpparibas.com`, avec pièce jointe.
+- Retours de campagne détectés : **0** ; réponses humaines, absences automatiques et rebonds permanents nouveaux : **0 / 0 / 0**.
+- Le message est classé `OUTBOUND_CAMPAIGN_INITIAL_SENT_ITEM` et porte le cumul Outlook à **11** envois initiaux confirmés ; aucune séquence n’est arrêtée ou suspendue.
+- Le premier suivi de BANK-031 ne peut pas être dû avant le **16 septembre 2026 à 12 h 31 (Europe/Paris)**, sous réserve d’absence de réponse ou de retour ultérieur.
+- Curseur Outlook avancé à `2026-09-14T10:31:35Z` ; Gmail non consulté et aucun lien ouvert.
