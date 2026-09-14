@@ -696,3 +696,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Nouveaux rebonds permanents — Gmail / Outlook : **2 / 0** (BANK-046 et BANK-047) ; seuls ces contacts sont arrêtés et placés dans la file LinkedIn.
 - Contacts uniques approchés cumulés : **97 / 500** après déduplication intercanaux et prise en compte de la réorientation.
 - Les vingt envois BANK-031 à BANK-050 sont confirmés dans Envoyés avec pièce jointe. Aucune relance n’est due aujourd’hui.
+
+- BANK-034 — Cedric Albadoro : absence automatique jusqu’au 28 septembre ; relances suspendues jusqu’au 29 septembre, sans compter ce retour comme réponse humaine.
