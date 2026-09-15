@@ -1132,3 +1132,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-132|gmail|initial_email|sabrina.chobert@natixis.com`.
 - Preuve Envoyés : `1a0a442266cc83f2`, fil `1a0a442266cc83f2`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:50 Europe/Paris — Gmail initial BANK-133
+
+- Contact : BANK-133 — Sébastien Boutin — `sebastien.boutin@natixis.com`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf`, sans CC ni CCI.
+- Clé : `BANK-133|gmail|initial_email|sebastien.boutin@natixis.com`.
+- Preuve Envoyés : `1a0a442bffcd829a`, fil `1a0a442bffcd829a`.
+- Résultat : `SENT_CONFIRMED`.
