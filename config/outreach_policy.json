@@ -99,5 +99,45 @@
     "metrics": "docs/OUTREACH_METRICS.md",
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
+  },
+  "updated_at": "2026-09-15T10:03:57+02:00",
+  "refusal_thank_you": {
+    "status": "ACTIVE_EMAIL_AND_LINKEDIN",
+    "validated_at": "2026-09-15",
+    "template": "templates/refusal_thank_you.md",
+    "trigger": "EXPLICIT_HUMAN_REFUSAL_ONLY",
+    "channels": {
+      "email": {
+        "same_mailbox": true,
+        "same_thread": true,
+        "preserve_subject": true,
+        "no_attachment_cc_bcc": true,
+        "counts_toward_email_window_caps": true
+      },
+      "linkedin": {
+        "same_thread": true,
+        "no_subject": true,
+        "no_attachment": true,
+        "once_only": true
+      }
+    },
+    "exclusions": [
+      "DO_NOT_CONTACT_OR_OPPOSITION_TO_ANY_FURTHER_SOLICITATION",
+      "NEUTRAL_OR_AUTOMATED_REPLY",
+      "AMBIGUOUS_IDENTITY_OR_THREAD",
+      "DUPLICATE_ALREADY_PRESENT",
+      "UNCERTAIN_SEND_STATE",
+      "GITHUB_PERSISTENCE_UNAVAILABLE"
+    ],
+    "idempotency_key": [
+      "contact_id",
+      "channel",
+      "refusal_thanks",
+      "thread_id"
+    ],
+    "closes_all_followups_before_send": true,
+    "never_reopens_sequence": true,
+    "standing_user_authorization": true,
+    "environment_action_time_confirmation_still_applies": true
   }
 }
