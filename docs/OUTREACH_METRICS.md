@@ -1328,3 +1328,6 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 <!-- OUTLOOK_INITIAL_BANK-408_20260915 -->
 - 2026-09-15T12:26:06Z — Email initial Outlook BANK-408 confirmé pour Christine BALAN ; compteur Outlook 22/50, Gmail 50/50, cumul 72/100.
+
+<!-- OUTLOOK_INITIAL_BANK-409_20260915 -->
+- 2026-09-15T12:26:55Z — Email initial Outlook BANK-409 confirmé pour Christine Lecart ; compteur Outlook 23/50, Gmail 50/50, cumul 73/100.
