@@ -732,3 +732,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-004|gmail|follow_up_1|1a08f5155d6d5611`.
 - Preuve Envoyés : `1a0a40dfa9ab66fa`, fil `1a08f5155d6d5611`, 09:52:54.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 09:53 Europe/Paris — Gmail FU1 BANK-007
+
+- Contact : BANK-007 — Stéphanie Lasne — `stephanie.lasne@bnpparibas.com`.
+- Fil préalablement réconcilié : message initial seul, aucune réponse humaine ni retour automatique.
+- Action : FU1 envoyée dans le fil Gmail, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-007|gmail|follow_up_1|1a08f515f9686c37`.
+- Preuve Envoyés : `1a0a40e8e293a6ec`, fil `1a08f515f9686c37`, 09:53:32.
+- Résultat : `SENT_CONFIRMED`.
