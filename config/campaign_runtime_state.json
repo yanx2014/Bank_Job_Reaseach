@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T09:54:47.436+02:00",
+  "updated_at": "2026-09-15T09:54:50.088+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -18,7 +18,7 @@
   },
   "today": {
     "date": "2026-09-15",
-    "email_sent_gmail": 4,
+    "email_sent_gmail": 5,
     "email_sent_outlook": 2,
     "linkedin_invitations_sent": 0,
     "linkedin_acceptances_confirmed": 1,
@@ -31,7 +31,7 @@
     "outlook_hard_bounces_confirmed": 1,
     "outlook_automatic_absences_confirmed": 1,
     "refusal_thank_you_sent_outlook": 2,
-    "email_followups_sent_gmail": 4
+    "email_followups_sent_gmail": 5
   },
   "linkedin": {
     "status": "ACTIVE_RECONCILED",
@@ -1552,9 +1552,12 @@
         "thread_id": "1a08f5168dceece0",
         "reply_message_id": "1a08f6343fa9bc5f",
         "lock_key": "BANK-009|gmail|follow_up_1|1a08f5168dceece0",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-15T09:54:47.436+02:00",
-        "lease_expires_at": "2026-09-15T10:11:47.436+02:00"
+        "lease_expires_at": null,
+        "sent_at": "2026-09-15T09:54:49.000+02:00",
+        "sent_message_id": "1a0a40fb828af39d",
+        "sent_folder_confirmed": true
       }
     ]
   },
@@ -3544,10 +3547,10 @@
     "rolling_24h_limit_enabled": false,
     "civil_day_limit_enabled": false,
     "outbound_observed_at_reservation": {
-      "gmail": 4,
+      "gmail": 5,
       "outlook": 2,
-      "combined": 6,
-      "observed_at": "2026-09-15T09:54:10.879+02:00"
+      "combined": 7,
+      "observed_at": "2026-09-15T09:54:50.088+02:00"
     }
   },
   "refusal_thank_you_policy": {
@@ -3603,9 +3606,11 @@
     "status": "READY"
   },
   "email_followup_last_action": {
-    "checked_at": "2026-09-15T09:54:47.436+02:00",
+    "checked_at": "2026-09-15T09:54:50.088+02:00",
     "contact_id": "BANK-009",
-    "lock_key": "BANK-009|gmail|follow_up_1|1a08f5168dceece0",
-    "status": "RESERVED"
+    "sequence_step": "follow_up_1",
+    "status": "SENT_CONFIRMED",
+    "message_id": "1a0a40fb828af39d",
+    "thread_id": "1a08f5168dceece0"
   }
 }
