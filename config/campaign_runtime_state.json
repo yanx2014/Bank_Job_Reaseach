@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:04:00+02:00",
+  "updated_at": "2026-09-15T10:03:26.349+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -18,12 +18,12 @@
   },
   "today": {
     "date": "2026-09-15",
-    "email_sent_gmail": 7,
+    "email_sent_gmail": 8,
     "email_sent_outlook": 3,
     "linkedin_invitations_sent": 0,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 0,
+    "unique_contacts_approached": 1,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 3,
@@ -32,7 +32,8 @@
     "outlook_automatic_absences_confirmed": 1,
     "refusal_thank_you_sent_outlook": 2,
     "email_followups_sent_gmail": 7,
-    "email_followups_sent_outlook": 1
+    "email_followups_sent_outlook": 1,
+    "email_initial_sent_gmail": 1
   },
   "linkedin": {
     "status": "ACTIVE_RECONCILED",
@@ -1455,6 +1456,17 @@
         "status": "SENT_CONFIRMED",
         "confirmed_at": "2026-09-14T14:52:00Z",
         "source": "OUTLOOK_SENT_ITEMS_RECONCILIATION"
+      },
+      {
+        "contact_id": "BANK-493",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a4175756c9c01",
+        "recipient": "thierry.assuied@socgen.com",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-15T10:03:08+02:00",
+        "message_id": "1a0a4175756c9c01",
+        "source": "LIVE_SEND_AND_GMAIL_SENT_THREAD_PROOF"
       }
     ],
     "refusal_thank_you": [
@@ -1630,14 +1642,18 @@
         "channel": "gmail",
         "sequence_step": "initial_email",
         "lock_key": "BANK-493|gmail|initial_email|thierry.assuied@socgen.com",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-15T10:02:56.077+02:00",
-        "lease_expires_at": "2026-09-15T10:19:56.077+02:00",
+        "lease_expires_at": null,
         "eligibility": {
           "email_status": "Vérifié",
           "email_confidence": "Fort",
           "source": "data/contacts_bancaires.csv"
-        }
+        },
+        "sent_at": "2026-09-15T10:03:08+02:00",
+        "sent_message_id": "1a0a4175756c9c01",
+        "thread_id": "1a0a4175756c9c01",
+        "sent_folder_confirmed": true
       }
     ]
   },
@@ -3627,10 +3643,10 @@
     "rolling_24h_limit_enabled": false,
     "civil_day_limit_enabled": false,
     "outbound_observed_at_reservation": {
-      "gmail": 7,
+      "gmail": 8,
       "outlook": 3,
-      "combined": 10,
-      "observed_at": "2026-09-15T10:03:00+02:00"
+      "combined": 11,
+      "observed_at": "2026-09-15T10:03:26.349+02:00"
     }
   },
   "refusal_thank_you_policy": {
@@ -3709,9 +3725,10 @@
     }
   ],
   "email_initial_last_action": {
-    "checked_at": "2026-09-15T10:02:56.077+02:00",
+    "checked_at": "2026-09-15T10:03:26.349+02:00",
     "contact_id": "BANK-493",
-    "lock_key": "BANK-493|gmail|initial_email|thierry.assuied@socgen.com",
-    "status": "RESERVED"
+    "status": "SENT_CONFIRMED",
+    "message_id": "1a0a4175756c9c01",
+    "thread_id": "1a0a4175756c9c01"
   }
 }
