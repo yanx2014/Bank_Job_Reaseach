@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T20:47:45+02:00",
+  "updated_at": "2026-09-15T20:59:12+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -7574,7 +7574,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T19:32:00+02:00",
+    "checked_at": "2026-09-15T20:59:12+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -7587,26 +7587,26 @@
     ],
     "banks_degraded": [],
     "catalogue_counts": {
-      "BNP Paribas": 3774,
+      "BNP Paribas": 3770,
       "BPCE/Natixis": 1575,
       "Crédit Agricole - risques": 67,
       "Société Générale": 1084,
       "Crédit Mutuel Arkéa": 123
     },
     "notes": {
-      "BNP Paribas": "Catalogue stable à 3774 offres; aucune nouvelle référence non enregistrée.",
-      "BPCE/Natixis": "Catalogue disponible à 1575 offres. Les nouvelles fiches visibles IT Data Architect et Chef de projets Etudes & Prospective sont déjà au registre et restent rejetées après lecture complète (respectivement 10 ans et environ 7 ans d'expérience); aucune nouvelle référence non enregistrée.",
-      "Crédit Agricole": "Catalogue risques stable à 67 offres; aucune nouvelle référence non enregistrée.",
-      "Société Générale": "Catalogue à 1084 offres. Les références nouvellement visibles sont déjà classées dans le registre; aucune offre admissible non enregistrée.",
-      "Crédit Mutuel Arkéa": "Catalogue stable à 123 offres; aucune nouvelle référence non enregistrée."
+      "BNP Paribas": "Catalogue à 3770 offres. Deux nouvelles références classées: un stage Risk à Londres et un CDI Partnership Manager à Casablanca; toutes deux rejetées sur contrat et/ou géographie, aucune admissible.",
+      "BPCE/Natixis": "Catalogue disponible à 1575 offres. Une nouvelle référence MO Deal Participation & Closing Monitoring à New York classée et rejetée sur la géographie; aucune admissible.",
+      "Crédit Agricole": "Catalogue risques stable à 67 offres; aucune nouvelle référence.",
+      "Société Générale": "Catalogue stable à 1084 offres; aucune nouvelle référence.",
+      "Crédit Mutuel Arkéa": "Catalogue stable à 123 offres; aucune nouvelle référence."
     },
-    "newly_classified_and_persisted": 0,
+    "newly_classified_and_persisted": 3,
     "admissible_new_offers": [],
     "significant_blocker": null,
     "notification": "NONE_NO_ADMISSIBLE_NO_BLOCKER",
     "ats_actions": 0,
     "application_documents_created": 0,
-    "registry_sha": "14eb66139268d65904102df654a9dc96f6b951e2"
+    "registry_sha": "2309819745d8a58429da4073685e2858e81e588b"
   },
   "email_invalid_addresses": [
     {
