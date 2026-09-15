@@ -1737,3 +1737,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - File préparée inchangée : 5 actions — BANK-066 et BANK-144 en ouverture, BANK-112, BANK-215 et BANK-236 en FU1.
 - Trois invitations restent retenues par Email 2 : BANK-319, BANK-329 et BANK-326.
 - Aucun message ni invitation envoyé. La seule page ouverte pour ce contrôle a été refermée.
+
+## 15 septembre 2026 — Relances email à 20 h 47
+
+- Politique canonique vérifiée intégralement : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Gmail réconcilié depuis le curseur `1a0a6481aac8c252` : un nouveau message CBS News reçu à 20 h 33, classé hors campagne ; aucun effet sur les séquences. Curseur avancé à `1a0a658891fa41f3`.
+- Outlook réconcilié depuis `2026-09-15T17:42:42Z` : aucun nouveau message entrant. Les dossiers Envoyés Gmail et Outlook ne contiennent aucun nouvel envoi après le dernier contrôle.
+- BANK-133 — Sébastien Boutin : fermeture multicanale et verrou conservés ; réponse de courtoisie unique toujours différée au 16 septembre à 08 h 20.
+- Aucune demande manuelle en attente et aucune FU1/FU2 due. Prochaine relance connue : 16 septembre 2026 à 12 h 31.
+- File Email 2 lue mais non traitée conformément au périmètre de cette tâche.
+- Exécution après la coupure quotidienne : aucun message externe envoyé.
