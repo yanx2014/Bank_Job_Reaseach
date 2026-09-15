@@ -772,3 +772,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-010|gmail|follow_up_1|1a08f516d10af4a9`.
 - Preuve Envoyés : `1a0a41055224416a`, fil `1a08f516d10af4a9`, 09:55:28.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 09:59 Europe/Paris — Outlook FU1 BANK-013
+
+- Contact : BANK-013 — Claire Krug — `claire.krug@bnpparibas.com`.
+- Fil préalablement réconcilié : aucune réponse humaine ni retour automatique classé.
+- Action : FU1 envoyée dans le fil Outlook, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-013|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_LAAAA`.
+- Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsYAAAA`, 09:59:19.
+- Résultat : `SENT_CONFIRMED`.
