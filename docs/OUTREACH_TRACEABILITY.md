@@ -800,3 +800,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-003|gmail|follow_up_1|1a08f515114f87c4`.
 - Preuve Envoyés : `1a0a4151277e76b8`, fil `1a08f515114f87c4`, 10:00:39.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:04 Europe/Paris — Gmail FU1 BANK-005
+
+- Contact : BANK-005 — Avila BREME — `avila.breme@bnpparibas.com`.
+- Fil réconcilié : message initial seul, aucune réponse humaine ni retour automatique.
+- Action : FU1 envoyée dans le fil Gmail, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-005|gmail|follow_up_1|1a08f51592dc43a9`.
+- Preuve Envoyés : `1a0a41760b8be3cc`, fil `1a08f51592dc43a9`.
+- Résultat : `SENT_CONFIRMED`.
