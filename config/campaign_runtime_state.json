@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T11:16:14.000+02:00",
+  "updated_at": "2026-09-15T11:16:54.318+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -3085,6 +3085,22 @@
         "sent_message_id": "1a0a45a479610c5a",
         "thread_id": "1a0a45a479610c5a",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-238",
+        "name": "Tetiana Bila",
+        "recipient": "tetiana.bila@bpce.fr",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "lock_key": "BANK-238|gmail|initial_email|tetiana.bila@bpce.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T11:16:54.318+02:00",
+        "lease_expires_at": null,
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
+          "email_status": "À vérifier",
+          "email_confidence": "Moyen"
+        }
       }
     ],
     "linkedin_invitations": [
@@ -5288,14 +5304,12 @@
     }
   ],
   "email_initial_last_action": {
-    "contact_id": "BANK-237",
-    "recipient": "stephanie.tardieux@bpce.fr",
+    "contact_id": "BANK-238",
+    "recipient": "tetiana.bila@bpce.fr",
     "channel": "gmail",
-    "status": "SENT_CONFIRMED",
-    "at": "2026-09-15T11:16:14.000+02:00",
-    "message_id": "1a0a45a479610c5a",
-    "thread_id": "1a0a45a479610c5a",
-    "lock_key": "BANK-237|gmail|initial_email|stephanie.tardieux@bpce.fr"
+    "status": "RESERVED",
+    "at": "2026-09-15T11:16:54.318+02:00",
+    "lock_key": "BANK-238|gmail|initial_email|tetiana.bila@bpce.fr"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
   "initial_email_quota_window": {
