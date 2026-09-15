@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T11:47:45.203+02:00",
+  "updated_at": "2026-09-15T11:47:52.000+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -21,11 +21,11 @@
   "today": {
     "date": "2026-09-15",
     "email_sent_gmail": 58,
-    "email_sent_outlook": 20,
+    "email_sent_outlook": 21,
     "linkedin_invitations_sent": 2,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 60,
+    "unique_contacts_approached": 61,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 3,
@@ -36,7 +36,7 @@
     "email_followups_sent_gmail": 8,
     "email_followups_sent_outlook": 8,
     "email_initial_sent_gmail": 50,
-    "email_initial_sent_outlook": 10
+    "email_initial_sent_outlook": 11
   },
   "linkedin": {
     "status": "ACTIVE_RECONCILED",
@@ -2216,6 +2216,17 @@
         "confirmed_at": "2026-09-15T11:47:00.000+02:00",
         "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpspAAAA",
         "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
+      },
+      {
+        "contact_id": "BANK-327",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsqAAAA",
+        "recipient": "josephamuriel.mbom@ca-cib.com",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-15T11:47:52.000+02:00",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsqAAAA",
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
       }
     ],
     "refusal_thank_you": [
@@ -3713,14 +3724,18 @@
         "channel": "outlook",
         "sequence_step": "initial_email",
         "lock_key": "BANK-327|outlook|initial_email|josephamuriel.mbom@ca-cib.com",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-15T11:47:45.203+02:00",
         "lease_expires_at": null,
         "eligibility": {
           "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
           "email_status": "À vérifier",
           "email_confidence": "Moyen"
-        }
+        },
+        "sent_at": "2026-09-15T11:47:52.000+02:00",
+        "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsqAAAA",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsqAAAA",
+        "sent_folder_confirmed": true
       }
     ],
     "linkedin_invitations": [
@@ -5809,9 +5824,9 @@
     "civil_day_limit_enabled": false,
     "outbound_observed_at_reservation": {
       "gmail": 58,
-      "outlook": 20,
-      "combined": 78,
-      "observed_at": "2026-09-15T11:47:00.000+02:00"
+      "outlook": 21,
+      "combined": 79,
+      "observed_at": "2026-09-15T11:47:52.000+02:00"
     },
     "last_direct_reconciliation": {
       "checked_at": "2026-09-15T10:04:58.909+02:00",
@@ -5927,8 +5942,10 @@
     "contact_id": "BANK-327",
     "recipient": "josephamuriel.mbom@ca-cib.com",
     "channel": "outlook",
-    "status": "RESERVED",
-    "at": "2026-09-15T11:47:45.203+02:00",
+    "status": "SENT_CONFIRMED",
+    "at": "2026-09-15T11:47:52.000+02:00",
+    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsqAAAA",
+    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsqAAAA",
     "lock_key": "BANK-327|outlook|initial_email|josephamuriel.mbom@ca-cib.com"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -5941,12 +5958,12 @@
     "outlook_limit": 50,
     "combined_limit": 100,
     "gmail_initial_confirmed": 50,
-    "outlook_initial_confirmed": 10,
-    "combined_initial_confirmed": 60,
+    "outlook_initial_confirmed": 11,
+    "combined_initial_confirmed": 61,
     "remaining": {
       "gmail": 0,
-      "outlook": 40,
-      "combined": 40
+      "outlook": 39,
+      "combined": 39
     },
     "excludes": [
       "FU1",
@@ -5956,7 +5973,7 @@
       "copies",
       "other_outbound"
     ],
-    "reconciled_at": "2026-09-15T11:47:00.000+02:00",
+    "reconciled_at": "2026-09-15T11:47:52.000+02:00",
     "proof": {
       "gmail_initial_message_ids": [
         "1a0a4175756c9c01",
@@ -5990,7 +6007,8 @@
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsnAAAA",
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsoAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpspAAAA"
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpspAAAA",
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsqAAAA"
       ]
     }
   },
