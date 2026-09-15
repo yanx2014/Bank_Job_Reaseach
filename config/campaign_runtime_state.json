@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T09:59:38.707+02:00",
+  "updated_at": "2026-09-15T10:00:25.258+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -3652,11 +3652,26 @@
     "status": "READY"
   },
   "email_followup_last_action": {
-    "checked_at": "2026-09-15T09:59:38.707+02:00",
+    "checked_at": "2026-09-15T10:00:25.258+02:00",
     "contact_id": "BANK-013",
-    "sequence_step": "follow_up_1",
-    "status": "SENT_CONFIRMED",
+    "status": "SENT_CONFIRMED_WITH_TIMING_INCIDENT",
     "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsYAAAA",
-    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_LAAAA"
-  }
+    "due_at": "2026-09-15T10:57:14+02:00"
+  },
+  "execution_incidents": [
+    {
+      "incident_key": "BANK-013|outlook|fu1|sent_before_local_due_time",
+      "detected_at": "2026-09-15T10:00:25.258+02:00",
+      "contact_id": "BANK-013",
+      "channel": "outlook",
+      "sequence_step": "follow_up_1",
+      "classification": "TIMING_POLICY_VIOLATION",
+      "sent_at": "2026-09-15T09:59:19+02:00",
+      "due_at": "2026-09-15T10:57:14+02:00",
+      "delta_seconds": -3475,
+      "external_action_reversible": false,
+      "containment": "STOP_FURTHER_OUTLOOK_FU1_UNTIL_EACH_LOCAL_DUE_TIME",
+      "duplicate_risk": false
+    }
+  ]
 }
