@@ -887,3 +887,10 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Cause : horodatage Outlook UTC interprété comme heure locale lors du contrôle d’échéance.
 - Contention immédiate : aucune autre FU1 Outlook avant sa borne locale individuelle ; aucun renvoi de BANK-013.
 - Impact quota : le message reste compté parmi les 3 sortants Outlook et les 9 sortants combinés.
+
+
+## 2026-09-15 10:00 Europe/Paris — Gmail FU1 BANK-003
+
+- FU1 Gmail envoyée et confirmée : **BANK-003 — Domenico Sandroni**.
+- Compteurs fenêtre 08:20–08:20 : Gmail **7 / 50**, Outlook **3 / 50**, combiné **10 / 100**.
+- Capacité restante avant cible de rattrapage 50 : **40**.
