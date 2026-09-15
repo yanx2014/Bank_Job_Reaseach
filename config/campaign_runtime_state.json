@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T12:17:50+02:00",
+  "updated_at": "2026-09-15T12:32:45+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -46,29 +46,27 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-15T10:56:30+02:00",
+    "last_preflight_at": "2026-09-15T12:32:45+02:00",
     "last_preflight_result": {
       "recipients_due": [
-        "BANK-066"
+        "BANK-066",
+        "BANK-112",
+        "BANK-215",
+        "BANK-236"
       ],
       "initial_messages_due": 1,
-      "followups_due": 0,
+      "followups_due": 3,
       "browser_available": true,
       "linkedin_authenticated_as": "Yann-Emmanuel Brou",
       "new_acceptances_observed": [],
-      "new_non_campaign_connections_observed": [
-        {
-          "name": "Anass Barrahhou",
-          "profile_url": "https://www.linkedin.com/in/anass-barrahhou-076a32ab/",
-          "connection_date_displayed": "2026-09-15",
-          "registry_match": false,
-          "classification": "OUTSIDE_CAMPAIGN_NO_ACTION"
-        }
-      ],
+      "new_non_campaign_connections_observed": [],
       "new_human_replies": [],
       "new_human_refusals": [],
       "prepared_ready": [
-        "BANK-066"
+        "BANK-066",
+        "BANK-112",
+        "BANK-215",
+        "BANK-236"
       ],
       "messages_sent": 0,
       "invitations_sent": 0,
@@ -436,7 +434,7 @@
       "reason": "Routine remplacée par Actions LinkedIn horaires afin d’éviter les chevauchements et doublons."
     },
     "daily_reconciliation_last": {
-      "checked_at": "2026-09-15T10:56:30+02:00",
+      "checked_at": "2026-09-15T12:32:45+02:00",
       "browser_authenticated": true,
       "campaign_connections_confirmed": 11,
       "campaign_initial_messages_confirmed": 11,
@@ -454,7 +452,12 @@
       "captcha_or_platform_warning": false,
       "linkedin_invitations_confirmed_today": 2,
       "external_actions_taken": 0,
-      "non_campaign_connection_observed": "Anass Barrahhou"
+      "non_campaign_connection_observed": "Anass Barrahhou",
+      "pending_due_followups": [
+        "BANK-112",
+        "BANK-215",
+        "BANK-236"
+      ]
     },
     "last_reconciled_at": "2026-09-14T15:03:00Z",
     "browser_reconnect": {
@@ -647,10 +650,91 @@
         "prepared_message": "Bonjour Yacine,\n\nVotre profil a retenu mon attention, notamment parce que vous travaillez sur la transformation front-to-back du cycle de vie client, un sujet essentiel pour digitaliser et industrialiser des processus bancaires complexes à grande échelle. Son impact concret m’intéresse particulièrement.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36",
         "external_action_taken": false,
         "live_evidence": "Relations triées par ajouts récents: Yacine reste la relation de campagne la plus récente; aucune nouvelle conversation de campagne ni réponse visible."
+      },
+      {
+        "priority": 4,
+        "contact_id": "BANK-112",
+        "name": "David DIGRIDI",
+        "profile_url": "https://www.linkedin.com/in/david-digridi/",
+        "channel": "linkedin",
+        "sequence_step": "follow_up_1",
+        "thread_id": "2-NTJmZWI4NDQtODdjYS00YWFkLTgxMzItMTllNDZhOWEyMWVmXzEwMA==",
+        "idempotency_candidate_key": "BANK-112|linkedin|follow_up_1|2-NTJmZWI4NDQtODdjYS00YWFkLTgxMzItMTllNDZhOWEyMWVmXzEwMA==",
+        "status": "READY_FOR_SUPERVISED_SEND",
+        "ready_at": "2026-09-15T11:44:41.954+02:00",
+        "initial_message_confirmed_at": "2026-09-11T09:44:41.954Z",
+        "verification": {
+          "bank_id": true,
+          "canonical_url": true,
+          "first_degree_relation": true,
+          "thread_has_initial_message": true,
+          "no_human_reply": true,
+          "checked_at": "2026-09-15T12:32:45+02:00"
+        },
+        "profile_facts": {
+          "variable3": "la transformation des processus bancaires"
+        },
+        "prepared_message": "Bonjour David,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,  \nYann-Emmanuel",
+        "external_action_taken": false,
+        "live_evidence": "Fil exact contrôlé en lecture seule; message initial visible; aucun message entrant ni refus visible."
+      },
+      {
+        "priority": 4,
+        "contact_id": "BANK-215",
+        "name": "Dorian Beuscart",
+        "profile_url": "https://www.linkedin.com/in/dorian-beuscart-8197a250/",
+        "channel": "linkedin",
+        "sequence_step": "follow_up_1",
+        "thread_id": "2-NTU1YTdhMjItODU4OC00OTZlLWE5NzEtNDY4ODhhOWEwMGZhXzEwMA==",
+        "idempotency_candidate_key": "BANK-215|linkedin|follow_up_1|2-NTU1YTdhMjItODU4OC00OTZlLWE5NzEtNDY4ODhhOWEwMGZhXzEwMA==",
+        "status": "READY_FOR_SUPERVISED_SEND",
+        "ready_at": "2026-09-15T12:03:55.064+02:00",
+        "initial_message_confirmed_at": "2026-09-11T10:03:55.064Z",
+        "verification": {
+          "bank_id": true,
+          "canonical_url": true,
+          "first_degree_relation": true,
+          "thread_has_initial_message": true,
+          "no_human_reply": true,
+          "checked_at": "2026-09-15T12:32:45+02:00"
+        },
+        "profile_facts": {
+          "variable3": "la donnée et le reporting de risque"
+        },
+        "prepared_message": "Bonjour Dorian,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,  \nYann-Emmanuel",
+        "external_action_taken": false,
+        "live_evidence": "Fil exact contrôlé en lecture seule; message initial visible; aucun message entrant ni refus visible."
+      },
+      {
+        "priority": 4,
+        "contact_id": "BANK-236",
+        "name": "Souhaib MARZOUKI",
+        "profile_url": "https://www.linkedin.com/in/souhaib-marzouki-6ba4536a/",
+        "channel": "linkedin",
+        "sequence_step": "follow_up_1",
+        "thread_id": "2-MDUyZTMxMzEtMTQxNi00ZDQ2LTlhYjMtMzUwNTk0NmFhYmVjXzEwMA==",
+        "idempotency_candidate_key": "BANK-236|linkedin|follow_up_1|2-MDUyZTMxMzEtMTQxNi00ZDQ2LTlhYjMtMzUwNTk0NmFhYmVjXzEwMA==",
+        "status": "READY_FOR_SUPERVISED_SEND",
+        "ready_at": "2026-09-15T12:21:18.632+02:00",
+        "initial_message_confirmed_at": "2026-09-11T10:21:18.632Z",
+        "verification": {
+          "bank_id": true,
+          "canonical_url": true,
+          "first_degree_relation": true,
+          "thread_has_initial_message": true,
+          "no_human_reply": true,
+          "checked_at": "2026-09-15T12:32:45+02:00"
+        },
+        "profile_facts": {
+          "variable3": "les parcours et opérations de paiement"
+        },
+        "prepared_message": "Bonjour Souhaib,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de les parcours et opérations de paiement m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,  \nYann-Emmanuel",
+        "external_action_taken": false,
+        "live_evidence": "Fil exact contrôlé en lecture seule; message initial visible; aucun message entrant ni refus visible."
       }
     ],
     "last_scheduled_control": {
-      "checked_at": "2026-09-15T10:38:17+02:00",
+      "checked_at": "2026-09-15T12:32:45+02:00",
       "policy_version": "2.0",
       "mode": "READ_CLASSIFY_PREPARE",
       "authenticated": true,
@@ -660,14 +744,19 @@
       "ready_openings": [
         "BANK-066"
       ],
-      "followups_due": 0,
+      "followups_due": 3,
+      "ready_followups": [
+        "BANK-112",
+        "BANK-215",
+        "BANK-236"
+      ],
       "pending_refusal_thank_you": 0,
       "invitations_prepared": 0,
       "external_actions_taken": 0,
       "blocker": null,
       "browser_pages_opened": 1,
       "browser_pages_closed": 1,
-      "result": "NO_SIGNIFICANT_CHANGE"
+      "result": "READY_BATCH_PREPARED"
     },
     "refusal_thank_you": {
       "status": "ACTIVE",
