@@ -1222,3 +1222,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-209|gmail|initial_email|aurelie.sar@bpce.fr`.
 - Preuve Envoyés : `1a0a4489d088a01c`, fil `1a0a4489d088a01c`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:57 Europe/Paris — Gmail initial BANK-211
+
+- Contact : BANK-211 — Christophe Couchi — `christophe.couchi@bpce.fr`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`.
+- Clé : `BANK-211|gmail|initial_email|christophe.couchi@bpce.fr`.
+- Preuve Envoyés : `1a0a4493ba671d3a`, fil `1a0a4493ba671d3a`.
+- Résultat : `SENT_CONFIRMED`.
