@@ -1105,7 +1105,7 @@
     "status": "SENT_CONFIRMED_WITH_TIMING_INCIDENT"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-16T00:41:18+02:00",
+    "checked_at": "2026-09-16T01:52:20+02:00",
     "cutoff_status": "AFTER_17_30_READ_CLASSIFY_ONLY",
     "due_followups": {
       "gmail": 0,
@@ -1120,8 +1120,8 @@
     "policy_version": "2.0",
     "reconciliation": {
       "gmail_checked": true,
-      "gmail_new_messages_after_cursor": 1,
-      "gmail_non_campaign_excluded": 1,
+      "gmail_new_messages_after_cursor": 0,
+      "gmail_non_campaign_excluded": 0,
       "new_automatic_absences": 0,
       "new_human_replies": 0,
       "new_indeterminate_delivery_failures": 0,
@@ -1135,14 +1135,14 @@
       "sent_folders_checked": true,
       "verification_links_clicked": false
     },
-    "result": "ONE_NON_CAMPAIGN_GMAIL_MESSAGE_EXCLUDED_AFTER_DAILY_CUTOFF",
+    "result": "NO_NEW_MESSAGES_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW",
     "sent": {
       "follow_up_1": 0,
       "follow_up_2": 0,
       "manual_request_followup": 0,
       "refusal_thank_you": 0
     },
-    "trace_id": "EMAIL_FOLLOWUP_20260916_004118"
+    "trace_id": "EMAIL_FOLLOWUP_20260916_015220"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -1400,7 +1400,7 @@
       "due": 0,
       "next_due_at": "2026-09-16T12:31:35+02:00"
     },
-    "checked_at": "2026-09-16T00:41:18+02:00",
+    "checked_at": "2026-09-16T01:52:20+02:00",
     "email2_fallbacks": {
       "processed": 0,
       "reason": "OUT_OF_SCOPE_FOR_EMAIL_FOLLOWUP_TASK"
@@ -1410,16 +1410,12 @@
       "campaign_related": 0,
       "cursor_history_id": "9100115",
       "cursor_message_id": "1a0a7230732f3574",
-      "excluded_message_ids": [
-        "1a0a7230732f3574"
-      ],
-      "excluded_subjects": [
-        "New Nanodegree Program: AI Security Engineer"
-      ],
+      "excluded_message_ids": [],
+      "excluded_subjects": [],
       "new_bounces": 0,
       "new_human_replies": 0,
-      "new_messages": 1,
-      "non_campaign_excluded": 1
+      "new_messages": 0,
+      "non_campaign_excluded": 0
     },
     "manual_request_followups": {
       "due": 0,
@@ -1440,13 +1436,13 @@
       "pending": 1,
       "sent": 0
     },
-    "result": "ONE_NON_CAMPAIGN_GMAIL_MESSAGE_EXCLUDED_AFTER_DAILY_CUTOFF",
+    "result": "NO_NEW_MESSAGES_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW",
     "sent_folders": {
       "gmail_new": 0,
       "manual_request_candidates_created": 0,
       "outlook_new": 0
     },
-    "trace_id": "EMAIL_FOLLOWUP_20260916_004118"
+    "trace_id": "EMAIL_FOLLOWUP_20260916_015220"
   },
   "email_send_gate": {
     "address_eligibility": "NONEMPTY_SYNTACTICALLY_VALID_UNLESS_CONFIRMED_INVALID_STOPPED_OR_DUPLICATE",
@@ -9312,6 +9308,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T01:35:00+02:00",
+  "updated_at": "2026-09-16T01:52:20+02:00",
   "version": "2.0"
 }
