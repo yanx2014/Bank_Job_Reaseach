@@ -1776,3 +1776,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- GMAIL_CLASSIFIER_20260915_221745 -->
 - 2026-09-15T22:17:45+02:00 — Classification Gmail après l’arrêt quotidien : un message CBS Sports examiné après le curseur `1a0a67febb590bd4`, classé `OUTSIDE_CAMPAIGN_NO_ACTION` ; aucun rebond Email 1/Email 2, aucune réponse humaine, aucune demande manuelle, aucune action de séquence, aucun libellé de campagne et aucun envoi externe ; curseur avancé à `1a0a69ed374f045f`, history_id `9099725`.
+
+
+<!-- OUTLOOK_CLASSIFIER_20260915_223019 -->
+## 15 septembre 2026 — Classification Outlook à 22 h 30
+
+- Politique canonique vérifiée intégralement : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Aucun nouveau message reçu après le curseur `2026-09-15T17:42:42Z`.
+- Aucun nouvel élément envoyé par Yann depuis le dernier rapprochement ; aucune demande manuelle créée.
+- Aucun refus, redirection, rebond, absence ou retour Email 2 à classifier.
+- Aucune catégorie, séquence ou file modifiée ; aucun message externe envoyé.
