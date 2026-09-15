@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:27:00+02:00",
+  "updated_at": "2026-09-15T10:28:03.073+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -11,10 +11,12 @@
     "hard_bounce_rate": 0.143,
     "global_pause_on_hard_bounce_rate": false,
     "continue_regardless_of_invalid_email_count": true,
-    "behavior": "Les emails initiaux et les relances continuent selon le calendrier. Un rebond permanent arrête uniquement la séquence email du contact concerné et le bascule vers LinkedIn sans doublon.",
+    "behavior": "Les emails initiaux sont autorisés pour toute adresse non vide et syntaxiquement valide du registre, quel que soit Statut email ou Confiance email. Un rebond permanent arrête uniquement l’adresse concernée et la bascule vers LinkedIn sans doublon.",
     "opened_by": "Instruction explicite de Yann-Emmanuel BROU le 11 septembre 2026",
-    "address_eligibility": "VERIFIED_STRONG_OR_EXACT_HUMAN_REFERRAL",
-    "nonempty_email_alone_is_sufficient": false
+    "address_eligibility": "NONEMPTY_SYNTACTICALLY_VALID_UNLESS_CONFIRMED_INVALID_STOPPED_OR_DUPLICATE",
+    "nonempty_email_alone_is_sufficient": true,
+    "confidence_gate_enabled": false,
+    "status_email_gate_enabled": false
   },
   "today": {
     "date": "2026-09-15",
@@ -4011,5 +4013,21 @@
       ],
       "outlook_initial_message_ids": []
     }
-  }
+  },
+  "policy_amendments": [
+    {
+      "key": "REMOVE_EMAIL_CONFIDENCE_GATE_2026_09_15",
+      "recorded_at": "2026-09-15T10:28:03.073+02:00",
+      "source": "Instruction explicite de Yann-Emmanuel BROU",
+      "change": "Suppression du filtre Statut email=Vérifié / Confiance email=Fort pour les premiers contacts",
+      "remaining_exclusions": [
+        "CONFIRMED_INVALID_ADDRESS",
+        "HUMAN_OPPOSITION_OR_REPLY",
+        "CLOSED_SEQUENCE",
+        "DUPLICATE",
+        "IDENTITY_MISMATCH",
+        "INVALID_EMAIL_SYNTAX"
+      ]
+    }
+  ]
 }
