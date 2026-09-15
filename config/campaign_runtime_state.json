@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T12:05:58+02:00",
+  "updated_at": "2026-09-15T12:17:50+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -6264,6 +6264,12 @@
         "IDENTITY_MISMATCH",
         "INVALID_EMAIL_SYNTAX"
       ]
+    },
+    {
+      "key": "REDIRECTION_MANUAL_AND_UNANSWERED_REQUEST_FOLLOWUP_2026_09_15",
+      "recorded_at": "2026-09-15T12:17:50+02:00",
+      "source": "Instruction explicite de Yann-Emmanuel BROU",
+      "change": "Seuls les refus explicites sans redirection déclenchent le remerciement automatique; les redirections sont traitées par Yann; une demande manuelle explicite restée sans réponse ouvre une seule relance après deux jours ouvrés."
     }
   ],
   "recovery_actions": [
@@ -6280,5 +6286,60 @@
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
       "result": "SENT_CONFIRMED"
     }
-  ]
+  ],
+  "redirection_handling_policy": {
+    "status": "ACTIVE",
+    "updated_at": "2026-09-15T12:17:50+02:00",
+    "automatic_refusal_thank_you_trigger": "EXPLICIT_HUMAN_REFUSAL_WITHOUT_REDIRECTION_ONLY",
+    "redirection_classification": "REDIRECTION_MANUAL_REQUIRED",
+    "ambiguous_refusal_and_redirection_behavior": "TREAT_AS_REDIRECTION_MANUAL_REQUIRED",
+    "automatic_actions": [
+      "STOP_ORIGINAL_AUTOMATED_SEQUENCE",
+      "PRESERVE_EVIDENCE",
+      "QUEUE_USER_ACTION",
+      "NOTIFY_USER"
+    ],
+    "prohibited_automatic_actions": [
+      "SEND_REFUSAL_THANK_YOU",
+      "CONTACT_REFERRED_PERSON_SERVICE_OR_PORTAL",
+      "CREATE_NEW_INITIAL_EMAIL_FROM_REDIRECTION"
+    ],
+    "owner": "Yann-Emmanuel BROU"
+  },
+  "manual_request_follow_up_policy": {
+    "status": "ACTIVE",
+    "updated_at": "2026-09-15T12:17:50+02:00",
+    "classification": "MANUAL_REQUEST_AWAITING_REPLY",
+    "eligibility": [
+      "USER_AUTHORED_OUTBOUND_CONFIRMED_IN_SENT_FOLDER",
+      "EXPLICIT_QUESTION_OR_REQUEST_REQUIRING_REPLY",
+      "LAST_MEANINGFUL_HUMAN_MESSAGE_IN_THREAD",
+      "NO_LATER_HUMAN_REPLY",
+      "CONTACT_AND_THREAD_UNAMBIGUOUS"
+    ],
+    "excluded": [
+      "THANK_YOU_ONLY",
+      "ACKNOWLEDGEMENT_ONLY",
+      "INFORMATIONAL_ONLY",
+      "REFUSAL_THANK_YOU",
+      "CONFIRMATION_ONLY",
+      "AUTO_REPLY_OR_NO_REPLY_ADDRESS",
+      "DO_NOT_CONTACT_OR_CLOSED_OPPOSITION",
+      "AMBIGUOUS_REQUEST",
+      "DUPLICATE_OR_UNCERTAIN_SEND"
+    ],
+    "due_after_business_days": 2,
+    "max_followups": 1,
+    "same_mailbox": true,
+    "same_thread": true,
+    "preserve_subject": true,
+    "attachment": false,
+    "cc": false,
+    "bcc": false,
+    "template_source": "templates/follow_up_messages.md#email--relance-dune-demande-manuelle-restée-sans-réponse",
+    "idempotency_key": "contact_id+email+manual_request_fu1+thread_id+source_message_id",
+    "counter_bucket": "manual_request_followups",
+    "excluded_from_initial_email_quota": true
+  },
+  "pending_manual_request_followups": []
 }
