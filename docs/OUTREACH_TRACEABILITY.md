@@ -1747,3 +1747,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucune demande manuelle en attente et aucune FU1/FU2 due. Prochaine relance connue : 16 septembre 2026 à 12 h 31.
 - File Email 2 lue mais non traitée conformément au périmètre de cette tâche.
 - Exécution après la coupure quotidienne : aucun message externe envoyé.
+
+
+<!-- GMAIL_CLASSIFIER_20260915_211812 -->
+- 2026-09-15T21:18:12+02:00 — Classification Gmail après l’arrêt quotidien : un message auto-adressé par Yann (« Match réal ») examiné après le curseur `1a0a658891fa41f3`, classé `OUTSIDE_CAMPAIGN_NO_ACTION`. Simple partage de lien vers soi-même, sans demande explicite à un tiers : aucune entrée `pending_manual_request_followups`. Aucun rebond Email 1/Email 2, aucune action de séquence, aucun libellé de campagne et aucun envoi externe ; curseur avancé à `1a0a67febb590bd4`, history_id `9099574`.
