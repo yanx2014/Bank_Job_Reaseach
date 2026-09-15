@@ -769,3 +769,13 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Curseur Gmail avancé à `1a0a3b36005d04b5`, historique `9092956`. Aucun lien ouvert et aucun message envoyé.
 - Clé de rapprochement : `gmail_reconciliation:1a0a046f7f37407e`.
 
+
+## Contrôle des relances email — 15 septembre 2026 à 08 h 54
+
+- Nouveaux retours Outlook classés : **2 refus humains**, **1 rebond permanent** et **1 absence automatique** ensuite remplacée par le refus humain du même contact.
+- Séquences arrêtées sur les deux canaux : **BANK-320 — François Hoguet** et **BANK-199 — Sonia Gabriel** ; aucune relance future ne sera envoyée.
+- Séquence email arrêtée uniquement : **BANK-447 — Abou Ndiongue** ; adresse invalidée et contact placé dans la file LinkedIn sans doublon.
+- Rebonds permanents cumulés : **16 / 126 = 12,7 %** ; aucune pause globale et les autres contacts restent actifs.
+- Relances dues à ce passage — Gmail / Outlook : **0 / 0**. Première échéance Gmail : **09 h 33 min 51 s** ; premières échéances Outlook éligibles : **10 h 57 à 11 h 00**.
+- Capacité réservée en priorité pour les FU1 du jour : **10 Gmail** et **8 Outlook**. Les plafonds glissants observés sont actuellement **50 / 50** ; ils seront recalculés avant tout envoi.
+- Messages envoyés pendant ce contrôle : **0** ; verrous idempotents acquis : **0**.
