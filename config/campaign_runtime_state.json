@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T15:25:17+02:00",
+  "updated_at": "2026-09-15T15:46:25+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -4357,12 +4357,12 @@
     "gmail_last_processed_history_id": "9097450"
   },
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-15T15:25:17+02:00",
+    "checked_at": "2026-09-15T15:46:25+02:00",
     "policy_version": "2.0",
-    "window_start_exclusive": "2026-09-15T12:27:53Z",
-    "provider_items_after_cursor": 1,
+    "window_start_exclusive": "2026-09-15T12:28:35Z",
+    "provider_items_after_cursor": 0,
     "inbound_messages_examined": 0,
-    "self_sent_items_excluded": 1,
+    "self_sent_items_excluded": 0,
     "campaign_related_returns": 0,
     "human_replies": 0,
     "automatic_absences": 0,
@@ -4370,14 +4370,12 @@
     "temporary_bounces": 0,
     "indeterminate_delivery_failures": 0,
     "excluded_non_campaign_messages": 0,
-    "excluded_message_ids": [
-      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA"
-    ],
+    "excluded_message_ids": [],
     "cursor_advanced_to": "2026-09-15T12:28:35Z",
     "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
     "verification_links_clicked": false,
     "sequence_effect": "NONE",
-    "result": "NO_NEW_INBOUND_MESSAGES"
+    "result": "NO_NEW_MESSAGES_AFTER_CURSOR"
   },
   "daily_reconciliation_last": {
     "checked_at": "2026-09-14T13:36:30+02:00",
@@ -7250,13 +7248,13 @@
     "result": "NO_SIGNIFICANT_CHANGE_NO_EMAIL_DUE"
   },
   "outlook_classification_last": {
-    "checked_at": "2026-09-15T15:25:17+02:00",
+    "checked_at": "2026-09-15T15:46:25+02:00",
     "policy_version": "2.0",
     "cursor_received_at": "2026-09-15T12:28:35Z",
     "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
-    "provider_items_after_cursor": 1,
+    "provider_items_after_cursor": 0,
     "inbound_examined": 0,
-    "self_sent_items_excluded": 1,
+    "self_sent_items_excluded": 0,
     "campaign_related": 0,
     "human_replies": 0,
     "explicit_refusals": 0,
@@ -7273,7 +7271,7 @@
     "result": "NO_SIGNIFICANT_CHANGE"
   },
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-15T15:25:17+02:00",
+    "checked_at": "2026-09-15T15:46:25+02:00",
     "folder": "Éléments envoyés",
     "messages_examined": 100,
     "new_messages_after_previous_scan": 0,
