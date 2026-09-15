@@ -1312,3 +1312,5 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - 2026-09-15T11:12:43.000+02:00 — BANK-217 — Gmail `initial_email` — destinataire `hadya.ndieguene@bpce.fr` — clé `BANK-217|gmail|initial_email|hadya.ndieguene@bpce.fr` — `SENT_CONFIRMED` — preuve Envoyés/thread `1a0a4570b511176d`, message `1a0a4570b511176d`; règle d’éligibilité sans filtre Statut/Confiance.
 
 - 2026-09-15T11:13:25.000+02:00 — BANK-219 — Gmail `initial_email` — destinataire `iris.dahan@bpce.fr` — clé `BANK-219|gmail|initial_email|iris.dahan@bpce.fr` — `SENT_CONFIRMED` — preuve Envoyés/thread `1a0a457afdac8a49`, message `1a0a457afdac8a49`; règle d’éligibilité sans filtre Statut/Confiance.
+
+- 2026-09-15T11:14:07.000+02:00 — BANK-221 — Gmail `initial_email` — destinataire `jeanpaul.bey@bpce.fr` — clé `BANK-221|gmail|initial_email|jeanpaul.bey@bpce.fr` — `SENT_CONFIRMED` — preuve Envoyés/thread `1a0a45855efbe08e`, message `1a0a45855efbe08e`; règle d’éligibilité sans filtre Statut/Confiance.
