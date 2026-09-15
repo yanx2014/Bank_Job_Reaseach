@@ -1723,3 +1723,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun nouvel élément envoyé par Yann ; aucune demande manuelle créée.
 - Aucun refus, redirection, rebond, absence ou message externe envoyé.
 - Curseur Outlook avancé à `2026-09-15T17:42:42Z`, message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDpAAAA`.
+
+
+<!-- GMAIL_CLASSIFIER_20260915_202600 -->
+- 2026-09-15T20:26:00+02:00 — Classification Gmail après l’arrêt quotidien : 3 messages examinés après le curseur `1a0a614ad7d0d412`, tous hors campagne (deux promotions Jean & Jody en spam et une newsletter Wing Girl) ; aucun rebond Email 1/Email 2, aucune action de séquence, aucun libellé de campagne et aucun envoi ; curseur avancé à `1a0a6481aac8c252`, history_id `9099213`.
