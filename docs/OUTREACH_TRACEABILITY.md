@@ -666,3 +666,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucune FU1/FU2 échue au moment du contrôle ; première échéance Gmail à **09 h 33 min 51 s**, Outlook à **10 h 57 min 14 s**.
 - Aucun verrou idempotent réservé, aucun destinataire sélectionné, aucun email envoyé. Résultat : `NO_SEND_ROLLING_24H_CAP_FULL`.
 
+## 2026-09-15T09:37:39+02:00 — Classification Gmail
+
+- Politique autoritaire relue intégralement : `docs/AUTOMATION_POLICY_FINAL.md` version **2.0**, SHA `577ac5bab9b591dd3313e6fc7b83d36e674f9a26` ; section 7 avec réponse unique après refus confirmée.
+- Curseur de départ exclusif : `1a0a3deb1d024009` / historique `9092980`.
+- Quatre nouveaux messages examinés, y compris Spam : easyJet (`1a0a3e3e7def8f4f`), faux LIDL (`1a0a3e830718df82`), faux VINCI (`1a0a3f27c5b6deb8`) et Journal du Net (`1a0a3f5bcc36d630`).
+- Classification commune : `EXCLUDED_NON_CAMPAIGN`. Aucun message ne correspond à un contact, un fil ou un retour de campagne.
+- Aucun refus humain, aucune réponse humaine, aucune réponse automatique de campagne, aucun rebond et aucun indéterminé. Aucun libellé de campagne appliqué.
+- Aucune réponse de remerciement envoyée ou mise en attente ; aucun verrou `refusal_thanks` acquis ; aucun message sortant.
+- Curseur avancé à `1a0a3f5bcc36d630` / historique `9093159`.
+
