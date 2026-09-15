@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T08:14:30+02:00",
+  "updated_at": "2026-09-15T08:36:53+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -2999,7 +2999,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T07:08:14+02:00",
+    "checked_at": "2026-09-15T08:36:53+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -3013,25 +3013,25 @@
       "Natixis"
     ],
     "catalogue_counts": {
-      "bnp_paribas": 3758,
+      "bnp_paribas": 3757,
       "bpce_natixis": 1570,
       "groupe_credit_agricole": 1186,
       "societe_generale": 1066,
       "credit_mutuel_arkea": 122
     },
     "catalogue_count_notes": {
-      "bpce_natixis": "Dernier compte confirmé à 04:50; le widget officiel reste sur Loading, incident déjà signalé",
-      "bnp_paribas": "Baisse de 1 depuis 06:51; aucune nouvelle entrée visible",
-      "groupe_credit_agricole": "Hausse de 1; nouvelle référence 2026-115539 classée hors périmètre car située à Singapour et non junior",
-      "societe_generale": "Stable depuis 06:51",
-      "credit_mutuel_arkea": "Stable depuis 06:51"
+      "bpce_natixis": "Dernier compte confirmé à 04:50; le widget officiel reste sur Loading après deux tentatives bornées à 08:36",
+      "bnp_paribas": "Baisse de 1 depuis 07:08; mêmes premières fiches, aucune nouvelle entrée cible",
+      "groupe_credit_agricole": "Stable depuis 07:08; les références matinales sont déjà classées",
+      "societe_generale": "Stable depuis 07:08",
+      "credit_mutuel_arkea": "Stable depuis 07:08"
     },
-    "newly_classified_and_persisted": 1,
+    "newly_classified_and_persisted": 0,
     "admissible_new_offers": [],
     "significant_blocker": {
       "source": "BPCE/Natixis",
       "status": "DEGRADED_INTERMITTENT",
-      "reason": "Le widget des offres reste sur Loading; incident identique déjà signalé, sans nouveau symptôme ni extension de portée.",
+      "reason": "Le widget des offres reste sur Loading après deux tentatives bornées; incident identique déjà signalé, sans nouveau symptôme ni extension de portée.",
       "last_confirmed_catalogue_at": "2026-09-15T04:50:43+02:00",
       "last_confirmed_count": 1570,
       "next_action": "Réessayer la lecture au passage suivant sans désactiver la routine"
