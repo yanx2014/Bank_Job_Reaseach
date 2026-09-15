@@ -935,3 +935,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - FU LinkedIn due à l’heure du contrôle : **0**.
 - Mode appliqué : `READ_CLASSIFY_PREPARE` ; aucun message ni invitation envoyé.
 - Une page ouverte par l’exécution, puis fermée.
+
+
+## 2026-09-15 10:34 Europe/Paris — Gmail initial BANK-103
+
+- Contact : BANK-103 — Arnaud Poullaouec — `arnaud.poullaouec@natixis.com`; identité concordante avec le registre.
+- Éligibilité : adresse non vide et syntaxiquement valide ; `À vérifier/Moyen` accepté conformément à la suppression du filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`, sans CC ni CCI.
+- Clé : `BANK-103|gmail|initial_email|arnaud.poullaouec@natixis.com`.
+- Preuve Envoyés : `1a0a4340808e96ae`, fil `1a0a4340808e96ae`.
+- Résultat : `SENT_CONFIRMED`.
