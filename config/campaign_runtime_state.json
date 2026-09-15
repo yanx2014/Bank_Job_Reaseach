@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:23:30+02:00",
+  "updated_at": "2026-09-15T10:27:00+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -20,7 +20,7 @@
     "date": "2026-09-15",
     "email_sent_gmail": 10,
     "email_sent_outlook": 3,
-    "linkedin_invitations_sent": 1,
+    "linkedin_invitations_sent": 2,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
     "unique_contacts_approached": 2,
@@ -380,29 +380,39 @@
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDQAAAA",
         "source": "outlook_permanent_bounce",
         "added_at": "2026-09-15T08:54:37+02:00",
-        "status": "QUEUED_FOR_INVITATION_RESOLUTION_REQUIRED"
+        "status": "INVITATION_SENT_CONFIRMED",
+        "profile_url": "https://www.linkedin.com/in/abou-ndiongue-7b460532/",
+        "invitation_confirmed_at": "2026-09-15T10:27:00+02:00",
+        "proof": "LinkedIn alert: Invitation envoyée à Abou.",
+        "reconciliation_source": "LIVE_SEND_AND_ALERT_PROOF"
       },
       {
         "contact_id": "BANK-002",
         "name": "Areta ELICE",
         "email": "ea@bnpparibas.com",
-        "profile_url": "https://www.linkedin.com/in/areta-elice-41881038/details/experience/",
+        "profile_url": "https://www.linkedin.com/in/areta-elice-41881038/",
         "source_message_id": "1a08f63aa82b1aee",
         "source_thread_id": "1a08f514f3e5fa20",
         "source": "gmail_permanent_bounce",
         "added_at": "2026-09-15T09:49:00+02:00",
-        "status": "QUEUED_FOR_INVITATION"
+        "status": "INVITATION_SENT_CONFIRMED",
+        "invitation_confirmed_at": "2026-09-15T10:27:00+02:00",
+        "proof": "Profil exact affiché avec statut En attente.",
+        "reconciliation_source": "LIVE_PENDING_RECONCILIATION"
       },
       {
         "contact_id": "BANK-006",
         "name": "Gabriel Arnoux",
         "email": "ag@bnpparibas.com",
-        "profile_url": "https://www.linkedin.com/in/gabriel-arnoux/details/experience/",
+        "profile_url": "https://www.linkedin.com/in/gabriel-arnoux/",
         "source_message_id": "1a08f639b9881282",
         "source_thread_id": "1a08f515de394c37",
         "source": "gmail_permanent_bounce",
         "added_at": "2026-09-15T09:49:00+02:00",
-        "status": "QUEUED_FOR_INVITATION"
+        "status": "INVITATION_SENT_CONFIRMED",
+        "invitation_confirmed_at": "2026-09-15T10:27:00+02:00",
+        "proof": "Profil exact affiché avec statut En attente.",
+        "reconciliation_source": "LIVE_PENDING_RECONCILIATION"
       }
     ],
     "remainder_automation": {
@@ -428,7 +438,7 @@
       "deferred_initial_messages": [],
       "newly_confirmed_connection": null,
       "captcha_or_platform_warning": false,
-      "linkedin_invitations_confirmed_today": 1,
+      "linkedin_invitations_confirmed_today": 2,
       "external_actions_taken": 0
     },
     "last_reconciled_at": "2026-09-14T15:03:00Z",
@@ -541,6 +551,36 @@
         "confirmed_at": "2026-09-15T10:23:30+02:00",
         "note_added": false,
         "proof": "LinkedIn alert: Invitation sent to Amos .J.."
+      },
+      {
+        "contact_id": "BANK-002",
+        "name": "Areta ELICE",
+        "profile_url": "https://www.linkedin.com/in/areta-elice-41881038/",
+        "status": "PENDING_CONFIRMED",
+        "confirmed_at": "2026-09-15T10:27:00+02:00",
+        "note_added": false,
+        "proof": "Profil exact affiché avec statut En attente.",
+        "source": "LIVE_PENDING_RECONCILIATION"
+      },
+      {
+        "contact_id": "BANK-006",
+        "name": "Gabriel Arnoux",
+        "profile_url": "https://www.linkedin.com/in/gabriel-arnoux/",
+        "status": "PENDING_CONFIRMED",
+        "confirmed_at": "2026-09-15T10:27:00+02:00",
+        "note_added": false,
+        "proof": "Profil exact affiché avec statut En attente.",
+        "source": "LIVE_PENDING_RECONCILIATION"
+      },
+      {
+        "contact_id": "BANK-447",
+        "name": "Abou Ndiongue",
+        "profile_url": "https://www.linkedin.com/in/abou-ndiongue-7b460532/",
+        "status": "PENDING_CONFIRMED",
+        "confirmed_at": "2026-09-15T10:27:00+02:00",
+        "note_added": false,
+        "proof": "LinkedIn alert: Invitation envoyée à Abou.",
+        "source": "LIVE_SEND_AND_ALERT_PROOF"
       }
     ],
     "acceptances_observed": [
@@ -632,12 +672,12 @@
       "live_send_requires_identity_thread_duplicate_checks": true
     },
     "last_external_action": {
-      "checked_at": "2026-09-15T10:23:30+02:00",
-      "contact_id": "BANK-144",
+      "checked_at": "2026-09-15T10:27:00+02:00",
+      "contact_id": "BANK-447",
       "channel": "linkedin",
       "action": "INVITATION_WITHOUT_NOTE",
       "status": "SENT_CONFIRMED",
-      "proof": "LinkedIn alert: Invitation sent to Amos .J.."
+      "proof": "LinkedIn alert: Invitation envoyée à Abou."
     }
   },
   "idempotency": {
@@ -1741,6 +1781,39 @@
         "status": "SENT_CONFIRMED",
         "sent_at": "2026-09-15T10:23:30+02:00",
         "proof": "LinkedIn alert: Invitation sent to Amos .J.."
+      },
+      {
+        "contact_id": "BANK-002",
+        "channel": "linkedin",
+        "sequence_step": "invitation",
+        "thread_id": "https://www.linkedin.com/in/areta-elice-41881038/",
+        "lock_key": "BANK-002|linkedin|invitation|https://www.linkedin.com/in/areta-elice-41881038/",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-15T10:27:00+02:00",
+        "proof": "Profil exact affiché avec statut En attente.",
+        "source": "LIVE_PENDING_RECONCILIATION"
+      },
+      {
+        "contact_id": "BANK-006",
+        "channel": "linkedin",
+        "sequence_step": "invitation",
+        "thread_id": "https://www.linkedin.com/in/gabriel-arnoux/",
+        "lock_key": "BANK-006|linkedin|invitation|https://www.linkedin.com/in/gabriel-arnoux/",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-15T10:27:00+02:00",
+        "proof": "Profil exact affiché avec statut En attente.",
+        "source": "LIVE_PENDING_RECONCILIATION"
+      },
+      {
+        "contact_id": "BANK-447",
+        "channel": "linkedin",
+        "sequence_step": "invitation",
+        "thread_id": "https://www.linkedin.com/in/abou-ndiongue-7b460532/",
+        "lock_key": "BANK-447|linkedin|invitation|https://www.linkedin.com/in/abou-ndiongue-7b460532/",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-15T10:27:00+02:00",
+        "proof": "LinkedIn alert: Invitation envoyée à Abou.",
+        "source": "LIVE_SEND_AND_ALERT_PROOF"
       }
     ]
   },
