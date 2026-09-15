@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T17:44:26+02:00",
+  "updated_at": "2026-09-15T17:47:01+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -7349,7 +7349,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T16:04:10+02:00",
+    "checked_at": "2026-09-15T17:47:01+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -7360,53 +7360,29 @@
       "Société Générale",
       "Crédit Mutuel Arkéa"
     ],
-    "banks_degraded": [
-      "BPCE",
-      "Natixis",
-      "Société Générale"
-    ],
+    "banks_degraded": [],
     "catalogue_counts": {
-      "BNP Paribas": 3777,
-      "BPCE/Natixis": 1554,
-      "Crédit Agricole": 1187,
+      "BNP Paribas": 3775,
+      "BPCE/Natixis": 1572,
+      "Crédit Agricole - risques": 67,
       "Société Générale": 1077,
       "Crédit Mutuel Arkéa": 123
     },
     "notes": {
-      "BNP Paribas": "Cinq nouvelles cartes détectées; toutes sont des stages ou des CDD hors France et ont été rejetées.",
-      "BPCE/Natixis": "Dernier catalogue complet confirmé à 1554 offres le 2026-09-15T13:48:39+02:00; aucune carte chargée après deux tentatives lors du présent contrôle.",
-      "Crédit Agricole": "Catalogue stable; aucune nouvelle référence à analyser.",
-      "Société Générale": "Catalogue rétabli à 1077 offres. La nouvelle référence 26000A7X, CDI à La Défense, reste en revue obligatoire car la description officielle est vide après deux tentatives et la variante anglaise renvoie 404.",
-      "Crédit Mutuel Arkéa": "La référence 9114 a été analysée intégralement puis rejetée: poste très aligné MOA finance-IT mais situé à Guipavas, hors Île-de-France."
+      "BNP Paribas": "Neuf nouvelles cartes visibles depuis le contrôle précédent; toutes rejetées pour stage ou localisation hors Île-de-France.",
+      "BPCE/Natixis": "Catalogue rétabli à 1572 offres. Sept nouvelles cartes non enregistrées auparavant ont été classées; toutes sont hors Île-de-France, hors CDI ou hors familles cibles. Les deux fiches parisiennes pertinentes par titre avaient déjà été analysées et rejetées pour ancienneté obligatoire.",
+      "Crédit Agricole": "Deux nouvelles références visibles ont été classées: un CDD au Luxembourg et un stage à Montrouge; aucune admissible.",
+      "Société Générale": "La description de 26000A7X est désormais accessible. Rejet après analyse complète: vente institutionnelle de crédit, finance de marché, anglais courant et suédois ou danois obligatoires. Trois autres nouvelles cartes rejetées pour localisation, contrat ou famille.",
+      "Crédit Mutuel Arkéa": "Catalogue stable à 123 offres; aucune nouvelle référence."
     },
-    "newly_classified_and_persisted": 7,
+    "newly_classified_and_persisted": 20,
+    "resolved_reviews": 1,
     "admissible_new_offers": [],
-    "significant_blocker": {
-      "issues": [
-        {
-          "banks": [
-            "BPCE",
-            "Natixis"
-          ],
-          "issue": "CATALOGUE_UNAVAILABLE_AFTER_TWO_ATTEMPTS",
-          "first_observed_at": "2026-09-15T14:45:45+02:00",
-          "last_successful_check_at": "2026-09-15T13:48:39+02:00",
-          "impact": "Impossible de confirmer les nouvelles références."
-        },
-        {
-          "banks": [
-            "Société Générale"
-          ],
-          "reference": "26000A7X",
-          "issue": "JOB_DESCRIPTION_UNAVAILABLE_AFTER_TWO_ATTEMPTS",
-          "impact": "CDI à La Défense potentiellement lié à la finance, mais famille, séniorité et compétences obligatoires non vérifiables."
-        }
-      ]
-    },
-    "notification": "SIGNIFICANT_BLOCKER_NEW_SG_REVIEW_AND_BPCE_CONTINUING",
+    "significant_blocker": null,
+    "notification": "NONE_NO_ADMISSIBLE_NO_BLOCKER",
     "ats_actions": 0,
     "application_documents_created": 0,
-    "registry_sha": "caa8edc61288fbe657abbb31736dc3d40a6b46da"
+    "registry_sha": "7459cf72c9b70c7bc8a26429fd4b1ee85154fe14"
   },
   "email_invalid_addresses": [
     {
