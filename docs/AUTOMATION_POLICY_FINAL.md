@@ -69,15 +69,15 @@ Une adresse de redirection ne doit jamais être devinée. Si une réponse humain
 
 ## 5. Quotas et sessions email
 
-Plafonds absolus par fenêtre quotidienne de quota :
+Plafonds absolus de premiers contacts par fenêtre quotidienne de quota :
 
-- Gmail : 50 messages sortants par fenêtre ;
-- Outlook : 50 messages sortants par fenêtre ;
-- combiné : 100 messages sortants par fenêtre.
+- Gmail : 50 emails initiaux par fenêtre ;
+- Outlook : 50 emails initiaux par fenêtre ;
+- combiné : 100 emails initiaux par fenêtre.
 
 La fenêtre email est réinitialisée chaque jour à **08:20 Europe/Paris** et court jusqu’à 08:20 le lendemain. Il n’existe pas de compteur civil ou glissant supplémentaire pour les emails.
 
-Tous les messages sortants consomment ces plafonds : emails initiaux, relances, réponses personnelles, copies et autres envois depuis la boîte. La capacité utilisable est le solde restant dans la fenêtre courante, par boîte et au total combiné.
+Seuls les emails initiaux consomment ces plafonds et alimentent les objectifs cumulés des sessions. Les FU1/FU2, réponses de remerciement après refus, réponses personnelles, copies et autres messages restent tracés dans des compteurs séparés, mais sont exclus des compteurs journaliers d’emails initiaux. Les limites techniques imposées directement par Gmail ou Outlook restent toujours applicables.
 
 Sessions d’emails initiaux :
 
@@ -88,7 +88,7 @@ Sessions d’emails initiaux :
 | 10:30 | 75 | 25 |
 | 11:30 | 100 | 25 |
 
-Les objectifs sont combinés Gmail + Outlook. L’allocation entre boîtes est dynamique selon leur capacité réelle et le stock éligible. `25` n’est jamais un quota par boîte.
+Les objectifs portent uniquement sur les emails initiaux, combinés Gmail + Outlook. L’allocation entre boîtes est dynamique selon leur capacité réelle et le stock éligible. `25` n’est jamais un quota par boîte.
 
 Au premier contrôle du matin, calculer toutes les relances pouvant devenir dues avant 17:30 et réserver leur capacité par boîte. Les sessions initiales ne peuvent pas consommer cette réserve. Une relance déjà due est prioritaire sur un premier email.
 
@@ -140,7 +140,7 @@ Une réponse automatique ou un rebond ne compte jamais comme réponse humaine. L
 
 ### Réponse de remerciement après un refus humain par email ou LinkedIn
 
-Après un refus humain explicite reçu par email ou LinkedIn, toutes les relances automatiques restent définitivement arrêtées. Envoyer néanmoins une seule réponse de courtoisie dans le même fil. Pour un email, utiliser la même boîte et l’objet existant, sans pièce jointe, CC ni CCI, sous réserve des plafonds de la fenêtre quotidienne réinitialisée à 08:20. Pour LinkedIn, répondre dans le même fil, sans objet ni pièce jointe.
+Après un refus humain explicite reçu par email ou LinkedIn, toutes les relances automatiques restent définitivement arrêtées. Envoyer néanmoins une seule réponse de courtoisie dans le même fil. Pour un email, utiliser la même boîte et l’objet existant, sans pièce jointe, CC ni CCI. Cette réponse est tracée séparément et ne consomme pas le quota quotidien d’emails initiaux réinitialisé à 08:20. Pour LinkedIn, répondre dans le même fil, sans objet ni pièce jointe.
 
 Ne pas déclencher cette réponse sur une réponse neutre, automatique, une absence ou un rebond. Ne pas l’envoyer si le destinataire demande explicitement à ne plus être contacté, si le ton constitue une opposition ferme à toute nouvelle sollicitation, si l’adresse email est automatisée ou `no-reply`, si le fil ou l’identité est ambigu, si un envoi identique existe déjà, si l’état d’envoi est incertain ou si la persistance GitHub n’est pas disponible. Une réponse de courtoisie ne rouvre jamais la séquence.
 
