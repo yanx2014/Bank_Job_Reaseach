@@ -1563,3 +1563,16 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 | Demandes manuelles créées | 0 |
 | Email 2 ou ajouts LinkedIn déclenchés | 0 |
 | Messages externes envoyés | 0 |
+
+
+## Contrôle Outlook — 15 septembre 2026 à 19 h 08
+
+| Indicateur nouveau | Valeur |
+|---|---:|
+| Messages Outlook examinés | 1 |
+| Messages hors campagne exclus | 1 |
+| Réponses humaines / redirections | 0 / 0 |
+| Rebonds permanents / temporaires / indéterminés | 0 / 0 / 0 |
+| Demandes manuelles créées | 0 |
+| Email 2 ou ajouts LinkedIn déclenchés | 0 |
+| Messages externes envoyés | 0 |
