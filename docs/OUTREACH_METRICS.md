@@ -785,3 +785,12 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Relances dues à ce passage — Gmail / Outlook : **0 / 0**. Première échéance Gmail : **09 h 33 min 51 s** ; premières échéances Outlook éligibles : **10 h 57 à 11 h 00**.
 - Capacité réservée en priorité pour les FU1 du jour : **10 Gmail** et **8 Outlook**. Les plafonds glissants observés sont actuellement **50 / 50** ; ils seront recalculés avant tout envoi.
 - Messages envoyés pendant ce contrôle : **0** ; verrous idempotents acquis : **0**.
+
+
+## 2026-09-15 09:41 — Réponse de remerciement après refus
+
+- Fenêtre email active : 08:20–08:20 Europe/Paris.
+- Outlook sortants dans la fenêtre : 1 / 50.
+- Réponses de remerciement confirmées : 1 (BANK-320 — François Hoguet).
+- Réponses de remerciement restantes : 1 (BANK-199 — Sonia Gabriel, réservée).
+- Délai minimum entre envois : 30 secondes.
