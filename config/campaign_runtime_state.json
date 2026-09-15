@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:57:39.104+02:00",
+  "updated_at": "2026-09-15T10:56:30+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -46,7 +46,7 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-15T10:38:17+02:00",
+    "last_preflight_at": "2026-09-15T10:56:30+02:00",
     "last_preflight_result": {
       "recipients_due": [
         "BANK-066"
@@ -56,6 +56,15 @@
       "browser_available": true,
       "linkedin_authenticated_as": "Yann-Emmanuel Brou",
       "new_acceptances_observed": [],
+      "new_non_campaign_connections_observed": [
+        {
+          "name": "Anass Barrahhou",
+          "profile_url": "https://www.linkedin.com/in/anass-barrahhou-076a32ab/",
+          "connection_date_displayed": "2026-09-15",
+          "registry_match": false,
+          "classification": "OUTSIDE_CAMPAIGN_NO_ACTION"
+        }
+      ],
       "new_human_replies": [],
       "new_human_refusals": [],
       "prepared_ready": [
@@ -427,7 +436,7 @@
       "reason": "Routine remplacée par Actions LinkedIn horaires afin d’éviter les chevauchements et doublons."
     },
     "daily_reconciliation_last": {
-      "checked_at": "2026-09-15T10:33:36+02:00",
+      "checked_at": "2026-09-15T10:56:30+02:00",
       "browser_authenticated": true,
       "campaign_connections_confirmed": 11,
       "campaign_initial_messages_confirmed": 11,
@@ -444,7 +453,8 @@
       "newly_confirmed_connection": null,
       "captcha_or_platform_warning": false,
       "linkedin_invitations_confirmed_today": 2,
-      "external_actions_taken": 0
+      "external_actions_taken": 0,
+      "non_campaign_connection_observed": "Anass Barrahhou"
     },
     "last_reconciled_at": "2026-09-14T15:03:00Z",
     "browser_reconnect": {
@@ -676,7 +686,18 @@
       "action": "INVITATION_WITHOUT_NOTE",
       "status": "SENT_CONFIRMED",
       "proof": "LinkedIn alert: Invitation envoyée à Abou."
-    }
+    },
+    "non_campaign_connections_observed": [
+      {
+        "key": "linkedin_connection|anass-barrahhou|2026-09-15",
+        "name": "Anass Barrahhou",
+        "profile_url": "https://www.linkedin.com/in/anass-barrahhou-076a32ab/",
+        "first_observed_at": "2026-09-15T10:56:30+02:00",
+        "displayed_connection_date": "2026-09-15",
+        "registry_match": false,
+        "classification": "OUTSIDE_CAMPAIGN_NO_ACTION"
+      }
+    ]
   },
   "idempotency": {
     "key_fields": [
