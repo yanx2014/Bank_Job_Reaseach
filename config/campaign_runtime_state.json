@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T21:19:25+02:00",
+  "updated_at": "2026-09-15T21:34:36+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -6565,13 +6565,13 @@
     "note": "Message réel récupéré et exclu comme hors campagne. Aucun lien ouvert et aucune séquence ou métrique de campagne modifiée."
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-15T20:47:45+02:00",
+    "checked_at": "2026-09-15T21:34:36+02:00",
     "policy_version": "2.0",
     "reconciliation": {
       "gmail_checked": true,
       "outlook_checked": true,
-      "gmail_new_messages_after_cursor": 1,
-      "gmail_non_campaign_excluded": 1,
+      "gmail_new_messages_after_cursor": 0,
+      "gmail_non_campaign_excluded": 0,
       "outlook_new_messages_after_cursor": 0,
       "outlook_inbound_examined": 0,
       "outlook_self_sent_excluded": 0,
@@ -8535,15 +8535,16 @@
   },
   "pending_manual_request_followups": [],
   "email_returns_reconciliation_last": {
-    "checked_at": "2026-09-15T20:47:45+02:00",
+    "checked_at": "2026-09-15T21:34:36+02:00",
     "policy_version": "2.0",
     "gmail": {
-      "new_messages": 1,
+      "new_messages": 0,
       "campaign_related": 0,
-      "non_campaign_excluded": 1,
+      "non_campaign_excluded": 0,
       "new_human_replies": 0,
       "new_bounces": 0,
-      "cursor_message_id": "1a0a658891fa41f3"
+      "cursor_message_id": "1a0a67febb590bd4",
+      "cursor_history_id": "9099574"
     },
     "outlook": {
       "new_messages": 0,
