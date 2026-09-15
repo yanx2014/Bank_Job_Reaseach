@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T13:22:41+02:00",
+  "updated_at": "2026-09-15T13:26:09+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -7009,5 +7009,38 @@
     },
     "external_messages_sent": 0,
     "result": "NO_SIGNIFICANT_CHANGE_NO_EMAIL_DUE"
+  },
+  "outlook_classification_last": {
+    "checked_at": "2026-09-15T13:26:09+02:00",
+    "policy_version": "2.0",
+    "cursor_received_at": "2026-09-15T10:24:36Z",
+    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsVAAAA",
+    "provider_items_after_cursor": 0,
+    "inbound_examined": 0,
+    "campaign_related": 0,
+    "human_replies": 0,
+    "explicit_refusals": 0,
+    "redirections_manual_required": 0,
+    "hard_bounces": 0,
+    "temporary_bounces": 0,
+    "automatic_absences": 0,
+    "indeterminate": 0,
+    "refusal_thank_you_sent": 0,
+    "sent_folder_messages_examined": 100,
+    "manual_request_candidates_created": 0,
+    "manual_request_review_required": 0,
+    "external_messages_sent": 0,
+    "result": "NO_SIGNIFICANT_CHANGE"
+  },
+  "outlook_sent_reconciliation_last": {
+    "checked_at": "2026-09-15T13:26:09+02:00",
+    "folder": "Éléments envoyés",
+    "messages_examined": 100,
+    "campaign_initials_excluded": true,
+    "candidate_fu_messages_excluded": true,
+    "refusal_thank_you_excluded": true,
+    "eligible_manual_requests_found": 0,
+    "pending_manual_request_followups_total": 0,
+    "result": "NO_NEW_MANUAL_REQUEST_AWAITING_REPLY"
   }
 }
