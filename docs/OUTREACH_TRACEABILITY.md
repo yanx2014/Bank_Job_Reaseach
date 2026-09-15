@@ -1807,3 +1807,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun retour humain, refus, redirection, rebond, absence automatique ou retour Email 2.
 - Aucun nouvel élément envoyé par Yann ; aucune demande manuelle à créer.
 - Aucun message externe envoyé ; curseur avancé au message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsWAAAA` reçu à 19:17:07Z.
+
+
+<!-- EMAIL_FOLLOWUPS_20260915_231030 -->
+## 15 septembre 2026 — Relances email à 23 h 10
+
+- Politique canonique vérifiée intégralement : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Gmail réconcilié après le curseur `1a0a69ed374f045f` : quatre nouveaux messages classés hors campagne (SeLoger, Superprof, Facebook et Indeed) ; aucun effet sur les séquences. Curseur avancé à `1a0a6e7f98d18fb2`.
+- Outlook réconcilié après `2026-09-15T19:17:07Z` : aucun nouveau message entrant. Aucun nouvel élément envoyé dans Gmail ou Outlook ; aucune demande manuelle créée.
+- BANK-133 — Sébastien Boutin : fermeture multicanale et verrou conservés ; réponse de courtoisie unique toujours différée au 16 septembre à 08 h 20.
+- Aucune demande manuelle en attente et aucune FU1/FU2 due. Prochaine relance connue : 16 septembre 2026 à 12 h 31.
+- File Email 2 lue mais non traitée conformément au périmètre de cette tâche.
+- Exécution après la coupure quotidienne : aucun message externe envoyé.
