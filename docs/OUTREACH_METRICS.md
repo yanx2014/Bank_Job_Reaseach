@@ -794,3 +794,10 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Réponses de remerciement confirmées : 1 (BANK-320 — François Hoguet).
 - Réponses de remerciement restantes : 1 (BANK-199 — Sonia Gabriel, réservée).
 - Délai minimum entre envois : 30 secondes.
+
+
+## 2026-09-15 09:42 — Réponse de remerciement après refus
+
+- Outlook sortants dans la fenêtre 08:20–08:20 : 2 / 50.
+- Réponses de remerciement confirmées : 2 / 2 (BANK-320 et BANK-199).
+- Réponses de remerciement en attente : 0.
