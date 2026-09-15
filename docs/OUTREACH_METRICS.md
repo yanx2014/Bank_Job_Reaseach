@@ -1247,3 +1247,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 2026-09-15T11:20:28.000+02:00 — Initial Gmail confirmé — BANK-301 — Aboubacar TOURE, MBA - PMP® — aboubacar.toure@ca-cib.com — message `1a0a45e27e0c471b` — fenêtre initiale 46/50 Gmail, 46/100 combiné.
 
 - 2026-09-15T11:21:11.000+02:00 — Initial Gmail confirmé — BANK-306 — Anne Perrault — anneperrault@credit-agricole.net — message `1a0a45ecd5545f96` — fenêtre initiale 47/50 Gmail, 47/100 combiné.
+
+- 2026-09-15T11:21:54.000+02:00 — Initial Gmail confirmé — BANK-307 — Anthony Simpson — anthony.simpson@ca-cib.com — message `1a0a45f74ddf98cc` — fenêtre initiale 48/50 Gmail, 48/100 combiné.
