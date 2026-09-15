@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T16:20:16+02:00",
+  "updated_at": "2026-09-15T16:20:27+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -21,11 +21,11 @@
   "today": {
     "date": "2026-09-15",
     "email_sent_gmail": 58,
-    "email_sent_outlook": 47,
+    "email_sent_outlook": 48,
     "linkedin_invitations_sent": 4,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 88,
+    "unique_contacts_approached": 89,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 3,
@@ -36,7 +36,7 @@
     "email_followups_sent_gmail": 8,
     "email_followups_sent_outlook": 8,
     "email_initial_sent_gmail": 50,
-    "email_initial_sent_outlook": 38,
+    "email_initial_sent_outlook": 39,
     "gmail_human_replies_confirmed": 3,
     "gmail_human_refusals_confirmed": 1,
     "gmail_redirections_confirmed": 2,
@@ -2768,6 +2768,17 @@
         "confirmed_at": "2026-09-15T14:19:34Z",
         "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptFAAAA",
         "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
+      },
+      {
+        "contact_id": "BANK-430",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptGAAAA",
+        "recipient": "nazef@societegenerale.fr",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-15T14:20:24Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptGAAAA",
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
       }
     ],
     "refusal_thank_you": [
@@ -4817,12 +4828,17 @@
         "channel": "outlook",
         "sequence_step": "initial_email",
         "lock_key": "BANK-430|outlook|initial_email|nazef@societegenerale.fr",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-15T16:20:16+02:00",
-        "lease_expires_at": "2026-09-15T16:35:16+02:00",
+        "lease_expires_at": null,
         "eligibility": {
           "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE"
-        }
+        },
+        "confirmed_at": "2026-09-15T14:20:24Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptGAAAA",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptGAAAA",
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF",
+        "attachment_verified": true
       }
     ],
     "linkedin_invitations": [
@@ -7572,14 +7588,14 @@
     }
   ],
   "email_initial_last_action": {
-    "contact_id": "BANK-429",
-    "recipient": "nathalie.marques@socgen.com",
+    "contact_id": "BANK-430",
+    "recipient": "nazef@societegenerale.fr",
     "channel": "outlook",
     "status": "SENT_CONFIRMED",
-    "at": "2026-09-15T14:19:34Z",
-    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptFAAAA",
-    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptFAAAA",
-    "lock_key": "BANK-429|outlook|initial_email|nathalie.marques@socgen.com",
+    "at": "2026-09-15T14:20:24Z",
+    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptGAAAA",
+    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptGAAAA",
+    "lock_key": "BANK-430|outlook|initial_email|nazef@societegenerale.fr",
     "attachment": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -7592,12 +7608,12 @@
     "outlook_limit": 50,
     "combined_limit": 100,
     "gmail_initial_confirmed": 50,
-    "outlook_initial_confirmed": 38,
-    "combined_initial_confirmed": 88,
+    "outlook_initial_confirmed": 39,
+    "combined_initial_confirmed": 89,
     "remaining": {
       "gmail": 0,
-      "outlook": 12,
-      "combined": 12
+      "outlook": 11,
+      "combined": 11
     },
     "excludes": [
       "FU1",
@@ -7607,7 +7623,7 @@
       "copies",
       "other_outbound"
     ],
-    "reconciled_at": "2026-09-15T16:19:37+02:00",
+    "reconciled_at": "2026-09-15T16:20:27+02:00",
     "proof": {
       "gmail_initial_message_ids": [
         "1a0a4175756c9c01",
@@ -7669,7 +7685,8 @@
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptCAAAA",
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptDAAAA",
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptFAAAA"
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptFAAAA",
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptGAAAA"
       ]
     }
   },
