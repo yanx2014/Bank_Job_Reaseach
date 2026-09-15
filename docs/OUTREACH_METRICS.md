@@ -1243,3 +1243,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 2026-09-15T11:19:04.000+02:00 — Initial Gmail confirmé — BANK-244 — Yannick BRUNEAU — yannick.bruneau@bpce.fr — message `1a0a45cdfbf6b168` — fenêtre initiale 44/50 Gmail, 44/100 combiné.
 
 - 2026-09-15T11:19:46.000+02:00 — Initial Gmail confirmé — BANK-245 — Yves-Marie Cosquer — yvesmarie.cosquer@bpce.fr — message `1a0a45d83e764e3a` — fenêtre initiale 45/50 Gmail, 45/100 combiné.
+
+- 2026-09-15T11:20:28.000+02:00 — Initial Gmail confirmé — BANK-301 — Aboubacar TOURE, MBA - PMP® — aboubacar.toure@ca-cib.com — message `1a0a45e27e0c471b` — fenêtre initiale 46/50 Gmail, 46/100 combiné.
