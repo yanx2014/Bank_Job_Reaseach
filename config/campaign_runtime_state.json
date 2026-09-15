@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T09:25:06+02:00",
+  "updated_at": "2026-09-15T09:28:55+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -3228,5 +3228,46 @@
       "sequence_effect": "STOP_ALL_CHANNEL_FOLLOWUPS",
       "proof": "Indique ne pas avoir de poste ouvert à court ou moyen terme."
     }
-  ]
+  ],
+  "email_session_0930_last_run": {
+    "checked_at": "2026-09-15T09:28:55+02:00",
+    "policy_version": "2.0",
+    "session_target_combined_cumulative": 50,
+    "mailbox_outbound_observed_today": {
+      "gmail_all": 0,
+      "outlook_all": 0,
+      "combined_all": 0
+    },
+    "mailbox_outbound_observed_rolling_24h": {
+      "gmail_all": 50,
+      "outlook_all": 50,
+      "combined_all": 100
+    },
+    "available_capacity_at_check": {
+      "gmail": 0,
+      "outlook": 0,
+      "combined": 0
+    },
+    "followups_due_at_check": {
+      "gmail": 0,
+      "outlook": 0,
+      "total": 0
+    },
+    "next_followup_due_at": {
+      "gmail": "2026-09-15T09:33:51+02:00",
+      "outlook": "2026-09-15T10:57:14+02:00"
+    },
+    "first_rolling_capacity_release": {
+      "gmail": "2026-09-15T11:44:48+02:00",
+      "outlook": "2026-09-15T12:31:35+02:00"
+    },
+    "new_messages_sent": {
+      "gmail": 0,
+      "outlook": 0,
+      "total": 0
+    },
+    "idempotency_locks_acquired": [],
+    "result": "NO_SEND_ROLLING_24H_CAP_FULL",
+    "note": "Aucun envoi autorisé. Les relances du pilote ne sont pas encore échues à l'heure du contrôle; la capacité glissante reste nulle sur les deux boîtes."
+  }
 }
