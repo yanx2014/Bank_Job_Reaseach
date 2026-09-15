@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:06:47.498+02:00",
+  "updated_at": "2026-09-15T10:07:37.840+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -3509,45 +3509,96 @@
     ]
   },
   "email_session_0830_last_run": {
-    "checked_at": "2026-09-15T08:59:13+02:00",
+    "checked_at": "2026-09-15T10:07:37.840+02:00",
     "policy_version": "2.0",
+    "quota_window": {
+      "start": "2026-09-15T08:20:00+02:00",
+      "end": "2026-09-16T08:20:00+02:00"
+    },
     "session_target_combined_cumulative": 25,
-    "mailbox_outbound_observed_today": {
-      "gmail_all": 0,
-      "outlook_all": 0,
-      "combined_all": 0
+    "confirmed_outbound_cumulative": {
+      "gmail": 10,
+      "outlook": 3,
+      "combined": 13
     },
-    "mailbox_outbound_observed_rolling_24h": {
-      "gmail_all": 50,
-      "outlook_all": 50,
-      "combined_all": 100
+    "session_actions_confirmed": {
+      "gmail_fu1": [
+        "BANK-001",
+        "BANK-004",
+        "BANK-007",
+        "BANK-008",
+        "BANK-009",
+        "BANK-010"
+      ],
+      "outlook_fu1": [
+        "BANK-013"
+      ],
+      "gmail_initial": [
+        "BANK-493",
+        "BANK-496"
+      ]
     },
-    "available_capacity_at_check": {
-      "gmail": 0,
-      "outlook": 0,
-      "combined": 0
+    "concurrent_actions_observed": {
+      "gmail_fu1": [
+        "BANK-003",
+        "BANK-005"
+      ]
     },
-    "followups_due_at_check": {
-      "gmail": 0,
-      "outlook": 0,
-      "total": 0
+    "prior_window_actions_observed": {
+      "outlook_refusal_thank_you": [
+        "BANK-320",
+        "BANK-199"
+      ]
     },
-    "next_followup_due_at": {
-      "gmail": "2026-09-15T09:33:51+02:00",
-      "outlook": "2026-09-15T10:57:14+02:00"
-    },
-    "first_rolling_capacity_release": {
-      "gmail": "2026-09-15T11:44:48+02:00",
-      "outlook": "2026-09-15T12:31:35+02:00"
-    },
-    "new_messages_sent": {
-      "gmail": 0,
-      "outlook": 0,
-      "total": 0
-    },
-    "idempotency_locks_acquired": [],
-    "result": "NO_SEND_ROLLING_24H_CAP_FULL",
-    "note": "Aucun envoi autorisé: Gmail 50/50, Outlook 50/50 et combiné 100/100 sur 24 heures glissantes. Les relances du pilote ne sont pas encore échues à l'heure du contrôle."
+    "skipped_duplicates": [
+      "BANK-042"
+    ],
+    "ineligible_or_invalid_excluded": [
+      "BANK-047"
+    ],
+    "remaining_safe_initial_contacts": 0,
+    "deferred_due_followups": [
+      {
+        "contact_id": "BANK-014",
+        "mailbox": "outlook",
+        "due_at": "2026-09-15T10:57:49+02:00"
+      },
+      {
+        "contact_id": "BANK-015",
+        "mailbox": "outlook",
+        "due_at": "2026-09-15T10:58:09+02:00"
+      },
+      {
+        "contact_id": "BANK-016",
+        "mailbox": "outlook",
+        "due_at": "2026-09-15T10:58:32+02:00"
+      },
+      {
+        "contact_id": "BANK-017",
+        "mailbox": "outlook",
+        "due_at": "2026-09-15T10:59:08+02:00"
+      },
+      {
+        "contact_id": "BANK-018",
+        "mailbox": "outlook",
+        "due_at": "2026-09-15T10:59:34+02:00"
+      },
+      {
+        "contact_id": "BANK-019",
+        "mailbox": "outlook",
+        "due_at": "2026-09-15T10:59:54+02:00"
+      },
+      {
+        "contact_id": "BANK-020",
+        "mailbox": "outlook",
+        "due_at": "2026-09-15T11:00:15+02:00"
+      }
+    ],
+    "incidents": [
+      "BANK-013_OUTLOOK_FU1_SENT_BEFORE_LOCAL_DUE_TIME",
+      "CONCURRENT_STATE_WRITE_COUNTER_COLLISION_RECONCILED"
+    ],
+    "result": "PARTIAL_TARGET_NOT_FORCED_NO_MORE_SAFE_INITIALS_AND_REMAINING_FU1_NOT_DUE"
   },
   "outlook_returns_processed": [
     {
