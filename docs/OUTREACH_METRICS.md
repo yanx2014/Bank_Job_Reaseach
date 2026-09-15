@@ -941,3 +941,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Aucun autre premier contact inédit `Vérifié/Fort` n’est disponible.
 - Sept FU1 Outlook restent différées jusqu’à leurs bornes locales comprises entre 10:57:49 et 11:00:15.
 - Résultat : cible 25 non forcée ; le passage s’arrête à 13 sortants confirmés.
+
+
+## 2026-09-15 10:07 Europe/Paris — Classification Outlook
+
+- Nouveaux retours de campagne : **0**.
+- Un message entrant hors campagne et trois éléments déjà envoyés ont été exclus ; compteurs de réponses, absences et rebonds inchangés.
