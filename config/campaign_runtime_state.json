@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T17:47:01+02:00",
+  "updated_at": "2026-09-15T18:14:58+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -53,7 +53,7 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-15T16:54:27.054+02:00",
+    "last_preflight_at": "2026-09-15T18:14:58+02:00",
     "last_preflight_result": {
       "recipients_due": [
         "BANK-066",
@@ -63,8 +63,9 @@
       ],
       "initial_messages_due": 1,
       "followups_due": 3,
-      "invitations_prepared": 3,
-      "prepared_invitations": [
+      "invitations_prepared": 0,
+      "invitations_held_for_email2": 3,
+      "email2_held_contacts": [
         "BANK-319",
         "BANK-329",
         "BANK-326"
@@ -72,23 +73,22 @@
       "browser_available": true,
       "linkedin_authenticated_as": "Yann-Emmanuel Brou",
       "new_acceptances_observed": [],
-      "new_non_campaign_connections_observed": [],
+      "new_non_campaign_connections_observed": [
+        "Raymond ZINGBE"
+      ],
       "new_human_replies": [],
       "new_human_refusals": [],
       "prepared_ready": [
         "BANK-066",
         "BANK-112",
         "BANK-215",
-        "BANK-236",
-        "BANK-319",
-        "BANK-329",
-        "BANK-326"
+        "BANK-236"
       ],
       "messages_sent": 0,
       "invitations_sent": 0,
       "blocker": null,
       "safety_signal_detected": false,
-      "stop_reason": "DAILY_CLOSURE_READ_CLASSIFY_PREPARE_ONLY"
+      "stop_reason": "SCHEDULED_READ_CLASSIFY_PREPARE_ONLY_AFTER_DAILY_CUTOFF"
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
@@ -824,13 +824,15 @@
       }
     ],
     "last_scheduled_control": {
-      "checked_at": "2026-09-15T15:52:10+02:00",
+      "checked_at": "2026-09-15T18:14:58+02:00",
       "policy_version": "2.0",
+      "policy_sha": "39a5904faf8a13aeef17ebcddfc683a616faf5db",
       "mode": "READ_CLASSIFY_PREPARE",
       "authenticated": true,
       "new_human_replies": 0,
       "new_human_refusals": 0,
       "new_acceptances": 0,
+      "new_non_campaign_connections": 1,
       "ready_openings": [
         "BANK-066"
       ],
@@ -841,8 +843,8 @@
         "BANK-236"
       ],
       "pending_refusal_thank_you": 0,
-      "invitations_prepared": 3,
-      "ready_invitations": [
+      "invitations_prepared": 0,
+      "invitations_held_for_email2": [
         "BANK-319",
         "BANK-329",
         "BANK-326"
@@ -851,7 +853,7 @@
       "blocker": null,
       "browser_pages_opened": 1,
       "browser_pages_closed": 1,
-      "result": "READY_BATCH_PREPARED"
+      "result": "FOUR_ACTIONS_READY_THREE_INVITATIONS_HELD_EMAIL2"
     },
     "refusal_thank_you": {
       "status": "ACTIVE",
@@ -880,6 +882,16 @@
         "displayed_connection_date": "2026-09-15",
         "registry_match": false,
         "classification": "OUTSIDE_CAMPAIGN_NO_ACTION"
+      },
+      {
+        "key": "linkedin_connection|raymond-zingbe|2026-09-15",
+        "name": "Raymond ZINGBE",
+        "profile_url": "https://www.linkedin.com/in/raymond-zingbe/",
+        "first_observed_at": "2026-09-15T18:14:58+02:00",
+        "displayed_connection_date": "2026-09-15",
+        "registry_match": false,
+        "classification": "OUTSIDE_CAMPAIGN_NO_ACTION",
+        "evidence": "Relation visible dans Ajouts récents; aucune correspondance trouvée dans le registre GitHub."
       }
     ],
     "email2_hold_queue": [
