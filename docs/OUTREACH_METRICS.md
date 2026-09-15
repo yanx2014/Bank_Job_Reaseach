@@ -1175,3 +1175,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Contact : **BANK-211 — Christophe Couchi**.
 - Compteur initial : Gmail **32/50**, Outlook **0/50**, combiné **32/100**.
+
+
+## 2026-09-15 10:59 — FU1 Outlook confirmée
+
+- Contact : **BANK-014 — Jean Heang**.
+- Relance tracée séparément ; compteur d’emails initiaux inchangé à **32/100**.
