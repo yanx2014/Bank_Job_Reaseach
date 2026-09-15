@@ -96,6 +96,8 @@ La croissance quotidienne est une cible de montée jusqu’à 100, pas une oblig
 
 Aucun envoi concurrent sur une même boîte. Deux automatisations ne doivent jamais envoyer simultanément.
 
+Respecter un délai minimum de **30 secondes entre deux emails sortants**, toutes boîtes et tous types d’envoi confondus. Le délai commence après la confirmation du message précédent dans Envoyés et sa persistance GitHub.
+
 ## 6. Séquence email et relances
 
 Machine d’état :
