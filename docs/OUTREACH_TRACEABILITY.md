@@ -828,3 +828,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Deux FU1 Gmail concurrentes ont été confirmées : BANK-003 et BANK-005.
 - Le compteur partagé, momentanément inférieur d’une unité, a été corrigé depuis les preuves Envoyés.
 - Aucun doublon détecté.
+
+## 2026-09-15 10:06 Europe/Paris — Extension du remerciement après refus à LinkedIn
+
+- Autorisation utilisateur enregistrée : appliquer sur LinkedIn le message de remerciement déjà validé pour les refus humains explicites.
+- Politique canonique mise à jour : `docs/AUTOMATION_POLICY_FINAL.md` ; modèle commun créé dans `templates/refusal_thank_you.md`.
+- Déclencheur : `EXPLICIT_HUMAN_REFUSAL_ONLY`. Une réponse neutre, automatique, une absence ou un rebond ne déclenche pas ce message.
+- Effet : arrêt définitif des relances du contact sur tous les canaux, puis une seule réponse dans le même fil LinkedIn, sans objet ni pièce jointe, avec prénom vérifié.
+- Exclusions : demande de ne plus être contacté, opposition ferme à toute nouvelle sollicitation, identité ou fil ambigu, doublon, résultat d’envoi incertain ou persistance GitHub indisponible.
+- Clé d’idempotence : `contact_id+linkedin+refusal_thanks+thread_id`; `SENT_CONFIRMED` exige la preuve du message dans le fil.
+- Automatisations actives mises à jour et maintenues actives : contrôle LinkedIn horaire `6aa3b0916ed4819195e7d575d189e5a4` et clôture quotidienne `6aa3de2714f081918ed0abc544d8c1ff`.
+- État observé avant configuration : aucun refus humain explicite enregistré sur LinkedIn. BANK-115 reste `HUMAN_REPLY_POSITIVE` et BANK-210 `HUMAN_REPLY_NEUTRAL`; aucun message de refus envoyé pendant cette modification.
+- Commits de configuration : `d0431e66efcadb5883fbe193b0c7a79fbfd07956`, `3f1c1f855a38d0d4382675ddef6185fee231a231`, `923bc8a49a3b522105033314a7b0c5ed9b9ec606`, `2463b6c561e718bebaf3edbe9257254a879ef989`, `2f9c0e84ceacedeac198e2627bc9474d9a815bc9`.
+
