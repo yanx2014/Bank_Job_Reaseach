@@ -1459,3 +1459,30 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Aucun retour humain, refus, redirection, rebond ou absence de campagne.
 - Aucun libellé de campagne, aucune réponse, aucun verrou d’envoi et aucun changement de compteur.
 - Curseur Gmail avancé au message `1a0a56c69613b5f6`.
+
+
+## Clôture du 15 septembre 2026 — 2026-09-15T16:52:29.548+02:00
+
+| Indicateur | Résultat |
+|---|---:|
+| Emails initiaux Gmail | 50 / 50 |
+| Emails initiaux Outlook | 50 / 50 |
+| Total initial | 100 / 100 |
+| Écart à la cible | 0 |
+| Sortants Gmail, tous types | 58 |
+| Sortants Outlook, tous types | 60 |
+| Relances email Gmail / Outlook | 8 / 8 |
+| Remerciements après refus | 2 |
+| Réponses humaines Gmail / Outlook | 3 / 2 |
+| Rebonds permanents Gmail / Outlook | 3 / 4 |
+| Rebonds temporaires Gmail / Outlook | 1 / 5 |
+| Absences automatiques Gmail / Outlook | 2 / 2 |
+| Échecs Outlook indéterminés | 4 |
+| Contacts uniques approchés | 100 |
+| Actions LinkedIn préparées | 7 |
+
+- Trois derniers emails Outlook confirmés : BANK-441, BANK-442 et BANK-443.
+- Aucun nouveau retour de campagne lors de la clôture ; un email promotionnel hors campagne a été ignoré.
+- Aucun remerciement, aucune demande manuelle et aucune relance de candidature n’était dû.
+- Prochaine relance connue : 16 septembre 2026 à 12 h 31.
+- Correction de cohérence : compteur Outlook tous types porté de 59 à 60 d’après les compteurs composants confirmés.
