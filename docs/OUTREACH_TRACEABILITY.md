@@ -1152,3 +1152,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-134|gmail|initial_email|sonia.aziza@natixis.com`.
 - Preuve Envoyés : `1a0a4435c46529f3`, fil `1a0a4435c46529f3`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:51 Europe/Paris — Gmail initial BANK-135
+
+- Contact : BANK-135 — Stéphanie Courtin — `stephanie.courtin@natixis.com`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`, sans CC ni CCI.
+- Clé : `BANK-135|gmail|initial_email|stephanie.courtin@natixis.com`.
+- Preuve Envoyés : `1a0a443f761d6154`, fil `1a0a443f761d6154`.
+- Résultat : `SENT_CONFIRMED`.
