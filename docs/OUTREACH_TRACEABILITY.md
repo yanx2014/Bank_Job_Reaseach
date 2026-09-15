@@ -1644,3 +1644,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Files dues : 0 remerciement après refus, 0 demande manuelle, 0 FU1/FU2.
 - Prochaine relance connue : 16 septembre 2026 à 12 h 31 (Europe/Paris).
 - Aucun envoi externe : contrôle effectué après la limite quotidienne de 17 h 30.
+
+
+## 15 septembre 2026 — Contrôle LinkedIn à 18 h 14
+
+- Politique canonique v2.0 relue et validée (`39a5904faf8a13aeef17ebcddfc683a616faf5db`).
+- Session LinkedIn authentifiée au nom de Yann-Emmanuel Brou.
+- Messagerie non lue : aucune conversation.
+- Relations récentes : Raymond ZINGBE observé le 15 septembre, sans correspondance dans le registre ; classé `OUTSIDE_CAMPAIGN_NO_ACTION`.
+- Nouvelles acceptations de campagne / réponses humaines / refus : 0 / 0 / 0.
+- Actions prêtes inchangées : 1 ouverture (`BANK-066`) et 3 FU1 (`BANK-112`, `BANK-215`, `BANK-236`).
+- Invitations préparables : 0. Trois contacts (`BANK-319`, `BANK-329`, `BANK-326`) restent retenus sous `EMAIL2_PENDING_BEFORE_LINKEDIN`.
+- Aucun clic, message ou invitation effectué. Une page ouverte pour le contrôle, puis refermée.
