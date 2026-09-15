@@ -1211,3 +1211,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Contact : **BANK-019 — Cyril CHANARD**.
 - Relance tracée séparément ; compteur d’emails initiaux inchangé à **32/100**.
+
+
+## 2026-09-15 11:04 — FU1 Outlook confirmée
+
+- Contact : **BANK-020 — Stephane Giovannoni**.
+- Relance tracée séparément ; compteur d’emails initiaux inchangé à **32/100**.
