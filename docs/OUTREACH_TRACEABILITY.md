@@ -1465,3 +1465,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Éléments envoyés inspectés : 100 ; nouveaux messages depuis le contrôle précédent : 0.
 - Actions externes : 0 ; réponses de refus en attente : 0 ; demandes manuelles en attente : 0.
 - Résultat : `NO_SIGNIFICANT_CHANGE`.
+
+
+<!-- LINKEDIN_CONTROL_20260915_155210 -->
+## 2026-09-15 15:52 — Contrôle LinkedIn
+
+- Politique v2.0 et état relus avant le contrôle ; compte LinkedIn authentifié comme Yann-Emmanuel Brou, sans signal de sécurité.
+- Connexions récentes : aucune nouvelle acceptation de campagne. Anass Barrahhou, connecté le 15 septembre, est déjà enregistré comme `OUTSIDE_CAMPAIGN_NO_ACTION`.
+- `BANK-066` — Yacine Seini — relation de 1er niveau confirmée ; fil neuf vide ; ouverture toujours prête, sans saisie ni envoi.
+- `BANK-112`, `BANK-215`, `BANK-236` — fils David DIGRIDI, Dorian Beuscart et Souhaib MARZOUKI vérifiés ; seul le message initial de Yann est visible, aucune réponse humaine ; FU1 toujours prêtes.
+- `BANK-319` — François Bourgade — profil exact, 3e niveau, action « Inviter François Bourgade à rejoindre votre réseau » visible dans le menu Plus ; invitation sans note préparée.
+- `BANK-329` — Ludovic PRUVOST — profil exact, 2e niveau, action « Inviter Ludovic PRUVOST à rejoindre votre réseau » visible ; invitation sans note préparée.
+- `BANK-326` — Jedidia Misanasolo — profil exact, 3e niveau, action « Inviter Jedidia Misanasolo à rejoindre votre réseau » visible dans le menu Plus ; invitation sans note préparée.
+- Rapprochement métrique : quatre invitations uniques confirmées aujourd’hui (BANK-144, BANK-002, BANK-006, BANK-447) ; compteur journalier corrigé de 2 à 4.
+- Actions externes : 0 message, 0 invitation. Page ouverte par ce passage : 1 ; page refermée : 1. Résultat : `READY_BATCH_PREPARED`.
