@@ -1679,3 +1679,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun statut Email 1/Email 2 ni aucune file LinkedIn modifié.
 - Aucune demande manuelle détectée et aucun message externe envoyé.
 - Curseur Outlook avancé à `2026-09-15T16:36:27Z`.
+
+
+## 15 septembre 2026 — Classification Outlook à 19 h 08
+
+- Politique canonique vérifiée : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Un nouveau message Outlook depuis le curseur : notification Facebook, hors campagne, exclue.
+- Aucun nouveau message envoyé à réconcilier, aucune réponse humaine, redirection, absence ou notification de livraison.
+- Aucun statut Email 1/Email 2 ni aucune file LinkedIn modifié.
+- Aucune demande manuelle détectée et aucun message externe envoyé.
+- Curseur Outlook avancé à `2026-09-15T17:08:05Z`.
