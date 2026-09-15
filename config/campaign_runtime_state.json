@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T07:08:14+02:00",
+  "updated_at": "2026-09-15T07:53:31+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -34,36 +34,24 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-14T17:10:00+02:00",
+    "last_preflight_at": "2026-09-15T07:53:31+02:00",
     "last_preflight_result": {
       "recipients_due": [],
       "initial_messages_due": 0,
       "followups_due": 0,
       "browser_available": true,
       "linkedin_authenticated_as": "Yann-Emmanuel Brou",
-      "messages_sent": 4,
-      "confirmed_sends": [
-        "BANK-206",
-        "BANK-213",
-        "BANK-175",
-        "BANK-235"
+      "new_acceptances_observed": [
+        "BANK-066"
       ],
-      "invitations_sent": 10,
-      "confirmed_invitations": [
-        "BANK-023",
-        "BANK-026",
-        "BANK-030",
-        "BANK-046",
-        "BANK-047",
-        "BANK-052",
-        "BANK-054",
-        "BANK-066",
-        "BANK-085",
-        "BANK-090"
+      "prepared_waiting_delay": [
+        "BANK-066"
       ],
+      "messages_sent": 0,
+      "invitations_sent": 0,
       "blocker": null,
       "safety_signal_detected": false,
-      "stop_reason": null
+      "stop_reason": "WAITING_MINIMUM_DELAY"
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
@@ -318,8 +306,11 @@
         "source_message_id": "1a0a047337e02a4a",
         "source_thread_id": "1a0a046a18e0c3a7",
         "added_at": "2026-09-14T17:05:00+02:00",
-        "status": "INVITATION_SENT_CONFIRMED",
-        "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+        "status": "ACCEPTED_CONFIRMED",
+        "invitation_confirmed_at": "2026-09-14T17:10:00+02:00",
+        "accepted_at": null,
+        "first_observed_at": "2026-09-15T07:53:31+02:00",
+        "message_eligible_at": "2026-09-15T08:03:31+02:00"
       },
       {
         "contact_id": "BANK-085",
@@ -354,19 +345,23 @@
       "reason": "Routine remplacée par Actions LinkedIn horaires afin d’éviter les chevauchements et doublons."
     },
     "daily_reconciliation_last": {
-      "checked_at": "2026-09-14T17:03:00+02:00",
+      "checked_at": "2026-09-15T07:53:31+02:00",
       "browser_authenticated": true,
-      "campaign_connections_confirmed": 10,
+      "campaign_connections_confirmed": 11,
       "campaign_initial_messages_confirmed": 11,
       "campaign_human_replies_confirmed": 2,
       "new_campaign_connections_today": 1,
-      "new_campaign_messages_today": 4,
+      "new_campaign_messages_today": 0,
       "new_campaign_human_replies_today": 0,
       "pending_overdue_initial_messages": [],
+      "waiting_minimum_delay": [
+        "BANK-066"
+      ],
       "deferred_initial_messages": [],
-      "newly_confirmed_connection": "BANK-175 — Mohamed YAKOUBOU",
+      "newly_confirmed_connection": "BANK-066 — Yacine Seini",
       "captcha_or_platform_warning": false,
-      "linkedin_invitations_confirmed_today": 10
+      "linkedin_invitations_confirmed_today": 0,
+      "external_actions_taken": 0
     },
     "last_reconciled_at": "2026-09-14T15:03:00Z",
     "browser_reconnect": {
@@ -448,9 +443,11 @@
         "contact_id": "BANK-066",
         "name": "Yacine Seini",
         "profile_url": "https://www.linkedin.com/in/yacine-seini-753438a6/",
-        "status": "PENDING_CONFIRMED",
+        "status": "ACCEPTED_CONFIRMED",
         "confirmed_at": "2026-09-14T17:10:00+02:00",
-        "note_added": false
+        "note_added": false,
+        "accepted_at": null,
+        "first_observed_at": "2026-09-15T07:53:31+02:00"
       },
       {
         "contact_id": "BANK-085",
@@ -467,6 +464,56 @@
         "status": "PENDING_CONFIRMED",
         "confirmed_at": "2026-09-14T17:10:00+02:00",
         "note_added": false
+      }
+    ],
+    "acceptances_observed": [
+      {
+        "contact_id": "BANK-066",
+        "name": "Yacine Seini",
+        "profile_url": "https://www.linkedin.com/in/yacine-seini-753438a6/",
+        "accepted_at": null,
+        "accepted_date_displayed": "2026-09-14",
+        "accepted_time_attested": false,
+        "first_observed_at": "2026-09-15T07:53:31+02:00",
+        "eligible_at": "2026-09-15T08:03:31+02:00",
+        "first_eligible_hourly_check": "2026-09-15T08:20:00+02:00",
+        "relation_first_degree_confirmed": true,
+        "thread_checked_at": "2026-09-15T07:53:31+02:00",
+        "thread_empty": true,
+        "human_reply_present": false,
+        "evidence": "Page Relations triée par Ajouts récents : « Connexion le 14 septembre 2026 » ; profil canonique BANK-066 affiché « · 1er » ; nouvelle composition vide.",
+        "status": "WAITING_MINIMUM_DELAY"
+      }
+    ],
+    "prepared_action_queue": [
+      {
+        "priority": 3,
+        "contact_id": "BANK-066",
+        "name": "Yacine Seini",
+        "profile_url": "https://www.linkedin.com/in/yacine-seini-753438a6/",
+        "channel": "linkedin",
+        "sequence_step": "initial_linkedin_message",
+        "thread_id": "new:ACoAABZ9PS8BdjP9RJZAwU15Sx6e13Zb9JPVdIg",
+        "idempotency_candidate_key": "BANK-066|linkedin|initial_linkedin_message|new:ACoAABZ9PS8BdjP9RJZAwU15Sx6e13Zb9JPVdIg",
+        "status": "WAITING_MINIMUM_DELAY",
+        "ready_at": "2026-09-15T08:03:31+02:00",
+        "first_eligible_hourly_check": "2026-09-15T08:20:00+02:00",
+        "verification": {
+          "bank_id": true,
+          "canonical_url": true,
+          "first_degree_relation": true,
+          "empty_thread": true,
+          "no_human_reply": true,
+          "checked_at": "2026-09-15T07:53:31+02:00"
+        },
+        "profile_facts": {
+          "headline": "Manager at BNP Paribas CIB",
+          "about": "Head of a Front-to-Back Client Lifecycle Transformation Program at BNP Paribas CIB.",
+          "variable3": "la transformation front-to-back du cycle de vie client",
+          "variable6": "digitaliser et industrialiser des processus bancaires complexes à grande échelle"
+        },
+        "prepared_message": "Bonjour Yacine,\n\nVotre profil a retenu mon attention, notamment parce que vous travaillez sur la transformation front-to-back du cycle de vie client, un sujet essentiel pour digitaliser et industrialiser des processus bancaires complexes à grande échelle. Son impact concret m’intéresse particulièrement.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36",
+        "external_action_taken": false
       }
     ]
   },
@@ -1322,7 +1369,7 @@
   "cursors": {
     "gmail_last_processed_message_id": "1a09fe2ba986ce34",
     "outlook_last_processed_received_at": "2026-09-14T11:36:56Z",
-    "linkedin_last_reconciled_at": "2026-09-13T19:15:51.000Z",
+    "linkedin_last_reconciled_at": "2026-09-15T07:53:31+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDNAAAA",
     "gmail_last_processed_history_id": "9087185"
   },
@@ -2438,8 +2485,11 @@
       "source_message_id": "1a0a047337e02a4a",
       "source": "gmail_permanent_bounce",
       "added_at": "2026-09-14T17:05:00+02:00",
-      "status": "INVITATION_SENT_CONFIRMED",
-      "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+      "status": "ACCEPTED_CONFIRMED",
+      "invitation_confirmed_at": "2026-09-14T17:10:00+02:00",
+      "accepted_at": null,
+      "first_observed_at": "2026-09-15T07:53:31+02:00",
+      "message_eligible_at": "2026-09-15T08:03:31+02:00"
     },
     {
       "contact_id": "BANK-085",
