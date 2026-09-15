@@ -1,8 +1,14 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 14 septembre 2026 à 16 h 20 (Europe/Paris)**  
+**Dernière mise à jour : 15 septembre 2026 à 09 h 01 (Europe/Paris)**  
 **Phase : montée en charge — jour 4**
+
+## Contrôle Gmail — 15 septembre 2026 à 09 h 01
+
+- Un nouveau message a été examiné depuis le curseur : newsletter L’Usine Digitale, classée hors campagne.
+- Compteurs de campagne inchangés : réponses humaines 0, rebonds permanents nouveaux 0, réponses automatiques nouvelles 0.
+- Aucun message envoyé et aucun libellé de campagne appliqué.
 
 ## Point opérationnel du 14 septembre
 
