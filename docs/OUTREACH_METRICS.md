@@ -917,3 +917,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Deux FU1 Gmail concurrentes ont été confirmées : BANK-003 et BANK-005.
 - Le compteur partagé, momentanément inférieur d’une unité, a été corrigé depuis les preuves Envoyés.
 - Aucun doublon détecté.
+
+
+## 2026-09-15 10:06 — Premier contact Gmail confirmé
+
+- Gmail sortants dans la fenêtre 08:20–08:20 : **10 / 50**.
+- Outlook sortants dans la fenêtre : **3 / 50**.
+- Cumul combiné : **13 / 100**.
+- Premier contact confirmé : **BANK-496 — Yasmine H.** (`Vérifié/Fort`).
