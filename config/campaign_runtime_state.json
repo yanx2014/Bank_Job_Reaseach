@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:49:55.244+02:00",
+  "updated_at": "2026-09-15T10:50:30.936+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -2387,6 +2387,22 @@
         "sent_message_id": "1a0a442266cc83f2",
         "thread_id": "1a0a442266cc83f2",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-133",
+        "name": "Sébastien Boutin",
+        "recipient": "sebastien.boutin@natixis.com",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "lock_key": "BANK-133|gmail|initial_email|sebastien.boutin@natixis.com",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T10:50:30.936+02:00",
+        "lease_expires_at": "2026-09-15T11:14:30.936+02:00",
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
+          "email_status": "À vérifier",
+          "email_confidence": "Moyen"
+        }
       }
     ],
     "linkedin_invitations": [
