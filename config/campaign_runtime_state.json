@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T17:35:21.463+02:00",
+  "updated_at": "2026-09-15T17:44:26+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -5239,7 +5239,7 @@
     "email2_fallbacks": []
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a0a5b0de65649b7",
+    "gmail_last_processed_message_id": "1a0a59a216d83d73",
     "outlook_last_processed_received_at": "2026-09-15T12:28:35Z",
     "linkedin_last_reconciled_at": "2026-09-15T07:53:31+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
@@ -6455,18 +6455,22 @@
     "note": "Message réel récupéré et exclu comme hors campagne. Aucun lien ouvert et aucune séquence ou métrique de campagne modifiée."
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-15T14:30:00+02:00",
+    "checked_at": "2026-09-15T17:44:26+02:00",
     "policy_version": "2.0",
     "reconciliation": {
       "gmail_checked": true,
       "outlook_checked": true,
+      "gmail_new_messages_after_cursor": 2,
+      "gmail_non_campaign_excluded": 2,
+      "outlook_new_messages_after_cursor": 0,
       "new_human_replies": 0,
       "new_permanent_bounces": 0,
       "new_automatic_absences": 0,
       "new_temporary_bounces": 0,
-      "new_indeterminate_delivery_failures": 1,
+      "new_indeterminate_delivery_failures": 0,
       "verification_links_clicked": false
     },
+    "cutoff_status": "AFTER_17_30_READ_CLASSIFY_ONLY",
     "pending_refusal_thank_you": 0,
     "pending_manual_request_followups": 0,
     "due_followups": {
@@ -6482,7 +6486,7 @@
       "follow_up_2": 0
     },
     "idempotency_locks_acquired": [],
-    "result": "OUTLOOK_INDETERMINATE_REVIEW_REQUIRED_NO_FOLLOWUP_DUE"
+    "result": "NO_CAMPAIGN_UPDATE_AFTER_CUTOFF"
   },
   "email_redirections": [
     {
@@ -7464,11 +7468,11 @@
     }
   ],
   "gmail_classifier_last_run": {
-    "checked_at": "2026-09-15T17:35:21.463+02:00",
+    "checked_at": "2026-09-15T17:44:26+02:00",
     "policy_version": "2.0",
     "policy_sha": "39a5904faf8a13aeef17ebcddfc683a616faf5db",
-    "previous_cursor_message_id": "1a0a58630fd88d25",
-    "new_messages_examined": 4,
+    "previous_cursor_message_id": "1a0a5b0de65649b7",
+    "new_messages_examined": 2,
     "new_campaign_related": 0,
     "new_human_replies": 0,
     "new_human_refusals": 0,
@@ -7479,13 +7483,13 @@
     "new_temporary_bounces": 0,
     "new_auto_replies": 0,
     "new_indeterminate": 0,
-    "excluded_non_campaign": 4,
+    "excluded_non_campaign": 2,
     "gmail_labels_applied": 0,
     "refusal_thank_you_sent": 0,
     "refusal_thank_you_queued": 0,
     "email2_fallbacks_created": 0,
     "external_messages_sent": 0,
-    "cursor_advanced_to_message_id": "1a0a5b0de65649b7",
+    "cursor_advanced_to_message_id": "1a0a59a216d83d73",
     "result": "NO_NEW_CAMPAIGN_MESSAGES"
   },
   "email_session_0830_last_run": {
@@ -8198,14 +8202,15 @@
   },
   "pending_manual_request_followups": [],
   "email_returns_reconciliation_last": {
-    "checked_at": "2026-09-15T17:35:21.463+02:00",
+    "checked_at": "2026-09-15T17:44:26+02:00",
     "policy_version": "2.0",
     "gmail": {
-      "examined": 4,
+      "examined": 2,
       "campaign_related": 0,
       "human_replies": 0,
       "email1_hard_bounces": 0,
-      "email2_hard_bounces": 0
+      "email2_hard_bounces": 0,
+      "excluded_non_campaign": 2
     },
     "outlook": {
       "provider_items_after_cursor": 0,
@@ -8235,13 +8240,13 @@
     "result": "NO_SIGNIFICANT_CHANGE_AFTER_DAILY_CUTOFF"
   },
   "outlook_classification_last": {
-    "checked_at": "2026-09-15T16:52:29.548+02:00",
+    "checked_at": "2026-09-15T17:44:26+02:00",
     "policy_version": "2.0",
     "cursor_received_at": "2026-09-15T12:28:35Z",
     "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
     "provider_items_after_cursor": 0,
     "inbound_examined": 0,
-    "self_sent_items_excluded": 3,
+    "self_sent_items_excluded": 0,
     "campaign_related": 0,
     "human_replies": 0,
     "explicit_refusals": 0,
@@ -8254,8 +8259,8 @@
     "sent_folder_messages_examined": 100,
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
-    "external_messages_sent": 3,
-    "result": "NO_NEW_INBOUND_THREE_INITIALS_SENT_CONFIRMED"
+    "external_messages_sent": 0,
+    "result": "NO_NEW_INBOUND"
   },
   "outlook_sent_reconciliation_last": {
     "checked_at": "2026-09-15T16:52:29.548+02:00",
