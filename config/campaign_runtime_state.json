@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T11:41:42.000+02:00",
+  "updated_at": "2026-09-15T11:42:31.297+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -3519,6 +3519,22 @@
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-319",
+        "name": "François Bourgade",
+        "recipient": "francoisbourgade@credit-agricole.net",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "lock_key": "BANK-319|outlook|initial_email|francoisbourgade@credit-agricole.net",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T11:42:31.297+02:00",
+        "lease_expires_at": null,
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
+          "email_status": "À vérifier",
+          "email_confidence": "Moyen"
+        }
       }
     ],
     "linkedin_invitations": [
@@ -5722,14 +5738,12 @@
     }
   ],
   "email_initial_last_action": {
-    "contact_id": "BANK-318",
-    "recipient": "christophe.roques@ca-assurances.fr",
+    "contact_id": "BANK-319",
+    "recipient": "francoisbourgade@credit-agricole.net",
     "channel": "outlook",
-    "status": "SENT_CONFIRMED",
-    "at": "2026-09-15T11:41:42.000+02:00",
-    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
-    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
-    "lock_key": "BANK-318|outlook|initial_email|christophe.roques@ca-assurances.fr"
+    "status": "RESERVED",
+    "at": "2026-09-15T11:42:31.297+02:00",
+    "lock_key": "BANK-319|outlook|initial_email|francoisbourgade@credit-agricole.net"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
   "initial_email_quota_window": {
