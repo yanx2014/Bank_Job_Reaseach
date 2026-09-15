@@ -1037,3 +1037,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Contact : **BANK-110 — Charlotte PAVIS**.
 - Compteur initial : Gmail **9/50**, Outlook **0/50**, combiné **9/100**.
+
+
+## 2026-09-15 10:38 — Email initial Gmail confirmé
+
+- Contact : **BANK-113 — David GUILLAUMIN**.
+- Compteur initial : Gmail **10/50**, Outlook **0/50**, combiné **10/100**.
