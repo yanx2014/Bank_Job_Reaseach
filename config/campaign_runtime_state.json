@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:04:30+02:00",
+  "updated_at": "2026-09-15T10:04:58.909+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -18,7 +18,7 @@
   },
   "today": {
     "date": "2026-09-15",
-    "email_sent_gmail": 8,
+    "email_sent_gmail": 9,
     "email_sent_outlook": 3,
     "linkedin_invitations_sent": 0,
     "linkedin_acceptances_confirmed": 1,
@@ -3646,10 +3646,20 @@
     "rolling_24h_limit_enabled": false,
     "civil_day_limit_enabled": false,
     "outbound_observed_at_reservation": {
-      "gmail": 8,
+      "gmail": 9,
       "outlook": 3,
-      "combined": 11,
-      "observed_at": "2026-09-15T10:04:30+02:00"
+      "combined": 12,
+      "observed_at": "2026-09-15T10:04:58.909+02:00"
+    },
+    "last_direct_reconciliation": {
+      "checked_at": "2026-09-15T10:04:58.909+02:00",
+      "gmail_sent_ids_count": 9,
+      "outlook_confirmed_count": 3,
+      "combined": 12,
+      "sources": [
+        "GMAIL_SENT_QUERY_AFTER_WINDOW_START",
+        "OUTLOOK_SENT_PROOFS_AND_DIRECT_QUERIES"
+      ]
     }
   },
   "refusal_thank_you_policy": {
@@ -3724,6 +3734,19 @@
       "delta_seconds": -3475,
       "external_action_reversible": false,
       "containment": "STOP_FURTHER_OUTLOOK_FU1_UNTIL_EACH_LOCAL_DUE_TIME",
+      "duplicate_risk": false
+    },
+    {
+      "incident_key": "2026-09-15|quota_counter_concurrent_write_collision|10:03",
+      "detected_at": "2026-09-15T10:04:58.909+02:00",
+      "classification": "CONCURRENT_STATE_WRITE_COUNTER_COLLISION",
+      "impact": "Shared counters temporarily undercounted one Gmail send",
+      "containment": "RECONCILED_FROM_SENT_ITEMS",
+      "reconciled_counts": {
+        "gmail": 9,
+        "outlook": 3,
+        "combined": 12
+      },
       "duplicate_risk": false
     }
   ],
