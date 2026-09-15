@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T09:55:30.043+02:00",
+  "updated_at": "2026-09-15T10:00:30+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -1574,6 +1574,19 @@
         "sent_at": "2026-09-15T09:55:28.000+02:00",
         "sent_message_id": "1a0a41055224416a",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-003",
+        "name": "Domenico Sandroni",
+        "email": "domenico_sandroni@bnpparibas.com",
+        "channel": "gmail",
+        "sequence_step": "follow_up_1",
+        "thread_id": "1a08f515114f87c4",
+        "reply_message_id": "1a08f632343af6ee",
+        "lock_key": "BANK-003|gmail|follow_up_1|1a08f515114f87c4",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T10:00:30+02:00",
+        "lease_expires_at": "2026-09-15T10:10:30+02:00"
       }
     ]
   },
