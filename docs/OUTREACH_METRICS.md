@@ -742,3 +742,13 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Les cinq contacts ont été basculés vers LinkedIn et leurs invitations sans note sont confirmées **En attente**. Total LinkedIn du jour : **10 invitations**.
 - Rebonds permanents cumulés corrigés : **14 / 126 = 11,1 %**. Le volume email reste inchangé : Gmail **50 / 50**, Outlook **50 / 50**, combiné **100 / 100**.
 - Aucun nouveau retour Outlook et aucun message d’ouverture LinkedIn supplémentaire à envoyer.
+
+
+## Contrôle LinkedIn — 15 septembre 2026 à 07 h 53
+
+- Nouvelles acceptations de campagne observées : **1** — BANK-066, Yacine Seini.
+- Nouvelles réponses humaines : **0**.
+- Messages d’ouverture immédiatement dus : **0** ; messages en attente du délai minimal : **1**.
+- Relances LinkedIn dues : **0** ; nouvelles invitations préparées : **0**.
+- Première observation de BANK-066 : **07 h 53 min 31 s** ; éligibilité minimale : **08 h 03 min 31 s** ; premier passage horaire utile : **08 h 20**.
+- Actions externes : **0**. Aucun CAPTCHA, avertissement, restriction ou incident de session.
