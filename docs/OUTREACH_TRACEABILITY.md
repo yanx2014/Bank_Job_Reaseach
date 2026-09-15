@@ -1597,3 +1597,35 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Lot inchangé : 1 ouverture, 3 FU1 et 3 invitations préparées.
 - Actions externes LinkedIn : 0 (mode planifié en lecture/préparation).
 - Page ouverte pour ce contrôle : fermée après lecture.
+
+
+## 15 septembre 2026 — Activation du fallback Email 2
+
+- Source : instruction explicite de Yann-Emmanuel BROU.
+- Registre : 500 lignes préservées ; 4 colonnes ajoutées après `Email`.
+- Candidats calculés : 117, dont 100 à confiance faible et 17 adresses Email 1 avec rebond permanent confirmé ; aucun chevauchement.
+- Contrôles : 117 Email 2 uniques, toutes distinctes d’Email 1, aucune ligne sans candidat, aucun doublon généré.
+- Preuves : domaines et patterns du même groupe observés dans les envois `SENT_CONFIRMED` sans rebond permanent connu ; exemples de noms composés prioritaires.
+- Bascule LinkedIn : 14 séquences déjà engagées conservées ; BANK-319, BANK-326 et BANK-329 retirés du lot d’invitations prêt et placés en `EMAIL2_PENDING_BEFORE_LINKEDIN`.
+- Envoi : aucun Email 2 envoyé pendant l’implémentation ; la fenêtre d’emails initiaux était déjà à 100/100. Premier créneau éligible enregistré : 16 septembre 2026 à 08:20 Europe/Paris.
+- Automatisations mises à jour : classifications Gmail/Outlook, sessions email 08:30/09:30/10:30/11:30, relances email, contrôle LinkedIn et clôture.
+
+| BANK-ID | Contact | Email 1 invalidé | Email 2 préparé | Effet LinkedIn |
+|---|---|---|---|---|
+| BANK-002 | Areta ELICE | ea@bnpparibas.com | areta.elice@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-006 | Gabriel Arnoux | ag@bnpparibas.com | gabriel.arnoux@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-023 | Nicole Zannotti Mangamba | nicole@bnpparibas.com | nicole.zannotti-mangamba@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-026 | Anne de Limerville | anne@bnpparibas.com | anne.de-limerville@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-030 | Aurélien CLEMENT | ac@bnpparibas.com | aurelien.clement@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-046 | Jean-Denis Theron | theron@bnpparibas.com | jeandenis.theron@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-047 | Jean-Milan Givadinovitch | jean@bnpparibas.com | jeanmilan.givadinovitch@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-052 | Mouhamadou Gueye | mouhamadou.gueye@bnpparibas.com | mouhamadou_gueye@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-054 | Nicolas Da Silva | nick@bnpparibas.com | nicolas.da-silva@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-066 | Yacine Seini | sy@bnpparibas.com | yacine.seini@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-085 | Luke Hill | hl@bnpparibas.com | luke.hill@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-090 | Olivier MENARD | olivier@bnpparibas.com | olivier.menard@bnpparibas.com | LinkedIn déjà engagé — continuer |
+| BANK-144 | Amos .J. I. | amos.j@ens.psl.eu | amos.i@natixis.com | LinkedIn déjà engagé — continuer |
+| BANK-319 | François Bourgade | francoisbourgade@credit-agricole.net | francois.bourgade@credit-agricole-sa.fr | LinkedIn non commencé — mise en attente |
+| BANK-326 | Jedidia Misanasolo | jedidiamisanasolo@credit-agricole.net | jedidia.misanasolo@credit-agricole-sa.fr | LinkedIn non commencé — mise en attente |
+| BANK-329 | Ludovic PRUVOST | ludovicpruvost@credit-agricole.net | ludovic.pruvost@credit-agricole-sa.fr | LinkedIn non commencé — mise en attente |
+| BANK-447 | Abou NDIONGUE | abou.ndiongue@socgen.com | ndiongue@societegenerale.fr | LinkedIn déjà engagé — continuer |
