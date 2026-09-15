@@ -1719,3 +1719,17 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
 - Lecture et journalisation uniquement après l’arrêt quotidien ; aucun envoi externe, libellé de campagne ou changement de compteur.
 - Curseur Gmail avancé au message `1a0a69ed374f045f`.
+
+
+<!-- OUTLOOK_CLASSIFIER_20260915_223019 -->
+## Classification Outlook — 15 septembre 2026 à 22 h 30
+
+| Indicateur | Valeur |
+|---|---:|
+| Nouveaux messages après curseur | 0 |
+| Nouveaux éléments envoyés | 0 |
+| Réponses humaines / refus / redirections | 0 / 0 / 0 |
+| Rebonds permanents / temporaires / indéterminés | 0 / 0 / 0 |
+| Demandes manuelles créées | 0 |
+| Files Email 2 modifiées | 0 |
+| Messages externes envoyés | 0 |
