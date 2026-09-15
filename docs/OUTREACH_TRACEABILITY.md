@@ -1786,3 +1786,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun nouvel élément envoyé par Yann depuis le dernier rapprochement ; aucune demande manuelle créée.
 - Aucun refus, redirection, rebond, absence ou retour Email 2 à classifier.
 - Aucune catégorie, séquence ou file modifiée ; aucun message externe envoyé.
+
+
+<!-- LINKEDIN_CONTROL_20260915_223525 -->
+## Contrôle LinkedIn — 15 septembre 2026 à 22 h 35
+
+- Politique 2.0 vérifiée intégralement avant contrôle ; mode planifié `READ_CLASSIFY_PREPARE` appliqué.
+- Nouvelle acceptation de campagne : **BANK-052 — Mouhamadou Gueye** ; profil canonique BNP Paribas, relation de premier niveau et composeur vide confirmés.
+- Heure d’acceptation non attestée : première observation à **22 h 35**, délai minimal atteint à **22 h 45**, puis report au **16 septembre 2026 à 08 h 30** conformément à la coupure quotidienne.
+- Aucune nouvelle réponse humaine ni refus ; trois anciens messages non lus hors campagne restent sans effet.
+- File préparée : **6 actions** — 1 ouverture prête, 2 ouvertures différées et 3 FU1. Trois invitations restent retenues par la règle Email 2.
+- Aucun message, invitation ou clic d’envoi effectué. La page LinkedIn créée pour ce contrôle a été refermée.
