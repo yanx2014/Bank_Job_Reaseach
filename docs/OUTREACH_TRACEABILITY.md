@@ -924,3 +924,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-102|gmail|initial_email|adrien.maurel@natixis.com`.
 - Preuve Envoyés : `1a0a433686431465`, fil `1a0a433686431465`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:33 Europe/Paris — Contrôle LinkedIn planifié
+
+- Politique autoritaire relue intégralement : version **2.0**.
+- Page Relations triée par ajouts récents : aucune nouvelle connexion depuis BANK-066 — Yacine Seini, affichée « Connexion le 14 septembre 2026 ».
+- Fil BANK-066 : relation de premier niveau, composeur vide, aucun message antérieur ni réponse humaine ; ouverture toujours `READY_FOR_SUPERVISED_SEND`.
+- Messages non lus : uniquement éléments hors campagne anciens ou sponsorisés ; aucun nouveau retour de campagne et aucun refus explicite.
+- FU LinkedIn due à l’heure du contrôle : **0**.
+- Mode appliqué : `READ_CLASSIFY_PREPARE` ; aucun message ni invitation envoyé.
+- Une page ouverte par l’exécution, puis fermée.
