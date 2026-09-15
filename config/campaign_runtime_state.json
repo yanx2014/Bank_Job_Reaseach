@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:38:29.531+02:00",
+  "updated_at": "2026-09-15T10:38:17+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -46,7 +46,7 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-15T10:33:36+02:00",
+    "last_preflight_at": "2026-09-15T10:38:17+02:00",
     "last_preflight_result": {
       "recipients_due": [
         "BANK-066"
@@ -600,7 +600,7 @@
         "eligible_at": "2026-09-15T08:03:31+02:00",
         "first_eligible_hourly_check": "2026-09-15T08:20:00+02:00",
         "relation_first_degree_confirmed": true,
-        "thread_checked_at": "2026-09-15T10:33:36+02:00",
+        "thread_checked_at": "2026-09-15T10:38:17+02:00",
         "thread_empty": true,
         "human_reply_present": false,
         "evidence": "Page Relations triée par Ajouts récents: Yacine Seini, connexion le 14 septembre 2026; composeur vide; aucune conversation non lue de campagne.",
@@ -626,7 +626,7 @@
           "first_degree_relation": true,
           "empty_thread": true,
           "no_human_reply": true,
-          "checked_at": "2026-09-15T10:33:36+02:00"
+          "checked_at": "2026-09-15T10:38:17+02:00"
         },
         "profile_facts": {
           "headline": "Manager at BNP Paribas CIB",
@@ -636,11 +636,11 @@
         },
         "prepared_message": "Bonjour Yacine,\n\nVotre profil a retenu mon attention, notamment parce que vous travaillez sur la transformation front-to-back du cycle de vie client, un sujet essentiel pour digitaliser et industrialiser des processus bancaires complexes à grande échelle. Son impact concret m’intéresse particulièrement.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36",
         "external_action_taken": false,
-        "live_evidence": "Relations: connexion le 14 septembre 2026; profil BANK-066 de 1er niveau; nouvelle composition vide; aucune conversation non lue de campagne."
+        "live_evidence": "Relations triées par ajouts récents: Yacine reste la relation de campagne la plus récente; aucune nouvelle conversation de campagne ni réponse visible."
       }
     ],
     "last_scheduled_control": {
-      "checked_at": "2026-09-15T10:33:36+02:00",
+      "checked_at": "2026-09-15T10:38:17+02:00",
       "policy_version": "2.0",
       "mode": "READ_CLASSIFY_PREPARE",
       "authenticated": true,
@@ -656,7 +656,8 @@
       "external_actions_taken": 0,
       "blocker": null,
       "browser_pages_opened": 1,
-      "browser_pages_closed": 1
+      "browser_pages_closed": 1,
+      "result": "NO_SIGNIFICANT_CHANGE"
     },
     "refusal_thank_you": {
       "status": "ACTIVE",
