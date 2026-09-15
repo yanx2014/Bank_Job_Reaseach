@@ -1227,3 +1227,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 2026-09-15T11:13:25.000+02:00 — Initial Gmail confirmé — BANK-219 — Iris Dahan — iris.dahan@bpce.fr — message `1a0a457afdac8a49` — fenêtre initiale 36/50 Gmail, 36/100 combiné.
 
 - 2026-09-15T11:14:07.000+02:00 — Initial Gmail confirmé — BANK-221 — Jean-Paul Bey — jeanpaul.bey@bpce.fr — message `1a0a45855efbe08e` — fenêtre initiale 37/50 Gmail, 37/100 combiné.
+
+- 2026-09-15T11:14:49.000+02:00 — Initial Gmail confirmé — BANK-224 — Jonathan Mattheuws — jonathan.mattheuws@bpce.fr — message `1a0a458f82deb730` — fenêtre initiale 38/50 Gmail, 38/100 combiné.
