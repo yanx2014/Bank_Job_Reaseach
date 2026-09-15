@@ -9,7 +9,9 @@ Source de règles : `docs/AUTOMATION_POLICY_FINAL.md` version 2.0.
 - Lundi à vendredi ; samedi et dimanche exclus.
 - Même boîte et même fil pour les emails.
 - Première vérification du fil et des réponses sur tous les canaux.
-- Toute réponse humaine arrête les deux séquences.
+- Toute réponse humaine arrête les FU1/FU2 de candidature.
+- Une demande explicite envoyée manuellement après une réponse humaine peut ouvrir une séquence distincte : une seule relance après deux jours ouvrés sans réponse.
+- Une redirection est traitée manuellement par Yann et ne déclenche jamais le remerciement de refus.
 - Aucune troisième relance.
 
 | Envoi précédent | Prochaine relance |
@@ -40,6 +42,21 @@ Répondre dans le fil existant ; ne pas créer un nouvel objet.
 Bonjour [variable2],
 
 Je me permets une dernière relance au sujet de ma candidature spontanée. Si mon profil peut être utile à votre équipe, je serais ravi d’échanger quelques minutes avec vous. Dans le cas contraire, merci d’avoir pris le temps de me lire.
+
+Bien cordialement,
+
+Yann-Emmanuel BROU  
+07 63 74 88 36
+
+## Email — relance d’une demande manuelle restée sans réponse
+
+Répondre dans le fil existant ; ne pas créer un nouvel objet. Une seule relance est autorisée pour cette séquence distincte. Ne joindre aucun fichier et ne mettre aucun destinataire en CC ou CCI.
+
+Bonjour [variable2],
+
+Je me permets de revenir vers vous au sujet de la demande formulée dans mon précédent message. Auriez-vous eu l’occasion d’en prendre connaissance ?
+
+Merci par avance pour votre retour lorsque vous aurez un moment.
 
 Bien cordialement,
 
