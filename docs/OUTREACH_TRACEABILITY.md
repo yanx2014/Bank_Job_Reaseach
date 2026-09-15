@@ -1294,3 +1294,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-019|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_RAAAA`.
 - Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpseAAAA`.
 - Résultat : `SENT_CONFIRMED`; exclu du compteur initial.
+
+
+## 2026-09-15 11:04 Europe/Paris — Outlook FU1 BANK-020
+
+- Contact : BANK-020 — Stephane Giovannoni — `stephane.giovannoni@bnpparibas.com`.
+- Aucun retour trouvé avant l’envoi ; borne minimale : 2026-09-15T11:00:15+02:00.
+- Action : FU1 dans le fil Outlook, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-020|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_SAAAA`.
+- Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsfAAAA`.
+- Résultat : `SENT_CONFIRMED`; exclu du compteur initial.
