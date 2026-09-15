@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T11:16:54.318+02:00",
+  "updated_at": "2026-09-15T11:16:57.000+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -20,12 +20,12 @@
   },
   "today": {
     "date": "2026-09-15",
-    "email_sent_gmail": 48,
+    "email_sent_gmail": 49,
     "email_sent_outlook": 10,
     "linkedin_invitations_sent": 2,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 40,
+    "unique_contacts_approached": 41,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 3,
@@ -35,7 +35,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "email_followups_sent_gmail": 8,
     "email_followups_sent_outlook": 8,
-    "email_initial_sent_gmail": 40,
+    "email_initial_sent_gmail": 41,
     "email_initial_sent_outlook": 0
   },
   "linkedin": {
@@ -1996,6 +1996,17 @@
         "confirmed_at": "2026-09-15T11:16:14.000+02:00",
         "message_id": "1a0a45a479610c5a",
         "source": "LIVE_SEND_AND_GMAIL_SENT_THREAD_PROOF"
+      },
+      {
+        "contact_id": "BANK-238",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a45aecfe7fabd",
+        "recipient": "tetiana.bila@bpce.fr",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-15T11:16:57.000+02:00",
+        "message_id": "1a0a45aecfe7fabd",
+        "source": "LIVE_SEND_AND_GMAIL_SENT_THREAD_PROOF"
       }
     ],
     "refusal_thank_you": [
@@ -3093,14 +3104,18 @@
         "channel": "gmail",
         "sequence_step": "initial_email",
         "lock_key": "BANK-238|gmail|initial_email|tetiana.bila@bpce.fr",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-15T11:16:54.318+02:00",
         "lease_expires_at": null,
         "eligibility": {
           "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
           "email_status": "À vérifier",
           "email_confidence": "Moyen"
-        }
+        },
+        "sent_at": "2026-09-15T11:16:57.000+02:00",
+        "sent_message_id": "1a0a45aecfe7fabd",
+        "thread_id": "1a0a45aecfe7fabd",
+        "sent_folder_confirmed": true
       }
     ],
     "linkedin_invitations": [
@@ -5188,10 +5203,10 @@
     "rolling_24h_limit_enabled": false,
     "civil_day_limit_enabled": false,
     "outbound_observed_at_reservation": {
-      "gmail": 48,
+      "gmail": 49,
       "outlook": 10,
-      "combined": 58,
-      "observed_at": "2026-09-15T11:16:14.000+02:00"
+      "combined": 59,
+      "observed_at": "2026-09-15T11:16:57.000+02:00"
     },
     "last_direct_reconciliation": {
       "checked_at": "2026-09-15T10:04:58.909+02:00",
@@ -5307,8 +5322,10 @@
     "contact_id": "BANK-238",
     "recipient": "tetiana.bila@bpce.fr",
     "channel": "gmail",
-    "status": "RESERVED",
-    "at": "2026-09-15T11:16:54.318+02:00",
+    "status": "SENT_CONFIRMED",
+    "at": "2026-09-15T11:16:57.000+02:00",
+    "message_id": "1a0a45aecfe7fabd",
+    "thread_id": "1a0a45aecfe7fabd",
     "lock_key": "BANK-238|gmail|initial_email|tetiana.bila@bpce.fr"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -5320,13 +5337,13 @@
     "gmail_limit": 50,
     "outlook_limit": 50,
     "combined_limit": 100,
-    "gmail_initial_confirmed": 40,
+    "gmail_initial_confirmed": 41,
     "outlook_initial_confirmed": 0,
-    "combined_initial_confirmed": 40,
+    "combined_initial_confirmed": 41,
     "remaining": {
-      "gmail": 10,
+      "gmail": 9,
       "outlook": 50,
-      "combined": 60
+      "combined": 59
     },
     "excludes": [
       "FU1",
@@ -5336,7 +5353,7 @@
       "copies",
       "other_outbound"
     ],
-    "reconciled_at": "2026-09-15T11:16:14.000+02:00",
+    "reconciled_at": "2026-09-15T11:16:57.000+02:00",
     "proof": {
       "gmail_initial_message_ids": [
         "1a0a4175756c9c01",
@@ -5348,7 +5365,8 @@
         "1a0a45855efbe08e",
         "1a0a458f82deb730",
         "1a0a459a05ffbe76",
-        "1a0a45a479610c5a"
+        "1a0a45a479610c5a",
+        "1a0a45aecfe7fabd"
       ],
       "outlook_initial_message_ids": []
     }
