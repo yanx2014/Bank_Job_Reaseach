@@ -705,3 +705,10 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Capacité restante : Gmail 50, Outlook 48, combiné 98.
 - Files prioritaires : réponses de refus 2/2 déjà confirmées ; FU1 Gmail candidates 10 ; FU1 Outlook à partir de 10:57.
 - Rattrapage : session 08:30 puis session 09:30, après réconciliation live, avec 30 secondes minimum entre deux envois et persistance après chacun.
+
+
+## 2026-09-15 09:49 Europe/Paris — Rebonds pilotes rattrapés
+
+- BANK-002 — Areta ELICE — `ea@bnpparibas.com` — message `1a08f63aa82b1aee` : destinataire introuvable ; email arrêté ; file LinkedIn ajoutée sans doublon.
+- BANK-006 — Gabriel Arnoux — `ag@bnpparibas.com` — message `1a08f639b9881282` : destinataire introuvable ; email arrêté ; file LinkedIn ajoutée sans doublon.
+- Aucun lien cliqué ; les autres FU1 ne sont pas suspendues.
