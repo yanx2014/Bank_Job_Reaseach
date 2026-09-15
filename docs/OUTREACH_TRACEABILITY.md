@@ -1689,3 +1689,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun statut Email 1/Email 2 ni aucune file LinkedIn modifié.
 - Aucune demande manuelle détectée et aucun message externe envoyé.
 - Curseur Outlook avancé à `2026-09-15T17:08:05Z`.
+
+
+<!-- GMAIL_CLASSIFIER_20260915_192320 -->
+- 2026-09-15T19:23:20+02:00 — Classification Gmail après l’arrêt quotidien : 5 messages examinés après le curseur `1a0a5d55e08347c0`, tous hors campagne (Hellowork, Bulk, deux alertes Indeed et PSG Academy) ; aucun rebond Email 1/Email 2, aucune action de séquence et aucun envoi ; curseur avancé à `1a0a614ad7d0d412`, history_id `9099103`.
