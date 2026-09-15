@@ -1163,3 +1163,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Contact : **BANK-208 — Aristide Buirette**.
 - Compteur initial : Gmail **30/50**, Outlook **0/50**, combiné **30/100**.
+
+
+## 2026-09-15 10:56 — Email initial Gmail confirmé
+
+- Contact : **BANK-209 — Aurélie SAR**.
+- Compteur initial : Gmail **31/50**, Outlook **0/50**, combiné **31/100**.
