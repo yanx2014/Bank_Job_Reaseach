@@ -1063,3 +1063,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-122|gmail|initial_email|julien.nguyen@natixis.com`.
 - Preuve Envoyés : `1a0a43bebcf3762a`, fil `1a0a43bebcf3762a`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:43 Europe/Paris — Gmail initial BANK-123
+
+- Contact : BANK-123 — Kévin Boissel — `kevin.boissel@natixis.com`.
+- Action : message initial et CV personnalisé confirmés après récupération d’une lecture GitHub transitoirement vide.
+- Clé : `BANK-123|gmail|initial_email|kevin.boissel@natixis.com`.
+- Preuve Envoyés : `1a0a43c88a02aaec`, fil `1a0a43c88a02aaec`.
+- Résultat : `SENT_CONFIRMED` ; aucun renvoi effectué.
