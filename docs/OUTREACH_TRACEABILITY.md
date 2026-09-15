@@ -1447,3 +1447,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - 2026-09-15T14:30:00+02:00 — Contrôle email horaire : politique 2.0 et état relus ; Gmail : 1 message hors campagne ; Outlook : 1 retour de campagne et 6 éléments sortants exclus après le curseur ; aucune réponse humaine.
 - 2026-09-15T14:30:00+02:00 — BANK-410 / Outlook / `REBOND_INDETERMINE` — adresse `menard@societegenerale.fr` — source `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDdAAAA` — notification générique sans code SMTP ni mention explicite d’adresse inexistante ; `SUSPEND_REVIEW_REQUIRED`, aucune invalidation ni file LinkedIn.
 - 2026-09-15T14:30:00+02:00 — Files vérifiées : 0 remerciement de refus, 0 demande manuelle et 0 FU1/FU2 dus ; aucun email envoyé, aucun verrou acquis ; prochaine échéance connue le 16 septembre 2026 à 12 h 31.
+
+
+<!-- GMAIL_CLASSIFIER_20260915_143455 -->
+- 2026-09-15T14:34:55+02:00 — Classification Gmail horaire : message `1a0a50e29333afd5` de `No_reply@gls-france.com`, objet « Votre colis arrive bientôt », classé hors campagne ; aucune action de séquence, aucun libellé de campagne et aucun envoi ; curseur avancé au `history_id 9097450`.
