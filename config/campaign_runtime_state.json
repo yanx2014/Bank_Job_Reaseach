@@ -1,14 +1,14 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T09:01:27+02:00",
+  "updated_at": "2026-09-15T08:54:37+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
     "status": "OPEN",
     "opened": true,
     "observed_initial_emails": 126,
-    "confirmed_hard_bounces": 15,
-    "hard_bounce_rate": 0.119,
+    "confirmed_hard_bounces": 16,
+    "hard_bounce_rate": 0.127,
     "global_pause_on_hard_bounce_rate": false,
     "continue_regardless_of_invalid_email_count": true,
     "behavior": "Les emails initiaux et les relances continuent selon le calendrier. Un rebond permanent arrête uniquement la séquence email du contact concerné et le bascule vers LinkedIn sans doublon.",
@@ -26,7 +26,10 @@
     "unique_contacts_approached": 0,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
-    "gmail_hard_bounces_confirmed": 1
+    "gmail_hard_bounces_confirmed": 1,
+    "outlook_human_replies_confirmed": 2,
+    "outlook_hard_bounces_confirmed": 1,
+    "outlook_automatic_absences_confirmed": 1
   },
   "linkedin": {
     "status": "ACTIVE_RECONCILED",
@@ -188,6 +191,20 @@
         "stopped_at": "2026-09-13T19:15:51.000Z",
         "reason": "HUMAN_REPLY_NEUTRAL",
         "all_future_followups_cancelled": true
+      },
+      {
+        "contact_id": "BANK-320",
+        "channel": "all",
+        "stopped_at": "2026-09-14T15:07:32Z",
+        "reason": "HUMAN_REPLY_REFUSAL_ON_EMAIL",
+        "all_future_followups_cancelled": true
+      },
+      {
+        "contact_id": "BANK-199",
+        "channel": "all",
+        "stopped_at": "2026-09-14T15:53:44Z",
+        "reason": "HUMAN_REPLY_REFUSAL_ON_EMAIL",
+        "all_future_followups_cancelled": true
       }
     ],
     "daily_action_window": {
@@ -346,6 +363,15 @@
         "added_at": "2026-09-15T08:12:16+02:00",
         "status": "QUEUED_FOR_INVITATION",
         "source_thread_id": "1a0a046f7f37407e"
+      },
+      {
+        "contact_id": "BANK-447",
+        "name": "Abou Ndiongue",
+        "email": "abou.ndiongue@socgen.com",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDQAAAA",
+        "source": "outlook_permanent_bounce",
+        "added_at": "2026-09-15T08:54:37+02:00",
+        "status": "QUEUED_FOR_INVITATION_RESOLUTION_REQUIRED"
       }
     ],
     "remainder_automation": {
@@ -1379,33 +1405,30 @@
   },
   "cursors": {
     "gmail_last_processed_message_id": "1a0a3deb1d024009",
-    "outlook_last_processed_received_at": "2026-09-14T11:36:56Z",
+    "outlook_last_processed_received_at": "2026-09-15T06:24:51Z",
     "linkedin_last_reconciled_at": "2026-09-15T07:53:31+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDNAAAA",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDXAAAA",
     "gmail_last_processed_history_id": "9092980"
   },
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-14T14:06:03+02:00",
-    "resume_basis": "Curseur Outlook enregistré 2026-09-14T11:36:56Z.",
+    "checked_at": "2026-09-15T08:54:37+02:00",
+    "policy_version": "2.0",
     "window_start_exclusive": "2026-09-14T11:36:56Z",
-    "messages_examined": 0,
-    "campaign_related_returns": 0,
-    "human_replies": 0,
-    "automatic_absences": 0,
-    "permanent_bounces": 0,
-    "excluded_non_return_messages": 0,
-    "excluded_messages": [],
+    "messages_examined": 10,
+    "campaign_related_returns": 4,
+    "human_replies": 2,
+    "automatic_absences": 1,
+    "permanent_bounces": 1,
+    "excluded_non_return_messages": 6,
     "boundary_duplicate_message_ids": [
       "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDNAAAA"
     ],
-    "cursor_advanced_to": "2026-09-14T11:36:56Z",
-    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDNAAAA",
+    "cursor_advanced_to": "2026-09-15T06:24:51Z",
+    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDXAAAA",
     "verification_links_clicked": false,
-    "gmail_checked": false,
-    "sequence_effect": "NONE",
-    "metrics_effect": "NONE",
-    "result": "NO_NEW_MESSAGES",
-    "note": "Aucun message Outlook strictement plus récent que le curseur. Gmail n’a pas été consulté et aucun lien n’a été ouvert."
+    "gmail_checked": true,
+    "sequence_effect": "BANK-320_AND_BANK-199_STOP_ALL_CHANNELS;BANK-447_STOP_EMAIL_ONLY_QUEUE_LINKEDIN",
+    "result": "2_HUMAN_REFUSALS_1_PERMANENT_BOUNCE_1_AUTO_ABSENCE_CLASSIFIED"
   },
   "daily_reconciliation_last": {
     "checked_at": "2026-09-14T13:36:30+02:00",
@@ -2267,6 +2290,32 @@
       "reason": "PERMANENT_BOUNCE_550_5_1_1",
       "return_message_id": "1a0a046f7f37407e",
       "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-320",
+      "channel": "all",
+      "stopped_at": "2026-09-14T15:07:32Z",
+      "reason": "HUMAN_REPLY_REFUSAL",
+      "return_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-199",
+      "channel": "all",
+      "stopped_at": "2026-09-14T15:53:44Z",
+      "reason": "HUMAN_REPLY_REFUSAL",
+      "return_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDSAAAA",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-447",
+      "channel": "email",
+      "stopped_at": "2026-09-14T14:51:38Z",
+      "reason": "PERMANENT_BOUNCE_PROVIDER_NDR",
+      "return_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDQAAAA",
+      "all_future_email_followups_cancelled": true
     }
   ],
   "gmail_daily_reconciliation_scan": {
@@ -2333,61 +2382,38 @@
     "note": "Message réel récupéré et exclu comme hors campagne. Aucun lien ouvert et aucune séquence ou métrique de campagne modifiée."
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-14T14:34:24+02:00",
-    "policy_version": "1.7",
-    "template_sha": "eace84c87dada7cd7ccaab72aa93e224377e5388",
+    "checked_at": "2026-09-15T08:54:37+02:00",
+    "policy_version": "2.0",
+    "template_sha": "bfed99701928ed0e07dc31fa06e6c4feea7095b7",
     "reconciliation": {
       "gmail_checked": true,
       "outlook_checked": true,
-      "gmail_previous_cursor_message_id": "1a09f5353e60fcc1",
-      "gmail_cursor_message_id": "1a09fe2ba986ce34",
-      "gmail_cursor_history_id": "9087185",
-      "gmail_messages_examined": 29,
-      "gmail_campaign_initial_sent_items_reconciled": 10,
-      "gmail_campaign_related_returns": 2,
-      "gmail_excluded_non_campaign_messages": 17,
-      "outlook_previous_cursor_received_at": "2026-09-14T11:36:56Z",
-      "outlook_cursor_received_at": "2026-09-14T11:36:56Z",
-      "outlook_messages_examined": 0,
-      "outlook_campaign_related_returns": 0,
-      "new_human_replies": 0,
-      "new_redirections": 0,
-      "new_permanent_bounces": 2,
-      "existing_automatic_absences": 3,
-      "existing_permanent_bounces": 9,
-      "email_sequences_stopped_for_permanent_bounce": 9,
-      "email_sequences_stopped_for_human_reply": 1,
-      "global_pause_on_invalid_address_rate": false,
+      "new_human_replies": 2,
+      "new_permanent_bounces": 1,
+      "new_automatic_absences": 1,
       "verification_links_clicked": false
-    },
-    "initial_emails_confirmed": {
-      "gmail": 30,
-      "outlook": 20,
-      "total": 50,
-      "referred_gmail_outside_canonical_batch": 1
-    },
-    "future_eligible_sequences": {
-      "gmail": 20,
-      "outlook": 17,
-      "total": 37
     },
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
       "total": 0
     },
-    "next_due_date": "2026-09-15",
+    "next_due_at": "2026-09-15T09:33:51+02:00",
+    "capacity_reservations": {
+      "date": "2026-09-15",
+      "gmail_fu1_candidates": 10,
+      "outlook_fu1_candidates": 8,
+      "gmail_rolling_24h_observed": 50,
+      "outlook_rolling_24h_observed": 50,
+      "reserved_for_followups_before_new_contacts": true,
+      "note": "Aucun verrou idempotent acquis avant l’échéance. Gmail devient dû vers 09:34; Outlook BANK-013 à BANK-020 vers 10:57-11:00. Les plafonds glissants sont revérifiés au moment d’agir."
+    },
     "sent": {
       "follow_up_1": 0,
       "follow_up_2": 0
     },
     "idempotency_locks_acquired": [],
-    "gmail_cursor_modified": true,
-    "outlook_cursor_modified": false,
-    "metrics_effect": "NO_COUNTER_INCREMENT_RETURNS_ALREADY_COUNTED_BY_SEND_RECONCILIATION",
-    "trace_effect": "APPEND_RECONCILIATION_TWO_CANONICAL_BOUNCE_STOPS_NO_FOLLOWUPS_DUE",
-    "result": "2_PERMANENT_BOUNCES_RECONCILED_NO_FOLLOWUPS_DUE",
-    "note": "Deux rebonds permanents Gmail déjà prouvés dans les journaux d’envoi ont été inscrits une seule fois dans les arrêts canoniques et la file LinkedIn. Les dix envois Gmail du lot étaient déjà comptabilisés. Dix-sept autres messages Gmail étaient hors campagne, dont l’échange personnel avec Essi. Outlook ne contenait aucun nouvel élément après son curseur. Aucune relance n’est due avant le 15 septembre."
+    "result": "RETURNS_RECONCILED_NO_FOLLOWUP_DUE_YET"
   },
   "email_redirections": [
     {
@@ -2541,6 +2567,15 @@
       "source": "gmail_permanent_bounce",
       "added_at": "2026-09-15T08:12:16+02:00",
       "status": "QUEUED_FOR_INVITATION"
+    },
+    {
+      "contact_id": "BANK-447",
+      "name": "Abou Ndiongue",
+      "email": "abou.ndiongue@socgen.com",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDQAAAA",
+      "source": "outlook_permanent_bounce",
+      "added_at": "2026-09-15T08:54:37+02:00",
+      "status": "QUEUED_FOR_INVITATION_RESOLUTION_REQUIRED"
     }
   ],
   "email_initial_automations": {
@@ -3048,6 +3083,15 @@
       "smtp_status": "5.1.1",
       "source_message_id": "1a0a046f7f37407e",
       "invalidated_at": "2026-09-15T08:12:16+02:00"
+    },
+    {
+      "contact_id": "BANK-447",
+      "email": "abou.ndiongue@socgen.com",
+      "status": "PERMANENTLY_INVALID",
+      "smtp_status": null,
+      "provider_status": "MESSAGE_NOT_DELIVERED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDQAAAA",
+      "invalidated_at": "2026-09-15T08:54:37+02:00"
     }
   ],
   "gmail_classifier_last_run": {
@@ -3115,5 +3159,51 @@
     "idempotency_locks_acquired": [],
     "result": "NO_SEND_ROLLING_24H_CAP_FULL",
     "note": "Aucun envoi autorisé: Gmail 50/50, Outlook 50/50 et combiné 100/100 sur 24 heures glissantes. Les relances du pilote ne sont pas encore échues à l'heure du contrôle."
-  }
+  },
+  "outlook_returns_processed": [
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDPAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDPAAAA",
+      "contact_id": "BANK-320",
+      "name": "François Hoguet",
+      "email": "francois.hoguet@credit-agricole-sa.fr",
+      "received_at": "2026-09-14T14:50:44Z",
+      "classification": "ABSENCE_AUTOMATIQUE",
+      "sequence_effect": "SUPERSEDED_BY_LATER_HUMAN_REFUSAL",
+      "proof": "Message automatique indiquant une présence les lundi, mardi et jeudi."
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDQAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDQAAAA",
+      "contact_id": "BANK-447",
+      "name": "Abou Ndiongue",
+      "email": "abou.ndiongue@socgen.com",
+      "received_at": "2026-09-14T14:51:38Z",
+      "classification": "BOUNCE_DUR",
+      "sequence_effect": "STOP_EMAIL_ONLY_AND_QUEUE_LINKEDIN",
+      "proof": "Notification System Société Générale : message non livré à l’adresse exacte."
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA",
+      "contact_id": "BANK-320",
+      "name": "François Hoguet",
+      "email": "francois.hoguet@credit-agricole-sa.fr",
+      "received_at": "2026-09-14T15:07:32Z",
+      "classification": "REFUS",
+      "sequence_effect": "STOP_ALL_CHANNEL_FOLLOWUPS",
+      "proof": "Indique ne pas donner suite, aucun poste ouvert et priorité aux profils internes."
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDSAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDSAAAA",
+      "contact_id": "BANK-199",
+      "name": "Sonia Gabriel",
+      "email": "sonia.gabriel@natixis.com",
+      "received_at": "2026-09-14T15:53:44Z",
+      "classification": "REFUS",
+      "sequence_effect": "STOP_ALL_CHANNEL_FOLLOWUPS",
+      "proof": "Indique ne pas avoir de poste ouvert à court ou moyen terme."
+    }
+  ]
 }
