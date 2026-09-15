@@ -1284,3 +1284,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-018|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_QAAAA`.
 - Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsdAAAA`.
 - Résultat : `SENT_CONFIRMED`; exclu du compteur initial.
+
+
+## 2026-09-15 11:04 Europe/Paris — Outlook FU1 BANK-019
+
+- Contact : BANK-019 — Cyril CHANARD — `cyril.chanard@bnpparibas.com`.
+- Aucun retour trouvé avant l’envoi ; borne minimale : 2026-09-15T10:59:54+02:00.
+- Action : FU1 dans le fil Outlook, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-019|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_RAAAA`.
+- Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpseAAAA`.
+- Résultat : `SENT_CONFIRMED`; exclu du compteur initial.
