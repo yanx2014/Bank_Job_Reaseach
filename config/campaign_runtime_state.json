@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T16:54:27.054+02:00",
+  "updated_at": "2026-09-15T17:12:00+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -449,7 +449,7 @@
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsNAAAA",
         "source": "outlook_permanent_bounce",
         "added_at": "2026-09-15T12:44:04+02:00",
-        "status": "READY_FOR_SUPERVISED_INVITATION",
+        "status": "EMAIL2_PENDING_BEFORE_LINKEDIN",
         "verification": {
           "canonical_url": true,
           "profile_name_match": true,
@@ -459,7 +459,10 @@
           "checked_at": "2026-09-15T15:52:10+02:00",
           "external_action_taken": false
         },
-        "live_evidence": "Menu Plus — Inviter François Bourgade à rejoindre votre réseau"
+        "live_evidence": "Menu Plus — Inviter François Bourgade à rejoindre votre réseau",
+        "previous_status": "READY_FOR_SUPERVISED_INVITATION",
+        "email2": "francois.bourgade@credit-agricole-sa.fr",
+        "email2_hold_at": "2026-09-15T17:12:00+02:00"
       },
       {
         "contact_id": "BANK-329",
@@ -469,7 +472,7 @@
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsTAAAA",
         "source": "outlook_permanent_bounce",
         "added_at": "2026-09-15T12:44:04+02:00",
-        "status": "READY_FOR_SUPERVISED_INVITATION",
+        "status": "EMAIL2_PENDING_BEFORE_LINKEDIN",
         "verification": {
           "canonical_url": true,
           "profile_name_match": true,
@@ -479,7 +482,10 @@
           "checked_at": "2026-09-15T15:52:10+02:00",
           "external_action_taken": false
         },
-        "live_evidence": "Inviter Ludovic PRUVOST à rejoindre votre réseau"
+        "live_evidence": "Inviter Ludovic PRUVOST à rejoindre votre réseau",
+        "previous_status": "READY_FOR_SUPERVISED_INVITATION",
+        "email2": "ludovic.pruvost@credit-agricole-sa.fr",
+        "email2_hold_at": "2026-09-15T17:12:00+02:00"
       },
       {
         "contact_id": "BANK-326",
@@ -489,7 +495,7 @@
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA",
         "source": "outlook_permanent_bounce",
         "added_at": "2026-09-15T12:44:04+02:00",
-        "status": "READY_FOR_SUPERVISED_INVITATION",
+        "status": "EMAIL2_PENDING_BEFORE_LINKEDIN",
         "verification": {
           "canonical_url": true,
           "profile_name_match": true,
@@ -499,7 +505,10 @@
           "checked_at": "2026-09-15T15:52:10+02:00",
           "external_action_taken": false
         },
-        "live_evidence": "Menu Plus — Inviter Jedidia Misanasolo à rejoindre votre réseau"
+        "live_evidence": "Menu Plus — Inviter Jedidia Misanasolo à rejoindre votre réseau",
+        "previous_status": "READY_FOR_SUPERVISED_INVITATION",
+        "email2": "jedidia.misanasolo@credit-agricole-sa.fr",
+        "email2_hold_at": "2026-09-15T17:12:00+02:00"
       }
     ],
     "remainder_automation": {
@@ -812,75 +821,6 @@
         "prepared_message": "Bonjour Souhaib,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de les parcours et opérations de paiement m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,  \nYann-Emmanuel",
         "external_action_taken": false,
         "live_evidence": "Fil exact contrôlé en lecture seule; seul le message initial de Yann est visible; aucun message entrant ni refus."
-      },
-      {
-        "priority": 5,
-        "contact_id": "BANK-319",
-        "name": "François Bourgade",
-        "profile_url": "https://www.linkedin.com/in/fran%C3%A7ois-bourgade-292a0727/",
-        "channel": "linkedin",
-        "sequence_step": "invitation_without_note",
-        "thread_id": "profile:https://www.linkedin.com/in/fran%C3%A7ois-bourgade-292a0727/",
-        "idempotency_candidate_key": "BANK-319|linkedin|invitation_without_note|https://www.linkedin.com/in/fran%C3%A7ois-bourgade-292a0727/",
-        "status": "READY_FOR_SUPERVISED_INVITATION",
-        "ready_at": "2026-09-15T15:52:10+02:00",
-        "verification": {
-          "bank_id": true,
-          "canonical_url": true,
-          "profile_name_match": true,
-          "relationship_degree": "3e",
-          "invite_action_visible": true,
-          "no_existing_pending_invitation": true,
-          "checked_at": "2026-09-15T15:52:10+02:00"
-        },
-        "external_action_taken": false,
-        "live_evidence": "Menu Plus — Inviter François Bourgade à rejoindre votre réseau"
-      },
-      {
-        "priority": 5,
-        "contact_id": "BANK-329",
-        "name": "Ludovic PRUVOST",
-        "profile_url": "https://www.linkedin.com/in/ludovic-pruvost-4b349029/",
-        "channel": "linkedin",
-        "sequence_step": "invitation_without_note",
-        "thread_id": "profile:https://www.linkedin.com/in/ludovic-pruvost-4b349029/",
-        "idempotency_candidate_key": "BANK-329|linkedin|invitation_without_note|https://www.linkedin.com/in/ludovic-pruvost-4b349029/",
-        "status": "READY_FOR_SUPERVISED_INVITATION",
-        "ready_at": "2026-09-15T15:52:10+02:00",
-        "verification": {
-          "bank_id": true,
-          "canonical_url": true,
-          "profile_name_match": true,
-          "relationship_degree": "2e",
-          "invite_action_visible": true,
-          "no_existing_pending_invitation": true,
-          "checked_at": "2026-09-15T15:52:10+02:00"
-        },
-        "external_action_taken": false,
-        "live_evidence": "Inviter Ludovic PRUVOST à rejoindre votre réseau"
-      },
-      {
-        "priority": 5,
-        "contact_id": "BANK-326",
-        "name": "Jedidia Misanasolo",
-        "profile_url": "https://www.linkedin.com/in/jedidia-misanasolo-319615198/",
-        "channel": "linkedin",
-        "sequence_step": "invitation_without_note",
-        "thread_id": "profile:https://www.linkedin.com/in/jedidia-misanasolo-319615198/",
-        "idempotency_candidate_key": "BANK-326|linkedin|invitation_without_note|https://www.linkedin.com/in/jedidia-misanasolo-319615198/",
-        "status": "READY_FOR_SUPERVISED_INVITATION",
-        "ready_at": "2026-09-15T15:52:10+02:00",
-        "verification": {
-          "bank_id": true,
-          "canonical_url": true,
-          "profile_name_match": true,
-          "relationship_degree": "3e",
-          "invite_action_visible": true,
-          "no_existing_pending_invitation": true,
-          "checked_at": "2026-09-15T15:52:10+02:00"
-        },
-        "external_action_taken": false,
-        "live_evidence": "Menu Plus — Inviter Jedidia Misanasolo à rejoindre votre réseau"
       }
     ],
     "last_scheduled_control": {
@@ -940,6 +880,86 @@
         "displayed_connection_date": "2026-09-15",
         "registry_match": false,
         "classification": "OUTSIDE_CAMPAIGN_NO_ACTION"
+      }
+    ],
+    "email2_hold_queue": [
+      {
+        "priority": 5,
+        "contact_id": "BANK-319",
+        "name": "François Bourgade",
+        "profile_url": "https://www.linkedin.com/in/fran%C3%A7ois-bourgade-292a0727/",
+        "channel": "linkedin",
+        "sequence_step": "invitation_without_note",
+        "thread_id": "profile:https://www.linkedin.com/in/fran%C3%A7ois-bourgade-292a0727/",
+        "idempotency_candidate_key": "BANK-319|linkedin|invitation_without_note|https://www.linkedin.com/in/fran%C3%A7ois-bourgade-292a0727/",
+        "status": "EMAIL2_PENDING_BEFORE_LINKEDIN",
+        "ready_at": "2026-09-15T15:52:10+02:00",
+        "verification": {
+          "bank_id": true,
+          "canonical_url": true,
+          "profile_name_match": true,
+          "relationship_degree": "3e",
+          "invite_action_visible": true,
+          "no_existing_pending_invitation": true,
+          "checked_at": "2026-09-15T15:52:10+02:00"
+        },
+        "external_action_taken": false,
+        "live_evidence": "Menu Plus — Inviter François Bourgade à rejoindre votre réseau",
+        "previous_status": "READY_FOR_SUPERVISED_INVITATION",
+        "held_at": "2026-09-15T17:12:00+02:00",
+        "email2": "francois.bourgade@credit-agricole-sa.fr"
+      },
+      {
+        "priority": 5,
+        "contact_id": "BANK-329",
+        "name": "Ludovic PRUVOST",
+        "profile_url": "https://www.linkedin.com/in/ludovic-pruvost-4b349029/",
+        "channel": "linkedin",
+        "sequence_step": "invitation_without_note",
+        "thread_id": "profile:https://www.linkedin.com/in/ludovic-pruvost-4b349029/",
+        "idempotency_candidate_key": "BANK-329|linkedin|invitation_without_note|https://www.linkedin.com/in/ludovic-pruvost-4b349029/",
+        "status": "EMAIL2_PENDING_BEFORE_LINKEDIN",
+        "ready_at": "2026-09-15T15:52:10+02:00",
+        "verification": {
+          "bank_id": true,
+          "canonical_url": true,
+          "profile_name_match": true,
+          "relationship_degree": "2e",
+          "invite_action_visible": true,
+          "no_existing_pending_invitation": true,
+          "checked_at": "2026-09-15T15:52:10+02:00"
+        },
+        "external_action_taken": false,
+        "live_evidence": "Inviter Ludovic PRUVOST à rejoindre votre réseau",
+        "previous_status": "READY_FOR_SUPERVISED_INVITATION",
+        "held_at": "2026-09-15T17:12:00+02:00",
+        "email2": "ludovic.pruvost@credit-agricole-sa.fr"
+      },
+      {
+        "priority": 5,
+        "contact_id": "BANK-326",
+        "name": "Jedidia Misanasolo",
+        "profile_url": "https://www.linkedin.com/in/jedidia-misanasolo-319615198/",
+        "channel": "linkedin",
+        "sequence_step": "invitation_without_note",
+        "thread_id": "profile:https://www.linkedin.com/in/jedidia-misanasolo-319615198/",
+        "idempotency_candidate_key": "BANK-326|linkedin|invitation_without_note|https://www.linkedin.com/in/jedidia-misanasolo-319615198/",
+        "status": "EMAIL2_PENDING_BEFORE_LINKEDIN",
+        "ready_at": "2026-09-15T15:52:10+02:00",
+        "verification": {
+          "bank_id": true,
+          "canonical_url": true,
+          "profile_name_match": true,
+          "relationship_degree": "3e",
+          "invite_action_visible": true,
+          "no_existing_pending_invitation": true,
+          "checked_at": "2026-09-15T15:52:10+02:00"
+        },
+        "external_action_taken": false,
+        "live_evidence": "Menu Plus — Inviter Jedidia Misanasolo à rejoindre votre réseau",
+        "previous_status": "READY_FOR_SUPERVISED_INVITATION",
+        "held_at": "2026-09-15T17:12:00+02:00",
+        "email2": "jedidia.misanasolo@credit-agricole-sa.fr"
       }
     ]
   },
@@ -5215,7 +5235,8 @@
         "proof": "LinkedIn alert: Invitation envoyée à Abou.",
         "source": "LIVE_SEND_AND_ALERT_PROOF"
       }
-    ]
+    ],
+    "email2_fallbacks": []
   },
   "cursors": {
     "gmail_last_processed_message_id": "1a0a58630fd88d25",
@@ -6679,7 +6700,10 @@
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsNAAAA",
       "source": "outlook_permanent_bounce",
       "added_at": "2026-09-15T12:44:04+02:00",
-      "status": "QUEUED_FOR_INVITATION"
+      "status": "EMAIL2_PENDING_BEFORE_LINKEDIN",
+      "previous_status": "QUEUED_FOR_INVITATION",
+      "email2": "francois.bourgade@credit-agricole-sa.fr",
+      "email2_hold_at": "2026-09-15T17:12:00+02:00"
     },
     {
       "contact_id": "BANK-329",
@@ -6689,7 +6713,10 @@
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsTAAAA",
       "source": "outlook_permanent_bounce",
       "added_at": "2026-09-15T12:44:04+02:00",
-      "status": "QUEUED_FOR_INVITATION"
+      "status": "EMAIL2_PENDING_BEFORE_LINKEDIN",
+      "previous_status": "QUEUED_FOR_INVITATION",
+      "email2": "ludovic.pruvost@credit-agricole-sa.fr",
+      "email2_hold_at": "2026-09-15T17:12:00+02:00"
     },
     {
       "contact_id": "BANK-326",
@@ -6699,7 +6726,10 @@
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA",
       "source": "outlook_permanent_bounce",
       "added_at": "2026-09-15T12:44:04+02:00",
-      "status": "QUEUED_FOR_INVITATION"
+      "status": "EMAIL2_PENDING_BEFORE_LINKEDIN",
+      "previous_status": "QUEUED_FOR_INVITATION",
+      "email2": "jedidia.misanasolo@credit-agricole-sa.fr",
+      "email2_hold_at": "2026-09-15T17:12:00+02:00"
     }
   ],
   "email_initial_automations": {
@@ -7244,7 +7274,42 @@
     "outlook_new_returns": 0
   },
   "policy_version": "2.0",
-  "automation_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
+  "automation_policy_file": {
+    "0": "d",
+    "1": "o",
+    "2": "c",
+    "3": "s",
+    "4": "/",
+    "5": "A",
+    "6": "U",
+    "7": "T",
+    "8": "O",
+    "9": "M",
+    "10": "A",
+    "11": "T",
+    "12": "I",
+    "13": "O",
+    "14": "N",
+    "15": "_",
+    "16": "P",
+    "17": "O",
+    "18": "L",
+    "19": "I",
+    "20": "C",
+    "21": "Y",
+    "22": "_",
+    "23": "F",
+    "24": "I",
+    "25": "N",
+    "26": "A",
+    "27": "L",
+    "28": ".",
+    "29": "m",
+    "30": "d",
+    "path": "docs/AUTOMATION_POLICY_FINAL.md",
+    "sha": "39a5904faf8a13aeef17ebcddfc683a616faf5db",
+    "verified_at": "2026-09-15T17:12:00+02:00"
+  },
   "sequence_monitoring_end": "2026-09-30T17:30:00+02:00",
   "automation_architecture_v2": {
     "status": "ACTIVE_AND_VERIFIED",
@@ -8051,6 +8116,12 @@
       "recorded_at": "2026-09-15T12:17:50+02:00",
       "source": "Instruction explicite de Yann-Emmanuel BROU",
       "change": "Seuls les refus explicites sans redirection déclenchent le remerciement automatique; les redirections sont traitées par Yann; une demande manuelle explicite restée sans réponse ouvre une seule relance après deux jours ouvrés."
+    },
+    {
+      "key": "EMAIL2_FALLBACK_2026_09_15",
+      "recorded_at": "2026-09-15T17:12:00+02:00",
+      "source": "Instruction explicite de Yann-Emmanuel BROU",
+      "change": "Créer Email 2 pour toutes les confiances faibles et tous les rebonds permanents; tester Email 2 avant une nouvelle bascule LinkedIn; maintenir toute séquence LinkedIn déjà engagée."
     }
   ],
   "recovery_actions": [
@@ -8242,16 +8313,17 @@
     },
     "linkedin": {
       "scheduled_mode": "READ_CLASSIFY_PREPARE_ONLY",
-      "prepared_actions": 7,
+      "prepared_actions": 4,
       "opening": 1,
       "followups_fu1": 3,
-      "invitations": 3,
+      "invitations": 0,
       "new_human_replies": 0,
       "new_acceptances": 0,
       "live_checked_at": "2026-09-15T16:54:27.054+02:00",
       "authenticated_as": "Yann-Emmanuel Brou",
       "already_classified_non_campaign_connection": "Anass Barrahhou",
-      "browser_page_closed": true
+      "browser_page_closed": true,
+      "email2_held_invitations": 3
     },
     "gmail_non_campaign_ignored": [
       {
@@ -8269,5 +8341,543 @@
       }
     ],
     "result": "DAILY_INITIAL_EMAIL_TARGET_COMPLETED_LINKEDIN_BATCH_PREPARED"
+  },
+  "email2_fallback_policy": {
+    "status": "ACTIVE",
+    "updated_at": "2026-09-15T17:12:00+02:00",
+    "amendment_key": "EMAIL2_FALLBACK_2026_09_15",
+    "registry_columns": [
+      "Email 2",
+      "Statut email 2",
+      "Confiance email 2",
+      "Source email 2"
+    ],
+    "generation_scope": [
+      "ALL_CONFIDENCE_FAIBLE",
+      "ALL_EMAIL1_PERMANENT_BOUNCES_WITHOUT_EXCEPTION"
+    ],
+    "evidence_rule": "SAME_BANKING_GROUP_SENT_CONFIRMED_WITHOUT_KNOWN_PERMANENT_BOUNCE; COMPOUND_NAME_EXAMPLES_PRIORITIZED",
+    "trigger": "EMAIL1_PERMANENT_BOUNCE_CONFIRMED",
+    "workflow": [
+      "STOP_EMAIL1_ONLY",
+      "RESERVE_EMAIL2_IDEMPOTENCY_KEY",
+      "SEND_EMAIL2_WHEN_INITIAL_QUOTA_AVAILABLE",
+      "CONFIRM_IN_SENT_FOLDER",
+      "CLASSIFY_DELIVERY",
+      "QUEUE_LINKEDIN_ONLY_AFTER_EMAIL2_PERMANENT_BOUNCE"
+    ],
+    "temporary_or_indeterminate_bounce_effect": "NO_EMAIL2_TRIGGER",
+    "linkedin_unstarted_effect": "HOLD_AND_REMOVE_FROM_READY_BATCH_UNTIL_EMAIL2_RESULT",
+    "linkedin_started_effect": "CONTINUE_LINKEDIN_REGARDLESS_OF_EMAIL2_DELIVERY",
+    "counts_as_initial_email_quota": true,
+    "counts_as_second_unique_contact": false,
+    "idempotency_key": "contact_id+channel+email2_fallback+email2",
+    "minimum_inter_email_delay_seconds": 30
+  },
+  "email2_pattern_evidence": {
+    "updated_at": "2026-09-15T17:12:00+02:00",
+    "basis": "SENT_CONFIRMED addresses with no known permanent bounce",
+    "BNP Paribas": [
+      {
+        "domain": "bnpparibas.com",
+        "pattern": "first.last",
+        "evidence_count": 16,
+        "compound_name_priority": true
+      },
+      {
+        "domain": "bnpparibas.com",
+        "pattern": "first_last",
+        "evidence_count": 2
+      }
+    ],
+    "Groupe BPCE": [
+      {
+        "domain": "natixis.com",
+        "pattern": "first.last",
+        "evidence_count": 44,
+        "compound_name_priority": true
+      },
+      {
+        "domain": "bpce.fr",
+        "pattern": "first.last",
+        "evidence_count": 26,
+        "compound_name_priority": true
+      },
+      {
+        "domain": "natixis.com",
+        "pattern": "last.first",
+        "evidence_count": 1
+      },
+      {
+        "domain": "groupebpce.com",
+        "pattern": "initials",
+        "evidence_count": 1
+      }
+    ],
+    "Crédit Agricole": [
+      {
+        "domain": "ca-cib.com",
+        "pattern": "first.last",
+        "evidence_count": 7,
+        "compound_name_priority": true
+      },
+      {
+        "domain": "ca-pfm.com",
+        "pattern": "flast",
+        "evidence_count": 6
+      },
+      {
+        "domain": "credit-agricole-sa.fr",
+        "pattern": "first.last",
+        "evidence_count": 3
+      },
+      {
+        "domain": "ca-cib.com",
+        "pattern": "firstlast",
+        "evidence_count": 2
+      },
+      {
+        "domain": "ca-assurances.fr",
+        "pattern": "first.last",
+        "evidence_count": 2
+      }
+    ],
+    "Société Générale": [
+      {
+        "domain": "socgen.com",
+        "pattern": "first.last",
+        "evidence_count": 29,
+        "compound_name_priority": true
+      },
+      {
+        "domain": "societegenerale.fr",
+        "pattern": "last",
+        "evidence_count": 7,
+        "compound_name_priority": true
+      }
+    ],
+    "Crédit Mutuel Arkéa": []
+  },
+  "email2_candidate_inventory": {
+    "generated_at": "2026-09-15T17:12:00+02:00",
+    "registry_total": 117,
+    "confidence_faible_total": 100,
+    "email1_permanent_bounce_total": 17,
+    "overlap_total": 0,
+    "unique_email2_total": 117,
+    "review_required_no_group_evidence": 0,
+    "by_group": {
+      "BNP Paribas": {
+        "total": 16,
+        "invalid": 12,
+        "low_confidence": 4
+      },
+      "Groupe BPCE": {
+        "total": 52,
+        "invalid": 1,
+        "low_confidence": 51
+      },
+      "Crédit Agricole": {
+        "total": 25,
+        "invalid": 3,
+        "low_confidence": 22
+      },
+      "Société Générale": {
+        "total": 24,
+        "invalid": 1,
+        "low_confidence": 23
+      }
+    }
+  },
+  "pending_email2_fallbacks": [
+    {
+      "contact_id": "BANK-002",
+      "name": "Areta ELICE",
+      "group": "BNP Paribas",
+      "email1": "ea@bnpparibas.com",
+      "email2": "areta.elice@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a08f514f3e5fa20",
+      "email1_sent_message_id": null,
+      "email1_bounce_message_id": "1a08f63aa82b1aee",
+      "pattern": "first.last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 16,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-002|email|email2_fallback|areta.elice@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-006",
+      "name": "Gabriel Arnoux",
+      "group": "BNP Paribas",
+      "email1": "ag@bnpparibas.com",
+      "email2": "gabriel.arnoux@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a08f515de394c37",
+      "email1_sent_message_id": null,
+      "email1_bounce_message_id": "1a08f639b9881282",
+      "pattern": "first.last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 16,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-006|email|email2_fallback|gabriel.arnoux@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-023",
+      "name": "Nicole Zannotti Mangamba",
+      "group": "BNP Paribas",
+      "email1": "nicole@bnpparibas.com",
+      "email2": "nicole.zannotti-mangamba@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a094d08f3a54993",
+      "email1_sent_message_id": null,
+      "email1_bounce_message_id": "1a094d0d882fb06a",
+      "pattern": "first.last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 16,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-023|email|email2_fallback|nicole.zannotti-mangamba@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-026",
+      "name": "Anne de Limerville",
+      "group": "BNP Paribas",
+      "email1": "anne@bnpparibas.com",
+      "email2": "anne.de-limerville@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a094d0a73befcf2",
+      "email1_sent_message_id": null,
+      "email1_bounce_message_id": "1a094d0f26c56cae",
+      "pattern": "first.last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 16,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-026|email|email2_fallback|anne.de-limerville@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-030",
+      "name": "Aurélien CLEMENT",
+      "group": "BNP Paribas",
+      "email1": "ac@bnpparibas.com",
+      "email2": "aurelien.clement@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a094d0c93202586",
+      "email1_sent_message_id": null,
+      "email1_bounce_message_id": "1a094d116ab21ff0",
+      "pattern": "first.last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 16,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-030|email|email2_fallback|aurelien.clement@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-046",
+      "name": "Jean-Denis Theron",
+      "group": "BNP Paribas",
+      "email1": "theron@bnpparibas.com",
+      "email2": "jeandenis.theron@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a09f65012cf1738",
+      "email1_sent_message_id": null,
+      "email1_bounce_message_id": "1a09f6694c69d387",
+      "pattern": "first.last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 16,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-046|email|email2_fallback|jeandenis.theron@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-047",
+      "name": "Jean-Milan Givadinovitch",
+      "group": "BNP Paribas",
+      "email1": "jean@bnpparibas.com",
+      "email2": "jeanmilan.givadinovitch@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a09f6578ca1c0f4",
+      "email1_sent_message_id": null,
+      "email1_bounce_message_id": "1a09f6ab18f2d025",
+      "pattern": "first.last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 16,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-047|email|email2_fallback|jeanmilan.givadinovitch@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-052",
+      "name": "Mouhamadou Gueye",
+      "group": "BNP Paribas",
+      "email1": "mouhamadou.gueye@bnpparibas.com",
+      "email2": "mouhamadou_gueye@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a0a0469273202d1",
+      "email1_sent_message_id": "1a0a0469273202d1",
+      "email1_bounce_message_id": "1a0a046e1c211a32",
+      "pattern": "first_last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 2,
+      "confidence": "Moyenne",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-052|gmail|email2_fallback|mouhamadou_gueye@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-054",
+      "name": "Nicolas Da Silva",
+      "group": "BNP Paribas",
+      "email1": "nick@bnpparibas.com",
+      "email2": "nicolas.da-silva@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a0a0469795409d4",
+      "email1_sent_message_id": "1a0a0469795409d4",
+      "email1_bounce_message_id": "1a0a046ec5892139",
+      "pattern": "first.last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 16,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-054|gmail|email2_fallback|nicolas.da-silva@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-066",
+      "name": "Yacine Seini",
+      "group": "BNP Paribas",
+      "email1": "sy@bnpparibas.com",
+      "email2": "yacine.seini@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a0a046a18e0c3a7",
+      "email1_sent_message_id": "1a0a046a18e0c3a7",
+      "email1_bounce_message_id": "1a0a047337e02a4a",
+      "pattern": "first.last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 16,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-066|gmail|email2_fallback|yacine.seini@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-085",
+      "name": "Luke Hill",
+      "group": "BNP Paribas",
+      "email1": "hl@bnpparibas.com",
+      "email2": "luke.hill@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a0a046a9edbde24",
+      "email1_sent_message_id": "1a0a046a9edbde24",
+      "email1_bounce_message_id": "1a0a046e19b95b8f",
+      "pattern": "first.last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 16,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-085|gmail|email2_fallback|luke.hill@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-090",
+      "name": "Olivier MENARD",
+      "group": "BNP Paribas",
+      "email1": "olivier@bnpparibas.com",
+      "email2": "olivier.menard@bnpparibas.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a0a046b069e5d26",
+      "email1_sent_message_id": "1a0a046b069e5d26",
+      "email1_bounce_message_id": "1a0a04b55d5f12ea",
+      "pattern": "first.last",
+      "domain": "bnpparibas.com",
+      "evidence_count": 16,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-090|gmail|email2_fallback|olivier.menard@bnpparibas.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-144",
+      "name": "Amos .J. I.",
+      "group": "Groupe BPCE",
+      "email1": "amos.j@ens.psl.eu",
+      "email2": "amos.i@natixis.com",
+      "channel": "gmail",
+      "email1_thread_id": "1a0a046e2037f957",
+      "email1_sent_message_id": "1a0a046e2037f957",
+      "email1_bounce_message_id": "1a0a046f7f37407e",
+      "pattern": "first.last",
+      "domain": "natixis.com",
+      "evidence_count": 44,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-144|gmail|email2_fallback|amos.i@natixis.com",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-319",
+      "name": "François Bourgade",
+      "group": "Crédit Agricole",
+      "email1": "francoisbourgade@credit-agricole.net",
+      "email2": "francois.bourgade@credit-agricole-sa.fr",
+      "channel": "outlook",
+      "email1_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpskAAAA",
+      "email1_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpskAAAA",
+      "email1_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsNAAAA",
+      "pattern": "first.last",
+      "domain": "credit-agricole-sa.fr",
+      "evidence_count": 3,
+      "confidence": "Moyenne",
+      "linkedin_action_started": false,
+      "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
+      "status": "EMAIL2_READY_LINKEDIN_HELD",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-319|outlook|email2_fallback|francois.bourgade@credit-agricole-sa.fr",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-326",
+      "name": "Jedidia Misanasolo",
+      "group": "Crédit Agricole",
+      "email1": "jedidiamisanasolo@credit-agricole.net",
+      "email2": "jedidia.misanasolo@credit-agricole-sa.fr",
+      "channel": "outlook",
+      "email1_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpspAAAA",
+      "email1_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpspAAAA",
+      "email1_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA",
+      "pattern": "first.last",
+      "domain": "credit-agricole-sa.fr",
+      "evidence_count": 3,
+      "confidence": "Moyenne",
+      "linkedin_action_started": false,
+      "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
+      "status": "EMAIL2_READY_LINKEDIN_HELD",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-326|outlook|email2_fallback|jedidia.misanasolo@credit-agricole-sa.fr",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-329",
+      "name": "Ludovic PRUVOST",
+      "group": "Crédit Agricole",
+      "email1": "ludovicpruvost@credit-agricole.net",
+      "email2": "ludovic.pruvost@credit-agricole-sa.fr",
+      "channel": "outlook",
+      "email1_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsrAAAA",
+      "email1_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsrAAAA",
+      "email1_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsTAAAA",
+      "pattern": "first.last",
+      "domain": "credit-agricole-sa.fr",
+      "evidence_count": 3,
+      "confidence": "Moyenne",
+      "linkedin_action_started": false,
+      "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
+      "status": "EMAIL2_READY_LINKEDIN_HELD",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-329|outlook|email2_fallback|ludovic.pruvost@credit-agricole-sa.fr",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    },
+    {
+      "contact_id": "BANK-447",
+      "name": "Abou NDIONGUE",
+      "group": "Société Générale",
+      "email1": "abou.ndiongue@socgen.com",
+      "email2": "ndiongue@societegenerale.fr",
+      "channel": "outlook",
+      "email1_thread_id": null,
+      "email1_sent_message_id": null,
+      "email1_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDQAAAA",
+      "pattern": "last",
+      "domain": "societegenerale.fr",
+      "evidence_count": 7,
+      "confidence": "Forte",
+      "linkedin_action_started": true,
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "status": "EMAIL2_READY_LINKEDIN_CONTINUES",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "idempotency_key": "BANK-447|outlook|email2_fallback|ndiongue@societegenerale.fr",
+      "attempts": 0,
+      "created_at": "2026-09-15T17:12:00+02:00"
+    }
+  ],
+  "email2_fallback_last_action": {
+    "at": "2026-09-15T17:12:00+02:00",
+    "result": "REGISTRY_AND_QUEUES_PREPARED_NO_EMAIL_SENT",
+    "generated_candidates": 117,
+    "pending_permanent_bounces": 17,
+    "linkedin_already_started": 14,
+    "linkedin_held_before_action": 3,
+    "held_contact_ids": [
+      "BANK-319",
+      "BANK-326",
+      "BANK-329"
+    ],
+    "next_eligible_at": "2026-09-16T08:20:00+02:00",
+    "reason_no_send": "INITIAL_EMAIL_QUOTA_WINDOW_FULL"
   }
 }
