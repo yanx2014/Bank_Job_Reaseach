@@ -820,3 +820,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-493|gmail|initial_email|thierry.assuied@socgen.com`.
 - Preuve Envoyés : `1a0a4175756c9c01`, fil `1a0a4175756c9c01`, 10:03:08.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:05 — Rapprochement après collision d’écriture
+
+- Décompte direct de la fenêtre 08:20–08:20 : **9 Gmail**, **3 Outlook**, **12 combinés**.
+- Deux FU1 Gmail concurrentes ont été confirmées : BANK-003 et BANK-005.
+- Le compteur partagé, momentanément inférieur d’une unité, a été corrigé depuis les preuves Envoyés.
+- Aucun doublon détecté.
