@@ -1797,3 +1797,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucune nouvelle réponse humaine ni refus ; trois anciens messages non lus hors campagne restent sans effet.
 - File préparée : **6 actions** — 1 ouverture prête, 2 ouvertures différées et 3 FU1. Trois invitations restent retenues par la règle Email 2.
 - Aucun message, invitation ou clic d’envoi effectué. La page LinkedIn créée pour ce contrôle a été refermée.
+
+
+<!-- OUTLOOK_CLASSIFIER_20260915_225212 -->
+## Classification Outlook — 15 septembre 2026 à 22 h 52
+
+- Politique 2.0 vérifiée intégralement avant contrôle.
+- Un nouveau message après le curseur : notification Reddit `noreply@redditmail.com`, classée **hors campagne**.
+- Aucun retour humain, refus, redirection, rebond, absence automatique ou retour Email 2.
+- Aucun nouvel élément envoyé par Yann ; aucune demande manuelle à créer.
+- Aucun message externe envoyé ; curseur avancé au message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsWAAAA` reçu à 19:17:07Z.
