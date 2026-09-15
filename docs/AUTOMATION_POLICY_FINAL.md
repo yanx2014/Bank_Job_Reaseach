@@ -123,7 +123,7 @@ Avant chaque relance, contrôler les deux boîtes, le fil LinkedIn associé et G
 | Réponse humaine positive | Arrêt de toutes les relances ; notification prioritaire ; action humaine suivante |
 | Entretien / proposition d’appel | Arrêt de toutes les relances ; notification immédiate |
 | Réponse humaine neutre | Arrêt de toutes les relances ; classification et notification |
-| Réponse humaine négative / refus | Fermeture définitive multicanale ; réponse de remerciement unique dans le même fil si le refus provient d’un email et n’exprime pas une opposition à tout nouveau contact |
+| Réponse humaine négative / refus | Fermeture définitive multicanale ; réponse de remerciement unique dans le même fil sur email ou LinkedIn, sauf opposition explicite à tout nouveau contact |
 | Redirection humaine | Arrêt du contact initial ; nouveau destinataire seulement si identité et adresse exactes sont vérifiables |
 | Absence automatique avec date | Suspension jusqu’au prochain jour ouvré après la date de retour |
 | Absence automatique sans date | Suspension pendant cinq jours ouvrés, puis nouveau contrôle du fil |
@@ -138,13 +138,15 @@ Avant chaque relance, contrôler les deux boîtes, le fil LinkedIn associé et G
 
 Une réponse automatique ou un rebond ne compte jamais comme réponse humaine. Le taux global de rebond ne suspend pas la campagne, mais il doit être mesuré et signalé. Les autres contacts ne continuent que s’ils satisfont individuellement la règle d’adresse vérifiée.
 
-### Réponse de remerciement après un refus humain par email
+### Réponse de remerciement après un refus humain par email ou LinkedIn
 
-Après un refus humain reçu par email, toutes les relances automatiques restent définitivement arrêtées. Envoyer néanmoins une seule réponse de courtoisie, depuis la même boîte et dans le même fil, sans pièce jointe, CC ni CCI, sous réserve des plafonds de la fenêtre quotidienne réinitialisée à 08:20 et d’un verrou idempotent acquis.
+Après un refus humain explicite reçu par email ou LinkedIn, toutes les relances automatiques restent définitivement arrêtées. Envoyer néanmoins une seule réponse de courtoisie dans le même fil. Pour un email, utiliser la même boîte et l’objet existant, sans pièce jointe, CC ni CCI, sous réserve des plafonds de la fenêtre quotidienne réinitialisée à 08:20. Pour LinkedIn, répondre dans le même fil, sans objet ni pièce jointe.
 
-Ne pas envoyer cette réponse si le destinataire demande explicitement à ne plus être contacté, si l’adresse est automatisée ou `no-reply`, si le fil ou l’identité est ambigu, si un envoi identique existe déjà ou si l’état d’envoi est incertain. Une réponse de courtoisie ne rouvre jamais la séquence.
+Ne pas déclencher cette réponse sur une réponse neutre, automatique, une absence ou un rebond. Ne pas l’envoyer si le destinataire demande explicitement à ne plus être contacté, si le ton constitue une opposition ferme à toute nouvelle sollicitation, si l’adresse email est automatisée ou `no-reply`, si le fil ou l’identité est ambigu, si un envoi identique existe déjà, si l’état d’envoi est incertain ou si la persistance GitHub n’est pas disponible. Une réponse de courtoisie ne rouvre jamais la séquence.
 
-Clé d’idempotence : `contact_id + email + refusal_thanks + thread_id`.
+Le texte exact commun aux deux canaux est conservé dans `templates/refusal_thank_you.md`.
+
+Clé d’idempotence : `contact_id + channel + refusal_thanks + thread_id`.
 
 Modèle exact validé le 15 septembre 2026 :
 
@@ -176,17 +178,24 @@ Yann-Emmanuel BROU
 Ordre de priorité LinkedIn :
 
 1. réponses humaines et entretiens ;
-2. messages reportés de la veille ;
-3. messages d’ouverture devenus éligibles ;
-4. relances dues ;
-5. invitations issues de rebonds permanents ;
-6. invitations pour emails vides.
+2. réponses uniques de remerciement après un refus LinkedIn éligible ;
+3. messages reportés de la veille ;
+4. messages d’ouverture devenus éligibles ;
+5. relances dues ;
+6. invitations issues de rebonds permanents ;
+7. invitations pour emails vides.
 
 Utiliser `accepted_at` uniquement s’il est attesté. Sinon enregistrer `first_observed_at` et attendre dix minutes après cette première observation. Ne jamais inventer l’heure d’acceptation.
 
 Le message part au premier contrôle horaire après l’expiration du délai minimal. Un contrôle horaire ne garantit donc pas un envoi exactement à +10 minutes.
 
 Avant envoi : URL, nom, BANK-ID, relation de premier niveau, fil, absence de message identique et absence de réponse humaine doivent être vérifiés.
+
+### Réponse après un refus LinkedIn
+
+Un refus humain explicite ferme immédiatement la séquence sur tous les canaux. Si le refus ne demande pas de cesser tout contact, traiter une seule réponse avec le texte exact de `templates/refusal_thank_you.md`, dans le même fil et sans objet. Vérifier le BANK-ID, l’URL canonique, le fil, le prénom, l’absence d’un remerciement antérieur et acquérir la clé d’idempotence avant l’action. Une réponse neutre ne constitue pas un refus.
+
+Après l’action, vérifier la présence du message dans le fil avant `SENT_CONFIRMED`, puis persister la classification, l’arrêt multicanal, la tentative, la preuve ou le report dans GitHub. Une exécution planifiée prépare seulement la réponse ; une exécution interactive autorisée peut la traiter si les confirmations imposées par l’environnement sont disponibles.
 
 ### Relances LinkedIn
 
