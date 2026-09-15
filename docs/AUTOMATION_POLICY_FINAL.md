@@ -39,7 +39,7 @@ Avant chaque action externe :
 1. réconcilier le canal réel et GitHub ;
 2. vérifier BANK-ID, nom, adresse ou URL canonique ;
 3. vérifier le canal, le fil, la dernière action et les réponses ;
-4. calculer les quotas du jour civil et des 24 heures glissantes ;
+4. calculer les quotas de la fenêtre email quotidienne ouverte à 08:20 Europe/Paris ;
 5. réserver une clé d’idempotence ;
 6. exécuter un seul destinataire à la fois ;
 7. vérifier la preuve dans Envoyés ou dans le fil ;
@@ -69,13 +69,15 @@ Une adresse de redirection ne doit jamais être devinée. Si une réponse humain
 
 ## 5. Quotas et sessions email
 
-Plafonds absolus :
+Plafonds absolus par fenêtre quotidienne de quota :
 
-- Gmail : 50 messages sortants par jour civil **et** par 24 heures glissantes ;
-- Outlook : 50 messages sortants par jour civil **et** par 24 heures glissantes ;
-- combiné : 100 messages sortants par jour civil **et** par 24 heures glissantes.
+- Gmail : 50 messages sortants par fenêtre ;
+- Outlook : 50 messages sortants par fenêtre ;
+- combiné : 100 messages sortants par fenêtre.
 
-Tous les messages sortants consomment ces plafonds : emails initiaux, relances, réponses personnelles, copies et autres envois depuis la boîte. La capacité utilisable est le minimum entre la capacité restante du jour civil et celle des 24 heures glissantes.
+La fenêtre email est réinitialisée chaque jour à **08:20 Europe/Paris** et court jusqu’à 08:20 le lendemain. Il n’existe pas de compteur civil ou glissant supplémentaire pour les emails.
+
+Tous les messages sortants consomment ces plafonds : emails initiaux, relances, réponses personnelles, copies et autres envois depuis la boîte. La capacité utilisable est le solde restant dans la fenêtre courante, par boîte et au total combiné.
 
 Sessions d’emails initiaux :
 
@@ -90,7 +92,7 @@ Les objectifs sont combinés Gmail + Outlook. L’allocation entre boîtes est d
 
 Au premier contrôle du matin, calculer toutes les relances pouvant devenir dues avant 17:30 et réserver leur capacité par boîte. Les sessions initiales ne peuvent pas consommer cette réserve. Une relance déjà due est prioritaire sur un premier email.
 
-La croissance quotidienne est une cible de montée jusqu’à 100, pas une obligation aveugle. Une fois 100 atteint, la cible suivante reste 100. Un manque de stock qualifié, une capacité glissante réduite ou une réserve de relances justifie un total inférieur ; aucune adresse douteuse et aucun doublon ne doivent être utilisés pour gonfler le volume.
+La croissance quotidienne est une cible de montée jusqu’à 100, pas une obligation aveugle. Une fois 100 atteint, la cible suivante reste 100. Un manque de stock qualifié, une capacité réduite dans la fenêtre courante ou une réserve de relances justifie un total inférieur ; aucune adresse douteuse et aucun doublon ne doivent être utilisés pour gonfler le volume.
 
 Aucun envoi concurrent sur une même boîte. Deux automatisations ne doivent jamais envoyer simultanément.
 
@@ -136,7 +138,7 @@ Une réponse automatique ou un rebond ne compte jamais comme réponse humaine. L
 
 ### Réponse de remerciement après un refus humain par email
 
-Après un refus humain reçu par email, toutes les relances automatiques restent définitivement arrêtées. Envoyer néanmoins une seule réponse de courtoisie, depuis la même boîte et dans le même fil, sans pièce jointe, CC ni CCI, sous réserve des plafonds civil et glissant et d’un verrou idempotent acquis.
+Après un refus humain reçu par email, toutes les relances automatiques restent définitivement arrêtées. Envoyer néanmoins une seule réponse de courtoisie, depuis la même boîte et dans le même fil, sans pièce jointe, CC ni CCI, sous réserve des plafonds de la fenêtre quotidienne réinitialisée à 08:20 et d’un verrou idempotent acquis.
 
 Ne pas envoyer cette réponse si le destinataire demande explicitement à ne plus être contacté, si l’adresse est automatisée ou `no-reply`, si le fil ou l’identité est ambigu, si un envoi identique existe déjà ou si l’état d’envoi est incertain. Une réponse de courtoisie ne rouvre jamais la séquence.
 
