@@ -1348,3 +1348,12 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Files prioritaires : **0 remerciement de refus**, **0 demande manuelle** et **0 FU1/FU2** en attente ou échus.
 - Aucun email envoyé et aucun verrou d’envoi acquis pendant ce passage.
 - Quota d’emails initiaux inchangé dans la fenêtre 08:20–08:20 : **50/50 Gmail + 25/50 Outlook = 75/100** ; FU1/FU2, remerciements et réponses personnelles restent tracés séparément.
+
+
+<!-- GMAIL_CLASSIFIER_20260915_143455 -->
+## Classification Gmail — 15 septembre 2026 à 14 h 34
+
+- **1 nouveau message hors campagne** : notification automatique GLS « Votre colis arrive bientôt ».
+- Aucun retour humain, refus, redirection, rebond ou absence de campagne.
+- Aucun libellé de campagne, aucune réponse, aucun verrou d’envoi et aucun changement de compteur.
+- Curseur Gmail avancé au message `1a0a50e29333afd5`.
