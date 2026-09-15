@@ -1324,3 +1324,5 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - 2026-09-15T11:16:57.000+02:00 — BANK-238 — Gmail `initial_email` — destinataire `tetiana.bila@bpce.fr` — clé `BANK-238|gmail|initial_email|tetiana.bila@bpce.fr` — `SENT_CONFIRMED` — preuve Envoyés/thread `1a0a45aecfe7fabd`, message `1a0a45aecfe7fabd`; règle d’éligibilité sans filtre Statut/Confiance.
 
 - 2026-09-15T11:17:41.000+02:00 — BANK-241 — Gmail `initial_email` — destinataire `vincent.dai@meritis.fr` — clé `BANK-241|gmail|initial_email|vincent.dai@meritis.fr` — `SENT_CONFIRMED` — preuve Envoyés/thread `1a0a45b98d6e083e`, message `1a0a45b98d6e083e`; règle d’éligibilité sans filtre Statut/Confiance.
+
+- 2026-09-15T11:18:22.000+02:00 — BANK-242 — Gmail `initial_email` — destinataire `vincent.maze@metrane.com` — clé `BANK-242|gmail|initial_email|vincent.maze@metrane.com` — `SENT_CONFIRMED` — preuve Envoyés/thread `1a0a45c3b4e42c6a`, message `1a0a45c3b4e42c6a`; règle d’éligibilité sans filtre Statut/Confiance.
