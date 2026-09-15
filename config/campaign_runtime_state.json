@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T09:54:50.088+02:00",
+  "updated_at": "2026-09-15T09:55:26.016+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -1558,6 +1558,19 @@
         "sent_at": "2026-09-15T09:54:49.000+02:00",
         "sent_message_id": "1a0a40fb828af39d",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-010",
+        "name": "Jocelyn Brun",
+        "email": "jocelyn.brun@bnpparibas.com",
+        "channel": "gmail",
+        "sequence_step": "follow_up_1",
+        "thread_id": "1a08f516d10af4a9",
+        "reply_message_id": "1a08f634998ba635",
+        "lock_key": "BANK-010|gmail|follow_up_1|1a08f516d10af4a9",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T09:55:26.016+02:00",
+        "lease_expires_at": "2026-09-15T10:12:26.015+02:00"
       }
     ]
   },
@@ -3606,11 +3619,9 @@
     "status": "READY"
   },
   "email_followup_last_action": {
-    "checked_at": "2026-09-15T09:54:50.088+02:00",
-    "contact_id": "BANK-009",
-    "sequence_step": "follow_up_1",
-    "status": "SENT_CONFIRMED",
-    "message_id": "1a0a40fb828af39d",
-    "thread_id": "1a08f5168dceece0"
+    "checked_at": "2026-09-15T09:55:26.016+02:00",
+    "contact_id": "BANK-010",
+    "lock_key": "BANK-010|gmail|follow_up_1|1a08f516d10af4a9",
+    "status": "RESERVED"
   }
 }
