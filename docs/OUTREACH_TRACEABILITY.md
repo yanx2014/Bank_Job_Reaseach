@@ -1558,3 +1558,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Pièce jointe vérifiée : CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf
 - Preuve Outlook Envoyés : AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptPAAAA
 - Clé idempotente : BANK-441|outlook|initial_email|valerie.vercoutre@socgen.com
+
+
+### 2026-09-15T16:50:24.155+02:00 — BANK-442 — Outlook initial
+- Destinataire vérifié : Wannes Hubloux <wannes.hubloux@socgen.com>
+- Statut : SENT_CONFIRMED
+- Objet : Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU
+- Pièce jointe vérifiée : CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf
+- Preuve Outlook Envoyés : AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptQAAAA
+- Clé idempotente : BANK-442|outlook|initial_email|wannes.hubloux@socgen.com
