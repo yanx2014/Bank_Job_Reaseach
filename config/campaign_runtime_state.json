@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T19:21:59+02:00",
+  "updated_at": "2026-09-15T19:32:47+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -6573,21 +6573,23 @@
     "note": "Message réel récupéré et exclu comme hors campagne. Aucun lien ouvert et aucune séquence ou métrique de campagne modifiée."
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-15T18:26:55+02:00",
+    "checked_at": "2026-09-15T19:32:47+02:00",
     "policy_version": "2.0",
     "reconciliation": {
       "gmail_checked": true,
       "outlook_checked": true,
-      "gmail_new_messages_after_cursor": 3,
-      "gmail_non_campaign_excluded": 2,
-      "outlook_new_messages_after_cursor": 35,
-      "outlook_inbound_examined": 9,
-      "outlook_self_sent_excluded": 26,
-      "new_human_replies": 1,
+      "gmail_new_messages_after_cursor": 0,
+      "gmail_non_campaign_excluded": 0,
+      "outlook_new_messages_after_cursor": 0,
+      "outlook_inbound_examined": 0,
+      "outlook_self_sent_excluded": 0,
+      "new_human_replies": 0,
       "new_permanent_bounces": 0,
       "new_automatic_absences": 0,
       "new_temporary_bounces": 0,
-      "new_indeterminate_delivery_failures": 9,
+      "new_indeterminate_delivery_failures": 0,
+      "sent_folders_checked": true,
+      "new_manual_outbound_messages": 0,
       "verification_links_clicked": false
     },
     "cutoff_status": "AFTER_17_30_READ_CLASSIFY_ONLY",
@@ -6606,7 +6608,7 @@
       "follow_up_2": 0
     },
     "idempotency_locks_acquired": [],
-    "result": "REFUSAL_QUEUED_AND_NINE_OUTLOOK_FAILURES_REVIEW_REQUIRED"
+    "result": "NO_SIGNIFICANT_CHANGE_AFTER_DAILY_CUTOFF"
   },
   "email_redirections": [
     {
@@ -8535,28 +8537,35 @@
   },
   "pending_manual_request_followups": [],
   "email_returns_reconciliation_last": {
-    "checked_at": "2026-09-15T19:23:20.822+02:00",
+    "checked_at": "2026-09-15T19:32:47+02:00",
     "policy_version": "2.0",
     "gmail": {
-      "examined": 5,
+      "examined": 0,
       "campaign_related": 0,
       "human_replies": 0,
       "email1_hard_bounces": 0,
       "email2_hard_bounces": 0
     },
     "outlook": {
-      "provider_items_after_cursor": 1,
-      "inbound_examined": 1,
+      "provider_items_after_cursor": 0,
+      "inbound_examined": 0,
       "self_sent_items_excluded": 0,
       "campaign_related": 0,
-      "non_campaign_excluded": 1,
+      "non_campaign_excluded": 0,
       "human_replies": 0,
       "hard_bounces": 0,
       "indeterminate": 0
     },
+    "sent_folders": {
+      "gmail_new": 0,
+      "outlook_new": 0,
+      "manual_request_candidates_created": 0,
+      "manual_request_review_required": 0
+    },
     "refusal_thank_you": {
       "pending": 1,
-      "sent": 0
+      "sent": 0,
+      "next_eligible_at": "2026-09-16T08:20:00+02:00"
     },
     "manual_request_followups": {
       "pending": 0,
