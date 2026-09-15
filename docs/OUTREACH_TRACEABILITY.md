@@ -1306,3 +1306,5 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Résultat : `SENT_CONFIRMED`; exclu du compteur initial.
 
 - 2026-09-15T11:11:15.000+02:00 — BANK-212 — Gmail `initial_email` — destinataire `david.soulat@bpce.fr` — clé `BANK-212|gmail|initial_email|david.soulat@bpce.fr` — `SENT_CONFIRMED` — preuve Envoyés/thread `1a0a455b6032c26e`, message `1a0a455b6032c26e`; règle d’éligibilité sans filtre Statut/Confiance.
+
+- 2026-09-15T11:11:58.000+02:00 — BANK-216 — Gmail `initial_email` — destinataire `gautier.bariety@bpce.fr` — clé `BANK-216|gmail|initial_email|gautier.bariety@bpce.fr` — `SENT_CONFIRMED` — preuve Envoyés/thread `1a0a4565fccc8109`, message `1a0a4565fccc8109`; règle d’éligibilité sans filtre Statut/Confiance.
