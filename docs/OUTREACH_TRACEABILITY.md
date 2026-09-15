@@ -1819,3 +1819,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucune demande manuelle en attente et aucune FU1/FU2 due. Prochaine relance connue : 16 septembre 2026 à 12 h 31.
 - File Email 2 lue mais non traitée conformément au périmètre de cette tâche.
 - Exécution après la coupure quotidienne : aucun message externe envoyé.
+
+
+<!-- LINKEDIN_CONTROL_20260915_231639 -->
+## Contrôle LinkedIn — 15 septembre 2026 à 23 h 16
+
+- Politique canonique 2.0 vérifiée intégralement ; registre et amendement Email 2 relus avant contrôle.
+- Session LinkedIn authentifiée comme Yann-Emmanuel Brou ; aucune restriction, aucun CAPTCHA et aucune nouvelle réponse humaine de campagne.
+- Relations récentes inchangées : Mouhamadou Gueye, Amos .J. IDO et Yacine Seini restent les trois acceptations de campagne à traiter ; aucune acceptation supplémentaire.
+- Messages non lus visibles : trois conversations humaines anciennes hors campagne, sans effet sur les séquences.
+- File préparée inchangée : six actions — ouvertures BANK-066, BANK-144 et BANK-052 ; FU1 BANK-112, BANK-215 et BANK-236.
+- Trois invitations restent retenues par Email 2 : BANK-319, BANK-329 et BANK-326.
+- Aucun message, invitation ni clic d’envoi effectué. La seule page LinkedIn ouverte pour ce contrôle a été refermée.
