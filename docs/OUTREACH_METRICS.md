@@ -1529,3 +1529,24 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Actions prêtes : 4 — 1 ouverture et 3 FU1.
 - Invitations retenues avant test Email 2 : 3.
 - Actions externes effectuées : 0.
+
+
+## Point de contrôle — 15 septembre 2026 à 18 h 26
+
+| Indicateur nouveau depuis le contrôle précédent | Valeur |
+|---|---:|
+| Réponses humaines Gmail | 1 |
+| Refus humains explicites Gmail | 1 |
+| Relances multicanales fermées | 1 contact |
+| Réponses de courtoisie préparées / envoyées | 1 / 0 |
+| Échecs de livraison Outlook indéterminés | 9 |
+| Adresses invalidées | 0 |
+| Email 2 créés / envoyés | 0 / 0 |
+| Ajouts LinkedIn déclenchés | 0 |
+| Demandes manuelles dues / envoyées | 0 / 0 |
+| FU1/FU2 dues / envoyées | 0 / 0 |
+| Messages externes envoyés | 0 |
+
+- Cumul du jour après réconciliation : 4 réponses humaines Gmail, 2 refus humains Gmail et 13 échecs Outlook indéterminés.
+- Une réponse de courtoisie est en attente du prochain créneau autorisé, le 16 septembre 2026 à 08 h 20.
+- Prochaine relance de candidature connue : 16 septembre 2026 à 12 h 31.
