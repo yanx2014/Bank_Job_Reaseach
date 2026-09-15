@@ -1182,3 +1182,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-201|gmail|initial_email|abdelkrim.diab@bpce.fr`.
 - Preuve Envoyés : `1a0a446297c84a43`, fil `1a0a446297c84a43`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:54 Europe/Paris — Gmail initial BANK-202
+
+- Contact : BANK-202 — Abdelnacer Bessaih — `abdelnacer.bessaih@bpce.fr`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf`.
+- Clé : `BANK-202|gmail|initial_email|abdelnacer.bessaih@bpce.fr`.
+- Preuve Envoyés : `1a0a446c31302d3d`, fil `1a0a446c31302d3d`.
+- Résultat : `SENT_CONFIRMED`.
