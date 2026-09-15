@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T11:23:18.000+02:00",
+  "updated_at": "2026-09-15T11:13:19+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -5161,7 +5161,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T09:21:06+02:00",
+    "checked_at": "2026-09-15T11:13:19+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -5174,26 +5174,26 @@
     ],
     "banks_degraded": [],
     "catalogue_counts": {
-      "bnp_paribas": 3756,
-      "bpce_natixis": 1561,
-      "groupe_credit_agricole": 1186,
+      "bnp_paribas": 3762,
+      "bpce_natixis": 1560,
+      "groupe_credit_agricole": 1190,
       "societe_generale": 1066,
       "credit_mutuel_arkea": 122
     },
     "catalogue_count_notes": {
-      "bpce_natixis": "Catalogue officiel redevenu lisible après l’incident intermittent; 1 561 postes et références cibles de tête déjà dédupliquées",
-      "bnp_paribas": "Baisse de 1 depuis 08:36; nouvelles références de tête hors Île-de-France",
-      "groupe_credit_agricole": "Stable; les mises à jour récentes des familles risques sont déjà classées",
-      "societe_generale": "Stable à 1 066; trois nouvelles références de tête rejetées par localisation ou famille",
-      "credit_mutuel_arkea": "Stable à 122; aucune nouvelle référence admissible"
+      "bnp_paribas": "Catalogue officiel lisible; nouvelles références visibles hors Île-de-France ou hors CDI",
+      "bpce_natixis": "Catalogue officiel lisible à 1 560 postes; tête de liste inchangée ou rejetée par contrat/localisation/famille",
+      "groupe_credit_agricole": "1 190 offres globales et 68 dans la catégorie risques; trois nouvelles fiches lues, dont deux stages et un CDI avec gaps obligatoires majeurs",
+      "societe_generale": "Stable à 1 066; nouvelles références de tête hors Île-de-France, hors CDI ou hors famille",
+      "credit_mutuel_arkea": "Stable à 122; nouvelle offre risques ESG en CDD, exclue"
     },
-    "newly_classified_and_persisted": 16,
+    "newly_classified_and_persisted": 23,
     "admissible_new_offers": [],
     "significant_blocker": null,
     "notification": "SKIPPED_NO_NEW_ADMISSIBLE_OFFER",
     "ats_actions": 0,
     "application_documents_created": 0,
-    "registry_sha": "cb32739e30bef9765f68dacbe50fb95fa12dde8e"
+    "registry_sha": "48c979f340539f2704dd93c870c5ba053a7df546"
   },
   "email_invalid_addresses": [
     {
