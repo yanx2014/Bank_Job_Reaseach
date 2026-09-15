@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T16:26:03+02:00",
+  "updated_at": "2026-09-15T16:26:14+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -21,11 +21,11 @@
   "today": {
     "date": "2026-09-15",
     "email_sent_gmail": 58,
-    "email_sent_outlook": 54,
+    "email_sent_outlook": 55,
     "linkedin_invitations_sent": 4,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 95,
+    "unique_contacts_approached": 96,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 3,
@@ -36,7 +36,7 @@
     "email_followups_sent_gmail": 8,
     "email_followups_sent_outlook": 8,
     "email_initial_sent_gmail": 50,
-    "email_initial_sent_outlook": 45,
+    "email_initial_sent_outlook": 46,
     "gmail_human_replies_confirmed": 3,
     "gmail_human_refusals_confirmed": 1,
     "gmail_redirections_confirmed": 2,
@@ -2845,6 +2845,17 @@
         "confirmed_at": "2026-09-15T14:25:23Z",
         "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptMAAAA",
         "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
+      },
+      {
+        "contact_id": "BANK-438",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
+        "recipient": "sylvain.torchin@socgen.com",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-15T14:26:11Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
       }
     ],
     "refusal_thank_you": [
@@ -5027,12 +5038,17 @@
         "channel": "outlook",
         "sequence_step": "initial_email",
         "lock_key": "BANK-438|outlook|initial_email|sylvain.torchin@socgen.com",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-15T16:26:03+02:00",
-        "lease_expires_at": "2026-09-15T16:41:03+02:00",
+        "lease_expires_at": null,
         "eligibility": {
           "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE"
-        }
+        },
+        "confirmed_at": "2026-09-15T14:26:11Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF",
+        "attachment_verified": true
       }
     ],
     "linkedin_invitations": [
@@ -7782,15 +7798,15 @@
     }
   ],
   "email_initial_last_action": {
-    "contact_id": "BANK-437",
-    "recipient": "emelyanov@societegenerale.fr",
+    "contact_id": "BANK-438",
+    "recipient": "sylvain.torchin@socgen.com",
     "channel": "outlook",
     "status": "SENT_CONFIRMED",
-    "at": "2026-09-15T14:25:23Z",
-    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptMAAAA",
-    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptMAAAA",
-    "lock_key": "BANK-437|outlook|initial_email|emelyanov@societegenerale.fr",
-    "attachment": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    "at": "2026-09-15T14:26:11Z",
+    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
+    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
+    "lock_key": "BANK-438|outlook|initial_email|sylvain.torchin@socgen.com",
+    "attachment": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
   "initial_email_quota_window": {
@@ -7802,12 +7818,12 @@
     "outlook_limit": 50,
     "combined_limit": 100,
     "gmail_initial_confirmed": 50,
-    "outlook_initial_confirmed": 45,
-    "combined_initial_confirmed": 95,
+    "outlook_initial_confirmed": 46,
+    "combined_initial_confirmed": 96,
     "remaining": {
       "gmail": 0,
-      "outlook": 5,
-      "combined": 5
+      "outlook": 4,
+      "combined": 4
     },
     "excludes": [
       "FU1",
@@ -7817,7 +7833,7 @@
       "copies",
       "other_outbound"
     ],
-    "reconciled_at": "2026-09-15T16:25:26+02:00",
+    "reconciled_at": "2026-09-15T16:26:14+02:00",
     "proof": {
       "gmail_initial_message_ids": [
         "1a0a4175756c9c01",
@@ -7886,7 +7902,8 @@
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptJAAAA",
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptKAAAA",
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptLAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptMAAAA"
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptMAAAA",
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA"
       ]
     }
   },
