@@ -1192,3 +1192,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-202|gmail|initial_email|abdelnacer.bessaih@bpce.fr`.
 - Preuve Envoyés : `1a0a446c31302d3d`, fil `1a0a446c31302d3d`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:55 Europe/Paris — Gmail initial BANK-205
+
+- Contact : BANK-205 — Alexis THIERY — `alexis.thiery@bpce.fr`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf`.
+- Clé : `BANK-205|gmail|initial_email|alexis.thiery@bpce.fr`.
+- Preuve Envoyés : `1a0a447636e6365d`, fil `1a0a447636e6365d`.
+- Résultat : `SENT_CONFIRMED`.
