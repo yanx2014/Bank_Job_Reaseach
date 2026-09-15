@@ -1334,3 +1334,6 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 <!-- OUTLOOK_INITIAL_BANK-410_20260915 -->
 - 2026-09-15T12:27:44Z — Email initial Outlook BANK-410 confirmé pour Clément Ménard ; compteur Outlook 24/50, Gmail 50/50, cumul 74/100.
+
+<!-- OUTLOOK_INITIAL_BANK-411_20260915 -->
+- 2026-09-15T12:28:35Z — Email initial Outlook BANK-411 confirmé pour COCHET Sandra ; compteur Outlook 25/50, Gmail 50/50, cumul 75/100.
