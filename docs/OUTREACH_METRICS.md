@@ -1399,3 +1399,6 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 <!-- OUTLOOK_INITIAL_BANK-419_20260915 -->
 - 2026-09-15T14:12:57Z — BANK-419 : email initial Outlook confirmé à filipe.pereira@socgen.com. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
+
+<!-- OUTLOOK_INITIAL_BANK-420_20260915 -->
+- 2026-09-15T14:13:48Z — BANK-420 : email initial Outlook confirmé à duplessisvaidiere@societegenerale.fr. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
