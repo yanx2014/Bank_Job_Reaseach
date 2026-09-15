@@ -1618,3 +1618,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 - Prochaine action autorisée : réponse de courtoisie BANK-133 le 16 septembre à 08 h 20.
 - Prochaine relance de candidature connue : 16 septembre à 12 h 31.
+
+## Classification Outlook — 15 septembre 2026 à 19 h 56
+
+| Indicateur | Valeur |
+|---|---:|
+| Nouveaux messages après curseur | 1 |
+| Hors campagne | 1 |
+| Réponses humaines / refus / redirections | 0 / 0 / 0 |
+| Rebonds permanents / temporaires / indéterminés | 0 / 0 / 0 |
+| Demandes manuelles créées | 0 |
+| Files Email 2 modifiées | 0 |
+| Messages externes envoyés | 0 |
