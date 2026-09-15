@@ -56,14 +56,14 @@ Un résultat incertain interdit toute répétition tant que le fil ou le dossier
 Un email initial est autorisé seulement si :
 
 - le BANK-ID et l’identité correspondent au registre ;
-- l’adresse a un format valide ;
-- `Statut email = Vérifié` et `Confiance email = Fort`, ou l’adresse provient d’une redirection humaine explicite et vérifiable ;
-- aucune réponse humaine, opposition, séquence fermée ou rebond permanent n’existe ;
+- une adresse email non vide et de format syntaxiquement valide est renseignée dans le registre, ou l’adresse exacte provient d’une redirection humaine explicite et vérifiable ;
+- les colonnes `Statut email` et `Confiance email` ne constituent aucun filtre d’envoi : les niveaux fort, moyen, faible, « à vérifier » ou équivalents sont tous admissibles ;
+- aucune réponse humaine, opposition, séquence fermée ou invalidation déjà confirmée de cette adresse n’existe ;
 - aucun email initial n’est déjà confirmé pour cette personne et cette adresse ;
 - le message et le CV adapté sont validés ;
 - les quotas et la capacité réservée aux relances le permettent.
 
-La présence d’une chaîne non vide dans la colonne Email ne suffit plus. Les adresses non vérifiées ou de confiance faible/moyenne vont dans une file de vérification, pas dans un lot d’envoi. Cette correction réduit les rebonds sans rétablir de pause globale de campagne.
+Une adresse non vide n’est exclue qu’en présence d’une invalidation déjà confirmée, d’un doublon, d’une opposition, d’une séquence fermée ou d’une incohérence d’identité. Le volume de rebonds ne déclenche aucune pause globale ; chaque rebond permanent arrête seulement l’adresse concernée.
 
 Une adresse de redirection ne doit jamais être devinée. Si une réponse humaine fournit une personne ou une adresse exacte, créer un enregistrement lié à la source, vérifier l’identité et la déduplication, puis traiter comme un nouveau destinataire autorisé. En cas d’ambiguïté, classer `REVIEW_REQUIRED`.
 
