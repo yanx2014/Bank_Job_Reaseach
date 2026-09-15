@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:42:26.931+02:00",
+  "updated_at": "2026-09-15T10:43:03.411+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -2139,6 +2139,22 @@
         "sent_message_id": "1a0a43b5084c458a",
         "thread_id": "1a0a43b5084c458a",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-122",
+        "name": "Julien Nguyen",
+        "recipient": "julien.nguyen@natixis.com",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "lock_key": "BANK-122|gmail|initial_email|julien.nguyen@natixis.com",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T10:43:03.411+02:00",
+        "lease_expires_at": "2026-09-15T11:05:03.411+02:00",
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
+          "email_status": "À vérifier",
+          "email_confidence": "Moyen"
+        }
       }
     ],
     "linkedin_invitations": [
