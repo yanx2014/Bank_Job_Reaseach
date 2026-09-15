@@ -1441,3 +1441,9 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- OUTLOOK_INITIAL_BANK-411_20260915 -->
 - 2026-09-15T12:28:35Z — BANK-411 / outlook / initial_email : SENT_CONFIRMED ; destinataire sandra.cochet@socgen.com ; objet « Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU » ; CV `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf` ; preuve `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA`.
+
+
+<!-- EMAIL_FOLLOWUP_RECONCILIATION_20260915_1430 -->
+- 2026-09-15T14:30:00+02:00 — Contrôle email horaire : politique 2.0 et état relus ; Gmail : 1 message hors campagne ; Outlook : 1 retour de campagne et 6 éléments sortants exclus après le curseur ; aucune réponse humaine.
+- 2026-09-15T14:30:00+02:00 — BANK-410 / Outlook / `REBOND_INDETERMINE` — adresse `menard@societegenerale.fr` — source `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDdAAAA` — notification générique sans code SMTP ni mention explicite d’adresse inexistante ; `SUSPEND_REVIEW_REQUIRED`, aucune invalidation ni file LinkedIn.
+- 2026-09-15T14:30:00+02:00 — Files vérifiées : 0 remerciement de refus, 0 demande manuelle et 0 FU1/FU2 dus ; aucun email envoyé, aucun verrou acquis ; prochaine échéance connue le 16 septembre 2026 à 12 h 31.
