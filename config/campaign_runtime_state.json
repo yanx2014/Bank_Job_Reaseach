@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T11:44:15.832+02:00",
+  "updated_at": "2026-09-15T11:44:23.000+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -21,11 +21,11 @@
   "today": {
     "date": "2026-09-15",
     "email_sent_gmail": 58,
-    "email_sent_outlook": 16,
+    "email_sent_outlook": 17,
     "linkedin_invitations_sent": 2,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 56,
+    "unique_contacts_approached": 57,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 3,
@@ -36,7 +36,7 @@
     "email_followups_sent_gmail": 8,
     "email_followups_sent_outlook": 8,
     "email_initial_sent_gmail": 50,
-    "email_initial_sent_outlook": 6
+    "email_initial_sent_outlook": 7
   },
   "linkedin": {
     "status": "ACTIVE_RECONCILED",
@@ -2172,6 +2172,17 @@
         "confirmed_at": "2026-09-15T11:43:31.000+02:00",
         "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpslAAAA",
         "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
+      },
+      {
+        "contact_id": "BANK-322",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
+        "recipient": "herve.hoarau@ca-cib.com",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-15T11:44:23.000+02:00",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
       }
     ],
     "refusal_thank_you": [
@@ -3589,14 +3600,18 @@
         "channel": "outlook",
         "sequence_step": "initial_email",
         "lock_key": "BANK-322|outlook|initial_email|herve.hoarau@ca-cib.com",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-15T11:44:15.832+02:00",
         "lease_expires_at": null,
         "eligibility": {
           "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
           "email_status": "À vérifier",
           "email_confidence": "Moyen"
-        }
+        },
+        "sent_at": "2026-09-15T11:44:23.000+02:00",
+        "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
+        "sent_folder_confirmed": true
       }
     ],
     "linkedin_invitations": [
@@ -5685,9 +5700,9 @@
     "civil_day_limit_enabled": false,
     "outbound_observed_at_reservation": {
       "gmail": 58,
-      "outlook": 16,
-      "combined": 74,
-      "observed_at": "2026-09-15T11:43:31.000+02:00"
+      "outlook": 17,
+      "combined": 75,
+      "observed_at": "2026-09-15T11:44:23.000+02:00"
     },
     "last_direct_reconciliation": {
       "checked_at": "2026-09-15T10:04:58.909+02:00",
@@ -5803,8 +5818,10 @@
     "contact_id": "BANK-322",
     "recipient": "herve.hoarau@ca-cib.com",
     "channel": "outlook",
-    "status": "RESERVED",
-    "at": "2026-09-15T11:44:15.832+02:00",
+    "status": "SENT_CONFIRMED",
+    "at": "2026-09-15T11:44:23.000+02:00",
+    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
+    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
     "lock_key": "BANK-322|outlook|initial_email|herve.hoarau@ca-cib.com"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -5817,12 +5834,12 @@
     "outlook_limit": 50,
     "combined_limit": 100,
     "gmail_initial_confirmed": 50,
-    "outlook_initial_confirmed": 6,
-    "combined_initial_confirmed": 56,
+    "outlook_initial_confirmed": 7,
+    "combined_initial_confirmed": 57,
     "remaining": {
       "gmail": 0,
-      "outlook": 44,
-      "combined": 44
+      "outlook": 43,
+      "combined": 43
     },
     "excludes": [
       "FU1",
@@ -5832,7 +5849,7 @@
       "copies",
       "other_outbound"
     ],
-    "reconciled_at": "2026-09-15T11:43:31.000+02:00",
+    "reconciled_at": "2026-09-15T11:44:23.000+02:00",
     "proof": {
       "gmail_initial_message_ids": [
         "1a0a4175756c9c01",
@@ -5862,7 +5879,8 @@
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsiAAAA",
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpskAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpslAAAA"
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpslAAAA",
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA"
       ]
     }
   },
