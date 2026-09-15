@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:04:58.909+02:00",
+  "updated_at": "2026-09-15T10:05:14+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -608,6 +608,16 @@
       "browser_pages_closed": 1,
       "recovery_attempts": 1,
       "result": "ONE_OPENING_READY_NO_EXTERNAL_ACTION"
+    },
+    "refusal_thank_you": {
+      "status": "ACTIVE",
+      "configured_at": "2026-09-15T10:05:14+02:00",
+      "template": "templates/refusal_thank_you.md",
+      "trigger": "EXPLICIT_HUMAN_REFUSAL_ONLY",
+      "pending_queue_key": "pending_linkedin_refusal_thank_you_replies",
+      "standing_user_authorization_recorded": true,
+      "scheduled_mode": "READ_CLASSIFY_PREPARE",
+      "live_send_requires_identity_thread_duplicate_checks": true
     }
   },
   "idempotency": {
@@ -3663,10 +3673,21 @@
     }
   },
   "refusal_thank_you_policy": {
-    "status": "ACTIVE",
-    "validated_at": "2026-09-15T09:37:00+02:00",
-    "template_source": "docs/AUTOMATION_POLICY_FINAL.md#réponse-de-remerciement-après-un-refus-humain-par-email",
-    "pacing_seconds": 30
+    "status": "ACTIVE_EMAIL_AND_LINKEDIN",
+    "validated_at": "2026-09-15T10:03:57+02:00",
+    "template_source": "templates/refusal_thank_you.md",
+    "pacing_seconds": 30,
+    "channels": [
+      "email",
+      "linkedin"
+    ],
+    "trigger": "EXPLICIT_HUMAN_REFUSAL_ONLY",
+    "linkedin_no_subject": true,
+    "once_per_thread": true,
+    "stop_all_followups_first": true,
+    "skip_on_do_not_contact": true,
+    "idempotency_key": "contact_id+channel+refusal_thanks+thread_id",
+    "environment_action_time_confirmation_still_applies": true
   },
   "refusal_thank_you_last_action": {
     "checked_at": "2026-09-15T09:42:49+02:00",
@@ -3756,5 +3777,6 @@
     "status": "SENT_CONFIRMED",
     "message_id": "1a0a4175756c9c01",
     "thread_id": "1a0a4175756c9c01"
-  }
+  },
+  "pending_linkedin_refusal_thank_you_replies": []
 }
