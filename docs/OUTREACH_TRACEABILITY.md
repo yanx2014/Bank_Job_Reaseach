@@ -762,3 +762,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-009|gmail|follow_up_1|1a08f5168dceece0`.
 - Preuve Envoyés : `1a0a40fb828af39d`, fil `1a08f5168dceece0`, 09:54:49.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 09:55 Europe/Paris — Gmail FU1 BANK-010
+
+- Contact : BANK-010 — Jocelyn Brun — `jocelyn.brun@bnpparibas.com`.
+- Fil préalablement réconcilié : message initial seul, aucune réponse humaine ni retour automatique.
+- Action : FU1 envoyée dans le fil Gmail, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-010|gmail|follow_up_1|1a08f516d10af4a9`.
+- Preuve Envoyés : `1a0a41055224416a`, fil `1a08f516d10af4a9`, 09:55:28.
+- Résultat : `SENT_CONFIRMED`.
