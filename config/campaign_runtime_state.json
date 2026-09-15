@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T14:45:45+02:00",
+  "updated_at": "2026-09-15T15:07:34+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -6412,7 +6412,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T14:45:45+02:00",
+    "checked_at": "2026-09-15T15:07:34+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -6428,20 +6428,20 @@
       "Natixis"
     ],
     "catalogue_counts": {
-      "bnp_paribas": 3776,
+      "bnp_paribas": 3782,
       "bpce_natixis": 1554,
       "groupe_credit_agricole": 1187,
       "societe_generale": 1071,
-      "credit_mutuel_arkea": 124
+      "credit_mutuel_arkea": 122
     },
     "catalogue_count_notes": {
-      "bnp_paribas": "Catalogue lisible; aucune nouvelle carte depuis le contrôle précédent",
-      "bpce_natixis": "Dernier total confirmé: 1 554 à 13:48; le catalogue courant est resté vide ou sur Loading après deux tentatives, donc les nouveautés ne peuvent pas être confirmées",
-      "groupe_credit_agricole": "1 187 offres globales et 67 dans la catégorie risques; trois fiches nouvelles ou modifiées analysées intégralement, toutes rejetées pour 3 à 5 ans et socle risques de marché obligatoire absent",
-      "societe_generale": "Stable à 1 071; aucune nouvelle référence admissible",
-      "credit_mutuel_arkea": "Hausse à 124; la nouvelle offre 9113 a été analysée intégralement et rejetée car commerciale avec expérience bancaire obligatoire"
+      "bnp_paribas": "Catalogue lisible; deux nouvelles cartes, un CDI à Varsovie et un stage à Paris, rejetées avant analyse détaillée",
+      "bpce_natixis": "Dernier total confirmé: 1 554 à 13:48; le catalogue courant est resté sans cartes après deux tentatives",
+      "groupe_credit_agricole": "Stable à 1 187 offres globales et 67 dans la catégorie risques; aucune nouvelle référence depuis 14:45",
+      "societe_generale": "Stable à 1 071; aucune nouvelle référence depuis 14:45",
+      "credit_mutuel_arkea": "Catalogue lisible à 122; aucune nouvelle référence depuis 14:45"
     },
-    "newly_classified_and_persisted": 4,
+    "newly_classified_and_persisted": 2,
     "admissible_new_offers": [],
     "significant_blocker": {
       "banks": [
@@ -6449,13 +6449,14 @@
         "Natixis"
       ],
       "issue": "CATALOGUE_UNAVAILABLE_AFTER_TWO_ATTEMPTS",
+      "first_observed_at": "2026-09-15T14:45:45+02:00",
       "last_successful_check_at": "2026-09-15T13:48:39+02:00",
       "impact": "Impossible de confirmer les nouvelles références publiées depuis le dernier contrôle"
     },
-    "notification": "SIGNIFICANT_BLOCKER_BPCE_NATIXIS_CATALOGUE",
+    "notification": "SKIPPED_NO_NEW_SIGNIFICANT_CHANGE",
     "ats_actions": 0,
     "application_documents_created": 0,
-    "registry_sha": "edc58de368bb0835c84c238d4c9b6a3cec56a67d"
+    "registry_sha": "6365b6c9f7dcdc07ef77b63380c54ad54d877ab0"
   },
   "email_invalid_addresses": [
     {
