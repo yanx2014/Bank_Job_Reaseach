@@ -1550,3 +1550,16 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Cumul du jour après réconciliation : 4 réponses humaines Gmail, 2 refus humains Gmail et 13 échecs Outlook indéterminés.
 - Une réponse de courtoisie est en attente du prochain créneau autorisé, le 16 septembre 2026 à 08 h 20.
 - Prochaine relance de candidature connue : 16 septembre 2026 à 12 h 31.
+
+
+## Contrôle Outlook — 15 septembre 2026 à 18 h 38
+
+| Indicateur nouveau | Valeur |
+|---|---:|
+| Messages Outlook examinés | 1 |
+| Messages hors campagne exclus | 1 |
+| Réponses humaines / redirections | 0 / 0 |
+| Rebonds permanents / temporaires / indéterminés | 0 / 0 / 0 |
+| Demandes manuelles créées | 0 |
+| Email 2 ou ajouts LinkedIn déclenchés | 0 |
+| Messages externes envoyés | 0 |
