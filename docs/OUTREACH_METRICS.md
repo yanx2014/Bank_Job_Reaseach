@@ -755,11 +755,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 ## Contrôle Gmail — 15 septembre 2026 à 08 h 12
 
-- **61** messages strictement postérieurs au curseur ont été réconciliés dans Gmail, spams inclus : **7** retours de campagne observés, dont **6** déjà classés et **1** nouveau ; **54** messages hors campagne.
+- **62** messages strictement postérieurs au curseur ont été réconciliés dans Gmail, spams inclus : **7** retours de campagne observés, dont **6** déjà classés et **1** nouveau ; **55** messages hors campagne.
 - Nouveau retour : **BANK-144 — Amos .J. I.**, adresse `amos.j@ens.psl.eu`, classé **rebond permanent** après preuve SMTP `550 5.1.1 User unknown` dans le message `1a0a046f7f37407e`.
 - Le libellé Gmail **Campagne/Rebond permanent** est appliqué. L’adresse seule est invalidée, toutes ses relances email sont arrêtées et le contact est ajouté sans doublon à la file LinkedIn.
 - Réponses humaines / absences automatiques / autres nouveaux retours de campagne : **0 / 0 / 0**.
 - Rebonds permanents cumulés : **15 / 126 = 11,9 %**. Aucune pause globale ; les autres adresses restent soumises à la vérification individuelle.
-- Curseur Gmail avancé à `1a0a3a9ebfbba556`, historique `9092863`. Aucun lien ouvert et aucun message envoyé.
+- Curseur Gmail avancé à `1a0a3b36005d04b5`, historique `9092956`. Aucun lien ouvert et aucun message envoyé.
 - Clé de rapprochement : `gmail_reconciliation:1a0a046f7f37407e`.
 
