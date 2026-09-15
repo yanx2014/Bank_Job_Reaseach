@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T11:11:58.000+02:00",
+  "updated_at": "2026-09-15T11:12:40.026+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -2899,6 +2899,22 @@
         "sent_message_id": "1a0a4565fccc8109",
         "thread_id": "1a0a4565fccc8109",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-217",
+        "name": "Hadya Ndieguene",
+        "recipient": "hadya.ndieguene@bpce.fr",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "lock_key": "BANK-217|gmail|initial_email|hadya.ndieguene@bpce.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T11:12:40.026+02:00",
+        "lease_expires_at": null,
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
+          "email_status": "À vérifier",
+          "email_confidence": "Moyen"
+        }
       }
     ],
     "linkedin_invitations": [
@@ -5102,14 +5118,12 @@
     }
   ],
   "email_initial_last_action": {
-    "contact_id": "BANK-216",
-    "recipient": "gautier.bariety@bpce.fr",
+    "contact_id": "BANK-217",
+    "recipient": "hadya.ndieguene@bpce.fr",
     "channel": "gmail",
-    "status": "SENT_CONFIRMED",
-    "at": "2026-09-15T11:11:58.000+02:00",
-    "message_id": "1a0a4565fccc8109",
-    "thread_id": "1a0a4565fccc8109",
-    "lock_key": "BANK-216|gmail|initial_email|gautier.bariety@bpce.fr"
+    "status": "RESERVED",
+    "at": "2026-09-15T11:12:40.026+02:00",
+    "lock_key": "BANK-217|gmail|initial_email|hadya.ndieguene@bpce.fr"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
   "initial_email_quota_window": {
