@@ -1287,3 +1287,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 2026-09-15T11:52:25.000+02:00 — Initial Outlook confirmé — BANK-401 — Abass Atarigbe — abass.atarigbe@socgen.com — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsvAAAA` — fenêtre initiale 16/50 Outlook, 66/100 combiné.
 
 - 2026-09-15T11:53:17.000+02:00 — Initial Outlook confirmé — BANK-402 — Adnane Bekkali — adnane.bekkali@socgen.com — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpswAAAA` — fenêtre initiale 17/50 Outlook, 67/100 combiné.
+
+- 2026-09-15T11:54:11.000+02:00 — Initial Outlook confirmé — BANK-403 — Alexandra de Valroger — devalroger@societegenerale.fr — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsxAAAA` — fenêtre initiale 18/50 Outlook, 68/100 combiné.
