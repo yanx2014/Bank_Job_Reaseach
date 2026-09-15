@@ -839,3 +839,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Outlook sortants dans la fenêtre : **2 / 50**.
 - Cumul combiné : **4 / 100**.
 - FU1 confirmée : **BANK-004 — Haitham Saddiki**.
+
+
+## 2026-09-15 09:53 — Relance email FU1 confirmée
+
+- Gmail sortants dans la fenêtre 08:20–08:20 : **3 / 50**.
+- Outlook sortants dans la fenêtre : **2 / 50**.
+- Cumul combiné : **5 / 100**.
+- FU1 confirmée : **BANK-007 — Stéphanie Lasne**.
