@@ -676,3 +676,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucune réponse de remerciement envoyée ou mise en attente ; aucun verrou `refusal_thanks` acquis ; aucun message sortant.
 - Curseur avancé à `1a0a3f5bcc36d630` / historique `9093159`.
 
+
+
+## 2026-09-15 09:41 Europe/Paris — Refusal thank-you BANK-320
+
+- Contact : BANK-320 — François Hoguet — `francois.hoguet@credit-agricole-sa.fr`.
+- Catégorie source : réponse humaine négative / refus ; toutes les relances restent fermées.
+- Action : réponse de remerciement validée envoyée depuis Outlook dans le même fil, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-320|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA`.
+- Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsWAAAA`, 09:41:33.
+- Résultat : `SENT_CONFIRMED` ; aucune réouverture de séquence.
