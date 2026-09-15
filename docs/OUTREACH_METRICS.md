@@ -1450,3 +1450,12 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 <!-- OUTLOOK_INITIAL_BANK-440_20260915 -->
 - 2026-09-15T14:27:01Z — BANK-440 : email initial Outlook confirmé à valerie.andries@socgen.com. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
+
+
+<!-- GMAIL_CLASSIFIER_20260915_162759 -->
+## Classification Gmail — 15 septembre 2026 à 16 h 27
+
+- **6 nouveaux messages hors campagne** : cinq newsletters/promotions et une alerte sportive.
+- Aucun retour humain, refus, redirection, rebond ou absence de campagne.
+- Aucun libellé de campagne, aucune réponse, aucun verrou d’envoi et aucun changement de compteur.
+- Curseur Gmail avancé au message `1a0a56c69613b5f6`.
