@@ -810,3 +810,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-005|gmail|follow_up_1|1a08f51592dc43a9`.
 - Preuve Envoyés : `1a0a41760b8be3cc`, fil `1a08f51592dc43a9`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:03 Europe/Paris — Gmail initial BANK-493
+
+- Contact : BANK-493 — Thierry Assuied — `thierry.assuied@socgen.com` ; identité et adresse concordantes dans le registre projet.
+- Éligibilité : `Statut email=Vérifié`, `Confiance email=Fort`; aucune occurrence préalable trouvée dans Gmail, Outlook ou l’état partagé.
+- Action : premier contact Gmail avec le modèle validé et `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`, sans CC ni CCI.
+- Clé : `BANK-493|gmail|initial_email|thierry.assuied@socgen.com`.
+- Preuve Envoyés : `1a0a4175756c9c01`, fil `1a0a4175756c9c01`, 10:03:08.
+- Résultat : `SENT_CONFIRMED`.
