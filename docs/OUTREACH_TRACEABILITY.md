@@ -722,3 +722,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-001|gmail|follow_up_1|1a08f514b266bbf8`.
 - Preuve Envoyés : `1a0a40bfb4ac1db0`, fil `1a08f514b266bbf8`, 09:50:43.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 09:52 Europe/Paris — Gmail FU1 BANK-004
+
+- Contact : BANK-004 — Haitham Saddiki — `haitham.saddiki@bnpparibas.com`.
+- Fil préalablement réconcilié : message initial seul, aucune réponse humaine ni retour automatique.
+- Action : FU1 envoyée dans le fil Gmail, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-004|gmail|follow_up_1|1a08f5155d6d5611`.
+- Preuve Envoyés : `1a0a40dfa9ab66fa`, fil `1a08f5155d6d5611`, 09:52:54.
+- Résultat : `SENT_CONFIRMED`.
