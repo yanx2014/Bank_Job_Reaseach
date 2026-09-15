@@ -1479,3 +1479,6 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - `BANK-326` — Jedidia Misanasolo — profil exact, 3e niveau, action « Inviter Jedidia Misanasolo à rejoindre votre réseau » visible dans le menu Plus ; invitation sans note préparée.
 - Rapprochement métrique : quatre invitations uniques confirmées aujourd’hui (BANK-144, BANK-002, BANK-006, BANK-447) ; compteur journalier corrigé de 2 à 4.
 - Actions externes : 0 message, 0 invitation. Page ouverte par ce passage : 1 ; page refermée : 1. Résultat : `READY_BATCH_PREPARED`.
+
+<!-- OUTLOOK_INITIAL_BANK-412_20260915 -->
+- 2026-09-15T14:09:39Z — BANK-412 / outlook / initial_email : SENT_CONFIRMED ; destinataire dalia.khachab@socgen.com ; objet « Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU » ; CV `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf` ; preuve `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps5AAAA`.
