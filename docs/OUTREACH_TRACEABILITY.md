@@ -1421,3 +1421,5 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 
 - 2026-09-15T13:26:09+02:00 — Classification Outlook horaire : politique 2.0 et état relus ; aucun message après le curseur `2026-09-15T10:24:36Z` ; 100 éléments envoyés rapprochés, aucun message manuel admissible hors initiales/FU/remerciements ; aucune mutation de contact, aucun envoi et aucun verrou acquis.
+
+- 2026-09-15T14:05:54+02:00 — BANK-404 / outlook / initial_email : SENT_CONFIRMED ; destinataire alexandre.segouin@socgen.com ; preuve message_id `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsyAAAA` ; objet « Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU ».
