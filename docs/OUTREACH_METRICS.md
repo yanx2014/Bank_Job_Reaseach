@@ -1441,3 +1441,6 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 <!-- OUTLOOK_INITIAL_BANK-435_20260915 -->
 - 2026-09-15T14:24:33Z — BANK-435 : email initial Outlook confirmé à pierre.boisseau@socgen.com. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
+
+<!-- OUTLOOK_INITIAL_BANK-437_20260915 -->
+- 2026-09-15T14:25:23Z — BANK-437 : email initial Outlook confirmé à emelyanov@societegenerale.fr. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
