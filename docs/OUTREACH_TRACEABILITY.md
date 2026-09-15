@@ -1162,3 +1162,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-135|gmail|initial_email|stephanie.courtin@natixis.com`.
 - Preuve Envoyés : `1a0a443f761d6154`, fil `1a0a443f761d6154`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:53 Europe/Paris — Gmail initial BANK-137
+
+- Contact : BANK-137 — Yassine HAMDI, CFA — `yassine.hamdi@natixis.com`.
+- Éligibilité : adresse valide ; `À vérifier/Faible` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf`.
+- Clé : `BANK-137|gmail|initial_email|yassine.hamdi@natixis.com`.
+- Preuve Envoyés : `1a0a4458c05846ea`, fil `1a0a4458c05846ea`.
+- Résultat : `SENT_CONFIRMED`.
