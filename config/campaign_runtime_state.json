@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:00:30+02:00",
+  "updated_at": "2026-09-15T09:59:04.780+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -1587,6 +1587,19 @@
         "status": "RESERVED",
         "reserved_at": "2026-09-15T10:00:30+02:00",
         "lease_expires_at": "2026-09-15T10:10:30+02:00"
+      },
+      {
+        "contact_id": "BANK-013",
+        "name": "Claire Krug",
+        "email": "claire.krug@bnpparibas.com",
+        "channel": "outlook",
+        "sequence_step": "follow_up_1",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_LAAAA",
+        "reply_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_LAAAA",
+        "lock_key": "BANK-013|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_LAAAA",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T09:59:04.780+02:00",
+        "lease_expires_at": "2026-09-15T10:16:04.780+02:00"
       }
     ]
   },
@@ -3635,11 +3648,9 @@
     "status": "READY"
   },
   "email_followup_last_action": {
-    "checked_at": "2026-09-15T09:55:30.043+02:00",
-    "contact_id": "BANK-010",
-    "sequence_step": "follow_up_1",
-    "status": "SENT_CONFIRMED",
-    "message_id": "1a0a41055224416a",
-    "thread_id": "1a08f516d10af4a9"
+    "checked_at": "2026-09-15T09:59:04.780+02:00",
+    "contact_id": "BANK-013",
+    "lock_key": "BANK-013|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_LAAAA",
+    "status": "RESERVED"
   }
 }
