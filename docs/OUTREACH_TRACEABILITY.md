@@ -1264,3 +1264,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-016|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_OAAAA`.
 - Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsbAAAA`.
 - Résultat : `SENT_CONFIRMED`; exclu du compteur initial.
+
+
+## 2026-09-15 11:02 Europe/Paris — Outlook FU1 BANK-017
+
+- Contact : BANK-017 — Bertrand Bezanger — `bertrand.bezanger@bnpparibas.com`.
+- Aucun retour trouvé avant l’envoi ; borne minimale : 2026-09-15T10:59:08+02:00.
+- Action : FU1 dans le fil Outlook, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-017|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_PAAAA`.
+- Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpscAAAA`.
+- Résultat : `SENT_CONFIRMED`; exclu du compteur initial.
