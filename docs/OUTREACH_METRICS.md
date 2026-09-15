@@ -1414,3 +1414,6 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 <!-- OUTLOOK_INITIAL_BANK-426_20260915 -->
 - 2026-09-15T14:17:02Z — BANK-426 : email initial Outlook confirmé à laurence.voinier@socgen.com. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
+
+<!-- OUTLOOK_INITIAL_BANK-427_20260915 -->
+- 2026-09-15T14:17:51Z — BANK-427 : email initial Outlook confirmé à lilia.charrada@socgen.com. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
