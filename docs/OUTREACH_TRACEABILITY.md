@@ -1751,3 +1751,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- GMAIL_CLASSIFIER_20260915_211812 -->
 - 2026-09-15T21:18:12+02:00 — Classification Gmail après l’arrêt quotidien : un message auto-adressé par Yann (« Match réal ») examiné après le curseur `1a0a658891fa41f3`, classé `OUTSIDE_CAMPAIGN_NO_ACTION`. Simple partage de lien vers soi-même, sans demande explicite à un tiers : aucune entrée `pending_manual_request_followups`. Aucun rebond Email 1/Email 2, aucune action de séquence, aucun libellé de campagne et aucun envoi externe ; curseur avancé à `1a0a67febb590bd4`, history_id `9099574`.
+
+## 15 septembre 2026 — Contrôle LinkedIn à 21 h 19
+
+- Politique canonique vérifiée intégralement : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Session LinkedIn authentifiée comme Yann-Emmanuel Brou ; aucune restriction et aucun CAPTCHA.
+- Relations récentes inchangées : aucune nouvelle acceptation de campagne depuis BANK-144.
+- Messagerie et filtre Non lus contrôlés en lecture seule : aucun nouveau message de campagne. Trois conversations non lues visibles sont anciennes et hors campagne ; aucun effet de séquence.
+- File préparée inchangée : 5 actions — BANK-066 et BANK-144 en ouverture, BANK-112, BANK-215 et BANK-236 en FU1.
+- Trois invitations restent retenues par Email 2 : BANK-319, BANK-329 et BANK-326.
+- Aucun message ni invitation envoyé. La seule page ouverte pour ce contrôle a été refermée.
