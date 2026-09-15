@@ -1761,3 +1761,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - File préparée inchangée : 5 actions — BANK-066 et BANK-144 en ouverture, BANK-112, BANK-215 et BANK-236 en FU1.
 - Trois invitations restent retenues par Email 2 : BANK-319, BANK-329 et BANK-326.
 - Aucun message ni invitation envoyé. La seule page ouverte pour ce contrôle a été refermée.
+
+
+<!-- EMAIL_FOLLOWUPS_20260915_213436 -->
+## 15 septembre 2026 — Relances email à 21 h 34
+
+- Politique canonique vérifiée intégralement : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Gmail et Outlook réconciliés depuis leurs curseurs : aucun nouveau message entrant et aucun nouvel envoi manuel confirmé.
+- BANK-133 — Sébastien Boutin : fermeture multicanale et verrou conservés ; réponse de courtoisie unique toujours différée au 16 septembre à 08 h 20.
+- Aucune demande manuelle en attente et aucune FU1/FU2 due. Prochaine relance connue : 16 septembre 2026 à 12 h 31.
+- File Email 2 lue mais non traitée conformément au périmètre de cette tâche.
+- Exécution après la coupure quotidienne : aucun message externe envoyé.
