@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T11:01:20.346+02:00",
+  "updated_at": "2026-09-15T11:01:26.475+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -21,7 +21,7 @@
   "today": {
     "date": "2026-09-15",
     "email_sent_gmail": 40,
-    "email_sent_outlook": 4,
+    "email_sent_outlook": 5,
     "linkedin_invitations_sent": 2,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
@@ -34,7 +34,7 @@
     "outlook_automatic_absences_confirmed": 1,
     "refusal_thank_you_sent_outlook": 2,
     "email_followups_sent_gmail": 8,
-    "email_followups_sent_outlook": 2,
+    "email_followups_sent_outlook": 3,
     "email_initial_sent_gmail": 32,
     "email_initial_sent_outlook": 0
   },
@@ -2103,10 +2103,13 @@
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_NAAAA",
         "reply_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_NAAAA",
         "lock_key": "BANK-015|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_NAAAA",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-15T11:01:20.346+02:00",
-        "lease_expires_at": "2026-09-15T11:16:20.346+02:00",
-        "due_at": "2026-09-15T10:58:09+02:00"
+        "lease_expires_at": null,
+        "due_at": "2026-09-15T10:58:09+02:00",
+        "sent_at": "2026-09-15T11:01:23.000+02:00",
+        "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsaAAAA",
+        "sent_folder_confirmed": true
       }
     ],
     "email_initial_locks": [
@@ -4837,9 +4840,9 @@
     "civil_day_limit_enabled": false,
     "outbound_observed_at_reservation": {
       "gmail": 40,
-      "outlook": 4,
-      "combined": 44,
-      "observed_at": "2026-09-15T10:59:31.062+02:00"
+      "outlook": 5,
+      "combined": 45,
+      "observed_at": "2026-09-15T11:01:26.475+02:00"
     },
     "last_direct_reconciliation": {
       "checked_at": "2026-09-15T10:04:58.909+02:00",
