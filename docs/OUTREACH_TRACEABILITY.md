@@ -1714,3 +1714,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucune demande manuelle en attente et aucune FU1/FU2 due. Prochaine relance connue : 16 septembre 2026 à 12 h 31.
 - File Email 2 lue mais non traitée conformément au périmètre de cette tâche.
 - Exécution après la coupure quotidienne : aucun message externe envoyé.
+
+## 15 septembre 2026 — Classification Outlook à 19 h 56
+
+- Politique canonique vérifiée : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Un nouveau message après le curseur : « Ne manquez pas la deuxième journée ! », expéditeur BiG DATA & Ai PARIS.
+- Message classé hors campagne ; aucun effet sur les séquences, les files Email 2 ou les métriques de réponse.
+- Aucun nouvel élément envoyé par Yann ; aucune demande manuelle créée.
+- Aucun refus, redirection, rebond, absence ou message externe envoyé.
+- Curseur Outlook avancé à `2026-09-15T17:42:42Z`, message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDpAAAA`.
