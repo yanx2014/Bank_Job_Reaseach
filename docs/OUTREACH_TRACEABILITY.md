@@ -995,3 +995,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-110|gmail|initial_email|charlotte.pavis@natixis.com`.
 - Preuve Envoyés : `1a0a4371868924e7`, fil `1a0a4371868924e7`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:38 Europe/Paris — Gmail initial BANK-113
+
+- Contact : BANK-113 — David GUILLAUMIN — `david.guillaumin@natixis.com`; identité concordante avec le registre.
+- Éligibilité : adresse non vide et syntaxiquement valide ; `À vérifier/Moyen` accepté conformément à la suppression du filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf`, sans CC ni CCI.
+- Clé : `BANK-113|gmail|initial_email|david.guillaumin@natixis.com`.
+- Preuve Envoyés : `1a0a437b0b44d1e7`, fil `1a0a437b0b44d1e7`.
+- Résultat : `SENT_CONFIRMED`.
