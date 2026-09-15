@@ -914,3 +914,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Nouvelle éligibilité : toute adresse non vide et syntaxiquement valide du registre, quel que soit son niveau de confiance.
 - Exclusions maintenues : adresse déjà invalidée, doublon, réponse/opposition humaine, séquence fermée ou incohérence d’identité.
 - Politique, état et sessions 08:30/09:30/10:30/11:30 mis à jour ; routines émettrices décalées à midi pendant le rattrapage pour éviter les envois concurrents.
+
+
+## 2026-09-15 10:33 Europe/Paris — Gmail initial BANK-102
+
+- Contact : BANK-102 — Adrien Maurel — `adrien.maurel@natixis.com`; identité concordante avec le registre.
+- Éligibilité : adresse non vide et syntaxiquement valide ; `À vérifier/Moyen` accepté conformément à la suppression du filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf`, sans CC ni CCI.
+- Clé : `BANK-102|gmail|initial_email|adrien.maurel@natixis.com`.
+- Preuve Envoyés : `1a0a433686431465`, fil `1a0a433686431465`.
+- Résultat : `SENT_CONFIRMED`.
