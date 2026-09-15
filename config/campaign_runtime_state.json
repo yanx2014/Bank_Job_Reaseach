@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T11:14:49.000+02:00",
+  "updated_at": "2026-09-15T11:15:29.214+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -3023,6 +3023,22 @@
         "sent_message_id": "1a0a458f82deb730",
         "thread_id": "1a0a458f82deb730",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-234",
+        "name": "Ronan Chambe",
+        "recipient": "ronan.chambe@bpce.fr",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "lock_key": "BANK-234|gmail|initial_email|ronan.chambe@bpce.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T11:15:29.214+02:00",
+        "lease_expires_at": null,
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
+          "email_status": "À vérifier",
+          "email_confidence": "Moyen"
+        }
       }
     ],
     "linkedin_invitations": [
@@ -5226,14 +5242,12 @@
     }
   ],
   "email_initial_last_action": {
-    "contact_id": "BANK-224",
-    "recipient": "jonathan.mattheuws@bpce.fr",
+    "contact_id": "BANK-234",
+    "recipient": "ronan.chambe@bpce.fr",
     "channel": "gmail",
-    "status": "SENT_CONFIRMED",
-    "at": "2026-09-15T11:14:49.000+02:00",
-    "message_id": "1a0a458f82deb730",
-    "thread_id": "1a0a458f82deb730",
-    "lock_key": "BANK-224|gmail|initial_email|jonathan.mattheuws@bpce.fr"
+    "status": "RESERVED",
+    "at": "2026-09-15T11:15:29.214+02:00",
+    "lock_key": "BANK-234|gmail|initial_email|ronan.chambe@bpce.fr"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
   "initial_email_quota_window": {
