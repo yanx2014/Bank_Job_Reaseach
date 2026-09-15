@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T18:26:55+02:00",
+  "updated_at": "2026-09-15T18:28:57+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -7502,7 +7502,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T17:47:01+02:00",
+    "checked_at": "2026-09-15T18:28:57+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -7515,27 +7515,26 @@
     ],
     "banks_degraded": [],
     "catalogue_counts": {
-      "BNP Paribas": 3775,
-      "BPCE/Natixis": 1572,
+      "BNP Paribas": 3774,
+      "BPCE/Natixis": 1575,
       "Crédit Agricole - risques": 67,
       "Société Générale": 1077,
       "Crédit Mutuel Arkéa": 123
     },
     "notes": {
-      "BNP Paribas": "Neuf nouvelles cartes visibles depuis le contrôle précédent; toutes rejetées pour stage ou localisation hors Île-de-France.",
-      "BPCE/Natixis": "Catalogue rétabli à 1572 offres. Sept nouvelles cartes non enregistrées auparavant ont été classées; toutes sont hors Île-de-France, hors CDI ou hors familles cibles. Les deux fiches parisiennes pertinentes par titre avaient déjà été analysées et rejetées pour ancienneté obligatoire.",
-      "Crédit Agricole": "Deux nouvelles références visibles ont été classées: un CDD au Luxembourg et un stage à Montrouge; aucune admissible.",
-      "Société Générale": "La description de 26000A7X est désormais accessible. Rejet après analyse complète: vente institutionnelle de crédit, finance de marché, anglais courant et suédois ou danois obligatoires. Trois autres nouvelles cartes rejetées pour localisation, contrat ou famille.",
+      "BNP Paribas": "Quatre nouvelles références visibles et classées: deux postes au Luxembourg, un poste data en Inde et un stage à Levallois-Perret; aucune admissible.",
+      "BPCE/Natixis": "Catalogue disponible à 1575 offres. Cinq nouvelles références visibles et classées. La seule nouvelle fiche CDI en Île-de-France, Conseiller Financier CEIDF, a été analysée intégralement et rejetée car entièrement commerciale; les autres échouent sur contrat, géographie ou famille.",
+      "Crédit Agricole": "Catalogue risques stable à 67 offres; aucune nouvelle référence.",
+      "Société Générale": "Catalogue stable à 1077 offres; aucune nouvelle référence.",
       "Crédit Mutuel Arkéa": "Catalogue stable à 123 offres; aucune nouvelle référence."
     },
-    "newly_classified_and_persisted": 20,
-    "resolved_reviews": 1,
+    "newly_classified_and_persisted": 9,
     "admissible_new_offers": [],
     "significant_blocker": null,
     "notification": "NONE_NO_ADMISSIBLE_NO_BLOCKER",
     "ats_actions": 0,
     "application_documents_created": 0,
-    "registry_sha": "7459cf72c9b70c7bc8a26429fd4b1ee85154fe14"
+    "registry_sha": "14eb66139268d65904102df654a9dc96f6b951e2"
   },
   "email_invalid_addresses": [
     {
