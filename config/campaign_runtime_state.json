@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T09:37:39+02:00",
+  "updated_at": "2026-09-15T09:40:52+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -1430,6 +1430,18 @@
         "status": "SENT_CONFIRMED",
         "confirmed_at": "2026-09-14T14:52:00Z",
         "source": "OUTLOOK_SENT_ITEMS_RECONCILIATION"
+      }
+    ],
+    "refusal_thank_you": [
+      {
+        "contact_id": "BANK-320",
+        "channel": "email",
+        "sequence_step": "refusal_thanks",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA",
+        "lock_key": "BANK-320|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T09:40:52+02:00",
+        "lease_expires_at": "2026-09-15T09:50:52+02:00"
       }
     ]
   },
@@ -3271,5 +3283,59 @@
     "result": "NO_SEND_ROLLING_24H_CAP_FULL",
     "note": "Aucun envoi autorisé. Les relances du pilote ne sont pas encore échues à l'heure du contrôle; la capacité glissante reste nulle sur les deux boîtes."
   },
-  "pending_refusal_thank_you_replies": []
+  "pending_refusal_thank_you_replies": [
+    {
+      "contact_id": "BANK-320",
+      "name": "François Hoguet",
+      "first_name": "François",
+      "email": "francois.hoguet@credit-agricole-sa.fr",
+      "mailbox": "outlook",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA",
+      "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA",
+      "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
+      "sequence_step": "refusal_thanks",
+      "idempotency_key": "BANK-320|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA",
+      "status": "RESERVED",
+      "reserved_at": "2026-09-15T09:40:52+02:00",
+      "lease_expires_at": "2026-09-15T09:50:52+02:00",
+      "text_content": "Bonjour François,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.\n\nBien cordialement,\n\nYann-Emmanuel BROU"
+    },
+    {
+      "contact_id": "BANK-199",
+      "name": "Sonia Gabriel",
+      "first_name": "Sonia",
+      "email": "sonia.gabriel@natixis.com",
+      "mailbox": "outlook",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDSAAAA",
+      "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDSAAAA",
+      "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
+      "sequence_step": "refusal_thanks",
+      "idempotency_key": "BANK-199|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDSAAAA",
+      "status": "PENDING",
+      "queued_at": "2026-09-15T09:40:52+02:00"
+    }
+  ],
+  "email_quota_window": {
+    "timezone": "Europe/Paris",
+    "reset_time": "08:20",
+    "window_start": "2026-09-15T08:20:00+02:00",
+    "window_end": "2026-09-16T08:20:00+02:00",
+    "gmail_limit": 50,
+    "outlook_limit": 50,
+    "combined_limit": 100,
+    "rolling_24h_limit_enabled": false,
+    "civil_day_limit_enabled": false,
+    "outbound_observed_at_reservation": {
+      "gmail": 0,
+      "outlook": 0,
+      "combined": 0,
+      "observed_at": "2026-09-15T09:40:52+02:00"
+    }
+  },
+  "refusal_thank_you_policy": {
+    "status": "ACTIVE",
+    "validated_at": "2026-09-15T09:37:00+02:00",
+    "template_source": "docs/AUTOMATION_POLICY_FINAL.md#réponse-de-remerciement-après-un-refus-humain-par-email",
+    "pacing_seconds": 30
+  }
 }
