@@ -1451,3 +1451,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- GMAIL_CLASSIFIER_20260915_143455 -->
 - 2026-09-15T14:34:55+02:00 — Classification Gmail horaire : message `1a0a50e29333afd5` de `No_reply@gls-france.com`, objet « Votre colis arrive bientôt », classé hors campagne ; aucune action de séquence, aucun libellé de campagne et aucun envoi ; curseur avancé au `history_id 9097450`.
+
+
+<!-- OUTLOOK_CLASSIFICATION_20260915_1525 -->
+- 2026-09-15T15:25:17+02:00 — Classification Outlook : politique 2.0 et état relus ; 1 élément fournisseur après le curseur, exclu comme message sortant BANK-411 déjà confirmé ; 0 message entrant, 0 réponse humaine, 0 refus, 0 redirection, 0 rebond, 0 action externe. Les 100 derniers éléments envoyés ne contiennent aucune nouvelle demande manuelle admissible ; curseur avancé à `2026-09-15T12:28:35Z`.
