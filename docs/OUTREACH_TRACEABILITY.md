@@ -1633,3 +1633,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- GMAIL_CLASSIFIER_20260915_173521 -->
 - 2026-09-15T17:35:21+02:00 — Classification Gmail après l’arrêt quotidien : 4 messages examinés après le curseur `1a0a58630fd88d25`, tous hors campagne (Data Elixir, Domino’s, Wing Girl et Carrefour) ; aucun rebond Email 1/Email 2, aucune action de séquence, aucun envoi ; curseur avancé à `1a0a5b0de65649b7`, history_id `9098268`.
+
+
+## 15 septembre 2026 — Contrôle des relances à 17 h 44
+
+- Politique canonique v2.0 relue et validée (`39a5904faf8a13aeef17ebcddfc683a616faf5db`).
+- Gmail : 2 nouveaux messages après le curseur, tous deux hors campagne ; curseur avancé à `1a0a59a216d83d73`.
+- Outlook : aucun nouveau message après le curseur.
+- Réponses humaines, refus, redirections, rebonds et absences nouveaux : 0.
+- Files dues : 0 remerciement après refus, 0 demande manuelle, 0 FU1/FU2.
+- Prochaine relance connue : 16 septembre 2026 à 12 h 31 (Europe/Paris).
+- Aucun envoi externe : contrôle effectué après la limite quotidienne de 17 h 30.
