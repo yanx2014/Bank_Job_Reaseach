@@ -1387,3 +1387,6 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 <!-- OUTLOOK_INITIAL_BANK-412_20260915 -->
 - 2026-09-15T14:09:39Z — BANK-412 : email initial Outlook confirmé à dalia.khachab@socgen.com. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
+
+<!-- OUTLOOK_INITIAL_BANK-414_20260915 -->
+- 2026-09-15T14:10:30Z — BANK-414 : email initial Outlook confirmé à dekie.liu@socgen.com. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
