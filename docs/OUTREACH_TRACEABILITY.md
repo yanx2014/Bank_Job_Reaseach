@@ -841,3 +841,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - État observé avant configuration : aucun refus humain explicite enregistré sur LinkedIn. BANK-115 reste `HUMAN_REPLY_POSITIVE` et BANK-210 `HUMAN_REPLY_NEUTRAL`; aucun message de refus envoyé pendant cette modification.
 - Commits de configuration : `d0431e66efcadb5883fbe193b0c7a79fbfd07956`, `3f1c1f855a38d0d4382675ddef6185fee231a231`, `923bc8a49a3b522105033314a7b0c5ed9b9ec606`, `2463b6c561e718bebaf3edbe9257254a879ef989`, `2f9c0e84ceacedeac198e2627bc9474d9a815bc9`.
 
+
+
+## 2026-09-15 10:06 Europe/Paris — Gmail initial BANK-496
+
+- Contact : BANK-496 — Yasmine H. — `yasmine.hemdane@socgen.com` ; identité et adresse concordantes dans le registre projet.
+- Éligibilité : `Statut email=Vérifié`, `Confiance email=Fort`; aucune occurrence préalable trouvée dans Gmail, Outlook ou l’état partagé.
+- Action : premier contact Gmail avec le modèle validé et `CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf`, sans CC ni CCI.
+- Clé : `BANK-496|gmail|initial_email|yasmine.hemdane@socgen.com`.
+- Preuve Envoyés : `1a0a41a59ec7340d`, fil `1a0a41a59ec7340d`, 10:06:24.
+- Résultat : `SENT_CONFIRMED`.
