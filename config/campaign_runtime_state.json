@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T22:35:25+02:00",
+  "updated_at": "2026-09-15T22:30:28+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -7631,7 +7631,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T21:48:09+02:00",
+    "checked_at": "2026-09-15T22:30:28+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -7644,26 +7644,26 @@
     ],
     "banks_degraded": [],
     "catalogue_counts": {
-      "BNP Paribas": 3770,
+      "BNP Paribas": 3771,
       "BPCE/Natixis": 1575,
       "Crédit Agricole - risques": 66,
       "Société Générale": 1084,
       "Crédit Mutuel Arkéa": 123
     },
     "notes": {
-      "BNP Paribas": "Catalogue à 3770 offres. Une nouvelle référence Settlements Specialist classée et rejetée : CDD à Solihull, hors Île-de-France.",
-      "BPCE/Natixis": "Catalogue disponible à 1575 offres; aucune nouvelle référence.",
-      "Crédit Agricole": "Catalogue risques à 66 offres. Une nouvelle référence KYC Analyst repérée hors catalogue risques, classée et rejetée : famille hors cible et expérience bancaire KYC obligatoire absente.",
-      "Société Générale": "Catalogue stable à 1084 offres; aucune nouvelle référence.",
-      "Crédit Mutuel Arkéa": "Catalogue stable à 123 offres. Quatre références non enregistrées classées; toutes rejetées sur contrat, géographie et/ou famille."
+      "BNP Paribas": "Catalogue à 3771 offres. Deux références récentes non enregistrées classées et rejetées : un stage à Paris (contrat exclu) et un CDI à Montréal (hors Île-de-France).",
+      "BPCE/Natixis": "Catalogue à 1575 offres. Deux nouvelles références classées et rejetées : Manager Finance Data et Automatisation (expérience solide de management/PO obligatoire) et un stage d'automatisation/reporting finance (contrat exclu). Les offres Business Analyst Data Finance et AI Governance ERM étaient déjà au registre; leurs exigences de 3 à 5 ans en finance et de 10 ans confirment leur rejet.",
+      "Crédit Agricole": "Catalogue risques stable à 66 offres; aucune nouvelle référence admissible.",
+      "Société Générale": "Catalogue stable à 1084 offres; aucune nouvelle référence admissible.",
+      "Crédit Mutuel Arkéa": "Catalogue stable à 123 offres; aucune nouvelle référence admissible."
     },
-    "newly_classified_and_persisted": 6,
+    "newly_classified_and_persisted": 4,
     "admissible_new_offers": [],
     "significant_blocker": null,
     "notification": "NONE_NO_ADMISSIBLE_NO_BLOCKER",
     "ats_actions": 0,
     "application_documents_created": 0,
-    "registry_sha": "804c6564c75d17d0fc3e8c6722cff8e507cefd2f"
+    "registry_sha": "af067a3da6a9a017f679d6ee93d108226e6fc896"
   },
   "email_invalid_addresses": [
     {
