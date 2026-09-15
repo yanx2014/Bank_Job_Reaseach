@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T16:23:45+02:00",
+  "updated_at": "2026-09-15T16:24:24+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -4959,6 +4959,20 @@
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptKAAAA",
         "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF",
         "attachment_verified": true
+      },
+      {
+        "contact_id": "BANK-435",
+        "name": "Pierre Boisseau",
+        "recipient": "pierre.boisseau@socgen.com",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "lock_key": "BANK-435|outlook|initial_email|pierre.boisseau@socgen.com",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T16:24:24+02:00",
+        "lease_expires_at": "2026-09-15T16:39:24+02:00",
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE"
+        }
       }
     ],
     "linkedin_invitations": [
