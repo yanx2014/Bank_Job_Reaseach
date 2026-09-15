@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T23:16:39+02:00",
+  "updated_at": "2026-09-15T23:20:05+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -7632,7 +7632,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T22:30:28+02:00",
+    "checked_at": "2026-09-15T23:20:05+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -7643,7 +7643,9 @@
       "Société Générale",
       "Crédit Mutuel Arkéa"
     ],
-    "banks_degraded": [],
+    "banks_degraded": [
+      "Société Générale"
+    ],
     "catalogue_counts": {
       "BNP Paribas": 3771,
       "BPCE/Natixis": 1575,
@@ -7652,19 +7654,19 @@
       "Crédit Mutuel Arkéa": 123
     },
     "notes": {
-      "BNP Paribas": "Catalogue à 3771 offres. Deux références récentes non enregistrées classées et rejetées : un stage à Paris (contrat exclu) et un CDI à Montréal (hors Île-de-France).",
-      "BPCE/Natixis": "Catalogue à 1575 offres. Deux nouvelles références classées et rejetées : Manager Finance Data et Automatisation (expérience solide de management/PO obligatoire) et un stage d'automatisation/reporting finance (contrat exclu). Les offres Business Analyst Data Finance et AI Governance ERM étaient déjà au registre; leurs exigences de 3 à 5 ans en finance et de 10 ans confirment leur rejet.",
-      "Crédit Agricole": "Catalogue risques stable à 66 offres; aucune nouvelle référence admissible.",
-      "Société Générale": "Catalogue stable à 1084 offres; aucune nouvelle référence admissible.",
-      "Crédit Mutuel Arkéa": "Catalogue stable à 123 offres; aucune nouvelle référence admissible."
+      "BNP Paribas": "Catalogue officiel stable à 3771 offres; aucune nouvelle référence admissible.",
+      "BPCE/Natixis": "Dernier compteur confirmé à 1575 offres; le catalogue courant a rendu visibles Chef de projets Études & Prospective et IT Data Architect, déjà classées et rejetées au registre. Aucune nouvelle correspondance admissible.",
+      "Crédit Agricole": "Lecture stabilisée à 66 offres risques; les offres mises à jour le 15 septembre étaient déjà classées au registre. Aucune nouvelle correspondance admissible.",
+      "Société Générale": "Le catalogue principal dynamique n'a pas pu être énuméré intégralement lors de ce passage. La recherche officielle indexée a révélé deux nouvelles offres proches des familles cibles, Analyste Risque de Contrepartie et Chargé de mission ESG; toutes deux sont des stages et ont été rejetées. Le dernier compteur complet reste 1084.",
+      "Crédit Mutuel Arkéa": "Catalogue officiel stable à 123 offres; les nouvelles tuiles du 15 septembre (références 9114, 9113, 9112 et 9099) étaient déjà classées au registre. Aucune nouvelle correspondance admissible."
     },
-    "newly_classified_and_persisted": 4,
+    "newly_classified_and_persisted": 2,
     "admissible_new_offers": [],
     "significant_blocker": null,
-    "notification": "NONE_NO_ADMISSIBLE_NO_BLOCKER",
+    "notification": "NONE_NO_ADMISSIBLE_NO_SIGNIFICANT_BLOCKER",
     "ats_actions": 0,
     "application_documents_created": 0,
-    "registry_sha": "af067a3da6a9a017f679d6ee93d108226e6fc896"
+    "registry_sha": "c290674552c551ce4bfbc80021036160e1e16287"
   },
   "email_invalid_addresses": [
     {
