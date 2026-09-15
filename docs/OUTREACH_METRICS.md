@@ -1366,3 +1366,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Aucun nouveau retour humain, refus, redirection, rebond ou message automatique.
 - Aucun nouveau message manuel admissible dans les 100 derniers éléments envoyés.
 - Aucun remerciement automatique ni autre email envoyé ; compteurs inchangés.
+
+<!-- OUTLOOK_CLASSIFICATION_20260915_154625 -->
+## Classification Outlook — 15 septembre 2026 à 15 h 46
+
+- Aucun message reçu après le curseur Outlook `2026-09-15T12:28:35Z`.
+- Les 100 derniers éléments envoyés ont été rapprochés ; aucun nouvel envoi manuel et aucune demande explicite sans réponse à ajouter.
+- Aucun refus, redirection, rebond, absence ou autre retour de campagne.
+- Aucun remerciement automatique ni autre email envoyé ; compteurs inchangés à **50/50 Gmail + 25/50 Outlook = 75/100 emails initiaux**.
