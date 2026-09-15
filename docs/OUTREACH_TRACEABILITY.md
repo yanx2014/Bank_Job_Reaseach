@@ -696,3 +696,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-199|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDSAAAA`.
 - Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsXAAAA`, 09:42:47.
 - Résultat : `SENT_CONFIRMED` ; aucune réouverture de séquence.
+
+
+## 2026-09-15 09:46 Europe/Paris — Inventaire et ordre de rattrapage
+
+- Nouvelle fenêtre de quota email : 08:20–08:20 ; Gmail 50, Outlook 50, combiné 100 ; aucun compteur civil ou glissant distinct.
+- Preuve boîtes : Gmail 0 sortant et Outlook 2 sortants depuis 08:20.
+- Capacité restante : Gmail 50, Outlook 48, combiné 98.
+- Files prioritaires : réponses de refus 2/2 déjà confirmées ; FU1 Gmail candidates 10 ; FU1 Outlook à partir de 10:57.
+- Rattrapage : session 08:30 puis session 09:30, après réconciliation live, avec 30 secondes minimum entre deux envois et persistance après chacun.
