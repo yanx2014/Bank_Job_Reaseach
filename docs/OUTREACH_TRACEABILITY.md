@@ -1072,3 +1072,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-123|gmail|initial_email|kevin.boissel@natixis.com`.
 - Preuve Envoyés : `1a0a43c88a02aaec`, fil `1a0a43c88a02aaec`.
 - Résultat : `SENT_CONFIRMED` ; aucun renvoi effectué.
+
+
+## 2026-09-15 10:46 Europe/Paris — Gmail initial BANK-126
+
+- Contact : BANK-126 — Mathieu KNIEST — `mathieu.kniest@natixis.com`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf`, sans CC ni CCI.
+- Clé : `BANK-126|gmail|initial_email|mathieu.kniest@natixis.com`.
+- Preuve Envoyés : `1a0a43f0fdfb4d6d`, fil `1a0a43f0fdfb4d6d`.
+- Résultat : `SENT_CONFIRMED`.
