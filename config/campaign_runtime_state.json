@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T19:32:00+02:00",
+  "updated_at": "2026-09-15T19:56:30+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -5333,15 +5333,15 @@
   },
   "cursors": {
     "gmail_last_processed_message_id": "1a0a614ad7d0d412",
-    "outlook_last_processed_received_at": "2026-09-15T17:08:05Z",
+    "outlook_last_processed_received_at": "2026-09-15T17:42:42Z",
     "linkedin_last_reconciled_at": "2026-09-15T19:21:59+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDoAAAA",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDpAAAA",
     "gmail_last_processed_history_id": "9099103"
   },
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-15T19:08:51+02:00",
+    "checked_at": "2026-09-15T19:56:30+02:00",
     "policy_version": "2.0",
-    "previous_cursor": "2026-09-15T16:36:27Z",
+    "previous_cursor": "2026-09-15T17:08:05Z",
     "provider_items_after_cursor": 1,
     "inbound_examined": 1,
     "self_sent_items_excluded": 0,
@@ -5350,8 +5350,8 @@
     "new_human_replies": 0,
     "new_hard_bounces": 0,
     "new_indeterminate_delivery_failures": 0,
-    "cursor_advanced_to": "2026-09-15T17:08:05Z",
-    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDoAAAA",
+    "cursor_advanced_to": "2026-09-15T17:42:42Z",
+    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDpAAAA",
     "result": "ONE_NON_CAMPAIGN_MESSAGE_EXCLUDED"
   },
   "daily_reconciliation_last": {
@@ -8586,10 +8586,10 @@
     "result": "NO_SIGNIFICANT_CHANGE_AFTER_DAILY_CUTOFF"
   },
   "outlook_classification_last": {
-    "checked_at": "2026-09-15T19:08:51+02:00",
+    "checked_at": "2026-09-15T19:56:30+02:00",
     "policy_version": "2.0",
-    "cursor_received_at": "2026-09-15T17:08:05Z",
-    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDoAAAA",
+    "cursor_received_at": "2026-09-15T17:42:42Z",
+    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDpAAAA",
     "provider_items_after_cursor": 1,
     "inbound_examined": 1,
     "self_sent_items_excluded": 0,
@@ -8605,7 +8605,7 @@
     "indeterminate": 0,
     "non_campaign_excluded": 1,
     "refusal_thank_you_sent": 0,
-    "sent_folder_messages_examined": 1,
+    "sent_folder_messages_examined": 0,
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
     "email2_fallbacks_created": 0,
@@ -8613,9 +8613,9 @@
     "result": "NO_NEW_CAMPAIGN_INBOUND"
   },
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-15T19:08:51+02:00",
+    "checked_at": "2026-09-15T19:56:30+02:00",
     "policy_version": "2.0",
-    "messages_examined": 1,
+    "messages_examined": 0,
     "new_sent_messages_after_cursor": 0,
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
