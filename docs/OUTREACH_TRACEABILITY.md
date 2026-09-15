@@ -636,3 +636,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Nouveau total : **15 rebonds permanents sur 126 emails initiaux confirmés (11,9 %)**.
 - Curseur avancé à `1a0a3b36005d04b5` / historique `9092956`. Aucune réponse humaine détectée, aucun lien de vérification ouvert et aucun message sortant.
 
+## 2026-09-15T09:01:27+02:00 — Classification Gmail
+
+- Politique autoritaire relue intégralement : `docs/AUTOMATION_POLICY_FINAL.md` version **2.0**.
+- Curseur de départ exclusif : message `1a0a3b36005d04b5`, historique `9092956`.
+- Un nouvel élément examiné : `1a0a3deb1d024009`, reçu le `2026-09-15T09:00:37+02:00`, expéditeur L’Usine Digitale <usine-digitale@b2b.infopro-digital.com>, objet « Zero trust : Comment Airbus fait évoluer sa cybersécurité à l'ère de l'IA ».
+- Classification : `EXCLUDED_NON_CAMPAIGN_BULK_NEWSLETTER` ; en-tête `Precedence: bulk` et désabonnement de liste présents ; aucune correspondance avec un contact ou un fil de campagne.
+- Effets : aucun compteur modifié, aucune séquence arrêtée ou suspendue, aucun libellé de campagne appliqué, aucun message sortant.
+- Curseur Gmail avancé à `1a0a3deb1d024009` / historique `9092980`.
+
