@@ -1678,3 +1678,18 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucune demande manuelle nécessitant une réponse : le message est une simple transmission personnelle vers soi-même.
 - Lecture et journalisation uniquement après l’arrêt quotidien ; aucun envoi externe, libellé de campagne ou changement de compteur.
 - Curseur Gmail avancé au message `1a0a67febb590bd4`.
+
+## Contrôle LinkedIn — 15 septembre 2026 à 21 h 19
+
+| Indicateur | Valeur |
+|---|---:|
+| Nouvelles acceptations de campagne | 0 |
+| Nouvelles réponses humaines / refus | 0 / 0 |
+| Conversations non lues nouvelles de campagne | 0 |
+| Conversations non lues anciennes hors campagne | 3 |
+| Ouvertures prêtes / différées | 1 / 1 |
+| FU1 prêtes | 3 |
+| Invitations prêtes | 0 |
+| Invitations retenues par Email 2 | 3 |
+| Actions préparées au total | 5 |
+| Messages / invitations envoyés | 0 / 0 |
