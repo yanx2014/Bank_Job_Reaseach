@@ -1013,3 +1013,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Yacine Seini (BANK-066) reste la relation de campagne la plus récente et son ouverture reste prête.
 - Aucun nouveau message, refus, acceptation ou FU due observé.
 - Mode `READ_CLASSIFY_PREPARE` : aucune action externe ; page de contrôle fermée.
+
+
+## 2026-09-15 10:39 Europe/Paris — Gmail initial BANK-116
+
+- Contact : BANK-116 — Etienne CADO — `etienne.cado@natixis.com`; identité concordante avec le registre.
+- Éligibilité : adresse non vide et syntaxiquement valide ; `À vérifier/Moyen` accepté conformément à la suppression du filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`, sans CC ni CCI.
+- Clé : `BANK-116|gmail|initial_email|etienne.cado@natixis.com`.
+- Preuve Envoyés : `1a0a4384ef546f69`, fil `1a0a4384ef546f69`.
+- Résultat : `SENT_CONFIRMED`.
