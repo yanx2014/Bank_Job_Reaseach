@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T01:16:00+02:00",
+  "updated_at": "2026-09-15T02:46:49+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -2918,7 +2918,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T01:16:00+02:00",
+    "checked_at": "2026-09-15T02:46:49+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -2933,19 +2933,24 @@
       "bnp_paribas": 3782,
       "bpce_natixis": 1570,
       "groupe_credit_agricole": 1182,
-      "societe_generale": 1068,
+      "societe_generale": 1066,
       "credit_mutuel_arkea": 122
     },
-    "newly_classified_and_persisted": 11,
-    "deduplicated_existing": [
-      "Chargé-d-Etudes-Risques-9111|2026-09-14",
-      "XXX-9072|2026-09-15",
-      "DTE-RC-Paris-8897|2026-09-15"
+    "catalogue_count_notes": {
+      "bpce_natixis": "Dernier compte confirmé à 01:16; la liste live est restée temporairement sur Loading à 02:46",
+      "societe_generale": "Deux clôtures nettes depuis le contrôle précédent; aucun nouveau résultat cible en tête de catalogue"
+    },
+    "newly_classified_and_persisted": 3,
+    "classifications": [
+      "2026-114287|2026-09-15-update",
+      "2026-114286|2026-09-15-update",
+      "2026-114815|2026-09-15-update"
     ],
     "admissible_new_offers": [],
     "significant_blocker": null,
+    "minor_transient": "BPCE job widget did not hydrate; public portal itself remained reachable and the immediately preceding verified catalogue state was retained",
     "notification": "SKIPPED_NO_NEW_ADMISSIBLE_OFFER",
     "ats_actions": 0,
-    "registry_commit": "cd393e7dd0f7255a559f58074d924c321f1687fd"
+    "registry_commit": "54f0afbd3e77c2db15c19fde5502b42811518172"
   }
 }
