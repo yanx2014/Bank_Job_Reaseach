@@ -1510,3 +1510,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni absence de campagne.
 - Après l’arrêt quotidien : lecture, classification et journalisation uniquement ; aucun envoi, libellé de campagne ou changement de compteur.
 - Curseur Gmail avancé au message `1a0a5b0de65649b7`.
+
+
+### Contrôle email — 15 septembre 2026 à 17 h 44
+
+- Nouveaux messages Gmail examinés : 2 (hors campagne : 2).
+- Nouveaux messages Outlook : 0.
+- Nouvelles réponses humaines / refus / redirections / rebonds : 0 / 0 / 0 / 0.
+- Actions email dues et envoyées : 0 / 0.
+- Prochaine échéance : 16 septembre 2026 à 12 h 31 (Europe/Paris).
