@@ -1668,3 +1668,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 - Prochaine action autorisée : réponse de courtoisie BANK-133 le 16 septembre à 08 h 20.
 - Prochaine relance de candidature connue : 16 septembre à 12 h 31.
+
+
+<!-- GMAIL_CLASSIFIER_20260915_211812 -->
+## Classification Gmail — 15 septembre 2026 à 21 h 18
+
+- **1 nouveau message hors campagne** : note personnelle envoyée par Yann à sa propre adresse, objet « Match réal ».
+- Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
+- Aucune demande manuelle nécessitant une réponse : le message est une simple transmission personnelle vers soi-même.
+- Lecture et journalisation uniquement après l’arrêt quotidien ; aucun envoi externe, libellé de campagne ou changement de compteur.
+- Curseur Gmail avancé au message `1a0a67febb590bd4`.
