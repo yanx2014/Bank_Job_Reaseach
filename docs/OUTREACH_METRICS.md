@@ -1317,3 +1317,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Aucun nouvel élément reçu après le curseur Outlook `2026-09-15T10:24:36Z` ; aucune classification ou action externe.
 - Éléments envoyés rapprochés : **100** ; aucune demande manuelle admissible à ajouter à la file.
 - Refus, redirections, rebonds, absences, remerciements et compteurs d’emails initiaux : inchangés.
+
+- 2026-09-15T14:05:54+02:00 — Réconciliation Outlook : BANK-404 confirmé dans Éléments envoyés ; emails initiaux Outlook = 19/50 (31 restants).
