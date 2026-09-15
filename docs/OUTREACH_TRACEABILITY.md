@@ -1587,3 +1587,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - LinkedIn planifié : 7 actions préparées, 0 action externe (1 ouverture, 3 FU1, 3 invitations).
 - Compteur Outlook tous types corrigé de 59 à 60 par réconciliation des sous-compteurs.
 - Résultat : DAILY_INITIAL_EMAIL_TARGET_COMPLETED_LINKEDIN_BATCH_PREPARED.
+
+
+### 2026-09-15T16:54:27.054+02:00 — Réconciliation LinkedIn de clôture
+- Compte authentifié : Yann-Emmanuel Brou.
+- Nouvelles réponses humaines : 0.
+- Nouvelles acceptations de campagne : 0.
+- Relation récente déjà classée hors campagne : Anass Barrahhou.
+- Lot inchangé : 1 ouverture, 3 FU1 et 3 invitations préparées.
+- Actions externes LinkedIn : 0 (mode planifié en lecture/préparation).
+- Page ouverte pour ce contrôle : fermée après lecture.
