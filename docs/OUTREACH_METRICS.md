@@ -1447,3 +1447,6 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 <!-- OUTLOOK_INITIAL_BANK-438_20260915 -->
 - 2026-09-15T14:26:11Z — BANK-438 : email initial Outlook confirmé à sylvain.torchin@socgen.com. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
+
+<!-- OUTLOOK_INITIAL_BANK-440_20260915 -->
+- 2026-09-15T14:27:01Z — BANK-440 : email initial Outlook confirmé à valerie.andries@socgen.com. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
