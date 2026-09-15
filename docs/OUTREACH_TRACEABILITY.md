@@ -876,3 +876,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Trois éléments sortants déjà confirmés (deux remerciements après refus et FU1 BANK-013) ont été exclus de la classification entrante.
 - Aucun nouveau refus, réponse humaine, absence automatique ni rebond ; aucune réponse envoyée et aucun lien ouvert.
 - Curseur avancé à `2026-09-15T07:59:19Z` / `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsYAAAA`.
+
+
+## 2026-09-15 10:23 Europe/Paris — Rapprochement initial-only et BANK-042
+
+- Politique v2.0 relue intégralement ; compteur prioritaire appliqué : seuls les emails initiaux alimentent les objectifs et plafonds de campagne.
+- Fenêtre 08:20–08:20 : 2 emails initiaux Gmail, 0 Outlook ; 11 autres sortants tracés séparément.
+- Déduplication : BANK-042 — Giovanni Cariello — `giovanni.cariello@bnpparibas.com` retrouvé dans Gmail Envoyés, message `1a09f62edca8fabf`, fil `1a09f62edca8fabf`.
+- Action : ajout idempotent de la preuve manquante dans `email_initial_confirmed` ; aucun nouvel email envoyé.
+- Files prioritaires : aucun remerciement en attente et aucune FU1/FU2 due à 10:23.
+- Résultat : `NO_SEND_NO_QUALIFIED_UNSENT_STOCK_AND_FOLLOWUPS_NOT_DUE`.
