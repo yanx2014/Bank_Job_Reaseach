@@ -1751,3 +1751,18 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 - Acceptations LinkedIn confirmées aujourd’hui : **3**.
 - BANK-052 et BANK-144 sont actionnables le 16 septembre 2026 à 08 h 30.
+
+
+<!-- OUTLOOK_CLASSIFIER_20260915_225212 -->
+## Classification Outlook — 15 septembre 2026 à 22 h 52
+
+| Indicateur | Valeur |
+|---|---:|
+| Nouveaux messages après curseur | 1 |
+| Messages hors campagne | 1 |
+| Nouveaux éléments envoyés | 0 |
+| Réponses humaines / refus / redirections | 0 / 0 / 0 |
+| Rebonds permanents / temporaires / indéterminés | 0 / 0 / 0 |
+| Demandes manuelles créées | 0 |
+| Files Email 2 modifiées | 0 |
+| Messages externes envoyés | 0 |
