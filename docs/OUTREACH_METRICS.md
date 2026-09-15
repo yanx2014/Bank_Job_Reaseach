@@ -1357,3 +1357,12 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Aucun retour humain, refus, redirection, rebond ou absence de campagne.
 - Aucun libellé de campagne, aucune réponse, aucun verrou d’envoi et aucun changement de compteur.
 - Curseur Gmail avancé au message `1a0a50e29333afd5`.
+
+
+<!-- OUTLOOK_CLASSIFICATION_20260915_1525 -->
+## Classification Outlook — 15 septembre 2026 à 15 h 25
+
+- Un seul élément après le curseur : email initial BANK-411 déjà confirmé, exclu comme message sortant.
+- Aucun nouveau retour humain, refus, redirection, rebond ou message automatique.
+- Aucun nouveau message manuel admissible dans les 100 derniers éléments envoyés.
+- Aucun remerciement automatique ni autre email envoyé ; compteurs inchangés.
