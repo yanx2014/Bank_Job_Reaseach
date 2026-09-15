@@ -1585,3 +1585,21 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni absence de campagne.
 - Lecture et journalisation uniquement après l’arrêt quotidien ; aucun envoi, libellé de campagne ou changement de compteur.
 - Curseur Gmail avancé au message `1a0a614ad7d0d412`.
+
+
+## Contrôle LinkedIn — 15 septembre 2026 à 19 h 21
+
+| Indicateur | Valeur |
+|---|---:|
+| Nouvelles acceptations de campagne | 1 |
+| Nouvelles réponses humaines / refus | 0 / 0 |
+| Relations hors campagne détectées | 1 |
+| Ouvertures prêtes / différées | 1 / 1 |
+| FU1 prêtes | 3 |
+| Invitations prêtes | 0 |
+| Invitations retenues par Email 2 | 3 |
+| Actions préparées au total | 5 |
+| Messages / invitations envoyés | 0 / 0 |
+
+- Acceptations LinkedIn confirmées aujourd’hui : 2.
+- BANK-144 devient actionnable le 16 septembre 2026 à 08 h 30.
