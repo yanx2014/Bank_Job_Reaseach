@@ -1727,3 +1727,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- GMAIL_CLASSIFIER_20260915_202600 -->
 - 2026-09-15T20:26:00+02:00 — Classification Gmail après l’arrêt quotidien : 3 messages examinés après le curseur `1a0a614ad7d0d412`, tous hors campagne (deux promotions Jean & Jody en spam et une newsletter Wing Girl) ; aucun rebond Email 1/Email 2, aucune action de séquence, aucun libellé de campagne et aucun envoi ; curseur avancé à `1a0a6481aac8c252`, history_id `9099213`.
+
+## 15 septembre 2026 — Contrôle LinkedIn à 20 h 43
+
+- Politique canonique vérifiée : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Session LinkedIn authentifiée comme Yann-Emmanuel Brou ; aucune restriction, aucun CAPTCHA et aucune nouvelle réponse humaine.
+- Relations récentes inchangées : aucune nouvelle acceptation de campagne depuis BANK-144.
+- Messagerie contrôlée en lecture seule : aucun nouveau message entrant ; les conversations visibles restent au dernier message déjà enregistré.
+- File préparée inchangée : 5 actions — BANK-066 et BANK-144 en ouverture, BANK-112, BANK-215 et BANK-236 en FU1.
+- Trois invitations restent retenues par Email 2 : BANK-319, BANK-329 et BANK-326.
+- Aucun message ni invitation envoyé. La seule page ouverte pour ce contrôle a été refermée.
