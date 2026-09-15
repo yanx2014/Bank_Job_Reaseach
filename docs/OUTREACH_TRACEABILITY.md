@@ -1393,3 +1393,25 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Les variables factuelles proviennent des messages initiaux visibles : transformation des processus bancaires, donnée et reporting de risque, parcours et opérations de paiement.
 - Files prêtes, dans l’ordre : ouverture BANK-066, puis FU1 BANK-112, BANK-215 et BANK-236. Aucun verrou d’envoi acquis en mode planifié ; statut `READY_FOR_SUPERVISED_SEND` uniquement.
 - Hajar Nakiri et Mehdi Quarmochi ne sont pas encore arrivés à leur échéance prudente au moment de ce contrôle. Aucun CAPTCHA, avertissement, restriction ou défaut d’authentification observé.
+
+
+## Réconciliation Gmail et Outlook — 2026-09-15T12:44:04+02:00
+
+- Politique canonique `docs/AUTOMATION_POLICY_FINAL.md` version 2.0 relue intégralement avant l’état et les boîtes ; aucun lien de vérification ouvert.
+- Gmail : 13 nouveaux messages examinés depuis le curseur, dont 6 liés à la campagne et 7 hors campagne.
+- `BANK-106` — Blaise Boucomont — message `1a0a48daecf49435` — `REDIRECTION_MANUAL_REQUIRED` — équipe sans recrutement, orientation vers les équipes IT transformation/data ; relances email et LinkedIn arrêtées ; aucune réponse automatique.
+- `BANK-103` — Arnaud Poullaouec — message `1a0a438b77077233` — `REDIRECTION_MANUAL_REQUIRED` — orientation vers la RH via le site BPCE ; relances email et LinkedIn arrêtées ; traitement réservé à Yann.
+- `BANK-009` — Kevin Khammy — message `1a0a443fe634393e` — `REFUS` — aucun poste externe ouvert ; relances multicanales arrêtées. Réponse de courtoisie automatique non envoyée : réponse personnelle déjà présente dans Envoyés sous `1a0a451c642370be`.
+- `BANK-234` — Ronan Chambe — message `1a0a459d21a224b1` — absence automatique jusqu’au 15 septembre inclus ; reprise le 16 septembre.
+- `BANK-113` — David GUILLAUMIN — message `1a0a438056bcb393` — absence automatique, retour le 21 septembre ; reprise le 22 septembre.
+- `BANK-116` — Etienne CADO — message `1a0a438867257fa5` — `BOUNCE_TEMPORAIRE`, boîte pleine ; suspension 48 heures jusqu’au 17 septembre à 12 h 39, sans renvoi de l’initial.
+- Outlook : 39 éléments fournisseur après curseur, dont 26 messages sortants exclus et 13 entrants examinés ; 12 liés à la campagne et 1 newsletter hors campagne.
+- `BANK-319` — François Bourgade — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsNAAAA` — `BOUNCE_DUR`, adresse introuvable ; email arrêté et file LinkedIn sans doublon.
+- `BANK-326` — Jedidia Misanasolo — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA` — `BOUNCE_DUR`, adresse introuvable ; email arrêté et file LinkedIn sans doublon.
+- `BANK-329` — Ludovic PRUVOST — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsTAAAA` — `BOUNCE_DUR`, adresse introuvable ; email arrêté et file LinkedIn sans doublon.
+- `BANK-321`, `BANK-323`, `BANK-325`, `BANK-327` et `BANK-332` — notifications CA-CIB demandant de réessayer — `BOUNCE_TEMPORAIRE` ; suspension 48 heures, sans invalidation.
+- `BANK-316`, `BANK-402` et `BANK-403` — notifications Société Générale sans code SMTP ni mention d’adresse inexistante — `REBOND_INDETERMINE` ; relances suspendues et revue requise, aucune invalidation irréversible.
+- `BANK-317` — Christophe JOURDAN — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDaAAAA` — absence automatique sans date ; contrôle après cinq jours ouvrés, le 23 septembre.
+- Files vérifiées dans l’ordre : aucun remerciement de refus en attente ; aucune demande manuelle sans réponse en attente ; aucune FU1/FU2 de candidature due.
+- Actions externes : aucun email initial, remerciement, relance manuelle, FU1 ou FU2 envoyé pendant ce passage. Aucun verrou d’envoi acquis.
+- Registre CSV, état, métriques et preuves mis à jour de façon idempotente. Les trois rebonds permanents n’arrêtent que les adresses concernées ; aucune pause globale.
