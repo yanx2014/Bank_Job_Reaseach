@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T16:51:06.783+02:00",
+  "updated_at": "2026-09-15T16:52:29.548+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -21,7 +21,7 @@
   "today": {
     "date": "2026-09-15",
     "email_sent_gmail": 58,
-    "email_sent_outlook": 59,
+    "email_sent_outlook": 60,
     "linkedin_invitations_sent": 4,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
@@ -5218,11 +5218,11 @@
     ]
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a0a56c69613b5f6",
+    "gmail_last_processed_message_id": "1a0a58630fd88d25",
     "outlook_last_processed_received_at": "2026-09-15T12:28:35Z",
     "linkedin_last_reconciled_at": "2026-09-15T07:53:31+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
-    "gmail_last_processed_history_id": "9097783"
+    "gmail_last_processed_history_id": "9097960"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-15T15:46:25+02:00",
@@ -7399,11 +7399,11 @@
     }
   ],
   "gmail_classifier_last_run": {
-    "checked_at": "2026-09-15T16:27:59.078+02:00",
+    "checked_at": "2026-09-15T16:52:29.548+02:00",
     "policy_version": "2.0",
     "policy_sha": "39facc550e4bc2749242d5e12dafb6166eb8947d",
-    "previous_cursor_message_id": "1a0a50e29333afd5",
-    "new_messages_examined": 6,
+    "previous_cursor_message_id": "1a0a56c69613b5f6",
+    "new_messages_examined": 1,
     "new_campaign_related": 0,
     "new_human_replies": 0,
     "new_human_refusals": 0,
@@ -7412,12 +7412,12 @@
     "new_temporary_bounces": 0,
     "new_auto_replies": 0,
     "new_indeterminate": 0,
-    "excluded_non_campaign": 6,
+    "excluded_non_campaign": 1,
     "gmail_labels_applied": 0,
     "refusal_thank_you_sent": 0,
     "refusal_thank_you_queued": 0,
     "external_messages_sent": 0,
-    "cursor_advanced_to_message_id": "1a0a56c69613b5f6",
+    "cursor_advanced_to_message_id": "1a0a58630fd88d25",
     "result": "NO_NEW_CAMPAIGN_MESSAGES"
   },
   "email_session_0830_last_run": {
@@ -8124,17 +8124,18 @@
   },
   "pending_manual_request_followups": [],
   "email_returns_reconciliation_last": {
-    "checked_at": "2026-09-15T16:27:59.078+02:00",
+    "checked_at": "2026-09-15T16:52:29.548+02:00",
     "policy_version": "2.0",
     "gmail": {
-      "examined": 6,
+      "examined": 1,
       "campaign_related": 0,
-      "human_replies": 0
+      "human_replies": 0,
+      "excluded_non_campaign": 1
     },
     "outlook": {
-      "provider_items_after_cursor": 7,
-      "inbound_examined": 1,
-      "campaign_related": 1
+      "provider_items_after_cursor": 0,
+      "inbound_examined": 0,
+      "campaign_related": 0
     },
     "refusal_thank_you": {
       "pending": 0,
@@ -8150,17 +8151,17 @@
       "sent": 0,
       "next_due_at": "2026-09-16T12:31:35+02:00"
     },
-    "external_messages_sent": 0,
-    "result": "NO_SIGNIFICANT_CHANGE_NO_EMAIL_DUE"
+    "external_messages_sent": 3,
+    "result": "NO_NEW_CAMPAIGN_REPLY_INITIAL_QUOTA_COMPLETED"
   },
   "outlook_classification_last": {
-    "checked_at": "2026-09-15T15:46:25+02:00",
+    "checked_at": "2026-09-15T16:52:29.548+02:00",
     "policy_version": "2.0",
     "cursor_received_at": "2026-09-15T12:28:35Z",
     "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
     "provider_items_after_cursor": 0,
     "inbound_examined": 0,
-    "self_sent_items_excluded": 0,
+    "self_sent_items_excluded": 3,
     "campaign_related": 0,
     "human_replies": 0,
     "explicit_refusals": 0,
@@ -8173,19 +8174,96 @@
     "sent_folder_messages_examined": 100,
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
-    "external_messages_sent": 0,
-    "result": "NO_SIGNIFICANT_CHANGE"
+    "external_messages_sent": 3,
+    "result": "NO_NEW_INBOUND_THREE_INITIALS_SENT_CONFIRMED"
   },
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-15T15:46:25+02:00",
+    "checked_at": "2026-09-15T16:52:29.548+02:00",
     "folder": "Éléments envoyés",
     "messages_examined": 100,
-    "new_messages_after_previous_scan": 0,
-    "campaign_initials_excluded": true,
-    "candidate_fu_messages_excluded": true,
-    "refusal_thank_you_excluded": true,
+    "new_messages_after_previous_scan": 3,
+    "campaign_initials_confirmed": [
+      "BANK-441",
+      "BANK-442",
+      "BANK-443"
+    ],
     "eligible_manual_requests_found": 0,
     "pending_manual_request_followups_total": 0,
-    "result": "NO_NEW_MANUAL_REQUEST_AWAITING_REPLY"
+    "result": "THREE_NEW_INITIALS_CONFIRMED"
+  },
+  "daily_closure_last": {
+    "checked_at": "2026-09-15T16:52:29.548+02:00",
+    "policy_version": "2.0",
+    "policy_sha": "39facc550e4bc2749242d5e12dafb6166eb8947d",
+    "window": {
+      "start": "2026-09-15T08:20:00+02:00",
+      "end": "2026-09-16T08:20:00+02:00"
+    },
+    "initial_email": {
+      "gmail_confirmed": 50,
+      "gmail_limit": 50,
+      "outlook_confirmed": 50,
+      "outlook_limit": 50,
+      "combined_confirmed": 100,
+      "combined_limit": 100,
+      "gap": 0,
+      "status": "COMPLETED"
+    },
+    "all_outbound_email": {
+      "gmail": 58,
+      "outlook": 60,
+      "combined": 118,
+      "breakdown": {
+        "initials": 100,
+        "candidate_followups": 16,
+        "refusal_thank_you": 2
+      }
+    },
+    "replies": {
+      "gmail_human": 3,
+      "outlook_human": 2,
+      "total_human_email": 5,
+      "linkedin_human_cumulative": 2
+    },
+    "delivery": {
+      "hard_bounces_gmail": 3,
+      "hard_bounces_outlook": 4,
+      "temporary_bounces_gmail": 1,
+      "temporary_bounces_outlook": 5,
+      "automatic_absences_gmail": 2,
+      "automatic_absences_outlook": 2,
+      "outlook_indeterminate": 4
+    },
+    "pending": {
+      "refusal_thank_you": 0,
+      "manual_request_followups": 0,
+      "candidate_followups_due": 0,
+      "next_candidate_followup_due_at": "2026-09-16T12:31:35+02:00"
+    },
+    "linkedin": {
+      "scheduled_mode": "READ_CLASSIFY_PREPARE_ONLY",
+      "prepared_actions": 7,
+      "opening": 1,
+      "followups_fu1": 3,
+      "invitations": 3,
+      "new_human_replies": 0,
+      "new_acceptances": 0
+    },
+    "gmail_non_campaign_ignored": [
+      {
+        "message_id": "1a0a58630fd88d25",
+        "from": "hello@gojiberry-news.com",
+        "subject": "Get a Free Outbound Strategy Session"
+      }
+    ],
+    "metric_corrections": [
+      {
+        "field": "today.email_sent_outlook",
+        "from": 59,
+        "to": 60,
+        "reason": "reconciled component counters: 50 initials + 8 follow-ups + 2 refusal thank-yous"
+      }
+    ],
+    "result": "DAILY_INITIAL_EMAIL_TARGET_COMPLETED_LINKEDIN_BATCH_PREPARED"
   }
 }
