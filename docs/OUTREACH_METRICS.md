@@ -1710,3 +1710,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 - Prochaine action autorisée : réponse de courtoisie BANK-133 le 16 septembre à 08 h 20.
 - Prochaine relance de candidature connue : 16 septembre à 12 h 31.
+
+
+<!-- GMAIL_CLASSIFIER_20260915_221745 -->
+## Classification Gmail — 15 septembre 2026 à 22 h 17
+
+- **1 nouveau message hors campagne** : newsletter CBS Sports.
+- Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
+- Lecture et journalisation uniquement après l’arrêt quotidien ; aucun envoi externe, libellé de campagne ou changement de compteur.
+- Curseur Gmail avancé au message `1a0a69ed374f045f`.
