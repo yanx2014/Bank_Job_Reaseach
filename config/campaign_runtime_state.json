@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:56:58.883+02:00",
+  "updated_at": "2026-09-15T10:57:35.377+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -2666,6 +2666,22 @@
         "sent_message_id": "1a0a4489d088a01c",
         "thread_id": "1a0a4489d088a01c",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-211",
+        "name": "Christophe Couchi",
+        "recipient": "christophe.couchi@bpce.fr",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "lock_key": "BANK-211|gmail|initial_email|christophe.couchi@bpce.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T10:57:35.377+02:00",
+        "lease_expires_at": "2026-09-15T11:17:35.377+02:00",
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
+          "email_status": "À vérifier",
+          "email_confidence": "Moyen"
+        }
       }
     ],
     "linkedin_invitations": [
