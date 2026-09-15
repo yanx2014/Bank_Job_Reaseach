@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T21:34:36+02:00",
+  "updated_at": "2026-09-15T21:48:09+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -7571,7 +7571,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T20:59:12+02:00",
+    "checked_at": "2026-09-15T21:48:09+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -7586,24 +7586,24 @@
     "catalogue_counts": {
       "BNP Paribas": 3770,
       "BPCE/Natixis": 1575,
-      "Crédit Agricole - risques": 67,
+      "Crédit Agricole - risques": 66,
       "Société Générale": 1084,
       "Crédit Mutuel Arkéa": 123
     },
     "notes": {
-      "BNP Paribas": "Catalogue à 3770 offres. Deux nouvelles références classées: un stage Risk à Londres et un CDI Partnership Manager à Casablanca; toutes deux rejetées sur contrat et/ou géographie, aucune admissible.",
-      "BPCE/Natixis": "Catalogue disponible à 1575 offres. Une nouvelle référence MO Deal Participation & Closing Monitoring à New York classée et rejetée sur la géographie; aucune admissible.",
-      "Crédit Agricole": "Catalogue risques stable à 67 offres; aucune nouvelle référence.",
+      "BNP Paribas": "Catalogue à 3770 offres. Une nouvelle référence Settlements Specialist classée et rejetée : CDD à Solihull, hors Île-de-France.",
+      "BPCE/Natixis": "Catalogue disponible à 1575 offres; aucune nouvelle référence.",
+      "Crédit Agricole": "Catalogue risques à 66 offres. Une nouvelle référence KYC Analyst repérée hors catalogue risques, classée et rejetée : famille hors cible et expérience bancaire KYC obligatoire absente.",
       "Société Générale": "Catalogue stable à 1084 offres; aucune nouvelle référence.",
-      "Crédit Mutuel Arkéa": "Catalogue stable à 123 offres; aucune nouvelle référence."
+      "Crédit Mutuel Arkéa": "Catalogue stable à 123 offres. Quatre références non enregistrées classées; toutes rejetées sur contrat, géographie et/ou famille."
     },
-    "newly_classified_and_persisted": 3,
+    "newly_classified_and_persisted": 6,
     "admissible_new_offers": [],
     "significant_blocker": null,
     "notification": "NONE_NO_ADMISSIBLE_NO_BLOCKER",
     "ats_actions": 0,
     "application_documents_created": 0,
-    "registry_sha": "2309819745d8a58429da4073685e2858e81e588b"
+    "registry_sha": "804c6564c75d17d0fc3e8c6722cff8e507cefd2f"
   },
   "email_invalid_addresses": [
     {
