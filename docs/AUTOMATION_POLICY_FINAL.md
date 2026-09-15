@@ -5,7 +5,9 @@
 **Entrée en vigueur : 14 septembre 2026**  
 **Fuseau : Europe/Paris**  
 **Source canonique : `docs/AUTOMATION_POLICY_FINAL.md`**  
-**Amendement : 15 septembre 2026 — redirections manuelles et demandes sortantes sans réponse**
+**Amendement : 15 septembre 2026 — redirections manuelles, demandes sortantes sans réponse et fallback `Email 2`**
+
+**Clé d’amendement : `EMAIL2_FALLBACK_2026_09_15`**
 
 Cette politique gouverne les automatisations Gmail, Outlook, LinkedIn, les relances, la classification des retours, la veille d’offres et la persistance GitHub du projet `yanx2014/Bank_Job_Reaseach`.
 
@@ -67,6 +69,18 @@ Un email initial est autorisé seulement si :
 Une adresse non vide n’est exclue qu’en présence d’une invalidation déjà confirmée, d’un doublon, d’une opposition, d’une séquence fermée ou d’une incohérence d’identité. Le volume de rebonds ne déclenche aucune pause globale ; chaque rebond permanent arrête seulement l’adresse concernée.
 
 Une adresse de redirection ne doit jamais être devinée. Si une réponse humaine fournit une personne ou une adresse exacte, créer un enregistrement lié à la source, vérifier l’identité et la déduplication, puis traiter comme un nouveau destinataire autorisé. En cas d’ambiguïté, classer `REVIEW_REQUIRED`.
+
+### Adresse de secours `Email 2`
+
+Le registre comporte les colonnes `Email 2`, `Statut email 2`, `Confiance email 2` et `Source email 2`. Une adresse `Email 2` est calculée pour toute ligne dont la confiance email est faible et pour toute adresse `Email 1` ayant reçu un rebond permanent, sans exception. Sa construction utilise exclusivement des domaines et des formats locaux observés sur des messages `SENT_CONFIRMED` du même groupe sans rebond permanent connu. Les preuves issues de noms composés sont prioritaires pour déterminer les points, tirets, suppressions d’espaces et autres séparateurs. `Email 2` doit être syntaxiquement valide, distincte d’`Email 1`, unique dans le registre et ne jamais avoir été invalidée.
+
+Pour un contact à confiance faible dont `Email 1` n’a pas échoué, `Email 2` reste une solution de secours et n’est pas envoyée. Lorsqu’un rebond permanent d’`Email 1` est confirmé, l’automatisation ferme uniquement cette adresse, réserve la clé `contact_id + channel + email2_fallback + email2`, puis place `Email 2` dans `pending_email2_fallbacks`. Le message reprend exactement le contenu et la pièce jointe du premier contact, depuis la même boîte, mais constitue un nouveau fil à l’adresse alternative. Il faut contrôler Envoyés avant `SENT_CONFIRMED` et classifier tout retour de livraison.
+
+Un envoi à `Email 2` consomme les plafonds Gmail, Outlook et combiné des emails initiaux de la fenêtre 08:20–08:20, mais n’ajoute pas une seconde personne à la métrique des contacts uniques. Aucune FU1/FU2 ne part tant qu’`Email 2` n’est pas confirmée envoyée et qu’aucun rebond permanent ultérieur n’a été observé.
+
+La file LinkedIn n’est ouverte qu’après le rebond permanent d’`Email 2`. Si le contact se trouvait seulement dans une file LinkedIn préparée et qu’aucun clic d’invitation, invitation en attente, acceptation ou message n’a eu lieu, l’élément est placé en attente d’`Email 2` et retiré du lot LinkedIn prêt. Si une action LinkedIn a déjà commencé, la séquence LinkedIn continue même si `Email 2` est ensuite délivrée. L’historique n’est jamais supprimé : les retraits sont matérialisés par un statut et une preuve.
+
+Si aucune preuve de domaine du même groupe n’existe, générer le candidat dans le registre mais le classer `REVIEW_REQUIRED_NO_GROUP_DELIVERY_EVIDENCE`; aucun envoi ne part sur une adresse inventée sans preuve. Les rebonds temporaires et indéterminés ne déclenchent pas `Email 2`.
 
 ## 5. Quotas et sessions email
 
@@ -131,7 +145,7 @@ Avant chaque relance de candidature, contrôler les deux boîtes, le fil LinkedI
 | Absence automatique sans date | Suspension pendant cinq jours ouvrés, puis nouveau contrôle du fil |
 | Accusé automatique | Ne compte pas comme réponse humaine ; séquence maintenue |
 | Rejet automatique du processus | Fermeture de la séquence concernée |
-| Rebond permanent 5.1.1/5.1.10 ou adresse inexistante | Arrêt de l’adresse ; preuve conservée ; file LinkedIn sans doublon |
+| Rebond permanent 5.1.1/5.1.10 ou adresse inexistante | Arrêt d’Email 1 ; test unique d’Email 2 ; file LinkedIn seulement après échec permanent d’Email 2, sauf séquence LinkedIn déjà engagée |
 | Rebond temporaire | Suspension 48 heures ; ne pas renvoyer l’initial ; attendre le statut final |
 | Boîte non surveillée | Arrêt du canal email ; LinkedIn seulement si l’invalidité de l’adresse est explicite |
 | Vérification antispam | Ne cliquer sur aucun lien ; bloquer le canal et signaler |
@@ -185,7 +199,7 @@ Utiliser exactement le modèle « Email — relance d’une demande manuelle res
 - Maximum : 50 invitations par jour civil et par 24 heures glissantes.
 - Invitation sans note.
 - Les messages et relances ne consomment pas ce compteur d’invitations.
-- Éligibles : email littéralement vide ou adresse confirmée inexistante par une preuve permanente.
+- Éligibles : email littéralement vide sans `Email 2` exploitable, ou adresse `Email 2` confirmée inexistante par une preuve permanente. Un rebond permanent d’`Email 1` seul place d’abord le contact en attente d’`Email 2`.
 - Une confiance email faible ne suffit pas.
 - Exclure les personnes déjà invitées, en attente, déjà en relation, ayant répondu ou déjà approchées avec succès par email.
 - Objectif souple : terminer les invitations avant 13:00.
