@@ -1079,3 +1079,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Contact : **BANK-123 — Kévin Boissel**.
 - Compteur initial : Gmail **16/50**, Outlook **0/50**, combiné **16/100**.
+
+
+## 2026-09-15 10:46 — Email initial Gmail confirmé
+
+- Contact : **BANK-126 — Mathieu KNIEST**.
+- Compteur initial : Gmail **17/50**, Outlook **0/50**, combiné **17/100**.
