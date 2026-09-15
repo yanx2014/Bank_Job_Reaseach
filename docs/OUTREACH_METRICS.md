@@ -1652,3 +1652,19 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 | Invitations retenues par Email 2 | 3 |
 | Actions préparées au total | 5 |
 | Messages / invitations envoyés | 0 / 0 |
+
+## Relances email — 15 septembre 2026 à 20 h 47
+
+| Indicateur | Valeur |
+|---|---:|
+| Nouveaux messages Gmail / Outlook | 1 / 0 |
+| Messages hors campagne Gmail / Outlook | 1 / 0 |
+| Nouveaux envois manuels Gmail / Outlook | 0 / 0 |
+| Réponses de courtoisie en attente / envoyées | 1 / 0 |
+| Demandes manuelles en attente / dues / envoyées | 0 / 0 / 0 |
+| FU1/FU2 dues / envoyées | 0 / 0 |
+| Email 2 traités dans cette tâche | 0 |
+| Messages externes envoyés | 0 |
+
+- Prochaine action autorisée : réponse de courtoisie BANK-133 le 16 septembre à 08 h 20.
+- Prochaine relance de candidature connue : 16 septembre à 12 h 31.
