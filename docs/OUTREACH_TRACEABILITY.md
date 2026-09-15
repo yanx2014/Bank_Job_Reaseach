@@ -1378,3 +1378,18 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - 2026-09-15T11:54:11.000+02:00 — BANK-403 — Outlook `initial_email` — destinataire `devalroger@societegenerale.fr` — clé `BANK-403|outlook|initial_email|devalroger@societegenerale.fr` — `SENT_CONFIRMED` — preuve Outlook Envoyés `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsxAAAA`; règle d’éligibilité sans filtre Statut/Confiance.
 
 - 2026-09-15 12:18 Europe/Paris — `REDIRECTION_MANUAL_AND_UNANSWERED_REQUEST_FOLLOWUP_2026_09_15` : seuls les refus humains explicites sans redirection déclenchent le remerciement automatique. Toute orientation vers une personne, un service, une équipe, une adresse ou un portail est classée `REDIRECTION_MANUAL_REQUIRED`, réservée à Yann et exclue de tout envoi automatique. Une demande explicite envoyée manuellement par Yann et restée sans réponse peut désormais recevoir une unique relance après deux jours ouvrés, via le modèle exact de `templates/follow_up_messages.md`; même boîte et même fil, aucune pièce jointe/CC/CCI, verrou `contact_id+email+manual_request_fu1+thread_id+source_message_id`, preuve Envoyés obligatoire. Politique, état et huit routines email synchronisés.
+
+
+## Contrôle LinkedIn planifié — 2026-09-15T12:32:45+02:00
+
+- Politique canonique relue intégralement sur `main` : `docs/AUTOMATION_POLICY_FINAL.md`, version 2.0 confirmée ; état d’exécution relu avant le contrôle.
+- Mode appliqué : `READ_CLASSIFY_PREPARE` ; une seule page créée par ce contrôle, puis fermée ; aucun message, invitation ou autre action externe envoyé.
+- Relations récentes : aucune nouvelle acceptation de campagne après BANK-066 — Yacine Seini. Anass Barrahhou reste classé hors campagne, sans action.
+- Conversations : aucune nouvelle réponse humaine ni refus explicite. Les arrêts existants de BANK-115 et BANK-210 restent inchangés.
+- BANK-066 — Yacine Seini : relation de premier niveau toujours visible ; composeur ciblé vide ; ouverture initiale toujours prête depuis `2026-09-15T08:03:31+02:00`.
+- BANK-112 — David DIGRIDI : message initial confirmé le `2026-09-11T09:44:41.954Z` ; fil exact contrôlé sans réponse ; FU1 échue le `2026-09-15T11:44:41.954+02:00` et préparée depuis le modèle validé.
+- BANK-215 — Dorian Beuscart : message initial confirmé le `2026-09-11T10:03:55.064Z` ; fil exact contrôlé sans réponse ; FU1 échue le `2026-09-15T12:03:55.064+02:00` et préparée depuis le modèle validé.
+- BANK-236 — Souhaib MARZOUKI : message initial confirmé le `2026-09-11T10:21:18.632Z` ; fil exact contrôlé sans réponse ; FU1 échue le `2026-09-15T12:21:18.632+02:00` et préparée depuis le modèle validé.
+- Les variables factuelles proviennent des messages initiaux visibles : transformation des processus bancaires, donnée et reporting de risque, parcours et opérations de paiement.
+- Files prêtes, dans l’ordre : ouverture BANK-066, puis FU1 BANK-112, BANK-215 et BANK-236. Aucun verrou d’envoi acquis en mode planifié ; statut `READY_FOR_SUPERVISED_SEND` uniquement.
+- Hajar Nakiri et Mehdi Quarmochi ne sont pas encore arrivés à leur échéance prudente au moment de ce contrôle. Aucun CAPTCHA, avertissement, restriction ou défaut d’authentification observé.
