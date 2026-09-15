@@ -686,3 +686,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-320|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA`.
 - Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsWAAAA`, 09:41:33.
 - Résultat : `SENT_CONFIRMED` ; aucune réouverture de séquence.
+
+
+## 2026-09-15 09:42 Europe/Paris — Refusal thank-you BANK-199
+
+- Contact : BANK-199 — Sonia Gabriel — `sonia.gabriel@natixis.com`.
+- Catégorie source : réponse humaine négative / refus ; toutes les relances restent fermées.
+- Action : réponse de remerciement validée envoyée depuis Outlook dans le même fil, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-199|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDSAAAA`.
+- Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsXAAAA`, 09:42:47.
+- Résultat : `SENT_CONFIRMED` ; aucune réouverture de séquence.
