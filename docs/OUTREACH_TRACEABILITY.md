@@ -1576,3 +1576,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Pièce jointe vérifiée : CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf
 - Preuve Outlook Envoyés : AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA
 - Clé idempotente : BANK-443|outlook|initial_email|audrey.wiss@socgen.com
+
+
+### 2026-09-15T16:52:29.548+02:00 — Clôture quotidienne
+- Politique : version 2.0, SHA 39facc550e4bc2749242d5e12dafb6166eb8947d.
+- Emails initiaux : Gmail 50/50, Outlook 50/50, total 100/100, écart 0.
+- Réconciliation finale : BANK-441, BANK-442 et BANK-443 confirmés dans Outlook Envoyés avec pièces jointes.
+- Retours nouveaux : 0 campagne ; 1 promotion Gmail hors campagne ignorée (1a0a58630fd88d25).
+- Files dues : 0 remerciement après refus, 0 demande manuelle, 0 FU1/FU2 email.
+- LinkedIn planifié : 7 actions préparées, 0 action externe (1 ouverture, 3 FU1, 3 invitations).
+- Compteur Outlook tous types corrigé de 59 à 60 par réconciliation des sous-compteurs.
+- Résultat : DAILY_INITIAL_EMAIL_TARGET_COMPLETED_LINKEDIN_BATCH_PREPARED.
