@@ -1232,3 +1232,5 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-211|gmail|initial_email|christophe.couchi@bpce.fr`.
 - Preuve Envoyés : `1a0a4493ba671d3a`, fil `1a0a4493ba671d3a`.
 - Résultat : `SENT_CONFIRMED`.
+
+- 2026-09-15 10:56 Europe/Paris — Contrôle LinkedIn planifié, lecture seule : politique v2.0 vérifiée; session authentifiée; aucune nouvelle réponse humaine ni refus de campagne; Anass Barrahhou observé comme nouvelle relation mais absent du registre (hors campagne, aucune action); BANK-066 reste prêt pour un envoi supervisé; aucun message ni invitation envoyé; page ouverte par l’exécution refermée.
