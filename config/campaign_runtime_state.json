@@ -7379,7 +7379,7 @@
       "campaign_human_replies_confirmed": 2,
       "campaign_initial_messages_confirmed": 11,
       "captcha_or_platform_warning": false,
-      "checked_at": "2026-09-16T00:38:27+02:00",
+      "checked_at": "2026-09-16T01:17:59+02:00",
       "deferred_initial_messages": [
         "BANK-144",
         "BANK-052"
@@ -7957,11 +7957,11 @@
       "proof": "LinkedIn alert: Invitation envoyée à Abou.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-16T00:38:27+02:00",
+    "last_preflight_at": "2026-09-16T01:17:59+02:00",
     "last_preflight_result": {
       "authenticated": true,
       "blocker": null,
-      "checked_at": "2026-09-16T00:38:27+02:00",
+      "checked_at": "2026-09-16T01:17:59+02:00",
       "deferred": [
         "BANK-144",
         "BANK-052"
@@ -7991,17 +7991,17 @@
         "BANK-052"
       ],
       "stop_reason": "SCHEDULED_READ_CLASSIFY_PREPARE_AFTER_DAILY_CUTOFF",
-      "trace_id": "LINKEDIN_CONTROL_20260916_003827",
+      "trace_id": "LINKEDIN_CONTROL_20260916_011759",
       "unread_campaign_conversations": 0,
       "unread_outside_campaign_old": 3
     },
-    "last_reconciled_at": "2026-09-16T00:38:27+02:00",
+    "last_reconciled_at": "2026-09-16T01:17:59+02:00",
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": null,
       "browser_pages_closed": 1,
       "browser_pages_opened": 1,
-      "checked_at": "2026-09-16T00:38:27+02:00",
+      "checked_at": "2026-09-16T01:17:59+02:00",
       "deferred_openings": [
         "BANK-144",
         "BANK-052"
@@ -8032,7 +8032,7 @@
         "BANK-066"
       ],
       "result": "NO_CHANGE_SIX_ACTIONS_PREPARED_THREE_INVITATIONS_HELD_EMAIL2",
-      "trace_id": "LINKEDIN_CONTROL_20260916_003827"
+      "trace_id": "LINKEDIN_CONTROL_20260916_011759"
     },
     "non_campaign_connections_observed": [
       {
@@ -9312,6 +9312,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T01:05:37+02:00",
+  "updated_at": "2026-09-16T01:17:59+02:00",
   "version": "2.0"
 }
