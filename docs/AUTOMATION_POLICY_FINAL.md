@@ -119,7 +119,7 @@ Avant chaque relance, contrôler les deux boîtes, le fil LinkedIn associé et G
 | Réponse humaine positive | Arrêt de toutes les relances ; notification prioritaire ; action humaine suivante |
 | Entretien / proposition d’appel | Arrêt de toutes les relances ; notification immédiate |
 | Réponse humaine neutre | Arrêt de toutes les relances ; classification et notification |
-| Réponse humaine négative / refus | Fermeture définitive multicanale |
+| Réponse humaine négative / refus | Fermeture définitive multicanale ; réponse de remerciement unique dans le même fil si le refus provient d’un email et n’exprime pas une opposition à tout nouveau contact |
 | Redirection humaine | Arrêt du contact initial ; nouveau destinataire seulement si identité et adresse exactes sont vérifiables |
 | Absence automatique avec date | Suspension jusqu’au prochain jour ouvré après la date de retour |
 | Absence automatique sans date | Suspension pendant cinq jours ouvrés, puis nouveau contrôle du fil |
@@ -133,6 +133,26 @@ Avant chaque relance, contrôler les deux boîtes, le fil LinkedIn associé et G
 | Indéterminé | Aucune action irréversible ; revue requise |
 
 Une réponse automatique ou un rebond ne compte jamais comme réponse humaine. Le taux global de rebond ne suspend pas la campagne, mais il doit être mesuré et signalé. Les autres contacts ne continuent que s’ils satisfont individuellement la règle d’adresse vérifiée.
+
+### Réponse de remerciement après un refus humain par email
+
+Après un refus humain reçu par email, toutes les relances automatiques restent définitivement arrêtées. Envoyer néanmoins une seule réponse de courtoisie, depuis la même boîte et dans le même fil, sans pièce jointe, CC ni CCI, sous réserve des plafonds civil et glissant et d’un verrou idempotent acquis.
+
+Ne pas envoyer cette réponse si le destinataire demande explicitement à ne plus être contacté, si l’adresse est automatisée ou `no-reply`, si le fil ou l’identité est ambigu, si un envoi identique existe déjà ou si l’état d’envoi est incertain. Une réponse de courtoisie ne rouvre jamais la séquence.
+
+Clé d’idempotence : `contact_id + email + refusal_thanks + thread_id`.
+
+Modèle exact validé le 15 septembre 2026 :
+
+Bonjour [Prénom],
+
+Merci pour votre retour et pour le temps accordé à ma démarche.
+
+Si vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.
+
+Bien cordialement,
+
+Yann-Emmanuel BROU
 
 ## 8. LinkedIn
 
