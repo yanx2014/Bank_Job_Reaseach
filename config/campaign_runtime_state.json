@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:43:44.016+02:00",
+  "updated_at": "2026-09-15T10:44:30.439+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -20,12 +20,12 @@
   },
   "today": {
     "date": "2026-09-15",
-    "email_sent_gmail": 23,
+    "email_sent_gmail": 24,
     "email_sent_outlook": 3,
     "linkedin_invitations_sent": 2,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 15,
+    "unique_contacts_approached": 16,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 3,
@@ -35,7 +35,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "email_followups_sent_gmail": 8,
     "email_followups_sent_outlook": 1,
-    "email_initial_sent_gmail": 15,
+    "email_initial_sent_gmail": 16,
     "email_initial_sent_outlook": 0
   },
   "linkedin": {
@@ -1700,6 +1700,17 @@
         "confirmed_at": "2026-09-15T10:43:05.000+02:00",
         "message_id": "1a0a43bebcf3762a",
         "source": "LIVE_SEND_AND_GMAIL_SENT_THREAD_PROOF"
+      },
+      {
+        "contact_id": "BANK-123",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a43c88a02aaec",
+        "recipient": "kevin.boissel@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-15T10:43:45+02:00",
+        "message_id": "1a0a43c88a02aaec",
+        "source": "GMAIL_SENT_RECONCILIATION_AFTER_TRANSIENT_STATE_READ_FAILURE"
       }
     ],
     "refusal_thank_you": [
@@ -2178,14 +2189,18 @@
         "channel": "gmail",
         "sequence_step": "initial_email",
         "lock_key": "BANK-123|gmail|initial_email|kevin.boissel@natixis.com",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-15T10:43:44.016+02:00",
-        "lease_expires_at": "2026-09-15T11:05:44.017+02:00",
+        "lease_expires_at": null,
         "eligibility": {
           "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
           "email_status": "À vérifier",
           "email_confidence": "Moyen"
-        }
+        },
+        "sent_at": "2026-09-15T10:43:45+02:00",
+        "sent_message_id": "1a0a43c88a02aaec",
+        "thread_id": "1a0a43c88a02aaec",
+        "sent_folder_confirmed": true
       }
     ],
     "linkedin_invitations": [
@@ -4273,9 +4288,9 @@
     "rolling_24h_limit_enabled": false,
     "civil_day_limit_enabled": false,
     "outbound_observed_at_reservation": {
-      "gmail": 23,
+      "gmail": 24,
       "outlook": 3,
-      "combined": 26,
+      "combined": 27,
       "observed_at": "2026-09-15T10:43:06.692+02:00"
     },
     "last_direct_reconciliation": {
@@ -4404,13 +4419,13 @@
     "gmail_limit": 50,
     "outlook_limit": 50,
     "combined_limit": 100,
-    "gmail_initial_confirmed": 15,
+    "gmail_initial_confirmed": 16,
     "outlook_initial_confirmed": 0,
-    "combined_initial_confirmed": 15,
+    "combined_initial_confirmed": 16,
     "remaining": {
-      "gmail": 35,
+      "gmail": 34,
       "outlook": 50,
-      "combined": 85
+      "combined": 84
     },
     "excludes": [
       "FU1",
@@ -4443,6 +4458,14 @@
         "IDENTITY_MISMATCH",
         "INVALID_EMAIL_SYNTAX"
       ]
+    }
+  ],
+  "recovery_actions": [
+    {
+      "at": "2026-09-15T10:44:30.439+02:00",
+      "key": "BANK-123_GMAIL_INITIAL_TRANSIENT_STATE_READ_RECOVERY",
+      "result": "SENT_CONFIRMED_FROM_SENT_FOLDER",
+      "message_id": "1a0a43c88a02aaec"
     }
   ]
 }
