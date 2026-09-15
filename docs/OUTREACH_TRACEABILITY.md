@@ -1212,3 +1212,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-208|gmail|initial_email|aristide.buirette@protiviti.com`.
 - Preuve Envoyés : `1a0a44802644380c`, fil `1a0a44802644380c`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:56 Europe/Paris — Gmail initial BANK-209
+
+- Contact : BANK-209 — Aurélie SAR — `aurelie.sar@bpce.fr`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf`.
+- Clé : `BANK-209|gmail|initial_email|aurelie.sar@bpce.fr`.
+- Preuve Envoyés : `1a0a4489d088a01c`, fil `1a0a4489d088a01c`.
+- Résultat : `SENT_CONFIRMED`.
