@@ -1023,3 +1023,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-116|gmail|initial_email|etienne.cado@natixis.com`.
 - Preuve Envoyés : `1a0a4384ef546f69`, fil `1a0a4384ef546f69`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:39 Europe/Paris — Gmail initial BANK-118
+
+- Contact : BANK-118 — Florence Katz — `florence.katz@natixis.com`; identité concordante avec le registre.
+- Éligibilité : adresse non vide et syntaxiquement valide ; `À vérifier/Moyen` accepté conformément à la suppression du filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf`, sans CC ni CCI.
+- Clé : `BANK-118|gmail|initial_email|florence.katz@natixis.com`.
+- Preuve Envoyés : `1a0a438f00a03e36`, fil `1a0a438f00a03e36`.
+- Résultat : `SENT_CONFIRMED`.
