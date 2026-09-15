@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T19:32:47+02:00",
+  "updated_at": "2026-09-15T19:32:00+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -7579,7 +7579,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T18:28:57+02:00",
+    "checked_at": "2026-09-15T19:32:00+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -7595,17 +7595,17 @@
       "BNP Paribas": 3774,
       "BPCE/Natixis": 1575,
       "Crédit Agricole - risques": 67,
-      "Société Générale": 1077,
+      "Société Générale": 1084,
       "Crédit Mutuel Arkéa": 123
     },
     "notes": {
-      "BNP Paribas": "Quatre nouvelles références visibles et classées: deux postes au Luxembourg, un poste data en Inde et un stage à Levallois-Perret; aucune admissible.",
-      "BPCE/Natixis": "Catalogue disponible à 1575 offres. Cinq nouvelles références visibles et classées. La seule nouvelle fiche CDI en Île-de-France, Conseiller Financier CEIDF, a été analysée intégralement et rejetée car entièrement commerciale; les autres échouent sur contrat, géographie ou famille.",
-      "Crédit Agricole": "Catalogue risques stable à 67 offres; aucune nouvelle référence.",
-      "Société Générale": "Catalogue stable à 1077 offres; aucune nouvelle référence.",
-      "Crédit Mutuel Arkéa": "Catalogue stable à 123 offres; aucune nouvelle référence."
+      "BNP Paribas": "Catalogue stable à 3774 offres; aucune nouvelle référence non enregistrée.",
+      "BPCE/Natixis": "Catalogue disponible à 1575 offres. Les nouvelles fiches visibles IT Data Architect et Chef de projets Etudes & Prospective sont déjà au registre et restent rejetées après lecture complète (respectivement 10 ans et environ 7 ans d'expérience); aucune nouvelle référence non enregistrée.",
+      "Crédit Agricole": "Catalogue risques stable à 67 offres; aucune nouvelle référence non enregistrée.",
+      "Société Générale": "Catalogue à 1084 offres. Les références nouvellement visibles sont déjà classées dans le registre; aucune offre admissible non enregistrée.",
+      "Crédit Mutuel Arkéa": "Catalogue stable à 123 offres; aucune nouvelle référence non enregistrée."
     },
-    "newly_classified_and_persisted": 9,
+    "newly_classified_and_persisted": 0,
     "admissible_new_offers": [],
     "significant_blocker": null,
     "notification": "NONE_NO_ADMISSIBLE_NO_BLOCKER",
