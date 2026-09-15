@@ -1092,3 +1092,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-128|gmail|initial_email|narjess.cheikh@natixis.com`.
 - Preuve Envoyés : `1a0a43fadeabbdb7`, fil `1a0a43fadeabbdb7`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:47 Europe/Paris — Gmail initial BANK-129
+
+- Contact : BANK-129 — Nelly Carlin — `nelly.carlin@natixis.com`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`, sans CC ni CCI.
+- Clé : `BANK-129|gmail|initial_email|nelly.carlin@natixis.com`.
+- Preuve Envoyés : `1a0a44053c75b396`, fil `1a0a44053c75b396`.
+- Résultat : `SENT_CONFIRMED`.
