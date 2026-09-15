@@ -1408,3 +1408,6 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 <!-- OUTLOOK_INITIAL_BANK-423_20260915 -->
 - 2026-09-15T14:15:25Z — BANK-423 : email initial Outlook confirmé à poels@societegenerale.fr. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
+
+<!-- OUTLOOK_INITIAL_BANK-425_20260915 -->
+- 2026-09-15T14:16:14Z — BANK-425 : email initial Outlook confirmé à karine.hazard@socgen.com. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
