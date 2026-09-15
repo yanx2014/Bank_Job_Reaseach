@@ -1432,3 +1432,6 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- OUTLOOK_INITIAL_BANK-408_20260915 -->
 - 2026-09-15T12:26:06Z — BANK-408 / outlook / initial_email : SENT_CONFIRMED ; destinataire christine.balan@socgen.com ; objet « Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU » ; CV `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf` ; preuve `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps1AAAA`.
+
+<!-- OUTLOOK_INITIAL_BANK-409_20260915 -->
+- 2026-09-15T12:26:55Z — BANK-409 / outlook / initial_email : SENT_CONFIRMED ; destinataire christine.lecart@socgen.com ; objet « Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU » ; CV `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf` ; preuve `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps2AAAA`.
