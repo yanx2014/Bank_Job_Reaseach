@@ -1,14 +1,14 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T12:32:45+02:00",
+  "updated_at": "2026-09-15T12:44:04+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
     "status": "OPEN",
     "opened": true,
-    "observed_initial_emails": 126,
-    "confirmed_hard_bounces": 18,
-    "hard_bounce_rate": 0.143,
+    "observed_initial_emails": 154,
+    "confirmed_hard_bounces": 21,
+    "hard_bounce_rate": 0.136,
     "global_pause_on_hard_bounce_rate": false,
     "continue_regardless_of_invalid_email_count": true,
     "behavior": "Les emails initiaux sont autorisés pour toute adresse non vide et syntaxiquement valide du registre, quel que soit Statut email ou Confiance email. Un rebond permanent arrête uniquement l’adresse concernée et la bascule vers LinkedIn sans doublon.",
@@ -30,13 +30,20 @@
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 3,
     "outlook_human_replies_confirmed": 2,
-    "outlook_hard_bounces_confirmed": 1,
-    "outlook_automatic_absences_confirmed": 1,
+    "outlook_hard_bounces_confirmed": 4,
+    "outlook_automatic_absences_confirmed": 2,
     "refusal_thank_you_sent_outlook": 2,
     "email_followups_sent_gmail": 8,
     "email_followups_sent_outlook": 8,
     "email_initial_sent_gmail": 50,
-    "email_initial_sent_outlook": 18
+    "email_initial_sent_outlook": 18,
+    "gmail_human_replies_confirmed": 3,
+    "gmail_human_refusals_confirmed": 1,
+    "gmail_redirections_confirmed": 2,
+    "gmail_automatic_absences_confirmed": 2,
+    "gmail_temporary_bounces_confirmed": 1,
+    "outlook_temporary_bounces_confirmed": 5,
+    "outlook_indeterminate_delivery_failures": 3
   },
   "linkedin": {
     "status": "ACTIVE_RECONCILED",
@@ -424,6 +431,36 @@
         "invitation_confirmed_at": "2026-09-15T10:27:00+02:00",
         "proof": "Profil exact affiché avec statut En attente.",
         "reconciliation_source": "LIVE_PENDING_RECONCILIATION"
+      },
+      {
+        "contact_id": "BANK-319",
+        "name": "François Bourgade",
+        "email": "francoisbourgade@credit-agricole.net",
+        "profile_url": "https://www.linkedin.com/in/fran%C3%A7ois-bourgade-292a0727/",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsNAAAA",
+        "source": "outlook_permanent_bounce",
+        "added_at": "2026-09-15T12:44:04+02:00",
+        "status": "QUEUED_FOR_INVITATION"
+      },
+      {
+        "contact_id": "BANK-329",
+        "name": "Ludovic PRUVOST",
+        "email": "ludovicpruvost@credit-agricole.net",
+        "profile_url": "https://www.linkedin.com/in/ludovic-pruvost-4b349029/",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsTAAAA",
+        "source": "outlook_permanent_bounce",
+        "added_at": "2026-09-15T12:44:04+02:00",
+        "status": "QUEUED_FOR_INVITATION"
+      },
+      {
+        "contact_id": "BANK-326",
+        "name": "Jedidia Misanasolo",
+        "email": "jedidiamisanasolo@credit-agricole.net",
+        "profile_url": "https://www.linkedin.com/in/jedidia-misanasolo-319615198/",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA",
+        "source": "outlook_permanent_bounce",
+        "added_at": "2026-09-15T12:44:04+02:00",
+        "status": "QUEUED_FOR_INVITATION"
       }
     ],
     "remainder_automation": {
@@ -2415,6 +2452,16 @@
         "status": "SENT_CONFIRMED",
         "sent_at": "2026-09-15T09:42:47+02:00",
         "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsXAAAA"
+      },
+      {
+        "lock_key": "BANK-009|gmail|refusal_thanks|1a08f5168dceece0",
+        "contact_id": "BANK-009",
+        "channel": "gmail",
+        "thread_id": "1a08f5168dceece0",
+        "source_message_id": "1a0a443fe634393e",
+        "status": "SKIPPED_MANUAL_REPLY_ALREADY_SENT",
+        "manual_reply_message_id": "1a0a451c642370be",
+        "checked_at": "2026-09-15T12:44:04+02:00"
       }
     ],
     "email_followups": [
@@ -4107,37 +4154,34 @@
     ]
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a0a3f5bcc36d630",
-    "outlook_last_processed_received_at": "2026-09-15T07:59:19Z",
+    "gmail_last_processed_message_id": "1a0a4a1939cfbae9",
+    "outlook_last_processed_received_at": "2026-09-15T10:24:36Z",
     "linkedin_last_reconciled_at": "2026-09-15T07:53:31+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsYAAAA",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsVAAAA",
     "gmail_last_processed_history_id": "9093159"
   },
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-15T10:07:25+02:00",
+    "checked_at": "2026-09-15T12:44:04+02:00",
     "policy_version": "2.0",
-    "window_start_exclusive": "2026-09-15T06:24:51Z",
-    "provider_items_after_cursor": 4,
-    "inbound_messages_examined": 1,
-    "self_sent_items_excluded": 3,
-    "campaign_related_returns": 0,
+    "window_start_exclusive": "2026-09-15T07:59:19Z",
+    "provider_items_after_cursor": 39,
+    "inbound_messages_examined": 13,
+    "self_sent_items_excluded": 26,
+    "campaign_related_returns": 12,
     "human_replies": 0,
-    "automatic_absences": 0,
-    "permanent_bounces": 0,
+    "automatic_absences": 1,
+    "permanent_bounces": 3,
+    "temporary_bounces": 5,
+    "indeterminate_delivery_failures": 3,
     "excluded_non_campaign_messages": 1,
     "excluded_message_ids": [
-      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDYAAAA"
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsVAAAA"
     ],
-    "self_sent_proof_ids": [
-      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsWAAAA",
-      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsXAAAA",
-      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsYAAAA"
-    ],
-    "cursor_advanced_to": "2026-09-15T07:59:19Z",
-    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsYAAAA",
+    "cursor_advanced_to": "2026-09-15T10:24:36Z",
+    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsVAAAA",
     "verification_links_clicked": false,
-    "sequence_effect": "NONE",
-    "result": "NO_SIGNIFICANT_NEW_INBOUND"
+    "sequence_effect": "3_EMAIL_STOPS_9_SUSPENSIONS",
+    "result": "12_CAMPAIGN_RETURNS_CLASSIFIED"
   },
   "daily_reconciliation_last": {
     "checked_at": "2026-09-14T13:36:30+02:00",
@@ -4946,6 +4990,130 @@
       "linkedin_effect": "QUEUED_WITHOUT_DUPLICATE",
       "verification_links_clicked": false,
       "classified_at": "2026-09-15T09:49:00+02:00"
+    },
+    {
+      "message_id": "1a0a48daecf49435",
+      "thread_id": "1a0a435432b125cd",
+      "contact_id": "BANK-106",
+      "name": "Blaise Boucomont",
+      "email": "blaise.boucomont@natixis.com",
+      "received_at": "2026-09-15T10:11:59Z",
+      "classification": "REDIRECTION_MANUAL_REQUIRED",
+      "taxonomy_label": "redirection humaine",
+      "human": true,
+      "evidence": {
+        "diagnostic": "Équipe sans recrutement; orientation vers des équipes IT de transformation et data.",
+        "subject": "RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "STOP_ALL_CHANNEL_FOLLOWUPS",
+      "automatic_reply_effect": "NONE_MANUAL_HANDLING_REQUIRED",
+      "event_id": "gmail_reconciliation:1a0a48daecf49435",
+      "observed_at": "2026-09-15T12:44:04+02:00",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "message_id": "1a0a443fe634393e",
+      "thread_id": "1a08f5168dceece0",
+      "contact_id": "BANK-009",
+      "name": "Kevin Khammy",
+      "email": "kevin.khammy@bnpparibas.com",
+      "received_at": "2026-09-15T08:51:41Z",
+      "classification": "REFUS",
+      "taxonomy_label": "refus humain explicite",
+      "human": true,
+      "evidence": {
+        "diagnostic": "Aucun poste externe ouvert; CV conservé si la situation ou d’autres équipes évoluent.",
+        "subject": "RE: [EXTERNAL] Candidature spontanée – Analyste risques opérationnels – Yann-Emmanuel BROU",
+        "manual_reply_message_id": "1a0a451c642370be"
+      },
+      "sequence_effect": "STOP_ALL_CHANNEL_FOLLOWUPS",
+      "refusal_thank_you_effect": "SKIPPED_MANUAL_REPLY_ALREADY_SENT",
+      "event_id": "gmail_reconciliation:1a0a443fe634393e",
+      "observed_at": "2026-09-15T12:44:04+02:00",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "message_id": "1a0a438b77077233",
+      "thread_id": "1a0a4340808e96ae",
+      "contact_id": "BANK-103",
+      "name": "Arnaud Poullaouec",
+      "email": "arnaud.poullaouec@natixis.com",
+      "received_at": "2026-09-15T08:39:24Z",
+      "classification": "REDIRECTION_MANUAL_REQUIRED",
+      "taxonomy_label": "redirection humaine",
+      "human": true,
+      "evidence": {
+        "diagnostic": "Aucun recrutement prévu; orientation vers la RH via le site BPCE.",
+        "subject": "RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "STOP_ALL_CHANNEL_FOLLOWUPS",
+      "automatic_reply_effect": "NONE_MANUAL_HANDLING_REQUIRED",
+      "event_id": "gmail_reconciliation:1a0a438b77077233",
+      "observed_at": "2026-09-15T12:44:04+02:00",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "message_id": "1a0a459d21a224b1",
+      "thread_id": "1a0a459d21a224b1",
+      "contact_id": "BANK-234",
+      "name": "Ronan Chambe",
+      "email": "ronan.chambe@bpce.fr",
+      "received_at": "2026-09-15T09:15:42Z",
+      "classification": "ABSENCE_AUTOMATIQUE",
+      "taxonomy_label": "absence automatique avec date",
+      "human": false,
+      "evidence": {
+        "diagnostic": "Absent jusqu’au 15 septembre inclus; réponse annoncée au retour.",
+        "explicit_return_date": "2026-09-15"
+      },
+      "sequence_effect": "SUSPEND_UNTIL_NEXT_BUSINESS_DAY_AFTER_RETURN",
+      "event_id": "gmail_reconciliation:1a0a459d21a224b1",
+      "observed_at": "2026-09-15T12:44:04+02:00",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "message_id": "1a0a438867257fa5",
+      "thread_id": "1a0a4384ef546f69",
+      "contact_id": "BANK-116",
+      "name": "Etienne CADO",
+      "email": "etienne.cado@natixis.com",
+      "received_at": "2026-09-15T08:39:17Z",
+      "classification": "BOUNCE_TEMPORAIRE",
+      "taxonomy_label": "rebond temporaire",
+      "human": false,
+      "evidence": {
+        "diagnostic": "Recipient mailbox is full; provider asks to retry later.",
+        "subject": "Undeliverable: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "SUSPEND_48_HOURS",
+      "event_id": "gmail_reconciliation:1a0a438867257fa5",
+      "observed_at": "2026-09-15T12:44:04+02:00",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "message_id": "1a0a438056bcb393",
+      "thread_id": "1a0a438056bcb393",
+      "contact_id": "BANK-113",
+      "name": "David GUILLAUMIN",
+      "email": "david.guillaumin@natixis.com",
+      "received_at": "2026-09-15T08:38:45Z",
+      "classification": "ABSENCE_AUTOMATIQUE",
+      "taxonomy_label": "absence automatique avec date",
+      "human": false,
+      "evidence": {
+        "diagnostic": "Retour annoncé le 21 septembre.",
+        "explicit_return_date": "2026-09-21"
+      },
+      "sequence_effect": "SUSPEND_UNTIL_NEXT_BUSINESS_DAY_AFTER_RETURN",
+      "event_id": "gmail_reconciliation:1a0a438056bcb393",
+      "observed_at": "2026-09-15T12:44:04+02:00",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-15T12:44:04+02:00"
     }
   ],
   "email_sequence_stops": [
@@ -5087,6 +5255,57 @@
       "reason": "PERMANENT_BOUNCE_RECIPIENT_NOT_FOUND",
       "return_message_id": "1a08f639b9881282",
       "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-106",
+      "channel": "all",
+      "stopped_at": "2026-09-15T12:44:04+02:00",
+      "reason": "HUMAN_REPLY_REDIRECTION",
+      "return_message_id": "1a0a48daecf49435",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-009",
+      "channel": "all",
+      "stopped_at": "2026-09-15T12:44:04+02:00",
+      "reason": "HUMAN_REPLY_REFUSAL",
+      "return_message_id": "1a0a443fe634393e",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-103",
+      "channel": "all",
+      "stopped_at": "2026-09-15T12:44:04+02:00",
+      "reason": "HUMAN_REPLY_REDIRECTION",
+      "return_message_id": "1a0a438b77077233",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-319",
+      "channel": "email",
+      "stopped_at": "2026-09-15T12:44:04+02:00",
+      "reason": "PERMANENT_BOUNCE_RECIPIENT_NOT_FOUND",
+      "return_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsNAAAA",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-329",
+      "channel": "email",
+      "stopped_at": "2026-09-15T12:44:04+02:00",
+      "reason": "PERMANENT_BOUNCE_RECIPIENT_NOT_FOUND",
+      "return_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsTAAAA",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-326",
+      "channel": "email",
+      "stopped_at": "2026-09-15T12:44:04+02:00",
+      "reason": "PERMANENT_BOUNCE_RECIPIENT_NOT_FOUND",
+      "return_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA",
+      "all_future_email_followups_cancelled": true
     }
   ],
   "gmail_daily_reconciliation_scan": {
@@ -5153,37 +5372,33 @@
     "note": "Message réel récupéré et exclu comme hors campagne. Aucun lien ouvert et aucune séquence ou métrique de campagne modifiée."
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-15T08:54:37+02:00",
+    "checked_at": "2026-09-15T12:44:04+02:00",
     "policy_version": "2.0",
-    "template_sha": "bfed99701928ed0e07dc31fa06e6c4feea7095b7",
     "reconciliation": {
       "gmail_checked": true,
       "outlook_checked": true,
-      "new_human_replies": 2,
-      "new_permanent_bounces": 1,
-      "new_automatic_absences": 1,
+      "new_human_replies": 3,
+      "new_permanent_bounces": 3,
+      "new_automatic_absences": 3,
+      "new_temporary_bounces": 6,
+      "new_indeterminate_delivery_failures": 3,
       "verification_links_clicked": false
     },
+    "pending_refusal_thank_you": 0,
+    "pending_manual_request_followups": 0,
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
       "total": 0
     },
-    "next_due_at": "2026-09-15T09:33:51+02:00",
-    "capacity_reservations": {
-      "window_start": "2026-09-15T08:20:00+02:00",
-      "window_end": "2026-09-16T08:20:00+02:00",
-      "gmail_fu1_candidates": 10,
-      "outlook_fu1_candidates": 8,
-      "reserved_for_followups_before_new_contacts": true,
-      "note": "La fenêtre est réinitialisée à 08:20. Aucun compteur civil ou glissant distinct. Réconciliation live obligatoire avant envoi."
-    },
     "sent": {
+      "refusal_thank_you": 0,
+      "manual_request_followup": 0,
       "follow_up_1": 0,
       "follow_up_2": 0
     },
     "idempotency_locks_acquired": [],
-    "result": "RETURNS_RECONCILED_NO_FOLLOWUP_DUE_YET"
+    "result": "RETURNS_RECONCILED_NO_FOLLOWUP_DUE"
   },
   "email_redirections": [
     {
@@ -5200,6 +5415,32 @@
       "sent_at": "2026-09-14T09:46:11Z",
       "all_future_email_followups_cancelled": true,
       "followup_block_reason": "HUMAN_REPLY_PRESENT_IN_ORIGINAL_THREAD"
+    },
+    {
+      "contact_id": "BANK-106",
+      "original_name": "Blaise Boucomont",
+      "original_email": "blaise.boucomont@natixis.com",
+      "source_message_id": "1a0a48daecf49435",
+      "source_thread_id": "1a0a435432b125cd",
+      "received_at": "2026-09-15T10:11:59Z",
+      "status": "PENDING_MANUAL_HANDLING",
+      "orientation": "Équipes IT transformation et data chez Natixis CIB",
+      "automatic_outbound_allowed": false,
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-103",
+      "original_name": "Arnaud Poullaouec",
+      "original_email": "arnaud.poullaouec@natixis.com",
+      "source_message_id": "1a0a438b77077233",
+      "source_thread_id": "1a0a4340808e96ae",
+      "received_at": "2026-09-15T08:39:24Z",
+      "status": "PENDING_MANUAL_HANDLING",
+      "orientation": "RH via le site BPCE",
+      "automatic_outbound_allowed": false,
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true
     }
   ],
   "outlook_initial_sent_reconciliation": {
@@ -5366,6 +5607,36 @@
       "source": "gmail_permanent_bounce",
       "added_at": "2026-09-15T09:49:00+02:00",
       "status": "QUEUED_FOR_INVITATION"
+    },
+    {
+      "contact_id": "BANK-319",
+      "name": "François Bourgade",
+      "email": "francoisbourgade@credit-agricole.net",
+      "profile_url": "https://www.linkedin.com/in/fran%C3%A7ois-bourgade-292a0727/",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsNAAAA",
+      "source": "outlook_permanent_bounce",
+      "added_at": "2026-09-15T12:44:04+02:00",
+      "status": "QUEUED_FOR_INVITATION"
+    },
+    {
+      "contact_id": "BANK-329",
+      "name": "Ludovic PRUVOST",
+      "email": "ludovicpruvost@credit-agricole.net",
+      "profile_url": "https://www.linkedin.com/in/ludovic-pruvost-4b349029/",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsTAAAA",
+      "source": "outlook_permanent_bounce",
+      "added_at": "2026-09-15T12:44:04+02:00",
+      "status": "QUEUED_FOR_INVITATION"
+    },
+    {
+      "contact_id": "BANK-326",
+      "name": "Jedidia Misanasolo",
+      "email": "jedidiamisanasolo@credit-agricole.net",
+      "profile_url": "https://www.linkedin.com/in/jedidia-misanasolo-319615198/",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA",
+      "source": "outlook_permanent_bounce",
+      "added_at": "2026-09-15T12:44:04+02:00",
+      "status": "QUEUED_FOR_INVITATION"
     }
   ],
   "email_initial_automations": {
@@ -5467,6 +5738,119 @@
         "Campagne/Absence automatique",
         "Campagne/Redirection"
       ]
+    },
+    {
+      "contact_id": "BANK-234",
+      "channel": "gmail",
+      "reason": "AUTOMATIC_ABSENCE",
+      "source_message_id": "1a0a459d21a224b1",
+      "received_at": "2026-09-15T09:15:42Z",
+      "explicit_return_date": "2026-09-15",
+      "followups_resume_on": "2026-09-16",
+      "human_reply": false
+    },
+    {
+      "contact_id": "BANK-113",
+      "channel": "gmail",
+      "reason": "AUTOMATIC_ABSENCE",
+      "source_message_id": "1a0a438056bcb393",
+      "received_at": "2026-09-15T08:38:45Z",
+      "explicit_return_date": "2026-09-21",
+      "followups_resume_on": "2026-09-22",
+      "human_reply": false
+    },
+    {
+      "contact_id": "BANK-116",
+      "channel": "gmail",
+      "reason": "TEMPORARY_BOUNCE_MAILBOX_FULL",
+      "source_message_id": "1a0a438867257fa5",
+      "received_at": "2026-09-15T08:39:17Z",
+      "followups_resume_on": "2026-09-17T10:39:17Z",
+      "human_reply": false
+    },
+    {
+      "contact_id": "BANK-317",
+      "channel": "outlook",
+      "reason": "AUTOMATIC_ABSENCE_NO_DATE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDaAAAA",
+      "received_at": "2026-09-15T09:41:24Z",
+      "followups_resume_on": "2026-09-23",
+      "human_reply": false
+    },
+    {
+      "contact_id": "BANK-321",
+      "channel": "outlook",
+      "reason": "TEMPORARY_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsOAAAA",
+      "received_at": "2026-09-15T09:43:38Z",
+      "followups_resume_on": "2026-09-17T09:43:38.000Z",
+      "human_reply": false
+    },
+    {
+      "contact_id": "BANK-323",
+      "channel": "outlook",
+      "reason": "TEMPORARY_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsPAAAA",
+      "received_at": "2026-09-15T09:45:25Z",
+      "followups_resume_on": "2026-09-17T09:45:25.000Z",
+      "human_reply": false
+    },
+    {
+      "contact_id": "BANK-325",
+      "channel": "outlook",
+      "reason": "TEMPORARY_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsQAAAA",
+      "received_at": "2026-09-15T09:46:18Z",
+      "followups_resume_on": "2026-09-17T09:46:18.000Z",
+      "human_reply": false
+    },
+    {
+      "contact_id": "BANK-327",
+      "channel": "outlook",
+      "reason": "TEMPORARY_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsRAAAA",
+      "received_at": "2026-09-15T09:48:00Z",
+      "followups_resume_on": "2026-09-17T09:48:00.000Z",
+      "human_reply": false
+    },
+    {
+      "contact_id": "BANK-332",
+      "channel": "outlook",
+      "reason": "TEMPORARY_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsSAAAA",
+      "received_at": "2026-09-15T09:49:49Z",
+      "followups_resume_on": "2026-09-17T09:49:49.000Z",
+      "human_reply": false
+    },
+    {
+      "contact_id": "BANK-316",
+      "channel": "outlook",
+      "reason": "INDETERMINATE_DELIVERY_FAILURE_REVIEW_REQUIRED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDZAAAA",
+      "received_at": "2026-09-15T09:40:10Z",
+      "followups_resume_on": null,
+      "human_reply": false,
+      "review_required": true
+    },
+    {
+      "contact_id": "BANK-402",
+      "channel": "outlook",
+      "reason": "INDETERMINATE_DELIVERY_FAILURE_REVIEW_REQUIRED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDbAAAA",
+      "received_at": "2026-09-15T09:53:27Z",
+      "followups_resume_on": null,
+      "human_reply": false,
+      "review_required": true
+    },
+    {
+      "contact_id": "BANK-403",
+      "channel": "outlook",
+      "reason": "INDETERMINATE_DELIVERY_FAILURE_REVIEW_REQUIRED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDcAAAA",
+      "received_at": "2026-09-15T09:54:17Z",
+      "followups_resume_on": null,
+      "human_reply": false,
+      "review_required": true
     }
   ],
   "email_daily_completion_2026_09_14": {
@@ -5891,33 +6275,54 @@
       "provider_status": "RECIPIENT_NOT_FOUND",
       "source_message_id": "1a08f639b9881282",
       "invalidated_at": "2026-09-15T09:49:00+02:00"
+    },
+    {
+      "contact_id": "BANK-319",
+      "email": "francoisbourgade@credit-agricole.net",
+      "status": "PERMANENTLY_INVALID",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsNAAAA",
+      "invalidated_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "contact_id": "BANK-329",
+      "email": "ludovicpruvost@credit-agricole.net",
+      "status": "PERMANENTLY_INVALID",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsTAAAA",
+      "invalidated_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "contact_id": "BANK-326",
+      "email": "jedidiamisanasolo@credit-agricole.net",
+      "status": "PERMANENTLY_INVALID",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA",
+      "invalidated_at": "2026-09-15T12:44:04+02:00"
     }
   ],
   "gmail_classifier_last_run": {
-    "checked_at": "2026-09-15T09:37:39+02:00",
+    "checked_at": "2026-09-15T12:44:04+02:00",
     "policy_version": "2.0",
     "policy_sha": "577ac5bab9b591dd3313e6fc7b83d36e674f9a26",
-    "previous_cursor_message_id": "1a0a3deb1d024009",
-    "previous_cursor_history_id": "9092980",
-    "new_messages_examined": 4,
-    "new_campaign_related": 0,
-    "new_human_replies": 0,
-    "new_human_refusals": 0,
+    "previous_cursor_message_id": "1a0a3f5bcc36d630",
+    "new_messages_examined": 13,
+    "new_campaign_related": 6,
+    "new_human_replies": 3,
+    "new_human_refusals": 1,
+    "new_redirections_manual_required": 2,
     "new_hard_bounces": 0,
-    "new_auto_replies": 0,
+    "new_temporary_bounces": 1,
+    "new_auto_replies": 2,
     "new_indeterminate": 0,
-    "excluded_non_campaign": 4,
+    "excluded_non_campaign": 7,
     "gmail_labels_applied": 0,
     "refusal_thank_you_sent": 0,
     "refusal_thank_you_queued": 0,
+    "refusal_thank_you_skipped_manual_reply_already_sent": 1,
     "external_messages_sent": 0,
-    "result": "NO_NEW_CAMPAIGN_MESSAGES",
-    "excluded_message_ids": [
-      "1a0a3e3e7def8f4f",
-      "1a0a3e830718df82",
-      "1a0a3f27c5b6deb8",
-      "1a0a3f5bcc36d630"
-    ]
+    "cursor_advanced_to_message_id": "1a0a4a1939cfbae9",
+    "result": "CAMPAIGN_RETURNS_CLASSIFIED_NO_OUTBOUND"
   },
   "email_session_0830_last_run": {
     "checked_at": "2026-09-15T10:07:37.840+02:00",
@@ -6055,6 +6460,150 @@
       "classification": "REFUS",
       "sequence_effect": "STOP_ALL_CHANNEL_FOLLOWUPS",
       "proof": "Indique ne pas avoir de poste ouvert à court ou moyen terme."
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDZAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDZAAAA",
+      "contact_id": "BANK-316",
+      "name": "Chafiq ASSISSOU",
+      "email": "assissou@societegenerale.fr",
+      "received_at": "2026-09-15T09:40:10Z",
+      "classification": "REBOND_INDETERMINE",
+      "sequence_effect": "SUSPEND_REVIEW_REQUIRED",
+      "proof": "Notification générique sans code SMTP ni mention d’adresse inexistante.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDaAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDaAAAA",
+      "contact_id": "BANK-317",
+      "name": "Christophe JOURDAN",
+      "email": "christophe.jourdan@ca-cib.com",
+      "received_at": "2026-09-15T09:41:24Z",
+      "classification": "ABSENCE_AUTOMATIQUE",
+      "sequence_effect": "SUSPEND_5_BUSINESS_DAYS",
+      "proof": "Absence sans date de retour; réponse annoncée au retour.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsNAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsNAAAA",
+      "contact_id": "BANK-319",
+      "name": "François Bourgade",
+      "email": "francoisbourgade@credit-agricole.net",
+      "received_at": "2026-09-15T09:43:01Z",
+      "classification": "BOUNCE_DUR",
+      "sequence_effect": "STOP_EMAIL_ONLY_AND_QUEUE_LINKEDIN",
+      "proof": "Adresse introuvable dans le domaine de destination.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsOAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsOAAAA",
+      "contact_id": "BANK-321",
+      "name": "Grégory P.",
+      "email": "gregory.philippe@ca-cib.com",
+      "received_at": "2026-09-15T09:43:38Z",
+      "classification": "BOUNCE_TEMPORAIRE",
+      "sequence_effect": "SUSPEND_48_HOURS",
+      "proof": "Problème de livraison; fournisseur demande de réessayer.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsPAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsPAAAA",
+      "contact_id": "BANK-323",
+      "name": "Ilona Della Giusta",
+      "email": "ilona@ca-cib.com",
+      "received_at": "2026-09-15T09:45:25Z",
+      "classification": "BOUNCE_TEMPORAIRE",
+      "sequence_effect": "SUSPEND_48_HOURS",
+      "proof": "Problème de livraison; fournisseur demande de réessayer.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsQAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsQAAAA",
+      "contact_id": "BANK-325",
+      "name": "Jean Claude Callet",
+      "email": "jeanclaude.c@ca-cib.com",
+      "received_at": "2026-09-15T09:46:18Z",
+      "classification": "BOUNCE_TEMPORAIRE",
+      "sequence_effect": "SUSPEND_48_HOURS",
+      "proof": "Problème de livraison; fournisseur demande de réessayer.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsRAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsRAAAA",
+      "contact_id": "BANK-327",
+      "name": "Josepha Muriel MBOM",
+      "email": "josephamuriel.mbom@ca-cib.com",
+      "received_at": "2026-09-15T09:48:00Z",
+      "classification": "BOUNCE_TEMPORAIRE",
+      "sequence_effect": "SUSPEND_48_HOURS",
+      "proof": "Problème de livraison; fournisseur demande de réessayer.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsSAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsSAAAA",
+      "contact_id": "BANK-332",
+      "name": "Raquel Galarza López",
+      "email": "raquel@ca-cib.com",
+      "received_at": "2026-09-15T09:49:49Z",
+      "classification": "BOUNCE_TEMPORAIRE",
+      "sequence_effect": "SUSPEND_48_HOURS",
+      "proof": "Problème de livraison; fournisseur demande de réessayer.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsTAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsTAAAA",
+      "contact_id": "BANK-329",
+      "name": "Ludovic PRUVOST",
+      "email": "ludovicpruvost@credit-agricole.net",
+      "received_at": "2026-09-15T09:51:07Z",
+      "classification": "BOUNCE_DUR",
+      "sequence_effect": "STOP_EMAIL_ONLY_AND_QUEUE_LINKEDIN",
+      "proof": "Adresse introuvable dans le domaine de destination.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDbAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDbAAAA",
+      "contact_id": "BANK-402",
+      "name": "Adnane Bekkali",
+      "email": "adnane.bekkali@socgen.com",
+      "received_at": "2026-09-15T09:53:27Z",
+      "classification": "REBOND_INDETERMINE",
+      "sequence_effect": "SUSPEND_REVIEW_REQUIRED",
+      "proof": "Notification générique sans code SMTP ni mention d’adresse inexistante.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA",
+      "contact_id": "BANK-326",
+      "name": "Jedidia Misanasolo",
+      "email": "jedidiamisanasolo@credit-agricole.net",
+      "received_at": "2026-09-15T09:53:59Z",
+      "classification": "BOUNCE_DUR",
+      "sequence_effect": "STOP_EMAIL_ONLY_AND_QUEUE_LINKEDIN",
+      "proof": "Adresse introuvable dans le domaine de destination.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
+    },
+    {
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDcAAAA",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDcAAAA",
+      "contact_id": "BANK-403",
+      "name": "Alexandra de Valroger",
+      "email": "devalroger@societegenerale.fr",
+      "received_at": "2026-09-15T09:54:17Z",
+      "classification": "REBOND_INDETERMINE",
+      "sequence_effect": "SUSPEND_REVIEW_REQUIRED",
+      "proof": "Notification générique sans code SMTP ni mention d’adresse inexistante.",
+      "classified_at": "2026-09-15T12:44:04+02:00"
     }
   ],
   "email_session_0930_last_run": {
@@ -6430,5 +6979,42 @@
     "counter_bucket": "manual_request_followups",
     "excluded_from_initial_email_quota": true
   },
-  "pending_manual_request_followups": []
+  "pending_manual_request_followups": [],
+  "email_returns_reconciliation_last": {
+    "checked_at": "2026-09-15T12:44:04+02:00",
+    "policy_version": "2.0",
+    "gmail": {
+      "examined": 13,
+      "campaign_related": 6,
+      "human_replies": 3,
+      "redirections": 2,
+      "automatic_absences": 2,
+      "temporary_bounces": 1
+    },
+    "outlook": {
+      "provider_items_after_cursor": 39,
+      "inbound_examined": 13,
+      "campaign_related": 12,
+      "automatic_absences": 1,
+      "permanent_bounces": 3,
+      "temporary_bounces": 5,
+      "indeterminate": 3
+    },
+    "refusal_thank_you": {
+      "pending_before": 0,
+      "sent": 0,
+      "skipped_manual_reply_already_sent": 1
+    },
+    "manual_request_followups": {
+      "pending": 0,
+      "due": 0,
+      "sent": 0
+    },
+    "candidate_followups": {
+      "due": 0,
+      "sent": 0
+    },
+    "external_messages_sent": 0,
+    "result": "RETURNS_RECONCILED_NO_EMAIL_DUE"
+  }
 }
