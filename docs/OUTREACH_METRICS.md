@@ -901,3 +901,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - FU1 Gmail envoyée et confirmée : **BANK-005 — Avila BREME**.
 - Compteurs fenêtre 08:20–08:20 : Gmail **8 / 50**, Outlook **3 / 50**, combiné **11 / 100**.
 - Capacité restante avant cible de rattrapage 50 : **39**.
+
+
+## 2026-09-15 10:03 — Premier contact Gmail confirmé
+
+- Gmail sortants dans la fenêtre 08:20–08:20 : **8 / 50**.
+- Outlook sortants dans la fenêtre : **3 / 50**.
+- Cumul combiné partagé : **11 / 100**.
+- Premier contact confirmé : **BANK-493 — Thierry Assuied** (`Vérifié/Fort`).
