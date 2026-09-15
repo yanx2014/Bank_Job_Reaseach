@@ -1172,3 +1172,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-137|gmail|initial_email|yassine.hamdi@natixis.com`.
 - Preuve Envoyés : `1a0a4458c05846ea`, fil `1a0a4458c05846ea`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:54 Europe/Paris — Gmail initial BANK-201
+
+- Contact : BANK-201 — Abdelkrim DIAB — `abdelkrim.diab@bpce.fr`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf`.
+- Clé : `BANK-201|gmail|initial_email|abdelkrim.diab@bpce.fr`.
+- Preuve Envoyés : `1a0a446297c84a43`, fil `1a0a446297c84a43`.
+- Résultat : `SENT_CONFIRMED`.
