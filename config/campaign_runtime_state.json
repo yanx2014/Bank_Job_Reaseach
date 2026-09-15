@@ -69,9 +69,9 @@
     "verified_at": "2026-09-15T17:12:00+02:00"
   },
   "bank_job_alerts_last_run": {
-    "admissible_new_offers": [],
-    "application_documents_created": 0,
-    "ats_actions": 0,
+    "checked_at": "2026-09-16T01:35:00+02:00",
+    "policy_version": "2.0",
+    "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
       "BNP Paribas",
       "BPCE",
@@ -87,23 +87,23 @@
       "BNP Paribas": 3771,
       "BPCE/Natixis": 1575,
       "Crédit Agricole - risques": 66,
-      "Crédit Mutuel Arkéa": 123,
-      "Société Générale": 1071
+      "Société Générale": 1084,
+      "Crédit Mutuel Arkéa": 123
     },
-    "checked_at": "2026-09-16T00:19:13+02:00",
-    "mode": "READ_CLASSIFY_PERSIST_ONLY",
-    "newly_classified_and_persisted": 0,
     "notes": {
-      "BNP Paribas": "Catalogue officiel toujours à 3771 offres; aucune nouvelle offre cible publiée ou republiée depuis le passage précédent.",
-      "BPCE/Natixis": "Portail carrière et jeu OpenData officiels accessibles; aucune nouvelle référence cible indexée depuis le passage précédent. Dernier compteur complet confirmé: 1575.",
-      "Crédit Agricole": "Aucune nouvelle offre cible indexée depuis le passage précédent; dernier compteur complet confirmé du catalogue risques: 66.",
-      "Crédit Mutuel Arkéa": "Catalogue officiel stable à 123 offres; les références visibles du 15 septembre sont déjà classées au registre.",
-      "Société Générale": "Page carrière officielle à 1071 offres. Aucune nouvelle offre cible CDI détectée; l'énumération exhaustive du catalogue dynamique reste partielle."
+      "BNP Paribas": "Aucune publication cible datée du 16 septembre détectée sur le site officiel; dernier compteur complet confirmé: 3771.",
+      "BPCE/Natixis": "Portail carrière et jeu OpenData officiels accessibles; aucune nouvelle référence cible indexée. Dernier compteur complet confirmé: 1575.",
+      "Crédit Agricole": "Aucune nouvelle offre cible datée du 16 septembre détectée; dernier compteur complet confirmé du catalogue risques: 66.",
+      "Société Générale": "Page carrière officielle à 1084 offres. Les offres récentes visibles restent des stages ou hors famille cible; aucune nouvelle offre cible CDI. L'énumération exhaustive du catalogue dynamique reste partielle.",
+      "Crédit Mutuel Arkéa": "Catalogue officiel stable à 123 offres. Les références 9072 et 8897 affichées comme republiées le 16 septembre étaient déjà présentes et classées; fonctions commerciales ou de direction hors cible."
     },
+    "newly_classified_and_persisted": 0,
+    "admissible_new_offers": [],
+    "significant_blocker": null,
     "notification": "NONE_NO_ADMISSIBLE_NO_SIGNIFICANT_BLOCKER",
-    "policy_version": "2.0",
-    "registry_sha": "c290674552c551ce4bfbc80021036160e1e16287",
-    "significant_blocker": null
+    "ats_actions": 0,
+    "application_documents_created": 0,
+    "registry_sha": "c290674552c551ce4bfbc80021036160e1e16287"
   },
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "catchup_inventory_preflight": {
@@ -9312,6 +9312,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T01:17:59+02:00",
+  "updated_at": "2026-09-16T01:35:00+02:00",
   "version": "2.0"
 }
