@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T05:06:50+02:00",
+  "updated_at": "2026-09-15T06:51:08+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -2918,7 +2918,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T05:06:50+02:00",
+    "checked_at": "2026-09-15T06:51:08+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -2932,31 +2932,31 @@
       "Natixis"
     ],
     "catalogue_counts": {
-      "bnp_paribas": 3758,
+      "bnp_paribas": 3759,
       "bpce_natixis": 1570,
-      "groupe_credit_agricole": 1184,
+      "groupe_credit_agricole": 1185,
       "societe_generale": 1066,
       "credit_mutuel_arkea": 122
     },
     "catalogue_count_notes": {
-      "bpce_natixis": "Dernier compte confirmé à 04:50; le widget officiel est revenu à Loading après navigation et rechargement à 05:06",
-      "bnp_paribas": "Stable depuis 04:50",
-      "groupe_credit_agricole": "Hausse à 1184; nouvelle référence 2026-115536 classée hors périmètre car située à Shanghai et non junior",
-      "societe_generale": "Stable depuis 04:50",
-      "credit_mutuel_arkea": "Stable depuis 04:50"
+      "bpce_natixis": "Dernier compte confirmé à 04:50; le widget officiel reste sur Loading après deux tentatives bornées à 06:51",
+      "bnp_paribas": "Hausse de 1; nouvelle entrée Head of Equity Derivatives APAC classée hors périmètre car située à Hong Kong et non junior",
+      "groupe_credit_agricole": "Hausse de 1; nouvelle référence 2026-115538 classée hors périmètre car située à Singapour et non junior",
+      "societe_generale": "Stable depuis 05:06",
+      "credit_mutuel_arkea": "Stable depuis 05:06"
     },
-    "newly_classified_and_persisted": 1,
+    "newly_classified_and_persisted": 2,
     "admissible_new_offers": [],
     "significant_blocker": {
       "source": "BPCE/Natixis",
       "status": "DEGRADED_INTERMITTENT",
-      "reason": "Le widget des offres reste sur Loading après deux tentatives bornées; le même incident avait déjà été signalé et le catalogue avait été brièvement vérifiable à 04:50.",
+      "reason": "Le widget des offres reste sur Loading après deux tentatives bornées; incident déjà signalé, sans nouveau symptôme ni extension de portée.",
       "last_confirmed_catalogue_at": "2026-09-15T04:50:43+02:00",
       "last_confirmed_count": 1570,
       "next_action": "Réessayer la lecture au passage suivant sans désactiver la routine"
     },
     "notification": "SKIPPED_DUPLICATE_BLOCKER_NO_NEW_ADMISSIBLE_OFFER",
     "ats_actions": 0,
-    "registry_sha": "bafa3dd1382b2eb1bc0c0aa7459f2a1e956f6dcf"
+    "registry_sha": "88e473eb4829193f4214067c48928a856b0e4d9a"
   }
 }
