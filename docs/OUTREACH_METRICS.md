@@ -1630,3 +1630,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 | Demandes manuelles créées | 0 |
 | Files Email 2 modifiées | 0 |
 | Messages externes envoyés | 0 |
+
+
+<!-- GMAIL_CLASSIFIER_20260915_202600 -->
+## Classification Gmail — 15 septembre 2026 à 20 h 26
+
+- **3 nouveaux messages hors campagne** : deux promotions Jean & Jody (spam) et une newsletter Wing Girl.
+- Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
+- Lecture et journalisation uniquement après l’arrêt quotidien ; aucun envoi, libellé de campagne ou changement de compteur.
+- Curseur Gmail avancé au message `1a0a6481aac8c252`.
