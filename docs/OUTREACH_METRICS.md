@@ -1322,3 +1322,6 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 <!-- OUTLOOK_INITIAL_BANK-405_20260915 -->
 - 2026-09-15T12:24:30Z — Email initial Outlook BANK-405 confirmé pour Angélique Lesourd ; compteur Outlook 20/50, Gmail 50/50, cumul 70/100.
+
+<!-- OUTLOOK_INITIAL_BANK-407_20260915 -->
+- 2026-09-15T12:25:17Z — Email initial Outlook BANK-407 confirmé pour Celine Alwardini ; compteur Outlook 21/50, Gmail 50/50, cumul 71/100.
