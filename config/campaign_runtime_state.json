@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:35:10.640+02:00",
+  "updated_at": "2026-09-15T10:35:46.598+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -1859,6 +1859,22 @@
         "sent_message_id": "1a0a434a43c1648b",
         "thread_id": "1a0a434a43c1648b",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-106",
+        "name": "Blaise Boucomont",
+        "recipient": "blaise.boucomont@natixis.com",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "lock_key": "BANK-106|gmail|initial_email|blaise.boucomont@natixis.com",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T10:35:46.598+02:00",
+        "lease_expires_at": "2026-09-15T10:55:46.598+02:00",
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
+          "email_status": "À vérifier",
+          "email_confidence": "Moyen"
+        }
       }
     ],
     "linkedin_invitations": [
@@ -4062,11 +4078,10 @@
     }
   ],
   "email_initial_last_action": {
-    "checked_at": "2026-09-15T10:35:10.640+02:00",
-    "contact_id": "BANK-104",
-    "status": "SENT_CONFIRMED",
-    "message_id": "1a0a434a43c1648b",
-    "thread_id": "1a0a434a43c1648b"
+    "checked_at": "2026-09-15T10:35:46.598+02:00",
+    "contact_id": "BANK-106",
+    "lock_key": "BANK-106|gmail|initial_email|blaise.boucomont@natixis.com",
+    "status": "RESERVED"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
   "initial_email_quota_window": {
