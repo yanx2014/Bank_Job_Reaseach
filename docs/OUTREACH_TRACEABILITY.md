@@ -1656,3 +1656,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Actions prêtes inchangées : 1 ouverture (`BANK-066`) et 3 FU1 (`BANK-112`, `BANK-215`, `BANK-236`).
 - Invitations préparables : 0. Trois contacts (`BANK-319`, `BANK-329`, `BANK-326`) restent retenus sous `EMAIL2_PENDING_BEFORE_LINKEDIN`.
 - Aucun clic, message ou invitation effectué. Une page ouverte pour le contrôle, puis refermée.
+
+
+## 15 septembre 2026 — Contrôle des relances à 18 h 26
+
+- Politique canonique vérifiée : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Gmail : 3 nouveaux messages depuis le curseur ; 2 messages hors campagne exclus et 1 réponse humaine de campagne classée.
+- BANK-133 — Sébastien Boutin : refus humain explicite (« aucun recrutement actuellement ni en 2027 »), sans redirection ni opposition à tout contact. Toutes les relances email et LinkedIn sont fermées.
+- Réponse de courtoisie : modèle exact préparé avec « Sébastien », même boîte et même fil ; action différée au 16 septembre 2026 à 08 h 20, car le contrôle intervient après la coupure quotidienne. Aucun envoi effectué.
+- Outlook : 35 éléments depuis le curseur, dont 26 messages envoyés par Yann exclus et 9 notifications Société Générale génériques sans code SMTP ni preuve d’adresse inexistante.
+- Les 9 retours (BANK-419, BANK-420, BANK-423, BANK-429, BANK-430, BANK-431, BANK-432, BANK-434 et BANK-437) sont classés `REBOND_INDETERMINE` et placés en revue ; leurs relances email sont suspendues.
+- Aucune adresse invalidée, aucun Email 2 créé ou envoyé, et aucun ajout LinkedIn déclenché par ces notifications indéterminées.
+- Aucune demande manuelle ni FU1/FU2 n’était due. Prochaine relance connue : 16 septembre 2026 à 12 h 31.
+- Cursors Gmail et Outlook avancés ; état, métriques et preuves persistés. Messages externes envoyés : 0.
