@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:39:06.459+02:00",
+  "updated_at": "2026-09-15T10:39:09.879+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -20,12 +20,12 @@
   },
   "today": {
     "date": "2026-09-15",
-    "email_sent_gmail": 18,
+    "email_sent_gmail": 19,
     "email_sent_outlook": 3,
     "linkedin_invitations_sent": 2,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
-    "unique_contacts_approached": 10,
+    "unique_contacts_approached": 11,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
     "gmail_hard_bounces_confirmed": 3,
@@ -35,7 +35,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "email_followups_sent_gmail": 8,
     "email_followups_sent_outlook": 1,
-    "email_initial_sent_gmail": 10,
+    "email_initial_sent_gmail": 11,
     "email_initial_sent_outlook": 0
   },
   "linkedin": {
@@ -1645,6 +1645,17 @@
         "confirmed_at": "2026-09-15T10:38:28.000+02:00",
         "message_id": "1a0a437b0b44d1e7",
         "source": "LIVE_SEND_AND_GMAIL_SENT_THREAD_PROOF"
+      },
+      {
+        "contact_id": "BANK-116",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a0a4384ef546f69",
+        "recipient": "etienne.cado@natixis.com",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-15T10:39:08.000+02:00",
+        "message_id": "1a0a4384ef546f69",
+        "source": "LIVE_SEND_AND_GMAIL_SENT_THREAD_PROOF"
       }
     ],
     "refusal_thank_you": [
@@ -2023,14 +2034,18 @@
         "channel": "gmail",
         "sequence_step": "initial_email",
         "lock_key": "BANK-116|gmail|initial_email|etienne.cado@natixis.com",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-15T10:39:06.459+02:00",
-        "lease_expires_at": "2026-09-15T10:59:06.459+02:00",
+        "lease_expires_at": null,
         "eligibility": {
           "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
           "email_status": "À vérifier",
           "email_confidence": "Moyen"
-        }
+        },
+        "sent_at": "2026-09-15T10:39:08.000+02:00",
+        "sent_message_id": "1a0a4384ef546f69",
+        "thread_id": "1a0a4384ef546f69",
+        "sent_folder_confirmed": true
       }
     ],
     "linkedin_invitations": [
@@ -4118,10 +4133,10 @@
     "rolling_24h_limit_enabled": false,
     "civil_day_limit_enabled": false,
     "outbound_observed_at_reservation": {
-      "gmail": 18,
+      "gmail": 19,
       "outlook": 3,
-      "combined": 21,
-      "observed_at": "2026-09-15T10:38:29.531+02:00"
+      "combined": 22,
+      "observed_at": "2026-09-15T10:39:09.879+02:00"
     },
     "last_direct_reconciliation": {
       "checked_at": "2026-09-15T10:04:58.909+02:00",
@@ -4234,10 +4249,11 @@
     }
   ],
   "email_initial_last_action": {
-    "checked_at": "2026-09-15T10:39:06.459+02:00",
+    "checked_at": "2026-09-15T10:39:09.879+02:00",
     "contact_id": "BANK-116",
-    "lock_key": "BANK-116|gmail|initial_email|etienne.cado@natixis.com",
-    "status": "RESERVED"
+    "status": "SENT_CONFIRMED",
+    "message_id": "1a0a4384ef546f69",
+    "thread_id": "1a0a4384ef546f69"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
   "initial_email_quota_window": {
@@ -4248,13 +4264,13 @@
     "gmail_limit": 50,
     "outlook_limit": 50,
     "combined_limit": 100,
-    "gmail_initial_confirmed": 10,
+    "gmail_initial_confirmed": 11,
     "outlook_initial_confirmed": 0,
-    "combined_initial_confirmed": 10,
+    "combined_initial_confirmed": 11,
     "remaining": {
-      "gmail": 40,
+      "gmail": 39,
       "outlook": 50,
-      "combined": 90
+      "combined": 89
     },
     "excludes": [
       "FU1",
@@ -4264,7 +4280,7 @@
       "copies",
       "other_outbound"
     ],
-    "reconciled_at": "2026-09-15T10:38:29.531+02:00",
+    "reconciled_at": "2026-09-15T10:39:09.879+02:00",
     "proof": {
       "gmail_initial_message_ids": [
         "1a0a4175756c9c01",
