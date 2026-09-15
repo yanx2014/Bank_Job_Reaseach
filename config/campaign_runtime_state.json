@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:07:25+02:00",
+  "updated_at": "2026-09-15T10:23:00.306+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -33,7 +33,8 @@
     "refusal_thank_you_sent_outlook": 2,
     "email_followups_sent_gmail": 8,
     "email_followups_sent_outlook": 1,
-    "email_initial_sent_gmail": 2
+    "email_initial_sent_gmail": 2,
+    "email_initial_sent_outlook": 0
   },
   "linkedin": {
     "status": "ACTIVE_RECONCILED",
@@ -1488,6 +1489,17 @@
         "confirmed_at": "2026-09-15T10:06:24+02:00",
         "message_id": "1a0a41a59ec7340d",
         "source": "LIVE_SEND_AND_GMAIL_SENT_THREAD_PROOF"
+      },
+      {
+        "contact_id": "BANK-042",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "thread_id": "1a09f62edca8fabf",
+        "recipient": "giovanni.cariello@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-14T03:07:35-07:00",
+        "message_id": "1a09f62edca8fabf",
+        "source": "GMAIL_SENT_RECONCILIATION_OUTSIDE_CURRENT_WINDOW"
       }
     ],
     "refusal_thank_you": [
@@ -3653,45 +3665,41 @@
     }
   ],
   "email_session_0930_last_run": {
-    "checked_at": "2026-09-15T09:28:55+02:00",
+    "checked_at": "2026-09-15T10:23:00.306+02:00",
     "policy_version": "2.0",
+    "counter_rule": "INITIAL_EMAILS_ONLY",
     "session_target_combined_cumulative": 50,
-    "mailbox_outbound_observed_today": {
-      "gmail_all": 0,
-      "outlook_all": 0,
-      "combined_all": 0
-    },
-    "mailbox_outbound_observed_rolling_24h": {
-      "gmail_all": 50,
-      "outlook_all": 50,
-      "combined_all": 100
-    },
-    "available_capacity_at_check": {
-      "gmail": 0,
+    "max_new_initial_emails_in_session": 25,
+    "initial_emails_confirmed_in_window": {
+      "gmail": 2,
       "outlook": 0,
-      "combined": 0
+      "combined": 2
     },
+    "all_outbound_observed_separately": {
+      "gmail": 10,
+      "outlook": 3,
+      "combined": 13
+    },
+    "pending_refusal_thank_you": 0,
     "followups_due_at_check": {
       "gmail": 0,
       "outlook": 0,
       "total": 0
     },
-    "next_followup_due_at": {
-      "gmail": "2026-09-15T09:33:51+02:00",
-      "outlook": "2026-09-15T10:57:14+02:00"
+    "next_followup_due_at": "2026-09-15T10:57:49+02:00",
+    "qualified_unsent_candidates_found": 0,
+    "duplicate_reconciled": {
+      "contact_id": "BANK-042",
+      "message_id": "1a09f62edca8fabf",
+      "sent_outside_current_window": true
     },
-    "first_rolling_capacity_release": {
-      "gmail": "2026-09-15T11:44:48+02:00",
-      "outlook": "2026-09-15T12:31:35+02:00"
-    },
-    "new_messages_sent": {
+    "new_initial_emails_sent": {
       "gmail": 0,
       "outlook": 0,
       "total": 0
     },
-    "idempotency_locks_acquired": [],
-    "result": "NO_SEND_ROLLING_24H_CAP_FULL",
-    "note": "Aucun envoi autorisé. Les relances du pilote ne sont pas encore échues à l'heure du contrôle; la capacité glissante reste nulle sur les deux boîtes."
+    "result": "NO_SEND_NO_QUALIFIED_UNSENT_STOCK_AND_FOLLOWUPS_NOT_DUE",
+    "note": "Objectif 50 non forcé. Le seul candidat Vérifié/Fort non verrouillé dans GitHub était déjà présent dans Gmail Envoyés; verrou réparé."
   },
   "pending_refusal_thank_you_replies": [
     {
@@ -3866,5 +3874,38 @@
     "message_id": "1a0a41a59ec7340d",
     "thread_id": "1a0a41a59ec7340d"
   },
-  "pending_linkedin_refusal_thank_you_replies": []
+  "pending_linkedin_refusal_thank_you_replies": [],
+  "initial_email_quota_window": {
+    "timezone": "Europe/Paris",
+    "reset_time": "08:20",
+    "window_start": "2026-09-15T08:20:00+02:00",
+    "window_end": "2026-09-16T08:20:00+02:00",
+    "gmail_limit": 50,
+    "outlook_limit": 50,
+    "combined_limit": 100,
+    "gmail_initial_confirmed": 2,
+    "outlook_initial_confirmed": 0,
+    "combined_initial_confirmed": 2,
+    "remaining": {
+      "gmail": 48,
+      "outlook": 50,
+      "combined": 98
+    },
+    "excludes": [
+      "FU1",
+      "FU2",
+      "refusal_thank_you",
+      "personal_replies",
+      "copies",
+      "other_outbound"
+    ],
+    "reconciled_at": "2026-09-15T10:23:00.306+02:00",
+    "proof": {
+      "gmail_initial_message_ids": [
+        "1a0a4175756c9c01",
+        "1a0a41a59ec7340d"
+      ],
+      "outlook_initial_message_ids": []
+    }
+  }
 }
