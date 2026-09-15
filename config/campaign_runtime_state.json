@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T03:52:53+02:00",
+  "updated_at": "2026-09-15T04:50:43+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -2918,45 +2918,41 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T03:52:53+02:00",
+    "checked_at": "2026-09-15T04:50:43+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
       "BNP Paribas",
+      "BPCE",
+      "Natixis",
       "Groupe Crédit Agricole",
       "Société Générale",
       "Crédit Mutuel Arkéa"
     ],
-    "banks_degraded": [
+    "banks_degraded": [],
+    "recovered_sources": [
       "BPCE",
       "Natixis"
     ],
     "catalogue_counts": {
-      "bnp_paribas": 3757,
+      "bnp_paribas": 3758,
       "bpce_natixis": 1570,
-      "groupe_credit_agricole": 1182,
+      "groupe_credit_agricole": 1183,
       "societe_generale": 1066,
       "credit_mutuel_arkea": 122
     },
     "catalogue_count_notes": {
-      "bpce_natixis": "Dernier compte confirmé à 01:16; le widget officiel est resté sur Loading après navigation et rechargement à 03:52",
-      "bnp_paribas": "Baisse nette de 25 offres; aucune nouvelle fiche Île-de-France cible visible dans les résultats récents",
-      "societe_generale": "Stable depuis 02:46",
-      "groupe_credit_agricole": "Stable depuis 02:46",
-      "credit_mutuel_arkea": "Stable depuis 02:46"
+      "bpce_natixis": "Catalogue officiel de nouveau hydraté; 1570 postes, sans changement depuis le dernier compte confirmé",
+      "bnp_paribas": "Hausse de 1 offre globale; nouveaux résultats visibles hors Île-de-France, aucune nouvelle fiche cible admissible",
+      "groupe_credit_agricole": "1183 offres disponibles (1184 dans le compteur de navigation); nouvelle référence 2026-115264 classée hors périmètre car située à Putrajaya, Malaisie",
+      "societe_generale": "Stable; aucune nouvelle fiche Île-de-France cible admissible",
+      "credit_mutuel_arkea": "Stable à 122 offres; aucune nouvelle fiche Île-de-France cible admissible"
     },
-    "newly_classified_and_persisted": 0,
+    "newly_classified_and_persisted": 1,
     "admissible_new_offers": [],
-    "significant_blocker": {
-      "source": "BPCE/Natixis",
-      "status": "DEGRADED",
-      "reason": "Le widget des offres ne s’hydrate pas et reste sur Loading après deux tentatives bornées; impossibilité de confirmer les nouvelles références depuis le dernier état vérifié.",
-      "last_confirmed_catalogue_at": "2026-09-15T01:16:00+02:00",
-      "last_confirmed_count": 1570,
-      "next_action": "Réessayer la lecture au passage suivant sans désactiver la routine"
-    },
-    "notification": "SIGNIFICANT_BLOCKER_REPORTED",
+    "significant_blocker": null,
+    "notification": "SKIPPED_NO_NEW_ADMISSIBLE_OFFER",
     "ats_actions": 0,
-    "registry_sha": "a48383f58930515185ec5d51ae109d66f4cc6686"
+    "registry_sha": "20279504cecee4be067a797f7e2dc6f92fcd2bcf"
   }
 }
