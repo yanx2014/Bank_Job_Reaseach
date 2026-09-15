@@ -1519,3 +1519,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nouvelles réponses humaines / refus / redirections / rebonds : 0 / 0 / 0 / 0.
 - Actions email dues et envoyées : 0 / 0.
 - Prochaine échéance : 16 septembre 2026 à 12 h 31 (Europe/Paris).
+
+
+### Contrôle LinkedIn — 15 septembre 2026 à 18 h 14
+
+- Nouvelles acceptations de campagne : 0.
+- Nouvelles réponses humaines / refus : 0 / 0.
+- Nouvelle relation hors campagne : 1 (Raymond ZINGBE).
+- Actions prêtes : 4 — 1 ouverture et 3 FU1.
+- Invitations retenues avant test Email 2 : 3.
+- Actions externes effectuées : 0.
