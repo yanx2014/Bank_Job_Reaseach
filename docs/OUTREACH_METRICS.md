@@ -986,3 +986,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Nouvelle éligibilité : toute adresse non vide et syntaxiquement valide du registre, quel que soit son niveau de confiance.
 - Exclusions maintenues : adresse déjà invalidée, doublon, réponse/opposition humaine, séquence fermée ou incohérence d’identité.
 - Politique, état et sessions 08:30/09:30/10:30/11:30 mis à jour ; routines émettrices décalées à midi pendant le rattrapage pour éviter les envois concurrents.
+
+
+## 2026-09-15 10:33 — Email initial Gmail confirmé
+
+- Contact : **BANK-102 — Adrien Maurel**.
+- Compteur initial : Gmail **3/50**, Outlook **0/50**, combiné **3/100**.
