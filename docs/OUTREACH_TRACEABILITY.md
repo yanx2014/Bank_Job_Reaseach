@@ -1043,3 +1043,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-119|gmail|initial_email|florent.buiret@natixis.com`.
 - Preuve Envoyés : `1a0a43ab222e8bf8`, fil `1a0a43ab222e8bf8`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:42 Europe/Paris — Gmail initial BANK-121
+
+- Contact : BANK-121 — Guillaume Leménager — `guillaume.lemenager@natixis.com`; identité concordante avec le registre.
+- Éligibilité : adresse non vide et syntaxiquement valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`, sans CC ni CCI.
+- Clé : `BANK-121|gmail|initial_email|guillaume.lemenager@natixis.com`.
+- Preuve Envoyés : `1a0a43b5084c458a`, fil `1a0a43b5084c458a`.
+- Résultat : `SENT_CONFIRMED`.
