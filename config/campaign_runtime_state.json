@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T16:52:29.548+02:00",
+  "updated_at": "2026-09-15T16:54:27.054+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -53,7 +53,7 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-15T15:52:10+02:00",
+    "last_preflight_at": "2026-09-15T16:54:27.054+02:00",
     "last_preflight_result": {
       "recipients_due": [
         "BANK-066",
@@ -88,7 +88,7 @@
       "invitations_sent": 0,
       "blocker": null,
       "safety_signal_detected": false,
-      "stop_reason": "SCHEDULED_READ_CLASSIFY_PREPARE_ONLY"
+      "stop_reason": "DAILY_CLOSURE_READ_CLASSIFY_PREPARE_ONLY"
     },
     "priority_automation": {
       "id": "6aa3b0916ed4819195e7d575d189e5a4",
@@ -540,7 +540,7 @@
         "BANK-326"
       ]
     },
-    "last_reconciled_at": "2026-09-15T15:52:10+02:00",
+    "last_reconciled_at": "2026-09-15T16:54:27.054+02:00",
     "browser_reconnect": {
       "attempted_at": "2026-09-14T11:04:08+02:00",
       "connected": true,
@@ -8247,7 +8247,11 @@
       "followups_fu1": 3,
       "invitations": 3,
       "new_human_replies": 0,
-      "new_acceptances": 0
+      "new_acceptances": 0,
+      "live_checked_at": "2026-09-15T16:54:27.054+02:00",
+      "authenticated_as": "Yann-Emmanuel Brou",
+      "already_classified_non_campaign_connection": "Anass Barrahhou",
+      "browser_page_closed": true
     },
     "gmail_non_campaign_ignored": [
       {
