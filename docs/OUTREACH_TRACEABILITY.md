@@ -782,3 +782,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-013|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_LAAAA`.
 - Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsYAAAA`, 09:59:19.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:02 — Incident de calendrier FU1 Outlook
+
+- BANK-013 a été confirmé à 09:59:19, avant sa borne locale correcte de 10:57:14.
+- Cause : horodatage Outlook UTC interprété comme heure locale lors du contrôle d’échéance.
+- Contention immédiate : aucune autre FU1 Outlook avant sa borne locale individuelle ; aucun renvoi de BANK-013.
+- Impact quota : le message reste compté parmi les 3 sortants Outlook et les 9 sortants combinés.
