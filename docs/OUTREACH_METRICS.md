@@ -1310,3 +1310,10 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Aucun nouveau retour de campagne : trois nouveaux messages Gmail hors campagne et aucun nouveau message Outlook.
 - Aucune réponse de remerciement, demande manuelle, FU1 ou FU2 en attente ou échue.
 - Aucun email envoyé ; compteurs d’emails initiaux inchangés.
+
+
+## Classification Outlook — 15 septembre 2026 à 13 h 26
+
+- Aucun nouvel élément reçu après le curseur Outlook `2026-09-15T10:24:36Z` ; aucune classification ou action externe.
+- Éléments envoyés rapprochés : **100** ; aucune demande manuelle admissible à ajouter à la file.
+- Refus, redirections, rebonds, absences, remerciements et compteurs d’emails initiaux : inchangés.
