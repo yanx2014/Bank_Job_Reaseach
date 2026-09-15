@@ -1418,3 +1418,6 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 
 - 2026-09-15T13:22:41+02:00 — Contrôle email horaire : politique 2.0 et état relus ; 3 messages Gmail hors campagne, 0 message Outlook nouveau ; aucune réponse de remerciement, demande manuelle, FU1 ou FU2 due ; aucun envoi et aucun verrou acquis ; curseur Gmail avancé, compteurs inchangés.
+
+
+- 2026-09-15T13:26:09+02:00 — Classification Outlook horaire : politique 2.0 et état relus ; aucun message après le curseur `2026-09-15T10:24:36Z` ; 100 éléments envoyés rapprochés, aucun message manuel admissible hors initiales/FU/remerciements ; aucune mutation de contact, aucun envoi et aucun verrou acquis.
