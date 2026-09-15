@@ -712,3 +712,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - BANK-002 — Areta ELICE — `ea@bnpparibas.com` — message `1a08f63aa82b1aee` : destinataire introuvable ; email arrêté ; file LinkedIn ajoutée sans doublon.
 - BANK-006 — Gabriel Arnoux — `ag@bnpparibas.com` — message `1a08f639b9881282` : destinataire introuvable ; email arrêté ; file LinkedIn ajoutée sans doublon.
 - Aucun lien cliqué ; les autres FU1 ne sont pas suspendues.
+
+
+## 2026-09-15 09:50 Europe/Paris — Gmail FU1 BANK-001
+
+- Contact : BANK-001 — Sophie Paul — `sophie.paul@bnpparibas.com`.
+- Fil préalablement réconcilié : message initial seul, aucune réponse humaine ni retour automatique.
+- Action : FU1 envoyée dans le fil Gmail, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-001|gmail|follow_up_1|1a08f514b266bbf8`.
+- Preuve Envoyés : `1a0a40bfb4ac1db0`, fil `1a08f514b266bbf8`, 09:50:43.
+- Résultat : `SENT_CONFIRMED`.
