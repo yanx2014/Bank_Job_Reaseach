@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T09:42:49+02:00",
+  "updated_at": "2026-09-15T09:46:35+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -2453,13 +2453,12 @@
     },
     "next_due_at": "2026-09-15T09:33:51+02:00",
     "capacity_reservations": {
-      "date": "2026-09-15",
+      "window_start": "2026-09-15T08:20:00+02:00",
+      "window_end": "2026-09-16T08:20:00+02:00",
       "gmail_fu1_candidates": 10,
       "outlook_fu1_candidates": 8,
-      "gmail_rolling_24h_observed": 50,
-      "outlook_rolling_24h_observed": 50,
       "reserved_for_followups_before_new_contacts": true,
-      "note": "Aucun verrou idempotent acquis avant l’échéance. Gmail devient dû vers 09:34; Outlook BANK-013 à BANK-020 vers 10:57-11:00. Les plafonds glissants sont revérifiés au moment d’agir."
+      "note": "La fenêtre est réinitialisée à 08:20. Aucun compteur civil ou glissant distinct. Réconciliation live obligatoire avant envoi."
     },
     "sent": {
       "follow_up_1": 0,
@@ -3348,7 +3347,7 @@
       "gmail": 0,
       "outlook": 2,
       "combined": 2,
-      "observed_at": "2026-09-15T09:42:49+02:00"
+      "observed_at": "2026-09-15T09:46:35+02:00"
     }
   },
   "refusal_thank_you_policy": {
@@ -3365,5 +3364,38 @@
     ],
     "pending": 0,
     "result": "COMPLETED"
+  },
+  "catchup_inventory_preflight": {
+    "checked_at": "2026-09-15T09:46:35+02:00",
+    "window_start": "2026-09-15T08:20:00+02:00",
+    "window_end": "2026-09-16T08:20:00+02:00",
+    "observed_outbound": {
+      "gmail": 0,
+      "outlook": 2,
+      "combined": 2
+    },
+    "remaining_capacity": {
+      "gmail": 50,
+      "outlook": 48,
+      "combined": 98
+    },
+    "target_after_catchup_sessions": 50,
+    "refusal_thank_you": {
+      "sent_confirmed": 2,
+      "pending": 0
+    },
+    "followups": {
+      "gmail_fu1_due_candidate_count": 10,
+      "outlook_fu1_due_after": "2026-09-15T10:57:14+02:00",
+      "requires_live_reconciliation": true
+    },
+    "execution_order": [
+      "reconcile_replies",
+      "due_followups",
+      "initial_session_0830_catchup",
+      "initial_session_0930_catchup"
+    ],
+    "pacing_seconds": 30,
+    "status": "READY"
   }
 }
