@@ -1,14 +1,14 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T09:50:37.417+02:00",
+  "updated_at": "2026-09-15T09:49:00+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
     "status": "OPEN",
     "opened": true,
     "observed_initial_emails": 126,
-    "confirmed_hard_bounces": 16,
-    "hard_bounce_rate": 0.127,
+    "confirmed_hard_bounces": 18,
+    "hard_bounce_rate": 0.143,
     "global_pause_on_hard_bounce_rate": false,
     "continue_regardless_of_invalid_email_count": true,
     "behavior": "Les emails initiaux et les relances continuent selon le calendrier. Un rebond permanent arrête uniquement la séquence email du contact concerné et le bascule vers LinkedIn sans doublon.",
@@ -26,7 +26,7 @@
     "unique_contacts_approached": 0,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_calls_scheduled": 0,
-    "gmail_hard_bounces_confirmed": 1,
+    "gmail_hard_bounces_confirmed": 3,
     "outlook_human_replies_confirmed": 2,
     "outlook_hard_bounces_confirmed": 1,
     "outlook_automatic_absences_confirmed": 1,
@@ -375,6 +375,28 @@
         "source": "outlook_permanent_bounce",
         "added_at": "2026-09-15T08:54:37+02:00",
         "status": "QUEUED_FOR_INVITATION_RESOLUTION_REQUIRED"
+      },
+      {
+        "contact_id": "BANK-002",
+        "name": "Areta ELICE",
+        "email": "ea@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/areta-elice-41881038/details/experience/",
+        "source_message_id": "1a08f63aa82b1aee",
+        "source_thread_id": "1a08f514f3e5fa20",
+        "source": "gmail_permanent_bounce",
+        "added_at": "2026-09-15T09:49:00+02:00",
+        "status": "QUEUED_FOR_INVITATION"
+      },
+      {
+        "contact_id": "BANK-006",
+        "name": "Gabriel Arnoux",
+        "email": "ag@bnpparibas.com",
+        "profile_url": "https://www.linkedin.com/in/gabriel-arnoux/details/experience/",
+        "source_message_id": "1a08f639b9881282",
+        "source_thread_id": "1a08f515de394c37",
+        "source": "gmail_permanent_bounce",
+        "added_at": "2026-09-15T09:49:00+02:00",
+        "status": "QUEUED_FOR_INVITATION"
       }
     ],
     "remainder_automation": {
@@ -2259,6 +2281,52 @@
         "Campagne/Rebond permanent"
       ],
       "classified_at": "2026-09-15T08:12:16+02:00"
+    },
+    {
+      "event_id": "gmail_reconciliation:1a08f63aa82b1aee",
+      "message_id": "1a08f63aa82b1aee",
+      "thread_id": "1a08f514f3e5fa20",
+      "contact_id": "BANK-002",
+      "name": "Areta ELICE",
+      "email": "ea@bnpparibas.com",
+      "received_at": "2026-09-11T09:34:00+02:00",
+      "observed_at": "2026-09-15T09:49:00+02:00",
+      "classification": "BOUNCE_DUR",
+      "taxonomy_label": "rebond permanent",
+      "human": false,
+      "evidence": {
+        "smtp_status": null,
+        "diagnostic": "Delivery failed: recipient address not found",
+        "sender": "<postmaster@sentcore.group.echonet.net.intra>",
+        "subject": "Undeliverable: [EXTERNAL] Candidature spontanée – Business Analyst ALM-Trésorerie – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "EMAIL_STOPPED",
+      "linkedin_effect": "QUEUED_WITHOUT_DUPLICATE",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-15T09:49:00+02:00"
+    },
+    {
+      "event_id": "gmail_reconciliation:1a08f639b9881282",
+      "message_id": "1a08f639b9881282",
+      "thread_id": "1a08f515de394c37",
+      "contact_id": "BANK-006",
+      "name": "Gabriel Arnoux",
+      "email": "ag@bnpparibas.com",
+      "received_at": "2026-09-11T09:34:00+02:00",
+      "observed_at": "2026-09-15T09:49:00+02:00",
+      "classification": "BOUNCE_DUR",
+      "taxonomy_label": "rebond permanent",
+      "human": false,
+      "evidence": {
+        "smtp_status": null,
+        "diagnostic": "Delivery failed: recipient address not found",
+        "sender": "<postmaster@sentcore.group.echonet.net.intra>",
+        "subject": "Undeliverable: [EXTERNAL] Candidature spontanée – Business Analyst Moyens de paiement – Yann-Emmanuel BROU"
+      },
+      "sequence_effect": "EMAIL_STOPPED",
+      "linkedin_effect": "QUEUED_WITHOUT_DUPLICATE",
+      "verification_links_clicked": false,
+      "classified_at": "2026-09-15T09:49:00+02:00"
     }
   ],
   "email_sequence_stops": [
@@ -2383,6 +2451,22 @@
       "stopped_at": "2026-09-14T14:51:38Z",
       "reason": "PERMANENT_BOUNCE_PROVIDER_NDR",
       "return_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDQAAAA",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-002",
+      "channel": "email",
+      "stopped_at": "2026-09-15T09:49:00+02:00",
+      "reason": "PERMANENT_BOUNCE_RECIPIENT_NOT_FOUND",
+      "return_message_id": "1a08f63aa82b1aee",
+      "all_future_email_followups_cancelled": true
+    },
+    {
+      "contact_id": "BANK-006",
+      "channel": "email",
+      "stopped_at": "2026-09-15T09:49:00+02:00",
+      "reason": "PERMANENT_BOUNCE_RECIPIENT_NOT_FOUND",
+      "return_message_id": "1a08f639b9881282",
       "all_future_email_followups_cancelled": true
     }
   ],
@@ -2643,6 +2727,26 @@
       "source": "outlook_permanent_bounce",
       "added_at": "2026-09-15T08:54:37+02:00",
       "status": "QUEUED_FOR_INVITATION_RESOLUTION_REQUIRED"
+    },
+    {
+      "contact_id": "BANK-002",
+      "name": "Areta ELICE",
+      "email": "ea@bnpparibas.com",
+      "profile_url": "https://www.linkedin.com/in/areta-elice-41881038/details/experience/",
+      "source_message_id": "1a08f63aa82b1aee",
+      "source": "gmail_permanent_bounce",
+      "added_at": "2026-09-15T09:49:00+02:00",
+      "status": "QUEUED_FOR_INVITATION"
+    },
+    {
+      "contact_id": "BANK-006",
+      "name": "Gabriel Arnoux",
+      "email": "ag@bnpparibas.com",
+      "profile_url": "https://www.linkedin.com/in/gabriel-arnoux/details/experience/",
+      "source_message_id": "1a08f639b9881282",
+      "source": "gmail_permanent_bounce",
+      "added_at": "2026-09-15T09:49:00+02:00",
+      "status": "QUEUED_FOR_INVITATION"
     }
   ],
   "email_initial_automations": {
@@ -3152,6 +3256,22 @@
       "provider_status": "MESSAGE_NOT_DELIVERED",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDQAAAA",
       "invalidated_at": "2026-09-15T08:54:37+02:00"
+    },
+    {
+      "contact_id": "BANK-002",
+      "email": "ea@bnpparibas.com",
+      "status": "PERMANENTLY_INVALID",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "source_message_id": "1a08f63aa82b1aee",
+      "invalidated_at": "2026-09-15T09:49:00+02:00"
+    },
+    {
+      "contact_id": "BANK-006",
+      "email": "ag@bnpparibas.com",
+      "status": "PERMANENTLY_INVALID",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "source_message_id": "1a08f639b9881282",
+      "invalidated_at": "2026-09-15T09:49:00+02:00"
     }
   ],
   "gmail_classifier_last_run": {
@@ -3381,7 +3501,7 @@
     "result": "COMPLETED"
   },
   "catchup_inventory_preflight": {
-    "checked_at": "2026-09-15T09:46:35+02:00",
+    "checked_at": "2026-09-15T09:49:00+02:00",
     "window_start": "2026-09-15T08:20:00+02:00",
     "window_end": "2026-09-16T08:20:00+02:00",
     "observed_outbound": {
@@ -3400,9 +3520,13 @@
       "pending": 0
     },
     "followups": {
-      "gmail_fu1_due_candidate_count": 10,
+      "gmail_fu1_due_candidate_count": 8,
       "outlook_fu1_due_after": "2026-09-15T10:57:14+02:00",
-      "requires_live_reconciliation": true
+      "requires_live_reconciliation": true,
+      "excluded_hard_bounces": [
+        "BANK-002",
+        "BANK-006"
+      ]
     },
     "execution_order": [
       "reconcile_replies",
