@@ -1,7 +1,7 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 15 septembre 2026 à 12 h 44 (Europe/Paris)**  
+**Dernière mise à jour : 15 septembre 2026 à 13 h 22 (Europe/Paris)**  
 **Phase : montée en charge — jour 4**
 
 ## Contrôle Gmail — 15 septembre 2026 à 09 h 01
@@ -1303,3 +1303,10 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Relances de candidature dues : **0** ; FU1/FU2 envoyées pendant ce passage : **0**.
 - Compteurs d’emails initiaux inchangés : **86 Gmail + 68 Outlook = 154 cumulés** ; les relances et réponses restent exclues du quota d’emails initiaux.
 - Rebonds permanents cumulés observés : **21 / 154 (13,6 %)**, mesure informative uniquement ; aucune suspension globale n’est appliquée.
+
+
+## Contrôle des relances — 15 septembre 2026 à 13 h 22
+
+- Aucun nouveau retour de campagne : trois nouveaux messages Gmail hors campagne et aucun nouveau message Outlook.
+- Aucune réponse de remerciement, demande manuelle, FU1 ou FU2 en attente ou échue.
+- Aucun email envoyé ; compteurs d’emails initiaux inchangés.
