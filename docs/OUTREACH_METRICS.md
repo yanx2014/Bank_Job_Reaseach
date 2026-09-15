@@ -1255,3 +1255,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 2026-09-15T11:23:18.000+02:00 — Initial Gmail confirmé — BANK-313 — Bertrand AYOUL — bertrandayoul@credit-agricole.net — message `1a0a460bd104e189` — fenêtre initiale 50/50 Gmail, 50/100 combiné.
 
 - 2026-09-15T11:25:22.000+02:00 — Initial Outlook confirmé après indexation différée — BANK-315 — Caroline POULIN — caroline.poulin@ca-cib.com — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA` — fenêtre initiale 1/50 Outlook, 51/100 combiné.
+
+- 2026-09-15T11:39:51.000+02:00 — Initial Outlook confirmé — BANK-316 — Chafiq ASSISSOU — assissou@societegenerale.fr — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpshAAAA` — fenêtre initiale 2/50 Outlook, 52/100 combiné.
