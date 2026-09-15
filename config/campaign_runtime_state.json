@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T13:26:09+02:00",
+  "updated_at": "2026-09-15T13:48:39+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -6209,7 +6209,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T12:05:58+02:00",
+    "checked_at": "2026-09-15T13:48:39+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -6222,26 +6222,26 @@
     ],
     "banks_degraded": [],
     "catalogue_counts": {
-      "bnp_paribas": 3760,
-      "bpce_natixis": 1557,
-      "groupe_credit_agricole": 1193,
+      "bnp_paribas": 3777,
+      "bpce_natixis": 1554,
+      "groupe_credit_agricole": 1192,
       "societe_generale": 1071,
-      "credit_mutuel_arkea": 122
+      "credit_mutuel_arkea": 123
     },
     "catalogue_count_notes": {
-      "bnp_paribas": "Catalogue lisible; nouvelles cartes de tête hors Île-de-France ou hors CDI",
-      "bpce_natixis": "Catalogue lisible à 1 557 postes; trois URL indexées analysées, rejetées pour 4 à 10 ans ou niveau Senior; autres nouveautés hors périmètre",
-      "groupe_credit_agricole": "1 193 offres globales et 67 dans la catégorie risques; aucune nouvelle référence admissible",
-      "societe_generale": "Hausse à 1 071; huit nouvelles références de tête, toutes hors Île-de-France ou hors CDI",
-      "credit_mutuel_arkea": "Stable à 122; aucune nouvelle référence admissible"
+      "bnp_paribas": "Catalogue lisible; dix nouvelles cartes de tête, toutes hors Île-de-France, hors CDI ou hors familles prioritaires",
+      "bpce_natixis": "Catalogue lisible; trois nouvelles cartes de tête, deux stages en Île-de-France et un CDI commercial à Antibes, toutes rejetées",
+      "groupe_credit_agricole": "1 192 offres globales et 67 dans la catégorie risques; aucune nouvelle référence admissible",
+      "societe_generale": "Stable à 1 071; aucune nouvelle référence admissible",
+      "credit_mutuel_arkea": "Hausse à 123; l'offre 9112 a été analysée intégralement et rejetée car localisée à Saint-Grégoire, hors Île-de-France"
     },
-    "newly_classified_and_persisted": 24,
+    "newly_classified_and_persisted": 14,
     "admissible_new_offers": [],
     "significant_blocker": null,
     "notification": "SKIPPED_NO_NEW_ADMISSIBLE_OFFER",
     "ats_actions": 0,
     "application_documents_created": 0,
-    "registry_sha": "809ae0e77c7045a4bd0bf1a31ce19ddda4ad97ef"
+    "registry_sha": "1f787ea447e673fcf88901faf3d917428b7b8828"
   },
   "email_invalid_addresses": [
     {
