@@ -1202,3 +1202,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-205|gmail|initial_email|alexis.thiery@bpce.fr`.
 - Preuve Envoyés : `1a0a447636e6365d`, fil `1a0a447636e6365d`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:56 Europe/Paris — Gmail initial BANK-208
+
+- Contact : BANK-208 — Aristide Buirette — `aristide.buirette@protiviti.com`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`.
+- Clé : `BANK-208|gmail|initial_email|aristide.buirette@protiviti.com`.
+- Preuve Envoyés : `1a0a44802644380c`, fil `1a0a44802644380c`.
+- Résultat : `SENT_CONFIRMED`.
