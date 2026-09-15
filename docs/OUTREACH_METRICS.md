@@ -1319,3 +1319,6 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Refus, redirections, rebonds, absences, remerciements et compteurs d’emails initiaux : inchangés.
 
 - 2026-09-15T14:05:54+02:00 — Réconciliation Outlook : BANK-404 confirmé dans Éléments envoyés ; emails initiaux Outlook = 19/50 (31 restants).
+
+<!-- OUTLOOK_INITIAL_BANK-405_20260915 -->
+- 2026-09-15T12:24:30Z — Email initial Outlook BANK-405 confirmé pour Angélique Lesourd ; compteur Outlook 20/50, Gmail 50/50, cumul 70/100.
