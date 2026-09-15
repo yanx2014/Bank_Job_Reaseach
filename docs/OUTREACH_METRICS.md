@@ -1576,3 +1576,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 | Demandes manuelles créées | 0 |
 | Email 2 ou ajouts LinkedIn déclenchés | 0 |
 | Messages externes envoyés | 0 |
+
+
+<!-- GMAIL_CLASSIFIER_20260915_192320 -->
+## Classification Gmail — 15 septembre 2026 à 19 h 23
+
+- **5 nouveaux messages hors campagne** : Hellowork, Bulk, deux alertes Indeed et PSG Academy.
+- Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni absence de campagne.
+- Lecture et journalisation uniquement après l’arrêt quotidien ; aucun envoi, libellé de campagne ou changement de compteur.
+- Curseur Gmail avancé au message `1a0a614ad7d0d412`.
