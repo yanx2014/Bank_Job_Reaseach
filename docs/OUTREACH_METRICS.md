@@ -1374,3 +1374,13 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Les 100 derniers éléments envoyés ont été rapprochés ; aucun nouvel envoi manuel et aucune demande explicite sans réponse à ajouter.
 - Aucun refus, redirection, rebond, absence ou autre retour de campagne.
 - Aucun remerciement automatique ni autre email envoyé ; compteurs inchangés à **50/50 Gmail + 25/50 Outlook = 75/100 emails initiaux**.
+
+
+<!-- LINKEDIN_CONTROL_20260915_155210 -->
+## Contrôle LinkedIn — 15 septembre 2026 à 15 h 52
+
+- Authentification confirmée sur le compte Yann-Emmanuel Brou ; aucun CAPTCHA, avertissement ou restriction.
+- Nouvelles réponses humaines : **0** ; nouveaux refus : **0** ; nouvelles acceptations de campagne : **0**. Anass Barrahhou reste classé hors campagne, déjà observé.
+- Actions prêtes : **1 ouverture** (BANK-066 — Yacine Seini), **3 FU1** (BANK-112 — David DIGRIDI, BANK-215 — Dorian Beuscart, BANK-236 — Souhaib MARZOUKI) et **3 invitations sans note** (BANK-319, BANK-329, BANK-326).
+- Invitations LinkedIn déjà confirmées aujourd’hui : **4** après rapprochement des preuves uniques (BANK-144, BANK-002, BANK-006, BANK-447).
+- Actions externes pendant ce passage : **0** ; contrôle effectué en mode lecture, classification et préparation. La page ouverte pour le contrôle a été refermée.
