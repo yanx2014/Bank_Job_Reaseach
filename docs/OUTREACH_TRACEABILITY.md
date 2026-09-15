@@ -1545,3 +1545,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- OUTLOOK_INITIAL_BANK-440_20260915 -->
 - 2026-09-15T14:27:01Z — BANK-440 / outlook / initial_email : SENT_CONFIRMED ; destinataire valerie.andries@socgen.com ; objet « Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU » ; CV `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf` ; preuve `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptOAAAA`.
+
+
+<!-- GMAIL_CLASSIFIER_20260915_162759 -->
+- 2026-09-15T16:27:59+02:00 — Classification Gmail horaire : 6 messages examinés après le curseur `1a0a50e29333afd5`, tous classés hors campagne (CBS Sports, Dr. Martens, Bolt, Lumosity, ASOS et How To Beast) ; aucune action de séquence, aucun libellé de campagne et aucun envoi ; curseur avancé à `1a0a56c69613b5f6`, history_id `9097783`.
