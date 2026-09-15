@@ -851,3 +851,19 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-496|gmail|initial_email|yasmine.hemdane@socgen.com`.
 - Preuve Envoyés : `1a0a41a59ec7340d`, fil `1a0a41a59ec7340d`, 10:06:24.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:08 — Clôture du passage email 08:30
+
+| Indicateur | Gmail | Outlook | Combiné |
+|---|---:|---:|---:|
+| Sortants confirmés fenêtre 08:20–08:20 | 10 | 3 | 13 |
+| Plafond | 50 | 50 | 100 |
+
+- FU1 Gmail confirmées dans le passage : BANK-001, BANK-004, BANK-007, BANK-008, BANK-009 et BANK-010.
+- FU1 Gmail concurrentes réconciliées : BANK-003 et BANK-005.
+- Premiers contacts sûrs confirmés : BANK-493 et BANK-496.
+- BANK-042 écarté comme doublon réel ; BANK-047 écarté comme adresse déjà invalidée.
+- Aucun autre premier contact inédit `Vérifié/Fort` n’est disponible.
+- Sept FU1 Outlook restent différées jusqu’à leurs bornes locales comprises entre 10:57:49 et 11:00:15.
+- Résultat : cible 25 non forcée ; le passage s’arrête à 13 sortants confirmés.
