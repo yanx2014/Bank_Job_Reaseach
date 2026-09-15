@@ -1340,3 +1340,5 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - 2026-09-15T11:22:36.000+02:00 — BANK-312 — Gmail `initial_email` — destinataire `ayad.ouabbou@ca-cib.com` — clé `BANK-312|gmail|initial_email|ayad.ouabbou@ca-cib.com` — `SENT_CONFIRMED` — preuve Envoyés/thread `1a0a460184c67de1`, message `1a0a460184c67de1`; règle d’éligibilité sans filtre Statut/Confiance.
 
 - 2026-09-15T11:23:18.000+02:00 — BANK-313 — Gmail `initial_email` — destinataire `bertrandayoul@credit-agricole.net` — clé `BANK-313|gmail|initial_email|bertrandayoul@credit-agricole.net` — `SENT_CONFIRMED` — preuve Envoyés/thread `1a0a460bd104e189`, message `1a0a460bd104e189`; règle d’éligibilité sans filtre Statut/Confiance.
+
+- 2026-09-15T11:25:22.000+02:00 — BANK-315 — Outlook `initial_email` — destinataire `caroline.poulin@ca-cib.com` — clé `BANK-315|outlook|initial_email|caroline.poulin@ca-cib.com` — `SENT_CONFIRMED` après indexation différée — preuve Outlook Envoyés `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA`; aucun renvoi.
