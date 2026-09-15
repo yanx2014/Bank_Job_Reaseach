@@ -906,3 +906,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - **BANK-447 — Abou Ndiongue** : profil résolu par correspondance exacte du nom, du métier Risk/Finance et de Société Générale ; URL `https://www.linkedin.com/in/abou-ndiongue-7b460532/`.
 - Action BANK-447 : invitation envoyée sans note ; preuve `Invitation envoyée à Abou.`.
 - Clé BANK-447 : `BANK-447|linkedin|invitation|https://www.linkedin.com/in/abou-ndiongue-7b460532/` ; résultat `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:30 — Retrait du filtre de confiance email
+
+- Instruction explicite : suppression du filtre `Statut email=Vérifié / Confiance email=Fort`.
+- Nouvelle éligibilité : toute adresse non vide et syntaxiquement valide du registre, quel que soit son niveau de confiance.
+- Exclusions maintenues : adresse déjà invalidée, doublon, réponse/opposition humaine, séquence fermée ou incohérence d’identité.
+- Politique, état et sessions 08:30/09:30/10:30/11:30 mis à jour ; routines émettrices décalées à midi pendant le rattrapage pour éviter les envois concurrents.
