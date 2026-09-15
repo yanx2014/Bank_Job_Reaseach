@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T23:20:05+02:00",
+  "updated_at": "2026-09-16T00:19:13+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -7632,7 +7632,7 @@
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-15T23:20:05+02:00",
+    "checked_at": "2026-09-16T00:19:13+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -7650,17 +7650,17 @@
       "BNP Paribas": 3771,
       "BPCE/Natixis": 1575,
       "Crédit Agricole - risques": 66,
-      "Société Générale": 1084,
+      "Société Générale": 1071,
       "Crédit Mutuel Arkéa": 123
     },
     "notes": {
-      "BNP Paribas": "Catalogue officiel stable à 3771 offres; aucune nouvelle référence admissible.",
-      "BPCE/Natixis": "Dernier compteur confirmé à 1575 offres; le catalogue courant a rendu visibles Chef de projets Études & Prospective et IT Data Architect, déjà classées et rejetées au registre. Aucune nouvelle correspondance admissible.",
-      "Crédit Agricole": "Lecture stabilisée à 66 offres risques; les offres mises à jour le 15 septembre étaient déjà classées au registre. Aucune nouvelle correspondance admissible.",
-      "Société Générale": "Le catalogue principal dynamique n'a pas pu être énuméré intégralement lors de ce passage. La recherche officielle indexée a révélé deux nouvelles offres proches des familles cibles, Analyste Risque de Contrepartie et Chargé de mission ESG; toutes deux sont des stages et ont été rejetées. Le dernier compteur complet reste 1084.",
-      "Crédit Mutuel Arkéa": "Catalogue officiel stable à 123 offres; les nouvelles tuiles du 15 septembre (références 9114, 9113, 9112 et 9099) étaient déjà classées au registre. Aucune nouvelle correspondance admissible."
+      "BNP Paribas": "Catalogue officiel toujours à 3771 offres; aucune nouvelle offre cible publiée ou republiée depuis le passage précédent.",
+      "BPCE/Natixis": "Portail carrière et jeu OpenData officiels accessibles; aucune nouvelle référence cible indexée depuis le passage précédent. Dernier compteur complet confirmé: 1575.",
+      "Crédit Agricole": "Aucune nouvelle offre cible indexée depuis le passage précédent; dernier compteur complet confirmé du catalogue risques: 66.",
+      "Société Générale": "Page carrière officielle à 1071 offres. Aucune nouvelle offre cible CDI détectée; l'énumération exhaustive du catalogue dynamique reste partielle.",
+      "Crédit Mutuel Arkéa": "Catalogue officiel stable à 123 offres; les références visibles du 15 septembre sont déjà classées au registre."
     },
-    "newly_classified_and_persisted": 2,
+    "newly_classified_and_persisted": 0,
     "admissible_new_offers": [],
     "significant_blocker": null,
     "notification": "NONE_NO_ADMISSIBLE_NO_SIGNIFICANT_BLOCKER",
