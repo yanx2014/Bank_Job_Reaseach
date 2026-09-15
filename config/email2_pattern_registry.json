@@ -1,0 +1,141 @@
+{
+  "version": "1.0",
+  "status": "ACTIVE",
+  "updated_at": "2026-09-15T17:12:00+02:00",
+  "policy_amendment": "EMAIL2_FALLBACK_2026_09_15",
+  "registry_columns": [
+    "Email 2",
+    "Statut email 2",
+    "Confiance email 2",
+    "Source email 2"
+  ],
+  "candidate_scope": [
+    "Confiance email = Faible",
+    "Email 1 avec rebond permanent confirmé"
+  ],
+  "evidence_basis": "Adresses du même groupe SENT_CONFIRMED sans rebond permanent connu; les noms composés sont prioritaires pour inférer les séparateurs.",
+  "groups": {
+    "BNP Paribas": [
+      {
+        "domain": "bnpparibas.com",
+        "pattern": "first.last",
+        "evidence_count": 16,
+        "rank": 1
+      },
+      {
+        "domain": "bnpparibas.com",
+        "pattern": "first_last",
+        "evidence_count": 2,
+        "rank": 2
+      }
+    ],
+    "Groupe BPCE": [
+      {
+        "domain": "natixis.com",
+        "pattern": "first.last",
+        "evidence_count": 44,
+        "rank": 1
+      },
+      {
+        "domain": "bpce.fr",
+        "pattern": "first.last",
+        "evidence_count": 26,
+        "rank": 2
+      },
+      {
+        "domain": "natixis.com",
+        "pattern": "last.first",
+        "evidence_count": 1,
+        "rank": 3
+      },
+      {
+        "domain": "groupebpce.com",
+        "pattern": "initials",
+        "evidence_count": 1,
+        "rank": 4
+      }
+    ],
+    "Crédit Agricole": [
+      {
+        "domain": "ca-cib.com",
+        "pattern": "first.last",
+        "evidence_count": 7,
+        "rank": 1
+      },
+      {
+        "domain": "ca-pfm.com",
+        "pattern": "flast",
+        "evidence_count": 6,
+        "rank": 2
+      },
+      {
+        "domain": "credit-agricole-sa.fr",
+        "pattern": "first.last",
+        "evidence_count": 3,
+        "rank": 3
+      },
+      {
+        "domain": "ca-cib.com",
+        "pattern": "firstlast",
+        "evidence_count": 2,
+        "rank": 4
+      },
+      {
+        "domain": "ca-assurances.fr",
+        "pattern": "first.last",
+        "evidence_count": 2,
+        "rank": 5
+      }
+    ],
+    "Société Générale": [
+      {
+        "domain": "socgen.com",
+        "pattern": "first.last",
+        "evidence_count": 29,
+        "rank": 1
+      },
+      {
+        "domain": "societegenerale.fr",
+        "pattern": "last",
+        "evidence_count": 7,
+        "rank": 2
+      }
+    ],
+    "Crédit Mutuel Arkéa": []
+  },
+  "normalization": {
+    "case": "lowercase",
+    "diacritics": "remove",
+    "spaces": "remove inside components",
+    "existing_hyphens": "preserve for compound surnames when first.last is selected",
+    "email2_must_differ_from_email1": true,
+    "email2_must_be_unique": true
+  },
+  "state_machine": [
+    "EMAIL1_HARD_BOUNCE_CONFIRMED",
+    "EMAIL2_READY",
+    "EMAIL2_RESERVED",
+    "EMAIL2_SENT_PENDING_DELIVERY",
+    "EMAIL2_SENT_CONFIRMED",
+    "EMAIL2_HARD_BOUNCE_CONFIRMED",
+    "LINKEDIN_QUEUE_ELIGIBLE"
+  ],
+  "linkedin_rules": {
+    "unstarted": "HOLD until EMAIL2_HARD_BOUNCE_CONFIRMED; remove from ready batch",
+    "started": "Continue LinkedIn regardless of Email2 result",
+    "history": "Never delete; change status and retain proof"
+  },
+  "idempotency_key": "contact_id+channel+email2_fallback+email2",
+  "quota": {
+    "counts_as_initial_email": true,
+    "counts_as_new_unique_contact": false,
+    "window": "08:20–08:20 Europe/Paris"
+  },
+  "safeguards": [
+    "No trigger on temporary or indeterminate bounce",
+    "No send without same-group delivery evidence",
+    "Confirm in Sent before SENT_CONFIRMED",
+    "Persist before processing next recipient",
+    "Minimum 30 seconds between outbound emails"
+  ]
+}
