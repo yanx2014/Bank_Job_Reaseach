@@ -947,3 +947,18 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Nouveaux retours de campagne : **0**.
 - Un message entrant hors campagne et trois éléments déjà envoyés ont été exclus ; compteurs de réponses, absences et rebonds inchangés.
+
+
+## 2026-09-15 10:23 — Session d’emails initiaux 09:30
+
+| Indicateur | Gmail | Outlook | Combiné |
+|---|---:|---:|---:|
+| Emails initiaux confirmés depuis 08:20 | 2 | 0 | 2 |
+| Plafond initial | 50 | 50 | 100 |
+| Tous les autres sortants, tracés séparément | 8 | 3 | 11 |
+
+- Objectif cumulé de session : **50 emails initiaux** ; nouveaux envois : **0**.
+- Stock inédit `Vérifié/Fort` : **0** après déduplication directe.
+- BANK-042 était déjà confirmé dans Gmail Envoyés ; son verrou manquant a été réparé.
+- Aucune relance actuellement due ; prochaine borne Outlook : **10:57:49**.
+- Résultat : objectif non forcé faute de stock qualifié.
