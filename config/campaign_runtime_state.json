@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T09:40:52+02:00",
+  "updated_at": "2026-09-15T09:41:35+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -19,7 +19,7 @@
   "today": {
     "date": "2026-09-15",
     "email_sent_gmail": 0,
-    "email_sent_outlook": 0,
+    "email_sent_outlook": 1,
     "linkedin_invitations_sent": 0,
     "linkedin_acceptances_confirmed": 1,
     "linkedin_initial_messages_sent": 0,
@@ -29,7 +29,8 @@
     "gmail_hard_bounces_confirmed": 1,
     "outlook_human_replies_confirmed": 2,
     "outlook_hard_bounces_confirmed": 1,
-    "outlook_automatic_absences_confirmed": 1
+    "outlook_automatic_absences_confirmed": 1,
+    "refusal_thank_you_sent_outlook": 1
   },
   "linkedin": {
     "status": "ACTIVE_RECONCILED",
@@ -1439,9 +1440,19 @@
         "sequence_step": "refusal_thanks",
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA",
         "lock_key": "BANK-320|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-15T09:41:33+02:00",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsWAAAA"
+      },
+      {
+        "contact_id": "BANK-199",
+        "channel": "email",
+        "sequence_step": "refusal_thanks",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDSAAAA",
+        "lock_key": "BANK-199|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDSAAAA",
         "status": "RESERVED",
-        "reserved_at": "2026-09-15T09:40:52+02:00",
-        "lease_expires_at": "2026-09-15T09:50:52+02:00"
+        "reserved_at": "2026-09-15T09:41:35+02:00",
+        "lease_expires_at": "2026-09-15T09:51:35+02:00"
       }
     ]
   },
@@ -3295,10 +3306,13 @@
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
       "sequence_step": "refusal_thanks",
       "idempotency_key": "BANK-320|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDRAAAA",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "reserved_at": "2026-09-15T09:40:52+02:00",
-      "lease_expires_at": "2026-09-15T09:50:52+02:00",
-      "text_content": "Bonjour François,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.\n\nBien cordialement,\n\nYann-Emmanuel BROU"
+      "lease_expires_at": null,
+      "text_content": "Bonjour François,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
+      "sent_at": "2026-09-15T09:41:33+02:00",
+      "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsWAAAA",
+      "sent_folder_confirmed": true
     },
     {
       "contact_id": "BANK-199",
@@ -3311,8 +3325,10 @@
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
       "sequence_step": "refusal_thanks",
       "idempotency_key": "BANK-199|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDSAAAA",
-      "status": "PENDING",
-      "queued_at": "2026-09-15T09:40:52+02:00"
+      "status": "RESERVED",
+      "queued_at": "2026-09-15T09:40:52+02:00",
+      "reserved_at": "2026-09-15T09:41:35+02:00",
+      "lease_expires_at": "2026-09-15T09:51:35+02:00"
     }
   ],
   "email_quota_window": {
@@ -3327,9 +3343,9 @@
     "civil_day_limit_enabled": false,
     "outbound_observed_at_reservation": {
       "gmail": 0,
-      "outlook": 0,
-      "combined": 0,
-      "observed_at": "2026-09-15T09:40:52+02:00"
+      "outlook": 1,
+      "combined": 1,
+      "observed_at": "2026-09-15T09:41:35+02:00"
     }
   },
   "refusal_thank_you_policy": {
