@@ -1669,3 +1669,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucune adresse invalidée, aucun Email 2 créé ou envoyé, et aucun ajout LinkedIn déclenché par ces notifications indéterminées.
 - Aucune demande manuelle ni FU1/FU2 n’était due. Prochaine relance connue : 16 septembre 2026 à 12 h 31.
 - Cursors Gmail et Outlook avancés ; état, métriques et preuves persistés. Messages externes envoyés : 0.
+
+
+## 15 septembre 2026 — Classification Outlook à 18 h 38
+
+- Politique canonique vérifiée : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Un nouveau message Outlook depuis le curseur : newsletter edX/Georgia Tech, hors campagne, exclue.
+- Aucun nouveau message envoyé à réconcilier, aucune réponse humaine, redirection, absence ou notification de livraison.
+- Aucun statut Email 1/Email 2 ni aucune file LinkedIn modifié.
+- Aucune demande manuelle détectée et aucun message externe envoyé.
+- Curseur Outlook avancé à `2026-09-15T16:36:27Z`.
