@@ -1257,3 +1257,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 2026-09-15T11:25:22.000+02:00 — Initial Outlook confirmé après indexation différée — BANK-315 — Caroline POULIN — caroline.poulin@ca-cib.com — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA` — fenêtre initiale 1/50 Outlook, 51/100 combiné.
 
 - 2026-09-15T11:39:51.000+02:00 — Initial Outlook confirmé — BANK-316 — Chafiq ASSISSOU — assissou@societegenerale.fr — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpshAAAA` — fenêtre initiale 2/50 Outlook, 52/100 combiné.
+
+- 2026-09-15T11:40:43.000+02:00 — Initial Outlook confirmé — BANK-317 — Christophe JOURDAN — christophe.jourdan@ca-cib.com — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsiAAAA` — fenêtre initiale 3/50 Outlook, 53/100 combiné.
