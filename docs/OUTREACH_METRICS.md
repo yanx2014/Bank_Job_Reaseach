@@ -1067,3 +1067,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Contact : **BANK-121 — Guillaume Leménager**.
 - Compteur initial : Gmail **14/50**, Outlook **0/50**, combiné **14/100**.
+
+
+## 2026-09-15 10:43 — Email initial Gmail confirmé
+
+- Contact : **BANK-122 — Julien Nguyen**.
+- Compteur initial : Gmail **15/50**, Outlook **0/50**, combiné **15/100**.
