@@ -978,3 +978,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - **BANK-002 — Areta Elice** et **BANK-006 — Gabriel Arnoux** : invitations déjà en attente, rapprochées sans nouvel envoi.
 - Invitations LinkedIn envoyées et confirmées dans ce rattrapage : **2** (Amos .J. I. et Abou Ndiongue).
 - Emails initiaux : **2 / 50** ; FU1 et remerciements après refus restent exclus de ce compteur.
+
+
+## 2026-09-15 10:30 — Retrait du filtre de confiance email
+
+- Instruction explicite : suppression du filtre `Statut email=Vérifié / Confiance email=Fort`.
+- Nouvelle éligibilité : toute adresse non vide et syntaxiquement valide du registre, quel que soit son niveau de confiance.
+- Exclusions maintenues : adresse déjà invalidée, doublon, réponse/opposition humaine, séquence fermée ou incohérence d’identité.
+- Politique, état et sessions 08:30/09:30/10:30/11:30 mis à jour ; routines émettrices décalées à midi pendant le rattrapage pour éviter les envois concurrents.
