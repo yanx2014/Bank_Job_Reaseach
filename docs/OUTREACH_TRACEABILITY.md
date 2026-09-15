@@ -622,3 +622,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Profil et fil vérifiés : BANK-ID, nom, URL, relation de premier niveau et domaine professionnel concordants ; nouvelle composition vide, sans message identique ni réponse humaine.
 - Message d’ouverture assemblé depuis le modèle validé et placé dans la file préparée avec l’état `WAITING_MINIMUM_DELAY`. Aucun verrou d’envoi acquis, aucun texte saisi, aucun message ni invitation envoyé.
 - Les notifications visibles sont hors campagne. Aucun CAPTCHA, avertissement ou restriction. La seule page créée par cette exécution a été fermée ; les pages préexistantes n’ont pas été manipulées.
+
+## 2026-09-15T08:12:16+02:00 — Classification Gmail : BANK-144
+
+- Politique autoritaire relue : `docs/AUTOMATION_POLICY_FINAL.md` version **2.0**.
+- Fenêtre rapprochée : après `1a09fe2ba986ce34` / historique `9087185`, avec **61** messages examinés, y compris Spam.
+- Retour nouveau et idempotent : `gmail_reconciliation:1a0a046f7f37407e`.
+- Contact : **BANK-144 — Amos .J. I.** ; adresse `amos.j@ens.psl.eu` ; URL LinkedIn canonique `https://www.linkedin.com/in/amos-j-i-64821a87/`.
+- Preuve fournisseur : expéditeur `MAILER-DAEMON@relay.renater.fr`, objet `Undelivered Mail Returned to Sender`, destinataire final `amos.j@ens.psl.eu`, action `failed`, statut `5.1.1`, diagnostic `550 5.1.1 User unknown`.
+- Classification : `BOUNCE_DUR`. Libellé Gmail `Campagne/Rebond permanent` confirmé.
+- Effet : invalidation de cette adresse uniquement, arrêt de ses FU1/FU2 email, ajout sans doublon à la file LinkedIn avec statut `QUEUED_FOR_INVITATION`. Aucun arrêt global.
+- Les six autres retours de campagne visibles dans la fenêtre étaient déjà persistés ; aucune double comptabilisation. Les 54 autres messages sont hors campagne.
+- Nouveau total : **15 rebonds permanents sur 126 emails initiaux confirmés (11,9 %)**.
+- Curseur avancé à `1a0a3a9ebfbba556` / historique `9092863`. Aucune réponse humaine détectée, aucun lien de vérification ouvert et aucun message sortant.
+
