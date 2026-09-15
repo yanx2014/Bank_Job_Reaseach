@@ -1005,3 +1005,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-113|gmail|initial_email|david.guillaumin@natixis.com`.
 - Preuve Envoyés : `1a0a437b0b44d1e7`, fil `1a0a437b0b44d1e7`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:38 Europe/Paris — Contrôle LinkedIn sans changement
+
+- Politique 2.0 relue ; session LinkedIn authentifiée.
+- Yacine Seini (BANK-066) reste la relation de campagne la plus récente et son ouverture reste prête.
+- Aucun nouveau message, refus, acceptation ou FU due observé.
+- Mode `READ_CLASSIFY_PREPARE` : aucune action externe ; page de contrôle fermée.
