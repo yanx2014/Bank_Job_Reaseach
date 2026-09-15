@@ -945,3 +945,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-103|gmail|initial_email|arnaud.poullaouec@natixis.com`.
 - Preuve Envoyés : `1a0a4340808e96ae`, fil `1a0a4340808e96ae`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:35 Europe/Paris — Gmail initial BANK-104
+
+- Contact : BANK-104 — Benoît Guillot-Le Goff — `benoit.guillot-legoff@natixis.com`; identité concordante avec le registre.
+- Éligibilité : adresse non vide et syntaxiquement valide ; `À vérifier/Moyen` accepté conformément à la suppression du filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf`, sans CC ni CCI.
+- Clé : `BANK-104|gmail|initial_email|benoit.guillot-legoff@natixis.com`.
+- Preuve Envoyés : `1a0a434a43c1648b`, fil `1a0a434a43c1648b`.
+- Résultat : `SENT_CONFIRMED`.
