@@ -1693,3 +1693,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- GMAIL_CLASSIFIER_20260915_192320 -->
 - 2026-09-15T19:23:20+02:00 — Classification Gmail après l’arrêt quotidien : 5 messages examinés après le curseur `1a0a5d55e08347c0`, tous hors campagne (Hellowork, Bulk, deux alertes Indeed et PSG Academy) ; aucun rebond Email 1/Email 2, aucune action de séquence et aucun envoi ; curseur avancé à `1a0a614ad7d0d412`, history_id `9099103`.
+
+
+## 15 septembre 2026 — Contrôle LinkedIn à 19 h 21
+
+- Politique canonique vérifiée : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Session LinkedIn authentifiée comme Yann-Emmanuel Brou ; aucune restriction, aucun CAPTCHA et aucune nouvelle réponse humaine.
+- Nouvelle acceptation de campagne : BANK-144 — Amos .J. IDO. Profil exact et relation de premier niveau confirmés ; profil Natixis CIB ; composeur vide et aucun message existant.
+- Heure d’acceptation inconnue : première observation enregistrée à 19 h 21, délai minimal calculé à 19 h 31. L’ouverture est préparée et différée au 16 septembre 2026 à 08 h 30, après la coupure quotidienne.
+- Filipe De Oliveira apparaît aussi dans les relations récentes, mais aucune correspondance n’existe dans le registre : classé hors campagne, aucune action.
+- File préparée : 5 actions — 1 ouverture déjà prête (BANK-066), 1 ouverture différée (BANK-144) et 3 FU1 prêtes (BANK-112, BANK-215, BANK-236).
+- Trois invitations restent exclues et maintenues sous verrou Email 2 : BANK-319, BANK-329 et BANK-326.
+- Aucun message ni invitation envoyé. La seule page ouverte pour le contrôle a été refermée.
