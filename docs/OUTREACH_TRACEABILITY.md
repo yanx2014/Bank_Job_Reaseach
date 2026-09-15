@@ -611,3 +611,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Les URL LinkedIn exactes issues du registre ont été revérifiées en direct. Invitations sans note envoyées et état `En attente` confirmé pour BANK-052, BANK-054, BANK-066, BANK-085 et BANK-090.
 - Total invitations LinkedIn confirmées aujourd’hui : 10. Aucun CAPTCHA, avertissement, restriction ou résultat ambigu.
 - Contrôle Outlook après 16:51:42Z : aucun nouveau message entrant ; l’unique élément retourné est BANK-478 dans Éléments envoyés. Aucun retour Outlook à classer.
+
+
+## 2026-09-15T07:53:31+02:00 — Contrôle LinkedIn planifié
+
+- Politique autoritaire relue intégralement : `docs/AUTOMATION_POLICY_FINAL.md` version **2.0** ; mode appliqué : `READ_CLASSIFY_PREPARE`.
+- Session authentifiée confirmée pour Yann-Emmanuel Brou. Conversations récentes contrôlées : aucune nouvelle réponse humaine et aucun fil de campagne entrant non classé.
+- Nouvelle acceptation : **BANK-066 — Yacine Seini**, URL canonique `https://www.linkedin.com/in/yacine-seini-753438a6/`. Preuve LinkedIn : page Relations triée par ajouts récents, « Connexion le 14 septembre 2026 » ; l’heure d’acceptation n’est pas attestée.
+- `accepted_at` reste nul. `first_observed_at = 2026-09-15T07:53:31+02:00` ; délai minimal atteint à `2026-09-15T08:03:31+02:00` ; premier contrôle horaire utile : `2026-09-15T08:20:00+02:00`.
+- Profil et fil vérifiés : BANK-ID, nom, URL, relation de premier niveau et domaine professionnel concordants ; nouvelle composition vide, sans message identique ni réponse humaine.
+- Message d’ouverture assemblé depuis le modèle validé et placé dans la file préparée avec l’état `WAITING_MINIMUM_DELAY`. Aucun verrou d’envoi acquis, aucun texte saisi, aucun message ni invitation envoyé.
+- Les notifications visibles sont hors campagne. Aucun CAPTCHA, avertissement ou restriction. La seule page créée par cette exécution a été fermée ; les pages préexistantes n’ont pas été manipulées.
