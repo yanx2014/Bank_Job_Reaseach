@@ -801,3 +801,17 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Outlook sortants dans la fenêtre 08:20–08:20 : 2 / 50.
 - Réponses de remerciement confirmées : 2 / 2 (BANK-320 et BANK-199).
 - Réponses de remerciement en attente : 0.
+
+
+## 2026-09-15 09:46 — Inventaire avant rattrapage
+
+| Indicateur | Gmail | Outlook | Combiné |
+|---|---:|---:|---:|
+| Sortants depuis la remise à zéro de 08:20 | 0 | 2 | 2 |
+| Plafond de la fenêtre | 50 | 50 | 100 |
+| Capacité restante | 50 | 48 | 98 |
+
+- Les 2 sortants Outlook sont les réponses de remerciement confirmées à BANK-320 et BANK-199.
+- 10 FU1 Gmail sont arrivées à leur borne minimale et doivent être réconciliées avant envoi.
+- Les FU1 Outlook commencent à devenir dues à partir de 10:57.
+- Rattrapage demandé : sessions 08:30 puis 09:30, cible cumulée 50 sortants, intervalle minimum 30 secondes.
