@@ -1091,3 +1091,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Contact : **BANK-128 — Narjess Cheikh**.
 - Compteur initial : Gmail **18/50**, Outlook **0/50**, combiné **18/100**.
+
+
+## 2026-09-15 10:47 — Email initial Gmail confirmé
+
+- Contact : **BANK-129 — Nelly Carlin**.
+- Compteur initial : Gmail **19/50**, Outlook **0/50**, combiné **19/100**.
