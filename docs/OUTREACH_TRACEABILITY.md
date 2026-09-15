@@ -1234,3 +1234,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Résultat : `SENT_CONFIRMED`.
 
 - 2026-09-15 10:56 Europe/Paris — Contrôle LinkedIn planifié, lecture seule : politique v2.0 vérifiée; session authentifiée; aucune nouvelle réponse humaine ni refus de campagne; Anass Barrahhou observé comme nouvelle relation mais absent du registre (hors campagne, aucune action); BANK-066 reste prêt pour un envoi supervisé; aucun message ni invitation envoyé; page ouverte par l’exécution refermée.
+
+
+## 2026-09-15 10:59 Europe/Paris — Outlook FU1 BANK-014
+
+- Contact : BANK-014 — Jean Heang — `jean.heang@bnpparibas.com`.
+- Aucun retour trouvé avant l’envoi ; borne minimale : 2026-09-15T10:57:49+02:00.
+- Action : FU1 dans le fil Outlook, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-014|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_MAAAA`.
+- Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsZAAAA`.
+- Résultat : `SENT_CONFIRMED`; exclu du compteur initial.
