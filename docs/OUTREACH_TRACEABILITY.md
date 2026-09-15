@@ -1122,3 +1122,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-131|gmail|initial_email|romain.thiebaut@natixis.com`.
 - Preuve Envoyés : `1a0a4418e0d96c5e`, fil `1a0a4418e0d96c5e`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:49 Europe/Paris — Gmail initial BANK-132
+
+- Contact : BANK-132 — Sabrina Chobert — `sabrina.chobert@natixis.com`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf`, sans CC ni CCI.
+- Clé : `BANK-132|gmail|initial_email|sabrina.chobert@natixis.com`.
+- Preuve Envoyés : `1a0a442266cc83f2`, fil `1a0a442266cc83f2`.
+- Résultat : `SENT_CONFIRMED`.
