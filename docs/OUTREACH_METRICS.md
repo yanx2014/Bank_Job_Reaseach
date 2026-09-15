@@ -823,3 +823,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 8 FU1 restent éligibles.
 - 2 rebonds permanents anciens nouvellement rapprochés : BANK-002 et BANK-006.
 - Total rebonds permanents : 18 / 126 (14,3 %), sans pause globale.
+
+
+## 2026-09-15 09:50 — Relance email FU1 confirmée
+
+- Gmail sortants dans la fenêtre 08:20–08:20 : **1 / 50**.
+- Outlook sortants dans la fenêtre : **2 / 50**.
+- Cumul combiné : **3 / 100**.
+- FU1 confirmée : **BANK-001 — Sophie Paul**.
