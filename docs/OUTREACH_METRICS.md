@@ -1217,3 +1217,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Contact : **BANK-020 — Stephane Giovannoni**.
 - Relance tracée séparément ; compteur d’emails initiaux inchangé à **32/100**.
+
+- 2026-09-15T11:11:15.000+02:00 — Initial Gmail confirmé — BANK-212 — David SOULAT — david.soulat@bpce.fr — message `1a0a455b6032c26e` — fenêtre initiale 33/50 Gmail, 33/100 combiné.
