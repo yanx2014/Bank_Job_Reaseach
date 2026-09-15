@@ -886,3 +886,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Action : ajout idempotent de la preuve manquante dans `email_initial_confirmed` ; aucun nouvel email envoyé.
 - Files prioritaires : aucun remerciement en attente et aucune FU1/FU2 due à 10:23.
 - Résultat : `NO_SEND_NO_QUALIFIED_UNSENT_STOCK_AND_FOLLOWUPS_NOT_DUE`.
+
+
+## 2026-09-15 10:23 Europe/Paris — LinkedIn BANK-144
+
+- Contact : **BANK-144 — Amos .J. I.** ; URL vérifiée : `https://www.linkedin.com/in/amos-j-i-64821a87/`.
+- Identité observée : Executive Director – Head of Data & IA – Natixis CIB ; relation de deuxième niveau.
+- Source : rebond permanent Gmail de `amos.j@ens.psl.eu` ; bascule individuelle vers LinkedIn.
+- Action : invitation envoyée sans note depuis le profil exact.
+- Clé : `BANK-144|linkedin|invitation|https://www.linkedin.com/in/amos-j-i-64821a87/`.
+- Preuve : alerte LinkedIn `Invitation sent to Amos .J..` et bouton `Pending`.
+- Résultat : `SENT_CONFIRMED`.
