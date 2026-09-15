@@ -1102,3 +1102,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-129|gmail|initial_email|nelly.carlin@natixis.com`.
 - Preuve Envoyés : `1a0a44053c75b396`, fil `1a0a44053c75b396`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:48 Europe/Paris — Gmail initial BANK-130
+
+- Contact : BANK-130 — Olivier Guieu — `olivier.guieu@natixis.com`.
+- Éligibilité : adresse valide ; `À vérifier/Moyen` accepté sans filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`, sans CC ni CCI.
+- Clé : `BANK-130|gmail|initial_email|olivier.guieu@natixis.com`.
+- Preuve Envoyés : `1a0a440f5fa93e0c`, fil `1a0a440f5fa93e0c`.
+- Résultat : `SENT_CONFIRMED`.
