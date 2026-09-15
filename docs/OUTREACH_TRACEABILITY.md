@@ -790,3 +790,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Cause : horodatage Outlook UTC interprété comme heure locale lors du contrôle d’échéance.
 - Contention immédiate : aucune autre FU1 Outlook avant sa borne locale individuelle ; aucun renvoi de BANK-013.
 - Impact quota : le message reste compté parmi les 3 sortants Outlook et les 9 sortants combinés.
+
+
+## 2026-09-15 10:00 Europe/Paris — Gmail FU1 BANK-003
+
+- Contact : BANK-003 — Domenico Sandroni — `domenico_sandroni@bnpparibas.com`.
+- Fil préalablement réconcilié : message initial seul, aucune réponse humaine ni retour automatique.
+- Action : FU1 envoyée dans le fil Gmail, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-003|gmail|follow_up_1|1a08f515114f87c4`.
+- Preuve Envoyés : `1a0a4151277e76b8`, fil `1a08f515114f87c4`, 10:00:39.
+- Résultat : `SENT_CONFIRMED`.
