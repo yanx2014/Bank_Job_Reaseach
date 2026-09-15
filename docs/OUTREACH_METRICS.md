@@ -992,3 +992,12 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Contact : **BANK-102 — Adrien Maurel**.
 - Compteur initial : Gmail **3/50**, Outlook **0/50**, combiné **3/100**.
+
+
+## 2026-09-15 10:33 Europe/Paris — Contrôle LinkedIn
+
+- Nouvelles réponses humaines de campagne : **0**.
+- Nouveaux refus LinkedIn : **0**.
+- Nouvelles acceptations depuis le contrôle précédent : **0**.
+- Message d’ouverture prêt : **1 — BANK-066, Yacine Seini**.
+- Actions externes de ce passage planifié : **0**.
