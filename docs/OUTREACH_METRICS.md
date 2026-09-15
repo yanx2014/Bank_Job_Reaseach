@@ -894,3 +894,10 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - FU1 Gmail envoyée et confirmée : **BANK-003 — Domenico Sandroni**.
 - Compteurs fenêtre 08:20–08:20 : Gmail **7 / 50**, Outlook **3 / 50**, combiné **10 / 100**.
 - Capacité restante avant cible de rattrapage 50 : **40**.
+
+
+## 2026-09-15 10:04 Europe/Paris — Gmail FU1 BANK-005
+
+- FU1 Gmail envoyée et confirmée : **BANK-005 — Avila BREME**.
+- Compteurs fenêtre 08:20–08:20 : Gmail **8 / 50**, Outlook **3 / 50**, combiné **11 / 100**.
+- Capacité restante avant cible de rattrapage 50 : **39**.
