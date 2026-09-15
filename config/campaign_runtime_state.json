@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T08:59:13+02:00",
+  "updated_at": "2026-09-15T09:01:27+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -1378,11 +1378,11 @@
     ]
   },
   "cursors": {
-    "gmail_last_processed_message_id": "1a0a3b36005d04b5",
+    "gmail_last_processed_message_id": "1a0a3deb1d024009",
     "outlook_last_processed_received_at": "2026-09-14T11:36:56Z",
     "linkedin_last_reconciled_at": "2026-09-15T07:53:31+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDNAAAA",
-    "gmail_last_processed_history_id": "9092956"
+    "gmail_last_processed_history_id": "9092980"
   },
   "outlook_returns_last_poll": {
     "checked_at": "2026-09-14T14:06:03+02:00",
@@ -3051,15 +3051,29 @@
     }
   ],
   "gmail_classifier_last_run": {
-    "checked_at": "2026-09-15T08:12:16+02:00",
+    "checked_at": "2026-09-15T09:01:27+02:00",
     "policy_version": "2.0",
+    "previous_cursor_message_id": "1a0a3b36005d04b5",
+    "previous_cursor_history_id": "9092956",
+    "new_messages_examined": 1,
+    "new_campaign_related": 0,
     "new_human_replies": 0,
-    "new_hard_bounces": 1,
+    "new_hard_bounces": 0,
     "new_auto_replies": 0,
     "new_indeterminate": 0,
-    "gmail_labels_applied": 1,
+    "excluded_non_campaign": 1,
+    "gmail_labels_applied": 0,
     "external_messages_sent": 0,
-    "result": "BANK-144_PERMANENT_BOUNCE_CLASSIFIED"
+    "result": "NO_NEW_CAMPAIGN_MESSAGES",
+    "last_message_classification": {
+      "message_id": "1a0a3deb1d024009",
+      "received_at": "2026-09-15T09:00:37+02:00",
+      "classification": "EXCLUDED_NON_CAMPAIGN_BULK_NEWSLETTER",
+      "sender": "usine-digitale@b2b.infopro-digital.com",
+      "subject": "Zero trust : Comment Airbus fait évoluer sa cybersécurité à l'ère de l'IA",
+      "sequence_effect": "NONE",
+      "metrics_effect": "NONE"
+    }
   },
   "email_session_0830_last_run": {
     "checked_at": "2026-09-15T08:59:13+02:00",
