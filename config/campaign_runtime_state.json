@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T10:03:26.349+02:00",
+  "updated_at": "2026-09-15T10:04:30+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -31,7 +31,7 @@
     "outlook_hard_bounces_confirmed": 1,
     "outlook_automatic_absences_confirmed": 1,
     "refusal_thank_you_sent_outlook": 2,
-    "email_followups_sent_gmail": 7,
+    "email_followups_sent_gmail": 8,
     "email_followups_sent_outlook": 1,
     "email_initial_sent_gmail": 1
   },
@@ -1629,9 +1629,12 @@
         "thread_id": "1a08f51592dc43a9",
         "reply_message_id": "1a08f6331a9b299c",
         "lock_key": "BANK-005|gmail|follow_up_1|1a08f51592dc43a9",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-15T10:04:00+02:00",
-        "lease_expires_at": "2026-09-15T10:14:00+02:00"
+        "lease_expires_at": null,
+        "sent_at": "2026-09-15T10:04:20+02:00",
+        "sent_message_id": "1a0a41760b8be3cc",
+        "sent_folder_confirmed": true
       }
     ],
     "email_initial_locks": [
@@ -3646,7 +3649,7 @@
       "gmail": 8,
       "outlook": 3,
       "combined": 11,
-      "observed_at": "2026-09-15T10:03:26.349+02:00"
+      "observed_at": "2026-09-15T10:04:30+02:00"
     }
   },
   "refusal_thank_you_policy": {
