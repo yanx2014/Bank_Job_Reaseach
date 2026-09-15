@@ -1384,3 +1384,6 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Actions prêtes : **1 ouverture** (BANK-066 — Yacine Seini), **3 FU1** (BANK-112 — David DIGRIDI, BANK-215 — Dorian Beuscart, BANK-236 — Souhaib MARZOUKI) et **3 invitations sans note** (BANK-319, BANK-329, BANK-326).
 - Invitations LinkedIn déjà confirmées aujourd’hui : **4** après rapprochement des preuves uniques (BANK-144, BANK-002, BANK-006, BANK-447).
 - Actions externes pendant ce passage : **0** ; contrôle effectué en mode lecture, classification et préparation. La page ouverte pour le contrôle a été refermée.
+
+<!-- OUTLOOK_INITIAL_BANK-412_20260915 -->
+- 2026-09-15T14:09:39Z — BANK-412 : email initial Outlook confirmé à dalia.khachab@socgen.com. Compteur d’emails initiaux Outlook incrémenté de 1 ; FU1/FU2 et autres messages exclus de ce compteur.
