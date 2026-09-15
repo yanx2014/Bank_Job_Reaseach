@@ -4,7 +4,8 @@
 **Version : 2.0**  
 **Entrée en vigueur : 14 septembre 2026**  
 **Fuseau : Europe/Paris**  
-**Source canonique : `docs/AUTOMATION_POLICY_FINAL.md`**
+**Source canonique : `docs/AUTOMATION_POLICY_FINAL.md`**  
+**Amendement : 15 septembre 2026 — redirections manuelles et demandes sortantes sans réponse**
 
 Cette politique gouverne les automatisations Gmail, Outlook, LinkedIn, les relances, la classification des retours, la veille d’offres et la persistance GitHub du projet `yanx2014/Bank_Job_Reaseach`.
 
@@ -114,7 +115,7 @@ Machine d’état :
 - Après la deuxième relance sans réponse, fermer la séquence. Aucune troisième relance.
 - Les modèles exacts se trouvent dans `templates/follow_up_messages.md`.
 
-Avant chaque relance, contrôler les deux boîtes, le fil LinkedIn associé et GitHub. Toute réponse humaine sur n’importe quel canal ferme toutes les relances automatiques de cette personne sur tous les canaux.
+Avant chaque relance de candidature, contrôler les deux boîtes, le fil LinkedIn associé et GitHub. Toute réponse humaine sur n’importe quel canal ferme les FU1/FU2 automatiques de candidature de cette personne. Une demande explicite envoyée manuellement après cette réponse peut toutefois ouvrir la séquence distincte `MANUAL_REQUEST_AWAITING_REPLY` décrite en section 7.
 
 ## 7. Classification et effet des retours
 
@@ -123,8 +124,9 @@ Avant chaque relance, contrôler les deux boîtes, le fil LinkedIn associé et G
 | Réponse humaine positive | Arrêt de toutes les relances ; notification prioritaire ; action humaine suivante |
 | Entretien / proposition d’appel | Arrêt de toutes les relances ; notification immédiate |
 | Réponse humaine neutre | Arrêt de toutes les relances ; classification et notification |
-| Réponse humaine négative / refus | Fermeture définitive multicanale ; réponse de remerciement unique dans le même fil sur email ou LinkedIn, sauf opposition explicite à tout nouveau contact |
-| Redirection humaine | Arrêt du contact initial ; nouveau destinataire seulement si identité et adresse exactes sont vérifiables |
+| Refus humain explicite sans redirection | Fermeture définitive multicanale ; réponse de remerciement unique dans le même fil sur email ou LinkedIn, sauf opposition explicite à tout nouveau contact |
+| Redirection humaine vers une personne, un service, une équipe, une adresse ou un portail | Arrêt de la séquence automatique initiale ; classement `REDIRECTION_MANUAL_REQUIRED` ; traitement réservé à Yann ; aucune réponse de refus ni prise de contact automatique avec la cible indiquée |
+| Refus et redirection mêlés ou ambigus | La redirection prévaut par prudence : classement `REDIRECTION_MANUAL_REQUIRED`, aucune réponse automatique et notification à Yann |
 | Absence automatique avec date | Suspension jusqu’au prochain jour ouvré après la date de retour |
 | Absence automatique sans date | Suspension pendant cinq jours ouvrés, puis nouveau contrôle du fil |
 | Accusé automatique | Ne compte pas comme réponse humaine ; séquence maintenue |
@@ -159,6 +161,22 @@ Si vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant 
 Bien cordialement,
 
 Yann-Emmanuel BROU
+
+### Redirections à traiter manuellement
+
+Seuls les refus humains explicites, sans instruction de contacter une autre personne, un autre service, une autre équipe, une autre adresse ou un portail, déclenchent la réponse automatique de remerciement. Tout message qui oriente vers un autre interlocuteur ou canal est classé `REDIRECTION_MANUAL_REQUIRED`, y compris lorsqu’il contient aussi une formule négative telle que « je ne suis pas la bonne personne » ou « nous n’avons pas de poste dans mon équipe ».
+
+Pour une redirection, fermer la séquence automatique du contact initial, conserver la preuve et notifier Yann avec la recommandation exacte. Ne jamais envoyer automatiquement la réponse de refus, ne jamais contacter automatiquement la personne ou le service recommandé, et ne jamais transformer la redirection en nouvel email initial. Le traitement de la redirection appartient à Yann.
+
+### Relance d’une demande manuelle restée sans réponse
+
+Après une réponse humaine ou une redirection, un message envoyé manuellement par Yann peut ouvrir une nouvelle attente uniquement si ce message formule une demande explicite nécessitant une réponse. Exemples de signaux admissibles : question directe ou formulations telles que « pourriez-vous », « pouvez-vous », « serait-il possible », « auriez-vous », « pourriez-vous me transmettre/m’indiquer/communiquer ». Un simple remerciement, accusé de réception, message informatif, réponse de courtoisie après refus, confirmation ou formule de politesse n’ouvre jamais cette attente.
+
+Classer `MANUAL_REQUEST_AWAITING_REPLY` seulement si le message sortant est confirmé dans Envoyés, appartient à un contact identifié, constitue le dernier message humain significatif du fil et qu’aucune réponse humaine ultérieure n’existe. En cas d’ambiguïté sur l’existence d’une demande, classer `REVIEW_REQUIRED` et ne rien envoyer.
+
+La relance devient due deux jours ouvrés après l’envoi manuel confirmé, à la même heure locale. Elle part de la même boîte, dans le même fil et sous l’objet existant, sans pièce jointe, CC ni CCI. Une seule relance dédiée est autorisée ; aucune deuxième relance de demande manuelle. Toute réponse reçue avant l’échéance ou avant l’envoi annule l’action.
+
+Utiliser exactement le modèle « Email — relance d’une demande manuelle restée sans réponse » de `templates/follow_up_messages.md`. Clé d’idempotence : `contact_id + email + manual_request_fu1 + thread_id + source_message_id`. Vérifier Envoyés avant `SENT_CONFIRMED`, persister la preuve et tracer cette relance séparément des emails initiaux et des FU1/FU2 de candidature.
 
 ## 8. LinkedIn
 
