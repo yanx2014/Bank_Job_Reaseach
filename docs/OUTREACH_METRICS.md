@@ -1733,3 +1733,21 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 | Demandes manuelles créées | 0 |
 | Files Email 2 modifiées | 0 |
 | Messages externes envoyés | 0 |
+
+
+<!-- LINKEDIN_CONTROL_20260915_223525 -->
+## Contrôle LinkedIn — 15 septembre 2026 à 22 h 35
+
+| Indicateur | Valeur |
+|---|---:|
+| Nouvelles acceptations de campagne | 1 |
+| Nouvelles réponses humaines / refus | 0 / 0 |
+| Ouvertures prêtes / différées | 1 / 2 |
+| FU1 prêtes | 3 |
+| Invitations prêtes | 0 |
+| Invitations retenues par Email 2 | 3 |
+| Actions préparées au total | 6 |
+| Messages / invitations envoyés | 0 / 0 |
+
+- Acceptations LinkedIn confirmées aujourd’hui : **3**.
+- BANK-052 et BANK-144 sont actionnables le 16 septembre 2026 à 08 h 30.
