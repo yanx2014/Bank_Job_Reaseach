@@ -1501,3 +1501,12 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 | Tests Email 2 envoyés lors de l’implémentation | 0 |
 
 Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_confirmed`, `email2_hard_bounces`, `email2_delivery_without_permanent_bounce`, `email2_human_replies`, `linkedin_held_for_email2`, `linkedin_released_after_email2_failure`, `linkedin_removed_before_action_after_email2_delivery` et `linkedin_continued_because_already_started`. Les tests Email 2 consomment les plafonds d’emails initiaux mais ne doublent jamais le nombre de personnes uniques approchées.
+
+
+<!-- GMAIL_CLASSIFIER_20260915_173521 -->
+## Classification Gmail — 15 septembre 2026 à 17 h 35
+
+- **4 nouveaux messages hors campagne** : Data Elixir, Domino’s, Wing Girl et Carrefour.
+- Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni absence de campagne.
+- Après l’arrêt quotidien : lecture, classification et journalisation uniquement ; aucun envoi, libellé de campagne ou changement de compteur.
+- Curseur Gmail avancé au message `1a0a5b0de65649b7`.
