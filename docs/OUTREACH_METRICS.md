@@ -1486,3 +1486,18 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Aucun remerciement, aucune demande manuelle et aucune relance de candidature n’était dû.
 - Prochaine relance connue : 16 septembre 2026 à 12 h 31.
 - Correction de cohérence : compteur Outlook tous types porté de 59 à 60 d’après les compteurs composants confirmés.
+
+
+## Extension de métriques — Email 2 (15 septembre 2026)
+
+| Indicateur | Valeur initiale |
+|---|---:|
+| Lignes à confiance faible avec Email 2 calculé | 100 |
+| Rebonds permanents Email 1 avec Email 2 prêt | 17 |
+| Candidats Email 2 uniques | 117 |
+| Email 2 sans preuve de groupe / en revue | 0 |
+| Séquences LinkedIn déjà engagées et conservées | 14 |
+| Invitations LinkedIn non commencées mises en attente | 3 |
+| Tests Email 2 envoyés lors de l’implémentation | 0 |
+
+Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_confirmed`, `email2_hard_bounces`, `email2_delivery_without_permanent_bounce`, `email2_human_replies`, `linkedin_held_for_email2`, `linkedin_released_after_email2_failure`, `linkedin_removed_before_action_after_email2_delivery` et `linkedin_continued_because_already_started`. Les tests Email 2 consomment les plafonds d’emails initiaux mais ne doublent jamais le nombre de personnes uniques approchées.
