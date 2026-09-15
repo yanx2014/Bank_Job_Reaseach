@@ -815,3 +815,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 10 FU1 Gmail sont arrivées à leur borne minimale et doivent être réconciliées avant envoi.
 - Les FU1 Outlook commencent à devenir dues à partir de 10:57.
 - Rattrapage demandé : sessions 08:30 puis 09:30, cible cumulée 50 sortants, intervalle minimum 30 secondes.
+
+
+## 2026-09-15 09:49 — Réconciliation des FU1 Gmail
+
+- 10 fils pilotes contrôlés.
+- 8 FU1 restent éligibles.
+- 2 rebonds permanents anciens nouvellement rapprochés : BANK-002 et BANK-006.
+- Total rebonds permanents : 18 / 126 (14,3 %), sans pause globale.
