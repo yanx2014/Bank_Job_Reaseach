@@ -1,7 +1,7 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 15 septembre 2026 à 09 h 37 (Europe/Paris)**  
+**Dernière mise à jour : 15 septembre 2026 à 12 h 44 (Europe/Paris)**  
 **Phase : montée en charge — jour 4**
 
 ## Contrôle Gmail — 15 septembre 2026 à 09 h 01
@@ -1289,3 +1289,17 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 2026-09-15T11:53:17.000+02:00 — Initial Outlook confirmé — BANK-402 — Adnane Bekkali — adnane.bekkali@socgen.com — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpswAAAA` — fenêtre initiale 17/50 Outlook, 67/100 combiné.
 
 - 2026-09-15T11:54:11.000+02:00 — Initial Outlook confirmé — BANK-403 — Alexandra de Valroger — devalroger@societegenerale.fr — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsxAAAA` — fenêtre initiale 18/50 Outlook, 68/100 combiné.
+
+
+## Réconciliation email — 15 septembre 2026 à 12 h 44
+
+- Gmail : **3 réponses humaines** classées — BANK-009 en refus avec réponse personnelle déjà envoyée, BANK-103 et BANK-106 en redirections réservées à Yann ; toutes leurs relances email et LinkedIn sont arrêtées.
+- Absences automatiques : BANK-234 reprend le 16 septembre, BANK-113 le 22 septembre et BANK-317 est recontrôlé le 23 septembre.
+- Rebonds permanents Outlook : **3 adresses inexistantes** — BANK-319, BANK-326 et BANK-329 ; chaque adresse est arrêtée individuellement et le contact est ajouté une seule fois à la file LinkedIn.
+- Rebonds temporaires : **6** — BANK-116 (boîte pleine) et BANK-321, BANK-323, BANK-325, BANK-327, BANK-332 ; suspension de 48 heures sans renvoi de l’email initial.
+- Échecs de livraison indéterminés : **3** — BANK-316, BANK-402 et BANK-403 ; relances suspendues et revue requise, sans invalider l’adresse.
+- Refus à remercier : **0 en attente** ; BANK-009 n’est pas relancé automatiquement car Yann a déjà répondu dans le fil.
+- Demandes manuelles sans réponse : **0 en attente**.
+- Relances de candidature dues : **0** ; FU1/FU2 envoyées pendant ce passage : **0**.
+- Compteurs d’emails initiaux inchangés : **86 Gmail + 68 Outlook = 154 cumulés** ; les relances et réponses restent exclues du quota d’emails initiaux.
+- Rebonds permanents cumulés observés : **21 / 154 (13,6 %)**, mesure informative uniquement ; aucune suspension globale n’est appliquée.
