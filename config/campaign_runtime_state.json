@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T22:30:19+02:00",
+  "updated_at": "2026-09-15T22:35:25+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -23,7 +23,7 @@
     "email_sent_gmail": 58,
     "email_sent_outlook": 60,
     "linkedin_invitations_sent": 4,
-    "linkedin_acceptances_confirmed": 2,
+    "linkedin_acceptances_confirmed": 3,
     "linkedin_initial_messages_sent": 0,
     "unique_contacts_approached": 100,
     "linkedin_human_replies_confirmed": 0,
@@ -49,28 +49,30 @@
     "status": "ACTIVE_RECONCILED",
     "pending_priority_initial_messages": [
       "BANK-066",
-      "BANK-144"
+      "BANK-144",
+      "BANK-052"
     ],
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-15T21:19:25+02:00",
+    "last_preflight_at": "2026-09-15T22:35:25+02:00",
     "last_preflight_result": {
       "recipients": [
         "BANK-066",
         "BANK-112",
         "BANK-215",
         "BANK-236",
-        "BANK-144"
+        "BANK-144",
+        "BANK-052"
       ],
-      "initial_messages_due": 2,
+      "initial_messages_due": 3,
       "followups_due": 3,
       "invitations_prepared": 0,
       "invitations_held_for_email2": 3,
-      "checked_at": "2026-09-15T21:19:25+02:00",
+      "checked_at": "2026-09-15T22:35:25+02:00",
       "authenticated": true,
       "no_captcha_or_restriction": true,
-      "new_acceptances": 0,
+      "new_acceptances": 1,
       "new_human_replies": 0,
       "new_human_refusals": 0,
       "new_non_campaign_connections": 0,
@@ -83,7 +85,8 @@
         "BANK-236"
       ],
       "deferred": [
-        "BANK-144"
+        "BANK-144",
+        "BANK-052"
       ],
       "external_actions_taken": 0,
       "blocker": null,
@@ -341,8 +344,12 @@
         "source_message_id": "1a0a046e1c211a32",
         "source_thread_id": "1a0a0469273202d1",
         "added_at": "2026-09-14T17:05:00+02:00",
-        "status": "INVITATION_SENT_CONFIRMED",
-        "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+        "status": "ACCEPTED_CONFIRMED",
+        "invitation_confirmed_at": "2026-09-14T17:10:00+02:00",
+        "accepted_at": null,
+        "first_observed_at": "2026-09-15T22:35:25+02:00",
+        "message_eligible_at": "2026-09-15T22:45:25+02:00",
+        "authorized_action_at": "2026-09-16T08:30:00+02:00"
       },
       {
         "contact_id": "BANK-054",
@@ -559,7 +566,7 @@
       ],
       "pending_ready_invitations": []
     },
-    "last_reconciled_at": "2026-09-15T21:19:25+02:00",
+    "last_reconciled_at": "2026-09-15T22:35:25+02:00",
     "browser_reconnect": {
       "attempted_at": "2026-09-14T11:04:08+02:00",
       "connected": true,
@@ -737,6 +744,23 @@
         "human_reply_present": false,
         "evidence": "Page Relations triée par Ajouts récents : Amos .J. IDO, connexion le 15 septembre 2026 ; profil de premier niveau Natixis CIB ; composeur vide ; aucune conversation existante ni réponse humaine.",
         "status": "DEFERRED_TO_NEXT_DAY_0830"
+      },
+      {
+        "contact_id": "BANK-052",
+        "name": "Mouhamadou Gueye",
+        "profile_url": "https://www.linkedin.com/in/mouhamadou-gueye-77657163/",
+        "accepted_at": null,
+        "accepted_date_displayed": "2026-09-15",
+        "accepted_time_attested": false,
+        "first_observed_at": "2026-09-15T22:35:25+02:00",
+        "eligible_at": "2026-09-15T22:45:25+02:00",
+        "first_authorized_action_at": "2026-09-16T08:30:00+02:00",
+        "relation_first_degree_confirmed": true,
+        "thread_checked_at": "2026-09-15T22:35:25+02:00",
+        "thread_empty": true,
+        "human_reply_present": false,
+        "evidence": "Page Relations triée par Ajouts récents : Mouhamadou Gueye, connexion le 15 septembre 2026 ; profil BNP Paribas de premier niveau ; composeur vide ; aucune conversation existante ni réponse humaine.",
+        "status": "DEFERRED_TO_NEXT_DAY_0830"
       }
     ],
     "prepared_action_queue": [
@@ -881,24 +905,56 @@
         "prepared_message": "Bonjour Amos,\n\nVotre profil a retenu mon attention, notamment parce que vous travaillez sur la donnée et l’intelligence artificielle appliquées à la finance, un sujet essentiel pour renforcer le pilotage réglementaire et accélérer la transformation au sein de Natixis CIB. Son impact concret m’intéresse particulièrement.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36",
         "external_action_taken": false,
         "live_evidence": "Relation de 1er niveau confirmée ; profil Natixis CIB ; nouveau composeur vide ; aucun message existant ni réponse humaine."
+      },
+      {
+        "priority": 3,
+        "contact_id": "BANK-052",
+        "name": "Mouhamadou Gueye",
+        "profile_url": "https://www.linkedin.com/in/mouhamadou-gueye-77657163/",
+        "channel": "linkedin",
+        "sequence_step": "initial_linkedin_message",
+        "thread_id": "new:ACoAAA1ubgoB6HCsT02qlkM91CBNPMJJ-YCUzg4",
+        "idempotency_candidate_key": "BANK-052|linkedin|initial_linkedin_message|new:ACoAAA1ubgoB6HCsT02qlkM91CBNPMJJ-YCUzg4",
+        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "ready_at": "2026-09-16T08:30:00+02:00",
+        "minimum_delay_elapsed_at": "2026-09-15T22:45:25+02:00",
+        "first_authorized_action_at": "2026-09-16T08:30:00+02:00",
+        "verification": {
+          "bank_id": true,
+          "canonical_url": true,
+          "first_degree_relation": true,
+          "empty_thread": true,
+          "no_human_reply": true,
+          "checked_at": "2026-09-15T22:35:25+02:00"
+        },
+        "profile_facts": {
+          "headline": "Head of Risk Calculation | Agile@Scale Market Risk Ops leader | AI & Data Strategy Certified – École Polytechnique |",
+          "company": "BNP Paribas",
+          "variable3": "le calcul et les opérations de risque de marché",
+          "variable6": "fiabiliser les calculs de risque et industrialiser les opérations à grande échelle"
+        },
+        "prepared_message": "Bonjour Mouhamadou,\n\nVotre profil a retenu mon attention, notamment parce que vous travaillez sur le calcul et les opérations de risque de marché, un sujet essentiel pour fiabiliser les calculs de risque et industrialiser les opérations à grande échelle au sein de BNP Paribas. Son impact concret m’intéresse particulièrement.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36",
+        "external_action_taken": false,
+        "live_evidence": "Relation de 1er niveau confirmée ; profil BNP Paribas ; nouveau composeur vide ; aucun message existant ni réponse humaine."
       }
     ],
     "last_scheduled_control": {
-      "checked_at": "2026-09-15T21:19:25+02:00",
+      "checked_at": "2026-09-15T22:35:25+02:00",
       "policy_version": "2.0",
       "policy_sha": "39a5904faf8a13aeef17ebcddfc683a616faf5db",
       "mode": "READ_CLASSIFY_PREPARE",
       "authenticated": true,
       "new_human_replies": 0,
       "new_human_refusals": 0,
-      "new_acceptances": 0,
+      "new_acceptances": 1,
       "new_non_campaign_connections": 0,
       "old_unread_outside_campaign": 3,
       "ready_openings": [
         "BANK-066"
       ],
       "deferred_openings": [
-        "BANK-144"
+        "BANK-144",
+        "BANK-052"
       ],
       "followups_due": 3,
       "ready_followups": [
@@ -917,7 +973,7 @@
       "blocker": null,
       "browser_pages_opened": 1,
       "browser_pages_closed": 1,
-      "result": "NO_CHANGE_FIVE_ACTIONS_PREPARED_THREE_INVITATIONS_HELD_EMAIL2"
+      "result": "NEW_ACCEPTANCE_BANK_052_SIX_ACTIONS_PREPARED_THREE_INVITATIONS_HELD_EMAIL2"
     },
     "refusal_thank_you": {
       "status": "ACTIVE",
@@ -6725,8 +6781,12 @@
       "source_message_id": "1a0a046e1c211a32",
       "source": "gmail_permanent_bounce",
       "added_at": "2026-09-14T17:05:00+02:00",
-      "status": "INVITATION_SENT_CONFIRMED",
-      "invitation_confirmed_at": "2026-09-14T17:10:00+02:00"
+      "status": "ACCEPTED_CONFIRMED",
+      "invitation_confirmed_at": "2026-09-14T17:10:00+02:00",
+      "accepted_at": null,
+      "first_observed_at": "2026-09-15T22:35:25+02:00",
+      "message_eligible_at": "2026-09-15T22:45:25+02:00",
+      "authorized_action_at": "2026-09-16T08:30:00+02:00"
     },
     {
       "contact_id": "BANK-054",
