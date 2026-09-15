@@ -657,3 +657,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Relances échues à 08:54: **0**. Les dix FU1 Gmail du 11 septembre commencent à devenir éligibles à partir de **09:33:51** ; les huit FU1 Outlook encore valides (BANK-013 à BANK-020) entre **10:57:14** et **11:00:15**, sous réserve d’une ultime absence de réponse.
 - Plafond glissant observé avant action : Gmail **50 / 50**, Outlook **50 / 50**. La capacité de **10 Gmail + 8 Outlook** est réservée prioritairement aux relances ; aucun verrou d’envoi n’est acquis avant l’échéance.
 - Aucun email envoyé, aucune pièce jointe ajoutée et aucun lien ouvert pendant ce contrôle.
+
+## 2026-09-15T09:28:55+02:00 — Session email 09 h 30
+
+- Politique autoritaire relue intégralement : `docs/AUTOMATION_POLICY_FINAL.md` version **2.0**.
+- Réconciliation des dossiers Envoyés : jour civil Gmail / Outlook = **0 / 0** ; dernières 24 heures = **50 / 50**, soit **100 / 100** combinés.
+- Capacité disponible : Gmail **0**, Outlook **0**, combinée **0**. Premier dégagement observé : Gmail à **11 h 44 min 48 s**, Outlook à **12 h 31 min 35 s** (Europe/Paris).
+- Aucune FU1/FU2 échue au moment du contrôle ; première échéance Gmail à **09 h 33 min 51 s**, Outlook à **10 h 57 min 14 s**.
+- Aucun verrou idempotent réservé, aucun destinataire sélectionné, aucun email envoyé. Résultat : `NO_SEND_ROLLING_24H_CAP_FULL`.
+
