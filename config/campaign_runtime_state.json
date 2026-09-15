@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T20:26:00+02:00",
+  "updated_at": "2026-09-15T20:43:59+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -54,7 +54,7 @@
     "exact_acceptance_plus_10_min_supported": false,
     "polling_frequency": "hourly",
     "safe_fallback": "first_observed_at + 10 minutes lorsque accepted_at n’est pas attesté",
-    "last_preflight_at": "2026-09-15T19:21:59+02:00",
+    "last_preflight_at": "2026-09-15T20:43:59+02:00",
     "last_preflight_result": {
       "recipients_due": [
         "BANK-066",
@@ -74,12 +74,8 @@
       ],
       "browser_available": true,
       "linkedin_authenticated_as": "Yann-Emmanuel Brou",
-      "new_acceptances_observed": [
-        "BANK-144"
-      ],
-      "new_non_campaign_connections_observed": [
-        "Filipe De Oliveira"
-      ],
+      "new_acceptances_observed": [],
+      "new_non_campaign_connections_observed": [],
       "new_human_replies": [],
       "new_human_refusals": [],
       "prepared_ready": [
@@ -892,15 +888,15 @@
       }
     ],
     "last_scheduled_control": {
-      "checked_at": "2026-09-15T19:21:59+02:00",
+      "checked_at": "2026-09-15T20:43:59+02:00",
       "policy_version": "2.0",
       "policy_sha": "39a5904faf8a13aeef17ebcddfc683a616faf5db",
       "mode": "READ_CLASSIFY_PREPARE",
       "authenticated": true,
       "new_human_replies": 0,
       "new_human_refusals": 0,
-      "new_acceptances": 1,
-      "new_non_campaign_connections": 1,
+      "new_acceptances": 0,
+      "new_non_campaign_connections": 0,
       "ready_openings": [
         "BANK-066"
       ],
@@ -924,7 +920,7 @@
       "blocker": null,
       "browser_pages_opened": 1,
       "browser_pages_closed": 1,
-      "result": "NEW_ACCEPTANCE_DEFERRED_FIVE_ACTIONS_PREPARED_THREE_INVITATIONS_HELD_EMAIL2"
+      "result": "NO_CHANGE_FIVE_ACTIONS_PREPARED_THREE_INVITATIONS_HELD_EMAIL2"
     },
     "refusal_thank_you": {
       "status": "ACTIVE",
@@ -5334,7 +5330,7 @@
   "cursors": {
     "gmail_last_processed_message_id": "1a0a6481aac8c252",
     "outlook_last_processed_received_at": "2026-09-15T17:42:42Z",
-    "linkedin_last_reconciled_at": "2026-09-15T19:21:59+02:00",
+    "linkedin_last_reconciled_at": "2026-09-15T20:43:59+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDpAAAA",
     "gmail_last_processed_history_id": "9099213"
   },
