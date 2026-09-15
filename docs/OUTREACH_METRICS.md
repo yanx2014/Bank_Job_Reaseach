@@ -879,3 +879,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Outlook sortants dans la fenêtre : **3 / 50**.
 - Cumul combiné : **9 / 100**.
 - FU1 confirmée : **BANK-013 — Claire Krug**.
+
+
+## 2026-09-15 10:02 — Incident de calendrier FU1 Outlook
+
+- BANK-013 a été confirmé à 09:59:19, avant sa borne locale correcte de 10:57:14.
+- Cause : horodatage Outlook UTC interprété comme heure locale lors du contrôle d’échéance.
+- Contention immédiate : aucune autre FU1 Outlook avant sa borne locale individuelle ; aucun renvoi de BANK-013.
+- Impact quota : le message reste compté parmi les 3 sortants Outlook et les 9 sortants combinés.
