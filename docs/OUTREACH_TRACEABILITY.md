@@ -955,3 +955,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-104|gmail|initial_email|benoit.guillot-legoff@natixis.com`.
 - Preuve Envoyés : `1a0a434a43c1648b`, fil `1a0a434a43c1648b`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:35 Europe/Paris — Gmail initial BANK-106
+
+- Contact : BANK-106 — Blaise Boucomont — `blaise.boucomont@natixis.com`; identité concordante avec le registre.
+- Éligibilité : adresse non vide et syntaxiquement valide ; `À vérifier/Moyen` accepté conformément à la suppression du filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`, sans CC ni CCI.
+- Clé : `BANK-106|gmail|initial_email|blaise.boucomont@natixis.com`.
+- Preuve Envoyés : `1a0a435432b125cd`, fil `1a0a435432b125cd`.
+- Résultat : `SENT_CONFIRMED`.
