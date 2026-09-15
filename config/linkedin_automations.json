@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-14T17:55:00+02:00",
+  "updated_at": "2026-09-15T10:03:57+02:00",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "timezone": "Europe/Paris",
   "exact_ten_minute_trigger_supported": false,
@@ -36,6 +36,7 @@
   },
   "priority": [
     "human_replies_and_interviews",
+    "eligible_linkedin_refusal_thank_you",
     "deferred_openings",
     "due_openings",
     "due_follow_up_1_or_2",
@@ -67,5 +68,20 @@
       "UNCERTAIN_SEND",
       "PERSISTENCE_FAILURE"
     ]
+  },
+  "refusal_thank_you": {
+    "enabled": true,
+    "template": "templates/refusal_thank_you.md",
+    "trigger": "EXPLICIT_HUMAN_REFUSAL_ONLY",
+    "priority_after_human_reply_classification": true,
+    "same_thread": true,
+    "no_subject": true,
+    "once_only": true,
+    "stop_all_followups_first": true,
+    "skip_on_do_not_contact": true,
+    "skip_neutral_and_automated_replies": true,
+    "idempotency_key": "contact_id+linkedin+refusal_thanks+thread_id",
+    "scheduled_mode": "READ_CLASSIFY_PREPARE",
+    "interactive_mode": "SEND_AFTER_LIVE_IDENTITY_THREAD_AND_DUPLICATE_CHECKS"
   }
 }
