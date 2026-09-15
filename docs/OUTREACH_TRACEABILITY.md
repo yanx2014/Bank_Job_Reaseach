@@ -1244,3 +1244,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-014|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_MAAAA`.
 - Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsZAAAA`.
 - Résultat : `SENT_CONFIRMED`; exclu du compteur initial.
+
+
+## 2026-09-15 11:01 Europe/Paris — Outlook FU1 BANK-015
+
+- Contact : BANK-015 — Ozge Korukmez — `ozge.korukmez@bnpparibas.com`.
+- Aucun retour trouvé avant l’envoi ; borne minimale : 2026-09-15T10:58:09+02:00.
+- Action : FU1 dans le fil Outlook, sans pièce jointe, CC ni CCI.
+- Clé : `BANK-015|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_NAAAA`.
+- Preuve Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsaAAAA`.
+- Résultat : `SENT_CONFIRMED`; exclu du compteur initial.
