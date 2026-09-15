@@ -897,3 +897,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-144|linkedin|invitation|https://www.linkedin.com/in/amos-j-i-64821a87/`.
 - Preuve : alerte LinkedIn `Invitation sent to Amos .J..` et bouton `Pending`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:27 Europe/Paris — Rattrapage LinkedIn des emails invalides
+
+- **BANK-002 — Areta ELICE** : identité et URL concordantes ; profil BNP Paribas ; état LinkedIn `En attente` observé. Aucun nouvel envoi, verrou rapproché.
+- **BANK-006 — Gabriel Arnoux** : identité et URL concordantes ; IT Chapter Lead chez BNP Paribas ; état LinkedIn `En attente` observé. Aucun nouvel envoi, verrou rapproché.
+- **BANK-447 — Abou Ndiongue** : profil résolu par correspondance exacte du nom, du métier Risk/Finance et de Société Générale ; URL `https://www.linkedin.com/in/abou-ndiongue-7b460532/`.
+- Action BANK-447 : invitation envoyée sans note ; preuve `Invitation envoyée à Abou.`.
+- Clé BANK-447 : `BANK-447|linkedin|invitation|https://www.linkedin.com/in/abou-ndiongue-7b460532/` ; résultat `SENT_CONFIRMED`.
