@@ -1549,3 +1549,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- GMAIL_CLASSIFIER_20260915_162759 -->
 - 2026-09-15T16:27:59+02:00 — Classification Gmail horaire : 6 messages examinés après le curseur `1a0a50e29333afd5`, tous classés hors campagne (CBS Sports, Dr. Martens, Bolt, Lumosity, ASOS et How To Beast) ; aucune action de séquence, aucun libellé de campagne et aucun envoi ; curseur avancé à `1a0a56c69613b5f6`, history_id `9097783`.
+
+
+### 2026-09-15T16:49:38.532+02:00 — BANK-441 — Outlook initial
+- Destinataire vérifié : Valérie VERCOUTRE <valerie.vercoutre@socgen.com>
+- Statut : SENT_CONFIRMED
+- Objet : Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU
+- Pièce jointe vérifiée : CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf
+- Preuve Outlook Envoyés : AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptPAAAA
+- Clé idempotente : BANK-441|outlook|initial_email|valerie.vercoutre@socgen.com
