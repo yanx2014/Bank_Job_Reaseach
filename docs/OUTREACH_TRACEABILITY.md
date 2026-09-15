@@ -867,3 +867,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun autre premier contact inédit `Vérifié/Fort` n’est disponible.
 - Sept FU1 Outlook restent différées jusqu’à leurs bornes locales comprises entre 10:57:49 et 11:00:15.
 - Résultat : cible 25 non forcée ; le passage s’arrête à 13 sortants confirmés.
+
+
+## 2026-09-15 10:07 Europe/Paris — Classification Outlook
+
+- Politique autoritaire relue intégralement : version **2.0**.
+- Depuis le curseur `2026-09-15T06:24:51Z`, un message entrant a été examiné : newsletter Open Source Experience, classée `EXCLUDED_NON_CAMPAIGN`.
+- Trois éléments sortants déjà confirmés (deux remerciements après refus et FU1 BANK-013) ont été exclus de la classification entrante.
+- Aucun nouveau refus, réponse humaine, absence automatique ni rebond ; aucune réponse envoyée et aucun lien ouvert.
+- Curseur avancé à `2026-09-15T07:59:19Z` / `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsYAAAA`.
