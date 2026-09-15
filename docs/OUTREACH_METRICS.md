@@ -909,3 +909,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Outlook sortants dans la fenêtre : **3 / 50**.
 - Cumul combiné partagé : **11 / 100**.
 - Premier contact confirmé : **BANK-493 — Thierry Assuied** (`Vérifié/Fort`).
+
+
+## 2026-09-15 10:05 — Rapprochement après collision d’écriture
+
+- Décompte direct de la fenêtre 08:20–08:20 : **9 Gmail**, **3 Outlook**, **12 combinés**.
+- Deux FU1 Gmail concurrentes ont été confirmées : BANK-003 et BANK-005.
+- Le compteur partagé, momentanément inférieur d’une unité, a été corrigé depuis les preuves Envoyés.
+- Aucun doublon détecté.
