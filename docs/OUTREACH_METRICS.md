@@ -1025,3 +1025,9 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 
 - Contact : **BANK-107 — Cairon Fabrice**.
 - Compteur initial : Gmail **7/50**, Outlook **0/50**, combiné **7/100**.
+
+
+## 2026-09-15 10:37 — Email initial Gmail confirmé
+
+- Contact : **BANK-108 — Cedric Kalvelage**.
+- Compteur initial : Gmail **8/50**, Outlook **0/50**, combiné **8/100**.
