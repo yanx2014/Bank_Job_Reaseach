@@ -985,3 +985,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-108|gmail|initial_email|cedric.kalvelage@natixis.com`.
 - Preuve Envoyés : `1a0a4367d55282e7`, fil `1a0a4367d55282e7`.
 - Résultat : `SENT_CONFIRMED`.
+
+
+## 2026-09-15 10:37 Europe/Paris — Gmail initial BANK-110
+
+- Contact : BANK-110 — Charlotte PAVIS — `charlotte.pavis@natixis.com`; identité concordante avec le registre.
+- Éligibilité : adresse non vide et syntaxiquement valide ; `À vérifier/Moyen` accepté conformément à la suppression du filtre de confiance.
+- Action : modèle personnalisé et `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`, sans CC ni CCI.
+- Clé : `BANK-110|gmail|initial_email|charlotte.pavis@natixis.com`.
+- Preuve Envoyés : `1a0a4371868924e7`, fil `1a0a4371868924e7`.
+- Résultat : `SENT_CONFIRMED`.
