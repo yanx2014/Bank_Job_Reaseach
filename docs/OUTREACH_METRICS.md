@@ -1267,3 +1267,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 2026-09-15T11:43:31.000+02:00 — Initial Outlook confirmé — BANK-321 — Grégory P. — gregory.philippe@ca-cib.com — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpslAAAA` — fenêtre initiale 6/50 Outlook, 56/100 combiné.
 
 - 2026-09-15T11:44:23.000+02:00 — Initial Outlook confirmé — BANK-322 — hervé hoarau — herve.hoarau@ca-cib.com — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA` — fenêtre initiale 7/50 Outlook, 57/100 combiné.
+
+- 2026-09-15T11:45:17.000+02:00 — Initial Outlook confirmé — BANK-323 — Ilona Della Giusta — ilona@ca-cib.com — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsnAAAA` — fenêtre initiale 8/50 Outlook, 58/100 combiné.
