@@ -1249,3 +1249,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 2026-09-15T11:21:11.000+02:00 — Initial Gmail confirmé — BANK-306 — Anne Perrault — anneperrault@credit-agricole.net — message `1a0a45ecd5545f96` — fenêtre initiale 47/50 Gmail, 47/100 combiné.
 
 - 2026-09-15T11:21:54.000+02:00 — Initial Gmail confirmé — BANK-307 — Anthony Simpson — anthony.simpson@ca-cib.com — message `1a0a45f74ddf98cc` — fenêtre initiale 48/50 Gmail, 48/100 combiné.
+
+- 2026-09-15T11:22:36.000+02:00 — Initial Gmail confirmé — BANK-312 — Ayad Ouabbou — ayad.ouabbou@ca-cib.com — message `1a0a460184c67de1` — fenêtre initiale 49/50 Gmail, 49/100 combiné.
