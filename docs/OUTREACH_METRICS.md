@@ -970,3 +970,11 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - Invitations LinkedIn confirmées aujourd’hui : **1**.
 - Preuve d’interface : `Invitation sent to Amos .J..`.
 - Le compteur d’emails initiaux reste inchangé à **2 / 50**.
+
+
+## 2026-09-15 10:27 Europe/Paris — Rattrapage LinkedIn
+
+- **BANK-447 — Abou Ndiongue** : invitation sans note envoyée et confirmée.
+- **BANK-002 — Areta Elice** et **BANK-006 — Gabriel Arnoux** : invitations déjà en attente, rapprochées sans nouvel envoi.
+- Invitations LinkedIn envoyées et confirmées dans ce rattrapage : **2** (Amos .J. I. et Abou Ndiongue).
+- Emails initiaux : **2 / 50** ; FU1 et remerciements après refus restent exclus de ce compteur.
