@@ -1415,3 +1415,6 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Files vérifiées dans l’ordre : aucun remerciement de refus en attente ; aucune demande manuelle sans réponse en attente ; aucune FU1/FU2 de candidature due.
 - Actions externes : aucun email initial, remerciement, relance manuelle, FU1 ou FU2 envoyé pendant ce passage. Aucun verrou d’envoi acquis.
 - Registre CSV, état, métriques et preuves mis à jour de façon idempotente. Les trois rebonds permanents n’arrêtent que les adresses concernées ; aucune pause globale.
+
+
+- 2026-09-15T13:22:41+02:00 — Contrôle email horaire : politique 2.0 et état relus ; 3 messages Gmail hors campagne, 0 message Outlook nouveau ; aucune réponse de remerciement, demande manuelle, FU1 ou FU2 due ; aucun envoi et aucun verrou acquis ; curseur Gmail avancé, compteurs inchangés.
