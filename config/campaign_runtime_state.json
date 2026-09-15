@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-09-15T11:18:22.000+02:00",
+  "updated_at": "2026-09-15T11:19:01.885+02:00",
   "timezone": "Europe/Paris",
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "email_send_gate": {
@@ -3178,6 +3178,22 @@
         "sent_message_id": "1a0a45c3b4e42c6a",
         "thread_id": "1a0a45c3b4e42c6a",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-244",
+        "name": "Yannick BRUNEAU",
+        "recipient": "yannick.bruneau@bpce.fr",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "lock_key": "BANK-244|gmail|initial_email|yannick.bruneau@bpce.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-15T11:19:01.885+02:00",
+        "lease_expires_at": null,
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE",
+          "email_status": "À vérifier",
+          "email_confidence": "Moyen"
+        }
       }
     ],
     "linkedin_invitations": [
@@ -5381,14 +5397,12 @@
     }
   ],
   "email_initial_last_action": {
-    "contact_id": "BANK-242",
-    "recipient": "vincent.maze@metrane.com",
+    "contact_id": "BANK-244",
+    "recipient": "yannick.bruneau@bpce.fr",
     "channel": "gmail",
-    "status": "SENT_CONFIRMED",
-    "at": "2026-09-15T11:18:22.000+02:00",
-    "message_id": "1a0a45c3b4e42c6a",
-    "thread_id": "1a0a45c3b4e42c6a",
-    "lock_key": "BANK-242|gmail|initial_email|vincent.maze@metrane.com"
+    "status": "RESERVED",
+    "at": "2026-09-15T11:19:01.885+02:00",
+    "lock_key": "BANK-244|gmail|initial_email|yannick.bruneau@bpce.fr"
   },
   "pending_linkedin_refusal_thank_you_replies": [],
   "initial_email_quota_window": {
