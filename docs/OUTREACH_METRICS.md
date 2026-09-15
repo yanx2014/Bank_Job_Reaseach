@@ -1273,3 +1273,5 @@ Trois retours automatiques liés au lot Gmail ont été classés une seule fois 
 - 2026-09-15T11:46:08.000+02:00 — Initial Outlook confirmé — BANK-325 — Jean Claude Callet — jeanclaude.c@ca-cib.com — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsoAAAA` — fenêtre initiale 9/50 Outlook, 59/100 combiné.
 
 - 2026-09-15T11:47:00.000+02:00 — Initial Outlook confirmé — BANK-326 — Jedidia Misanasolo — jedidiamisanasolo@credit-agricole.net — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpspAAAA` — fenêtre initiale 10/50 Outlook, 60/100 combiné.
+
+- 2026-09-15T11:47:52.000+02:00 — Initial Outlook confirmé — BANK-327 — Josepha Muriel MBOM — josephamuriel.mbom@ca-cib.com — message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsqAAAA` — fenêtre initiale 11/50 Outlook, 61/100 combiné.
