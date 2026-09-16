@@ -2510,3 +2510,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Alerte d’actualité CBS News sur une hausse des taux de la Réserve fédérale classée `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB677451B3DDC -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 20 h 13
+
+- Email marketing Wing Girl Method sur les relations et la communication avec les femmes classé `HORS_CAMPAGNE`.
+- Événement reçu hors ordre ; le curseur Gmail supérieur déjà enregistré est conservé.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
