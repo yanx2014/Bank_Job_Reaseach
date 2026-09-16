@@ -1921,3 +1921,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Invitations suspendues pour Email 2 : **3**
 - Réponses de courtoisie LinkedIn en attente : **0**
 - Actions externes : **0**
+
+
+<!-- GMAIL_CLASSIFIER_20260916_081318 -->
+## Classification Gmail — 16 septembre 2026 à 08 h 13
+
+- **8 nouveaux messages hors campagne** : newsletters L’Usine Digitale, Glassdoor, BNP Paribas/Trading Central, Medium, Meetup (2), Lumosity et un spam usurpant UPS.
+- Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
+- Lecture et journalisation uniquement avant 08 h 20 ; aucun envoi externe, libellé de campagne ou changement de compteur.
+- Curseur Gmail avancé au message `1a0a8c0d7ab18f4a`.
