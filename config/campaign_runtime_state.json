@@ -8946,6 +8946,19 @@
         "thread_id": "1a0a99221446b594",
         "sent_folder_confirmed": true,
         "attachment_verified": true
+      },
+      {
+        "lock_key": "BANK-127|outlook|initial_email|maurice.muhieddine@natixis.com",
+        "contact_id": "BANK-127",
+        "name": "Maurice Muhieddine",
+        "recipient": "maurice.muhieddine@natixis.com",
+        "channel": "outlook",
+        "sequence_step": "email2_primary",
+        "email_source": "email2_primary",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T11:36:04.193+02:00",
+        "lease_expires_at": "2026-09-16T11:46:04.193+02:00",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
       }
     ],
     "key_fields": [
@@ -11865,7 +11878,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:35:22.403+02:00",
+  "updated_at": "2026-09-16T11:36:04.193+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11997,8 +12010,8 @@
     },
     "status": "IN_PROGRESS",
     "session_new_initials_confirmed": 10,
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-127|outlook|initial_email|maurice.muhieddine@natixis.com",
+    "current_action_lease_expires_at": "2026-09-16T11:46:04.193+02:00",
     "cumulative_initials_after_session": {
       "gmail": 50,
       "outlook": 10,
