@@ -12788,11 +12788,12 @@
       }
     },
     "last_reconciliation": {
-      "checked_at": "2026-09-16T20:44:31+02:00",
+      "checked_at": "2026-09-16T21:14:15+02:00",
       "new_acceptances": 0,
       "new_human_replies": 0,
-      "result": "FOUR_FU1_DUE_DEFERRED_NO_NEW_HUMAN_ACTIVITY",
-      "proof": "Messagerie LinkedIn contrôlée dans la session authentifiée : aucun nouveau message humain de campagne; les fils d’Anouar KOUROUT, Divyanshu Gupta, Mohamed YAKOUBOU et Sonia IMREK contiennent uniquement le message initial confirmé des 14 septembre à 16:32, 16:33, 17:01 et 17:02. Leurs FU1, dues le 16 septembre aux mêmes heures, sont reportées au 17 septembre à 08:30 car l’arrêt quotidien de 17:30 est dépassé. Page Relations : aucune nouvelle relation du 16 septembre.",
+      "new_human_refusals": 0,
+      "result": "NO_NEW_ACTIVITY_AFTER_CUTOFF; DEFERRED_ACTIONS_UNCHANGED",
+      "proof": "Session LinkedIn authentifiée comme Yann-Emmanuel Brou. Messagerie contrôlée : aucun nouveau message humain de campagne ; seul le message sponsorisé Clarisse Djomkam reste non lu. Page Relations triée par Ajouts récents : aucune relation datée du 16 septembre 2026, les plus récentes restent Mouhamadou Gueye, Filipe De Oliveira et Amos .J. IDO au 15 septembre.",
       "deferred_followups": [
         {
           "contact_id": "BANK-206",
@@ -12818,7 +12819,13 @@
           "deferred_to": "2026-09-17T08:30:00+02:00",
           "idempotency_key": "BANK-235|linkedin|follow_up_1|2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA=="
         }
-      ]
+      ],
+      "external_actions_taken": 0,
+      "invitations_sent": 0,
+      "initial_messages_sent": 0,
+      "followups_sent": 0,
+      "daily_cutoff_applied": true,
+      "next_authorized_action_at": "2026-09-17T08:30:00+02:00"
     },
     "pending_due_followups": [
       {
@@ -14254,7 +14261,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T20:58:34+02:00",
+  "updated_at": "2026-09-16T21:14:15+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
