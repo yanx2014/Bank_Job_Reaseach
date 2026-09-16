@@ -12040,7 +12040,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:37:30.383+02:00",
+  "updated_at": "2026-09-16T11:38:14.499+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -12153,7 +12153,7 @@
     "completed_at": "2026-09-16T11:30:35.978+02:00"
   },
   "email_reply_reconciliation_last": {
-    "checked_at": "2026-09-16T11:30:35.978+02:00",
+    "checked_at": "2026-09-16T11:38:14.499+02:00",
     "gmail_new_human_replies_requiring_action": 0,
     "outlook_new_human_replies_requiring_action": 0,
     "result": "NO_NEW_EMAIL_REPLY_TO_SEND"
@@ -12170,7 +12170,7 @@
       "outlook": 10,
       "combined": 50
     },
-    "status": "IN_PROGRESS",
+    "status": "COMPLETED_15_SAFE_NEW_INITIALS_CUMULATIVE_65",
     "session_new_initials_confirmed": 15,
     "current_action_key": null,
     "current_action_lease_expires_at": null,
@@ -12196,6 +12196,46 @@
       "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptgAAAA",
       "attachment_verified": true,
       "email_source": "email2_primary"
+    },
+    "completed_at": "2026-09-16T11:38:14.499+02:00"
+  },
+  "email_inventory_2026_09_16": {
+    "checked_at": "2026-09-16T11:38:14.499+02:00",
+    "window": {
+      "start": "2026-09-16T08:20:00+02:00",
+      "end": "2026-09-17T08:20:00+02:00"
+    },
+    "initials_confirmed": {
+      "email1_primary": 40,
+      "email2_fallback_after_email1_hard_bounce": 17,
+      "email2_primary_when_email1_blank": 8,
+      "gmail": 50,
+      "outlook": 15,
+      "combined": 65
+    },
+    "delivery": {
+      "email2_hard_bounces_confirmed": 13,
+      "email2_outlook_fallbacks_pending_outcome": 4
+    },
+    "counter_rule": "INVALID_EMAIL1_OR_EMAIL2_SKIPPED_BEFORE_SEND_COUNTS_ZERO; SENT_THEN_BOUNCED_COUNTS_AS_PROVIDER_OUTBOUND",
+    "invalid_skipped_without_external_send": 0,
+    "replies_requiring_send": {
+      "gmail": 0,
+      "outlook": 0
+    },
+    "remaining_capacity": {
+      "gmail": 0,
+      "outlook": 35,
+      "combined": 35
+    },
+    "safe_uncontacted_stock_after_current_selection": 0,
+    "next_email_followup_due_at": "2026-09-16T12:31:35+02:00",
+    "linkedin_today": {
+      "initial_messages": 3,
+      "fu1": 3,
+      "invitations": 0,
+      "human_reply_classified": 1,
+      "additional_due_now": 0
     }
   }
 }
