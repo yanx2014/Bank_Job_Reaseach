@@ -2967,3 +2967,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Action : aucune réponse Gmail, aucun lien du message ouvert, aucune séquence multicanale modifiée. Incident technique ouvert avec action manuelle requise.
 - Persistance : état `67572678107cce68d5efd5f8c82e85b80c7f2f36` ; métriques `4159820aea230c3751664df5d4b19fb8e6c889f5`.
 
+
+<!-- EMAIL_FOLLOWUP_20260916_220712 -->
+### 2026-09-16 22:07:12 Europe/Paris — Réconciliation des actions email
+
+- Politique 2.0 et amendement `UNFAVORABLE_REPLY_2026_09_16` relus intégralement ; modèle `templates/refusal_thank_you.md` relu sur `main`.
+- Registre autoritaire vérifié via le blob `794748f7af06456955cf5b2ffff760cf3097c060` : 500 contacts.
+- Gmail : dernier message fournisseur identique au curseur `1a0abc6216a38673` ; six fils FU1 contrôlés, aucune réponse humaine et aucun rebond nouveau.
+- Outlook : aucun message reçu après le curseur `2026-09-16T19:09:05Z`.
+- Files : 0 réponse de courtoisie non envoyée, 0 demande manuelle échue, 0 FU1/FU2 échue. Prochaine échéance : `2026-09-18T16:01:02+02:00`.
+- Action externe : aucune ; contrôle exécuté après l’arrêt quotidien de 17:30.
+- Persistance : état `8b95fe2b94854a887e6904e7a4c5fe60841e14ca` ; métriques `7e1a240bc8eb1357cdd9e05e6892cd9040d9872f`.
