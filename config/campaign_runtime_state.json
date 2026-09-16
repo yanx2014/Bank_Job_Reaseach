@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9112323",
-    "gmail_last_processed_message_id": "1a0ab6924b1b3c98",
+    "gmail_last_processed_history_id": "9112389",
+    "gmail_last_processed_message_id": "1a0ab6ee18eab5c5",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA",
     "outlook_last_processed_received_at": "2026-09-16T15:20:51Z"
@@ -2701,42 +2701,40 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T20:13:05+02:00",
+    "checked_at": "2026-09-16T20:16:22+02:00",
     "cursor_advanced_to": {
-      "history_id": "9112323",
-      "message_id": "1a0ab6924b1b3c98"
+      "history_id": "9112389",
+      "message_id": "1a0ab6ee18eab5c5"
     },
-    "decision": "IGNORED_NON_CAMPAIGN_OUT_OF_ORDER",
+    "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab677451b3ddc:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab6ee18eab5c5:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9112257",
-        "message_id": "1a0ab677451b3ddc",
-        "reason": "Email marketing Wing Girl Method sur les relations et la communication avec les femmes, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
-        "sender": "winggirl@winggirlmethod.com",
-        "source_history_id": "9112257",
-        "subject": "What does “I’m fine” actually mean?",
-        "thread_id": "1a0ab677451b3ddc"
+        "history_id": "9112389",
+        "message_id": "1a0ab6ee18eab5c5",
+        "reason": "Newsletter Entrepreneurs.com faisant la promotion d’un épisode et d’un diagnostic IA pour entrepreneurs, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
+        "sender": "alec@entrepreneurs.com",
+        "source_history_id": "9112389",
+        "subject": "La méthode IA que 99% des entreprises ignorent encore",
+        "thread_id": "1a0ab6ee18eab5c5"
       }
     ],
     "history_ids": [
-      "9112257"
+      "9112389"
     ],
     "message_ids": [
-      "1a0ab677451b3ddc"
+      "1a0ab6ee18eab5c5"
     ],
     "thread_ids": [
-      "1a0ab677451b3ddc"
+      "1a0ab6ee18eab5c5"
     ],
     "metrics_effect": "NONE",
-    "note": "Message réel récupéré dans Gmail et classé hors campagne. Événement arrivé hors ordre ; le curseur supérieur déjà persisté est conservé. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T18:08:07.327963Z",
-    "out_of_order_event": true,
-    "out_of_order_message_ids": [
-      "1a0ab677451b3ddc"
-    ],
+    "note": "Message réel récupéré dans Gmail et classé hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-16T18:16:13.170667Z",
+    "out_of_order_event": false,
+    "out_of_order_message_ids": [],
     "outlook_checked": false,
     "sequence_effect": "NONE",
     "verification_links_clicked": false
@@ -4285,6 +4283,22 @@
       "received_at": "2026-09-16T20:07:58+02:00",
       "sender": "winggirl@winggirlmethod.com",
       "subject": "What does “I’m fine” actually mean?",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T20:16:22+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab6ee18eab5c5:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0ab6ee18eab5c5|1a0ab6ee18eab5c5",
+      "message_id": "1a0ab6ee18eab5c5",
+      "thread_id": "1a0ab6ee18eab5c5",
+      "observed_at": "2026-09-16T18:16:13.170667Z",
+      "received_at": "2026-09-16T20:16:05+02:00",
+      "sender": "alec@entrepreneurs.com",
+      "subject": "La méthode IA que 99% des entreprises ignorent encore",
       "sequence_effect": "NONE",
       "taxonomy_label": "OUTSIDE_CAMPAIGN",
       "external_action": "NONE"
@@ -14004,7 +14018,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T20:13:05+02:00",
+  "updated_at": "2026-09-16T20:16:22+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14374,13 +14388,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T20:13:05+02:00",
+    "checked_at": "2026-09-16T20:16:22+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab677451b3ddc:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab6ee18eab5c5:message_added",
     "manual_action_required": false,
-    "message_id": "1a0ab677451b3ddc",
-    "result": "IGNORED_NO_EXTERNAL_ACTION_OUT_OF_ORDER",
-    "thread_id": "1a0ab677451b3ddc"
+    "message_id": "1a0ab6ee18eab5c5",
+    "result": "IGNORED_NO_EXTERNAL_ACTION",
+    "thread_id": "1a0ab6ee18eab5c5"
   },
   "gmail_webhook_events_processed": [
     {
@@ -14859,6 +14873,20 @@
       "source_history_id": "9112257",
       "subject": "What does “I’m fine” actually mean?",
       "thread_id": "1a0ab677451b3ddc"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T20:16:22+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab6ee18eab5c5:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ab6ee18eab5c5|1a0ab6ee18eab5c5",
+      "message_id": "1a0ab6ee18eab5c5",
+      "observed_at": "2026-09-16T18:16:13.170667Z",
+      "sender": "alec@entrepreneurs.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9112389",
+      "subject": "La méthode IA que 99% des entreprises ignorent encore",
+      "thread_id": "1a0ab6ee18eab5c5"
     }
   ],
   "outlook_non_campaign_processed": [
