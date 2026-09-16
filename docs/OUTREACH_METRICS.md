@@ -2551,3 +2551,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Email promotionnel Entrepreneurs.com annonçant la fermeture d’une liste d’attente classé `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+
+<!-- LINKEDIN_CONTROL_20260916_204431 -->
+### Contrôle LinkedIn — 16 septembre 2026 à 20 h 44
+
+- Session LinkedIn authentifiée contrôlée après l’arrêt quotidien de 17 h 30.
+- Nouvelles réponses humaines de campagne : **0**.
+- Nouvelles acceptations de campagne : **0**.
+- Nouvelles invitations envoyées : **0**.
+- FU1 arrivées à échéance et confirmées sans réponse humaine : **4** — BANK-206, BANK-213, BANK-175 et BANK-235.
+- Ces quatre relances sont reportées au **17 septembre 2026 à 08 h 30**, en priorité et sans doublon.
+- Aucune action sortante effectuée pendant ce contrôle.
