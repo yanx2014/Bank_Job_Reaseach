@@ -2853,3 +2853,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Pour chacun, le fil réel ne contient qu’un message sortant initial et aucune réponse humaine ou relance existante ; le composeur est vide.
 - Décision : `DEFERRED_TO_NEXT_DAY_0830` au 17 septembre 2026 à 08:30, selon l’arrêt quotidien de 17:30. Clés d’idempotence réservées dans l’état.
 - Action externe : aucune. État persistant confirmé par le commit `7b27de225f74c4e192a466f1253478eb44eed935` ; métriques confirmées par le commit `5762d4266c67e68bc455ad85ed68ff8bc60415a0`.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB8F10247ED84 -->
+### 2026-09-16 20:51:33 Europe/Paris — Gmail `1a0ab8f10247ed84`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab8f10247ed84:message_added`.
+- Fil : `1a0ab8f10247ed84` ; historique source : `9112935` ; observé à `2026-09-16T18:51:22.749098Z`.
+- Expéditeur : `nepasrepondre@m.recrutement.bpce.fr` ; objet : « Confirmation de création de votre alerte BPCE ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab8f10247ed84|1a0ab8f10247ed84`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; confirmation automatique de création de l’alerte emploi BPCE « Analyst », sans identité, fil ni retour lié à la campagne d’approche.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal. État persistant confirmé par le commit `afe0bb8b1ec9ef41321fe53b67bccc4b766323e6` ; métriques confirmées par le commit `2e0f8a72e6c8d672db7b6a64fe7bc425a2ec1f80`.
