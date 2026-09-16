@@ -8701,6 +8701,19 @@
         "thread_id": "1a0a98ff93d49173",
         "sent_folder_confirmed": true,
         "attachment_verified": true
+      },
+      {
+        "lock_key": "BANK-138|gmail|initial_email|adeline.ferec@natixis.com",
+        "contact_id": "BANK-138",
+        "name": "Adeline FEREC GUIET",
+        "email": "adeline.ferec@natixis.com",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email_source": "email1",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T11:33:13.543+02:00",
+        "lease_expires_at": "2026-09-16T11:43:13.543+02:00",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
       }
     ],
     "key_fields": [
@@ -11620,7 +11633,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:33:01.638+02:00",
+  "updated_at": "2026-09-16T11:33:13.543+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11752,8 +11765,8 @@
     },
     "status": "IN_PROGRESS",
     "session_new_initials_confirmed": 3,
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-138|gmail|initial_email|adeline.ferec@natixis.com",
+    "current_action_lease_expires_at": "2026-09-16T11:43:13.543+02:00",
     "cumulative_initials_after_session": {
       "gmail": 43,
       "outlook": 10,
