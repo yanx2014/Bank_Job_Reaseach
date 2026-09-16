@@ -2619,3 +2619,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0aaef429610c9c|1a0aaef429610c9c`.
 - Preuve : message Gmail réel lu intégralement ; contenu marketing Edureka/Coursera sans identité, fil ou retour lié à la campagne.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `c6e69c551d4c2dc37d98fc10e23f0f092c514ef9`.
+
+## 2026-09-16 18:07 — Redirection humaine Outlook
+
+- Trace : `OUTLOOK_CLASSIFIER_20260916_180742`.
+- Contact : **BANK-249 — Ariane Attali** — `ariane.attali@bpce.fr`.
+- Message : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA`, reçu le 16 septembre 2026 à 17:20:51 Europe/Paris.
+- Classification : `REDIRECTION_MANUAL_REQUIRED`.
+- Preuve : Ariane indique ne pas travailler dans les paiements et recommande le site du Groupe BPCE filtré sur **BPCE Payment Services**, avec les mots-clés « paiement » et « data ».
+- Effet : toutes les relances email et LinkedIn de BANK-249 sont fermées ; la recommandation est conservée pour traitement manuel.
+- Réponse automatique : aucune. Aucun lien ouvert et aucun message envoyé.
+- Clé de déduplication : `BANK-249|outlook|redirection_manual_required|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA|ariane.attali@bpce.fr`.
+
