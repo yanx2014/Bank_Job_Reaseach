@@ -1930,3 +1930,16 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
 - Lecture et journalisation uniquement avant 08 h 20 ; aucun envoi externe, libellé de campagne ou changement de compteur.
 - Curseur Gmail avancé au message `1a0a8c0d7ab18f4a`.
+
+
+<!-- EMAIL_FOLLOWUP_20260916_081408 -->
+### 2026-09-16 08:14:08 +02:00 — Relances email
+
+- Nouveaux messages Gmail depuis le curseur de la tâche : 0
+- Nouveaux messages Outlook : 1, dont 1 hors campagne et 0 lié à la campagne
+- Nouvelles réponses humaines / rebonds permanents / absences automatiques : 0 / 0 / 0
+- Réponses de courtoisie après refus : 1 en attente, 0 envoyée ; prochaine éligibilité à 08:20
+- Relances de demandes manuelles : 0 en attente, 0 due, 0 envoyée
+- FU1/FU2 dues : 0 ; envoyées : 0
+- Messages externes envoyés : 0
+- Quota d'emails initiaux : inchangé (FU1/FU2 et courtoisies exclus)
