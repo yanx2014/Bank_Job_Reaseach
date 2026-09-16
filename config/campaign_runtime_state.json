@@ -69,7 +69,7 @@
     "verified_at": "2026-09-15T17:12:00+02:00"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-16T03:50:23+02:00",
+    "checked_at": "2026-09-16T04:51:40+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -84,7 +84,7 @@
       "Société Générale"
     ],
     "catalogue_counts": {
-      "BNP Paribas": 3771,
+      "BNP Paribas": 3748,
       "BPCE/Natixis": 1575,
       "Crédit Agricole - Île-de-France": 554,
       "Crédit Agricole - risques": 66,
@@ -93,11 +93,11 @@
       "Crédit Mutuel Arkéa - Île-de-France": 14
     },
     "notes": {
-      "BNP Paribas": "Catalogue officiel stable à 3771 offres; aucune nouvelle publication cible depuis le contrôle précédent.",
-      "BPCE/Natixis": "Le portail officiel nécessite JavaScript dans le lecteur, mais le dernier jeu OpenData complet reste à 1575 et aucune nouvelle référence cible n’est apparue dans l’index officiel.",
-      "Crédit Agricole": "Catalogue Île-de-France stable à 554 offres; les republications cibles visibles sont déjà dédupliquées et classées.",
-      "Société Générale": "Le catalogue officiel reste à 1084 offres selon le dernier contrôle complet. La page dynamique directe demeure partiellement inaccessible; aucune nouvelle référence cible officielle n’a été détectée.",
-      "Crédit Mutuel Arkéa": "Catalogue officiel à 123 offres et 14 en Île-de-France. Les nouvelles références 9112 et 9113 étaient déjà enregistrées: 9112 est hors Île-de-France; 9113 relève du commercial institutionnel hors familles cibles."
+      "BNP Paribas": "Catalogue officiel passé de 3771 à 3748 offres, variation due à des retraits; aucune nouvelle publication cible junior en Île-de-France détectée.",
+      "BPCE/Natixis": "Le portail officiel nécessite JavaScript dans le lecteur; dernier jeu OpenData complet à 1575 et aucune nouvelle référence cible dans l’index officiel.",
+      "Crédit Agricole": "Catalogue Île-de-France stable à 554 offres; aucune nouvelle référence cible depuis le contrôle précédent.",
+      "Société Générale": "Le catalogue direct reste partiellement inaccessible; dernier compteur complet 1084. Aucune nouvelle référence cible officielle n’a été détectée.",
+      "Crédit Mutuel Arkéa": "Catalogue officiel stable à 123 offres, dont 14 en Île-de-France; aucune nouvelle référence cible non enregistrée."
     },
     "newly_classified_and_persisted": 0,
     "admissible_new_offers": [],
@@ -9314,6 +9314,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T04:18:06+02:00",
+  "updated_at": "2026-09-16T04:51:40+02:00",
   "version": "2.0"
 }
