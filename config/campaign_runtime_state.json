@@ -8107,42 +8107,7 @@
       "status": "SENT_CONFIRMED"
     },
     "last_preflight_at": "2026-09-16T09:52:56+02:00",
-    "last_preflight_result": {
-      "authenticated": true,
-      "blocker": null,
-      "checked_at": "2026-09-16T09:52:56+02:00",
-      "deferred": [],
-      "external_actions_taken": 0,
-      "followups_due": 3,
-      "initial_messages_due": 3,
-      "invitations_held_for_email2": 3,
-      "invitations_prepared": 0,
-      "new_acceptances": 0,
-      "new_human_refusals": 0,
-      "new_human_replies": 0,
-      "new_non_campaign_connections": 0,
-      "no_captcha_or_restriction": true,
-      "prepared_ready": [
-        "BANK-066",
-        "BANK-144",
-        "BANK-052",
-        "BANK-112",
-        "BANK-215",
-        "BANK-236"
-      ],
-      "recipients": [
-        "BANK-066",
-        "BANK-144",
-        "BANK-052",
-        "BANK-112",
-        "BANK-215",
-        "BANK-236"
-      ],
-      "stop_reason": "SCHEDULED_READ_CLASSIFY_PREPARE_ONLY",
-      "trace_id": "LINKEDIN_CONTROL_20260916_095256",
-      "unread_campaign_conversations": 0,
-      "unread_outside_campaign_old": 3
-    },
+    "last_preflight_result": "COMPLETED_6_OF_6_SENT_CONFIRMED",
     "last_reconciled_at": "2026-09-16T10:14:52+02:00",
     "last_scheduled_control": {
       "authenticated": true,
@@ -8524,7 +8489,28 @@
         "BANK-236"
       ],
       "last_updated_at": "2026-09-16T10:14:52+02:00",
-      "status": "COMPLETED_6_OF_6"
+      "status": "COMPLETED_6_OF_6",
+      "completed_at": "2026-09-16T10:15:35+02:00",
+      "failed_contact_ids": [],
+      "uncertain_contact_ids": []
+    },
+    "daily_send_totals": {
+      "2026-09-16": {
+        "initial_messages_sent_confirmed": 3,
+        "followups_fu1_sent_confirmed": 3,
+        "followups_fu2_sent_confirmed": 0,
+        "invitations_sent_confirmed": 0,
+        "external_actions_confirmed": 6,
+        "contact_ids": [
+          "BANK-066",
+          "BANK-144",
+          "BANK-052",
+          "BANK-112",
+          "BANK-215",
+          "BANK-236"
+        ],
+        "reconciled_at": "2026-09-16T10:15:35+02:00"
+      }
     }
   },
   "manual_request_follow_up_policy": {
