@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9110538",
-    "gmail_last_processed_message_id": "1a0aaa3f38581c71",
+    "gmail_last_processed_history_id": "9110608",
+    "gmail_last_processed_message_id": "1a0aabbeb4d237c6",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA",
     "outlook_last_processed_received_at": "2026-09-16T12:34:55Z"
@@ -2680,66 +2680,40 @@
   },
   "gmail_last_webhook_scan": {
     "already_processed": false,
-    "batch_event_count": 3,
+    "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T16:34:51+02:00",
+    "checked_at": "2026-09-16T17:01:00+02:00",
     "cursor_advanced_to": {
-      "history_id": "9110538",
-      "message_id": "1a0aaa3f38581c71"
+      "history_id": "9110608",
+      "message_id": "1a0aabbeb4d237c6"
     },
-    "decision": "IGNORED_NON_CAMPAIGN_BATCH",
+    "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa26cebd909f:message_added",
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa281b728a7e:message_added",
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa3f38581c71:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aabbeb4d237c6:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9110266",
-        "message_id": "1a0aaa26cebd909f",
-        "reason": "Notification promotionnelle Meetup sans lien avec un contact, un envoi ou une réponse de la campagne.",
-        "sender": "info@email.meetup.com",
-        "source_history_id": "9110266",
-        "subject": "📅 Programmé à l'instant:  🎲 Apéro Jeux à Communale Saint-Ouen 🍹",
-        "thread_id": "1a0aaa26cebd909f"
-      },
-      {
-        "history_id": "9110346",
-        "message_id": "1a0aaa281b728a7e",
-        "reason": "Notification promotionnelle Meetup sans lien avec un contact, un envoi ou une réponse de la campagne.",
-        "sender": "info@email.meetup.com",
-        "source_history_id": "9110346",
-        "subject": "📅 Programmé à l'instant:  🍰 Baking Social (20-35 ans) 😋",
-        "thread_id": "1a0aaa281b728a7e"
-      },
-      {
-        "history_id": "9110538",
-        "message_id": "1a0aaa3f38581c71",
-        "reason": "Email marketing n8n au sujet de la conférence In The Loop, sans lien avec un contact, un envoi ou une réponse de la campagne.",
-        "sender": "events@info.n8n.io",
-        "source_history_id": "9110538",
-        "subject": "A few more reasons to come to In The Loop",
-        "thread_id": "1a0aaa3f38581c71"
+        "history_id": "9110608",
+        "message_id": "1a0aabbeb4d237c6",
+        "reason": "Email marketing Entrepreneurs.com pour la Méthode Scaling, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
+        "sender": "alec@entrepreneurs.com",
+        "source_history_id": "9110608",
+        "subject": "Plus que quelques heures pour candidater à la Méthode Scaling",
+        "thread_id": "1a0aabbeb4d237c6"
       }
     ],
     "history_ids": [
-      "9110266",
-      "9110346",
-      "9110538"
+      "9110608"
     ],
     "message_ids": [
-      "1a0aaa26cebd909f",
-      "1a0aaa281b728a7e",
-      "1a0aaa3f38581c71"
+      "1a0aabbeb4d237c6"
     ],
     "thread_ids": [
-      "1a0aaa26cebd909f",
-      "1a0aaa281b728a7e",
-      "1a0aaa3f38581c71"
+      "1a0aabbeb4d237c6"
     ],
     "metrics_effect": "NONE",
-    "note": "Trois messages réels récupérés dans Gmail et classés hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T14:34:33.563390Z",
+    "note": "Message réel récupéré dans Gmail et classé hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-16T15:00:46.480615Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
@@ -2747,10 +2721,10 @@
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa3f38581c71:message_added",
-    "message_id": "1a0aaa3f38581c71",
-    "thread_id": "1a0aaa3f38581c71",
-    "classified_at": "2026-09-16T16:34:51+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aabbeb4d237c6:message_added",
+    "message_id": "1a0aabbeb4d237c6",
+    "thread_id": "1a0aabbeb4d237c6",
+    "classified_at": "2026-09-16T17:01:00+02:00",
     "classification": "HORS_CAMPAGNE",
     "result": "PROCESSED"
   },
@@ -3910,6 +3884,22 @@
       "received_at": "2026-09-16T16:34:26+02:00",
       "sender": "events@info.n8n.io",
       "subject": "A few more reasons to come to In The Loop",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:01:00+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aabbeb4d237c6:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0aabbeb4d237c6|1a0aabbeb4d237c6",
+      "message_id": "1a0aabbeb4d237c6",
+      "thread_id": "1a0aabbeb4d237c6",
+      "observed_at": "2026-09-16T17:00:46.480615+02:00",
+      "received_at": "2026-09-16T17:00:32+02:00",
+      "sender": "alec@entrepreneurs.com",
+      "subject": "Plus que quelques heures pour candidater à la Méthode Scaling",
       "sequence_effect": "NONE",
       "taxonomy_label": "OUTSIDE_CAMPAIGN",
       "external_action": "NONE"
@@ -13617,7 +13607,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T16:43:55+02:00",
+  "updated_at": "2026-09-16T17:01:00+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13987,13 +13977,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T16:34:51+02:00",
+    "checked_at": "2026-09-16T17:01:00+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa3f38581c71:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aabbeb4d237c6:message_added",
     "manual_action_required": false,
-    "message_id": "1a0aaa3f38581c71",
+    "message_id": "1a0aabbeb4d237c6",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0aaa3f38581c71"
+    "thread_id": "1a0aabbeb4d237c6"
   },
   "gmail_webhook_events_processed": [
     {
@@ -14149,6 +14139,20 @@
       "source_history_id": "9110538",
       "subject": "A few more reasons to come to In The Loop",
       "thread_id": "1a0aaa3f38581c71"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:01:00+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aabbeb4d237c6:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0aabbeb4d237c6|1a0aabbeb4d237c6",
+      "message_id": "1a0aabbeb4d237c6",
+      "observed_at": "2026-09-16T15:00:46.480615Z",
+      "sender": "alec@entrepreneurs.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9110608",
+      "subject": "Plus que quelques heures pour candidater à la Méthode Scaling",
+      "thread_id": "1a0aabbeb4d237c6"
     }
   ],
   "outlook_non_campaign_processed": [
