@@ -2389,3 +2389,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Objet : « Un projet de gigafactory de batteries à l'arrêt ».
 - Classification : `HORS_CAMPAGNE` — newsletter éditoriale L’Usine Nouvelle sans lien avec la campagne bancaire.
 - Effet : aucun changement de séquence, de quota ou de métrique de campagne ; aucune action externe.
+
+
+### 2026-09-16 17:57:00 Europe/Paris — Gmail webhook hors campagne
+
+- Message : `1a0aaef429610c9c` (fil `1a0aaef429610c9c`, historique `9111204`).
+- Expéditeur : `no-reply@m.send.coursera.org`.
+- Objet : « Level Up Every Layer of Your Tech Stack This September ».
+- Classification : `HORS_CAMPAGNE` — email marketing Edureka/Coursera sans lien avec la campagne bancaire.
+- Effet : aucun changement de séquence, de quota ou de métrique de campagne ; aucune action externe.
