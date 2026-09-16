@@ -2527,3 +2527,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Newsletter Entrepreneurs.com faisant la promotion d’un épisode et d’un diagnostic IA classée `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+
+<!-- OUTLOOK_CLASSIFIER_20260916_201634 -->
+### Événement Outlook hors campagne — 16 septembre 2026 à 20 h 16
+
+- Newsletter Entrepreneurs.com « La méthode IA que 99% des entreprises ignorent encore » classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
