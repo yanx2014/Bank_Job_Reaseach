@@ -2824,3 +2824,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab6efb8087c8f|1a0ab6efb8087c8f`.
 - Preuve : message Gmail réel et fil unique lus intégralement ; invitation marketing Momentum à rejoindre un direct sur l’automatisation de business par l’IA, sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `17ec18a2550f17b5ffe3474eb0bf97b0db99b477`.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB7BC00BC674E -->
+### 2026-09-16 20:33:04 Europe/Paris — Gmail `1a0ab7bc00bc674e`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab7bc00bc674e:message_added`.
+- Fil : `1a0ab7bc00bc674e` ; historique source : `9112804` ; observé à `2026-09-16T18:30:16.475767Z`.
+- Expéditeur : `alec@entrepreneurs.com` ; objet : « Fermeture définitive ⚠️ ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab7bc00bc674e|1a0ab7bc00bc674e`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; promotion Entrepreneurs.com pour une liste d’attente liée à la Semaine du Scaling, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `30f18668bf9211d52d99990bcff5a91b79dbda8a`.
