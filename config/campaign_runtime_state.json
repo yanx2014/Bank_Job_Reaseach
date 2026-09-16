@@ -2701,40 +2701,42 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T20:10:11+02:00",
+    "checked_at": "2026-09-16T20:13:05+02:00",
     "cursor_advanced_to": {
       "history_id": "9112323",
       "message_id": "1a0ab6924b1b3c98"
     },
-    "decision": "IGNORED_NON_CAMPAIGN",
+    "decision": "IGNORED_NON_CAMPAIGN_OUT_OF_ORDER",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab6924b1b3c98:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab677451b3ddc:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9112323",
-        "message_id": "1a0ab6924b1b3c98",
-        "reason": "Alerte d’actualité CBS News sur une décision de taux de la Réserve fédérale, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
-        "sender": "reply@email.cbsnews.com",
-        "source_history_id": "9112323",
-        "subject": "Federal Reserve raises interest rates for the first time since 2023",
-        "thread_id": "1a0ab6924b1b3c98"
+        "history_id": "9112257",
+        "message_id": "1a0ab677451b3ddc",
+        "reason": "Email marketing Wing Girl Method sur les relations et la communication avec les femmes, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
+        "sender": "winggirl@winggirlmethod.com",
+        "source_history_id": "9112257",
+        "subject": "What does “I’m fine” actually mean?",
+        "thread_id": "1a0ab677451b3ddc"
       }
     ],
     "history_ids": [
-      "9112323"
+      "9112257"
     ],
     "message_ids": [
-      "1a0ab6924b1b3c98"
+      "1a0ab677451b3ddc"
     ],
     "thread_ids": [
-      "1a0ab6924b1b3c98"
+      "1a0ab677451b3ddc"
     ],
     "metrics_effect": "NONE",
-    "note": "Message réel récupéré dans Gmail et classé hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T18:09:56.212226Z",
-    "out_of_order_event": false,
-    "out_of_order_message_ids": [],
+    "note": "Message réel récupéré dans Gmail et classé hors campagne. Événement arrivé hors ordre ; le curseur supérieur déjà persisté est conservé. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-16T18:08:07.327963Z",
+    "out_of_order_event": true,
+    "out_of_order_message_ids": [
+      "1a0ab677451b3ddc"
+    ],
     "outlook_checked": false,
     "sequence_effect": "NONE",
     "verification_links_clicked": false
@@ -4267,6 +4269,22 @@
       "received_at": "2026-09-16T20:09:28+02:00",
       "sender": "reply@email.cbsnews.com",
       "subject": "Federal Reserve raises interest rates for the first time since 2023",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T20:13:05+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab677451b3ddc:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0ab677451b3ddc|1a0ab677451b3ddc",
+      "message_id": "1a0ab677451b3ddc",
+      "thread_id": "1a0ab677451b3ddc",
+      "observed_at": "2026-09-16T18:08:07.327963Z",
+      "received_at": "2026-09-16T20:07:58+02:00",
+      "sender": "winggirl@winggirlmethod.com",
+      "subject": "What does “I’m fine” actually mean?",
       "sequence_effect": "NONE",
       "taxonomy_label": "OUTSIDE_CAMPAIGN",
       "external_action": "NONE"
@@ -13986,7 +14004,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T20:10:11+02:00",
+  "updated_at": "2026-09-16T20:13:05+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14356,13 +14374,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T20:10:11+02:00",
+    "checked_at": "2026-09-16T20:13:05+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab6924b1b3c98:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab677451b3ddc:message_added",
     "manual_action_required": false,
-    "message_id": "1a0ab6924b1b3c98",
-    "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0ab6924b1b3c98"
+    "message_id": "1a0ab677451b3ddc",
+    "result": "IGNORED_NO_EXTERNAL_ACTION_OUT_OF_ORDER",
+    "thread_id": "1a0ab677451b3ddc"
   },
   "gmail_webhook_events_processed": [
     {
@@ -14827,6 +14845,20 @@
       "source_history_id": "9112323",
       "subject": "Federal Reserve raises interest rates for the first time since 2023",
       "thread_id": "1a0ab6924b1b3c98"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T20:13:05+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab677451b3ddc:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ab677451b3ddc|1a0ab677451b3ddc",
+      "message_id": "1a0ab677451b3ddc",
+      "observed_at": "2026-09-16T18:08:07.327963Z",
+      "sender": "winggirl@winggirlmethod.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9112257",
+      "subject": "What does “I’m fine” actually mean?",
+      "thread_id": "1a0ab677451b3ddc"
     }
   ],
   "outlook_non_campaign_processed": [
