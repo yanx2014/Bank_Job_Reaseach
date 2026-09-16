@@ -2836,3 +2836,20 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab7bc00bc674e|1a0ab7bc00bc674e`.
 - Preuve : message Gmail réel et fil unique lus intégralement ; promotion Entrepreneurs.com pour une liste d’attente liée à la Semaine du Scaling, sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `30f18668bf9211d52d99990bcff5a91b79dbda8a`.
+
+
+<!-- LINKEDIN_CONTROL_20260916_204431 -->
+### 2026-09-16 20:44:31 Europe/Paris — contrôle LinkedIn
+
+- Politique : version 2.0, SHA `9647b0d5f407e85864773380d5972d1b54b699a5`.
+- Session : LinkedIn authentifié comme Yann-Emmanuel Brou ; aucune restriction ou CAPTCHA observé.
+- Messagerie : aucune nouvelle réponse humaine de campagne ; seul un message sponsorisé non lu est visible.
+- Relations : aucune nouvelle relation datée du 16 septembre ; les plus récentes restent celles du 15 septembre déjà rapprochées.
+- Rapprochement des FU1 :
+  - `BANK-206` — Anouar KOUROUT — fil `2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==` — initial confirmé le 14/09 à 16:32 — FU1 due le 16/09 à 16:32.
+  - `BANK-213` — Divyanshu Gupta — fil `2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==` — initial confirmé le 14/09 à 16:33 — FU1 due le 16/09 à 16:33.
+  - `BANK-175` — Mohamed YAKOUBOU — fil `2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==` — initial confirmé le 14/09 à 17:01 — FU1 due le 16/09 à 17:01.
+  - `BANK-235` — Sonia IMREK — fil `2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==` — initial confirmé le 14/09 à 17:02 — FU1 due le 16/09 à 17:02.
+- Pour chacun, le fil réel ne contient qu’un message sortant initial et aucune réponse humaine ou relance existante ; le composeur est vide.
+- Décision : `DEFERRED_TO_NEXT_DAY_0830` au 17 septembre 2026 à 08:30, selon l’arrêt quotidien de 17:30. Clés d’idempotence réservées dans l’état.
+- Action externe : aucune. État persistant confirmé par le commit `7b27de225f74c4e192a466f1253478eb44eed935` ; métriques confirmées par le commit `5762d4266c67e68bc455ad85ed68ff8bc60415a0`.
