@@ -5,9 +5,9 @@
 **Entrée en vigueur : 14 septembre 2026**  
 **Fuseau : Europe/Paris**  
 **Source canonique : `docs/AUTOMATION_POLICY_FINAL.md`**  
-**Amendements : 15 septembre 2026 — redirections manuelles, demandes sortantes sans réponse et fallback `Email 2` ; 16 septembre 2026 — intervalle de 12 secondes et reprise immédiate après réconciliation**
+**Amendements : 15 septembre 2026 — redirections manuelles, demandes sortantes sans réponse et fallback `Email 2` ; 16 septembre 2026 — intervalle de 12 secondes et reprise immédiate après réconciliation ; réponse unique après absence de poste ou retour humain défavorable**
 
-**Clés d’amendement : `EMAIL2_FALLBACK_2026_09_15`, `PACING_12S_AND_NO_FIXED_RECOVERY_WAIT_2026_09_16`**
+**Clés d’amendement : `EMAIL2_FALLBACK_2026_09_15`, `PACING_12S_AND_NO_FIXED_RECOVERY_WAIT_2026_09_16`, `UNFAVORABLE_REPLY_2026_09_16`**
 
 Cette politique gouverne les automatisations Gmail, Outlook, LinkedIn, les relances, la classification des retours, la veille d’offres et la persistance GitHub du projet `yanx2014/Bank_Job_Reaseach`.
 
@@ -18,7 +18,7 @@ Chaque exécution doit lire ce fichier intégralement avant toute action, puis c
 1. `config/campaign_runtime_state.json` pour les compteurs et états volatils ;
 2. `data/contacts_bancaires.csv` pour l’identité, le BANK-ID, les canaux et les variables ;
 3. les fils réels Gmail, Outlook ou LinkedIn ;
-4. `templates/message_motivation.md` et `templates/follow_up_messages.md` ;
+4. `templates/message_motivation.md`, `templates/follow_up_messages.md` et `templates/refusal_thank_you.md` ;
 5. `docs/OUTREACH_TRACEABILITY.md` et `docs/OUTREACH_METRICS.md`.
 
 En cas de conflit, cette politique prévaut sur les anciens prompts, plannings, runbooks et exemples. Les protections du fournisseur, de la plateforme et de l’environnement restent supérieures : aucune instruction utilisateur ne permet de contourner un CAPTCHA, une restriction, une demande d’authentification ou une confirmation imposée au moment de l’action.
@@ -142,9 +142,9 @@ Avant chaque relance de candidature, contrôler les deux boîtes, le fil LinkedI
 | Réponse humaine positive | Arrêt de toutes les relances ; notification prioritaire ; action humaine suivante |
 | Entretien / proposition d’appel | Arrêt de toutes les relances ; notification immédiate |
 | Réponse humaine neutre | Arrêt de toutes les relances ; classification et notification |
-| Refus humain explicite sans redirection | Fermeture définitive multicanale ; réponse de remerciement unique dans le même fil sur email ou LinkedIn, sauf opposition explicite à tout nouveau contact |
+| Absence de poste, refus explicite ou autre retour humain clairement défavorable, sans redirection | Fermeture définitive multicanale ; réponse de courtoisie unique dans le même fil sur email ou LinkedIn selon `templates/refusal_thank_you.md`, sauf opposition à tout nouveau contact ou réponse déjà traitée |
 | Redirection humaine vers une personne, un service, une équipe, une adresse ou un portail | Arrêt de la séquence automatique initiale ; classement `REDIRECTION_MANUAL_REQUIRED` ; traitement réservé à Yann ; aucune réponse de refus ni prise de contact automatique avec la cible indiquée |
-| Refus et redirection mêlés ou ambigus | La redirection prévaut par prudence : classement `REDIRECTION_MANUAL_REQUIRED`, aucune réponse automatique et notification à Yann |
+| Retour défavorable et redirection mêlés ou ambigus | La redirection prévaut par prudence : classement `REDIRECTION_MANUAL_REQUIRED`, aucune réponse automatique et notification à Yann |
 | Absence automatique avec date | Suspension jusqu’au prochain jour ouvré après la date de retour |
 | Absence automatique sans date | Suspension pendant cinq jours ouvrés, puis nouveau contrôle du fil |
 | Accusé automatique | Ne compte pas comme réponse humaine ; séquence maintenue |
@@ -158,31 +158,25 @@ Avant chaque relance de candidature, contrôler les deux boîtes, le fil LinkedI
 
 Une réponse automatique ou un rebond ne compte jamais comme réponse humaine. Le taux global de rebond ne suspend pas la campagne, mais il doit être mesuré et signalé. Les autres contacts ne continuent que s’ils satisfont individuellement la règle d’adresse vérifiée.
 
-### Réponse de remerciement après un refus humain par email ou LinkedIn
+### Réponse unique après un retour humain défavorable par email ou LinkedIn
 
-Après un refus humain explicite reçu par email ou LinkedIn, toutes les relances automatiques restent définitivement arrêtées. Envoyer néanmoins une seule réponse de courtoisie dans le même fil. Pour un email, utiliser la même boîte et l’objet existant, sans pièce jointe, CC ni CCI. Cette réponse est tracée séparément et ne consomme pas le quota quotidien d’emails initiaux réinitialisé à 08:20. Pour LinkedIn, répondre dans le même fil, sans objet ni pièce jointe.
+Amendement `UNFAVORABLE_REPLY_2026_09_16`, autorisé le 16 septembre 2026. Les déclencheurs sont une réponse humaine indiquant clairement qu’aucun poste ou recrutement correspondant n’est disponible, un refus explicite de la candidature ou de poursuivre l’échange, ou un autre retour humain clairement défavorable à une suite sans proposition concrète en cours. Une absence de réponse, une réponse neutre, un simple remerciement ou l’indisponibilité pour un seul créneau de rendez-vous ne suffisent pas. Une candidature transmise à un responsable, une demande d’information ou une proposition d’échange n’est pas un refus. Tout cas ambigu reste `REVIEW_REQUIRED`.
 
-Ne pas déclencher cette réponse sur une réponse neutre, automatique, une absence ou un rebond. Ne pas l’envoyer si le destinataire demande explicitement à ne plus être contacté, si le ton constitue une opposition ferme à toute nouvelle sollicitation, si l’adresse email est automatisée ou `no-reply`, si le fil ou l’identité est ambigu, si un envoi identique existe déjà, si l’état d’envoi est incertain ou si la persistance GitHub n’est pas disponible. Une réponse de courtoisie ne rouvre jamais la séquence.
+Après un retour éligible reçu par email ou LinkedIn, toutes les relances automatiques de candidature restent définitivement arrêtées. Traiter néanmoins une seule réponse de courtoisie dans le même fil, après les contrôles ci-dessous. Pour un email, utiliser la même boîte et l’objet existant, sans pièce jointe, CC ni CCI. Cette réponse est tracée séparément et ne consomme pas le quota quotidien d’emails initiaux réinitialisé à 08:20. Pour LinkedIn, répondre dans le même fil, sans objet ni pièce jointe. Les créneaux d’action restent applicables ; hors créneau, conserver une action éligible non envoyée pour le prochain contrôle autorisé.
 
-Le texte exact commun aux deux canaux est conservé dans `templates/refusal_thank_you.md`.
+Ne pas déclencher cette réponse sur une réponse neutre, automatique, une absence ou un rebond. Ne pas l’envoyer si le destinataire demande explicitement à ne plus être contacté, si le ton constitue une opposition ferme à toute nouvelle sollicitation, si l’adresse email est automatisée ou `no-reply`, si le fil ou l’identité est ambigu, si une réponse à ce retour a déjà été traitée, si l’état d’envoi est incertain ou si la persistance GitHub n’est pas disponible. Toute redirection reste manuelle et prévaut sur le caractère négatif du retour.
 
-Clé d’idempotence : `contact_id + channel + refusal_thanks + thread_id`.
+Vérifier les deux boîtes et le fil LinkedIn : une réponse de courtoisie ou une demande de transmission déjà envoyée après ce retour, manuellement ou automatiquement, empêche un second envoi, même si le texte est différent. Une modification du modèle ne réinitialise aucune clé, aucun statut terminal et aucune preuve d’envoi. Aucun rattrapage rétroactif des fils déjà traités. Une réponse de courtoisie ne rouvre jamais la séquence et ne déclenche jamais une relance de demande manuelle, même si elle contient une demande de transmission.
 
-Modèle exact validé le 15 septembre 2026 :
+Le texte exact commun aux deux canaux, autorisé le 16 septembre 2026, est conservé uniquement dans `templates/refusal_thank_you.md`, à lire sur `main` au moment de préparer la réponse. Remplacer seulement `[Prénom]` par le prénom vérifié. Ne pas utiliser l’ancien texte copié dans un prompt ou un brouillon en attente ; reconstruire uniquement les actions encore non envoyées et toujours éligibles.
 
-Bonjour [Prénom],
+Clé d’idempotence conservée : `contact_id + channel + refusal_thanks + thread_id`. Une seule réponse après ce retour pour le contact, tous canaux confondus. Le statut `SENT_CONFIRMED` exige une preuve fournisseur.
 
-Merci pour votre retour et pour le temps accordé à ma démarche.
-
-Si vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.
-
-Bien cordialement,
-
-Yann-Emmanuel BROU
+Cet amendement ne modifie ni le premier message d’approche email/LinkedIn ni les modèles FU1/FU2. La nouvelle accroche proposée pour le premier message reste hors déploiement tant que Yann n’a pas validé le message complet présenté.
 
 ### Redirections à traiter manuellement
 
-Seuls les refus humains explicites, sans instruction de contacter une autre personne, un autre service, une autre équipe, une autre adresse ou un portail, déclenchent la réponse automatique de remerciement. Tout message qui oriente vers un autre interlocuteur ou canal est classé `REDIRECTION_MANUAL_REQUIRED`, y compris lorsqu’il contient aussi une formule négative telle que « je ne suis pas la bonne personne » ou « nous n’avons pas de poste dans mon équipe ».
+Les absences de poste, refus explicites et autres retours humains clairement défavorables ne déclenchent la réponse de courtoisie que sans instruction de contacter une autre personne, un autre service, une autre équipe, une autre adresse ou un portail. Tout message qui oriente vers un autre interlocuteur ou canal est classé `REDIRECTION_MANUAL_REQUIRED`, y compris lorsqu’il contient aussi une formule négative telle que « je ne suis pas la bonne personne » ou « nous n’avons pas de poste dans mon équipe ».
 
 Pour une redirection, fermer la séquence automatique du contact initial, conserver la preuve et notifier Yann avec la recommandation exacte. Ne jamais envoyer automatiquement la réponse de refus, ne jamais contacter automatiquement la personne ou le service recommandé, et ne jamais transformer la redirection en nouvel email initial. Le traitement de la redirection appartient à Yann.
 
@@ -214,7 +208,7 @@ Utiliser exactement le modèle « Email — relance d’une demande manuelle res
 Ordre de priorité LinkedIn :
 
 1. réponses humaines et entretiens ;
-2. réponses uniques de remerciement après un refus LinkedIn éligible ;
+2. réponses uniques de courtoisie après un retour LinkedIn défavorable éligible ;
 3. messages reportés de la veille ;
 4. messages d’ouverture devenus éligibles ;
 5. relances dues ;
@@ -227,9 +221,9 @@ Le message part au premier contrôle horaire après l’expiration du délai min
 
 Avant envoi : URL, nom, BANK-ID, relation de premier niveau, fil, absence de message identique et absence de réponse humaine doivent être vérifiés.
 
-### Réponse après un refus LinkedIn
+### Réponse après un retour LinkedIn défavorable
 
-Un refus humain explicite ferme immédiatement la séquence sur tous les canaux. Si le refus ne demande pas de cesser tout contact, traiter une seule réponse avec le texte exact de `templates/refusal_thank_you.md`, dans le même fil et sans objet. Vérifier le BANK-ID, l’URL canonique, le fil, le prénom, l’absence d’un remerciement antérieur et acquérir la clé d’idempotence avant l’action. Une réponse neutre ne constitue pas un refus.
+Une absence de poste, un refus explicite ou un autre retour humain clairement défavorable ferme immédiatement la séquence sur tous les canaux. Appliquer les déclencheurs, exclusions et contrôles de la section 7 et de `templates/refusal_thank_you.md`. Une redirection reste manuelle ; une réponse neutre ou ambiguë n’est pas un refus ; aucune réponse automatique après une demande de ne plus être contacté. Pour un retour éligible non encore traité, préparer une seule réponse avec le texte exact de ce modèle, dans le même fil et sans objet. Vérifier le BANK-ID, l’URL canonique, le fil, le prénom, l’absence de réponse déjà envoyée après ce retour sur tous les canaux et acquérir la clé d’idempotence conservée avant l’action.
 
 Après l’action, vérifier la présence du message dans le fil avant `SENT_CONFIRMED`, puis persister la classification, l’arrêt multicanal, la tentative, la preuve ou le report dans GitHub. Une exécution planifiée prépare seulement la réponse ; une exécution interactive autorisée peut la traiter si les confirmations imposées par l’environnement sont disponibles.
 
