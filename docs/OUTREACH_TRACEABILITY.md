@@ -1962,3 +1962,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - File préparée inchangée : six actions — ouvertures BANK-066, BANK-144 et BANK-052 ; FU1 BANK-112, BANK-215 et BANK-236. BANK-144 et BANK-052 restent différés jusqu’à 08:30.
 - Trois invitations restent retenues par Email 2 : BANK-319, BANK-329 et BANK-326.
 - Aucun message, invitation ou clic d’envoi effectué. La seule page ouverte pour ce contrôle a été refermée.
+
+
+<!-- GMAIL_CLASSIFIER_20260916_081318 -->
+- 2026-09-16T08:13:18+02:00 — Classification Gmail avant fenêtre : 8 messages examinés après le curseur `1a0a846738cb687d`, tous classés `OUTSIDE_CAMPAIGN_NO_ACTION` (L’Usine Digitale, Glassdoor, BNP Paribas/Trading Central, spam UPS, Medium, deux alertes Meetup et Lumosity). Aucun rebond Email 1/Email 2, aucune réponse humaine, aucune demande manuelle, aucune action de séquence, aucun libellé de campagne et aucun envoi externe ; curseur avancé à `1a0a8c0d7ab18f4a`, history_id `9101020`.
