@@ -2164,3 +2164,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Stock actuellement sûr, non contacté et sans conflit multicanal dans la sélection validée : 0. Le volume n'a pas été forcé avec des contacts déjà approchés ou des adresses invalidées.
 - Prochaine relance email connue : 16 septembre 2026 à 12 h 31 min 35 s, jamais avant l'échéance.
 - Règle de comptage : seul `SENT_CONFIRMED` consomme les plafonds ; une adresse Email 1/2 invalide ignorée avant action externe vaut zéro, tandis qu'un envoi confirmé puis rebondi reste un envoi fournisseur.
+
+<!-- GMAIL_CLASSIFICATION_20260916_1150 -->
+### Contrôle Gmail — 16 septembre 2026 à 11 h 50
+
+- 4 nouveaux rebonds permanents classés : 1 sur Email 1 (BANK-077) et 3 sur Email 2 utilisé comme adresse principale (BANK-089, BANK-114, BANK-120).
+- BANK-077 : Email 1 invalidé ; Email 2 `gobi.jules-ferry@bnpparibas.com` créé sur preuve de pattern BNP Paribas et placé en attente avant toute action LinkedIn.
+- BANK-089, BANK-114 et BANK-120 : Email 2 invalidé ; séquences email closes et file LinkedIn autorisée sans doublon.
+- Rebonds permanents Email 2 confirmés dans la fenêtre : 16. Rebonds permanents Email 1 nouvellement confirmés : 1.
+- Compteurs d'emails initiaux inchangés : Gmail 50, Outlook 15, combiné 65. Les quatre messages avaient été attestés dans Envoyés avant leurs rebonds.
+- 4 messages hors campagne ignorés ; aucune réponse humaine, aucun refus et aucun email sortant.
+
