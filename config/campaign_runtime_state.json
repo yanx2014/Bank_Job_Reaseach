@@ -1308,7 +1308,7 @@
     "thread_id": "1a094d0c02faaa32"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-17T00:07:46+02:00",
+    "checked_at": "2026-09-17T00:29:26+02:00",
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
@@ -1328,22 +1328,20 @@
       "gmail_latest_message_id": "1a0ac2676b1fd521",
       "gmail_new_messages_after_cursor": 0,
       "outlook_checked": true,
-      "outlook_new_messages_after_cursor": 1,
-      "outlook_campaign_messages_after_cursor": 0,
-      "outlook_non_campaign_excluded": 1,
+      "outlook_new_messages_after_cursor": 0,
       "sent_folders_checked": false
     },
     "registry_path": "data/contacts_bancaires.csv",
     "registry_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
     "registry_status": "RESTORED_500_CONTACTS_VERIFIED_VIA_BLOB_SHA",
-    "result": "ONE_OUTLOOK_NON_CAMPAIGN_MESSAGE_EXCLUDED_NO_DUE_ACTION_READ_ONLY_AFTER_DAILY_CUTOFF",
+    "result": "NO_DUE_ACTION_READ_ONLY_AFTER_DAILY_CUTOFF",
     "sent": {
       "follow_up_1": 0,
       "follow_up_2": 0,
       "manual_request_followup": 0,
       "refusal_thank_you": 0
     },
-    "trace_id": "EMAIL_FOLLOWUP_20260917_000746"
+    "trace_id": "EMAIL_FOLLOWUP_20260917_002926"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -15774,6 +15772,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T00:27:17+02:00",
+  "updated_at": "2026-09-17T00:29:26+02:00",
   "version": "2.0"
 }
