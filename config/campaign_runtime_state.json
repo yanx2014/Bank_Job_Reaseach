@@ -1215,15 +1215,14 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "at": "2026-09-15T14:51:03Z",
-    "attachment": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+    "at": "2026-09-16T09:18:14Z",
+    "contact_id": "BANK-064",
     "channel": "outlook",
-    "contact_id": "BANK-443",
-    "lock_key": "BANK-443|outlook|initial_email|audrey.wiss@socgen.com",
-    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA",
-    "recipient": "audrey.wiss@socgen.com",
-    "status": "SENT_CONFIRMED",
-    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA"
+    "recipient": "thomas_pavie@bnpparibas.com",
+    "result": "SENT_CONFIRMED",
+    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
+    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
+    "attachment_verified": true
   },
   "email_initial_resume_last": {
     "checked_at": "2026-09-14T11:36:30Z",
@@ -5680,6 +5679,18 @@
         "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf",
         "sent_folder_confirmed": true,
         "attachment_verified": true
+      },
+      {
+        "channel": "outlook",
+        "confirmed_at": "2026-09-16T09:18:14Z",
+        "contact_id": "BANK-064",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
+        "recipient": "thomas_pavie@bnpparibas.com",
+        "sequence_step": "initial_email",
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF",
+        "status": "SENT_CONFIRMED",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
+        "address_slot": "Email 1"
       }
     ],
     "email_initial_locks": [
@@ -7887,14 +7898,20 @@
         "eligibility": {
           "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE"
         },
-        "lease_expires_at": "2026-09-16T11:28:07.562+02:00",
+        "lease_expires_at": null,
         "lock_key": "BANK-064|outlook|initial_email|thomas_pavie@bnpparibas.com",
         "name": "Thomas Pavie",
         "recipient": "thomas_pavie@bnpparibas.com",
         "reserved_at": "2026-09-16T11:18:06.735+02:00",
         "sequence_step": "initial_email",
-        "status": "RESERVED",
-        "address_slot": "Email 1"
+        "status": "SENT_CONFIRMED",
+        "address_slot": "Email 1",
+        "confirmed_at": "2026-09-16T09:18:14Z",
+        "sent_at": "2026-09-16T09:18:14Z",
+        "attachment_verified": true,
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
       }
     ],
     "key_fields": [
@@ -8006,7 +8023,7 @@
     "stop_if_github_persistence_fails": true
   },
   "initial_email_quota_window": {
-    "combined_initial_confirmed": 13,
+    "combined_initial_confirmed": 26,
     "combined_limit": 100,
     "excludes": [
       "FU1",
@@ -8016,9 +8033,9 @@
       "copies",
       "other_outbound"
     ],
-    "gmail_initial_confirmed": 13,
+    "gmail_initial_confirmed": 21,
     "gmail_limit": 50,
-    "outlook_initial_confirmed": 0,
+    "outlook_initial_confirmed": 5,
     "outlook_limit": 50,
     "proof": {
       "gmail_initial_message_ids": [
@@ -8096,11 +8113,11 @@
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA"
       ]
     },
-    "reconciled_at": "2026-09-16T10:46:05+02:00",
+    "reconciled_at": "2026-09-16T09:18:14Z",
     "remaining": {
-      "gmail": 37,
-      "outlook": 50,
-      "combined": 87
+      "gmail": 29,
+      "outlook": 45,
+      "combined": 74
     },
     "reset_time": "08:20",
     "timezone": "Europe/Paris",
@@ -10807,7 +10824,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:18:07.562+02:00",
+  "updated_at": "2026-09-16T11:18:17.369+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -10875,7 +10892,7 @@
     "updated_at": "2026-09-16T11:09:01+02:00"
   },
   "email_session_1130_current": {
-    "checked_at": "2026-09-16T11:18:06.735+02:00",
+    "checked_at": "2026-09-16T11:10:31+02:00",
     "policy_version": "2.0",
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
@@ -10887,8 +10904,23 @@
       "combined": 25
     },
     "status": "IN_PROGRESS",
-    "session_new_initials_confirmed": 0,
-    "current_action_key": "BANK-064|outlook|initial_email|thomas_pavie@bnpparibas.com",
-    "current_action_lease_expires_at": "2026-09-16T11:28:07.562+02:00"
+    "session_new_initials_confirmed": 1,
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
+    "last_initial_action": {
+      "at": "2026-09-16T09:18:14Z",
+      "contact_id": "BANK-064",
+      "channel": "outlook",
+      "recipient": "thomas_pavie@bnpparibas.com",
+      "result": "SENT_CONFIRMED",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
+      "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
+      "attachment_verified": true
+    },
+    "cumulative_initials_after_session": {
+      "gmail": 21,
+      "outlook": 5,
+      "combined": 26
+    }
   }
 }
