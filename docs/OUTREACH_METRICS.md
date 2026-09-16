@@ -2246,3 +2246,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Envois confirmés dans Envoyés : 6/6.
 - Doublons évités : 0.
 - Prochaine échéance connue : 18 septembre 2026 à 16:01 (FU2 conditionnelle).
+
+
+<!-- GMAIL_WEBHOOK_1A0AA8EF9DD7AA08 -->
+### Réponse Gmail — 16 septembre 2026 à 16 h 12
+
+- **BANK-304 — Ana Catana** : réponse humaine classée `REDIRECTION_MANUAL_REQUIRED`.
+- Orientation : consulter et candidater via les offres publiées en ligne ; Ana indique que le recrutement ne se fait pas à son niveau.
+- Toutes les relances email et LinkedIn sont arrêtées pour ce contact.
+- Aucune réponse automatique envoyée ; traitement manuel requis.
+- Message Gmail : `1a0aa8ef9dd7aa08` ; fil : `1a0a9c1383b6bd4a`.
