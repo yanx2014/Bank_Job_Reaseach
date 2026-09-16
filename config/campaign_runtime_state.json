@@ -2878,6 +2878,16 @@
         "message_id": "1a0a963a35b32e8b",
         "thread_id": "1a0a963a35b32e8b",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-090",
+        "channel": "gmail",
+        "email": "olivier.menard@bnpparibas.com",
+        "lock_key": "BANK-090|gmail|email2_fallback|olivier.menard@bnpparibas.com",
+        "sequence_step": "email2_fallback",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T10:45:12+02:00",
+        "lease_expires_at": "2026-09-16T10:55:12+02:00"
       }
     ],
     "email_followups": [
@@ -9387,7 +9397,7 @@
       "sent_folder_confirmed": true
     },
     {
-      "attempts": 0,
+      "attempts": 1,
       "channel": "gmail",
       "confidence": "Forte",
       "contact_id": "BANK-090",
@@ -9406,7 +9416,9 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Olivier MENARD",
       "pattern": "first.last",
-      "status": "EMAIL2_READY_LINKEDIN_CONTINUES"
+      "status": "RESERVED",
+      "reserved_at": "2026-09-16T10:45:12+02:00",
+      "lease_expires_at": "2026-09-16T10:55:12+02:00"
     },
     {
       "attempts": 0,
@@ -9708,7 +9720,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:44:35+02:00",
+  "updated_at": "2026-09-16T10:45:12+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -9722,9 +9734,9 @@
       "outlook": 0,
       "combined": 11
     },
-    "current_action_key": null,
-    "status": "IN_PROGRESS",
+    "current_action_key": "BANK-090|gmail|email2_fallback|olivier.menard@bnpparibas.com",
+    "status": "EMAIL2_RESERVED",
     "session_new_initials_confirmed": 11,
-    "current_action_lease_expires_at": null
+    "current_action_lease_expires_at": "2026-09-16T10:55:12+02:00"
   }
 }
