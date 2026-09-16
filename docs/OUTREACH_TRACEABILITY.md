@@ -2800,3 +2800,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab6ee18eab5c5|1a0ab6ee18eab5c5`.
 - Preuve : message Gmail réel et fil unique lus intégralement ; newsletter Entrepreneurs.com sur un épisode et un diagnostic IA, sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `c0f8c10205e8f4bd8c5fc48a9880e15b05d4501c`.
+
+
+<!-- OUTLOOK_CLASSIFIER_20260916_201634 -->
+### 2026-09-16 20:16:34 Europe/Paris — Outlook hors campagne
+
+- Message : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD2AAAA`.
+- Reçu à `2026-09-16T18:16:09Z` de `alec@entrepreneurs.com`.
+- Objet : « La méthode IA que 99% des entreprises ignorent encore ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `outlook|outside_campaign|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD2AAAA|alec@entrepreneurs.com`.
+- Preuve : newsletter Entrepreneurs.com sur une méthode et un diagnostic IA, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune action Outlook sortante, aucun effet multicanal ; curseur avancé au message traité.
