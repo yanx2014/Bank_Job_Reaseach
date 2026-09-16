@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9111017",
-    "gmail_last_processed_message_id": "1a0aad978a69e4bc",
+    "gmail_last_processed_history_id": "9111115",
+    "gmail_last_processed_message_id": "1a0aae98a852f827",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA",
     "outlook_last_processed_received_at": "2026-09-16T12:34:55Z"
@@ -2685,40 +2685,51 @@
   "gmail_last_webhook_scan": {
     "already_processed": false,
     "batch_event_count": 1,
-    "campaign_related_count": 1,
-    "checked_at": "2026-09-16T17:33:16+02:00",
+    "campaign_related_count": 0,
+    "checked_at": "2026-09-16T17:50:46+02:00",
     "cursor_advanced_to": {
-      "history_id": "9111017",
-      "message_id": "1a0aad978a69e4bc"
+      "history_id": "9111115",
+      "message_id": "1a0aae98a852f827"
     },
-    "decision": "HUMAN_REPLY_REDIRECTION_FORWARD_CONFIRMED",
+    "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aad978a69e4bc:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aae98a852f827:message_added"
+    ],
+    "excluded_messages": [
+      {
+        "history_id": "9111115",
+        "message_id": "1a0aae98a852f827",
+        "reason": "Email promotionnel Momentum/Libertywebi pour un événement IA et une offre VIP, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
+        "sender": "momentum@libertywebi.com",
+        "source_history_id": "9111115",
+        "subject": "on arrive chez toi dans 2h",
+        "thread_id": "1a0aae98a852f827"
+      }
     ],
     "history_ids": [
-      "9111017"
+      "9111115"
     ],
     "message_ids": [
-      "1a0aad978a69e4bc"
+      "1a0aae98a852f827"
     ],
     "thread_ids": [
-      "1a0a9c1383b6bd4a"
+      "1a0aae98a852f827"
     ],
-    "metrics_effect": "HUMAN_REPLY_COUNT_PLUS_ONE_NO_NEW_SEQUENCE_STOP",
-    "note": "Ana Catana confirme avoir transmis la candidature à son responsable. Le fil était déjà fermé aux relances automatiques ; aucune réponse automatique envoyée.",
-    "observed_at": "2026-09-16T15:33:02.964371Z",
+    "metrics_effect": "NONE",
+    "note": "Message réel récupéré dans Gmail et classé hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-16T15:50:34.570487Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
-    "sequence_effect": "KEEP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS_STOPPED",
+    "sequence_effect": "NONE",
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aad978a69e4bc:message_added",
-    "message_id": "1a0aad978a69e4bc",
-    "thread_id": "1a0a9c1383b6bd4a",
-    "classified_at": "2026-09-16T17:33:16+02:00",
-    "classification": "REPONSE_HUMAINE_POSITIVE",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aae98a852f827:message_added",
+    "message_id": "1a0aae98a852f827",
+    "thread_id": "1a0aae98a852f827",
+    "classified_at": "2026-09-16T17:50:46+02:00",
+    "classification": "HORS_CAMPAGNE",
     "result": "PROCESSED"
   },
   "gmail_returns_processed": [
@@ -4004,6 +4015,22 @@
         "dmarc": "pass",
         "in_reply_to": "<CAJYKiDa969Fy+vKkBK1AAiFVshOd=5DDnj32Q4yZ_desg9J4fA@mail.gmail.com>"
       }
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:50:46+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aae98a852f827:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0aae98a852f827|1a0aae98a852f827",
+      "message_id": "1a0aae98a852f827",
+      "thread_id": "1a0aae98a852f827",
+      "observed_at": "2026-09-16T15:50:34.570487+00:00",
+      "received_at": "2026-09-16T17:50:25+02:00",
+      "sender": "momentum@libertywebi.com",
+      "subject": "on arrive chez toi dans 2h",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
     }
   ],
   "idempotency": {
@@ -13708,7 +13735,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T17:33:16+02:00",
+  "updated_at": "2026-09-16T17:50:46+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14078,14 +14105,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T17:33:16+02:00",
-    "classification": "REPONSE_HUMAINE_POSITIVE",
-    "contact_id": "BANK-304",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aad978a69e4bc:message_added",
+    "checked_at": "2026-09-16T17:50:46+02:00",
+    "classification": "HORS_CAMPAGNE",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aae98a852f827:message_added",
     "manual_action_required": false,
-    "message_id": "1a0aad978a69e4bc",
-    "result": "LABEL_APPLIED_NO_OUTBOUND_MESSAGE",
-    "thread_id": "1a0a9c1383b6bd4a"
+    "message_id": "1a0aae98a852f827",
+    "result": "IGNORED_NO_EXTERNAL_ACTION",
+    "thread_id": "1a0aae98a852f827"
   },
   "gmail_webhook_events_processed": [
     {
@@ -14340,6 +14366,20 @@
       "source_history_id": "9111017",
       "subject": "RE: Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU",
       "thread_id": "1a0a9c1383b6bd4a"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:50:46+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aae98a852f827:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0aae98a852f827|1a0aae98a852f827",
+      "message_id": "1a0aae98a852f827",
+      "observed_at": "2026-09-16T15:50:34.570487Z",
+      "sender": "momentum@libertywebi.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9111115",
+      "subject": "on arrive chez toi dans 2h",
+      "thread_id": "1a0aae98a852f827"
     }
   ],
   "outlook_non_campaign_processed": [
