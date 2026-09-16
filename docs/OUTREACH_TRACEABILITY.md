@@ -2952,3 +2952,18 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
 - Persistance : état `1ea3a5a1107d1a74de64cf92ab26bbbea6afb701` ; métriques `9af0de1614f493b3436f7cc8b3208358104bb30c`.
 
+
+<!-- GMAIL_WEBHOOK_1A0ABC6216A38673 -->
+### 2026-09-16 21:51:50 Europe/Paris — Gmail `1a0abc6216a38673`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc6216a38673:message_added`.
+- Fil : `1a0abc6216a38673` ; historique source et fournisseur : `9113715` ; observé à `2026-09-16T19:51:36.124531Z`.
+- Expéditeur : `notifications@github.com` ; objet : « [yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (19b460b) ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0abc6216a38673|1a0abc6216a38673`.
+- Preuve Gmail : message réel et fil unique lus intégralement ; notification automatique GitHub Actions sans identité, fil ni retour lié à un contact de campagne.
+- Preuve GitHub : workflow `Synchroniser le CSV vers Excel`, run `35142995309`, job `sync` / `104951891261`, conclusion `failure`, commit `19b460b3d979772643bbe5d692fce6df0917f3cc`.
+- Cause : l’étape `python scripts/migrate_message_template.py` a levé `ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120`. Les étapes de synchronisation CSV vers Excel, de validation et de génération ont été ignorées.
+- Action : aucune réponse Gmail, aucun lien du message ouvert, aucune séquence multicanale modifiée. Incident technique ouvert avec action manuelle requise.
+- Persistance : état `67572678107cce68d5efd5f8c82e85b80c7f2f36` ; métriques `4159820aea230c3751664df5d4b19fb8e6c889f5`.
+
