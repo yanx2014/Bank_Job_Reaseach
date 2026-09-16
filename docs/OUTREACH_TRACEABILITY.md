@@ -2058,3 +2058,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contrôles immédiatement antérieurs : URL et identité exactes, relation de premier niveau, fil vide, aucune réponse humaine, aucune restriction/CAPTCHA.
 - Preuve après action : message visible dans le fil exact ; éditeur vidé et bouton Envoyer désactivé. Aucune heure d’envoi lisible dans la preuve DOM, donc aucune heure LinkedIn inventée.
 - Résultat : `SENT_CONFIRMED`. Action externe comptée une seule fois. État persistant : 21410e37c4946fb2020f64a2175b8cd8f6390aa7.
+
+
+## 2026-09-16 10:13 Europe/Paris — Relance LinkedIn FU1 confirmée BANK-112
+
+- Destinataire exact : BANK-112 — David DIGRIDI — https://www.linkedin.com/in/david-digridi/
+- Contrôles immédiatement antérieurs : URL et identité exactes, fil exact, message initial seul, aucune réponse humaine/refus, échéance FU1 déjà atteinte, aucune restriction/CAPTCHA.
+- Preuve après action : relance visible après le message initial ; éditeur vidé et bouton Envoyer désactivé. Aucune heure d’envoi lisible dans la preuve DOM, donc aucune heure LinkedIn inventée.
+- Résultat : `SENT_CONFIRMED`. Action externe comptée une seule fois. État persistant : b3bb45ee6c55347f30e445ca91ac257f4ff8d9c3.
