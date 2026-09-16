@@ -12179,6 +12179,17 @@
       "recorded_at": "2026-09-16T11:09:01+02:00",
       "source": "Instruction explicite de Yann-Emmanuel BROU",
       "change": "Toute adresse Email 1 ou Email 2 déjà invalide et exclue avant action externe compte zéro dans les limites de lot et le cumul journalier. Les messages réellement confirmés dans Envoyés restent comptés même s’ils rebondissent ensuite."
+    },
+    {
+      "at": "2026-09-16T10:23:39.710Z",
+      "date": "2026-09-16",
+      "source": "USER_CURRENT_INSTRUCTION",
+      "type": "TODAY_ONLY_DOUBLED_CAPS",
+      "gmail_cap": 100,
+      "outlook_cap": 100,
+      "combined_cap": 200,
+      "linkedin_invitation_cap": 100,
+      "note": "Counts all confirmed outbound provider sends. Permanent bounce fallback Email 2 precedes new LinkedIn; invite only after both addresses are permanently invalid or absent."
     }
   ],
   "policy_version": "2.0",
@@ -12278,7 +12289,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:52:12+02:00",
+  "updated_at": "2026-09-16T10:23:39.710Z",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -12475,6 +12486,38 @@
       "invitations": 0,
       "human_reply_classified": 1,
       "additional_due_now": 0
+    }
+  },
+  "doubled_quota_run": {
+    "run_id": "EMAIL-DOUBLE-2026-09-16",
+    "status": "IN_PROGRESS",
+    "started_at": "2026-09-16T10:23:39.710Z",
+    "provider_baseline": {
+      "gmail_sent_folder": 51,
+      "outlook_sent_folder": 15
+    },
+    "caps": {
+      "gmail": 100,
+      "outlook": 100,
+      "combined": 200,
+      "linkedin_invitations": 100
+    },
+    "planned_additional": {
+      "gmail": 49,
+      "outlook": 85,
+      "combined": 134
+    },
+    "reconciled_campaign_inventory": {
+      "total": 500,
+      "unique_approached_before_run": 304,
+      "never_approached_before_run": 196,
+      "correction_reason": "Included 10 confirmed initial sends BANK-021..030 and 16 contacts with confirmed FU1 proving prior initial sends."
+    },
+    "safety": {
+      "no_duplicate_addresses": true,
+      "attachments_verified": true,
+      "minimum_inter_email_delay_seconds": 12,
+      "persistence_preflight": true
     }
   }
 }
