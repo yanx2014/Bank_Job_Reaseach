@@ -5769,6 +5769,22 @@
         "status": "SENT_CONFIRMED",
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
         "address_slot": "Email 1"
+      },
+      {
+        "idempotency_key": "BANK-076|outlook|initial_email|gilles.gelle@bnpparibas.com",
+        "lock_key": "BANK-076|outlook|initial_email|gilles.gelle@bnpparibas.com",
+        "contact_id": "BANK-076",
+        "name": "Gilles Gellé",
+        "recipient": "gilles.gelle@bnpparibas.com",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-16T09:23:31Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptbAAAA",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptbAAAA",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true
       }
     ],
     "email_initial_locks": [
@@ -8107,9 +8123,15 @@
         "recipient": "gilles.gelle@bnpparibas.com",
         "reserved_at": "2026-09-16T11:22:45.572+02:00",
         "sequence_step": "initial_email",
-        "status": "FAILED_REVIEW",
+        "status": "SENT_CONFIRMED",
         "address_slot": "Email 1",
-        "failure_reason": "NOT_FOUND_IN_SENT_AFTER_TWO_CHECKS"
+        "failure_reason": "NOT_FOUND_IN_SENT_AFTER_TWO_CHECKS",
+        "sent_at": "2026-09-16T09:23:31Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptbAAAA",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptbAAAA",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "uncertain_reconciled_at": "2026-09-16T11:24:00+02:00"
       }
     ],
     "key_fields": [
@@ -11022,7 +11044,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:23:38.100+02:00",
+  "updated_at": "2026-09-16T11:24:00+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11076,11 +11098,11 @@
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
     "gmail_sent_confirmed": 26,
-    "outlook_sent_confirmed": 9,
-    "combined_sent_confirmed": 35,
+    "outlook_sent_confirmed": 10,
+    "combined_sent_confirmed": 36,
     "invalid_skipped_without_external_send": 0,
     "counter_rule": "COUNT_SENT_CONFIRMED_ONLY; INVALID_SKIPPED_NO_EXTERNAL_ACTION_COUNTS_ZERO",
-    "reconciled_at": "2026-09-16T11:21:00+02:00"
+    "reconciled_at": "2026-09-16T11:24:00+02:00"
   },
   "email_counter_policy": {
     "count_sent_confirmed_outbound": true,
@@ -11101,7 +11123,7 @@
       "outlook": 4,
       "combined": 25
     },
-    "status": "STOPPED_BANK-076_SEND_UNCERTAIN",
+    "status": "IN_PROGRESS",
     "session_new_initials_confirmed": 11,
     "current_action_key": null,
     "current_action_lease_expires_at": null,
@@ -11111,27 +11133,26 @@
       "combined": 36
     },
     "breakdown": {
-      "email1_primary_confirmed": 10,
+      "email1_primary_confirmed": 11,
       "email2_fallback_confirmed": 0,
       "email2_primary_when_email1_blank_confirmed": 0,
       "gmail_confirmed": 5,
-      "outlook_confirmed": 5
+      "outlook_confirmed": 6
     },
     "last_initial_action": {
-      "at": "2026-09-16T09:20:09Z",
-      "contact_id": "BANK-074",
+      "at": "2026-09-16T09:23:31Z",
+      "contact_id": "BANK-076",
       "channel": "outlook",
-      "recipient": "fadoua.elhorfi@bnpparibas.com",
+      "recipient": "gilles.gelle@bnpparibas.com",
       "result": "SENT_CONFIRMED_RECONCILED_FROM_SENT",
-      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
-      "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptbAAAA",
+      "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptbAAAA",
       "attachment_verified": true
     },
     "reconciled_uncertain_send": {
       "contact_id": "BANK-074",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
       "confirmed_at": "2026-09-16T09:20:09Z"
-    },
-    "completed_at": "2026-09-16T11:23:38.100+02:00"
+    }
   }
 }
