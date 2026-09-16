@@ -1,0 +1,1458 @@
+{
+  "incident_id": "OUTLOOK-DUPLICATE-2026-09-16",
+  "detected_at": "2026-09-16T11:50:47.179Z",
+  "status": "EXTERNAL_WRITES_SUSPENDED",
+  "submitted_actions": 85,
+  "unique_recipients": 85,
+  "sent_folder_copies": 170,
+  "recipients_with_two_copies": 85,
+  "recipients_with_other_count": [],
+  "interpretation": "The backend submitted one connector action per manifest recipient, but Outlook Sent Items contains two distinct messages per recipient. No recall is available. LinkedIn execution was suspended to prevent further external actions.",
+  "evidence": [
+    {
+      "contact_id": "BANK-189",
+      "recipient": "ye-ha.quan@natixis.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt9AAAA",
+          "sent_at": "2026-09-16T11:33:44Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpthAAAA",
+          "sent_at": "2026-09-16T11:26:16Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-190",
+      "recipient": "biram.thioub@natixis.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt-AAAA",
+          "sent_at": "2026-09-16T11:33:48Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptiAAAA",
+          "sent_at": "2026-09-16T11:26:33Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-192",
+      "recipient": "jean-sebastien.pourchet@natixis.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuAAAAA",
+          "sent_at": "2026-09-16T11:33:54Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptjAAAA",
+          "sent_at": "2026-09-16T11:26:50Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-193",
+      "recipient": "julien.varin@natixis.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuBAAAA",
+          "sent_at": "2026-09-16T11:33:57Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptkAAAA",
+          "sent_at": "2026-09-16T11:27:05Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-197",
+      "recipient": "nicolas.sandre@natixis.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuDAAAA",
+          "sent_at": "2026-09-16T11:34:03Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptlAAAA",
+          "sent_at": "2026-09-16T11:27:23Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-198",
+      "recipient": "quoc-bao.tran@natixis.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuEAAAA",
+          "sent_at": "2026-09-16T11:34:06Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptmAAAA",
+          "sent_at": "2026-09-16T11:27:37Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-220",
+      "recipient": "jean.yves-eboua@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuFAAAA",
+          "sent_at": "2026-09-16T11:34:11Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptnAAAA",
+          "sent_at": "2026-09-16T11:27:53Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-223",
+      "recipient": "joel.todomey-koukpaki@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuGAAAA",
+          "sent_at": "2026-09-16T11:34:15Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptoAAAA",
+          "sent_at": "2026-09-16T11:28:09Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-225",
+      "recipient": "julien.lebsir@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuIAAAA",
+          "sent_at": "2026-09-16T11:34:19Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptpAAAA",
+          "sent_at": "2026-09-16T11:28:26Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-226",
+      "recipient": "karima.t@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuJAAAA",
+          "sent_at": "2026-09-16T11:34:24Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptqAAAA",
+          "sent_at": "2026-09-16T11:28:41Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-227",
+      "recipient": "laura.amram@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuLAAAA",
+          "sent_at": "2026-09-16T11:34:48Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptrAAAA",
+          "sent_at": "2026-09-16T11:28:58Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-229",
+      "recipient": "marine.langlois@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuNAAAA",
+          "sent_at": "2026-09-16T11:34:51Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptsAAAA",
+          "sent_at": "2026-09-16T11:29:14Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-230",
+      "recipient": "nicolas.delin@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuOAAAA",
+          "sent_at": "2026-09-16T11:34:58Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpttAAAA",
+          "sent_at": "2026-09-16T11:29:31Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-232",
+      "recipient": "norden.dafir@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuPAAAA",
+          "sent_at": "2026-09-16T11:34:59Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptuAAAA",
+          "sent_at": "2026-09-16T11:29:46Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-233",
+      "recipient": "patrick.phengsy@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuQAAAA",
+          "sent_at": "2026-09-16T11:35:04Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptvAAAA",
+          "sent_at": "2026-09-16T11:30:02Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-240",
+      "recipient": "veronique.dal@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuSAAAA",
+          "sent_at": "2026-09-16T11:35:12Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptwAAAA",
+          "sent_at": "2026-09-16T11:30:18Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-243",
+      "recipient": "yamina.bruneau@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuTAAAA",
+          "sent_at": "2026-09-16T11:35:13Z",
+          "subject": "Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptxAAAA",
+          "sent_at": "2026-09-16T11:30:41Z",
+          "subject": "Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-248",
+      "recipient": "anass.barrahhou@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuUAAAA",
+          "sent_at": "2026-09-16T11:35:16Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptyAAAA",
+          "sent_at": "2026-09-16T11:30:51Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-249",
+      "recipient": "ariane.attali@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuVAAAA",
+          "sent_at": "2026-09-16T11:35:19Z",
+          "subject": "Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptzAAAA",
+          "sent_at": "2026-09-16T11:31:06Z",
+          "subject": "Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-250",
+      "recipient": "aymeric.lucas@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuXAAAA",
+          "sent_at": "2026-09-16T11:35:23Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt0AAAA",
+          "sent_at": "2026-09-16T11:31:23Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-251",
+      "recipient": "bakari.bidanessy@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuYAAAA",
+          "sent_at": "2026-09-16T11:35:26Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt1AAAA",
+          "sent_at": "2026-09-16T11:31:38Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-252",
+      "recipient": "camille.coustal@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuZAAAA",
+          "sent_at": "2026-09-16T11:35:33Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt2AAAA",
+          "sent_at": "2026-09-16T11:31:54Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-253",
+      "recipient": "catherine.guedon@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuaAAAA",
+          "sent_at": "2026-09-16T11:35:44Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt3AAAA",
+          "sent_at": "2026-09-16T11:32:10Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-254",
+      "recipient": "christian.noumsi@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpucAAAA",
+          "sent_at": "2026-09-16T11:35:46Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt4AAAA",
+          "sent_at": "2026-09-16T11:32:27Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-255",
+      "recipient": "dimitri.ghattas@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpudAAAA",
+          "sent_at": "2026-09-16T11:35:47Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt5AAAA",
+          "sent_at": "2026-09-16T11:32:45Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-256",
+      "recipient": "emmanuel.hessemann@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpufAAAA",
+          "sent_at": "2026-09-16T11:35:58Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt6AAAA",
+          "sent_at": "2026-09-16T11:32:58Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-257",
+      "recipient": "fabien.andre@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpugAAAA",
+          "sent_at": "2026-09-16T11:37:04Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt7AAAA",
+          "sent_at": "2026-09-16T11:33:15Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-258",
+      "recipient": "fabrice.remondelli@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuhAAAA",
+          "sent_at": "2026-09-16T11:37:10Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt8AAAA",
+          "sent_at": "2026-09-16T11:33:30Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-259",
+      "recipient": "farid.diaf@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpujAAAA",
+          "sent_at": "2026-09-16T11:37:14Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpt_AAAA",
+          "sent_at": "2026-09-16T11:33:46Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-260",
+      "recipient": "faycel.cheurfa@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpukAAAA",
+          "sent_at": "2026-09-16T11:37:17Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuCAAAA",
+          "sent_at": "2026-09-16T11:34:02Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-261",
+      "recipient": "frederic.debats@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpulAAAA",
+          "sent_at": "2026-09-16T11:37:20Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuHAAAA",
+          "sent_at": "2026-09-16T11:34:19Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-262",
+      "recipient": "frederic.virot@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpumAAAA",
+          "sent_at": "2026-09-16T11:37:23Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuKAAAA",
+          "sent_at": "2026-09-16T11:34:34Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-263",
+      "recipient": "guillaume.godart@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuoAAAA",
+          "sent_at": "2026-09-16T11:37:27Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuMAAAA",
+          "sent_at": "2026-09-16T11:34:49Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-264",
+      "recipient": "hajar.elkhalifi@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpupAAAA",
+          "sent_at": "2026-09-16T11:37:31Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuRAAAA",
+          "sent_at": "2026-09-16T11:35:05Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-265",
+      "recipient": "hamza.ikni@bpce-si.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuqAAAA",
+          "sent_at": "2026-09-16T11:37:35Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuWAAAA",
+          "sent_at": "2026-09-16T11:35:22Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-266",
+      "recipient": "houda.elmoussafer@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpurAAAA",
+          "sent_at": "2026-09-16T11:37:39Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpubAAAAAA==",
+          "sent_at": "2026-09-16T11:35:45Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-267",
+      "recipient": "ibtissam.rmal@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BputAAAA",
+          "sent_at": "2026-09-16T11:37:47Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpueAAAA",
+          "sent_at": "2026-09-16T11:35:54Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-268",
+      "recipient": "irina.mikhailova@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuuAAAA",
+          "sent_at": "2026-09-16T11:37:48Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuiAAAA",
+          "sent_at": "2026-09-16T11:37:13Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-269",
+      "recipient": "isabelle.baux@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuvAAAA",
+          "sent_at": "2026-09-16T11:37:52Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpunAAAA",
+          "sent_at": "2026-09-16T11:37:26Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-270",
+      "recipient": "jerome.delamare@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuwAAAA",
+          "sent_at": "2026-09-16T11:37:58Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpusAAAA",
+          "sent_at": "2026-09-16T11:37:44Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-271",
+      "recipient": "jose.franco@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuyAAAA",
+          "sent_at": "2026-09-16T11:38:01Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuxAAAA",
+          "sent_at": "2026-09-16T11:38:00Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-273",
+      "recipient": "khalil.fartoun@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu0AAAA",
+          "sent_at": "2026-09-16T11:38:20Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpuzAAAA",
+          "sent_at": "2026-09-16T11:38:03Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-274",
+      "recipient": "latifa.b@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu6AAAA",
+          "sent_at": "2026-09-16T11:38:36Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu1AAAA",
+          "sent_at": "2026-09-16T11:38:21Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-275",
+      "recipient": "lotfi.zahir@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu-AAAA",
+          "sent_at": "2026-09-16T11:38:52Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu2AAAA",
+          "sent_at": "2026-09-16T11:38:23Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-276",
+      "recipient": "madalina.j@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvDAAAA",
+          "sent_at": "2026-09-16T11:38:59Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu3AAAA",
+          "sent_at": "2026-09-16T11:38:25Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-277",
+      "recipient": "marianne.nyamsi@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvGAAAA",
+          "sent_at": "2026-09-16T11:39:02Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu4AAAA",
+          "sent_at": "2026-09-16T11:38:28Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-278",
+      "recipient": "marine.schafer@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvLAAAA",
+          "sent_at": "2026-09-16T11:39:07Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu5AAAA",
+          "sent_at": "2026-09-16T11:38:32Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-280",
+      "recipient": "maureen.corvo@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvRAAAA",
+          "sent_at": "2026-09-16T11:39:13Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu7AAAA",
+          "sent_at": "2026-09-16T11:38:37Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-281",
+      "recipient": "mohammed.berrada@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvVAAAA",
+          "sent_at": "2026-09-16T11:39:18Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu8AAAA",
+          "sent_at": "2026-09-16T11:38:42Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-282",
+      "recipient": "morgane.merlaut@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvYAAAA",
+          "sent_at": "2026-09-16T11:39:24Z",
+          "subject": "Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu9AAAA",
+          "sent_at": "2026-09-16T11:38:45Z",
+          "subject": "Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-283",
+      "recipient": "nikolai.teschner@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvdAAAA",
+          "sent_at": "2026-09-16T11:39:40Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpu_AAAA",
+          "sent_at": "2026-09-16T11:38:51Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-284",
+      "recipient": "noemie.hassan@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvhAAAA",
+          "sent_at": "2026-09-16T11:39:55Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvAAAAA",
+          "sent_at": "2026-09-16T11:38:54Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-285",
+      "recipient": "ouafa.haberkorn@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvmAAAA",
+          "sent_at": "2026-09-16T11:40:11Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvBAAAA",
+          "sent_at": "2026-09-16T11:38:56Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-287",
+      "recipient": "raymond.zingbe@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvrAAAA",
+          "sent_at": "2026-09-16T11:40:28Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvCAAAA",
+          "sent_at": "2026-09-16T11:38:58Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-288",
+      "recipient": "sandrine.d@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvsAAAA",
+          "sent_at": "2026-09-16T11:40:43Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvEAAAA",
+          "sent_at": "2026-09-16T11:39:00Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-289",
+      "recipient": "sebastien.charpiot@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvtAAAA",
+          "sent_at": "2026-09-16T11:40:59Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvFAAAA",
+          "sent_at": "2026-09-16T11:39:01Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-291",
+      "recipient": "stephanie.garde@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvuAAAA",
+          "sent_at": "2026-09-16T11:41:15Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvHAAAA",
+          "sent_at": "2026-09-16T11:39:03Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-292",
+      "recipient": "tom.senoyer@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvvAAAA",
+          "sent_at": "2026-09-16T11:41:30Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvIAAAA",
+          "sent_at": "2026-09-16T11:39:04Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-293",
+      "recipient": "valerie.soltani@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvwAAAA",
+          "sent_at": "2026-09-16T11:41:58Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvJAAAA",
+          "sent_at": "2026-09-16T11:39:05Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-296",
+      "recipient": "yosr.moumen@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvxAAAA",
+          "sent_at": "2026-09-16T11:42:03Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvKAAAA",
+          "sent_at": "2026-09-16T11:39:06Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-298",
+      "recipient": "amine.lakhrissi@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvyAAAA",
+          "sent_at": "2026-09-16T11:42:19Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvMAAAA",
+          "sent_at": "2026-09-16T11:39:08Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-299",
+      "recipient": "catherine.conte@bpce.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvzAAAA",
+          "sent_at": "2026-09-16T11:42:37Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvNAAAA",
+          "sent_at": "2026-09-16T11:39:09Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-302",
+      "recipient": "adja.sy-lam@credit-agricole-sa.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv0AAAA",
+          "sent_at": "2026-09-16T11:42:53Z",
+          "subject": "Candidature spontanée – Analyste Risques Opérationnels – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvOAAAA",
+          "sent_at": "2026-09-16T11:39:11Z",
+          "subject": "Candidature spontanée – Analyste Risques Opérationnels – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-339",
+      "recipient": "anis.jaafoury@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv1AAAA",
+          "sent_at": "2026-09-16T11:43:07Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvPAAAA",
+          "sent_at": "2026-09-16T11:39:12Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-340",
+      "recipient": "arsenedjiroue@credit-agricole.net",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv2AAAA",
+          "sent_at": "2026-09-16T11:43:24Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvQAAAA",
+          "sent_at": "2026-09-16T11:39:13Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-341",
+      "recipient": "brahim.b@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv3AAAA",
+          "sent_at": "2026-09-16T11:43:41Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvSAAAA",
+          "sent_at": "2026-09-16T11:39:14Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-342",
+      "recipient": "christelle.mouafo-tambo@ca-assurances.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv4AAAA",
+          "sent_at": "2026-09-16T11:43:57Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvTAAAA",
+          "sent_at": "2026-09-16T11:39:16Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-344",
+      "recipient": "claude@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv5AAAA",
+          "sent_at": "2026-09-16T11:44:15Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvUAAAA",
+          "sent_at": "2026-09-16T11:39:17Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-345",
+      "recipient": "clement@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv6AAAA",
+          "sent_at": "2026-09-16T11:44:31Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvWAAAA",
+          "sent_at": "2026-09-16T11:39:19Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-346",
+      "recipient": "cyril.goetz@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv7AAAA",
+          "sent_at": "2026-09-16T11:44:53Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvXAAAA",
+          "sent_at": "2026-09-16T11:39:20Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-348",
+      "recipient": "elisabeth.tallard@ca-assurances.fr",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv8AAAA",
+          "sent_at": "2026-09-16T11:45:04Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvZAAAA",
+          "sent_at": "2026-09-16T11:39:30Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-349",
+      "recipient": "elodie.dachelet@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv9AAAA",
+          "sent_at": "2026-09-16T11:45:22Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvaAAAA",
+          "sent_at": "2026-09-16T11:39:31Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-350",
+      "recipient": "fabien.benoit@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv_AAAA",
+          "sent_at": "2026-09-16T11:45:37Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvbAAAA",
+          "sent_at": "2026-09-16T11:39:35Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-351",
+      "recipient": "fabien.marembert@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv-AAAA",
+          "sent_at": "2026-09-16T11:45:53Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvcAAAA",
+          "sent_at": "2026-09-16T11:39:38Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-353",
+      "recipient": "fatima.ezzahraebennounes@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwAAAE=",
+          "sent_at": "2026-09-16T11:46:09Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpveAAAA",
+          "sent_at": "2026-09-16T11:39:41Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-354",
+      "recipient": "fatima.z@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwBAAAA",
+          "sent_at": "2026-09-16T11:46:24Z",
+          "subject": "Candidature spontanée – Analyste Risques Opérationnels – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvfAAAA",
+          "sent_at": "2026-09-16T11:39:47Z",
+          "subject": "Candidature spontanée – Analyste Risques Opérationnels – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-357",
+      "recipient": "franck.zie@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwCAAAA",
+          "sent_at": "2026-09-16T11:46:40Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvgAAAA",
+          "sent_at": "2026-09-16T11:39:52Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-359",
+      "recipient": "hakim.lounis@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwDAAAA",
+          "sent_at": "2026-09-16T11:46:56Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpviAAAA",
+          "sent_at": "2026-09-16T11:39:56Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-360",
+      "recipient": "hedia.falah@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwEAAAA",
+          "sent_at": "2026-09-16T11:47:12Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvjAAAA",
+          "sent_at": "2026-09-16T11:40:01Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-361",
+      "recipient": "ibrahima.berete@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwFAAAA",
+          "sent_at": "2026-09-16T11:47:28Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvkAAAA",
+          "sent_at": "2026-09-16T11:40:05Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-363",
+      "recipient": "jean-baptistecazarelly@credit-agricole.net",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwGAAAA",
+          "sent_at": "2026-09-16T11:47:44Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvlAAAA",
+          "sent_at": "2026-09-16T11:40:08Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-364",
+      "recipient": "jorge.ruiz@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwHAAAA",
+          "sent_at": "2026-09-16T11:48:01Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvnAAAA",
+          "sent_at": "2026-09-16T11:40:12Z",
+          "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-367",
+      "recipient": "youssef.lakhader@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwIAAAA",
+          "sent_at": "2026-09-16T11:48:16Z",
+          "subject": "Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvoAAAA",
+          "sent_at": "2026-09-16T11:40:16Z",
+          "subject": "Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-368",
+      "recipient": "lokmanbouider@credit-agricole.net",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwJAAAA",
+          "sent_at": "2026-09-16T11:48:33Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvpAAAA",
+          "sent_at": "2026-09-16T11:40:21Z",
+          "subject": "Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU"
+        }
+      ]
+    },
+    {
+      "contact_id": "BANK-370",
+      "recipient": "marie-immaculee.a@ca-cib.com",
+      "copies_in_sent": 2,
+      "messages": [
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwKAAAA",
+          "sent_at": "2026-09-16T11:48:50Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        },
+        {
+          "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvqAAAA",
+          "sent_at": "2026-09-16T11:40:27Z",
+          "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
+        }
+      ]
+    }
+  ]
+}
