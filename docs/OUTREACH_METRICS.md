@@ -2581,3 +2581,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Conséquence : les étapes de synchronisation CSV → Excel, de validation et de génération ont été ignorées ; le classeur n’a pas été actualisé par ce run.
 - Action externe : aucune ; correction manuelle requise.
 
+<!-- GMAIL_WEBHOOK_1A0AB957F27B2EB4 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 20 h 58
+
+- Annonce automatique d’un événement London Toxic Party classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
+
