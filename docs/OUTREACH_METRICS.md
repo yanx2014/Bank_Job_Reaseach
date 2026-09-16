@@ -1880,3 +1880,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Réponses de courtoisie envoyées : **0**
 - Compteurs d’emails initiaux : **inchangés**
 
+<!-- EMAIL_FOLLOWUP_20260916_062706 -->
+### Relances email — 16 septembre 2026 à 06:27:06 Europe/Paris
+
+- Nouveaux messages Gmail / Outlook : **0 / 0**
+- Nouveaux envois manuels Gmail / Outlook : **0 / 0**
+- Réponses de courtoisie en attente / envoyées : **1 / 0**
+- Demandes manuelles en attente / dues / envoyées : **0 / 0 / 0**
+- FU1/FU2 dues / envoyées : **0 / 0**
+- Email 2 traités dans cette tâche : **0**
+- Messages externes envoyés : **0**
+- Compteurs d'emails initiaux : **inchangés**
+
