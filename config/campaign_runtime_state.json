@@ -1106,11 +1106,19 @@
     "result": "DAILY_CAPS_FILLED_50_GMAIL_50_OUTLOOK"
   },
   "email_followup_last_action": {
-    "checked_at": "2026-09-15T10:00:25.258+02:00",
-    "contact_id": "BANK-013",
-    "due_at": "2026-09-15T10:57:14+02:00",
-    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsYAAAA",
-    "status": "SENT_CONFIRMED_WITH_TIMING_INCIDENT"
+    "checked_at": "2026-09-16T15:58:53+02:00",
+    "action": "RESERVE_DUE_FU1",
+    "reserved_count": 6,
+    "contact_ids": [
+      "BANK-021",
+      "BANK-022",
+      "BANK-024",
+      "BANK-025",
+      "BANK-028",
+      "BANK-029"
+    ],
+    "external_messages_sent": 0,
+    "result": "RESERVED_BEFORE_PROVIDER_SEND"
   },
   "email_followups_last_check": {
     "checked_at": "2026-09-16T14:50:09+02:00",
@@ -4170,6 +4178,78 @@
         "sequence_step": "follow_up_1",
         "status": "SENT_CONFIRMED",
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH5Bt_SAAAA"
+      },
+      {
+        "contact_id": "BANK-021",
+        "channel": "gmail",
+        "email": "gael.figuiere@bnpparibas.com",
+        "lock_key": "BANK-021|gmail|follow_up_1|1a094d07df163617|gael.figuiere@bnpparibas.com",
+        "sequence_step": "follow_up_1",
+        "thread_id": "1a094d07df163617",
+        "source_message_id": "1a094d07df163617",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T15:58:53+02:00",
+        "lease_expires_at": "2026-09-16T16:58:53+02:00"
+      },
+      {
+        "contact_id": "BANK-022",
+        "channel": "gmail",
+        "email": "laurent.minot@bnpparibas.com",
+        "lock_key": "BANK-022|gmail|follow_up_1|1a094d0865fee370|laurent.minot@bnpparibas.com",
+        "sequence_step": "follow_up_1",
+        "thread_id": "1a094d0865fee370",
+        "source_message_id": "1a094d0865fee370",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T15:58:53+02:00",
+        "lease_expires_at": "2026-09-16T16:58:53+02:00"
+      },
+      {
+        "contact_id": "BANK-024",
+        "channel": "gmail",
+        "email": "laurence.beaumanoir@bnpparibas.com",
+        "lock_key": "BANK-024|gmail|follow_up_1|1a094d0954debae1|laurence.beaumanoir@bnpparibas.com",
+        "sequence_step": "follow_up_1",
+        "thread_id": "1a094d0954debae1",
+        "source_message_id": "1a094d0954debae1",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T15:58:53+02:00",
+        "lease_expires_at": "2026-09-16T16:58:53+02:00"
+      },
+      {
+        "contact_id": "BANK-025",
+        "channel": "gmail",
+        "email": "alexandra_zarri@bnpparibas.com",
+        "lock_key": "BANK-025|gmail|follow_up_1|1a094d09d4312d93|alexandra_zarri@bnpparibas.com",
+        "sequence_step": "follow_up_1",
+        "thread_id": "1a094d09d4312d93",
+        "source_message_id": "1a094d09d4312d93",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T15:58:53+02:00",
+        "lease_expires_at": "2026-09-16T16:58:53+02:00"
+      },
+      {
+        "contact_id": "BANK-028",
+        "channel": "gmail",
+        "email": "arnaud.tulipe@bnpparibas.com",
+        "lock_key": "BANK-028|gmail|follow_up_1|1a094d0b6e8c6749|arnaud.tulipe@bnpparibas.com",
+        "sequence_step": "follow_up_1",
+        "thread_id": "1a094d0b6e8c6749",
+        "source_message_id": "1a094d0b6e8c6749",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T15:58:53+02:00",
+        "lease_expires_at": "2026-09-16T16:58:53+02:00"
+      },
+      {
+        "contact_id": "BANK-029",
+        "channel": "gmail",
+        "email": "aurelie.burfin@bnpparibas.com",
+        "lock_key": "BANK-029|gmail|follow_up_1|1a094d0c02faaa32|aurelie.burfin@bnpparibas.com",
+        "sequence_step": "follow_up_1",
+        "thread_id": "1a094d0c02faaa32",
+        "source_message_id": "1a094d0c02faaa32",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T15:58:53+02:00",
+        "lease_expires_at": "2026-09-16T16:58:53+02:00"
       }
     ],
     "email_initial_confirmed": [
@@ -13314,7 +13394,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T15:16:04+02:00",
+  "updated_at": "2026-09-16T15:58:53+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13767,14 +13847,14 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-021|gmail|follow_up_1|1a094d07df163617|gael.figuiere@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "READY_PROVIDER_RECHECK_REQUIRED",
+      "status": "RESERVED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
         "human_reply_after_source": false,
         "bounce_after_source": false,
         "existing_followup_after_source": false,
-        "checked_at": "2026-09-16T14:50:09+02:00"
+        "checked_at": "2026-09-16T15:58:53+02:00"
       },
       "external_action_taken": false,
       "registry_recovered_at": "2026-09-16T14:50:09+02:00",
@@ -13784,7 +13864,9 @@
         "row_count": 500,
         "column_count": 56,
         "contact_present": true
-      }
+      },
+      "reserved_at": "2026-09-16T15:58:53+02:00",
+      "lease_expires_at": "2026-09-16T16:58:53+02:00"
     },
     {
       "contact_id": "BANK-022",
@@ -13800,14 +13882,14 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-022|gmail|follow_up_1|1a094d0865fee370|laurent.minot@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "READY_PROVIDER_RECHECK_REQUIRED",
+      "status": "RESERVED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
         "human_reply_after_source": false,
         "bounce_after_source": false,
         "existing_followup_after_source": false,
-        "checked_at": "2026-09-16T14:50:09+02:00"
+        "checked_at": "2026-09-16T15:58:53+02:00"
       },
       "external_action_taken": false,
       "registry_recovered_at": "2026-09-16T14:50:09+02:00",
@@ -13817,7 +13899,9 @@
         "row_count": 500,
         "column_count": 56,
         "contact_present": true
-      }
+      },
+      "reserved_at": "2026-09-16T15:58:53+02:00",
+      "lease_expires_at": "2026-09-16T16:58:53+02:00"
     },
     {
       "contact_id": "BANK-024",
@@ -13833,14 +13917,14 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-024|gmail|follow_up_1|1a094d0954debae1|laurence.beaumanoir@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "READY_PROVIDER_RECHECK_REQUIRED",
+      "status": "RESERVED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
         "human_reply_after_source": false,
         "bounce_after_source": false,
         "existing_followup_after_source": false,
-        "checked_at": "2026-09-16T14:50:09+02:00"
+        "checked_at": "2026-09-16T15:58:53+02:00"
       },
       "external_action_taken": false,
       "registry_recovered_at": "2026-09-16T14:50:09+02:00",
@@ -13850,7 +13934,9 @@
         "row_count": 500,
         "column_count": 56,
         "contact_present": true
-      }
+      },
+      "reserved_at": "2026-09-16T15:58:53+02:00",
+      "lease_expires_at": "2026-09-16T16:58:53+02:00"
     },
     {
       "contact_id": "BANK-025",
@@ -13866,14 +13952,14 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-025|gmail|follow_up_1|1a094d09d4312d93|alexandra_zarri@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "READY_PROVIDER_RECHECK_REQUIRED",
+      "status": "RESERVED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
         "human_reply_after_source": false,
         "bounce_after_source": false,
         "existing_followup_after_source": false,
-        "checked_at": "2026-09-16T14:50:09+02:00"
+        "checked_at": "2026-09-16T15:58:53+02:00"
       },
       "external_action_taken": false,
       "registry_recovered_at": "2026-09-16T14:50:09+02:00",
@@ -13883,7 +13969,9 @@
         "row_count": 500,
         "column_count": 56,
         "contact_present": true
-      }
+      },
+      "reserved_at": "2026-09-16T15:58:53+02:00",
+      "lease_expires_at": "2026-09-16T16:58:53+02:00"
     },
     {
       "contact_id": "BANK-028",
@@ -13899,14 +13987,14 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-028|gmail|follow_up_1|1a094d0b6e8c6749|arnaud.tulipe@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "READY_PROVIDER_RECHECK_REQUIRED",
+      "status": "RESERVED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
         "human_reply_after_source": false,
         "bounce_after_source": false,
         "existing_followup_after_source": false,
-        "checked_at": "2026-09-16T14:50:09+02:00"
+        "checked_at": "2026-09-16T15:58:53+02:00"
       },
       "external_action_taken": false,
       "registry_recovered_at": "2026-09-16T14:50:09+02:00",
@@ -13916,7 +14004,9 @@
         "row_count": 500,
         "column_count": 56,
         "contact_present": true
-      }
+      },
+      "reserved_at": "2026-09-16T15:58:53+02:00",
+      "lease_expires_at": "2026-09-16T16:58:53+02:00"
     },
     {
       "contact_id": "BANK-029",
@@ -13932,14 +14022,14 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-029|gmail|follow_up_1|1a094d0c02faaa32|aurelie.burfin@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "READY_PROVIDER_RECHECK_REQUIRED",
+      "status": "RESERVED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
         "human_reply_after_source": false,
         "bounce_after_source": false,
         "existing_followup_after_source": false,
-        "checked_at": "2026-09-16T14:50:09+02:00"
+        "checked_at": "2026-09-16T15:58:53+02:00"
       },
       "external_action_taken": false,
       "registry_recovered_at": "2026-09-16T14:50:09+02:00",
@@ -13949,7 +14039,9 @@
         "row_count": 500,
         "column_count": 56,
         "contact_present": true
-      }
+      },
+      "reserved_at": "2026-09-16T15:58:53+02:00",
+      "lease_expires_at": "2026-09-16T16:58:53+02:00"
     }
   ],
   "manual_request_followup_review_required": [
