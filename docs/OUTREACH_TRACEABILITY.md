@@ -1966,3 +1966,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- GMAIL_CLASSIFIER_20260916_081318 -->
 - 2026-09-16T08:13:18+02:00 — Classification Gmail avant fenêtre : 8 messages examinés après le curseur `1a0a846738cb687d`, tous classés `OUTSIDE_CAMPAIGN_NO_ACTION` (L’Usine Digitale, Glassdoor, BNP Paribas/Trading Central, spam UPS, Medium, deux alertes Meetup et Lumosity). Aucun rebond Email 1/Email 2, aucune réponse humaine, aucune demande manuelle, aucune action de séquence, aucun libellé de campagne et aucun envoi externe ; curseur avancé à `1a0a8c0d7ab18f4a`, history_id `9101020`.
+
+
+<!-- EMAIL_FOLLOWUP_20260916_081408 -->
+### 2026-09-16 08:14:08 +02:00 — Réconciliation des relances email
+
+- Politique appliquée : v2.0 (`39a5904faf8a13aeef17ebcddfc683a616faf5db`).
+- Gmail : curseur déjà avancé à `1a0a8c0d7ab18f4a` par la classification de 08:13 ; aucun nouveau message de campagne ni envoi manuel dans Envoyés.
+- Outlook : 1 nouveau message après curseur, newsletter edX « Build new skills and unlock more career opportunities », classée hors campagne ; curseur avancé à `2026-09-16T06:04:37Z`. Aucun envoi manuel dans Éléments envoyés.
+- Réponses humaines, rebonds et absences automatiques : 0.
+- `BANK-133` — Sébastien Boutin : réponse de courtoisie maintenue en attente jusqu'au premier créneau autorisé, le 16 septembre 2026 à 08:20 Europe/Paris. Aucun verrou réservé et aucun envoi avant le créneau.
+- Relances de demandes manuelles : 0 en attente, 0 due.
+- FU1/FU2 de candidature : 0 due ; prochaine échéance connue à 12:31:35 Europe/Paris.
+- Email 2 : non traité, hors périmètre de cette tâche.
+- Action externe : 0. Compteurs d'emails initiaux inchangés.
