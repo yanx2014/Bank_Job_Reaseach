@@ -2363,3 +2363,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Invitations/messages envoyés par ce contrôle : 0.
 - Blocage : `data/contacts_bancaires.csv` est vide sur `main` (0 ligne), donc aucune nouvelle action externe n'est autorisée.
 - Trace : `LINKEDIN_CONTROL_20260916_150152`.
+
+
+## 2026-09-16 15:08 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aa553addb49af`.
+- Message : `1a0aa553addb49af` ; fil : `1a0aa553addb49af`.
+- Expéditeur : `contact@email.cbssports.com`.
+- Objet : « NFL Week 2 picks, fantasy advice | Inside Lane Kiffin's highly anticipated return to Ole Miss ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences et métriques de campagne : aucun.
+- Action externe : aucune.
