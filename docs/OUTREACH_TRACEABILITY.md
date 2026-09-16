@@ -2374,3 +2374,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Classification : `HORS_CAMPAGNE`.
 - Effet sur les séquences et métriques de campagne : aucun.
 - Action externe : aucune.
+
+
+### REGISTRY_RESTORE_20260916_145009
+
+- Résultat : registre officiel restauré et vérifié.
+- Source : `data/Contacts_bancaires_consolides_2026-09-07.xlsx`.
+- Sorties cohérentes : CSV + classeur, commit `fedc07dd33db11e6aa3076d6d363ceb0bccc9ccb`.
+- Contrôles : 500 contacts, 56 colonnes, 0 ID dupliqué, 118 adresses Email 2 uniques avec métadonnées complètes.
+- Blocage `AUTHORITATIVE_REGISTRY_EMPTY` clôturé ; six FU1 remises en file pour recontrôle fournisseur.
+- Action externe : aucun email envoyé pendant la restauration.
