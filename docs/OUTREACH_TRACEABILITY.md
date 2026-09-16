@@ -1851,3 +1851,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- EMAIL_FOLLOWUP_20260916_045434 -->
 - 2026-09-16T04:54:34+02:00 — Contrôle des relances email après validation de la politique v2.0. Gmail, Outlook, dossiers Envoyés et registre réconciliés : aucun nouveau message de campagne après les curseurs, aucune réponse humaine, aucun nouvel envoi manuel et aucune FU1/FU2 échue. La réponse de courtoisie de BANK-133 reste différée jusqu’au créneau autorisé du 16 septembre à 08:20; prochaine relance de candidature connue à 12:31:35. Aucun verrou réservé et aucun message externe envoyé.
+
+
+<!-- LINKEDIN_CONTROL_20260916_045831 -->
+- 2026-09-16T04:58:31+02:00 — Contrôle LinkedIn planifié en mode `READ_CLASSIFY_PREPARE` après validation de la politique v2.0 (SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`). Session authentifiée; messagerie de campagne et relations récentes vérifiées en lecture seule. Aucune nouvelle réponse humaine, acceptation de campagne, restriction ou refus. Six actions restent préparées (ouvertures BANK-066, BANK-144, BANK-052; FU1 BANK-112, BANK-215, BANK-236) et trois invitations restent suspendues pour Email 2 (BANK-319, BANK-329, BANK-326). Aucune action externe; l’unique page ouverte pour ce contrôle a été refermée.
