@@ -2525,3 +2525,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Effet sur les séquences, files et métriques : aucun.
 - Action externe : aucune.
 
+## 2026-09-16 17:08 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aac2b86517bda`.
+- Message : `1a0aac2b86517bda` ; fil : `1a0aac2b86517bda`.
+- Expéditeur : `contact@communication.libraires-ensemble.com`.
+- Objet : « La Grande Librairie du 16 septembre ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences, files et métriques : aucun.
+- Action externe : aucune.
+
