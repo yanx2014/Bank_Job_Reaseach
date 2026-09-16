@@ -2751,3 +2751,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab616f5164f17|1a0ab616f5164f17`.
 - Preuve : message Gmail réel et fil unique lus ; notification de facturation Canva sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `f5ec45194c40268c1ecfab0367d0c4aeaa82b701`.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB665C97DA214 -->
+### 2026-09-16 20:07:06 Europe/Paris — Gmail `1a0ab665c97da214`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab665c97da214:message_added`.
+- Fil : `1a0ab665c97da214` ; historique source : `9112192` ; observé à `2026-09-16T18:06:54.339773Z`.
+- Expéditeur : `bulk_fr@news.bulk.com` ; objet : « Nous venons de lancer Pure Whey Protein + Collagen ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab665c97da214|1a0ab665c97da214`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; promotion Bulk pour une protéine enrichie en collagène, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `1fa1d413711760d9f8f90e26483c0e131e2187d4`.
