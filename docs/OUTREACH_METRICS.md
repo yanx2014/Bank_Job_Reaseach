@@ -2563,3 +2563,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - FU1 arrivées à échéance et confirmées sans réponse humaine : **4** — BANK-206, BANK-213, BANK-175 et BANK-235.
 - Ces quatre relances sont reportées au **17 septembre 2026 à 08 h 30**, en priorité et sans doublon.
 - Aucune action sortante effectuée pendant ce contrôle.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB8F10247ED84 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 20 h 51
+
+- Confirmation automatique de création de l’alerte emploi BPCE « Analyst » classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
