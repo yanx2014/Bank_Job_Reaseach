@@ -2380,3 +2380,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Email promotionnel Momentum/Libertywebi classé `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+
+### 2026-09-16 17:52:49 Europe/Paris — Gmail webhook hors campagne
+
+- Message : `1a0aaeada63562d4` (fil `1a0aaeada63562d4`, historique `9111136`).
+- Expéditeur : `usine-nouvelle@b2b.infopro-digital.com`.
+- Objet : « Un projet de gigafactory de batteries à l'arrêt ».
+- Classification : `HORS_CAMPAGNE` — newsletter éditoriale L’Usine Nouvelle sans lien avec la campagne bancaire.
+- Effet : aucun changement de séquence, de quota ou de métrique de campagne ; aucune action externe.
