@@ -1106,12 +1106,12 @@
     "result": "DAILY_CAPS_FILLED_50_GMAIL_50_OUTLOOK"
   },
   "email_followup_last_action": {
-    "checked_at": "2026-09-16T16:04:17+02:00",
+    "checked_at": "2026-09-16T16:05:20+02:00",
     "action": "SEND_FU1",
-    "contact_id": "BANK-025",
-    "recipient": "alexandra_zarri@bnpparibas.com",
-    "thread_id": "1a094d09d4312d93",
-    "message_id": "1a0aa885becddacc",
+    "contact_id": "BANK-028",
+    "recipient": "arnaud.tulipe@bnpparibas.com",
+    "thread_id": "1a094d0b6e8c6749",
+    "message_id": "1a0aa894eda22a26",
     "status": "SENT_CONFIRMED",
     "sent_folder_confirmed": true,
     "external_messages_sent": 1
@@ -4246,9 +4246,12 @@
         "sequence_step": "follow_up_1",
         "thread_id": "1a094d0b6e8c6749",
         "source_message_id": "1a094d0b6e8c6749",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-16T15:58:53+02:00",
-        "lease_expires_at": "2026-09-16T16:58:53+02:00"
+        "lease_expires_at": null,
+        "sent_at": "2026-09-16T16:05:20+02:00",
+        "sent_message_id": "1a0aa894eda22a26",
+        "sent_folder_confirmed": true
       },
       {
         "contact_id": "BANK-029",
@@ -13413,7 +13416,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T16:05:00+02:00",
+  "updated_at": "2026-09-16T16:05:20+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14032,7 +14035,7 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-028|gmail|follow_up_1|1a094d0b6e8c6749|arnaud.tulipe@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
@@ -14041,7 +14044,7 @@
         "existing_followup_after_source": false,
         "checked_at": "2026-09-16T15:58:53+02:00"
       },
-      "external_action_taken": false,
+      "external_action_taken": true,
       "registry_recovered_at": "2026-09-16T14:50:09+02:00",
       "registry_validation": {
         "path": "data/contacts_bancaires.csv",
@@ -14051,7 +14054,10 @@
         "contact_present": true
       },
       "reserved_at": "2026-09-16T15:58:53+02:00",
-      "lease_expires_at": "2026-09-16T16:58:53+02:00"
+      "lease_expires_at": null,
+      "sent_at": "2026-09-16T16:05:20+02:00",
+      "sent_message_id": "1a0aa894eda22a26",
+      "sent_folder_confirmed": true
     },
     {
       "contact_id": "BANK-029",
@@ -14152,6 +14158,23 @@
       "channel": "gmail",
       "sequence_step": "follow_up_2",
       "idempotency_key": "BANK-025|gmail|follow_up_2|1a094d09d4312d93|alexandra_zarri@bnpparibas.com",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "status": "SCHEDULED_NOT_DUE",
+      "external_action_taken": false
+    },
+    {
+      "contact_id": "BANK-028",
+      "name": "Arnaud Tulipe",
+      "email": "arnaud.tulipe@bnpparibas.com",
+      "thread_id": "1a094d0b6e8c6749",
+      "source_message_id": "1a0aa894eda22a26",
+      "source_sent_at": "2026-09-16T16:05:20+02:00",
+      "due_at": "2026-09-18T16:05:20+02:00",
+      "variable2": "Arnaud",
+      "variable3": "la transformation des processus bancaires",
+      "channel": "gmail",
+      "sequence_step": "follow_up_2",
+      "idempotency_key": "BANK-028|gmail|follow_up_2|1a094d0b6e8c6749|arnaud.tulipe@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "status": "SCHEDULED_NOT_DUE",
       "external_action_taken": false
