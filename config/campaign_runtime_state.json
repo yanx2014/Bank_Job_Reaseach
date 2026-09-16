@@ -8379,7 +8379,7 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "outlook_classification_last": {
-    "checked_at": "2026-09-16T05:34:03+02:00",
+    "checked_at": "2026-09-16T06:19:46+02:00",
     "policy_version": "2.0",
     "cursor_received_at": "2026-09-16T01:05:53Z",
     "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDqAAAA",
@@ -8404,7 +8404,7 @@
     "email2_fallbacks_created": 0,
     "external_messages_sent": 0,
     "result": "NO_NEW_MESSAGES_AFTER_CURSOR",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_053403"
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_061946"
   },
   "outlook_initial_sent_reconciliation": {
     "attachment_present": true,
@@ -8419,7 +8419,7 @@
     "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
   },
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-16T05:34:03+02:00",
+    "checked_at": "2026-09-16T06:19:46+02:00",
     "policy_version": "2.0",
     "previous_cursor": "2026-09-16T01:05:53Z",
     "provider_items_after_cursor": 0,
@@ -8434,7 +8434,7 @@
     "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDqAAAA",
     "external_messages_sent": 0,
     "result": "NO_NEW_MESSAGES_AFTER_CURSOR",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_053403"
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_061946"
   },
   "outlook_returns_processed": [
     {
@@ -8747,7 +8747,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-16T05:34:03+02:00",
+    "checked_at": "2026-09-16T06:19:46+02:00",
     "policy_version": "2.0",
     "messages_examined": 0,
     "new_sent_messages_after_cursor": 0,
@@ -8756,7 +8756,7 @@
     "refusal_thank_you_duplicates_found": 0,
     "external_messages_sent": 0,
     "result": "NO_NEW_SENT_MESSAGES",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_053403"
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_061946"
   },
   "pending_email2_fallbacks": [
     {
@@ -9314,6 +9314,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T06:16:14+02:00",
+  "updated_at": "2026-09-16T06:19:46+02:00",
   "version": "2.0"
 }
