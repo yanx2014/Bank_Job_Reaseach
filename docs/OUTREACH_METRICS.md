@@ -2017,3 +2017,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Prochaine FU connue : **16 septembre 2026 à 12:31:35**
 - Messages externes envoyés : **0**
 - Compteurs d’emails initiaux : **inchangés**
+
+
+<!-- EMAIL2_20260916_103207_BANK002 -->
+### Email 2 — 16 septembre 2026 à 10:32:07 Europe/Paris
+
+- BANK-002 — Areta ELICE — Gmail
+- Adresse : `areta.elice@bnpparibas.com`
+- Résultat : **SENT_CONFIRMED** dans Gmail Envoyés
+- Emails initiaux de la fenêtre : **1 Gmail / 0 Outlook / 1 combiné**
+- Contacts uniques supplémentaires : **0** (fallback du même contact)
