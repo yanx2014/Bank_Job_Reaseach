@@ -2663,3 +2663,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab294ac32e43d|1a0ab294ac32e43d`.
 - Preuve : message Gmail réel lu intégralement ; notification de visites de profil sans identité, fil ou retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `c734ffa7f800c239829e497e39de8cc9b2fa98fa`.
+
+### 2026-09-16 19:13:22 Europe/Paris — Gmail `1a0ab352b3af820f`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab352b3af820f:message_added`.
+- Fil : `1a0ab352b3af820f` ; historique source : `9111774` ; observé à `2026-09-16T17:13:10.411388Z`.
+- Expéditeur : `info@infos.bouyguestelecom.fr` ; objet : « Précommandez dès maintenant l’iPhone 18 Pro pour un proche, Yann-Emmanuel ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab352b3af820f|1a0ab352b3af820f`.
+- Preuve : message Gmail réel lu intégralement ; offre commerciale Bouygues Telecom sans identité, fil ou retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `31fc8634f599d24e2286fa82dea75c617d96ad4b`.
