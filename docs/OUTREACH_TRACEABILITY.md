@@ -3026,3 +3026,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Preuve : message Gmail réel et fil unique lus intégralement ; alerte automatique Indeed récapitulant des offres, classée Updates, sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
 - Persistance : état `1ace9099d81a766c1465a8a9ff461d1e4814f03a` ; métriques `657e46f4bb3f91503d4b1c4ec38f21eb17a95695`.
+
+
+<!-- LINKEDIN_CONTROL_20260916_234037 -->
+### 2026-09-16 23:40:37 Europe/Paris — contrôle LinkedIn
+
+- Session authentifiée : Yann-Emmanuel Brou.
+- Mode : `READ_CLASSIFY_ONLY_AFTER_DAILY_CUTOFF` ; arrêt quotidien dépassé, aucune communication externe autorisée.
+- Messagerie : aucun nouveau message humain de campagne. La vue Non lus ne contient que des messages sponsorisés ou antérieurs à la campagne ; aucune réponse bancaire nouvelle.
+- Relations : aucune nouvelle acceptation de campagne ; les relations les plus récentes restent celles du 15 septembre déjà classées, dont trois hors campagne.
+- FU1 : les fils exacts de BANK‑206 (Anouar KOUROUT), BANK‑213 (Divyanshu Gupta), BANK‑175 (Mohamed YAKOUBOU) et BANK‑235 (Sonia IMREK) montrent toujours uniquement le message initial de Yann, sans réponse entrante ni FU1 déjà envoyée. Les quatre actions restent dédupliquées et reportées au 17 septembre à 08 h 30.
+- Invitations : douze candidats autorisés après double rebond restent dans la file, sans action : BANK‑077, BANK‑295, BANK‑314, BANK‑331, BANK‑336, BANK‑337, BANK‑343, BANK‑352, BANK‑356, BANK‑358, BANK‑362 et BANK‑372. Les trois invitations déjà en attente ne sont pas réinsérées.
+- Registre : le blob `794748f7af06456955cf5b2ffff760cf3097c060` de `data/contacts_bancaires.csv` est présent, mais la lecture du connecteur retourne encore un contenu de longueur zéro alors que l’état annonce 500 lignes. Aucune identité n’a été revalidée en vue d’une action externe.
+- Action externe : aucune.
+- Persistance : état `723e46998f9c162532b76d246898b4a2b2be245d` ; métriques `5c108242ccc7e73129878f9152598272ac813bcc`.
