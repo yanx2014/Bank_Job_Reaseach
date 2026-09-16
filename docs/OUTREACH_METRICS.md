@@ -2175,3 +2175,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Compteurs d'emails initiaux inchangés : Gmail 50, Outlook 15, combiné 65. Les quatre messages avaient été attestés dans Envoyés avant leurs rebonds.
 - 5 messages hors campagne ignorés ; aucune réponse humaine, aucun refus et aucun email sortant.
 
+<!-- GMAIL_CLASSIFICATION_20260916_1256 -->
+### Contrôle Gmail — 16 septembre 2026 à 12 h 56
+
+- 12 nouveaux rebonds permanents classés, tous sur Email 2 : BANK-077, BANK-295, BANK-314, BANK-331, BANK-336, BANK-337, BANK-343, BANK-352, BANK-356, BANK-358, BANK-362 et BANK-372.
+- Les 12 adresses Email 2 sont invalidées ; les séquences email sont closes et LinkedIn est autorisé ou mis en file sans doublon.
+- 17 emails initiaux Gmail confirmés dans Envoyés depuis le curseur ; quatre confirmations manquantes ont été réconciliées sans renvoi.
+- Cumul de la fenêtre : Gmail 67, Outlook 15, combiné 82. Capacité restante sous les plafonds exceptionnels actifs : Gmail 33, Outlook 85, combiné 118.
+- Rebonds permanents Email 2 confirmés dans la fenêtre : 28. Les messages envoyés puis rejetés restent comptés comme transmissions fournisseur.
+- 4 messages hors campagne ignorés ; aucune réponse humaine, aucun refus et aucun email sortant émis par cette classification.
+
