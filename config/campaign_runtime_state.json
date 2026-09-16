@@ -146,8 +146,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9105123",
-    "gmail_last_processed_message_id": "1a0a9a064f71e1c0",
+    "gmail_last_processed_history_id": "9105146",
+    "gmail_last_processed_message_id": "1a0a9a191841133c",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDtAAAA",
     "outlook_last_processed_received_at": "2026-09-16T06:23:34Z"
@@ -2295,12 +2295,12 @@
     }
   ],
   "gmail_classifier_last_run": {
-    "checked_at": "2026-09-16T11:50:56+02:00",
+    "checked_at": "2026-09-16T11:52:12+02:00",
     "previous_cursor_message_id": "1a0a9650a8911792",
-    "cursor_advanced_to_message_id": "1a0a9a064f71e1c0",
+    "cursor_advanced_to_message_id": "1a0a9a191841133c",
     "policy_sha": "9647b0d5f407e85864773380d5972d1b54b699a5",
     "policy_version": "2.0",
-    "new_messages_examined": 45,
+    "new_messages_examined": 46,
     "self_sent_messages_examined": 37,
     "new_campaign_related": 4,
     "new_hard_bounces": 4,
@@ -2318,12 +2318,13 @@
     "refusal_thank_you_queued": 0,
     "refusal_thank_you_sent": 0,
     "external_messages_sent": 0,
-    "non_campaign_messages_ignored": 4,
+    "non_campaign_messages_ignored": 5,
     "non_campaign_message_ids": [
       "1a0a97c64636c4b8",
       "1a0a9820c8f97164",
       "1a0a984464675c1f",
-      "1a0a9a064f71e1c0"
+      "1a0a9a064f71e1c0",
+      "1a0a9a191841133c"
     ],
     "gmail_labels_applied": [
       "Campagne/Rebond permanent"
@@ -12277,7 +12278,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:50:56+02:00",
+  "updated_at": "2026-09-16T11:52:12+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
