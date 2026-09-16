@@ -5929,6 +5929,22 @@
         "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf",
         "sent_folder_confirmed": true,
         "attachment_verified": true
+      },
+      {
+        "idempotency_key": "BANK-088|gmail|initial_email|mehdi.benali@bnpparibas.com",
+        "lock_key": "BANK-088|gmail|initial_email|mehdi.benali@bnpparibas.com",
+        "contact_id": "BANK-088",
+        "name": "Mehdi Benali",
+        "email": "mehdi.benali@bnpparibas.com",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-16T02:28:14-07:00",
+        "message_id": "1a0a98b9ede0dc15",
+        "thread_id": "1a0a98b9ede0dc15",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true
       }
     ],
     "email_initial_locks": [
@@ -8439,10 +8455,15 @@
         "email": "mehdi.benali@bnpparibas.com",
         "channel": "gmail",
         "sequence_step": "initial_email",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-16T11:28:12.637+02:00",
-        "lease_expires_at": "2026-09-16T11:38:12.637+02:00",
-        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+        "lease_expires_at": null,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "sent_at": "2026-09-16T02:28:14-07:00",
+        "message_id": "1a0a98b9ede0dc15",
+        "thread_id": "1a0a98b9ede0dc15",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true
       }
     ],
     "key_fields": [
@@ -11362,7 +11383,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:28:12.637+02:00",
+  "updated_at": "2026-09-16T11:28:16.215+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11415,12 +11436,12 @@
   "email_initial_window_current": {
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
-    "gmail_sent_confirmed": 35,
+    "gmail_sent_confirmed": 36,
     "outlook_sent_confirmed": 10,
-    "combined_sent_confirmed": 45,
+    "combined_sent_confirmed": 46,
     "invalid_skipped_without_external_send": 0,
     "counter_rule": "COUNT_SENT_CONFIRMED_ONLY; INVALID_SKIPPED_NO_EXTERNAL_ACTION_COUNTS_ZERO",
-    "reconciled_at": "2026-09-16T11:28:00.386+02:00"
+    "reconciled_at": "2026-09-16T11:28:16.215+02:00"
   },
   "email_counter_policy": {
     "count_sent_confirmed_outbound": true,
@@ -11442,29 +11463,29 @@
       "combined": 25
     },
     "status": "IN_PROGRESS_AFTER_BANK-076_SENT_RECONCILIATION",
-    "session_new_initials_confirmed": 20,
-    "current_action_key": "BANK-088|gmail|initial_email|mehdi.benali@bnpparibas.com",
-    "current_action_lease_expires_at": "2026-09-16T11:38:12.637+02:00",
+    "session_new_initials_confirmed": 21,
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "cumulative_initials_after_session": {
-      "gmail": 35,
+      "gmail": 36,
       "outlook": 10,
-      "combined": 45
+      "combined": 46
     },
     "breakdown": {
-      "email1_primary_confirmed": 20,
+      "email1_primary_confirmed": 21,
       "email2_fallback_confirmed": 0,
       "email2_primary_when_email1_blank_confirmed": 0,
-      "gmail_confirmed": 14,
+      "gmail_confirmed": 15,
       "outlook_confirmed": 6
     },
     "last_initial_action": {
-      "at": "2026-09-16T02:27:58-07:00",
-      "contact_id": "BANK-087",
+      "at": "2026-09-16T02:28:14-07:00",
+      "contact_id": "BANK-088",
       "channel": "gmail",
-      "recipient": "maxime.porquez@bnpparibas.com",
+      "recipient": "mehdi.benali@bnpparibas.com",
       "result": "SENT_CONFIRMED",
-      "message_id": "1a0a98b6126112a9",
-      "thread_id": "1a0a98b6126112a9",
+      "message_id": "1a0a98b9ede0dc15",
+      "thread_id": "1a0a98b9ede0dc15",
       "attachment_verified": true
     },
     "reconciled_uncertain_send": {
