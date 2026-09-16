@@ -2340,3 +2340,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun message lié à la campagne, aucune réponse humaine, aucun refus, aucune redirection et aucun rebond.
 - Aucun email envoyé et aucune mutation du registre nécessaire.
 - Curseur Outlook avancé au message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA` reçu le 16 septembre 2026 à 12:34:55Z.
+
+
+<!-- EMAIL_FOLLOWUP_20260916_145009 -->
+### 2026-09-16T14:50:09+02:00 — Relances email bloquées par registre vide
+
+- Politique v2.0, état d’exécution et modèle de relance lus intégralement avant contrôle.
+- Six FU1 Gmail échues ont été réconciliées chez le fournisseur : BANK-021, BANK-022, BANK-024, BANK-025, BANK-028 et BANK-029.
+- Chaque fil contient uniquement l’email initial confirmé dans Envoyés : aucune réponse humaine, aucun rebond et aucune relance déjà envoyée.
+- Le registre faisant autorité `data/contacts_bancaires.csv` est vide (SHA `794748f7af06456955cf5b2ffff760cf3097c060`) ; aucune relance n’a donc été envoyée et aucun verrou d’envoi n’a été acquis.
+- Les six actions sont persistées avec le statut `BLOCKED_REGISTRY_EMPTY_REVIEW_REQUIRED`.
+- Le fil BANK-148 contient une demande manuelle envoyée après une redirection et deux réponses sortantes quasi identiques ; aucune relance automatique n’est programmée, cas placé en revue.
