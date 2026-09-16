@@ -2296,3 +2296,29 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
 
+
+
+<!-- DAILY_CLOSURE_20260916_164355 -->
+## Clôture quotidienne — 16 septembre 2026 à 16 h 43
+
+| Indicateur | Résultat |
+|---|---:|
+| Emails initiaux — actions uniques Gmail / Outlook | 99 / 100 |
+| Emails initiaux — actions uniques combinées | 199 |
+| Email 1 / Email 2 fallback / Email 2 principal | 130 / 18 / 51 |
+| Copies initiales réellement présentes chez les fournisseurs | Gmail 99 / Outlook 185 |
+| FU1 Gmail / Outlook | 6 / 0 |
+| Remerciements après refus Gmail / Outlook | 1 / 0 |
+| Réponses manuelles ou personnelles Gmail | 4 |
+| Rebonds permanents Gmail Email 1 / Email 2 | 1 / 28 |
+| Rebonds Outlook confirmés / temporaires / indéterminés | 0 / 0 / 3 |
+| Réponses humaines email / redirections | 3 / 3 |
+| LinkedIn invitations / acceptations / ouvertures / FU1 | 0 / 0 / 3 / 3 |
+| Réponses humaines LinkedIn | 2 |
+| Personnes uniques approchées / restant à joindre | 421 / 79 |
+
+- Incident Outlook confirmé : 85 destinataires du lot backend ont reçu deux messages distincts, soit 170 copies et 85 copies excédentaires. Les compteurs logiques restent dédupliqués à une action par destinataire, mais les copies fournisseur sont tracées intégralement.
+- Aucun verrou `RESERVED` orphelin et aucune clé d’action dupliquée dans GitHub.
+- Le connecteur GitHub retourne toujours un contenu vide pour `data/contacts_bancaires.csv` malgré la preuve précédente de restauration de 500 lignes ; aucune nouvelle action externe n’a été effectuée pendant la clôture.
+- Trois redirections humaines ont fermé les séquences multicanales : BANK-148, BANK-304 et BANK-156.
+- Trois échecs Outlook restent en revue sans invalidation : BANK-447, BANK-326 et BANK-302.
