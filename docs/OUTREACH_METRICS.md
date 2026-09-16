@@ -2364,3 +2364,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Newsletter marketing Instantly.ai classée `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+<!-- GMAIL_WEBHOOK_1A0AAD978A69E4BC -->
+### Réponse Gmail — 16 septembre 2026 à 17 h 33
+
+- **BANK-304 — Ana Catana** : nouvelle réponse humaine positive.
+- Elle confirme avoir transmis la candidature à son responsable ; celui-ci recontactera Yann si le profil l’intéresse.
+- Les relances email et LinkedIn restent arrêtées.
+- Aucune réponse automatique envoyée et aucune action manuelle supplémentaire requise à ce stade.
+- Message Gmail : `1a0aad978a69e4bc` ; fil : `1a0a9c1383b6bd4a`.
