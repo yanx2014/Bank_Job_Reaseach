@@ -1902,3 +1902,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Réponses de courtoisie LinkedIn en attente : **0**
 - Actions externes : **0**
 
+<!-- OUTLOOK_CLASSIFIER_20260916_071942 -->
+### Contrôle Outlook — 16 septembre 2026 à 07:19:42 Europe/Paris
+
+- Nouveaux messages Outlook : **0**
+- Nouvelles réponses humaines / refus : **0 / 0**
+- Nouveaux rebonds permanents / temporaires / indéterminés : **0 / 0 / 0**
+- Nouvelles redirections / absences automatiques : **0 / 0**
+- Nouveaux messages sortants manuels : **0**
+- Réponses de courtoisie envoyées : **0**
+- Compteurs d’emails initiaux : **inchangés**
