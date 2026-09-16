@@ -2373,3 +2373,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Les relances email et LinkedIn restent arrêtées.
 - Aucune réponse automatique envoyée et aucune action manuelle supplémentaire requise à ce stade.
 - Message Gmail : `1a0aad978a69e4bc` ; fil : `1a0a9c1383b6bd4a`.
+
+<!-- GMAIL_WEBHOOK_1A0AAE98A852F827 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 17 h 50
+
+- Email promotionnel Momentum/Libertywebi classé `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
