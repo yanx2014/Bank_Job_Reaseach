@@ -2466,3 +2466,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Newsletter Leboncoin sur des destinations de vacances classée `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+
+<!-- LINKEDIN_CONTROL_20260916_194600 -->
+### Contrôle LinkedIn — 16 septembre 2026 à 19 h 46
+
+- Session LinkedIn authentifiée contrôlée après l’arrêt quotidien de 17 h 30.
+- Nouvelles réponses humaines de campagne : **0**.
+- Nouvelles acceptations de campagne : **0**.
+- Relances ou messages initiaux envoyés : **0**.
+- Invitations envoyées : **0**.
+- Les relations les plus récentes restent celles du 15 septembre, déjà rapprochées.
+- Le registre `data/contacts_bancaires.csv` reste illisible comme contenu via GitHub (`0` ligne retournée) ; aucune action sortante n’est autorisée tant que sa lecture autoritative n’est pas rétablie.
