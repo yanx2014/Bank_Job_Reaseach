@@ -326,19 +326,14 @@
     "unique_email2_total": 117
   },
   "email2_fallback_last_action": {
-    "at": "2026-09-15T17:12:00+02:00",
-    "generated_candidates": 117,
-    "held_contact_ids": [
-      "BANK-319",
-      "BANK-326",
-      "BANK-329"
-    ],
-    "linkedin_already_started": 14,
-    "linkedin_held_before_action": 3,
-    "next_eligible_at": "2026-09-16T08:20:00+02:00",
-    "pending_permanent_bounces": 17,
-    "reason_no_send": "INITIAL_EMAIL_QUOTA_WINDOW_FULL",
-    "result": "REGISTRY_AND_QUEUES_PREPARED_NO_EMAIL_SENT"
+    "at": "2026-09-16T10:32:07+02:00",
+    "contact_id": "BANK-002",
+    "channel": "gmail",
+    "email2": "areta.elice@bnpparibas.com",
+    "result": "SENT_CONFIRMED",
+    "message_id": "1a0a9583c0e61bdb",
+    "thread_id": "1a0a9583c0e61bdb",
+    "attachment_verified": true
   },
   "email2_fallback_policy": {
     "amendment_key": "EMAIL2_FALLBACK_2026_09_15",
@@ -2735,9 +2730,13 @@
         "email": "areta.elice@bnpparibas.com",
         "lock_key": "BANK-002|email|email2_fallback|areta.elice@bnpparibas.com",
         "sequence_step": "email2_fallback",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-16T10:29:00+02:00",
-        "lease_expires_at": "2026-09-16T10:39:00+02:00"
+        "lease_expires_at": null,
+        "sent_at": "2026-09-16T10:32:07+02:00",
+        "message_id": "1a0a9583c0e61bdb",
+        "thread_id": "1a0a9583c0e61bdb",
+        "sent_folder_confirmed": true
       }
     ],
     "email_followups": [
@@ -7029,7 +7028,7 @@
     "stop_if_github_persistence_fails": true
   },
   "initial_email_quota_window": {
-    "combined_initial_confirmed": 0,
+    "combined_initial_confirmed": 1,
     "combined_limit": 100,
     "excludes": [
       "FU1",
@@ -7039,7 +7038,7 @@
       "copies",
       "other_outbound"
     ],
-    "gmail_initial_confirmed": 0,
+    "gmail_initial_confirmed": 1,
     "gmail_limit": 50,
     "outlook_initial_confirmed": 0,
     "outlook_limit": 50,
@@ -7119,11 +7118,11 @@
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA"
       ]
     },
-    "reconciled_at": "2026-09-16T10:29:00+02:00",
+    "reconciled_at": "2026-09-16T10:32:07+02:00",
     "remaining": {
-      "gmail": 50,
+      "gmail": 49,
       "outlook": 50,
-      "combined": 100
+      "combined": 99
     },
     "reset_time": "08:20",
     "timezone": "Europe/Paris",
@@ -8958,9 +8957,13 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Areta ELICE",
       "pattern": "first.last",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "reserved_at": "2026-09-16T10:29:00+02:00",
-      "lease_expires_at": "2026-09-16T10:39:00+02:00"
+      "lease_expires_at": null,
+      "sent_at": "2026-09-16T10:32:07+02:00",
+      "sent_message_id": "1a0a9583c0e61bdb",
+      "thread_id": "1a0a9583c0e61bdb",
+      "sent_folder_confirmed": true
     },
     {
       "attempts": 0,
@@ -9504,7 +9507,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:29:00+02:00",
+  "updated_at": "2026-09-16T10:32:07+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -9514,11 +9517,12 @@
     "session_target_combined_cumulative": 75,
     "max_new_initial_emails_in_session": 25,
     "initial_reconciled": {
-      "gmail": 0,
+      "gmail": 1,
       "outlook": 0,
-      "combined": 0
+      "combined": 1
     },
-    "current_action_key": "BANK-002|email|email2_fallback|areta.elice@bnpparibas.com",
-    "status": "EMAIL2_RESERVED"
+    "current_action_key": null,
+    "status": "IN_PROGRESS",
+    "session_new_initials_confirmed": 1
   }
 }
