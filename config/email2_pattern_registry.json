@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "status": "ACTIVE",
-  "updated_at": "2026-09-15T17:12:00+02:00",
+  "updated_at": "2026-09-16T10:30:00+02:00",
   "policy_amendment": "EMAIL2_FALLBACK_2026_09_15",
   "registry_columns": [
     "Email 2",
@@ -11,6 +11,7 @@
   ],
   "candidate_scope": [
     "Confiance email = Faible",
+    "Email 1 absent",
     "Email 1 avec rebond permanent confirmé"
   ],
   "evidence_basis": "Adresses du même groupe SENT_CONFIRMED sans rebond permanent connu; les noms composés sont prioritaires pour inférer les séparateurs.",
@@ -137,5 +138,6 @@
     "Confirm in Sent before SENT_CONFIRMED",
     "Persist before processing next recipient",
     "Minimum 30 seconds between outbound emails"
-  ]
+  ],
+  "scope_expression": "Confiance email = Faible OR Email 1 absent OR Email 1 avec rebond permanent confirmé"
 }
