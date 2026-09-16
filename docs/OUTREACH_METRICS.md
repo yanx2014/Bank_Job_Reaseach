@@ -2406,3 +2406,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Toutes les relances email et LinkedIn sont arrêtées.
 - Une action manuelle est requise ; aucune réponse automatique et aucun nouvel email envoyé.
 
+
+
+### 2026-09-16 18:11:52 Europe/Paris — Gmail webhook hors campagne
+
+- Message : `1a0aafce9f0a56c4` (fil `1a0aafce9f0a56c4`, historique `9111448`).
+- Expéditeur : `newsletter@mail1.les-investisseurs.com`.
+- Objet : « Rejoignez le top 0,1 % des traders crypto ».
+- Classification : `HORS_CAMPAGNE` — newsletter promotionnelle sur le trading de cryptomonnaies sans lien avec la campagne bancaire.
+- Effet : aucun changement de séquence, de quota ou de métrique de campagne ; aucune action externe.
