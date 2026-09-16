@@ -2703,3 +2703,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab40fbda19f5e|1a0ab40fbda19f5e`.
 - Preuve : message Gmail réel lu intégralement ; confirmation GLS d’une livraison personnelle sans identité, fil ou retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `2a1d4bdb2c13c94482135c04f33f7d0d13d0e59b`.
+
+### 2026-09-16 19:42:40 Europe/Paris — Gmail `1a0ab4ffa319aeef`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab4ffa319aeef:message_added`.
+- Fil : `1a0ab4ffa319aeef` ; historique source : `9112037` ; observé à `2026-09-16T17:42:28.710042Z`.
+- Expéditeur : `info@news.leboncoin.fr` ; objet : « Cabourg, Canet-en-Roussillon ou Nice pour vos prochaines vacances ? ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab4ffa319aeef|1a0ab4ffa319aeef`.
+- Preuve : message Gmail réel lu intégralement ; newsletter Leboncoin sur des locations de vacances sans identité, fil ou retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `9f30c1ad5ceac6398144067b214680a212a304a8`.
