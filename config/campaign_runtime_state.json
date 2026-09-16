@@ -2701,38 +2701,38 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T19:42:40+02:00",
+    "checked_at": "2026-09-16T19:51:23+02:00",
     "cursor_advanced_to": {
-      "history_id": "9112037",
-      "message_id": "1a0ab4ffa319aeef"
+      "history_id": "9112108",
+      "message_id": "1a0ab57e1a606042"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab4ffa319aeef:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab57e1a606042:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9112037",
-        "message_id": "1a0ab4ffa319aeef",
-        "reason": "Newsletter Leboncoin proposant des destinations de vacances, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
-        "sender": "info@news.leboncoin.fr",
-        "source_history_id": "9112037",
-        "subject": "Cabourg, Canet-en-Roussillon ou Nice pour vos prochaines vacances ?",
-        "thread_id": "1a0ab4ffa319aeef"
+        "history_id": "9112108",
+        "message_id": "1a0ab57e1a606042",
+        "reason": "Email promotionnel Momentum/Libertywebi invitant à rejoindre un live, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
+        "sender": "momentum@libertywebi.com",
+        "source_history_id": "9112108",
+        "subject": "(LIVE) on démarre le jour 4 !",
+        "thread_id": "1a0ab57e1a606042"
       }
     ],
     "history_ids": [
-      "9112037"
+      "9112108"
     ],
     "message_ids": [
-      "1a0ab4ffa319aeef"
+      "1a0ab57e1a606042"
     ],
     "thread_ids": [
-      "1a0ab4ffa319aeef"
+      "1a0ab57e1a606042"
     ],
     "metrics_effect": "NONE",
     "note": "Message réel récupéré dans Gmail et classé hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T17:42:28.710042Z",
+    "observed_at": "2026-09-16T17:51:05.191898Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
@@ -4203,6 +4203,22 @@
       "received_at": "2026-09-16T19:42:17+02:00",
       "sender": "info@news.leboncoin.fr",
       "subject": "Cabourg, Canet-en-Roussillon ou Nice pour vos prochaines vacances ?",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T19:51:23+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab57e1a606042:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0ab57e1a606042|1a0ab57e1a606042",
+      "message_id": "1a0ab57e1a606042",
+      "thread_id": "1a0ab57e1a606042",
+      "observed_at": "2026-09-16T17:51:05.191898Z",
+      "received_at": "2026-09-16T19:50:53+02:00",
+      "sender": "momentum@libertywebi.com",
+      "subject": "(LIVE) on démarre le jour 4 !",
       "sequence_effect": "NONE",
       "taxonomy_label": "OUTSIDE_CAMPAIGN",
       "external_action": "NONE"
@@ -13922,7 +13938,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T19:46:00+02:00",
+  "updated_at": "2026-09-16T19:51:23+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14292,13 +14308,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T19:42:40+02:00",
+    "checked_at": "2026-09-16T19:51:23+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab4ffa319aeef:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab57e1a606042:message_added",
     "manual_action_required": false,
-    "message_id": "1a0ab4ffa319aeef",
+    "message_id": "1a0ab57e1a606042",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0ab4ffa319aeef"
+    "thread_id": "1a0ab57e1a606042"
   },
   "gmail_webhook_events_processed": [
     {
@@ -14707,6 +14723,20 @@
       "source_history_id": "9112037",
       "subject": "Cabourg, Canet-en-Roussillon ou Nice pour vos prochaines vacances ?",
       "thread_id": "1a0ab4ffa319aeef"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T19:51:23+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab57e1a606042:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ab57e1a606042|1a0ab57e1a606042",
+      "message_id": "1a0ab57e1a606042",
+      "observed_at": "2026-09-16T17:51:05.191898Z",
+      "sender": "momentum@libertywebi.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9112108",
+      "subject": "(LIVE) on démarre le jour 4 !",
+      "thread_id": "1a0ab57e1a606042"
     }
   ],
   "outlook_non_campaign_processed": [
