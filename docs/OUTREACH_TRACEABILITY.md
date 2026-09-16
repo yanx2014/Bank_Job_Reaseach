@@ -2331,3 +2331,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Classification : `REDIRECTION_MANUAL_REQUIRED` — elle n’est pas en charge du recrutement, recommande une candidature en ligne et indique transmettre le CV à la RH.
 - Effet : FU1/FU2 email et LinkedIn arrêtées pour BANK-148 ; aucune réponse de remerciement automatique, aucun contact automatique avec la RH.
 - Libellé Gmail `Campagne/Redirection` appliqué ; clé d’idempotence `BANK-148|gmail|redirection|1a0aa1b4f83e1c0c`.
+
+<!-- OUTLOOK_CLASSIFICATION_20260916_144619 -->
+### 2026-09-16T14:46:19+02:00 — Contrôle Outlook sans message de campagne
+
+- Politique v2.0 vérifiée intégralement avant traitement.
+- Deux nouveaux messages classés hors campagne : communication marketing Boomi et notification contractuelle Qonto.
+- Aucun message lié à la campagne, aucune réponse humaine, aucun refus, aucune redirection et aucun rebond.
+- Aucun email envoyé et aucune mutation du registre nécessaire.
+- Curseur Outlook avancé au message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA` reçu le 16 septembre 2026 à 12:34:55Z.
