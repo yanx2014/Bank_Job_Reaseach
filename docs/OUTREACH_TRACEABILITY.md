@@ -2269,3 +2269,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contrôle final Gmail et Outlook : aucune nouvelle réponse humaine de campagne exigeant un envoi ; aucune réponse automatique ou rebond nouveau lié à ce dernier lot au moment du contrôle.
 - Cumul fenêtre 08h20–08h20 : Gmail 50, Outlook 15, combiné 65. Aucune adresse invalidée écartée avant envoi n'a consommé un compteur.
 - LinkedIn : 3 ouvertures et 3 FU1 confirmées aujourd'hui ; réponse humaine neutre de BANK-236 classée, séquences futures arrêtées ; aucune autre action LinkedIn échue au contrôle.
+
+<!-- GMAIL_CLASSIFICATION_20260916_1150 -->
+### 2026-09-16T11:50:56+02:00 — Quatre rebonds permanents Gmail classés
+
+- Politique v2.0 vérifiée : `9647b0d5f407e85864773380d5972d1b54b699a5`.
+- BANK-077 — `ferry@bnpparibas.com` — Gmail `1a0a989e744726cc` — `550 5.1.10 RecipientNotFound`. Email 1 seulement invalidé ; Email 2 `gobi.jules-ferry@bnpparibas.com` créé, clé `BANK-077|gmail|email2_fallback|gobi.jules-ferry@bnpparibas.com`, statut `EMAIL2_PENDING_BEFORE_LINKEDIN`.
+- BANK-089 — `mira.harfouche@bnpparibas.com` — Gmail `1a0a991b19768af6` — `550 5.1.0 Address rejected`. Email 2 invalidé ; LinkedIn autorisé et mis en file sans doublon.
+- BANK-114 — `doha.el-abdi@natixis.com` — Gmail `1a0a991ed4c40745` — `550 5.1.0 Address rejected`. Email 2 invalidé ; LinkedIn autorisé et mis en file sans doublon.
+- BANK-120 — `genevieve.filho@natixis.com` — Gmail `1a0a9922b83c9ad8` — `550 5.1.0 Address rejected`. Email 2 invalidé ; LinkedIn autorisé et mis en file sans doublon.
+- Libellé `Campagne/Rebond permanent` appliqué aux quatre notifications.
+- 37 messages Envoyés et 8 messages entrants examinés depuis le curseur ; les 4 autres entrants étaient hors campagne, dont le plus récent en spam.
+- Curseur Gmail avancé à `1a0a9a064f71e1c0`, historique `9105123`.
+- Aucun email envoyé ; compteurs d'initiaux inchangés à Gmail 50, Outlook 15, combiné 65.
+
