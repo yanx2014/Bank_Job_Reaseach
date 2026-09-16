@@ -11515,7 +11515,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:30:35.978+02:00",
+  "updated_at": "2026-09-16T11:31:46.985+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11632,5 +11632,34 @@
     "gmail_new_human_replies_requiring_action": 0,
     "outlook_new_human_replies_requiring_action": 0,
     "result": "NO_NEW_EMAIL_REPLY_TO_SEND"
+  },
+  "email_catchup_session_20260916_current": {
+    "checked_at": "2026-09-16T11:31:46.985+02:00",
+    "policy_version": "2.0",
+    "window_start": "2026-09-16T08:20:00+02:00",
+    "window_end": "2026-09-17T08:20:00+02:00",
+    "session_target_combined_cumulative": 65,
+    "max_new_initial_emails_in_session": 25,
+    "initial_reconciled": {
+      "gmail": 40,
+      "outlook": 10,
+      "combined": 50
+    },
+    "status": "IN_PROGRESS",
+    "session_new_initials_confirmed": 0,
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
+    "cumulative_initials_after_session": {
+      "gmail": 40,
+      "outlook": 10,
+      "combined": 50
+    },
+    "breakdown": {
+      "email1_primary_confirmed": 0,
+      "email2_fallback_confirmed": 0,
+      "email2_primary_when_email1_blank_confirmed": 0,
+      "gmail_confirmed": 0,
+      "outlook_confirmed": 0
+    }
   }
 }
