@@ -12148,15 +12148,15 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-16T09:52:56+02:00",
-    "last_preflight_result": "COMPLETED_6_OF_6_SENT_CONFIRMED",
-    "last_reconciled_at": "2026-09-16T16:05:00+02:00",
+    "last_preflight_at": "2026-09-16T19:46:00+02:00",
+    "last_preflight_result": "NO_NEW_LINKEDIN_ACTIVITY_AFTER_DAILY_CUTOFF_EXTERNAL_WRITES_BLOCKED_EMPTY_REGISTRY",
+    "last_reconciled_at": "2026-09-16T19:46:00+02:00",
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": "AUTHORITATIVE_REGISTRY_CSV_EMPTY",
-      "checked_at": "2026-09-16T16:05:00+02:00",
+      "checked_at": "2026-09-16T19:46:00+02:00",
       "external_actions_taken": 0,
-      "mode": "READ_CLASSIFY_ONLY",
+      "mode": "READ_CLASSIFY_ONLY_AFTER_DAILY_CUTOFF",
       "new_acceptances": 0,
       "new_human_refusals": 0,
       "new_human_replies": 0,
@@ -12166,8 +12166,8 @@
       "policy_sha": "9647b0d5f407e85864773380d5972d1b54b699a5",
       "policy_version": "2.0",
       "registry_rows": 0,
-      "result": "NO_NEW_LINKEDIN_ACTIVITY_EXTERNAL_WRITES_BLOCKED_EMPTY_REGISTRY",
-      "trace_id": "LINKEDIN_CONTROL_20260916_160500"
+      "result": "NO_NEW_LINKEDIN_ACTIVITY_AFTER_DAILY_CUTOFF_EXTERNAL_WRITES_BLOCKED_EMPTY_REGISTRY",
+      "trace_id": "LINKEDIN_CONTROL_20260916_194600"
     },
     "non_campaign_connections_observed": [
       {
@@ -12580,11 +12580,11 @@
       }
     },
     "last_reconciliation": {
-      "checked_at": "2026-09-16T16:05:00+02:00",
+      "checked_at": "2026-09-16T19:46:00+02:00",
       "new_acceptances": 0,
       "new_human_replies": 0,
       "result": "NO_CHANGE",
-      "proof": "Messagerie LinkedIn contrôlée dans la session authentifiée : aucun nouveau message humain de campagne (seul un message sponsorisé non lu). Page Relations triée par ajouts récents : aucune nouvelle relation du 16 septembre 2026; les relations les plus récentes restent celles du 15 septembre déjà rapprochées."
+      "proof": "Messagerie LinkedIn contrôlée dans la session authentifiée : aucun nouveau message humain de campagne; seul un message sponsorisé reste non lu. Page Relations triée par ajouts récents : aucune nouvelle relation du 16 septembre 2026; les relations les plus récentes restent celles du 15 septembre déjà rapprochées. Contrôle effectué après l'arrêt quotidien de 17:30, donc aucune action sortante."
     }
   },
   "manual_request_follow_up_policy": {
@@ -13922,7 +13922,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T19:47:13+02:00",
+  "updated_at": "2026-09-16T19:46:00+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
