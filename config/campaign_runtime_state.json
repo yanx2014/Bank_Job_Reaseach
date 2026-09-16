@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9106576",
-    "gmail_last_processed_message_id": "1a0a9dfd1b2fa591",
+    "gmail_last_processed_history_id": "9107966",
+    "gmail_last_processed_message_id": "1a0aa1b4f83e1c0c",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA",
     "outlook_last_processed_received_at": "2026-09-16T11:47:37Z"
@@ -1692,6 +1692,19 @@
       "source_message_id": "1a0a438b77077233",
       "source_thread_id": "1a0a4340808e96ae",
       "status": "PENDING_MANUAL_HANDLING"
+    },
+    {
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "automatic_outbound_allowed": false,
+      "contact_id": "BANK-148",
+      "original_email": "carine.clemence@natixis.com",
+      "original_name": "Carine Clémence",
+      "orientation": "Candidater en ligne ; CV transmis par Carine Clémence à la RH Natixis.",
+      "received_at": "2026-09-16T12:05:08Z",
+      "source_message_id": "1a0aa1b4f83e1c0c",
+      "source_thread_id": "1a0a9f247f6480dd",
+      "status": "PENDING_MANUAL_HANDLING"
     }
   ],
   "email_returns_reconciliation_last": {
@@ -1973,6 +1986,15 @@
       "reason": "HUMAN_REPLY_NEUTRAL_LINKEDIN",
       "return_message_id": "linkedin:2026-09-16T10:35:BANK-236",
       "stopped_at": "2026-09-16T11:08:08+02:00"
+    },
+    {
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "channel": "all",
+      "contact_id": "BANK-148",
+      "reason": "HUMAN_REPLY_REDIRECTION",
+      "return_message_id": "1a0aa1b4f83e1c0c",
+      "stopped_at": "2026-09-16T14:05:30+02:00"
     }
   ],
   "email_sequence_suspensions": [
@@ -3611,6 +3633,34 @@
       "evidence": {
         "diagnostic": "550 5.1.10 RESOLVER.ADR.RecipientNotFound",
         "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "REDIRECTION_MANUAL_REQUIRED",
+      "classified_at": "2026-09-16T14:05:30+02:00",
+      "contact_id": "BANK-148",
+      "email": "carine.clemence@natixis.com",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa1b4f83e1c0c:message_added",
+      "human": true,
+      "idempotency_key": "BANK-148|gmail|redirection|1a0aa1b4f83e1c0c",
+      "message_id": "1a0aa1b4f83e1c0c",
+      "thread_id": "1a0a9f247f6480dd",
+      "name": "Carine Clémence",
+      "observed_at": "2026-09-16T14:05:19+02:00",
+      "received_at": "2026-09-16T14:05:08+02:00",
+      "sender": "carine.clemence@natixis.com",
+      "subject": "RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
+      "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "taxonomy_label": "HUMAN_REPLY_REDIRECTION",
+      "gmail_label_applied": "Campagne/Redirection",
+      "automatic_reply_sent": false,
+      "manual_action_required": true,
+      "orientation": "Candidater en ligne ; Carine Clémence indique transmettre le CV à la RH Natixis.",
+      "evidence": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass",
+        "in_reply_to": "<CAJYKiDaufdgNDdAkHpj4o_enx_Ev+vxFrbcP5-t-EzbO_R=rJQ@mail.gmail.com>"
       }
     }
   ],
@@ -11871,6 +11921,16 @@
         "reason": "HUMAN_REPLY_REFUSAL",
         "return_message_id": "1a0a5cfa0a72da63",
         "stopped_at": "2026-09-15T18:26:55+02:00"
+      },
+      {
+        "all_future_followups_cancelled": true,
+        "all_future_email_followups_cancelled": true,
+        "all_future_linkedin_followups_cancelled": true,
+        "channel": "all",
+        "contact_id": "BANK-148",
+        "reason": "HUMAN_REPLY_REDIRECTION_ON_EMAIL",
+        "return_message_id": "1a0aa1b4f83e1c0c",
+        "stopped_at": "2026-09-16T14:05:30+02:00"
       }
     ],
     "standing_send_authorization": {
@@ -13250,7 +13310,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T14:05:39+02:00",
+  "updated_at": "2026-09-16T14:05:30+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13363,10 +13423,10 @@
     "completed_at": "2026-09-16T11:30:35.978+02:00"
   },
   "email_reply_reconciliation_last": {
-    "checked_at": "2026-09-16T11:38:14.499+02:00",
-    "gmail_new_human_replies_requiring_action": 0,
+    "checked_at": "2026-09-16T14:05:30+02:00",
+    "gmail_new_human_replies_requiring_action": 1,
     "outlook_new_human_replies_requiring_action": 0,
-    "result": "NO_NEW_EMAIL_REPLY_TO_SEND"
+    "result": "REDIRECTION_MANUAL_REQUIRED_BANK_148"
   },
   "email_catchup_session_20260916_current": {
     "checked_at": "2026-09-16T11:31:46.985+02:00",
@@ -13602,5 +13662,15 @@
       "email2_triggered": false,
       "linkedin_transition_created": false
     }
-  ]
+  ],
+  "gmail_webhook_last_action": {
+    "checked_at": "2026-09-16T14:05:30+02:00",
+    "contact_id": "BANK-148",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa1b4f83e1c0c:message_added",
+    "message_id": "1a0aa1b4f83e1c0c",
+    "thread_id": "1a0a9f247f6480dd",
+    "classification": "REDIRECTION_MANUAL_REQUIRED",
+    "result": "CLASSIFIED_LABELED_ALL_FOLLOWUPS_STOPPED_NO_AUTOMATIC_REPLY",
+    "manual_action_required": true
+  }
 }
