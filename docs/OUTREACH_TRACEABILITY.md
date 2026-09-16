@@ -2812,3 +2812,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `outlook|outside_campaign|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD2AAAA|alec@entrepreneurs.com`.
 - Preuve : newsletter Entrepreneurs.com sur une méthode et un diagnostic IA, sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune action Outlook sortante, aucun effet multicanal ; curseur avancé au message traité.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB6EFB8087C8F -->
+### 2026-09-16 20:18:29 Europe/Paris — Gmail `1a0ab6efb8087c8f`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab6efb8087c8f:message_added`.
+- Fil : `1a0ab6efb8087c8f` ; historique source : `9112470` ; observé à `2026-09-16T18:16:20.805986Z`.
+- Expéditeur : `momentum@libertywebi.com` ; objet : « en retard ? ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab6efb8087c8f|1a0ab6efb8087c8f`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; invitation marketing Momentum à rejoindre un direct sur l’automatisation de business par l’IA, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `17ec18a2550f17b5ffe3474eb0bf97b0db99b477`.
