@@ -2306,3 +2306,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Curseur Gmail avancé à `1a0a9dfd1b2fa591`, historique `9106576`.
 - Aucun email envoyé par cette tâche ; aucune réponse humaine, aucun refus ni redirection.
 
+
+<!-- OUTLOOK_CLASSIFICATION_20260916_140539 -->
+### 2026-09-16T14:05:39+02:00 — Trois échecs de livraison Outlook en revue
+
+- Politique v2.0 vérifiée intégralement avant traitement.
+- BANK-447 — Abou NDIONGUE — `ndiongue@societegenerale.fr` — Email 2 — notification Société Générale sans code SMTP : `REBOND_INDETERMINE`.
+- BANK-326 — Jedidia Misanasolo — `jedidia.misanasolo@credit-agricole-sa.fr` — Email 2 — `554 5.7.1 Access denied`, rejet de politique/sécurité : `REBOND_INDETERMINE`.
+- BANK-302 — Adja SY - LAM — `adja.sy-lam@credit-agricole-sa.fr` — Email 2 utilisé comme adresse principale — `554 5.7.1 Access denied`, rejet de politique/sécurité : `REBOND_INDETERMINE`.
+- Les deux copies Outlook déjà envoyées à BANK-302 pendant l'incident de doublon sont conservées comme preuves ; aucune nouvelle transmission n'a été effectuée.
+- Effet idempotent : relances email suspendues pour revue ; aucune adresse invalidée, aucun Email 2 supplémentaire créé et aucune transition LinkedIn déclenchée. La séquence LinkedIn déjà engagée de BANK-447 reste indépendante.
+- Deux newsletters Dropcontact classées hors campagne.
+- Le registre CSV retournant un contenu vide, aucune mutation irréversible du registre n'a été effectuée. Les rapprochements reposent sur l'état GitHub, le manifeste de lot `e81ff2e1ebe9743c18e674c8d58c8c8af255a921` et les preuves Outlook.
+- Curseur Outlook avancé au message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA` reçu le 16 septembre 2026 à 11:47:37Z.
+- Aucun email envoyé par cette tâche.
