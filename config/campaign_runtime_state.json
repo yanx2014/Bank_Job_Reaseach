@@ -1215,13 +1215,13 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "at": "2026-09-16T09:19:09Z",
-    "contact_id": "BANK-072",
+    "at": "2026-09-16T09:19:39Z",
+    "contact_id": "BANK-073",
     "channel": "outlook",
-    "recipient": "celine.khamly@bnpparibas.com",
+    "recipient": "corentin.herbinet@bnpparibas.com",
     "result": "SENT_CONFIRMED",
-    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptYAAAA",
-    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptYAAAA",
+    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
+    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
     "attachment_verified": true
   },
   "email_initial_resume_last": {
@@ -5715,6 +5715,18 @@
         "status": "SENT_CONFIRMED",
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptYAAAA",
         "address_slot": "Email 1"
+      },
+      {
+        "channel": "outlook",
+        "confirmed_at": "2026-09-16T09:19:39Z",
+        "contact_id": "BANK-073",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
+        "recipient": "corentin.herbinet@bnpparibas.com",
+        "sequence_step": "initial_email",
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF",
+        "status": "SENT_CONFIRMED",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
+        "address_slot": "Email 1"
       }
     ],
     "email_initial_locks": [
@@ -7997,14 +8009,20 @@
         "eligibility": {
           "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE"
         },
-        "lease_expires_at": "2026-09-16T11:29:33.561+02:00",
+        "lease_expires_at": null,
         "lock_key": "BANK-073|outlook|initial_email|corentin.herbinet@bnpparibas.com",
         "name": "Corentin Herbinet",
         "recipient": "corentin.herbinet@bnpparibas.com",
         "reserved_at": "2026-09-16T11:19:32.838+02:00",
         "sequence_step": "initial_email",
-        "status": "RESERVED",
-        "address_slot": "Email 1"
+        "status": "SENT_CONFIRMED",
+        "address_slot": "Email 1",
+        "confirmed_at": "2026-09-16T09:19:39Z",
+        "sent_at": "2026-09-16T09:19:39Z",
+        "attachment_verified": true,
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
       }
     ],
     "key_fields": [
@@ -8116,7 +8134,7 @@
     "stop_if_github_persistence_fails": true
   },
   "initial_email_quota_window": {
-    "combined_initial_confirmed": 28,
+    "combined_initial_confirmed": 29,
     "combined_limit": 100,
     "excludes": [
       "FU1",
@@ -8128,7 +8146,7 @@
     ],
     "gmail_initial_confirmed": 21,
     "gmail_limit": 50,
-    "outlook_initial_confirmed": 7,
+    "outlook_initial_confirmed": 8,
     "outlook_limit": 50,
     "proof": {
       "gmail_initial_message_ids": [
@@ -8206,11 +8224,11 @@
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA"
       ]
     },
-    "reconciled_at": "2026-09-16T09:19:09Z",
+    "reconciled_at": "2026-09-16T09:19:39Z",
     "remaining": {
       "gmail": 29,
-      "outlook": 43,
-      "combined": 72
+      "outlook": 42,
+      "combined": 71
     },
     "reset_time": "08:20",
     "timezone": "Europe/Paris",
@@ -10917,7 +10935,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:19:33.561+02:00",
+  "updated_at": "2026-09-16T11:19:43.153+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -10985,7 +11003,7 @@
     "updated_at": "2026-09-16T11:09:01+02:00"
   },
   "email_session_1130_current": {
-    "checked_at": "2026-09-16T11:19:32.838+02:00",
+    "checked_at": "2026-09-16T11:10:31+02:00",
     "policy_version": "2.0",
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
@@ -10997,8 +11015,23 @@
       "combined": 25
     },
     "status": "IN_PROGRESS",
-    "session_new_initials_confirmed": 3,
-    "current_action_key": "BANK-073|outlook|initial_email|corentin.herbinet@bnpparibas.com",
-    "current_action_lease_expires_at": "2026-09-16T11:29:33.561+02:00"
+    "session_new_initials_confirmed": 4,
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
+    "last_initial_action": {
+      "at": "2026-09-16T09:19:39Z",
+      "contact_id": "BANK-073",
+      "channel": "outlook",
+      "recipient": "corentin.herbinet@bnpparibas.com",
+      "result": "SENT_CONFIRMED",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
+      "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
+      "attachment_verified": true
+    },
+    "cumulative_initials_after_session": {
+      "gmail": 21,
+      "outlook": 8,
+      "combined": 29
+    }
   }
 }
