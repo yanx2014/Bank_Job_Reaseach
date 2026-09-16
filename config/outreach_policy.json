@@ -14,7 +14,7 @@
     "total_contacts": 500
   },
   "eligibility": {
-    "initial_email": "Statut email=Vérifié AND Confiance email=Fort, or exact human referral; non-empty alone is insufficient",
+    "initial_email": "Any non-empty syntactically valid registry address or exact human referral; Statut email and Confiance email do not gate sending; exclude only confirmed invalid, duplicate, opposition, closed sequence, or identity mismatch",
     "linkedin_invitation": "Email blank OR permanently invalid with explicit delivery evidence"
   },
   "email": {
@@ -56,7 +56,8 @@
       "same_thread": true,
       "third_followup_forbidden": true
     },
-    "growth_rule": "increase only until 100; then hold at 100; never force volume"
+    "growth_rule": "increase only until 100; then hold at 100; never force volume",
+    "minimum_inter_email_delay_seconds": 12
   },
   "linkedin": {
     "invitation_cap_daily_and_rolling_24h": 50,
@@ -92,7 +93,9 @@
   "recovery": {
     "max_attempts_per_run": 2,
     "recurring_automations_self_disable": false,
-    "never_retry_uncertain_send_without_reconciliation": true
+    "never_retry_uncertain_send_without_reconciliation": true,
+    "active_execution_conflict_resolution": "Immediately reconcile provider Sent folder and per-recipient GitHub lock; no fixed 10-minute wait. Resume only contacts with confirmed absence from Sent and no live individual reservation.",
+    "fixed_wait_minutes": null
   },
   "traceability": {
     "runtime_state": "config/campaign_runtime_state.json",
@@ -100,7 +103,7 @@
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
   },
-  "updated_at": "2026-09-15T10:03:57+02:00",
+  "updated_at": "2026-09-16T11:05:17+02:00",
   "refusal_thank_you": {
     "status": "ACTIVE_EMAIL_AND_LINKEDIN",
     "validated_at": "2026-09-15",
