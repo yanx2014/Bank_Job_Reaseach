@@ -1871,3 +1871,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Relances de candidature dues : 0. Prochaine échéance connue : 16 septembre 2026 à 12:31:35 Europe/Paris.
 - Action externe : aucune. Verrou d'idempotence réservé : aucun.
 - Résultat : `NO_NEW_MESSAGES_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW`.
+
+
+<!-- OUTLOOK_CLASSIFIER_20260916_053403 -->
+## Classification Outlook — 16 septembre 2026 à 05:34:03 Europe/Paris
+
+- Politique canonique vérifiée : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Curseur contrôlé : `2026-09-16T01:05:53Z` / `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDqAAAA`.
+- Nouveaux messages après le curseur : 0.
+- Éléments envoyés depuis le dernier contrôle : 0 ; aucune demande manuelle à relancer.
+- Réponse humaine, redirection, absence, rebond ou échec indéterminé nouveau : 0.
+- Catégorie appliquée : aucune. Email 2 créé ou modifié : 0.
+- Réponse de remerciement envoyée : 0. Action externe : aucune.
+- Résultat : `NO_NEW_MESSAGES_AFTER_CURSOR`.
