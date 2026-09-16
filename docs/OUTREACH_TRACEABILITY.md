@@ -2788,3 +2788,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Preuve : message Gmail réel et fil unique lus intégralement ; contenu marketing Wing Girl Method sur les relations, sans identité, fil ni retour lié à la campagne bancaire.
 - Ordonnancement : événement hors ordre (`9112257` < `9112323`) ; le curseur supérieur déjà persisté n’a pas été régressé.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `1b4c1cdc5f3e97c9b73ea1416e6b2174b8aad60b`.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB6EE18EAB5C5 -->
+### 2026-09-16 20:16:22 Europe/Paris — Gmail `1a0ab6ee18eab5c5`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab6ee18eab5c5:message_added`.
+- Fil : `1a0ab6ee18eab5c5` ; historique source : `9112389` ; observé à `2026-09-16T18:16:13.170667Z`.
+- Expéditeur : `alec@entrepreneurs.com` ; objet : « La méthode IA que 99% des entreprises ignorent encore ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab6ee18eab5c5|1a0ab6ee18eab5c5`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; newsletter Entrepreneurs.com sur un épisode et un diagnostic IA, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `c0f8c10205e8f4bd8c5fc48a9880e15b05d4501c`.
