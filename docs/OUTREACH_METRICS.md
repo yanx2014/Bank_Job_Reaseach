@@ -2486,3 +2486,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Email promotionnel Momentum/Libertywebi invitant à rejoindre un live classé `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB616F5164F17 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 20 h 01
+
+- Notification Canva concernant un échec de paiement d’abonnement classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
