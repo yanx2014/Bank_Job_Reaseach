@@ -2616,10 +2616,10 @@
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa553addb49af:message_added",
-    "message_id": "1a0aa553addb49af",
-    "thread_id": "1a0aa553addb49af",
-    "classified_at": "2026-09-16T15:08:53+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa5bf28ab8f83:message_added",
+    "message_id": "1a0aa5bf28ab8f83",
+    "thread_id": "1a0aa5bf28ab8f83",
+    "classified_at": "2026-09-16T15:16:04+02:00",
     "classification": "HORS_CAMPAGNE",
     "result": "PROCESSED"
   },
@@ -13314,7 +13314,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T14:50:09+02:00",
+  "updated_at": "2026-09-16T15:16:04+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13668,10 +13668,10 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T15:08:53+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa553addb49af:message_added",
-    "message_id": "1a0aa553addb49af",
-    "thread_id": "1a0aa553addb49af",
+    "checked_at": "2026-09-16T15:16:04+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa5bf28ab8f83:message_added",
+    "message_id": "1a0aa5bf28ab8f83",
+    "thread_id": "1a0aa5bf28ab8f83",
     "classification": "HORS_CAMPAGNE",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
     "manual_action_required": false
@@ -13716,6 +13716,20 @@
       "subject": "NFL Week 2 picks, fantasy advice | Inside Lane Kiffin's highly anticipated return to Ole Miss",
       "classification": "HORS_CAMPAGNE",
       "idempotency_key": "gmail|outside_campaign|1a0aa553addb49af|1a0aa553addb49af",
+      "sequence_effect": "NONE",
+      "external_action": "NONE"
+    },
+    {
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa5bf28ab8f83:message_added",
+      "message_id": "1a0aa5bf28ab8f83",
+      "thread_id": "1a0aa5bf28ab8f83",
+      "source_history_id": "9108799",
+      "observed_at": "2026-09-16T13:15:55.157031Z",
+      "classified_at": "2026-09-16T15:16:04+02:00",
+      "sender": "Coursera@m.learn.coursera.org",
+      "subject": "[Event Invitation] This week’s business webinar digest",
+      "classification": "HORS_CAMPAGNE",
+      "idempotency_key": "gmail|outside_campaign|1a0aa5bf28ab8f83|1a0aa5bf28ab8f83",
       "sequence_effect": "NONE",
       "external_action": "NONE"
     }
