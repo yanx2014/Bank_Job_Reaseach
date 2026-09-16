@@ -1107,7 +1107,7 @@
     "status": "SENT_CONFIRMED_WITH_TIMING_INCIDENT"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-16T04:00:11+02:00",
+    "checked_at": "2026-09-16T04:54:34+02:00",
     "policy_version": "2.0",
     "cutoff_status": "BEFORE_08_20_READ_CLASSIFY_ONLY",
     "pending_refusal_thank_you": 1,
@@ -1134,7 +1134,7 @@
       "new_automatic_absences": 0,
       "new_indeterminate_delivery_failures": 0,
       "new_manual_outbound_messages": 0,
-      "linkedin_reply_state_checked_from_registry_at": "2026-09-16T02:57:43+02:00",
+      "linkedin_reply_state_checked_from_registry_at": "2026-09-16T04:18:06+02:00",
       "verification_links_clicked": false
     },
     "sent": {
@@ -1146,7 +1146,7 @@
     "idempotency_locks_acquired": [],
     "external_messages_sent": 0,
     "result": "NO_NEW_MESSAGES_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW",
-    "trace_id": "EMAIL_FOLLOWUP_20260916_040011"
+    "trace_id": "EMAIL_FOLLOWUP_20260916_045434"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -9262,7 +9262,7 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "refusal_thank_you_last_action": {
-    "checked_at": "2026-09-16T04:00:11+02:00",
+    "checked_at": "2026-09-16T04:54:34+02:00",
     "pending": 1,
     "sent_confirmed": 0,
     "eligible_at": "2026-09-16T08:20:00+02:00",
@@ -9314,6 +9314,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T04:51:40+02:00",
+  "updated_at": "2026-09-16T04:54:34+02:00",
   "version": "2.0"
 }
