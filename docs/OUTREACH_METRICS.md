@@ -2478,3 +2478,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Invitations envoyées : **0**.
 - Les relations les plus récentes restent celles du 15 septembre, déjà rapprochées.
 - Le registre `data/contacts_bancaires.csv` reste illisible comme contenu via GitHub (`0` ligne retournée) ; aucune action sortante n’est autorisée tant que sa lecture autoritative n’est pas rétablie.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB57E1A606042 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 19 h 51
+
+- Email promotionnel Momentum/Libertywebi invitant à rejoindre un live classé `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
