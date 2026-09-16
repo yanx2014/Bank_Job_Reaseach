@@ -8379,13 +8379,12 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "outlook_classification_last": {
-    "checked_at": "2026-09-16T03:24:04+02:00",
+    "checked_at": "2026-09-16T04:11:10+02:00",
     "policy_version": "2.0",
     "cursor_received_at": "2026-09-16T01:05:53Z",
     "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDqAAAA",
-    "previous_cursor_received_at": "2026-09-15T19:17:07Z",
-    "provider_items_after_cursor": 1,
-    "inbound_examined": 1,
+    "provider_items_after_cursor": 0,
+    "inbound_examined": 0,
     "self_sent_items_excluded": 0,
     "campaign_related": 0,
     "human_replies": 0,
@@ -8397,22 +8396,15 @@
     "temporary_bounces": 0,
     "automatic_absences": 0,
     "indeterminate": 0,
-    "non_campaign_excluded": 1,
-    "last_excluded_non_campaign_message": {
-      "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDqAAAA",
-      "received_at": "2026-09-16T01:05:53Z",
-      "sender": "groupecreditagricole@profils.org",
-      "subject": "A new job matches your search criteria.",
-      "classification": "OUTSIDE_CAMPAIGN_AUTOMATED_JOB_ALERT_NO_ACTION"
-    },
+    "non_campaign_excluded": 0,
     "refusal_thank_you_sent": 0,
     "sent_folder_messages_examined": 0,
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
     "email2_fallbacks_created": 0,
     "external_messages_sent": 0,
-    "result": "NEW_AUTOMATED_JOB_ALERT_CLASSIFIED_OUTSIDE_CAMPAIGN",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_032404"
+    "result": "NO_NEW_MESSAGES_AFTER_CURSOR",
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_041110"
   },
   "outlook_initial_sent_reconciliation": {
     "attachment_present": true,
@@ -8427,29 +8419,22 @@
     "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
   },
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-16T03:24:04+02:00",
+    "checked_at": "2026-09-16T04:11:10+02:00",
     "policy_version": "2.0",
-    "previous_cursor": "2026-09-15T19:17:07Z",
-    "provider_items_after_cursor": 1,
-    "inbound_examined": 1,
+    "previous_cursor": "2026-09-16T01:05:53Z",
+    "provider_items_after_cursor": 0,
+    "inbound_examined": 0,
     "self_sent_items_excluded": 0,
     "campaign_related": 0,
-    "non_campaign_excluded": 1,
-    "last_excluded_non_campaign_message": {
-      "id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDqAAAA",
-      "received_at": "2026-09-16T01:05:53Z",
-      "sender": "groupecreditagricole@profils.org",
-      "subject": "A new job matches your search criteria.",
-      "classification": "OUTSIDE_CAMPAIGN_AUTOMATED_JOB_ALERT_NO_ACTION"
-    },
+    "non_campaign_excluded": 0,
     "new_human_replies": 0,
     "new_hard_bounces": 0,
     "new_indeterminate_delivery_failures": 0,
     "cursor_advanced_to": "2026-09-16T01:05:53Z",
     "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDqAAAA",
     "external_messages_sent": 0,
-    "result": "NON_CAMPAIGN_AUTOMATED_JOB_ALERT_CLASSIFIED_CURSOR_ADVANCED",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_032404"
+    "result": "NO_NEW_MESSAGES_AFTER_CURSOR",
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_041110"
   },
   "outlook_returns_processed": [
     {
@@ -8762,7 +8747,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-16T03:24:04+02:00",
+    "checked_at": "2026-09-16T04:11:10+02:00",
     "policy_version": "2.0",
     "messages_examined": 0,
     "new_sent_messages_after_cursor": 0,
@@ -8771,7 +8756,7 @@
     "refusal_thank_you_duplicates_found": 0,
     "external_messages_sent": 0,
     "result": "NO_NEW_SENT_MESSAGES",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_032404"
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_041110"
   },
   "pending_email2_fallbacks": [
     {
@@ -9329,6 +9314,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T04:00:11+02:00",
+  "updated_at": "2026-09-16T04:11:10+02:00",
   "version": "2.0"
 }
