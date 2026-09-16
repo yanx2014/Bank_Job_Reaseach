@@ -2565,3 +2565,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Classification : `HORS_CAMPAGNE`.
 - Effet sur les séquences, files et métriques : aucun.
 - Action externe : aucune.
+
+## 2026-09-16 17:27 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aad3faa728c7d`.
+- Message : `1a0aad3faa728c7d` ; fil : `1a0aad3faa728c7d`.
+- Expéditeur : `hello@e.instantly.ai`.
+- Objet : « 2,000+ people are already in. 👀 ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences, files et métriques : aucun.
+- Action externe : aucune.
