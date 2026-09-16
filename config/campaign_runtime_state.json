@@ -148,7 +148,7 @@
   "cursors": {
     "gmail_last_processed_history_id": "9100492",
     "gmail_last_processed_message_id": "1a0a846738cb687d",
-    "linkedin_last_reconciled_at": "2026-09-16T06:16:14+02:00",
+    "linkedin_last_reconciled_at": "2026-09-16T07:12:52+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDqAAAA",
     "outlook_last_processed_received_at": "2026-09-16T01:05:53Z"
   },
@@ -7379,7 +7379,7 @@
       "campaign_human_replies_confirmed": 2,
       "campaign_initial_messages_confirmed": 11,
       "captcha_or_platform_warning": false,
-      "checked_at": "2026-09-16T02:57:43+02:00",
+      "checked_at": "2026-09-16T07:12:52+02:00",
       "deferred_initial_messages": [
         "BANK-144",
         "BANK-052"
@@ -7957,7 +7957,7 @@
       "proof": "LinkedIn alert: Invitation envoyée à Abou.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-16T06:16:14+02:00",
+    "last_preflight_at": "2026-09-16T07:12:52+02:00",
     "last_preflight_result": {
       "authenticated": true,
       "blocker": null,
@@ -7995,13 +7995,13 @@
       "unread_campaign_conversations": 0,
       "unread_outside_campaign_old": 3
     },
-    "last_reconciled_at": "2026-09-16T06:16:14+02:00",
+    "last_reconciled_at": "2026-09-16T07:12:52+02:00",
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": null,
       "browser_pages_closed": 1,
       "browser_pages_opened": 1,
-      "checked_at": "2026-09-16T06:16:14+02:00",
+      "checked_at": "2026-09-16T07:12:52+02:00",
       "deferred_openings": [
         "BANK-144",
         "BANK-052"
@@ -8033,7 +8033,7 @@
       ],
       "registry_email2_columns_checked": true,
       "result": "NO_CHANGE_SIX_ACTIONS_PREPARED_THREE_INVITATIONS_HELD_EMAIL2",
-      "trace_id": "LINKEDIN_CONTROL_20260916_061614"
+      "trace_id": "LINKEDIN_CONTROL_20260916_071252"
     },
     "non_campaign_connections_observed": [
       {
@@ -9314,6 +9314,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T06:27:06+02:00",
+  "updated_at": "2026-09-16T07:12:52+02:00",
   "version": "2.0"
 }
