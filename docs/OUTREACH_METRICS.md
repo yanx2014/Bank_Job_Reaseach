@@ -2035,3 +2035,9 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - BANK-006 — Gabriel Arnoux — Gmail — `gabriel.arnoux@bnpparibas.com`
 - Résultat : **SENT_CONFIRMED** ; CV présent
 - Emails initiaux : **2 Gmail / 0 Outlook / 2 combiné**
+
+
+### Email 2 — 2026-09-16T10:36:56+02:00 — BANK-023
+
+- Gmail — `nicole.zannotti-mangamba@bnpparibas.com` — **SENT_CONFIRMED** — pièce jointe présente.
+- Emails initiaux : **3 Gmail / 0 Outlook / 3 combiné**.
