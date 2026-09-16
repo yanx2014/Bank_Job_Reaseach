@@ -1958,3 +1958,16 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Fallbacks Email 2 créés : 0
 - Messages externes envoyés : 0
 - Compteurs d'emails initiaux : inchangés
+
+
+<!-- LINKEDIN_CONTROL_20260916_095256 -->
+### 2026-09-16 09:52:56 +02:00 — Contrôle LinkedIn
+
+- Nouvelles acceptations : 0
+- Nouvelles réponses humaines / refus : 0 / 0
+- Ouvertures prêtes : 3
+- FU1 prêtes : 3
+- Invitations retenues par Email 2 : 3
+- Messages ou invitations envoyés : 0
+- Blocage CAPTCHA / restriction / authentification : 0
+- Pages ouvertes / fermées par le contrôle : 1 / 1
