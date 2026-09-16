@@ -2640,3 +2640,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Conséquence : synchronisation CSV → Excel, validation et génération ignorées ; le classeur n’a pas été actualisé par ce run.
 - Action externe : aucune ; correction manuelle requise.
 
+
+<!-- EMAIL_FOLLOWUP_20260916_220712 -->
+### Contrôle des actions email — 16 septembre 2026 à 22 h 07
+
+- Réponses de courtoisie éligibles en attente : **0**.
+- Relances de demandes manuelles échues : **0**.
+- FU1/FU2 échues : **0**.
+- Six fils Gmail avec FU1 confirmée contrôlés : aucune réponse humaine ni rebond nouveau.
+- Gmail et Outlook : aucun nouveau message après les curseurs enregistrés.
+- Prochaine échéance connue : **18 septembre 2026 à 16 h 01**.
+- Aucun envoi effectué après l’arrêt quotidien.
