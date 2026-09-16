@@ -2015,3 +2015,19 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucune saisie ni communication externe effectuée pendant ce préflight. Résultat : `READY_AWAITING_ACTION_TIME_CONFIRMATION`.
 - État persistant : commit `518691641f4ec5fa54e95845ed67375e94587f41`.
 
+
+
+<!-- EMAIL_FOLLOWUP_20260916_100602 -->
+### 2026-09-16 10:08:49 +02:00 — Réconciliation des relances email
+
+- Politique appliquée : v2.0 (`39a5904faf8a13aeef17ebcddfc683a616faf5db`).
+- Gmail : 6 nouveaux messages après le curseur, tous classés `OUTSIDE_CAMPAIGN_NO_ACTION`; aucun nouveau retour humain, rebond ou message automatique de campagne. Curseur avancé à `1a0a938ff3e19687`, history_id `9101647`.
+- Outlook : 2 nouveaux messages après le curseur, deux alertes emploi BPCE classées hors campagne ; aucun nouveau message dans Éléments envoyés. Curseur avancé à `2026-09-16T06:23:34Z`.
+- `BANK-133` — Sébastien Boutin : réservation de 08:33 expirée sans preuve d’envoi. Contrôle direct du fil et d’Envoyés sans doublon, puis verrou `BANK-133|email|refusal_thanks|1a0a442bffcd829a` repris et persisté.
+- Réponse de courtoisie envoyée une seule fois dans le fil Gmail existant, modèle validé, prénom vérifié, sans pièce jointe, CC ni CCI.
+- Preuve Envoyés et fil : message `1a0a942ea33db767`, thread `1a0a442bffcd829a`, history_id `9101647`, statut `SENT_CONFIRMED`.
+- Relances de demandes manuelles : 0 en attente, 0 due.
+- FU1/FU2 de candidature : 0 due ; prochaine échéance connue à 12:31:35 Europe/Paris.
+- Email 2 : non traité, hors périmètre de cette tâche.
+- Compteurs d’emails initiaux inchangés ; la réponse de courtoisie est tracée séparément.
+- État persistant : commit `dc21e1cf9d2eddaf257c541b637314888d42ea59`.
