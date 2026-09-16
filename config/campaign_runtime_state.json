@@ -6128,6 +6128,23 @@
         "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
         "sent_folder_confirmed": true,
         "attachment_verified": true
+      },
+      {
+        "idempotency_key": "BANK-089|gmail|initial_email|mira.harfouche@bnpparibas.com",
+        "lock_key": "BANK-089|gmail|initial_email|mira.harfouche@bnpparibas.com",
+        "contact_id": "BANK-089",
+        "name": "Mira Harfouche",
+        "email": "mira.harfouche@bnpparibas.com",
+        "channel": "gmail",
+        "sequence_step": "email2_primary",
+        "email_source": "email2_primary",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-16T03:34:49-06:00",
+        "message_id": "1a0a991a59d5c619",
+        "thread_id": "1a0a991a59d5c619",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true
       }
     ],
     "email_initial_locks": [
@@ -8850,10 +8867,15 @@
         "channel": "gmail",
         "sequence_step": "email2_primary",
         "email_source": "email2_primary",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-16T11:34:46.965+02:00",
-        "lease_expires_at": "2026-09-16T11:44:46.965+02:00",
-        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+        "lease_expires_at": null,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "sent_at": "2026-09-16T03:34:49-06:00",
+        "message_id": "1a0a991a59d5c619",
+        "thread_id": "1a0a991a59d5c619",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true
       }
     ],
     "key_fields": [
@@ -11773,7 +11795,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:34:46.965+02:00",
+  "updated_at": "2026-09-16T11:34:51.123+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11826,12 +11848,12 @@
   "email_initial_window_current": {
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
-    "gmail_sent_confirmed": 47,
+    "gmail_sent_confirmed": 48,
     "outlook_sent_confirmed": 10,
-    "combined_sent_confirmed": 57,
+    "combined_sent_confirmed": 58,
     "invalid_skipped_without_external_send": 0,
     "counter_rule": "COUNT_SENT_CONFIRMED_ONLY; INVALID_SKIPPED_NO_EXTERNAL_ACTION_COUNTS_ZERO",
-    "reconciled_at": "2026-09-16T11:34:35.109+02:00"
+    "reconciled_at": "2026-09-16T11:34:51.123+02:00"
   },
   "email_counter_policy": {
     "count_sent_confirmed_outbound": true,
@@ -11904,31 +11926,31 @@
       "combined": 50
     },
     "status": "IN_PROGRESS",
-    "session_new_initials_confirmed": 7,
-    "current_action_key": "BANK-089|gmail|initial_email|mira.harfouche@bnpparibas.com",
-    "current_action_lease_expires_at": "2026-09-16T11:44:46.965+02:00",
+    "session_new_initials_confirmed": 8,
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "cumulative_initials_after_session": {
-      "gmail": 47,
+      "gmail": 48,
       "outlook": 10,
-      "combined": 57
+      "combined": 58
     },
     "breakdown": {
       "email1_primary_confirmed": 7,
       "email2_fallback_confirmed": 0,
-      "email2_primary_when_email1_blank_confirmed": 0,
-      "gmail_confirmed": 7,
+      "email2_primary_when_email1_blank_confirmed": 1,
+      "gmail_confirmed": 8,
       "outlook_confirmed": 0
     },
     "last_initial_action": {
-      "at": "2026-09-16T02:34:33-07:00",
-      "contact_id": "BANK-141",
+      "at": "2026-09-16T03:34:49-06:00",
+      "contact_id": "BANK-089",
       "channel": "gmail",
-      "recipient": "alexandre.la@natixis.com",
+      "recipient": "mira.harfouche@bnpparibas.com",
       "result": "SENT_CONFIRMED",
-      "message_id": "1a0a991668421ddb",
-      "thread_id": "1a0a991668421ddb",
+      "message_id": "1a0a991a59d5c619",
+      "thread_id": "1a0a991a59d5c619",
       "attachment_verified": true,
-      "email_source": "email1"
+      "email_source": "email2_primary"
     }
   }
 }
