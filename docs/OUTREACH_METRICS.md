@@ -2431,3 +2431,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Notification Cofondateur au chômage sur deux visites de profil classée `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+<!-- GMAIL_WEBHOOK_1A0AB352B3AF820F -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 19 h 13
+
+- Email promotionnel Bouygues Telecom sur l’iPhone 18 Pro classé `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
