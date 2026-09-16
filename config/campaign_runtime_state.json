@@ -7924,6 +7924,21 @@
         "reserved_at": "2026-09-16T11:18:31.444+02:00",
         "lease_expires_at": "2026-09-16T11:28:31.444+02:00",
         "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+      },
+      {
+        "channel": "outlook",
+        "contact_id": "BANK-065",
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE"
+        },
+        "lease_expires_at": "2026-09-16T11:28:35.027+02:00",
+        "lock_key": "BANK-065|outlook|initial_email|xavier.lefort@bnpparibas.com",
+        "name": "Xavier L.",
+        "recipient": "xavier.lefort@bnpparibas.com",
+        "reserved_at": "2026-09-16T11:18:34.240+02:00",
+        "sequence_step": "initial_email",
+        "status": "RESERVED",
+        "address_slot": "Email 1"
       }
     ],
     "key_fields": [
@@ -10836,7 +10851,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:18:31.444+02:00",
+  "updated_at": "2026-09-16T11:18:35.027+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -10904,7 +10919,7 @@
     "updated_at": "2026-09-16T11:09:01+02:00"
   },
   "email_session_1130_current": {
-    "checked_at": "2026-09-16T11:10:31+02:00",
+    "checked_at": "2026-09-16T11:18:34.240+02:00",
     "policy_version": "2.0",
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
@@ -10917,22 +10932,7 @@
     },
     "status": "IN_PROGRESS",
     "session_new_initials_confirmed": 1,
-    "current_action_key": "BANK-071|gmail|initial_email|caroline_merlet@bnpparibas.com",
-    "current_action_lease_expires_at": "2026-09-16T11:28:31.444+02:00",
-    "last_initial_action": {
-      "at": "2026-09-16T09:18:14Z",
-      "contact_id": "BANK-064",
-      "channel": "outlook",
-      "recipient": "thomas_pavie@bnpparibas.com",
-      "result": "SENT_CONFIRMED",
-      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
-      "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
-      "attachment_verified": true
-    },
-    "cumulative_initials_after_session": {
-      "gmail": 21,
-      "outlook": 5,
-      "combined": 26
-    }
+    "current_action_key": "BANK-065|outlook|initial_email|xavier.lefort@bnpparibas.com",
+    "current_action_lease_expires_at": "2026-09-16T11:28:35.027+02:00"
   }
 }
