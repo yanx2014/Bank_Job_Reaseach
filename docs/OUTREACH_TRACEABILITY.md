@@ -2128,3 +2128,10 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Déduplication multiboîte et GitHub effectuée ; destinataire exact `anne.de-limerville@bnpparibas.com`.
 - Preuve Gmail Envoyés : `1a0a95ded5dba29b`, libellé `SENT`, contenu et CV de l'Email 1.
 - Clé : `BANK-026|email|email2_fallback|anne.de-limerville@bnpparibas.com`. État : `c4039687c9d1a00aae92ea02f8f444ff120e2ad1`.
+
+
+### 2026-09-16T10:40:03+02:00 — Email 2 confirmé BANK-030
+
+- Déduplication multiboîte et GitHub effectuée ; destinataire exact `aurelien.clement@bnpparibas.com`.
+- Preuve Gmail Envoyés : `1a0a95f7b174d7f0`, libellé `SENT`, contenu et CV de l'Email 1.
+- Clé : `BANK-030|email|email2_fallback|aurelien.clement@bnpparibas.com`. État : `0c704b2e3794c0efc2cc895c0026f5d915f5ff9d`.
