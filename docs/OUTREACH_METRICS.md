@@ -2692,3 +2692,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - **4 FU1** restent dédupliquées et reportées au 17 septembre à 08 h 30 : BANK‑206, BANK‑213, BANK‑175 et BANK‑235.
 - **12 invitations** restent dans la file autorisée après double rebond, sans envoi ni nouveau doublon.
 - Le blob du registre CSV est présent, mais son contenu demeure vide via la lecture du connecteur ; aucune identité n’a donc été revalidée pour une action externe.
+
+
+<!-- LINKEDIN_CONTROL_20260917_000440 -->
+### Contrôle LinkedIn — 17 septembre 2026 à 00 h 04
+
+- Nouvelle réponse humaine : **0**.
+- Nouvelle acceptation de campagne : **0**.
+- Actions externes : **0**, hors créneau d’action.
+- **4 FU1** restent dédupliquées pour 08 h 30 : BANK‑206, BANK‑213, BANK‑175 et BANK‑235.
+- **12 invitations** restent dans la file autorisée, sans envoi ni nouveau doublon.
