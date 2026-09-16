@@ -96,6 +96,8 @@ La fenêtre email est réinitialisée chaque jour à **08:20 Europe/Paris** et c
 
 Seuls les emails initiaux consomment ces plafonds et alimentent les objectifs cumulés des sessions. Les FU1/FU2, réponses de remerciement après refus, réponses personnelles, copies et autres messages restent tracés dans des compteurs séparés, mais sont exclus des compteurs journaliers d’emails initiaux. Les limites techniques imposées directement par Gmail ou Outlook restent toujours applicables.
 
+Une adresse `Email 1` ou `Email 2` déjà confirmée invalide et exclue avant toute action externe n’incrémente ni le compteur du lot ni le cumul journalier. Seuls les messages attestés `SENT_CONFIRMED` dans Envoyés consomment les compteurs d’emails initiaux. Un message réellement présent dans Envoyés puis suivi d’un rebond permanent reste compté comme envoi fournisseur ; le rebond affecte la délivrabilité et la séquence, pas le compteur de transmission.
+
 Sessions d’emails initiaux :
 
 | Heure | Objectif sortant cumulé maximal | Maximum nouveau dans la session |
