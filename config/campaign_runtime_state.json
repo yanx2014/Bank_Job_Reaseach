@@ -146,8 +146,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9102870",
-    "gmail_last_processed_message_id": "1a0a9650a8911792",
+    "gmail_last_processed_history_id": "9105123",
+    "gmail_last_processed_message_id": "1a0a9a064f71e1c0",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDtAAAA",
     "outlook_last_processed_received_at": "2026-09-16T06:23:34Z"
@@ -297,9 +297,9 @@
   "email2_candidate_inventory": {
     "by_group": {
       "BNP Paribas": {
-        "invalid": 12,
+        "invalid": 13,
         "low_confidence": 4,
-        "total": 16
+        "total": 17
       },
       "Crédit Agricole": {
         "invalid": 3,
@@ -318,12 +318,12 @@
       }
     },
     "confidence_faible_total": 100,
-    "email1_permanent_bounce_total": 17,
-    "generated_at": "2026-09-15T17:12:00+02:00",
+    "email1_permanent_bounce_total": 18,
+    "generated_at": "2026-09-16T11:50:56+02:00",
     "overlap_total": 0,
-    "registry_total": 117,
+    "registry_total": 118,
     "review_required_no_group_evidence": 0,
-    "unique_email2_total": 117
+    "unique_email2_total": 118
   },
   "email2_fallback_last_action": {
     "at": "2026-09-16T10:57:23+02:00",
@@ -1451,6 +1451,46 @@
       "smtp_status": "5.1.x",
       "source_message_id": "1a0a9650a8911792",
       "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-077",
+      "email": "ferry@bnpparibas.com",
+      "address_slot": "Email 1",
+      "invalidated_at": "2026-09-16T11:50:56+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.10",
+      "source_message_id": "1a0a989e744726cc",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-089",
+      "email": "mira.harfouche@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T11:50:56+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "1a0a991b19768af6",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-114",
+      "email": "doha.el-abdi@natixis.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T11:50:56+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "1a0a991ed4c40745",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-120",
+      "email": "genevieve.filho@natixis.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T11:50:56+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "1a0a9922b83c9ad8",
+      "status": "PERMANENTLY_INVALID"
     }
   ],
   "email_quota_window": {
@@ -1583,10 +1623,10 @@
     "address_eligibility": "NONEMPTY_SYNTACTICALLY_VALID_UNLESS_CONFIRMED_INVALID_STOPPED_OR_DUPLICATE",
     "behavior": "Les emails initiaux sont autorisés pour toute adresse non vide et syntaxiquement valide du registre, quel que soit Statut email ou Confiance email. Un rebond permanent arrête uniquement l’adresse concernée et la bascule vers LinkedIn sans doublon.",
     "confidence_gate_enabled": false,
-    "confirmed_hard_bounces": 21,
+    "confirmed_hard_bounces": 25,
     "continue_regardless_of_invalid_email_count": true,
     "global_pause_on_hard_bounce_rate": false,
-    "hard_bounce_rate": 0.136,
+    "hard_bounce_rate": 0.162,
     "nonempty_email_alone_is_sufficient": true,
     "observed_initial_emails": 154,
     "opened": true,
@@ -2255,33 +2295,40 @@
     }
   ],
   "gmail_classifier_last_run": {
-    "checked_at": "2026-09-16T10:46:09+02:00",
-    "previous_cursor_message_id": "1a0a938ff3e19687",
-    "cursor_advanced_to_message_id": "1a0a9650a8911792",
-    "policy_sha": "b55aae9fccfa3b01ca73508fcd688911e7762ad6",
+    "checked_at": "2026-09-16T11:50:56+02:00",
+    "previous_cursor_message_id": "1a0a9650a8911792",
+    "cursor_advanced_to_message_id": "1a0a9a064f71e1c0",
+    "policy_sha": "9647b0d5f407e85864773380d5972d1b54b699a5",
     "policy_version": "2.0",
-    "new_messages_examined": 27,
-    "self_sent_messages_examined": 14,
-    "new_campaign_related": 13,
-    "new_hard_bounces": 13,
-    "new_email1_hard_bounces": 0,
-    "new_email2_hard_bounces": 13,
+    "new_messages_examined": 45,
+    "self_sent_messages_examined": 37,
+    "new_campaign_related": 4,
+    "new_hard_bounces": 4,
+    "new_email1_hard_bounces": 1,
+    "new_email2_hard_bounces": 3,
     "new_temporary_bounces": 0,
     "new_indeterminate": 0,
     "new_human_replies": 0,
     "new_human_refusals": 0,
     "new_redirections_manual_required": 0,
     "new_auto_replies": 0,
-    "email2_fallbacks_created": 0,
+    "email2_fallbacks_created": 1,
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
     "refusal_thank_you_queued": 0,
     "refusal_thank_you_sent": 0,
     "external_messages_sent": 0,
+    "non_campaign_messages_ignored": 4,
+    "non_campaign_message_ids": [
+      "1a0a97c64636c4b8",
+      "1a0a9820c8f97164",
+      "1a0a984464675c1f",
+      "1a0a9a064f71e1c0"
+    ],
     "gmail_labels_applied": [
       "Campagne/Rebond permanent"
     ],
-    "result": "THIRTEEN_EMAIL2_HARD_BOUNCES_CLASSIFIED_AND_LINKEDIN_AUTHORIZED"
+    "result": "ONE_EMAIL1_AND_THREE_EMAIL2_HARD_BOUNCES_CLASSIFIED"
   },
   "gmail_daily_reconciliation_scan": {
     "already_processed_campaign_returns": 0,
@@ -2346,45 +2393,27 @@
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "batch_event_count": 13,
+    "batch_event_count": 4,
     "campaign_match": true,
-    "checked_at": "2026-09-16T10:46:09+02:00",
-    "classification_applied": "BOUNCE_DUR_EMAIL2",
+    "checked_at": "2026-09-16T11:50:56+02:00",
+    "classification_applied": "MIXED_BOUNCE_DUR_EMAIL1_AND_EMAIL2",
     "contact_ids": [
-      "BANK-002",
-      "BANK-006",
-      "BANK-023",
-      "BANK-026",
-      "BANK-030",
-      "BANK-046",
-      "BANK-047",
-      "BANK-052",
-      "BANK-054",
-      "BANK-066",
-      "BANK-085",
-      "BANK-090",
-      "BANK-144"
+      "BANK-077",
+      "BANK-089",
+      "BANK-114",
+      "BANK-120"
     ],
     "decision": "CLASSIFIED",
-    "history_id": "9102870",
+    "history_id": "9105123",
     "message_ids": [
-      "1a0a958482cc08e3",
-      "1a0a959f207a3d15",
-      "1a0a95c448fb47ee",
-      "1a0a95dfe36d7a1d",
-      "1a0a95f88e9599e8",
-      "1a0a9603422142d1",
-      "1a0a960e7b7a3ff4",
-      "1a0a9619608fa3ab",
-      "1a0a9624cfc9c2a6",
-      "1a0a962ffe9c6958",
-      "1a0a963b34c25cfe",
-      "1a0a964598003425",
-      "1a0a9650a8911792"
+      "1a0a989e744726cc",
+      "1a0a991b19768af6",
+      "1a0a991ed4c40745",
+      "1a0a9922b83c9ad8"
     ],
-    "observed_at": "2026-09-16T10:46:09+02:00",
-    "result": "13_EMAIL2_PERMANENT_BOUNCES_PROCESSED_ONCE",
-    "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_OR_CONTINUE_LINKEDIN",
+    "observed_at": "2026-09-16T11:50:56+02:00",
+    "result": "4_PERMANENT_BOUNCES_PROCESSED_ONCE",
+    "sequence_effect": "EMAIL1_TO_EMAIL2_HOLD; EMAIL2_TO_LINKEDIN_QUEUE",
     "verification_links_clicked": false
   },
   "gmail_returns_processed": [
@@ -3106,6 +3135,78 @@
       "verification_links_clicked": false,
       "evidence": {
         "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL1",
+      "classified_at": "2026-09-16T11:50:56+02:00",
+      "contact_id": "BANK-077",
+      "email": "ferry@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a989e744726cc",
+      "human": false,
+      "message_id": "1a0a989e744726cc",
+      "name": "Gobi Jules Ferry",
+      "observed_at": "2026-09-16T11:50:56+02:00",
+      "sequence_effect": "STOP_EMAIL1_CREATE_EMAIL2_FALLBACK_HOLD_LINKEDIN",
+      "taxonomy_label": "PERMANENT_BOUNCE_HARD",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "550 5.1.10 RESOLVER.ADR.RecipientNotFound; Recipient not found by SMTP address lookup",
+        "address_slot": "Email 1"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T11:50:56+02:00",
+      "contact_id": "BANK-089",
+      "email": "mira.harfouche@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a991b19768af6",
+      "human": false,
+      "message_id": "1a0a991b19768af6",
+      "name": "Mira Harfouche",
+      "observed_at": "2026-09-16T11:50:56+02:00",
+      "sequence_effect": "STOP_EMAIL2_CLOSE_EMAIL_SEQUENCE_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "PERMANENT_BOUNCE_HARD",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "550 #5.1.0 Address rejected.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T11:50:56+02:00",
+      "contact_id": "BANK-114",
+      "email": "doha.el-abdi@natixis.com",
+      "event_id": "gmail_reconciliation:1a0a991ed4c40745",
+      "human": false,
+      "message_id": "1a0a991ed4c40745",
+      "name": "Doha EL ABDI",
+      "observed_at": "2026-09-16T11:50:56+02:00",
+      "sequence_effect": "STOP_EMAIL2_CLOSE_EMAIL_SEQUENCE_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "PERMANENT_BOUNCE_HARD",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "550 #5.1.0 Address rejected.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T11:50:56+02:00",
+      "contact_id": "BANK-120",
+      "email": "genevieve.filho@natixis.com",
+      "event_id": "gmail_reconciliation:1a0a9922b83c9ad8",
+      "human": false,
+      "message_id": "1a0a9922b83c9ad8",
+      "name": "Geneviève Filho",
+      "observed_at": "2026-09-16T11:50:56+02:00",
+      "sequence_effect": "STOP_EMAIL2_CLOSE_EMAIL_SEQUENCE_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "PERMANENT_BOUNCE_HARD",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "550 #5.1.0 Address rejected.",
         "address_slot": "Email 2"
       }
     }
@@ -5800,7 +5901,14 @@
         "thread_id": "1a0a988ffaa286ba",
         "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
         "sent_folder_confirmed": true,
-        "attachment_verified": true
+        "attachment_verified": true,
+        "delivery_status": "PERMANENT_BOUNCE",
+        "bounce_message_id": "1a0a989e744726cc",
+        "bounced_at": "2026-09-16T11:50:56+02:00",
+        "address_slot": "Email 1",
+        "email_sequence_status": "EMAIL1_STOPPED_EMAIL2_PENDING",
+        "email2": "gobi.jules-ferry@bnpparibas.com",
+        "linkedin_queue_status": "EMAIL2_PENDING_BEFORE_LINKEDIN"
       },
       {
         "idempotency_key": "BANK-078|gmail|initial_email|guillaume.roche@bnpparibas.com",
@@ -6144,7 +6252,14 @@
         "thread_id": "1a0a991a59d5c619",
         "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
         "sent_folder_confirmed": true,
-        "attachment_verified": true
+        "attachment_verified": true,
+        "delivery_status": "PERMANENT_BOUNCE",
+        "bounce_message_id": "1a0a991b19768af6",
+        "bounced_at": "2026-09-16T11:50:56+02:00",
+        "address_slot": "Email 2",
+        "email_sequence_status": "STOPPED",
+        "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "linkedin_queue_status": "QUEUED_FOR_INVITATION"
       },
       {
         "idempotency_key": "BANK-114|gmail|initial_email|doha.el-abdi@natixis.com",
@@ -6161,7 +6276,14 @@
         "thread_id": "1a0a991e2040e3cd",
         "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
         "sent_folder_confirmed": true,
-        "attachment_verified": true
+        "attachment_verified": true,
+        "delivery_status": "PERMANENT_BOUNCE",
+        "bounce_message_id": "1a0a991ed4c40745",
+        "bounced_at": "2026-09-16T11:50:56+02:00",
+        "address_slot": "Email 2",
+        "email_sequence_status": "STOPPED",
+        "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "linkedin_queue_status": "QUEUED_FOR_INVITATION"
       },
       {
         "idempotency_key": "BANK-120|gmail|initial_email|genevieve.filho@natixis.com",
@@ -6178,7 +6300,14 @@
         "thread_id": "1a0a99221446b594",
         "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
         "sent_folder_confirmed": true,
-        "attachment_verified": true
+        "attachment_verified": true,
+        "delivery_status": "PERMANENT_BOUNCE",
+        "bounce_message_id": "1a0a9922b83c9ad8",
+        "bounced_at": "2026-09-16T11:50:56+02:00",
+        "address_slot": "Email 2",
+        "email_sequence_status": "STOPPED",
+        "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "linkedin_queue_status": "QUEUED_FOR_INVITATION"
       },
       {
         "idempotency_key": "BANK-127|outlook|initial_email|maurice.muhieddine@natixis.com",
@@ -8629,7 +8758,14 @@
         "message_id": "1a0a988ffaa286ba",
         "thread_id": "1a0a988ffaa286ba",
         "sent_folder_confirmed": true,
-        "attachment_verified": true
+        "attachment_verified": true,
+        "delivery_status": "PERMANENT_BOUNCE",
+        "bounce_message_id": "1a0a989e744726cc",
+        "bounced_at": "2026-09-16T11:50:56+02:00",
+        "address_slot": "Email 1",
+        "email_sequence_status": "EMAIL1_STOPPED_EMAIL2_PENDING",
+        "email2": "gobi.jules-ferry@bnpparibas.com",
+        "linkedin_queue_status": "EMAIL2_PENDING_BEFORE_LINKEDIN"
       },
       {
         "lock_key": "BANK-078|gmail|initial_email|guillaume.roche@bnpparibas.com",
@@ -8994,7 +9130,14 @@
         "message_id": "1a0a991a59d5c619",
         "thread_id": "1a0a991a59d5c619",
         "sent_folder_confirmed": true,
-        "attachment_verified": true
+        "attachment_verified": true,
+        "delivery_status": "PERMANENT_BOUNCE",
+        "bounce_message_id": "1a0a991b19768af6",
+        "bounced_at": "2026-09-16T11:50:56+02:00",
+        "address_slot": "Email 2",
+        "email_sequence_status": "STOPPED",
+        "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "linkedin_queue_status": "QUEUED_FOR_INVITATION"
       },
       {
         "lock_key": "BANK-114|gmail|initial_email|doha.el-abdi@natixis.com",
@@ -9012,7 +9155,14 @@
         "message_id": "1a0a991e2040e3cd",
         "thread_id": "1a0a991e2040e3cd",
         "sent_folder_confirmed": true,
-        "attachment_verified": true
+        "attachment_verified": true,
+        "delivery_status": "PERMANENT_BOUNCE",
+        "bounce_message_id": "1a0a991ed4c40745",
+        "bounced_at": "2026-09-16T11:50:56+02:00",
+        "address_slot": "Email 2",
+        "email_sequence_status": "STOPPED",
+        "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "linkedin_queue_status": "QUEUED_FOR_INVITATION"
       },
       {
         "lock_key": "BANK-120|gmail|initial_email|genevieve.filho@natixis.com",
@@ -9030,7 +9180,14 @@
         "message_id": "1a0a99221446b594",
         "thread_id": "1a0a99221446b594",
         "sent_folder_confirmed": true,
-        "attachment_verified": true
+        "attachment_verified": true,
+        "delivery_status": "PERMANENT_BOUNCE",
+        "bounce_message_id": "1a0a9922b83c9ad8",
+        "bounced_at": "2026-09-16T11:50:56+02:00",
+        "address_slot": "Email 2",
+        "email_sequence_status": "STOPPED",
+        "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "linkedin_queue_status": "QUEUED_FOR_INVITATION"
       },
       {
         "lock_key": "BANK-127|outlook|initial_email|maurice.muhieddine@natixis.com",
@@ -9580,6 +9737,64 @@
       "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
+    },
+    {
+      "added_at": "2026-09-16T11:50:56+02:00",
+      "contact_id": "BANK-077",
+      "email": "ferry@bnpparibas.com",
+      "email2": "gobi.jules-ferry@bnpparibas.com",
+      "email2_hold_at": "2026-09-16T11:50:56+02:00",
+      "name": "Gobi Jules Ferry",
+      "previous_status": "NOT_QUEUED",
+      "profile_url": "https://www.linkedin.com/in/gobi-jules-ferry-279491b3/",
+      "source": "gmail_email1_permanent_bounce",
+      "source_message_id": "1a0a989e744726cc",
+      "status": "EMAIL2_PENDING_BEFORE_LINKEDIN"
+    },
+    {
+      "added_at": "2026-09-16T11:50:56+02:00",
+      "contact_id": "BANK-089",
+      "email": "",
+      "name": "Mira Harfouche",
+      "profile_url": "https://www.linkedin.com/in/mira-harfouche-9b001714/",
+      "source": "gmail_email2_permanent_bounce",
+      "source_message_id": "1a0a991b19768af6",
+      "status": "QUEUED_FOR_INVITATION",
+      "email2": "mira.harfouche@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a991b19768af6",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T11:50:56+02:00",
+      "linkedin_effect": "QUEUE_NEW_LINKEDIN_CONTACT"
+    },
+    {
+      "added_at": "2026-09-16T11:50:56+02:00",
+      "contact_id": "BANK-114",
+      "email": "",
+      "name": "Doha EL ABDI",
+      "profile_url": "https://www.linkedin.com/in/doha-el-abdi-131b75150/details/experience/",
+      "source": "gmail_email2_permanent_bounce",
+      "source_message_id": "1a0a991ed4c40745",
+      "status": "QUEUED_FOR_INVITATION",
+      "email2": "doha.el-abdi@natixis.com",
+      "email2_bounce_message_id": "1a0a991ed4c40745",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T11:50:56+02:00",
+      "linkedin_effect": "QUEUE_NEW_LINKEDIN_CONTACT"
+    },
+    {
+      "added_at": "2026-09-16T11:50:56+02:00",
+      "contact_id": "BANK-120",
+      "email": "",
+      "name": "Geneviève Filho",
+      "profile_url": "https://www.linkedin.com/in/genevieve-filho-14b4a62b/details/experience/",
+      "source": "gmail_email2_permanent_bounce",
+      "source_message_id": "1a0a9922b83c9ad8",
+      "status": "QUEUED_FOR_INVITATION",
+      "email2": "genevieve.filho@natixis.com",
+      "email2_bounce_message_id": "1a0a9922b83c9ad8",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T11:50:56+02:00",
+      "linkedin_effect": "QUEUE_NEW_LINKEDIN_CONTACT"
     }
   ],
   "late_gmail_bounce_reconciliation_2026_09_14": {
@@ -11830,6 +12045,28 @@
       "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptVAAAA",
       "sent_folder_confirmed": true,
       "attachment_verified": true
+    },
+    {
+      "attempts": 0,
+      "channel": "gmail",
+      "confidence": "Forte",
+      "contact_id": "BANK-077",
+      "created_at": "2026-09-16T11:50:56+02:00",
+      "domain": "bnpparibas.com",
+      "eligible_after": "2026-09-16T08:20:00+02:00",
+      "email1": "ferry@bnpparibas.com",
+      "email1_bounce_message_id": "1a0a989e744726cc",
+      "email1_sent_message_id": "1a0a988ffaa286ba",
+      "email1_thread_id": "1a0a988ffaa286ba",
+      "email2": "gobi.jules-ferry@bnpparibas.com",
+      "evidence_count": 16,
+      "group": "BNP Paribas",
+      "idempotency_key": "BANK-077|gmail|email2_fallback|gobi.jules-ferry@bnpparibas.com",
+      "linkedin_action_started": false,
+      "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
+      "name": "Gobi Jules Ferry",
+      "pattern": "first.last",
+      "status": "PENDING"
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -12040,7 +12277,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:38:14.499+02:00",
+  "updated_at": "2026-09-16T11:50:56+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -12200,7 +12437,7 @@
     "completed_at": "2026-09-16T11:38:14.499+02:00"
   },
   "email_inventory_2026_09_16": {
-    "checked_at": "2026-09-16T11:38:14.499+02:00",
+    "checked_at": "2026-09-16T11:50:56+02:00",
     "window": {
       "start": "2026-09-16T08:20:00+02:00",
       "end": "2026-09-17T08:20:00+02:00"
@@ -12214,8 +12451,9 @@
       "combined": 65
     },
     "delivery": {
-      "email2_hard_bounces_confirmed": 13,
-      "email2_outlook_fallbacks_pending_outcome": 4
+      "email2_hard_bounces_confirmed": 16,
+      "email2_outlook_fallbacks_pending_outcome": 4,
+      "email1_hard_bounces_confirmed": 1
     },
     "counter_rule": "INVALID_EMAIL1_OR_EMAIL2_SKIPPED_BEFORE_SEND_COUNTS_ZERO; SENT_THEN_BOUNCED_COUNTS_AS_PROVIDER_OUTBOUND",
     "invalid_skipped_without_external_send": 0,
