@@ -12985,10 +12985,10 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "outlook_classification_last": {
-    "checked_at": "2026-09-16T22:22:57+02:00",
+    "checked_at": "2026-09-16T23:22:53+02:00",
     "policy_version": "2.0",
     "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_222257",
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_232253",
     "previous_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA",
     "previous_cursor_received_at": "2026-09-16T19:09:05Z",
     "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA",
@@ -13028,9 +13028,9 @@
     "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
   },
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-16T22:22:57+02:00",
+    "checked_at": "2026-09-16T23:22:53+02:00",
     "policy_version": "2.0",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_222257",
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_232253",
     "previous_cursor": "2026-09-16T19:09:05Z",
     "cursor_advanced_to": "2026-09-16T19:09:05Z",
     "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA",
@@ -14286,7 +14286,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T22:37:17+02:00",
+  "updated_at": "2026-09-16T23:22:53+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
