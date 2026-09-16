@@ -1994,6 +1994,15 @@
       "reason": "HUMAN_REPLY_REDIRECTION",
       "return_message_id": "1a0aa1b4f83e1c0c",
       "stopped_at": "2026-09-16T14:05:30+02:00"
+    },
+    {
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "channel": "all",
+      "contact_id": "BANK-215",
+      "reason": "HUMAN_REPLY_NEUTRAL_LINKEDIN",
+      "return_message_id": "linkedin:2026-09-16T12:12:BANK-215",
+      "stopped_at": "2026-09-16T15:01:52+02:00"
     }
   ],
   "email_sequence_suspensions": [
@@ -11058,6 +11067,23 @@
         "user_followup_summary": "Yann remercie et demande s’il connaît des managers de l’équipe.",
         "user_followup_timezone_attested": false,
         "thread_id": "2-MDUyZTMxMzEtMTQxNi00ZDQ2LTlhYjMtMzUwNTk0NmFhYmVjXzEwMA=="
+      },
+      {
+        "classification": "HUMAN_REPLY_NEUTRAL",
+        "contact_id": "BANK-215",
+        "displayed_reply_time": "12:12",
+        "displayed_timezone_attested": false,
+        "name": "Dorian Beuscart",
+        "observed_at": "2026-09-16T15:01:52+02:00",
+        "profile_url": "https://www.linkedin.com/in/dorian-beuscart-8197a250/",
+        "reply_key": "BANK-215|linkedin|human_reply|2026-09-16T12:12",
+        "reply_summary": "Indique être actuellement en mission comme indépendant sur un rôle de PO/PM Data & IA et conserver le contact pour une éventuelle collaboration future comme indépendant.",
+        "sequence_effect": "STOP_ALL_LINKEDIN_AND_EMAIL_FOLLOWUPS",
+        "user_followup_displayed_time": "12:14",
+        "user_followup_present": true,
+        "user_followup_summary": "Yann remercie Dorian et lui souhaite une bonne journée.",
+        "user_followup_timezone_attested": false,
+        "thread_id": "2-NTU1YTdhMjItODU4OC00OTZlLWE5NzEtNDY4ODhhOWEwMGZhXzEwMA=="
       }
     ],
     "interactive_preflight_last": {
@@ -11597,44 +11623,25 @@
     },
     "last_preflight_at": "2026-09-16T09:52:56+02:00",
     "last_preflight_result": "COMPLETED_6_OF_6_SENT_CONFIRMED",
-    "last_reconciled_at": "2026-09-16T10:14:52+02:00",
+    "last_reconciled_at": "2026-09-16T15:01:52+02:00",
     "last_scheduled_control": {
       "authenticated": true,
-      "blocker": null,
-      "browser_pages_closed": 1,
-      "browser_pages_opened": 1,
-      "checked_at": "2026-09-16T09:52:56+02:00",
-      "deferred_openings": [],
+      "blocker": "AUTHORITATIVE_REGISTRY_CSV_EMPTY",
+      "checked_at": "2026-09-16T15:01:52+02:00",
       "external_actions_taken": 0,
-      "followups_due": 3,
-      "invitations_held_for_email2": [
-        "BANK-319",
-        "BANK-329",
-        "BANK-326"
-      ],
-      "invitations_prepared": 0,
-      "mode": "READ_CLASSIFY_PREPARE",
+      "mode": "READ_CLASSIFY_ONLY",
       "new_acceptances": 0,
       "new_human_refusals": 0,
-      "new_human_replies": 0,
+      "new_human_replies": 1,
       "new_non_campaign_connections": 0,
-      "old_unread_outside_campaign": 3,
-      "pending_refusal_thank_you": 0,
-      "policy_sha": "39a5904faf8a13aeef17ebcddfc683a616faf5db",
+      "campaign_reply_contact_id": "BANK-215",
+      "invitations_prepared": 0,
+      "invitations_sent": 0,
+      "policy_sha": "9647b0d5f407e85864773380d5972d1b54b699a5",
       "policy_version": "2.0",
-      "ready_followups": [
-        "BANK-112",
-        "BANK-215",
-        "BANK-236"
-      ],
-      "ready_openings": [
-        "BANK-066",
-        "BANK-144",
-        "BANK-052"
-      ],
-      "registry_email2_columns_checked": true,
-      "result": "NO_CHANGE_SIX_ACTIONS_READY_THREE_INVITATIONS_HELD_EMAIL2",
-      "trace_id": "LINKEDIN_CONTROL_20260916_095256"
+      "registry_rows": 0,
+      "result": "HUMAN_REPLY_CLASSIFIED_SEQUENCE_CLOSED_EXTERNAL_WRITES_BLOCKED_EMPTY_REGISTRY",
+      "trace_id": "LINKEDIN_CONTROL_20260916_150152"
     },
     "non_campaign_connections_observed": [
       {
@@ -11762,13 +11769,17 @@
           "canonical_url": true,
           "checked_at": "2026-09-16T09:52:56+02:00",
           "first_degree_relation": true,
-          "no_human_reply": true,
-          "thread_has_initial_message": true
+          "no_human_reply": false,
+          "thread_has_initial_message": true,
+          "last_checked_at": "2026-09-16T15:01:52+02:00"
         },
         "sent_confirmed_at": "2026-09-16T10:14:00+02:00",
         "send_proof": "Relance visible dans le fil LinkedIn exact de Dorian Beuscart, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
         "displayed_send_time": null,
-        "displayed_send_time_note": "Aucune heure d’envoi LinkedIn lisible dans la preuve DOM; heure exacte non inventée."
+        "displayed_send_time_note": "Aucune heure d’envoi LinkedIn lisible dans la preuve DOM; heure exacte non inventée.",
+        "sequence_closed_after_human_reply": true,
+        "closed_at": "2026-09-16T15:01:52+02:00",
+        "close_reason": "HUMAN_REPLY_NEUTRAL"
       },
       {
         "channel": "linkedin",
@@ -11948,6 +11959,15 @@
         "reason": "HUMAN_REPLY_REDIRECTION_ON_EMAIL",
         "return_message_id": "1a0aa1b4f83e1c0c",
         "stopped_at": "2026-09-16T14:05:30+02:00"
+      },
+      {
+        "all_future_followups_cancelled": true,
+        "all_future_email_followups_cancelled": true,
+        "all_future_linkedin_followups_cancelled": true,
+        "channel": "all",
+        "contact_id": "BANK-215",
+        "reason": "HUMAN_REPLY_NEUTRAL",
+        "stopped_at": "2026-09-16T15:01:52+02:00"
       }
     ],
     "standing_send_authorization": {
@@ -12014,12 +12034,12 @@
       }
     },
     "last_reconciliation": {
-      "checked_at": "2026-09-16T11:08:08+02:00",
+      "checked_at": "2026-09-16T15:01:52+02:00",
       "new_acceptances": 0,
       "new_human_replies": 1,
-      "contact_id": "BANK-236",
+      "contact_id": "BANK-215",
       "result": "HUMAN_REPLY_CLASSIFIED_SEQUENCE_CLOSED",
-      "proof": "Fil LinkedIn exact: réponse entrante affichée à 10:35, suivie d’une réponse manuelle de Yann affichée à 10:45; aucun autre non-lu de campagne."
+      "proof": "Fil LinkedIn exact : réponse entrante affichée à 12:12, suivie d’une réponse manuelle de Yann affichée à 12:14. Page Relations triée par Ajouts récents : aucune nouvelle relation de campagne observée depuis le dernier contrôle."
     }
   },
   "manual_request_follow_up_policy": {
@@ -13322,7 +13342,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T14:50:09+02:00",
+  "updated_at": "2026-09-16T15:01:52+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
