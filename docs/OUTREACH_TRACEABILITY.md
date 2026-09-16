@@ -2727,3 +2727,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Fenêtre d’action : contrôle après 17 h 30 ; aucune relance, aucun message initial et aucune invitation autorisés.
 - Blocage conservé : `AUTHORITATIVE_REGISTRY_CSV_EMPTY` ; le connecteur GitHub retourne le fichier `data/contacts_bancaires.csv` vide malgré le SHA `794748f7af06456955cf5b2ffff760cf3097c060`.
 - État persistant : commit `bc2670df1973b3001027a00e0ce6f5829f788b57`.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB57E1A606042 -->
+### 2026-09-16 19:51:23 Europe/Paris — Gmail `1a0ab57e1a606042`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab57e1a606042:message_added`.
+- Fil : `1a0ab57e1a606042` ; historique source : `9112108` ; observé à `2026-09-16T17:51:05.191898Z`.
+- Expéditeur : `momentum@libertywebi.com` ; objet : « (LIVE) on démarre le jour 4 ! ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab57e1a606042|1a0ab57e1a606042`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; invitation marketing Momentum à rejoindre un live, sans identité, fil ou retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `215c63f651756591ee5352aeaea785866a0d6c58`.
