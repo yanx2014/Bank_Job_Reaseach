@@ -3002,3 +3002,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Preuve : message Gmail réel et fil unique lus intégralement ; notification sociale automatique Facebook classée Social, sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
 - Persistance : état `1d2158e1444fd133351e369285668459e6b869bf` ; métriques `5f7eddaab691d6c8f9fba74a36e182acaeaab166`.
+
+<!-- LINKEDIN_CONTROL_20260916_223717 -->
+### 2026-09-16 22:37:17 Europe/Paris — contrôle LinkedIn
+
+- Session authentifiée : Yann-Emmanuel Brou.
+- Mode : `READ_CLASSIFY_ONLY_AFTER_DAILY_CUTOFF`.
+- Messagerie : aucune nouvelle réponse humaine de campagne ; le seul non-lu récent visible est sponsorisé et hors campagne.
+- Relations : aucune nouvelle acceptation datée du 16 septembre ; les connexions les plus récentes restent datées du 15 septembre.
+- FU1 : BANK‑206, BANK‑213, BANK‑175 et BANK‑235 restent dues, sans réponse ni relance déjà envoyée, et reportées au 17 septembre à 08 h 30.
+- Invitations : aucune préparée ou envoyée ; `data/contacts_bancaires.csv` retourne encore un contenu vide via le connecteur (blob `794748f7af06456955cf5b2ffff760cf3097c060`).
+- Action externe : aucune.
+- Persistance : état `b372efb9d4027eee7c99365b6848785c00a84e32` ; métriques `2c5528ac6cbee141fb93dc7592c11e01e122ca34`.
