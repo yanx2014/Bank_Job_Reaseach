@@ -6247,6 +6247,23 @@
         "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
         "sent_folder_confirmed": true,
         "attachment_verified": true
+      },
+      {
+        "idempotency_key": "BANK-204|outlook|initial_email|achraf.boumghait-chergui@bpce.fr",
+        "lock_key": "BANK-204|outlook|initial_email|achraf.boumghait-chergui@bpce.fr",
+        "contact_id": "BANK-204",
+        "name": "Achraf BOUMGHAIT CHERGUI",
+        "recipient": "achraf.boumghait-chergui@bpce.fr",
+        "channel": "outlook",
+        "sequence_step": "email2_primary",
+        "email_source": "email2_primary",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-16T09:37:27Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptgAAAA",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptgAAAA",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true
       }
     ],
     "email_initial_locks": [
@@ -9095,10 +9112,15 @@
         "channel": "outlook",
         "sequence_step": "email2_primary",
         "email_source": "email2_primary",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-16T11:37:20.831+02:00",
-        "lease_expires_at": "2026-09-16T11:47:20.831+02:00",
-        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+        "lease_expires_at": null,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "sent_at": "2026-09-16T09:37:27Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptgAAAA",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptgAAAA",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true
       }
     ],
     "key_fields": [
@@ -12018,7 +12040,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:37:20.831+02:00",
+  "updated_at": "2026-09-16T11:37:30.383+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -12072,11 +12094,11 @@
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
     "gmail_sent_confirmed": 50,
-    "outlook_sent_confirmed": 14,
-    "combined_sent_confirmed": 64,
+    "outlook_sent_confirmed": 15,
+    "combined_sent_confirmed": 65,
     "invalid_skipped_without_external_send": 0,
     "counter_rule": "COUNT_SENT_CONFIRMED_ONLY; INVALID_SKIPPED_NO_EXTERNAL_ACTION_COUNTS_ZERO",
-    "reconciled_at": "2026-09-16T11:37:12.767+02:00"
+    "reconciled_at": "2026-09-16T11:37:30.383+02:00"
   },
   "email_counter_policy": {
     "count_sent_confirmed_outbound": true,
@@ -12149,29 +12171,29 @@
       "combined": 50
     },
     "status": "IN_PROGRESS",
-    "session_new_initials_confirmed": 14,
-    "current_action_key": "BANK-204|outlook|initial_email|achraf.boumghait-chergui@bpce.fr",
-    "current_action_lease_expires_at": "2026-09-16T11:47:20.831+02:00",
+    "session_new_initials_confirmed": 15,
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "cumulative_initials_after_session": {
       "gmail": 50,
-      "outlook": 14,
-      "combined": 64
+      "outlook": 15,
+      "combined": 65
     },
     "breakdown": {
       "email1_primary_confirmed": 7,
       "email2_fallback_confirmed": 0,
-      "email2_primary_when_email1_blank_confirmed": 7,
+      "email2_primary_when_email1_blank_confirmed": 8,
       "gmail_confirmed": 10,
-      "outlook_confirmed": 4
+      "outlook_confirmed": 5
     },
     "last_initial_action": {
-      "at": "2026-09-16T09:37:10Z",
-      "contact_id": "BANK-203",
+      "at": "2026-09-16T09:37:27Z",
+      "contact_id": "BANK-204",
       "channel": "outlook",
-      "recipient": "abirami.y@bpce.fr",
+      "recipient": "achraf.boumghait-chergui@bpce.fr",
       "result": "SENT_CONFIRMED",
-      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptfAAAA",
-      "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptfAAAA",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptgAAAA",
+      "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptgAAAA",
       "attachment_verified": true,
       "email_source": "email2_primary"
     }
