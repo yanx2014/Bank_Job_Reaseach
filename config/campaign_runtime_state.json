@@ -8134,6 +8134,18 @@
         "uncertain_reconciled_at": "2026-09-16T11:25:00+02:00",
         "confirmed_at": "2026-09-16T09:23:31Z",
         "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
+      },
+      {
+        "lock_key": "BANK-077|gmail|initial_email|ferry@bnpparibas.com",
+        "contact_id": "BANK-077",
+        "name": "Gobi Jules Ferry",
+        "email": "ferry@bnpparibas.com",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T11:25:20.272+02:00",
+        "lease_expires_at": "2026-09-16T11:35:20.272+02:00",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
       }
     ],
     "key_fields": [
@@ -11053,7 +11065,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:25:00+02:00",
+  "updated_at": "2026-09-16T11:25:20.272+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11134,8 +11146,8 @@
     },
     "status": "IN_PROGRESS_AFTER_BANK-076_SENT_RECONCILIATION",
     "session_new_initials_confirmed": 11,
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-077|gmail|initial_email|ferry@bnpparibas.com",
+    "current_action_lease_expires_at": "2026-09-16T11:35:20.272+02:00",
     "cumulative_initials_after_session": {
       "gmail": 26,
       "outlook": 10,
