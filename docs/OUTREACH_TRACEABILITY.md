@@ -2865,3 +2865,18 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab8f10247ed84|1a0ab8f10247ed84`.
 - Preuve : message Gmail réel et fil unique lus intégralement ; confirmation automatique de création de l’alerte emploi BPCE « Analyst », sans identité, fil ni retour lié à la campagne d’approche.
 - Action : aucune réponse, aucun lien ouvert, aucun effet multicanal. État persistant confirmé par le commit `afe0bb8b1ec9ef41321fe53b67bccc4b766323e6` ; métriques confirmées par le commit `2e0f8a72e6c8d672db7b6a64fe7bc425a2ec1f80`.
+
+<!-- GMAIL_WEBHOOK_1A0AB92BD030815B -->
+### 2026-09-16 20:55:30 Europe/Paris — Gmail `1a0ab92bd030815b`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab92bd030815b:message_added`.
+- Fil : `1a0ab92bd030815b` ; historique source et fournisseur : `9113107` ; observé à `2026-09-16T18:55:22.908850Z`.
+- Expéditeur : `notifications@github.com` ; objet : « [yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (dd7536b) ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab92bd030815b|1a0ab92bd030815b`.
+- Preuve Gmail : message réel et fil unique lus intégralement ; notification automatique GitHub Actions sans identité, fil ni retour lié à un contact de campagne.
+- Preuve GitHub : workflow `Synchroniser le CSV vers Excel`, run `35137339499`, job `sync` / `104932885201`, conclusion `failure`, commit `dd7536bed8b195e09a29fd7ebe2187183b941305`.
+- Cause : l’étape `python scripts/migrate_message_template.py` a levé `ValueError: ID 1: corps de 11 mots, attendu entre 90 et 120`. Les étapes de synchronisation CSV vers Excel, de validation et de génération ont été ignorées.
+- Action : aucune réponse Gmail, aucun lien du message ouvert, aucune séquence multicanale modifiée. Incident technique ouvert avec action manuelle requise.
+- Persistance : état `7eefae0b05af1915115acfe7699a60c0e16d0954` ; métriques `5e23491b3e379a03f88b0f9268d3356f29df5c00`.
+
