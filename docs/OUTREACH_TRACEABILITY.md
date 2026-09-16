@@ -3053,3 +3053,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Invitations : les douze candidats autorisés après double rebond restent en file, sans envoi et sans réintégration des trois invitations déjà en attente.
 - Action externe : aucune.
 - Persistance : état `c14311f80c43f50810234f4c3b32d28b2e9ac6e2` ; métriques `349e312e7464810659e63919ff7d551ab6bc0fbb`.
+
+
+<!-- LINKEDIN_CONTROL_20260917_005223 -->
+### 2026-09-17 00:52:23 Europe/Paris — contrôle LinkedIn
+
+- Session authentifiée : Yann-Emmanuel Brou.
+- Mode : `READ_CLASSIFY_ONLY_OUTSIDE_ACTION_WINDOW`.
+- Messagerie : aucun nouveau message humain de campagne ; les non-lus sont sponsorisés ou antérieurs à la campagne.
+- Relations : aucune acceptation de campagne datée du 16 ou du 17 septembre ; les connexions les plus récentes restent datées du 15 septembre et sont déjà classées.
+- FU1 : BANK‑206, BANK‑213, BANK‑175 et BANK‑235 restent dédupliquées et reportées au 17 septembre à 08 h 30.
+- Invitations : les douze candidats autorisés après double rebond restent en file, sans envoi ni réintégration des trois invitations déjà en attente.
+- Action externe : aucune.
+- Persistance : état `13908dff1a83be077850337df14a751b639fae39` ; métriques `3640a806648aecca68d5051b2829db86f44ca787`.
