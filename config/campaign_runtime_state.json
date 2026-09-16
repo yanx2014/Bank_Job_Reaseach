@@ -10958,7 +10958,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:20:10.162+02:00",
+  "updated_at": "2026-09-16T11:20:12.400+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11037,9 +11037,15 @@
       "outlook": 4,
       "combined": 25
     },
-    "status": "STOPPED_SEND_UNCERTAIN",
+    "status": "STOPPED_BANK-074_SEND_UNCERTAIN",
     "session_new_initials_confirmed": 4,
     "current_action_key": null,
-    "current_action_lease_expires_at": "2026-09-16T11:30:00.837+02:00"
+    "current_action_lease_expires_at": null,
+    "completed_at": "2026-09-16T11:20:12.400+02:00",
+    "cumulative_initials_after_session": {
+      "gmail": 21,
+      "outlook": 8,
+      "combined": 29
+    }
   }
 }
