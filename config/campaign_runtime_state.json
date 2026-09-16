@@ -146,8 +146,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9101647",
-    "gmail_last_processed_message_id": "1a0a938ff3e19687",
+    "gmail_last_processed_history_id": "9102870",
+    "gmail_last_processed_message_id": "1a0a9650a8911792",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDtAAAA",
     "outlook_last_processed_received_at": "2026-09-16T06:23:34Z"
@@ -326,14 +326,25 @@
     "unique_email2_total": 117
   },
   "email2_fallback_last_action": {
-    "at": "2026-09-16T10:46:05+02:00",
-    "contact_id": "BANK-144",
+    "at": "2026-09-16T10:46:09+02:00",
+    "result": "13_EMAIL2_HARD_BOUNCES_CLASSIFIED",
+    "contact_ids": [
+      "BANK-002",
+      "BANK-006",
+      "BANK-023",
+      "BANK-026",
+      "BANK-030",
+      "BANK-046",
+      "BANK-047",
+      "BANK-052",
+      "BANK-054",
+      "BANK-066",
+      "BANK-085",
+      "BANK-090",
+      "BANK-144"
+    ],
     "channel": "gmail",
-    "email2": "amos.i@natixis.com",
-    "result": "SENT_CONFIRMED",
-    "message_id": "1a0a96500800f700",
-    "thread_id": "1a0a96500800f700",
-    "attachment_verified": true
+    "linkedin_effect": "AUTHORIZE_OR_CONTINUE_LINKEDIN_AFTER_EMAIL2_HARD_BOUNCE"
   },
   "email2_fallback_policy": {
     "amendment_key": "EMAIL2_FALLBACK_2026_09_15",
@@ -1322,6 +1333,136 @@
       "provider_status": "RECIPIENT_NOT_FOUND",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA",
       "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-002",
+      "email": "areta.elice@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a958482cc08e3",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-006",
+      "email": "gabriel.arnoux@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a959f207a3d15",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-023",
+      "email": "nicole.zannotti-mangamba@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a95c448fb47ee",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-026",
+      "email": "anne.de-limerville@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a95dfe36d7a1d",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-030",
+      "email": "aurelien.clement@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a95f88e9599e8",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-046",
+      "email": "jeandenis.theron@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a9603422142d1",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-047",
+      "email": "jeanmilan.givadinovitch@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a960e7b7a3ff4",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-052",
+      "email": "mouhamadou_gueye@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a9619608fa3ab",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-054",
+      "email": "nicolas.da-silva@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a9624cfc9c2a6",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-066",
+      "email": "yacine.seini@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a962ffe9c6958",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-085",
+      "email": "luke.hill@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a963b34c25cfe",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-090",
+      "email": "olivier.menard@bnpparibas.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a964598003425",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-144",
+      "email": "amos.i@natixis.com",
+      "address_slot": "Email 2",
+      "invalidated_at": "2026-09-16T10:46:09+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.x",
+      "source_message_id": "1a0a9650a8911792",
+      "status": "PERMANENTLY_INVALID"
     }
   ],
   "email_quota_window": {
@@ -2103,52 +2244,33 @@
     }
   ],
   "gmail_classifier_last_run": {
-    "checked_at": "2026-09-16T08:13:18+02:00",
-    "cursor_advanced_to_message_id": "1a0a8c0d7ab18f4a",
+    "checked_at": "2026-09-16T10:46:09+02:00",
+    "previous_cursor_message_id": "1a0a938ff3e19687",
+    "cursor_advanced_to_message_id": "1a0a9650a8911792",
+    "policy_sha": "b55aae9fccfa3b01ca73508fcd688911e7762ad6",
+    "policy_version": "2.0",
+    "new_messages_examined": 27,
+    "self_sent_messages_examined": 14,
+    "new_campaign_related": 13,
+    "new_hard_bounces": 13,
+    "new_email1_hard_bounces": 0,
+    "new_email2_hard_bounces": 13,
+    "new_temporary_bounces": 0,
+    "new_indeterminate": 0,
+    "new_human_replies": 0,
+    "new_human_refusals": 0,
+    "new_redirections_manual_required": 0,
+    "new_auto_replies": 0,
     "email2_fallbacks_created": 0,
-    "excluded_message_ids": [
-      "1a0a8c0d7ab18f4a",
-      "1a0a8be804db9cfe",
-      "1a0a8bd34c197cf2",
-      "1a0a8bb3a47bdcad",
-      "1a0a8baadf42f549",
-      "1a0a8b0fa0df48f0",
-      "1a0a8b0da94a663f",
-      "1a0a89da689c0a76"
-    ],
-    "excluded_non_campaign": 8,
-    "excluded_subjects": [
-      "Agents autonomes, responsabilité introuvable : le paradoxe silencieux qui s’installe au cœur de la cybersécurité",
-      "Nouveaux emplois pour Paris. Postulez maintenant.",
-      "Morning Meeting | Antin Infrastructure Partners | Seb | LVMH | TotalEnergies | Axa mercredi 16 septembre 2026",
-      "📬 Votre colis est en attente depuis 48h",
-      "8 Things You Should Know About Eating Eggs Everyday | Mary Williams in Active Minds Hub",
-      "📅 Programmé à l'instant: Randonnée nature : Cergy / Pontoise (New)",
-      "📅 Programmé à l'instant: Promenade : \"De Ménilmontant à Belleville, lieux insolites\"",
-      "Your Daily Training Reminder"
-    ],
-    "external_messages_sent": 0,
-    "gmail_labels_applied": [],
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
-    "new_auto_replies": 0,
-    "new_campaign_related": 0,
-    "new_email1_hard_bounces": 0,
-    "new_email2_hard_bounces": 0,
-    "new_hard_bounces": 0,
-    "new_human_refusals": 0,
-    "new_human_replies": 0,
-    "new_indeterminate": 0,
-    "new_messages_examined": 8,
-    "new_redirections_manual_required": 0,
-    "new_temporary_bounces": 0,
-    "policy_sha": "39a5904faf8a13aeef17ebcddfc683a616faf5db",
-    "policy_version": "2.0",
-    "previous_cursor_message_id": "1a0a846738cb687d",
     "refusal_thank_you_queued": 0,
     "refusal_thank_you_sent": 0,
-    "result": "EIGHT_NON_CAMPAIGN_MESSAGES_EXCLUDED_BEFORE_WINDOW",
-    "self_sent_messages_examined": 0
+    "external_messages_sent": 0,
+    "gmail_labels_applied": [
+      "Campagne/Rebond permanent"
+    ],
+    "result": "THIRTEEN_EMAIL2_HARD_BOUNCES_CLASSIFIED_AND_LINKEDIN_AUTHORIZED"
   },
   "gmail_daily_reconciliation_scan": {
     "already_processed_campaign_returns": 0,
@@ -2213,24 +2335,45 @@
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "batch_event_count": 1,
+    "batch_event_count": 13,
     "campaign_match": true,
-    "checked_at": "2026-09-15T08:12:16+02:00",
-    "classification_applied": "BOUNCE_DUR",
+    "checked_at": "2026-09-16T10:46:09+02:00",
+    "classification_applied": "BOUNCE_DUR_EMAIL2",
     "contact_ids": [
+      "BANK-002",
+      "BANK-006",
+      "BANK-023",
+      "BANK-026",
+      "BANK-030",
+      "BANK-046",
+      "BANK-047",
+      "BANK-052",
+      "BANK-054",
+      "BANK-066",
+      "BANK-085",
+      "BANK-090",
       "BANK-144"
     ],
     "decision": "CLASSIFIED",
-    "history_id": "9088559",
+    "history_id": "9102870",
     "message_ids": [
-      "1a0a046f7f37407e"
+      "1a0a958482cc08e3",
+      "1a0a959f207a3d15",
+      "1a0a95c448fb47ee",
+      "1a0a95dfe36d7a1d",
+      "1a0a95f88e9599e8",
+      "1a0a9603422142d1",
+      "1a0a960e7b7a3ff4",
+      "1a0a9619608fa3ab",
+      "1a0a9624cfc9c2a6",
+      "1a0a962ffe9c6958",
+      "1a0a963b34c25cfe",
+      "1a0a964598003425",
+      "1a0a9650a8911792"
     ],
-    "observed_at": "2026-09-15T08:12:16+02:00",
-    "result": "1_PERMANENT_BOUNCE_PROCESSED_ONCE",
-    "sequence_effect": "STOP_EMAIL_FOLLOWUPS_FOR_CONTACT_AND_QUEUE_LINKEDIN",
-    "thread_ids": [
-      "1a0a046f7f37407e"
-    ],
+    "observed_at": "2026-09-16T10:46:09+02:00",
+    "result": "13_EMAIL2_PERMANENT_BOUNCES_PROCESSED_ONCE",
+    "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_OR_CONTINUE_LINKEDIN",
     "verification_links_clicked": false
   },
   "gmail_returns_processed": [
@@ -2720,6 +2863,240 @@
       "taxonomy_label": "refus humain explicite",
       "thread_id": "1a0a442bffcd829a",
       "verification_links_clicked": false
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-002",
+      "email": "areta.elice@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a958482cc08e3",
+      "human": false,
+      "message_id": "1a0a958482cc08e3",
+      "name": "Areta ELICE",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-006",
+      "email": "gabriel.arnoux@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a959f207a3d15",
+      "human": false,
+      "message_id": "1a0a959f207a3d15",
+      "name": "Gabriel Arnoux",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-023",
+      "email": "nicole.zannotti-mangamba@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a95c448fb47ee",
+      "human": false,
+      "message_id": "1a0a95c448fb47ee",
+      "name": "Nicole Zannotti Mangamba",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-026",
+      "email": "anne.de-limerville@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a95dfe36d7a1d",
+      "human": false,
+      "message_id": "1a0a95dfe36d7a1d",
+      "name": "Anne de Limerville",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-030",
+      "email": "aurelien.clement@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a95f88e9599e8",
+      "human": false,
+      "message_id": "1a0a95f88e9599e8",
+      "name": "Aurélien CLEMENT",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-046",
+      "email": "jeandenis.theron@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a9603422142d1",
+      "human": false,
+      "message_id": "1a0a9603422142d1",
+      "name": "Jean-Denis Theron",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-047",
+      "email": "jeanmilan.givadinovitch@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a960e7b7a3ff4",
+      "human": false,
+      "message_id": "1a0a960e7b7a3ff4",
+      "name": "Jean-Milan Givadinovitch",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-052",
+      "email": "mouhamadou_gueye@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a9619608fa3ab",
+      "human": false,
+      "message_id": "1a0a9619608fa3ab",
+      "name": "Mouhamadou Gueye",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-054",
+      "email": "nicolas.da-silva@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a9624cfc9c2a6",
+      "human": false,
+      "message_id": "1a0a9624cfc9c2a6",
+      "name": "Nicolas Da Silva",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-066",
+      "email": "yacine.seini@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a962ffe9c6958",
+      "human": false,
+      "message_id": "1a0a962ffe9c6958",
+      "name": "Yacine Seini",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-085",
+      "email": "luke.hill@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a963b34c25cfe",
+      "human": false,
+      "message_id": "1a0a963b34c25cfe",
+      "name": "Luke Hill",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-090",
+      "email": "olivier.menard@bnpparibas.com",
+      "event_id": "gmail_reconciliation:1a0a964598003425",
+      "human": false,
+      "message_id": "1a0a964598003425",
+      "name": "Olivier MENARD",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
+    },
+    {
+      "classification": "BOUNCE_DUR_EMAIL2",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-144",
+      "email": "amos.i@natixis.com",
+      "event_id": "gmail_reconciliation:1a0a9650a8911792",
+      "human": false,
+      "message_id": "1a0a9650a8911792",
+      "name": "Amos .J. I.",
+      "observed_at": "2026-09-16T10:46:09+02:00",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_AUTHORIZE_LINKEDIN",
+      "taxonomy_label": "rebond permanent Email 2",
+      "verification_links_clicked": false,
+      "evidence": {
+        "diagnostic": "Adresse introuvable; retour Gmail 550 5.1.x.",
+        "address_slot": "Email 2"
+      }
     }
   ],
   "idempotency": {
@@ -2736,7 +3113,10 @@
         "sent_at": "2026-09-16T10:32:07+02:00",
         "message_id": "1a0a9583c0e61bdb",
         "thread_id": "1a0a9583c0e61bdb",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a958482cc08e3",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-006",
@@ -2750,7 +3130,10 @@
         "sent_at": "2026-09-16T10:33:55+02:00",
         "message_id": "1a0a959e2d4121d4",
         "thread_id": "1a0a959e2d4121d4",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a959f207a3d15",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-023",
@@ -2765,7 +3148,10 @@
         "message_id": "1a0a95c3778355cd",
         "thread_id": "1a0a95c3778355cd",
         "sent_folder_confirmed": true,
-        "attempts": 2
+        "attempts": 2,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a95c448fb47ee",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-026",
@@ -2779,7 +3165,10 @@
         "sent_at": "2026-09-16T10:38:21+02:00",
         "message_id": "1a0a95ded5dba29b",
         "thread_id": "1a0a95ded5dba29b",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a95dfe36d7a1d",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-030",
@@ -2793,7 +3182,10 @@
         "sent_at": "2026-09-16T10:40:03+02:00",
         "message_id": "1a0a95f7b174d7f0",
         "thread_id": "1a0a95f7b174d7f0",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a95f88e9599e8",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-046",
@@ -2807,7 +3199,10 @@
         "sent_at": "2026-09-16T10:40:49+02:00",
         "message_id": "1a0a9602c7befbad",
         "thread_id": "1a0a9602c7befbad",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a9603422142d1",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-047",
@@ -2821,7 +3216,10 @@
         "sent_at": "2026-09-16T10:41:34+02:00",
         "message_id": "1a0a960d92a6dd2e",
         "thread_id": "1a0a960d92a6dd2e",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a960e7b7a3ff4",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-052",
@@ -2835,7 +3233,10 @@
         "sent_at": "2026-09-16T10:42:18+02:00",
         "message_id": "1a0a9618aaa748ad",
         "thread_id": "1a0a9618aaa748ad",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a9619608fa3ab",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-054",
@@ -2849,7 +3250,10 @@
         "sent_at": "2026-09-16T10:43:04+02:00",
         "message_id": "1a0a9623f3726bd0",
         "thread_id": "1a0a9623f3726bd0",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a9624cfc9c2a6",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-066",
@@ -2863,7 +3267,10 @@
         "sent_at": "2026-09-16T10:43:51+02:00",
         "message_id": "1a0a962f583ad8a4",
         "thread_id": "1a0a962f583ad8a4",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a962ffe9c6958",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-085",
@@ -2877,7 +3284,10 @@
         "sent_at": "2026-09-16T10:44:35+02:00",
         "message_id": "1a0a963a35b32e8b",
         "thread_id": "1a0a963a35b32e8b",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a963b34c25cfe",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-090",
@@ -2891,7 +3301,10 @@
         "sent_at": "2026-09-16T10:45:19+02:00",
         "message_id": "1a0a9644fd231381",
         "thread_id": "1a0a9644fd231381",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a964598003425",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       },
       {
         "contact_id": "BANK-144",
@@ -2905,7 +3318,10 @@
         "sent_at": "2026-09-16T10:46:05+02:00",
         "message_id": "1a0a96500800f700",
         "thread_id": "1a0a96500800f700",
-        "sent_folder_confirmed": true
+        "sent_folder_confirmed": true,
+        "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "bounce_message_id": "1a0a9650a8911792",
+        "delivery_classified_at": "2026-09-16T10:46:09+02:00"
       }
     ],
     "email_followups": [
@@ -7307,7 +7723,12 @@
       "name": "Jean-Denis Theron",
       "source": "gmail_permanent_bounce",
       "source_message_id": "1a09f6694c69d387",
-      "status": "INVITATION_SENT_CONFIRMED"
+      "status": "INVITATION_SENT_CONFIRMED",
+      "email2": "jeandenis.theron@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a9603422142d1",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
     },
     {
       "added_at": "2026-09-14T12:16:00+02:00",
@@ -7317,7 +7738,12 @@
       "name": "Jean-Milan Givadinovitch",
       "source": "gmail_permanent_bounce",
       "source_message_id": "1a09f6ab18f2d025",
-      "status": "INVITATION_SENT_CONFIRMED"
+      "status": "INVITATION_SENT_CONFIRMED",
+      "email2": "jeanmilan.givadinovitch@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a960e7b7a3ff4",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
     },
     {
       "accepted_at": null,
@@ -7331,7 +7757,12 @@
       "name": "Mouhamadou Gueye",
       "source": "gmail_permanent_bounce",
       "source_message_id": "1a0a046e1c211a32",
-      "status": "ACCEPTED_CONFIRMED"
+      "status": "ACCEPTED_CONFIRMED",
+      "email2": "mouhamadou_gueye@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a9619608fa3ab",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
     },
     {
       "added_at": "2026-09-14T17:05:00+02:00",
@@ -7341,7 +7772,12 @@
       "name": "Nicolas Da Silva",
       "source": "gmail_permanent_bounce",
       "source_message_id": "1a0a046ec5892139",
-      "status": "INVITATION_SENT_CONFIRMED"
+      "status": "INVITATION_SENT_CONFIRMED",
+      "email2": "nicolas.da-silva@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a9624cfc9c2a6",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
     },
     {
       "accepted_at": null,
@@ -7354,7 +7790,12 @@
       "name": "Yacine Seini",
       "source": "gmail_permanent_bounce",
       "source_message_id": "1a0a047337e02a4a",
-      "status": "ACCEPTED_CONFIRMED"
+      "status": "ACCEPTED_CONFIRMED",
+      "email2": "yacine.seini@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a962ffe9c6958",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
     },
     {
       "added_at": "2026-09-14T17:05:00+02:00",
@@ -7364,7 +7805,12 @@
       "name": "Luke Hill",
       "source": "gmail_permanent_bounce",
       "source_message_id": "1a0a046e19b95b8f",
-      "status": "INVITATION_SENT_CONFIRMED"
+      "status": "INVITATION_SENT_CONFIRMED",
+      "email2": "luke.hill@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a963b34c25cfe",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
     },
     {
       "added_at": "2026-09-14T17:05:00+02:00",
@@ -7374,7 +7820,12 @@
       "name": "Olivier MENARD",
       "source": "gmail_permanent_bounce",
       "source_message_id": "1a0a04b55d5f12ea",
-      "status": "INVITATION_SENT_CONFIRMED"
+      "status": "INVITATION_SENT_CONFIRMED",
+      "email2": "olivier.menard@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a964598003425",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
     },
     {
       "added_at": "2026-09-15T08:12:16+02:00",
@@ -7384,7 +7835,12 @@
       "profile_url": "https://www.linkedin.com/in/amos-j-i-64821a87/",
       "source": "gmail_permanent_bounce",
       "source_message_id": "1a0a046f7f37407e",
-      "status": "QUEUED_FOR_INVITATION"
+      "status": "QUEUED_FOR_INVITATION",
+      "email2": "amos.i@natixis.com",
+      "email2_bounce_message_id": "1a0a9650a8911792",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
     },
     {
       "added_at": "2026-09-15T08:54:37+02:00",
@@ -7403,7 +7859,12 @@
       "profile_url": "https://www.linkedin.com/in/areta-elice-41881038/details/experience/",
       "source": "gmail_permanent_bounce",
       "source_message_id": "1a08f63aa82b1aee",
-      "status": "QUEUED_FOR_INVITATION"
+      "status": "QUEUED_FOR_INVITATION",
+      "email2": "areta.elice@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a958482cc08e3",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
     },
     {
       "added_at": "2026-09-15T09:49:00+02:00",
@@ -7413,7 +7874,12 @@
       "profile_url": "https://www.linkedin.com/in/gabriel-arnoux/details/experience/",
       "source": "gmail_permanent_bounce",
       "source_message_id": "1a08f639b9881282",
-      "status": "QUEUED_FOR_INVITATION"
+      "status": "QUEUED_FOR_INVITATION",
+      "email2": "gabriel.arnoux@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a959f207a3d15",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
     },
     {
       "added_at": "2026-09-15T12:44:04+02:00",
@@ -7453,6 +7919,48 @@
       "source": "outlook_permanent_bounce",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsUAAAA",
       "status": "EMAIL2_PENDING_BEFORE_LINKEDIN"
+    },
+    {
+      "added_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-023",
+      "email": "nicole.zannotti-mangamba@bnpparibas.com",
+      "name": "Nicole Zannotti Mangamba",
+      "source": "gmail_email2_permanent_bounce",
+      "source_message_id": "1a0a95c448fb47ee",
+      "status": "QUEUED_FOR_INVITATION",
+      "email2": "nicole.zannotti-mangamba@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a95c448fb47ee",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
+    },
+    {
+      "added_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-026",
+      "email": "anne.de-limerville@bnpparibas.com",
+      "name": "Anne de Limerville",
+      "source": "gmail_email2_permanent_bounce",
+      "source_message_id": "1a0a95dfe36d7a1d",
+      "status": "QUEUED_FOR_INVITATION",
+      "email2": "anne.de-limerville@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a95dfe36d7a1d",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
+    },
+    {
+      "added_at": "2026-09-16T10:46:09+02:00",
+      "contact_id": "BANK-030",
+      "email": "aurelien.clement@bnpparibas.com",
+      "name": "Aurélien CLEMENT",
+      "source": "gmail_email2_permanent_bounce",
+      "source_message_id": "1a0a95f88e9599e8",
+      "status": "QUEUED_FOR_INVITATION",
+      "email2": "aurelien.clement@bnpparibas.com",
+      "email2_bounce_message_id": "1a0a95f88e9599e8",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-16T10:46:09+02:00",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED"
     }
   ],
   "late_gmail_bounce_reconciliation_2026_09_14": {
@@ -9126,13 +9634,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Areta ELICE",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:29:00+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:32:07+02:00",
       "sent_message_id": "1a0a9583c0e61bdb",
       "thread_id": "1a0a9583c0e61bdb",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a958482cc08e3",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 1,
@@ -9154,13 +9669,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Gabriel Arnoux",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:33:41+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:33:55+02:00",
       "sent_message_id": "1a0a959e2d4121d4",
       "thread_id": "1a0a959e2d4121d4",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a959f207a3d15",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 2,
@@ -9182,13 +9704,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Nicole Zannotti Mangamba",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:35:46+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:36:56+02:00",
       "sent_message_id": "1a0a95c3778355cd",
       "thread_id": "1a0a95c3778355cd",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a95c448fb47ee",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 1,
@@ -9210,13 +9739,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Anne de Limerville",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:38:15+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:38:21+02:00",
       "sent_message_id": "1a0a95ded5dba29b",
       "thread_id": "1a0a95ded5dba29b",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a95dfe36d7a1d",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 1,
@@ -9238,13 +9774,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Aurélien CLEMENT",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:39:54+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:40:03+02:00",
       "sent_message_id": "1a0a95f7b174d7f0",
       "thread_id": "1a0a95f7b174d7f0",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a95f88e9599e8",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 1,
@@ -9266,13 +9809,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Jean-Denis Theron",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:40:40+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:40:49+02:00",
       "sent_message_id": "1a0a9602c7befbad",
       "thread_id": "1a0a9602c7befbad",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a9603422142d1",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 1,
@@ -9294,13 +9844,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Jean-Milan Givadinovitch",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:41:26+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:41:34+02:00",
       "sent_message_id": "1a0a960d92a6dd2e",
       "thread_id": "1a0a960d92a6dd2e",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a960e7b7a3ff4",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 1,
@@ -9322,13 +9879,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Mouhamadou Gueye",
       "pattern": "first_last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:42:10+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:42:18+02:00",
       "sent_message_id": "1a0a9618aaa748ad",
       "thread_id": "1a0a9618aaa748ad",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a9619608fa3ab",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 1,
@@ -9350,13 +9914,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Nicolas Da Silva",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:42:56+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:43:04+02:00",
       "sent_message_id": "1a0a9623f3726bd0",
       "thread_id": "1a0a9623f3726bd0",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a9624cfc9c2a6",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 1,
@@ -9378,13 +9949,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Yacine Seini",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:43:42+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:43:51+02:00",
       "sent_message_id": "1a0a962f583ad8a4",
       "thread_id": "1a0a962f583ad8a4",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a962ffe9c6958",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 1,
@@ -9406,13 +9984,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Luke Hill",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:44:28+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:44:35+02:00",
       "sent_message_id": "1a0a963a35b32e8b",
       "thread_id": "1a0a963a35b32e8b",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a963b34c25cfe",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 1,
@@ -9434,13 +10019,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Olivier MENARD",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:45:12+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:45:19+02:00",
       "sent_message_id": "1a0a9644fd231381",
       "thread_id": "1a0a9644fd231381",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a964598003425",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 1,
@@ -9462,13 +10054,20 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Amos .J. I.",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "reserved_at": "2026-09-16T10:45:57+02:00",
       "lease_expires_at": null,
       "sent_at": "2026-09-16T10:46:05+02:00",
       "sent_message_id": "1a0a96500800f700",
       "thread_id": "1a0a96500800f700",
-      "sent_folder_confirmed": true
+      "sent_folder_confirmed": true,
+      "email2_status": "PERMANENTLY_INVALID",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_bounce_message_id": "1a0a9650a8911792",
+      "email2_invalidated_at": "2026-09-16T10:46:09+02:00",
+      "classified_at": "2026-09-16T10:46:09+02:00",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 0,
@@ -9748,7 +10347,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:46:05+02:00",
+  "updated_at": "2026-09-16T10:46:09+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
