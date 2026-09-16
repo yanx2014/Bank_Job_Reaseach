@@ -2049,3 +2049,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contrôles immédiatement antérieurs : URL et identité exactes, relation de premier niveau, fil vide, aucune réponse humaine, aucune restriction/CAPTCHA.
 - Preuve après action : message visible dans le fil exact ; éditeur vidé et bouton Envoyer désactivé. Aucune heure d’envoi lisible dans la preuve DOM, donc aucune heure LinkedIn inventée.
 - Résultat : `SENT_CONFIRMED`. Action externe comptée une seule fois. État persistant : bc7561c1b1f9ae7333fea4694b64b3cbf6af13ec.
+
+
+## 2026-09-16 10:12 Europe/Paris — Envoi LinkedIn confirmé BANK-052
+
+- Destinataire exact : BANK-052 — Mouhamadou Gueye — https://www.linkedin.com/in/mouhamadou-gueye-77657163/
+- Étape : message initial LinkedIn.
+- Contrôles immédiatement antérieurs : URL et identité exactes, relation de premier niveau, fil vide, aucune réponse humaine, aucune restriction/CAPTCHA.
+- Preuve après action : message visible dans le fil exact ; éditeur vidé et bouton Envoyer désactivé. Aucune heure d’envoi lisible dans la preuve DOM, donc aucune heure LinkedIn inventée.
+- Résultat : `SENT_CONFIRMED`. Action externe comptée une seule fois. État persistant : 21410e37c4946fb2020f64a2175b8cd8f6390aa7.
