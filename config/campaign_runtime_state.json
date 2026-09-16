@@ -2751,6 +2751,16 @@
         "message_id": "1a0a959e2d4121d4",
         "thread_id": "1a0a959e2d4121d4",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-023",
+        "channel": "gmail",
+        "email": "nicole.zannotti-mangamba@bnpparibas.com",
+        "lock_key": "BANK-023|email|email2_fallback|nicole.zannotti-mangamba@bnpparibas.com",
+        "sequence_step": "email2_fallback",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T10:35:46+02:00",
+        "lease_expires_at": "2026-09-16T10:45:46+02:00"
       }
     ],
     "email_followups": [
@@ -9008,7 +9018,7 @@
       "sent_folder_confirmed": true
     },
     {
-      "attempts": 0,
+      "attempts": 1,
       "channel": "gmail",
       "confidence": "Forte",
       "contact_id": "BANK-023",
@@ -9027,7 +9037,9 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Nicole Zannotti Mangamba",
       "pattern": "first.last",
-      "status": "EMAIL2_READY_LINKEDIN_CONTINUES"
+      "status": "RESERVED",
+      "reserved_at": "2026-09-16T10:35:46+02:00",
+      "lease_expires_at": "2026-09-16T10:45:46+02:00"
     },
     {
       "attempts": 0,
@@ -9527,7 +9539,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:33:55+02:00",
+  "updated_at": "2026-09-16T10:35:46+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -9541,9 +9553,9 @@
       "outlook": 0,
       "combined": 2
     },
-    "current_action_key": null,
-    "status": "IN_PROGRESS",
+    "current_action_key": "BANK-023|email|email2_fallback|nicole.zannotti-mangamba@bnpparibas.com",
+    "status": "EMAIL2_RESERVED",
     "session_new_initials_confirmed": 2,
-    "current_action_lease_expires_at": null
+    "current_action_lease_expires_at": "2026-09-16T10:45:46+02:00"
   }
 }
