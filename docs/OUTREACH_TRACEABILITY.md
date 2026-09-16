@@ -2903,3 +2903,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Action externe : aucune, l’arrêt quotidien de 17:30 étant dépassé.
 - Persistance : état `b92238722d58ddbbe43e5cdbc885116e97009482` ; métriques `a73ef406acc4967f62320a1c7db32a658326e704`.
 
+
+<!-- GMAIL_WEBHOOK_1A0ABA5C68E039F9 -->
+### 2026-09-16 21:19:24 Europe/Paris — Gmail `1a0aba5c68e039f9`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aba5c68e039f9:message_added`.
+- Fil : `1a0aba5c68e039f9` ; historique source et fournisseur : `9113549` ; observé à `2026-09-16T19:16:11.048804Z`.
+- Expéditeur : `info@allovoisins.com` ; objet : « Demande de ménage par Fabienne (à 8km, à Sèvres ) : Je suis en cours de création de ma conciergerie et je suis à la recherche de femmes de ménage sur le... ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0aba5c68e039f9|1a0aba5c68e039f9`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; alerte automatique AlloVoisins classée Updates/Spam, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
+- Persistance : état `5e65e750051ae7f48ce1add6e7231f8a92200db8` ; métriques `56820f49308b6b3846e5e3511cdec5d833f9ee3a`.
+
