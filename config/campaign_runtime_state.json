@@ -164,83 +164,127 @@
     "outlook_last_processed_received_at": "2026-09-16T12:34:55Z"
   },
   "daily_closure_last": {
-    "all_outbound_email": {
-      "breakdown": {
-        "candidate_followups": 16,
-        "initials": 100,
-        "refusal_thank_you": 2
-      },
-      "combined": 118,
-      "gmail": 58,
-      "outlook": 60
+    "checked_at": "2026-09-16T16:43:55+02:00",
+    "policy_version": "2.0",
+    "policy_sha": "9647b0d5f407e85864773380d5972d1b54b699a5",
+    "result": "CLOSED_WITH_OUTLOOK_DUPLICATE_INCIDENT_AND_REGISTRY_CONNECTOR_READ_BLOCKER",
+    "window": {
+      "start": "2026-09-16T08:20:00+02:00",
+      "end": "2026-09-17T08:20:00+02:00"
     },
-    "checked_at": "2026-09-15T16:52:29.548+02:00",
-    "delivery": {
-      "automatic_absences_gmail": 2,
-      "automatic_absences_outlook": 2,
-      "hard_bounces_gmail": 3,
-      "hard_bounces_outlook": 4,
-      "outlook_indeterminate": 4,
-      "temporary_bounces_gmail": 1,
-      "temporary_bounces_outlook": 5
-    },
-    "gmail_non_campaign_ignored": [
-      {
-        "from": "hello@gojiberry-news.com",
-        "message_id": "1a0a58630fd88d25",
-        "subject": "Get a Free Outbound Strategy Session"
+    "registry": {
+      "path": "data/contacts_bancaires.csv",
+      "blob_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
+      "connector_content_chars": 0,
+      "status": "READ_AMBIGUOUS_EMPTY_CONTENT_DESPITE_PRIOR_500_CONTACT_RESTORE_PROOF",
+      "last_verified_restore": {
+        "row_count": 500,
+        "column_count": 56,
+        "email2_nonblank": 118
       }
-    ],
+    },
     "initial_email": {
-      "combined_confirmed": 100,
-      "combined_limit": 100,
-      "gap": 0,
-      "gmail_confirmed": 50,
-      "gmail_limit": 50,
-      "outlook_confirmed": 50,
-      "outlook_limit": 50,
-      "status": "COMPLETED"
+      "logical_unique_actions": {
+        "gmail": 99,
+        "outlook": 100,
+        "combined": 199
+      },
+      "address_slot_breakdown": {
+        "email1": 130,
+        "email2_fallback_after_email1_hard_bounce": 18,
+        "email2_primary_when_email1_blank": 51
+      },
+      "provider_copies": {
+        "gmail": 99,
+        "outlook": 185,
+        "combined": 284
+      },
+      "outlook_duplicate_incident": {
+        "affected_unique_recipients": 85,
+        "copies_for_affected_recipients": 170,
+        "excess_duplicate_copies": 85
+      },
+      "remaining_under_exceptional_caps": {
+        "gmail": 1,
+        "outlook": 0,
+        "combined": 1
+      }
+    },
+    "other_email_outbound": {
+      "candidate_followups": {
+        "gmail_fu1": 6,
+        "outlook_fu1": 0,
+        "fu2": 0
+      },
+      "refusal_thank_you": {
+        "gmail": 1,
+        "outlook": 0
+      },
+      "manual_or_personal_replies_gmail": 4,
+      "provider_total_outbound": {
+        "gmail": 110,
+        "outlook": 185
+      }
+    },
+    "returns": {
+      "human_email_replies": 3,
+      "redirections_manual_required": [
+        "BANK-148",
+        "BANK-304",
+        "BANK-156"
+      ],
+      "human_refusals": 0,
+      "automatic_absences": 0,
+      "permanent_bounces": {
+        "gmail_email1": 1,
+        "gmail_email2": 28,
+        "outlook": 0
+      },
+      "temporary_bounces": {
+        "gmail": 0,
+        "outlook": 0
+      },
+      "indeterminate_outlook": [
+        "BANK-447",
+        "BANK-326",
+        "BANK-302"
+      ]
     },
     "linkedin": {
-      "already_classified_non_campaign_connection": "Anass Barrahhou",
-      "authenticated_as": "Yann-Emmanuel Brou",
-      "browser_page_closed": true,
-      "email2_held_invitations": 3,
-      "followups_fu1": 3,
-      "invitations": 0,
-      "live_checked_at": "2026-09-15T16:54:27.054+02:00",
-      "new_acceptances": 0,
-      "new_human_replies": 0,
-      "opening": 1,
-      "prepared_actions": 4,
-      "scheduled_mode": "READ_CLASSIFY_PREPARE_ONLY"
+      "invitations_sent_today": 0,
+      "acceptances_detected_today": 0,
+      "initial_messages_sent_confirmed": 3,
+      "fu1_sent_confirmed": 3,
+      "fu2_sent_confirmed": 0,
+      "human_replies_today": [
+        "BANK-236",
+        "BANK-215"
+      ],
+      "last_live_check_at": "2026-09-16T16:05:00+02:00",
+      "last_live_check_result": "NO_CHANGE"
     },
-    "metric_corrections": [
-      {
-        "field": "today.email_sent_outlook",
-        "from": 59,
-        "reason": "reconciled component counters: 50 initials + 8 follow-ups + 2 refusal thank-yous",
-        "to": 60
-      }
-    ],
-    "pending": {
-      "candidate_followups_due": 0,
-      "manual_request_followups": 0,
-      "next_candidate_followup_due_at": "2026-09-16T12:31:35+02:00",
-      "refusal_thank_you": 0
+    "campaign_population": {
+      "total_contacts": 500,
+      "unique_contacts_approached": 421,
+      "contacts_remaining_to_approach": 79,
+      "source": "PRE_RUN_304_PLUS_117_MANIFEST_CONTACTS"
     },
-    "policy_sha": "39facc550e4bc2749242d5e12dafb6166eb8947d",
-    "policy_version": "2.0",
-    "replies": {
-      "gmail_human": 3,
-      "linkedin_human_cumulative": 2,
-      "outlook_human": 2,
-      "total_human_email": 5
+    "idempotency": {
+      "reserved_orphan_locks": 0,
+      "duplicate_action_keys_detected": 0,
+      "provider_duplicate_incident": "85_OUTLOOK_RECIPIENTS_TWO_DISTINCT_MESSAGES_EACH"
     },
-    "result": "DAILY_INITIAL_EMAIL_TARGET_COMPLETED_LINKEDIN_BATCH_PREPARED",
-    "window": {
-      "end": "2026-09-16T08:20:00+02:00",
-      "start": "2026-09-15T08:20:00+02:00"
+    "latest_provider_checks": {
+      "gmail_recent_inbound": "NO_NEW_CAMPAIGN_MESSAGE_AFTER_16_34",
+      "outlook_after_cursor": "NO_NEW_MESSAGE_AFTER_2026-09-16T12:34:55Z",
+      "gmail_sent_folder_count": 110,
+      "outlook_sent_folder_count": 185
+    },
+    "next_actions": {
+      "no_more_initials_today": true,
+      "linkedin_new_actions_suspended_after_duplicate_incident": true,
+      "next_email_followup_due_at": "2026-09-18T16:01:02+02:00",
+      "stop_new_initials_after": "2026-09-17T17:30:00+02:00"
     }
   },
   "daily_reconciliation_last": {
@@ -10464,106 +10508,25 @@
     "stop_if_github_persistence_fails": true
   },
   "initial_email_quota_window": {
-    "combined_initial_confirmed": 35,
-    "combined_limit": 100,
-    "excludes": [
-      "FU1",
-      "FU2",
-      "refusal_thank_you",
-      "personal_replies",
-      "copies",
-      "other_outbound"
-    ],
-    "gmail_initial_confirmed": 26,
-    "gmail_limit": 50,
-    "outlook_initial_confirmed": 9,
-    "outlook_limit": 50,
-    "proof": {
-      "gmail_initial_message_ids": [
-        "1a0a4175756c9c01",
-        "1a0a41a59ec7340d",
-        "1a0a455b6032c26e",
-        "1a0a4565fccc8109",
-        "1a0a4570b511176d",
-        "1a0a457afdac8a49",
-        "1a0a45855efbe08e",
-        "1a0a458f82deb730",
-        "1a0a459a05ffbe76",
-        "1a0a45a479610c5a",
-        "1a0a45aecfe7fabd",
-        "1a0a45b98d6e083e",
-        "1a0a45c3b4e42c6a",
-        "1a0a45cdfbf6b168",
-        "1a0a45d83e764e3a",
-        "1a0a45e27e0c471b",
-        "1a0a45ecd5545f96",
-        "1a0a45f74ddf98cc",
-        "1a0a460184c67de1",
-        "1a0a460bd104e189"
-      ],
-      "outlook_initial_message_ids": [
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpshAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsiAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpskAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpslAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsnAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsoAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpspAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsqAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsrAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpssAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsuAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsvAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpswAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsxAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsyAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpszAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps0AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps1AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps2AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps3AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps5AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps6AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps7AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps9AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps_AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps-AAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptAAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptBAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptCAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptDAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptFAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptGAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptHAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptIAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptJAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptKAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptLAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptMAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptOAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptPAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptQAAAA",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA"
-      ]
-    },
-    "reconciled_at": "2026-09-16T09:20:09Z",
-    "remaining": {
-      "gmail": 24,
-      "outlook": 41,
-      "combined": 65
-    },
-    "reset_time": "08:20",
-    "timezone": "Europe/Paris",
+    "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
-    "window_start": "2026-09-16T08:20:00+02:00"
+    "timezone": "Europe/Paris",
+    "reset_time": "08:20",
+    "gmail_limit": 100,
+    "outlook_limit": 100,
+    "combined_limit": 200,
+    "gmail_initial_confirmed": 99,
+    "outlook_initial_confirmed": 100,
+    "combined_initial_confirmed": 199,
+    "remaining": {
+      "gmail": 1,
+      "outlook": 0,
+      "combined": 1
+    },
+    "exceptional_double_quota": true,
+    "counter_rule": "UNIQUE_INITIAL_ACTIONS_ONLY; FU1_FU2_REFUSAL_THANKS_PERSONAL_REPLIES_AND_DUPLICATE_COPIES_EXCLUDED",
+    "provider_discrepancy": "OUTLOOK_85_EXCESS_DUPLICATE_COPIES",
+    "reconciled_at": "2026-09-16T16:43:55+02:00"
   },
   "invalid_email_queue": [
     {
@@ -13615,33 +13578,46 @@
   "sequence_monitoring_end": "2026-09-30T17:30:00+02:00",
   "timezone": "Europe/Paris",
   "today": {
-    "date": "2026-09-15",
-    "email_followups_sent_gmail": 8,
-    "email_followups_sent_outlook": 8,
-    "email_initial_sent_gmail": 50,
-    "email_initial_sent_outlook": 50,
-    "email_sent_gmail": 58,
-    "email_sent_outlook": 60,
-    "gmail_automatic_absences_confirmed": 2,
-    "gmail_hard_bounces_confirmed": 3,
-    "gmail_human_refusals_confirmed": 2,
-    "gmail_human_replies_confirmed": 4,
-    "gmail_redirections_confirmed": 2,
-    "gmail_temporary_bounces_confirmed": 1,
-    "linkedin_acceptances_confirmed": 3,
-    "linkedin_calls_scheduled": 0,
-    "linkedin_human_replies_confirmed": 0,
-    "linkedin_initial_messages_sent": 0,
-    "linkedin_invitations_sent": 4,
-    "outlook_automatic_absences_confirmed": 2,
-    "outlook_hard_bounces_confirmed": 4,
-    "outlook_human_replies_confirmed": 2,
-    "outlook_indeterminate_delivery_failures": 13,
-    "outlook_temporary_bounces_confirmed": 5,
-    "refusal_thank_you_sent_outlook": 2,
-    "unique_contacts_approached": 100
+    "date": "2026-09-16",
+    "email_initial_actions_gmail": 99,
+    "email_initial_actions_outlook": 100,
+    "email_initial_actions_combined": 199,
+    "email_initial_email1": 130,
+    "email_initial_email2_fallback_after_email1_hard_bounce": 18,
+    "email_initial_email2_primary_when_email1_blank": 51,
+    "provider_initial_copies_gmail": 99,
+    "provider_initial_copies_outlook": 185,
+    "provider_initial_copies_combined": 284,
+    "email_followups_sent_gmail": 6,
+    "email_followups_sent_outlook": 0,
+    "refusal_thank_you_sent_gmail": 1,
+    "refusal_thank_you_sent_outlook": 0,
+    "manual_or_personal_replies_sent_gmail": 4,
+    "email_outbound_total_gmail": 110,
+    "email_outbound_total_outlook": 185,
+    "gmail_hard_bounces_confirmed": 29,
+    "gmail_email1_hard_bounces_confirmed": 1,
+    "gmail_email2_hard_bounces_confirmed": 28,
+    "outlook_hard_bounces_confirmed": 0,
+    "outlook_temporary_bounces_confirmed": 0,
+    "outlook_indeterminate_delivery_failures": 3,
+    "automatic_absences_confirmed": 0,
+    "human_replies_email": 3,
+    "human_redirections_email": 3,
+    "human_refusals_email": 0,
+    "linkedin_invitations_sent": 0,
+    "linkedin_acceptances_confirmed": 0,
+    "linkedin_initial_messages_sent": 3,
+    "linkedin_followups_fu1_sent": 3,
+    "linkedin_followups_fu2_sent": 0,
+    "linkedin_human_replies_confirmed": 2,
+    "unique_contacts_approached": 421,
+    "contacts_remaining_to_approach": 79,
+    "reserved_orphan_locks": 0,
+    "outlook_duplicate_recipient_groups": 85,
+    "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T16:34:51+02:00",
+  "updated_at": "2026-09-16T16:43:55+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13694,12 +13670,25 @@
   "email_initial_window_current": {
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
-    "gmail_sent_confirmed": 50,
-    "outlook_sent_confirmed": 15,
-    "combined_sent_confirmed": 65,
-    "invalid_skipped_without_external_send": 0,
-    "counter_rule": "COUNT_SENT_CONFIRMED_ONLY; INVALID_SKIPPED_NO_EXTERNAL_ACTION_COUNTS_ZERO",
-    "reconciled_at": "2026-09-16T11:37:30.383+02:00"
+    "active_limits": {
+      "gmail": 100,
+      "outlook": 100,
+      "combined": 200,
+      "source": "USER_AUTHORIZED_DOUBLE_QUOTA_2026_09_16"
+    },
+    "gmail_unique_initial_actions_confirmed": 99,
+    "outlook_unique_initial_actions_confirmed": 100,
+    "combined_unique_initial_actions_confirmed": 199,
+    "email1_actions_confirmed": 130,
+    "email2_fallback_actions_confirmed": 18,
+    "email2_primary_actions_confirmed": 51,
+    "provider_copies": {
+      "gmail": 99,
+      "outlook": 185,
+      "combined": 284
+    },
+    "reconciliation_note": "Outlook provider shows two distinct sent copies for each of 85 backend recipients; logical actions remain 85 and actual provider copies are 170 for that subset.",
+    "reconciled_at": "2026-09-16T16:43:55+02:00"
   },
   "email_counter_policy": {
     "count_sent_confirmed_outbound": true,
@@ -13848,7 +13837,7 @@
   },
   "doubled_quota_run": {
     "run_id": "EMAIL-DOUBLE-2026-09-16",
-    "status": "IN_PROGRESS",
+    "status": "COMPLETED_RECONCILED_WITH_OUTLOOK_DUPLICATE_INCIDENT",
     "started_at": "2026-09-16T10:23:39.710Z",
     "provider_baseline": {
       "gmail_sent_folder": 51,
@@ -13878,9 +13867,11 @@
       "persistence_preflight": true
     },
     "confirmed_additional": {
-      "gmail": 17,
-      "outlook": 0,
-      "combined": 17
+      "gmail": 32,
+      "outlook_unique_actions": 85,
+      "combined_unique_actions": 117,
+      "outlook_provider_copies": 170,
+      "outlook_excess_duplicates": 85
     },
     "last_action": {
       "contact_id": "BANK-372",
@@ -13895,7 +13886,8 @@
       "attachment_verified": true,
       "idempotency_key": "BANK-372|gmail|email2_primary|matteo.laguardia@ca-assurances.fr"
     },
-    "last_checkpoint_at": "2026-09-16T12:56:28+02:00"
+    "last_checkpoint_at": "2026-09-16T12:56:28+02:00",
+    "completed_at": "2026-09-16T16:43:55+02:00"
   },
   "doubled_quota_backend_2026_09_16": {
     "run_id": "EMAIL-DOUBLE-2026-09-16-BACKEND",
