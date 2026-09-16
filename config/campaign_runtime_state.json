@@ -8736,6 +8736,19 @@
         "thread_id": "1a0a990390ddfabd",
         "sent_folder_confirmed": true,
         "attachment_verified": true
+      },
+      {
+        "lock_key": "BANK-139|gmail|initial_email|alexandre.alves@natixis.com",
+        "contact_id": "BANK-139",
+        "name": "Alexandre Alves",
+        "email": "alexandre.alves@natixis.com",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email_source": "email1",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T11:33:29.351+02:00",
+        "lease_expires_at": "2026-09-16T11:43:29.351+02:00",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
       }
     ],
     "key_fields": [
@@ -11655,7 +11668,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:33:17.613+02:00",
+  "updated_at": "2026-09-16T11:33:29.351+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11787,8 +11800,8 @@
     },
     "status": "IN_PROGRESS",
     "session_new_initials_confirmed": 4,
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-139|gmail|initial_email|alexandre.alves@natixis.com",
+    "current_action_lease_expires_at": "2026-09-16T11:43:29.351+02:00",
     "cumulative_initials_after_session": {
       "gmail": 44,
       "outlook": 10,
