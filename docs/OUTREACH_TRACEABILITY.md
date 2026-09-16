@@ -2082,3 +2082,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contrôles immédiatement antérieurs : URL et identité exactes, fil exact, message initial seul, aucune réponse humaine/refus, échéance FU1 déjà atteinte, aucune restriction/CAPTCHA.
 - Preuve après action : relance visible après le message initial ; éditeur vidé et bouton Envoyer désactivé. Aucune heure d’envoi lisible dans la preuve DOM, donc aucune heure LinkedIn inventée.
 - Résultat : `SENT_CONFIRMED`. Action externe comptée une seule fois. Le lot interactif est terminé à 6/6. État persistant : 40be444881eb95605ef1055066a95a9a943d6f8a.
+
+
+<!-- EMAIL_FOLLOWUP_20260916_101646 -->
+### 2026-09-16 10:16:46 +02:00 — Réconciliation des relances email
+
+- Politique v2.0 vérifiée (`39a5904faf8a13aeef17ebcddfc683a616faf5db`).
+- Gmail et Outlook rapprochés depuis leurs curseurs, Réception et Envoyés inclus : aucun nouveau message ni envoi manuel.
+- Réponses de courtoisie en attente : 0. Demandes manuelles en attente ou dues : 0.
+- FU1/FU2 dues : 0 ; prochaine échéance connue à 12:31:35 Europe/Paris.
+- Email 2 non traité dans cette tâche. Aucun message externe envoyé.
+- Compteurs d’emails initiaux inchangés.
