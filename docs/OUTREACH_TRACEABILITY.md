@@ -2916,3 +2916,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
 - Persistance : état `5e65e750051ae7f48ce1add6e7231f8a92200db8` ; métriques `56820f49308b6b3846e5e3511cdec5d833f9ee3a`.
 
+
+<!-- GMAIL_WEBHOOK_1A0ABB4D05E32259 -->
+### 2026-09-16 21:32:53 Europe/Paris — Gmail `1a0abb4d05e32259`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abb4d05e32259:message_added`.
+- Fil : `1a0abb4d05e32259` ; historique source et fournisseur : `9113572` ; observé à `2026-09-16T19:32:39.366230Z`.
+- Expéditeur : `donotreply@match.indeed.com` ; objet : « Gérant Actif - Passif en Assurances Confirmé (H/F) – KOREGE ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0abb4d05e32259|1a0abb4d05e32259`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; suggestion automatique Indeed classée Updates, sans identité, fil ni retour lié à la campagne d’approche bancaire.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
+- Persistance : état `c1f23c4265e1fb65a156b554c90697c92264ba45` ; métriques `ca49a7a14ecdefb6bf2d2536dccc716f22f7f157`.
+
