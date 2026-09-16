@@ -2452,3 +2452,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Demande d’avis GLS sur une livraison classée `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+<!-- GMAIL_WEBHOOK_1A0AB40FBDA19F5E -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 19 h 28
+
+- Confirmation GLS de livraison d’un colis classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
