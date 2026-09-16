@@ -2535,3 +2535,23 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Effet sur les séquences, files et métriques : aucun.
 - Action externe : aucune.
 
+## 2026-09-16 17:10 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aac2c271d75a6`.
+- Message : `1a0aac2c271d75a6` ; fil : `1a0aac2c271d75a6`.
+- Expéditeur : `news@team.semrush.com`.
+- Objet : « How Zero Networks outranked cybersecurity giants ».
+- Classification : `HORS_CAMPAGNE`.
+- Événement reçu hors ordre par rapport au curseur précédent ; dédupliqué par message, fil et clé d’idempotence.
+- Effet sur les séquences, files et métriques : aucun.
+- Action externe : aucune.
+
+## 2026-09-16 17:10 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aac330f93a4aa`.
+- Message : `1a0aac330f93a4aa` ; fil : `1a0aac330f93a4aa`.
+- Expéditeur : `winggirl@winggirlmethod.com`.
+- Objet : « She’s checking if you texted… ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences, files et métriques : aucun.
+- Action externe : aucune.
