@@ -1717,6 +1717,19 @@
       "source_message_id": "1a0aa1b4f83e1c0c",
       "source_thread_id": "1a0a9f247f6480dd",
       "status": "PENDING_MANUAL_HANDLING"
+    },
+    {
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "automatic_outbound_allowed": false,
+      "contact_id": "BANK-304",
+      "original_email": "ana.catana@ca-cib.com",
+      "original_name": "Ana Catana",
+      "orientation": "Candidater via les offres publiées en ligne ; Ana Catana n’intervient pas dans les recrutements à son niveau.",
+      "received_at": "2026-09-16T14:11:29Z",
+      "source_message_id": "1a0aa8ef9dd7aa08",
+      "source_thread_id": "1a0a9c1383b6bd4a",
+      "status": "PENDING_MANUAL_HANDLING"
     }
   ],
   "email_returns_reconciliation_last": {
@@ -2019,6 +2032,15 @@
       "reason": "HUMAN_REPLY_NEUTRAL_LINKEDIN",
       "return_message_id": "linkedin:2026-09-16T12:12:BANK-215",
       "stopped_at": "2026-09-16T15:01:52+02:00"
+    },
+    {
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "channel": "all",
+      "contact_id": "BANK-304",
+      "reason": "HUMAN_REPLY_REDIRECTION",
+      "return_message_id": "1a0aa8ef9dd7aa08",
+      "stopped_at": "2026-09-16T16:12:12+02:00"
     }
   ],
   "email_sequence_suspensions": [
@@ -2631,11 +2653,11 @@
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa84f96073da2:message_added",
-    "message_id": "1a0aa84f96073da2",
-    "thread_id": "1a09b11cea44d332",
-    "classified_at": "2026-09-16T16:01:00+02:00",
-    "classification": "HORS_CAMPAGNE",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa8ef9dd7aa08:message_added",
+    "message_id": "1a0aa8ef9dd7aa08",
+    "thread_id": "1a0a9c1383b6bd4a",
+    "classified_at": "2026-09-16T16:12:12+02:00",
+    "classification": "REDIRECTION_MANUAL_REQUIRED",
     "result": "PROCESSED"
   },
   "gmail_returns_processed": [
@@ -3674,6 +3696,34 @@
         "dkim": "pass",
         "dmarc": "pass",
         "in_reply_to": "<CAJYKiDaufdgNDdAkHpj4o_enx_Ev+vxFrbcP5-t-EzbO_R=rJQ@mail.gmail.com>"
+      }
+    },
+    {
+      "classification": "REDIRECTION_MANUAL_REQUIRED",
+      "classified_at": "2026-09-16T16:12:12+02:00",
+      "contact_id": "BANK-304",
+      "email": "ana.catana@ca-cib.com",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa8ef9dd7aa08:message_added",
+      "human": true,
+      "idempotency_key": "BANK-304|gmail|redirection|1a0aa8ef9dd7aa08",
+      "message_id": "1a0aa8ef9dd7aa08",
+      "thread_id": "1a0a9c1383b6bd4a",
+      "name": "Ana Catana",
+      "observed_at": "2026-09-16T16:11:40.624485+02:00",
+      "received_at": "2026-09-16T16:11:29+02:00",
+      "sender": "ana.catana@ca-cib.com",
+      "subject": "RE: Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU",
+      "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "taxonomy_label": "HUMAN_REPLY_REDIRECTION",
+      "gmail_label_applied": "Campagne/Redirection",
+      "automatic_reply_sent": false,
+      "manual_action_required": true,
+      "orientation": "Consulter et candidater via les offres en ligne ; Ana Catana indique que les recrutements ne se font pas à son niveau.",
+      "evidence": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass",
+        "in_reply_to": "<CAJYKiDYyFjxv2X2=F=GnwDWd0SXCrQPEEDLO9WdJkZiQC=Ya+w@mail.gmail.com>"
       }
     }
   ],
@@ -12044,6 +12094,16 @@
         "contact_id": "BANK-215",
         "reason": "HUMAN_REPLY_NEUTRAL",
         "stopped_at": "2026-09-16T15:01:52+02:00"
+      },
+      {
+        "all_future_followups_cancelled": true,
+        "all_future_email_followups_cancelled": true,
+        "all_future_linkedin_followups_cancelled": true,
+        "channel": "all",
+        "contact_id": "BANK-304",
+        "reason": "HUMAN_REPLY_REDIRECTION_ON_EMAIL",
+        "return_message_id": "1a0aa8ef9dd7aa08",
+        "stopped_at": "2026-09-16T16:12:12+02:00"
       }
     ],
     "standing_send_authorization": {
@@ -13427,7 +13487,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T16:06:21+02:00",
+  "updated_at": "2026-09-16T16:12:12+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13781,13 +13841,14 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T16:01:00+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa84f96073da2:message_added",
-    "message_id": "1a0aa84f96073da2",
-    "thread_id": "1a09b11cea44d332",
-    "classification": "HORS_CAMPAGNE",
-    "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "manual_action_required": false
+    "checked_at": "2026-09-16T16:12:12+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa8ef9dd7aa08:message_added",
+    "message_id": "1a0aa8ef9dd7aa08",
+    "thread_id": "1a0a9c1383b6bd4a",
+    "classification": "REDIRECTION_MANUAL_REQUIRED",
+    "result": "HUMAN_REPLY_CLASSIFIED_SEQUENCE_CLOSED_NO_AUTOMATIC_REPLY",
+    "manual_action_required": true,
+    "contact_id": "BANK-304"
   },
   "gmail_webhook_events_processed": [
     {
@@ -13859,6 +13920,20 @@
       "idempotency_key": "gmail|outside_campaign|1a0aa84f96073da2|1a09b11cea44d332",
       "sequence_effect": "NONE",
       "external_action": "NONE"
+    },
+    {
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa8ef9dd7aa08:message_added",
+      "message_id": "1a0aa8ef9dd7aa08",
+      "thread_id": "1a0a9c1383b6bd4a",
+      "source_history_id": "9109050",
+      "observed_at": "2026-09-16T14:11:40.624485Z",
+      "classified_at": "2026-09-16T16:12:12+02:00",
+      "sender": "ana.catana@ca-cib.com",
+      "subject": "RE: Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU",
+      "classification": "REDIRECTION_MANUAL_REQUIRED",
+      "idempotency_key": "BANK-304|gmail|redirection|1a0aa8ef9dd7aa08",
+      "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "external_action": "GMAIL_LABEL_APPLIED_CAMPAGNE_REDIRECTION"
     }
   ],
   "outlook_non_campaign_processed": [
