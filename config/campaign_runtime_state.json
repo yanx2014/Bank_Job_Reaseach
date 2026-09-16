@@ -8086,14 +8086,24 @@
         "profile_url": "https://www.linkedin.com/in/dorian-beuscart-8197a250/",
         "sequence_step": "follow_up_1",
         "proof": "Relance visible dans le fil LinkedIn exact de Dorian Beuscart, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé."
+      },
+      {
+        "confirmed_at": "2026-09-16T10:14:52+02:00",
+        "contact_id": "BANK-236",
+        "displayed_send_time": null,
+        "displayed_send_time_note": "Non lisible dans la preuve DOM",
+        "name": "Souhaib MARZOUKI",
+        "profile_url": "https://www.linkedin.com/in/souhaib-marzouki-6ba4536a/",
+        "sequence_step": "follow_up_1",
+        "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé."
       }
     ],
     "last_external_action": {
       "action": "LINKEDIN_FU1",
       "channel": "linkedin",
-      "checked_at": "2026-09-16T10:14:00+02:00",
-      "contact_id": "BANK-215",
-      "proof": "Relance visible dans le fil LinkedIn exact de Dorian Beuscart, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
+      "checked_at": "2026-09-16T10:14:52+02:00",
+      "contact_id": "BANK-236",
+      "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
     "last_preflight_at": "2026-09-16T09:52:56+02:00",
@@ -8133,7 +8143,7 @@
       "unread_campaign_conversations": 0,
       "unread_outside_campaign_old": 3
     },
-    "last_reconciled_at": "2026-09-16T10:14:00+02:00",
+    "last_reconciled_at": "2026-09-16T10:14:52+02:00",
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": null,
@@ -8309,7 +8319,7 @@
       {
         "channel": "linkedin",
         "contact_id": "BANK-236",
-        "external_action_taken": false,
+        "external_action_taken": true,
         "idempotency_candidate_key": "BANK-236|linkedin|follow_up_1|2-MDUyZTMxMzEtMTQxNi00ZDQ2LTlhYjMtMzUwNTk0NmFhYmVjXzEwMA==",
         "initial_message_confirmed_at": "2026-09-11T10:21:18.632Z",
         "live_evidence": "Fil exact contrôlé en lecture seule; seul le message initial de Yann est visible; aucun message entrant ni refus.",
@@ -8322,7 +8332,7 @@
         "profile_url": "https://www.linkedin.com/in/souhaib-marzouki-6ba4536a/",
         "ready_at": "2026-09-15T12:21:18.632+02:00",
         "sequence_step": "follow_up_1",
-        "status": "READY_FOR_SUPERVISED_SEND",
+        "status": "SENT_CONFIRMED",
         "thread_id": "2-MDUyZTMxMzEtMTQxNi00ZDQ2LTlhYjMtMzUwNTk0NmFhYmVjXzEwMA==",
         "verification": {
           "bank_id": true,
@@ -8331,7 +8341,11 @@
           "first_degree_relation": true,
           "no_human_reply": true,
           "thread_has_initial_message": true
-        }
+        },
+        "sent_confirmed_at": "2026-09-16T10:14:52+02:00",
+        "send_proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
+        "displayed_send_time": null,
+        "displayed_send_time_note": "Aucune heure d’envoi LinkedIn lisible dans la preuve DOM; heure exacte non inventée."
       },
       {
         "channel": "linkedin",
@@ -8506,10 +8520,11 @@
         "BANK-144",
         "BANK-052",
         "BANK-112",
-        "BANK-215"
+        "BANK-215",
+        "BANK-236"
       ],
-      "last_updated_at": "2026-09-16T10:14:00+02:00",
-      "status": "IN_PROGRESS"
+      "last_updated_at": "2026-09-16T10:14:52+02:00",
+      "status": "COMPLETED_6_OF_6"
     }
   },
   "manual_request_follow_up_policy": {
