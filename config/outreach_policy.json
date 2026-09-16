@@ -57,7 +57,13 @@
       "third_followup_forbidden": true
     },
     "growth_rule": "increase only until 100; then hold at 100; never force volume",
-    "minimum_inter_email_delay_seconds": 12
+    "minimum_inter_email_delay_seconds": 12,
+    "counter_rules": {
+      "sent_confirmed_outbound_counts": true,
+      "invalid_skipped_without_external_action_counts": false,
+      "sent_then_bounced_counts": true,
+      "invalid_skipped_definition": "Email 1 or Email 2 already confirmed invalid and excluded before any provider send action"
+    }
   },
   "linkedin": {
     "invitation_cap_daily_and_rolling_24h": 50,
@@ -103,7 +109,7 @@
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
   },
-  "updated_at": "2026-09-16T11:05:17+02:00",
+  "updated_at": "2026-09-16T11:09:01+02:00",
   "refusal_thank_you": {
     "status": "ACTIVE_EMAIL_AND_LINKEDIN",
     "validated_at": "2026-09-15",
