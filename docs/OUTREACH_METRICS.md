@@ -2571,3 +2571,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Confirmation automatique de création de l’alerte emploi BPCE « Analyst » classée `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+<!-- GMAIL_WEBHOOK_1A0AB92BD030815B -->
+### Événement Gmail hors campagne avec incident technique — 16 septembre 2026 à 20 h 55
+
+- Notification GitHub Actions classée `HORS_CAMPAGNE` : elle ne provient pas d’un contact et ne modifie aucune séquence ou métrique de prospection.
+- Le workflow `Synchroniser le CSV vers Excel` a échoué sur le commit `dd7536b`, run `35137339499`.
+- Cause confirmée : `scripts/migrate_message_template.py` rejette l’ID 1, dont le corps contient **11 mots** au lieu des **90 à 120** attendus.
+- Conséquence : les étapes de synchronisation CSV → Excel, de validation et de génération ont été ignorées ; le classeur n’a pas été actualisé par ce run.
+- Action externe : aucune ; correction manuelle requise.
+
