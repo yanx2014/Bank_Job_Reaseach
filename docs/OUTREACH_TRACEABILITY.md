@@ -2214,3 +2214,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Effet idempotent : Email 2 invalidé, séquence email close, LinkedIn autorisé ou poursuivi si déjà commencé ; aucune invitation dupliquée.
 - Curseur Gmail avancé à `1a0a9650a8911792` / historique `9102870`.
 - Aucun email envoyé.
+
+
+### 2026-09-16T09:18:14Z — Initial Outlook confirmé BANK-064
+
+- Destinataire résolu depuis le registre : Thomas Pavie — `thomas_pavie@bnpparibas.com`.
+- Déduplication Gmail, Outlook et GitHub effectuée avant réservation.
+- Clé : `BANK-064|outlook|initial_email|thomas_pavie@bnpparibas.com`.
+- Preuve Outlook Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA`, objet exact, pièce jointe présente.
+- Politique v2.0 : `9647b0d5f407e85864773380d5972d1b54b699a5`.
