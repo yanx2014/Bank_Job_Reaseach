@@ -5734,6 +5734,22 @@
         "status": "SENT_CONFIRMED",
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
         "address_slot": "Email 1"
+      },
+      {
+        "idempotency_key": "BANK-071|gmail|initial_email|caroline_merlet@bnpparibas.com",
+        "lock_key": "BANK-071|gmail|initial_email|caroline_merlet@bnpparibas.com",
+        "contact_id": "BANK-071",
+        "name": "Caroline Merlet",
+        "email": "caroline_merlet@bnpparibas.com",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-16T02:18:33-07:00",
+        "message_id": "1a0a982c08e03586",
+        "thread_id": "1a0a982c08e03586",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true
       }
     ],
     "email_initial_locks": [
@@ -7963,10 +7979,15 @@
         "email": "caroline_merlet@bnpparibas.com",
         "channel": "gmail",
         "sequence_step": "initial_email",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-16T11:18:31.444+02:00",
-        "lease_expires_at": "2026-09-16T11:28:31.444+02:00",
-        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+        "lease_expires_at": null,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "sent_at": "2026-09-16T02:18:33-07:00",
+        "message_id": "1a0a982c08e03586",
+        "thread_id": "1a0a982c08e03586",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true
       },
       {
         "channel": "outlook",
@@ -10958,7 +10979,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:20:12.400+02:00",
+  "updated_at": "2026-09-16T11:20:17.171+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11011,12 +11032,12 @@
   "email_initial_window_current": {
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
-    "gmail_sent_confirmed": 25,
-    "outlook_sent_confirmed": 4,
-    "combined_sent_confirmed": 29,
+    "gmail_sent_confirmed": 26,
+    "outlook_sent_confirmed": 8,
+    "combined_sent_confirmed": 34,
     "invalid_skipped_without_external_send": 0,
     "counter_rule": "COUNT_SENT_CONFIRMED_ONLY; INVALID_SKIPPED_NO_EXTERNAL_ACTION_COUNTS_ZERO",
-    "reconciled_at": "2026-09-16T11:17:17.577+02:00"
+    "reconciled_at": "2026-09-16T11:20:17.171+02:00"
   },
   "email_counter_policy": {
     "count_sent_confirmed_outbound": true,
@@ -11038,14 +11059,21 @@
       "combined": 25
     },
     "status": "STOPPED_BANK-074_SEND_UNCERTAIN",
-    "session_new_initials_confirmed": 4,
+    "session_new_initials_confirmed": 9,
     "current_action_key": null,
     "current_action_lease_expires_at": null,
     "completed_at": "2026-09-16T11:20:12.400+02:00",
     "cumulative_initials_after_session": {
-      "gmail": 21,
+      "gmail": 26,
       "outlook": 8,
-      "combined": 29
+      "combined": 34
+    },
+    "breakdown": {
+      "email1_primary_confirmed": 9,
+      "email2_fallback_confirmed": 0,
+      "email2_primary_when_email1_blank_confirmed": 0,
+      "gmail_confirmed": 5,
+      "outlook_confirmed": 4
     }
   }
 }
