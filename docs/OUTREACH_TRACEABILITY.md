@@ -2283,3 +2283,26 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Curseur Gmail avancé à `1a0a9a191841133c`, historique `9105146`.
 - Aucun email envoyé ; compteurs d'initiaux inchangés à Gmail 50, Outlook 15, combiné 65.
 
+<!-- GMAIL_CLASSIFICATION_20260916_1256 -->
+### 2026-09-16T12:56:28+02:00 — Douze rebonds permanents Email 2 Gmail
+
+- Politique v2.0 vérifiée : `9647b0d5f407e85864773380d5972d1b54b699a5`.
+- Notifications classées `BOUNCE_DUR_EMAIL2` et libellées `Campagne/Rebond permanent` :
+  - BANK-077 — `gobi.jules-ferry@bnpparibas.com` — `1a0a9bf1af460501` — 550 5.1.0.
+  - BANK-295 — `yassine.e@bpce.fr` — `1a0a9c0e1853e3bc` — 550 5.1.0.
+  - BANK-314 — `caroline.l@credit-agricole-sa.fr` — `1a0a9c207404f1bf` — 554 5.7.1.
+  - BANK-331 — `pierre.de-witte@credit-agricole-sa.fr` — `1a0a9c396fcc7e0d` — 554 5.7.1.
+  - BANK-336 — `virginie.buile@ca-assurances.fr` — `1a0a9c2b2a660b01` — 550 5.1.10.
+  - BANK-337 — `alexandre.stoll@credit-agricole-sa.fr` — `1a0a9c952f77c292` — 554 5.7.1.
+  - BANK-343 — `cindy.klaiany@ca-cib.com` — `1a0a9c330df022f6` — 550 5.1.0.
+  - BANK-352 — `farida.t@ca-cib.com` — `1a0a9c3625114e09` — 550 5.1.0.
+  - BANK-356 — `flore.poughon@credit-agricole-sa.fr` — `1a0a9c707c21aa43` — 554 5.7.1.
+  - BANK-358 — `gregory.boniface@ca-cib.com` — `1a0a9c467f16c9e8` — 550 5.1.0.
+  - BANK-362 — `ibrahima.dieye@ca-cib.com` — `1a0a9c4823c979c3` — 550 5.1.0.
+  - BANK-372 — `matteo.laguardia@ca-assurances.fr` — `1a0a9c4be236e9b0` — 550 5.1.10.
+- Effet idempotent : Email 2 invalidé, séquence email close, file LinkedIn ouverte sans doublon ; BANK-077 sort de `EMAIL2_PENDING_BEFORE_LINKEDIN`.
+- Les envois Gmail de BANK-356, BANK-358, BANK-362 et BANK-372 ont été retrouvés dans Envoyés avec le CV attendu, confirmés et persistés sans renvoi.
+- 17 messages Envoyés et 16 entrants examinés ; 4 entrants hors campagne ignorés.
+- Curseur Gmail avancé à `1a0a9d884b79cb75`, historique `9106484`.
+- Aucun email envoyé par cette tâche ; aucune réponse humaine, aucun refus ni redirection.
+
