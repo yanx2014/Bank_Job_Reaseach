@@ -2575,3 +2575,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Classification : `HORS_CAMPAGNE`.
 - Effet sur les séquences, files et métriques : aucun.
 - Action externe : aucune.
+
+## 2026-09-16 17:33 — Réponse humaine Gmail
+
+- Trace : `GMAIL_WEBHOOK_1a0aad978a69e4bc`.
+- Contact : BANK-304 — Ana Catana — `ana.catana@ca-cib.com`.
+- Message : `1a0aad978a69e4bc` ; fil : `1a0a9c1383b6bd4a`.
+- Classification : `REPONSE_HUMAINE_POSITIVE` / `HUMAN_REPLY_REDIRECTION_CONFIRMED`.
+- Preuve : Ana confirme avoir transmis la candidature à son responsable, qui recontactera Yann si le profil l’intéresse.
+- Effet : les arrêts multicanaux existants sont maintenus ; aucune nouvelle relance automatique n’est créée.
+- Action Gmail confirmée : libellé `Campagne/Redirection` appliqué.
+- Réponse automatique : aucune.
+- Action manuelle supplémentaire : aucune à ce stade ; attendre un éventuel retour du responsable.
