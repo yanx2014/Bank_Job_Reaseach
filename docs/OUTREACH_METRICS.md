@@ -1971,3 +1971,17 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Messages ou invitations envoyés : 0
 - Blocage CAPTCHA / restriction / authentification : 0
 - Pages ouvertes / fermées par le contrôle : 1 / 1
+
+
+<!-- EMAIL_FOLLOWUP_20260916_100602 -->
+### Relances email — 16 septembre 2026 à 10:08:49 Europe/Paris
+
+- Nouveaux messages Gmail / Outlook : **6 / 2**, tous hors campagne
+- Nouvelles réponses humaines / rebonds / absences automatiques : **0 / 0 / 0**
+- Réponses de courtoisie après refus : **0 en attente / 1 envoyée et confirmée**
+- Demandes manuelles en attente / dues / envoyées : **0 / 0 / 0**
+- FU1/FU2 dues / envoyées : **0 / 0**
+- Prochaine FU connue : **16 septembre 2026 à 12:31:35**
+- Email 2 traités dans cette tâche : **0**
+- Messages externes envoyés : **1**
+- Compteurs d’emails initiaux : **inchangés** (courtoisie exclue)
