@@ -2184,3 +2184,10 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Déduplication multiboîte et GitHub effectuée ; destinataire exact `olivier.menard@bnpparibas.com`.
 - Preuve Gmail Envoyés : `1a0a9644fd231381`, libellé `SENT`, contenu et CV de l'Email 1.
 - Clé : `BANK-090|gmail|email2_fallback|olivier.menard@bnpparibas.com`. État : `d6b97a1584a0b07935959cce6989353750da20a2`.
+
+
+### 2026-09-16T10:46:05+02:00 — Email 2 confirmé BANK-144
+
+- Déduplication multiboîte et GitHub effectuée ; destinataire exact `amos.i@natixis.com`.
+- Preuve Gmail Envoyés : `1a0a96500800f700`, libellé `SENT`, contenu et CV de l'Email 1.
+- Clé : `BANK-144|gmail|email2_fallback|amos.i@natixis.com`. État : `2e2c5f743e879266a4526b8f4461bc8d4b356625`.
