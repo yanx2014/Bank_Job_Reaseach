@@ -12277,7 +12277,7 @@
       "status": "SENT_CONFIRMED"
     },
     "last_preflight_at": "2026-09-16T20:44:31+02:00",
-    "last_preflight_result": "NO_NEW_LINKEDIN_ACTIVITY_AFTER_DAILY_CUTOFF",
+    "last_preflight_result": "FOUR_FU1_DUE_DEFERRED_TO_NEXT_DAY_0830_AFTER_DAILY_CUTOFF",
     "last_reconciled_at": "2026-09-16T20:44:31+02:00",
     "last_scheduled_control": {
       "authenticated": true,
@@ -12300,8 +12300,15 @@
         "connector_content_length": 0,
         "status": "CONTENT_NOT_RETURNED_BY_CONNECTOR_READ_ONLY_RUN"
       },
-      "result": "NO_NEW_LINKEDIN_ACTIVITY_AFTER_DAILY_CUTOFF",
-      "trace_id": "LINKEDIN_CONTROL_20260916_204431"
+      "result": "FOUR_FU1_DUE_DEFERRED_TO_NEXT_DAY_0830_AFTER_DAILY_CUTOFF",
+      "trace_id": "LINKEDIN_CONTROL_20260916_204431",
+      "due_followups_found": 4,
+      "deferred_followups": [
+        "BANK-206",
+        "BANK-213",
+        "BANK-175",
+        "BANK-235"
+      ]
     },
     "non_campaign_connections_observed": [
       {
@@ -12717,9 +12724,133 @@
       "checked_at": "2026-09-16T20:44:31+02:00",
       "new_acceptances": 0,
       "new_human_replies": 0,
-      "result": "NO_CHANGE",
-      "proof": "Messagerie LinkedIn contrôlée dans la session authentifiée : aucun nouveau message humain de campagne; seul un message sponsorisé reste non lu. Page Relations triée par ajouts récents : aucune nouvelle relation du 16 septembre 2026; les relations les plus récentes restent celles du 15 septembre déjà rapprochées. Contrôle effectué après l'arrêt quotidien de 17:30, donc aucune action sortante."
-    }
+      "result": "FOUR_FU1_DUE_DEFERRED_NO_NEW_HUMAN_ACTIVITY",
+      "proof": "Messagerie LinkedIn contrôlée dans la session authentifiée : aucun nouveau message humain de campagne; les fils d’Anouar KOUROUT, Divyanshu Gupta, Mohamed YAKOUBOU et Sonia IMREK contiennent uniquement le message initial confirmé des 14 septembre à 16:32, 16:33, 17:01 et 17:02. Leurs FU1, dues le 16 septembre aux mêmes heures, sont reportées au 17 septembre à 08:30 car l’arrêt quotidien de 17:30 est dépassé. Page Relations : aucune nouvelle relation du 16 septembre.",
+      "deferred_followups": [
+        {
+          "contact_id": "BANK-206",
+          "due_at": "2026-09-16T16:32:00+02:00",
+          "deferred_to": "2026-09-17T08:30:00+02:00",
+          "idempotency_key": "BANK-206|linkedin|follow_up_1|2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA=="
+        },
+        {
+          "contact_id": "BANK-213",
+          "due_at": "2026-09-16T16:33:00+02:00",
+          "deferred_to": "2026-09-17T08:30:00+02:00",
+          "idempotency_key": "BANK-213|linkedin|follow_up_1|2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA=="
+        },
+        {
+          "contact_id": "BANK-175",
+          "due_at": "2026-09-16T17:01:00+02:00",
+          "deferred_to": "2026-09-17T08:30:00+02:00",
+          "idempotency_key": "BANK-175|linkedin|follow_up_1|2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA=="
+        },
+        {
+          "contact_id": "BANK-235",
+          "due_at": "2026-09-16T17:02:00+02:00",
+          "deferred_to": "2026-09-17T08:30:00+02:00",
+          "idempotency_key": "BANK-235|linkedin|follow_up_1|2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA=="
+        }
+      ]
+    },
+    "pending_due_followups": [
+      {
+        "contact_id": "BANK-206",
+        "name": "Anouar KOUROUT",
+        "variable2": "Anouar",
+        "variable3": "la donnée et le reporting de risque",
+        "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
+        "thread_id": "2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
+        "source_sent_at": "2026-09-14T16:32:00+02:00",
+        "due_at": "2026-09-16T16:32:00+02:00",
+        "channel": "linkedin",
+        "sequence_step": "follow_up_1",
+        "idempotency_key": "BANK-206|linkedin|follow_up_1|2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
+        "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
+        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "deferred_to": "2026-09-17T08:30:00+02:00",
+        "external_action_taken": false,
+        "provider_reconciliation": {
+          "checked_at": "2026-09-16T20:44:31+02:00",
+          "last_provider_event": "Envoyé le 14/09/2026, 16:32",
+          "human_reply_after_source": false,
+          "existing_followup_after_source": false
+        },
+        "prepared_message": "Bonjour Anouar,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+      },
+      {
+        "contact_id": "BANK-213",
+        "name": "Divyanshu Gupta",
+        "variable2": "Divyanshu",
+        "variable3": "la transformation des processus bancaires",
+        "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
+        "thread_id": "2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
+        "source_sent_at": "2026-09-14T16:33:00+02:00",
+        "due_at": "2026-09-16T16:33:00+02:00",
+        "channel": "linkedin",
+        "sequence_step": "follow_up_1",
+        "idempotency_key": "BANK-213|linkedin|follow_up_1|2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
+        "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
+        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "deferred_to": "2026-09-17T08:30:00+02:00",
+        "external_action_taken": false,
+        "provider_reconciliation": {
+          "checked_at": "2026-09-16T20:44:31+02:00",
+          "last_provider_event": "Envoyé le 14/09/2026, 16:33",
+          "human_reply_after_source": false,
+          "existing_followup_after_source": false
+        },
+        "prepared_message": "Bonjour Divyanshu,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+      },
+      {
+        "contact_id": "BANK-175",
+        "name": "Mohamed YAKOUBOU",
+        "variable2": "Mohamed",
+        "variable3": "la donnée et le reporting de risque",
+        "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
+        "thread_id": "2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
+        "source_sent_at": "2026-09-14T17:01:00+02:00",
+        "due_at": "2026-09-16T17:01:00+02:00",
+        "channel": "linkedin",
+        "sequence_step": "follow_up_1",
+        "idempotency_key": "BANK-175|linkedin|follow_up_1|2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
+        "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
+        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "deferred_to": "2026-09-17T08:30:00+02:00",
+        "external_action_taken": false,
+        "provider_reconciliation": {
+          "checked_at": "2026-09-16T20:44:31+02:00",
+          "last_provider_event": "Envoyé le 14/09/2026, 17:01",
+          "human_reply_after_source": false,
+          "existing_followup_after_source": false
+        },
+        "prepared_message": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+      },
+      {
+        "contact_id": "BANK-235",
+        "name": "Sonia IMREK",
+        "variable2": "Sonia",
+        "variable3": "la donnée et le reporting de risque",
+        "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
+        "thread_id": "2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
+        "source_sent_at": "2026-09-14T17:02:00+02:00",
+        "due_at": "2026-09-16T17:02:00+02:00",
+        "channel": "linkedin",
+        "sequence_step": "follow_up_1",
+        "idempotency_key": "BANK-235|linkedin|follow_up_1|2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
+        "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
+        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "deferred_to": "2026-09-17T08:30:00+02:00",
+        "external_action_taken": false,
+        "provider_reconciliation": {
+          "checked_at": "2026-09-16T20:44:31+02:00",
+          "last_provider_event": "Envoyé le 14/09/2026, 17:02",
+          "human_reply_after_source": false,
+          "existing_followup_after_source": false
+        },
+        "prepared_message": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+      }
+    ]
   },
   "manual_request_follow_up_policy": {
     "attachment": false,
