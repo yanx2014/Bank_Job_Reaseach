@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9113646",
-    "gmail_last_processed_message_id": "1a0abc1ad13e5ec6",
+    "gmail_last_processed_history_id": "9113715",
+    "gmail_last_processed_message_id": "1a0abc6216a38673",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA",
     "outlook_last_processed_received_at": "2026-09-16T19:09:05Z"
@@ -2658,6 +2658,26 @@
       "external_action_taken": false,
       "manual_action_required": true,
       "status": "OPEN"
+    },
+    {
+      "incident_key": "github_actions|sync-csv-to-xlsx|run_35142995309",
+      "classification": "CSV_XLSX_SYNC_WORKFLOW_FAILURE",
+      "detected_at": "2026-09-16T21:51:50+02:00",
+      "source_channel": "gmail",
+      "repository": "yanx2014/Bank_Job_Reaseach",
+      "workflow": "Synchroniser le CSV vers Excel",
+      "workflow_file": ".github/workflows/sync-csv-to-xlsx.yml",
+      "run_id": 35142995309,
+      "run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35142995309",
+      "head_sha": "19b460b3d979772643bbe5d692fce6df0917f3cc",
+      "failing_job_id": 104951891261,
+      "failing_step": "python scripts/migrate_message_template.py",
+      "root_cause": "ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120",
+      "impact": "Les étapes de synchronisation CSV vers Excel, de validation et de génération ont été ignorées ; le classeur n’a pas été actualisé par ce run.",
+      "containment": "NO_CAMPAIGN_ACTION_TRIGGERED_BY_ALERT; INCIDENT_REQUIRES_MANUAL_CORRECTION",
+      "external_action_taken": false,
+      "manual_action_required": true,
+      "status": "OPEN"
     }
   ],
   "gmail_classifier_last_run": {
@@ -2721,38 +2741,38 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T21:46:50+02:00",
+    "checked_at": "2026-09-16T21:51:50+02:00",
     "cursor_advanced_to": {
-      "history_id": "9113646",
-      "message_id": "1a0abc1ad13e5ec6"
+      "history_id": "9113715",
+      "message_id": "1a0abc6216a38673"
     },
-    "decision": "IGNORED_NON_CAMPAIGN",
+    "decision": "IGNORED_NON_CAMPAIGN_WITH_INCIDENT",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc1ad13e5ec6:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc6216a38673:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9113646",
-        "message_id": "1a0abc1ad13e5ec6",
-        "reason": "Newsletter sportive automatique CBS Sports, sans identité, fil ni retour lié à la campagne bancaire.",
-        "sender": "contact@email.cbssports.com",
-        "source_history_id": "9113646",
-        "subject": "What to watch Wednesday: Marlins-Diamondbacks, Phillies-Nationals + more best bets",
-        "thread_id": "1a0abc1ad13e5ec6"
+        "history_id": "9113715",
+        "message_id": "1a0abc6216a38673",
+        "reason": "Notification automatique GitHub Actions sans contact de campagne ; elle révèle toutefois un nouvel échec significatif du workflow de synchronisation CSV vers Excel.",
+        "sender": "notifications@github.com",
+        "source_history_id": "9113715",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (19b460b)",
+        "thread_id": "1a0abc6216a38673"
       }
     ],
     "history_ids": [
-      "9113646"
+      "9113715"
     ],
     "message_ids": [
-      "1a0abc1ad13e5ec6"
+      "1a0abc6216a38673"
     ],
     "thread_ids": [
-      "1a0abc1ad13e5ec6"
+      "1a0abc6216a38673"
     ],
-    "metrics_effect": "NONE",
-    "note": "Message et fil uniques récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T19:46:40.942987Z",
+    "metrics_effect": "INCIDENT_ONLY",
+    "note": "Message et fil uniques récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence de campagne modifiée. Incident GitHub Actions confirmé et ouvert.",
+    "observed_at": "2026-09-16T19:51:36.124531Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
@@ -14263,7 +14283,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T21:46:50+02:00",
+  "updated_at": "2026-09-16T21:51:50+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14633,13 +14653,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T21:46:50+02:00",
+    "checked_at": "2026-09-16T21:51:50+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc1ad13e5ec6:message_added",
-    "manual_action_required": false,
-    "message_id": "1a0abc1ad13e5ec6",
-    "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0abc1ad13e5ec6"
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc6216a38673:message_added",
+    "manual_action_required": true,
+    "message_id": "1a0abc6216a38673",
+    "result": "IGNORED_NO_EXTERNAL_ACTION_INCIDENT_OPENED",
+    "thread_id": "1a0abc6216a38673"
   },
   "gmail_webhook_events_processed": [
     {
@@ -15255,6 +15275,22 @@
       "subject": "What to watch Wednesday: Marlins-Diamondbacks, Phillies-Nationals + more best bets",
       "thread_id": "1a0abc1ad13e5ec6",
       "reason": "Newsletter sportive automatique CBS Sports, classée Updates, sans identité, fil ni retour lié à la campagne bancaire."
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T21:51:50+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc6216a38673:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0abc6216a38673|1a0abc6216a38673",
+      "message_id": "1a0abc6216a38673",
+      "observed_at": "2026-09-16T19:51:36.124531Z",
+      "provider_history_id": "9113715",
+      "sender": "notifications@github.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9113715",
+      "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (19b460b)",
+      "thread_id": "1a0abc6216a38673",
+      "reason": "Notification automatique GitHub Actions, sans identité, fil ni retour lié à la campagne. Elle révèle toutefois un nouvel incident technique significatif sur la synchronisation CSV vers Excel."
     }
   ],
   "outlook_non_campaign_processed": [
