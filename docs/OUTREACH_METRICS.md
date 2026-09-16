@@ -2027,3 +2027,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Résultat : **SENT_CONFIRMED** dans Gmail Envoyés
 - Emails initiaux de la fenêtre : **1 Gmail / 0 Outlook / 1 combiné**
 - Contacts uniques supplémentaires : **0** (fallback du même contact)
+
+
+<!-- EMAIL2_20260916_103355_BANK006 -->
+### Email 2 — 16 septembre 2026 à 10:33:55 Europe/Paris
+
+- BANK-006 — Gabriel Arnoux — Gmail — `gabriel.arnoux@bnpparibas.com`
+- Résultat : **SENT_CONFIRMED** ; CV présent
+- Emails initiaux : **2 Gmail / 0 Outlook / 2 combiné**
