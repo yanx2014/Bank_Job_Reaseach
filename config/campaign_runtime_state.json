@@ -160,8 +160,8 @@
     "gmail_last_processed_history_id": "9106576",
     "gmail_last_processed_message_id": "1a0a9dfd1b2fa591",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDtAAAA",
-    "outlook_last_processed_received_at": "2026-09-16T06:23:34Z"
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA",
+    "outlook_last_processed_received_at": "2026-09-16T11:47:37Z"
   },
   "daily_closure_last": {
     "all_outbound_email": {
@@ -2232,6 +2232,45 @@
       "received_at": "2026-09-15T14:13:09Z",
       "review_required": true,
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDeAAAA",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "channel": "outlook",
+      "contact_id": "BANK-447",
+      "email": "ndiongue@societegenerale.fr",
+      "address_slot": "Email 2",
+      "human_reply": false,
+      "followups_resume_on": null,
+      "reason": "INDETERMINATE_DELIVERY_FAILURE_REVIEW_REQUIRED",
+      "received_at": "2026-09-16T08:57:32Z",
+      "review_required": true,
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDuAAAA",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "channel": "outlook",
+      "contact_id": "BANK-326",
+      "email": "jedidia.misanasolo@credit-agricole-sa.fr",
+      "address_slot": "Email 2",
+      "human_reply": false,
+      "followups_resume_on": null,
+      "reason": "INDETERMINATE_DELIVERY_FAILURE_REVIEW_REQUIRED",
+      "received_at": "2026-09-16T08:57:49Z",
+      "review_required": true,
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDvAAAA",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "channel": "outlook",
+      "contact_id": "BANK-302",
+      "email": "adja.sy-lam@credit-agricole-sa.fr",
+      "address_slot": "Email 2",
+      "human_reply": false,
+      "followups_resume_on": null,
+      "reason": "INDETERMINATE_DELIVERY_FAILURE_REVIEW_REQUIRED",
+      "received_at": "2026-09-16T11:47:37Z",
+      "review_required": true,
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA",
       "status": "REVIEW_REQUIRED"
     }
   ],
@@ -11942,32 +11981,38 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "outlook_classification_last": {
-    "automatic_absences": 0,
-    "campaign_related": 0,
-    "checked_at": "2026-09-16T08:19:33+02:00",
-    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDrAAAA",
-    "cursor_received_at": "2026-09-16T06:04:37Z",
-    "email1_hard_bounces": 0,
-    "email2_fallbacks_created": 0,
-    "email2_hard_bounces": 0,
-    "explicit_refusals": 0,
-    "external_messages_sent": 0,
-    "hard_bounces": 0,
-    "human_replies": 0,
-    "inbound_examined": 0,
-    "indeterminate": 0,
-    "manual_request_candidates_created": 0,
-    "manual_request_review_required": 0,
-    "non_campaign_excluded": 0,
+    "checked_at": "2026-09-16T14:05:39+02:00",
     "policy_version": "2.0",
-    "provider_items_after_cursor": 0,
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_140539",
+    "previous_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDtAAAA",
+    "previous_cursor_received_at": "2026-09-16T06:23:34Z",
+    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA",
+    "cursor_received_at": "2026-09-16T11:47:37Z",
+    "provider_items_after_cursor": 5,
+    "inbound_examined": 5,
+    "campaign_related": 3,
+    "human_replies": 0,
+    "explicit_refusals": 0,
     "redirections_manual_required": 0,
-    "refusal_thank_you_sent": 0,
-    "result": "NO_NEW_MESSAGES_AFTER_CURSOR",
-    "self_sent_items_excluded": 0,
-    "sent_folder_messages_examined": 0,
+    "automatic_absences": 0,
     "temporary_bounces": 0,
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_081933"
+    "hard_bounces": 0,
+    "email1_hard_bounces": 0,
+    "email2_hard_bounces": 0,
+    "indeterminate": 3,
+    "non_campaign_excluded": 2,
+    "refusal_thank_you_sent": 0,
+    "external_messages_sent": 0,
+    "address_invalidations": 0,
+    "email2_fallbacks_created": 0,
+    "linkedin_transitions_created": 0,
+    "result": "THREE_INDETERMINATE_DELIVERY_FAILURES_REVIEW_REQUIRED",
+    "registry_status": "CSV_CONTENT_UNAVAILABLE_OR_EMPTY_NO_IRREVERSIBLE_REGISTRY_MUTATION",
+    "registry_mapping_evidence": {
+      "BANK-447": "runtime state + Outlook Sent/Inbox",
+      "BANK-326": "runtime state + Outlook Sent/Inbox",
+      "BANK-302": "backend dispatch manifest commit e81ff2e1ebe9743c18e674c8d58c8c8af255a921 + Outlook Sent/Inbox"
+    }
   },
   "outlook_initial_sent_reconciliation": {
     "attachment_present": true,
@@ -11982,22 +12027,21 @@
     "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
   },
   "outlook_returns_last_poll": {
-    "campaign_related": 0,
-    "checked_at": "2026-09-16T08:19:33+02:00",
-    "cursor_advanced_to": "2026-09-16T06:04:37Z",
-    "external_messages_sent": 0,
-    "inbound_examined": 0,
-    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDrAAAA",
-    "new_hard_bounces": 0,
-    "new_human_replies": 0,
-    "new_indeterminate_delivery_failures": 0,
-    "non_campaign_excluded": 0,
+    "checked_at": "2026-09-16T14:05:39+02:00",
     "policy_version": "2.0",
-    "previous_cursor": "2026-09-16T06:04:37Z",
-    "provider_items_after_cursor": 0,
-    "result": "NO_NEW_MESSAGES_AFTER_CURSOR",
-    "self_sent_items_excluded": 0,
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_081933"
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_140539",
+    "previous_cursor": "2026-09-16T06:23:34Z",
+    "cursor_advanced_to": "2026-09-16T11:47:37Z",
+    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA",
+    "provider_items_after_cursor": 5,
+    "inbound_examined": 5,
+    "campaign_related": 3,
+    "non_campaign_excluded": 2,
+    "new_human_replies": 0,
+    "new_hard_bounces": 0,
+    "new_indeterminate_delivery_failures": 3,
+    "external_messages_sent": 0,
+    "result": "THREE_INDETERMINATE_DELIVERY_FAILURES_REVIEW_REQUIRED"
   },
   "outlook_returns_processed": [
     {
@@ -12307,6 +12351,59 @@
       "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDeAAAA",
       "sequence_effect": "SUSPEND_REVIEW_REQUIRED",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDeAAAA"
+    },
+    {
+      "classification": "REBOND_INDETERMINE",
+      "classified_at": "2026-09-16T14:05:39+02:00",
+      "contact_id": "BANK-447",
+      "email": "ndiongue@societegenerale.fr",
+      "address_slot": "Email 2",
+      "name": "Abou NDIONGUE",
+      "proof": "Notification Société Générale générique sans code SMTP ni mention explicite d’adresse inexistante.",
+      "received_at": "2026-09-16T08:57:32Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDuAAAA",
+      "sequence_effect": "SUSPEND_REVIEW_REQUIRED_NO_EMAIL2_OR_LINKEDIN_TRANSITION",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDuAAAA",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptVAAAA"
+      ],
+      "original_sequence_step": "email2_fallback"
+    },
+    {
+      "classification": "REBOND_INDETERMINE",
+      "classified_at": "2026-09-16T14:05:39+02:00",
+      "contact_id": "BANK-326",
+      "email": "jedidia.misanasolo@credit-agricole-sa.fr",
+      "address_slot": "Email 2",
+      "name": "Jedidia Misanasolo",
+      "proof": "554 5.7.1 Access denied : rejet de politique/sécurité, sans preuve que l’adresse est inexistante.",
+      "received_at": "2026-09-16T08:57:49Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDvAAAA",
+      "sequence_effect": "SUSPEND_REVIEW_REQUIRED_KEEP_LINKEDIN_HELD",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDvAAAA",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptTAAAA"
+      ],
+      "original_sequence_step": "email2_fallback"
+    },
+    {
+      "classification": "REBOND_INDETERMINE",
+      "classified_at": "2026-09-16T14:05:39+02:00",
+      "contact_id": "BANK-302",
+      "email": "adja.sy-lam@credit-agricole-sa.fr",
+      "address_slot": "Email 2",
+      "name": "Adja SY - LAM",
+      "proof": "554 5.7.1 Access denied : rejet de politique/sécurité, sans preuve que l’adresse est inexistante.",
+      "received_at": "2026-09-16T11:47:37Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA",
+      "sequence_effect": "SUSPEND_REVIEW_REQUIRED_NO_LINKEDIN_TRANSITION",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvOAAAA",
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv0AAAA"
+      ],
+      "original_sequence_step": "email2_primary",
+      "duplicate_send_incident_related": true
     }
   ],
   "outlook_sent_reconciliation_last": {
@@ -12833,7 +12930,13 @@
       "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptTAAAA",
       "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptTAAAA",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "delivery_status": "INDETERMINATE_REVIEW_REQUIRED",
+      "delivery_classification": "REBOND_INDETERMINE",
+      "delivery_review_source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDvAAAA",
+      "delivery_review_recorded_at": "2026-09-16T14:05:39+02:00",
+      "address_invalidated": false,
+      "linkedin_transition_from_this_return": false
     },
     {
       "attempts": 1,
@@ -12891,7 +12994,13 @@
       "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptVAAAA",
       "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptVAAAA",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "delivery_status": "INDETERMINATE_REVIEW_REQUIRED",
+      "delivery_classification": "REBOND_INDETERMINE",
+      "delivery_review_source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDuAAAA",
+      "delivery_review_recorded_at": "2026-09-16T14:05:39+02:00",
+      "address_invalidated": false,
+      "linkedin_transition_from_this_return": false
     },
     {
       "attempts": 1,
@@ -13141,7 +13250,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T13:00:09+02:00",
+  "updated_at": "2026-09-16T14:05:39+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13427,5 +13536,71 @@
       "new_outlook_ndrs_observed": 0
     },
     "completed_at": "2026-09-16T11:50:00Z"
-  }
+  },
+  "outlook_delivery_review_required": [
+    {
+      "review_key": "BANK-447|outlook|delivery_review|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDuAAAA|ndiongue@societegenerale.fr",
+      "contact_id": "BANK-447",
+      "name": "Abou NDIONGUE",
+      "channel": "outlook",
+      "recipient": "ndiongue@societegenerale.fr",
+      "address_slot": "Email 2",
+      "original_sequence_step": "email2_fallback",
+      "ndr_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDuAAAA",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptVAAAA"
+      ],
+      "classification": "REBOND_INDETERMINE",
+      "reason": "Notification Société Générale générique sans code SMTP ni mention explicite d’adresse inexistante.",
+      "status": "REVIEW_REQUIRED",
+      "created_at": "2026-09-16T14:05:39+02:00",
+      "external_action_taken": false,
+      "address_invalidated": false,
+      "email2_triggered": false,
+      "linkedin_transition_created": false
+    },
+    {
+      "review_key": "BANK-326|outlook|delivery_review|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDvAAAA|jedidia.misanasolo@credit-agricole-sa.fr",
+      "contact_id": "BANK-326",
+      "name": "Jedidia Misanasolo",
+      "channel": "outlook",
+      "recipient": "jedidia.misanasolo@credit-agricole-sa.fr",
+      "address_slot": "Email 2",
+      "original_sequence_step": "email2_fallback",
+      "ndr_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDvAAAA",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptTAAAA"
+      ],
+      "classification": "REBOND_INDETERMINE",
+      "reason": "554 5.7.1 Access denied : rejet de politique/sécurité, sans preuve que l’adresse est inexistante.",
+      "status": "REVIEW_REQUIRED",
+      "created_at": "2026-09-16T14:05:39+02:00",
+      "external_action_taken": false,
+      "address_invalidated": false,
+      "email2_triggered": false,
+      "linkedin_transition_created": false
+    },
+    {
+      "review_key": "BANK-302|outlook|delivery_review|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA|adja.sy-lam@credit-agricole-sa.fr",
+      "contact_id": "BANK-302",
+      "name": "Adja SY - LAM",
+      "channel": "outlook",
+      "recipient": "adja.sy-lam@credit-agricole-sa.fr",
+      "address_slot": "Email 2",
+      "original_sequence_step": "email2_primary",
+      "ndr_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpvOAAAA",
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpv0AAAA"
+      ],
+      "classification": "REBOND_INDETERMINE",
+      "reason": "554 5.7.1 Access denied : rejet de politique/sécurité, sans preuve que l’adresse est inexistante.",
+      "status": "REVIEW_REQUIRED",
+      "created_at": "2026-09-16T14:05:39+02:00",
+      "external_action_taken": false,
+      "address_invalidated": false,
+      "email2_triggered": false,
+      "linkedin_transition_created": false
+    }
+  ]
 }
