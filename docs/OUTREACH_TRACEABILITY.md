@@ -2683,3 +2683,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab3cdf8271e40|1a0ab3cdf8271e40`.
 - Preuve : message Gmail réel lu intégralement ; offre promotionnelle Bulk sur des compléments alimentaires sans identité, fil ou retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `62dbfa6a998cedf6f143a4c6e7bda0a62f7ffc55`.
+
+### 2026-09-16 19:26:11 Europe/Paris — Gmail `1a0ab40e43ace843`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab40e43ace843:message_added`.
+- Fil : `1a0ab40e43ace843` ; historique source : `9111908` ; observé à `2026-09-16T17:25:59.514536Z`.
+- Expéditeur : `No_reply@gls-france.com` ; objet : « Donnez votre avis sur votre livraison ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab40e43ace843|1a0ab40e43ace843`.
+- Preuve : message Gmail réel lu intégralement ; enquête GLS relative à une livraison personnelle sans identité, fil ou retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `a6321bed93eca3cbb7b86704e7395cad1d4b569b`.
