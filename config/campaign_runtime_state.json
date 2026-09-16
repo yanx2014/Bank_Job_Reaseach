@@ -10520,6 +10520,12 @@
       "key": "EMAIL2_FALLBACK_2026_09_15",
       "recorded_at": "2026-09-15T17:12:00+02:00",
       "source": "Instruction explicite de Yann-Emmanuel BROU"
+    },
+    {
+      "key": "PACING_12S_AND_NO_FIXED_RECOVERY_WAIT_2026_09_16",
+      "recorded_at": "2026-09-16T11:05:17+02:00",
+      "source": "Instruction explicite de Yann-Emmanuel BROU",
+      "change": "Délai inter-email ramené à 12 secondes; suppression de l'attente fixe de 10 minutes lors d'une exécution bloquée, remplacée par une réconciliation immédiate du dossier Envoyés et du verrou individuel avant reprise."
     }
   ],
   "policy_version": "2.0",
@@ -10612,7 +10618,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:04:35+02:00",
+  "updated_at": "2026-09-16T11:05:17+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -10627,7 +10633,7 @@
       "combined": 25
     },
     "current_action_key": null,
-    "status": "IN_PROGRESS",
+    "status": "COMPLETED_25_NEW_INITIALS_CUMULATIVE_TARGET_75",
     "session_new_initials_confirmed": 25,
     "current_action_lease_expires_at": null,
     "last_initial_action": {
@@ -10639,6 +10645,22 @@
       "message_id": "1a0a975f08a18740",
       "thread_id": "1a0a975f08a18740",
       "attachment_verified": true
+    },
+    "completed_at": "2026-09-16T11:05:17+02:00",
+    "breakdown": {
+      "email1_primary_confirmed": 8,
+      "email2_fallback_confirmed": 17,
+      "email2_primary_when_email1_blank_confirmed": 0,
+      "gmail_confirmed": 21,
+      "outlook_confirmed": 4,
+      "email2_hard_bounces_observed": 13
     }
+  },
+  "minimum_inter_email_delay_seconds": 12,
+  "active_execution_recovery": {
+    "fixed_wait_minutes": null,
+    "policy": "IMMEDIATE_PROVIDER_SENT_AND_PER_RECIPIENT_LOCK_RECONCILIATION",
+    "updated_at": "2026-09-16T11:05:17+02:00",
+    "source": "Instruction explicite de Yann-Emmanuel BROU"
   }
 }
