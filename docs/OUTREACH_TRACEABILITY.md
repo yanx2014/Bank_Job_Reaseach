@@ -2427,3 +2427,18 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Intervalle minimal de 30 secondes respecté après confirmation dans Envoyés et persistance GitHub.
 - Six FU2 programmées le 18 septembre 2026 entre 16:01 et 16:06, annulables dès toute réponse humaine.
 - Compteur d’emails initiaux inchangé ; six relances tracées séparément.
+
+
+## 2026-09-16 16:12 — Redirection humaine Gmail BANK-304
+
+- Trace : `GMAIL_WEBHOOK_1a0aa8ef9dd7aa08`.
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa8ef9dd7aa08:message_added`.
+- Contact : `BANK-304` — Ana Catana — `ana.catana@ca-cib.com`.
+- Message : `1a0aa8ef9dd7aa08` ; fil : `1a0a9c1383b6bd4a`.
+- Classification : `REDIRECTION_MANUAL_REQUIRED` / `HUMAN_REPLY_REDIRECTION`.
+- Preuve : réponse authentifiée SPF/DKIM/DMARC ; Ana indique ne pas pouvoir aider car les recrutements ne se font pas à son niveau et recommande de consulter les offres en ligne.
+- Effet : toutes les relances email et LinkedIn de BANK-304 sont arrêtées.
+- Action Gmail confirmée : libellé `Campagne/Redirection` appliqué.
+- Réponse automatique : aucune, conformément à la politique des redirections.
+- Action manuelle : Yann peut décider de candidater aux offres pertinentes publiées en ligne.
+- Registre CSV : toujours vide sur `main` ; aucune mutation du registre n’a été possible.
