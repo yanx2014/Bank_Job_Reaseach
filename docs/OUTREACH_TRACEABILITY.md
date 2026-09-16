@@ -2040,3 +2040,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contrôles immédiatement antérieurs : URL et identité exactes, relation de premier niveau, fil vide, aucune réponse humaine, aucune restriction/CAPTCHA.
 - Preuve après action : message visible dans le fil exact ; éditeur vidé et bouton Envoyer désactivé. Aucune heure d’envoi lisible dans la preuve DOM, donc aucune heure LinkedIn inventée.
 - Résultat : `SENT_CONFIRMED`. Action externe comptée une seule fois. État persistant : d0ba0613b61dbe1868460cf83fb5389e23299d2f.
+
+
+## 2026-09-16 10:11 Europe/Paris — Envoi LinkedIn confirmé BANK-144
+
+- Destinataire exact : BANK-144 — Amos .J. IDO — https://www.linkedin.com/in/amos-j-i-64821a87/
+- Étape : message initial LinkedIn.
+- Contrôles immédiatement antérieurs : URL et identité exactes, relation de premier niveau, fil vide, aucune réponse humaine, aucune restriction/CAPTCHA.
+- Preuve après action : message visible dans le fil exact ; éditeur vidé et bouton Envoyer désactivé. Aucune heure d’envoi lisible dans la preuve DOM, donc aucune heure LinkedIn inventée.
+- Résultat : `SENT_CONFIRMED`. Action externe comptée une seule fois. État persistant : bc7561c1b1f9ae7333fea4694b64b3cbf6af13ec.
