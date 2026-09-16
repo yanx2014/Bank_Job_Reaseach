@@ -2677,11 +2677,11 @@
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa9e188f28625:message_added",
-    "message_id": "1a0aa9e188f28625",
-    "thread_id": "1a0a9f3488dbe7f4",
-    "classified_at": "2026-09-16T16:30:04+02:00",
-    "classification": "REDIRECTION_MANUAL_REQUIRED",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa23d84fdd99:message_added",
+    "message_id": "1a0aaa23d84fdd99",
+    "thread_id": "1a0aaa23d84fdd99",
+    "classified_at": "2026-09-16T16:32:49+02:00",
+    "classification": "HORS_CAMPAGNE",
     "result": "PROCESSED"
   },
   "gmail_returns_processed": [
@@ -3779,6 +3779,22 @@
         "dmarc": "pass",
         "in_reply_to": "<CAJYKiDbmuKa0ML8irABBvtO=erTEf63R4P3WWeSxwiv=3b_GpA@mail.gmail.com>"
       }
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T16:32:49+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa23d84fdd99:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0aaa23d84fdd99|1a0aaa23d84fdd99",
+      "message_id": "1a0aaa23d84fdd99",
+      "thread_id": "1a0aaa23d84fdd99",
+      "observed_at": "2026-09-16T16:32:38.726136+02:00",
+      "received_at": "2026-09-16T16:32:32+02:00",
+      "sender": "info@email.meetup.com",
+      "subject": "📅 Programmé à l'instant: 🌳🧺 Picnic Social (20-35 ans) 🌞",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
     }
   ],
   "idempotency": {
@@ -13551,7 +13567,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T16:30:04+02:00",
+  "updated_at": "2026-09-16T16:32:49+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13905,14 +13921,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T16:30:04+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa9e188f28625:message_added",
-    "message_id": "1a0aa9e188f28625",
-    "thread_id": "1a0a9f3488dbe7f4",
-    "classification": "REDIRECTION_MANUAL_REQUIRED",
-    "result": "HUMAN_REPLY_CLASSIFIED_SEQUENCE_CLOSED_NO_AUTOMATIC_REPLY_DRAFT_LEFT_UNCHANGED",
-    "manual_action_required": true,
-    "contact_id": "BANK-156"
+    "checked_at": "2026-09-16T16:32:49+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa23d84fdd99:message_added",
+    "message_id": "1a0aaa23d84fdd99",
+    "thread_id": "1a0aaa23d84fdd99",
+    "classification": "HORS_CAMPAGNE",
+    "result": "IGNORED_NO_EXTERNAL_ACTION",
+    "manual_action_required": false
   },
   "gmail_webhook_events_processed": [
     {
@@ -14012,6 +14027,20 @@
       "idempotency_key": "BANK-156|gmail|redirection|1a0aa9e188f28625",
       "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
       "external_action": "GMAIL_LABEL_APPLIED_CAMPAGNE_REDIRECTION"
+    },
+    {
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa23d84fdd99:message_added",
+      "message_id": "1a0aaa23d84fdd99",
+      "thread_id": "1a0aaa23d84fdd99",
+      "source_history_id": "9110184",
+      "observed_at": "2026-09-16T14:32:38.726136Z",
+      "classified_at": "2026-09-16T16:32:49+02:00",
+      "sender": "info@email.meetup.com",
+      "subject": "📅 Programmé à l'instant: 🌳🧺 Picnic Social (20-35 ans) 🌞",
+      "classification": "HORS_CAMPAGNE",
+      "idempotency_key": "gmail|outside_campaign|1a0aaa23d84fdd99|1a0aaa23d84fdd99",
+      "sequence_effect": "NONE",
+      "external_action": "NONE"
     }
   ],
   "outlook_non_campaign_processed": [
