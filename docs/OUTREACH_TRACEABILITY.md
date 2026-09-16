@@ -2498,3 +2498,19 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Effet sur les séquences, files et métriques : aucun.
 - Action externe : aucune.
 
+
+
+<!-- DAILY_CLOSURE_20260916_164355 -->
+## 2026-09-16 16:43 Europe/Paris — Clôture quotidienne réconciliée
+
+- Politique v2.0 lue intégralement avant contrôle.
+- Preuves fournisseurs : Gmail Envoyés = 110 messages du jour ; Outlook Éléments envoyés = 185 messages du jour.
+- Actions initiales uniques : Gmail 99, Outlook 100, combiné 199. Répartition : 130 Email 1, 18 Email 2 après rebond permanent d’Email 1, 51 Email 2 utilisés faute d’Email 1.
+- Incident Outlook : 85 destinataires du manifeste backend ont chacun deux messages distincts dans Envoyés. 100 actions uniques Outlook correspondent donc à 185 copies fournisseur. Aucune nouvelle tentative n’a été effectuée.
+- Sortants non initiaux Gmail : 6 FU1, 1 remerciement après refus et 4 réponses manuelles/personnelles. Ces messages sont exclus du quota des initiaux.
+- Retours du jour : 3 réponses humaines email, toutes des redirections (BANK-148, BANK-304, BANK-156) ; 0 refus humain nouveau ; 0 absence automatique ; 29 rebonds permanents Gmail (1 Email 1, 28 Email 2) ; 3 échecs Outlook indéterminés (BANK-447, BANK-326, BANK-302), sans invalidation.
+- LinkedIn : 0 invitation, 0 acceptation nouvelle, 3 ouvertures et 3 FU1 confirmées ; 2 réponses humaines (BANK-236, BANK-215) avec fermeture multicanale.
+- Population : 421 personnes uniques approchées, 79 restant à joindre sur 500.
+- Idempotence : 0 verrou RESERVED orphelin ; 0 doublon de clé GitHub. L’incident de copies Outlook est conservé séparément comme divergence fournisseur.
+- Contrôle final : aucun nouveau message de campagne Gmail après 16:34 ; aucun nouvel Outlook après le curseur 12:34:55Z.
+- Blocage de source : le connecteur GitHub retourne 0 caractère pour le CSV au blob `794748f7af06456955cf5b2ffff760cf3097c060`, malgré la restauration vérifiée antérieure de 500 contacts. La clôture est restée sans action externe.
