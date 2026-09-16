@@ -1888,3 +1888,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- GMAIL_CLASSIFIER_20260916_055525 -->
 - 2026-09-16T05:55:25+02:00 — Classification Gmail avant fenêtre : newsletter Petit Bateau examinée après le curseur `1a0a805ab2d71e9f`, classée `OUTSIDE_CAMPAIGN_NO_ACTION`. Aucun rebond Email 1/Email 2, aucune réponse humaine, aucune demande manuelle, aucune action de séquence, aucun libellé de campagne et aucun envoi externe ; curseur avancé à `1a0a846738cb687d`, history_id `9100492`.
+
+
+<!-- LINKEDIN_CONTROL_20260916_061614 -->
+## Contrôle LinkedIn — 16 septembre 2026 à 06:16:14 Europe/Paris
+
+- Mode : `READ_CLASSIFY_PREPARE`; aucune action externe effectuée.
+- Session authentifiée ; aucun CAPTCHA, restriction ou blocage.
+- Nouvelles réponses humaines / refus : 0 / 0.
+- Nouvelles acceptations de campagne : 0. La relation la plus récente reste BANK-052 — Mouhamadou Gueye, déjà enregistrée.
+- Conversations non lues de campagne : 0 ; trois anciennes conversations non lues hors campagne restent exclues.
+- Actions préparées : 6 — ouvertures BANK-066, BANK-144 et BANK-052 ; FU1 BANK-112, BANK-215 et BANK-236.
+- Invitations suspendues pour Email 2 : BANK-319, BANK-329 et BANK-326.
+- Réponse de courtoisie LinkedIn en attente : 0.
+- Une page ouverte pour le contrôle et refermée ; aucune autre page manipulée.
