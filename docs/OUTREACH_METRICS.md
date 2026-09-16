@@ -2004,3 +2004,16 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Les invitations BANK-319, BANK-329 et BANK-326 restent retenues par la règle `EMAIL2_PENDING_BEFORE_LINKEDIN` ; aucune invitation n’a été envoyée.
 - Aucune heure d’envoi LinkedIn non lisible n’a été inventée ; les horodatages consignés sont ceux des observations de confirmation.
 - État runtime réconcilié : commit `e5e99a1b145c430c341d21a91436bed306692cac`.
+
+
+<!-- EMAIL_FOLLOWUP_20260916_101646 -->
+### Relances email — 16 septembre 2026 à 10:16:46 Europe/Paris
+
+- Nouveaux messages Gmail / Outlook : **0 / 0**
+- Nouveaux envois manuels Gmail / Outlook : **0 / 0**
+- Réponses de courtoisie en attente / envoyées : **0 / 0**
+- Demandes manuelles en attente / dues / envoyées : **0 / 0 / 0**
+- FU1/FU2 dues / envoyées : **0 / 0**
+- Prochaine FU connue : **16 septembre 2026 à 12:31:35**
+- Messages externes envoyés : **0**
+- Compteurs d’emails initiaux : **inchangés**
