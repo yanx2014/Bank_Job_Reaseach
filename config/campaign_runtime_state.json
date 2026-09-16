@@ -69,7 +69,7 @@
     "verified_at": "2026-09-15T17:12:00+02:00"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-16T05:22:34+02:00",
+    "checked_at": "2026-09-16T06:05:24+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -93,13 +93,13 @@
       "Crédit Mutuel Arkéa - Île-de-France": 14
     },
     "notes": {
-      "BNP Paribas": "Catalogue officiel passé de 3748 à 3749 offres; la nouvelle entrée visible est hors France et aucune nouvelle publication cible junior en Île-de-France n’a été détectée.",
+      "BNP Paribas": "Catalogue officiel stable à 3749 offres; aucune nouvelle publication cible junior en Île-de-France détectée depuis le contrôle précédent.",
       "BPCE/Natixis": "Le portail officiel nécessite JavaScript dans le lecteur; dernier jeu OpenData complet à 1575 et aucune nouvelle référence cible dans l’index officiel.",
-      "Crédit Agricole": "Catalogue Île-de-France stable à 554 offres. L’offre 2025-106862, remontée comme modifiée le 16/09/2026, a été analysée intégralement et rejetée: 3 à 5 ans et solide expérience risques bancaires/BCBS 239-RDARR obligatoires. L’offre 2025-107090 était déjà dédupliquée; 2026-113131 était déjà enregistrée.",
-      "Société Générale": "Le catalogue direct reste partiellement inaccessible; dernier compteur complet 1084. Aucune nouvelle référence cible officielle n’a été détectée.",
+      "Crédit Agricole": "Catalogue Île-de-France stable à 554 offres; les références cibles visibles en tête de catalogue sont déjà classées et dédupliquées.",
+      "Société Générale": "Le catalogue direct reste partiellement inaccessible; dernier compteur complet 1084. Aucune nouvelle référence cible officielle détectée.",
       "Crédit Mutuel Arkéa": "Aucune nouvelle référence cible non enregistrée détectée; derniers compteurs complets 123 offres, dont 14 en Île-de-France."
     },
-    "newly_classified_and_persisted": 1,
+    "newly_classified_and_persisted": 0,
     "admissible_new_offers": [],
     "significant_blocker": null,
     "notification": "NONE_NO_ADMISSIBLE_NO_SIGNIFICANT_BLOCKER",
@@ -9314,6 +9314,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T05:55:25+02:00",
+  "updated_at": "2026-09-16T06:05:24+02:00",
   "version": "2.0"
 }
