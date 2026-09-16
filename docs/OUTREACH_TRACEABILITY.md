@@ -2597,3 +2597,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Classification : `HORS_CAMPAGNE`.
 - Effet sur les séquences, files et métriques : aucun.
 - Action externe : aucune.
+
+
+### 2026-09-16 17:52:49 Europe/Paris — Gmail `1a0aaeada63562d4`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaeada63562d4:message_added`.
+- Fil : `1a0aaeada63562d4` ; historique source : `9111136` ; observé à `2026-09-16T15:52:02.954679Z`.
+- Expéditeur : `usine-nouvelle@b2b.infopro-digital.com` ; objet : « Un projet de gigafactory de batteries à l'arrêt ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0aaeada63562d4|1a0aaeada63562d4`.
+- Preuve : message Gmail réel lu intégralement ; contenu de newsletter « Le Débrief » sans identité, fil ou retour lié à la campagne.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `86c16b4fa39359d63151b947844ac1fa97547a78`.
