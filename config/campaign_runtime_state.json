@@ -5977,6 +5977,22 @@
         "cv_filename": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf",
         "sent_folder_confirmed": true,
         "attachment_verified": true
+      },
+      {
+        "idempotency_key": "BANK-094|gmail|initial_email|sharon.hosana@bnpparibas.com",
+        "lock_key": "BANK-094|gmail|initial_email|sharon.hosana@bnpparibas.com",
+        "contact_id": "BANK-094",
+        "name": "Sharon HOSANA",
+        "email": "sharon.hosana@bnpparibas.com",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "status": "SENT_CONFIRMED",
+        "sent_at": "2026-09-16T03:29:27-06:00",
+        "message_id": "1a0a98cbb47dbc9a",
+        "thread_id": "1a0a98cbb47dbc9a",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true
       }
     ],
     "email_initial_locks": [
@@ -8538,10 +8554,15 @@
         "email": "sharon.hosana@bnpparibas.com",
         "channel": "gmail",
         "sequence_step": "initial_email",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-16T11:29:24.979+02:00",
-        "lease_expires_at": "2026-09-16T11:39:24.979+02:00",
-        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+        "lease_expires_at": null,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "sent_at": "2026-09-16T03:29:27-06:00",
+        "message_id": "1a0a98cbb47dbc9a",
+        "thread_id": "1a0a98cbb47dbc9a",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true
       }
     ],
     "key_fields": [
@@ -11461,7 +11482,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:29:24.979+02:00",
+  "updated_at": "2026-09-16T11:29:28.589+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11514,12 +11535,12 @@
   "email_initial_window_current": {
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
-    "gmail_sent_confirmed": 38,
+    "gmail_sent_confirmed": 39,
     "outlook_sent_confirmed": 10,
-    "combined_sent_confirmed": 48,
+    "combined_sent_confirmed": 49,
     "invalid_skipped_without_external_send": 0,
     "counter_rule": "COUNT_SENT_CONFIRMED_ONLY; INVALID_SKIPPED_NO_EXTERNAL_ACTION_COUNTS_ZERO",
-    "reconciled_at": "2026-09-16T11:29:13.649+02:00"
+    "reconciled_at": "2026-09-16T11:29:28.589+02:00"
   },
   "email_counter_policy": {
     "count_sent_confirmed_outbound": true,
@@ -11541,29 +11562,29 @@
       "combined": 25
     },
     "status": "IN_PROGRESS_AFTER_BANK-076_SENT_RECONCILIATION",
-    "session_new_initials_confirmed": 23,
-    "current_action_key": "BANK-094|gmail|initial_email|sharon.hosana@bnpparibas.com",
-    "current_action_lease_expires_at": "2026-09-16T11:39:24.979+02:00",
+    "session_new_initials_confirmed": 24,
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "cumulative_initials_after_session": {
-      "gmail": 38,
+      "gmail": 39,
       "outlook": 10,
-      "combined": 48
+      "combined": 49
     },
     "breakdown": {
-      "email1_primary_confirmed": 23,
+      "email1_primary_confirmed": 24,
       "email2_fallback_confirmed": 0,
       "email2_primary_when_email1_blank_confirmed": 0,
-      "gmail_confirmed": 17,
+      "gmail_confirmed": 18,
       "outlook_confirmed": 6
     },
     "last_initial_action": {
-      "at": "2026-09-16T02:29:11-07:00",
-      "contact_id": "BANK-093",
+      "at": "2026-09-16T03:29:27-06:00",
+      "contact_id": "BANK-094",
       "channel": "gmail",
-      "recipient": "sebastien.tillier@bnpparibas.com",
+      "recipient": "sharon.hosana@bnpparibas.com",
       "result": "SENT_CONFIRMED",
-      "message_id": "1a0a98c7d4a320ce",
-      "thread_id": "1a0a98c7d4a320ce",
+      "message_id": "1a0a98cbb47dbc9a",
+      "thread_id": "1a0a98cbb47dbc9a",
       "attachment_verified": true
     },
     "reconciled_uncertain_send": {
