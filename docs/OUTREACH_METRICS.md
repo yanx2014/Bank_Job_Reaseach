@@ -1868,3 +1868,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Actions préparées : **6** — 3 ouvertures, 3 FU1
 - Invitations suspendues pour Email 2 : **3**
 - Actions externes : **0**
+
+<!-- OUTLOOK_CLASSIFIER_20260916_061946 -->
+### Contrôle Outlook — 16 septembre 2026 à 06:19:46 Europe/Paris
+
+- Nouveaux messages Outlook : **0**
+- Nouvelles réponses humaines : **0**
+- Nouveaux rebonds permanents / temporaires / indéterminés : **0 / 0 / 0**
+- Nouvelles redirections ou absences automatiques : **0 / 0**
+- Nouveaux messages sortants manuels : **0**
+- Réponses de courtoisie envoyées : **0**
+- Compteurs d’emails initiaux : **inchangés**
+
