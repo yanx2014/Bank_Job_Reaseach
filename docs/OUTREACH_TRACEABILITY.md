@@ -2653,3 +2653,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab00c42e911ac|1a0ab00c42e911ac`.
 - Preuve : message Gmail réel lu intégralement ; sollicitation marketing Bolt sans identité, fil ou retour lié à la campagne.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `d8bd019f255388a5cb7e29176744d690011b904c`.
+
+### 2026-09-16 19:04:23 Europe/Paris — Gmail `1a0ab294ac32e43d`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab294ac32e43d:message_added`.
+- Fil : `1a0ab294ac32e43d` ; historique source : `9111703` ; observé à `2026-09-16T17:00:13.270437Z`.
+- Expéditeur : `match@cofondateurauchomage.fr` ; objet : « 2 nouvelles visites de ton profil 👀 ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab294ac32e43d|1a0ab294ac32e43d`.
+- Preuve : message Gmail réel lu intégralement ; notification de visites de profil sans identité, fil ou retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `c734ffa7f800c239829e497e39de8cc9b2fa98fa`.
