@@ -109,19 +109,25 @@
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
   },
-  "updated_at": "2026-09-16T10:22:28.297Z",
+  "updated_at": "2026-09-16T20:47:54+02:00",
   "refusal_thank_you": {
     "status": "ACTIVE_EMAIL_AND_LINKEDIN",
-    "validated_at": "2026-09-15",
+    "validated_at": "2026-09-16",
+    "amendment": "UNFAVORABLE_REPLY_2026_09_16",
     "template": "templates/refusal_thank_you.md",
-    "trigger": "EXPLICIT_HUMAN_REFUSAL_ONLY",
+    "trigger": "CLEAR_HUMAN_UNFAVORABLE_REPLY_WITHOUT_REDIRECTION",
+    "trigger_reasons": [
+      "NO_MATCHING_VACANCY_OR_RECRUITMENT",
+      "EXPLICIT_HUMAN_REFUSAL",
+      "CLEARLY_UNFAVORABLE_TO_FURTHER_PROCESS"
+    ],
     "channels": {
       "email": {
         "same_mailbox": true,
         "same_thread": true,
         "preserve_subject": true,
         "no_attachment_cc_bcc": true,
-        "counts_toward_email_window_caps": true
+        "counts_toward_email_window_caps": false
       },
       "linkedin": {
         "same_thread": true,
@@ -132,9 +138,14 @@
     },
     "exclusions": [
       "DO_NOT_CONTACT_OR_OPPOSITION_TO_ANY_FURTHER_SOLICITATION",
+      "REDIRECTION_MANUAL_REQUIRED_INCLUDING_MIXED_NEGATIVE_REFERRAL",
       "NEUTRAL_OR_AUTOMATED_REPLY",
+      "NO_REPLY_OR_SINGLE_MEETING_SLOT_UNAVAILABLE",
+      "APPLICATION_FORWARDED_OR_POSITIVE_NEXT_STEP",
+      "AMBIGUOUS_NEGATIVE_INTENT",
       "AMBIGUOUS_IDENTITY_OR_THREAD",
       "DUPLICATE_ALREADY_PRESENT",
+      "POST_RESPONSE_ALREADY_HANDLED_MANUALLY_OR_AUTOMATICALLY",
       "UNCERTAIN_SEND_STATE",
       "GITHUB_PERSISTENCE_UNAVAILABLE"
     ],
@@ -146,6 +157,12 @@
     ],
     "closes_all_followups_before_send": true,
     "never_reopens_sequence": true,
+    "never_creates_manual_request_followup": true,
+    "deduplicate_across_channels_and_template_versions": true,
+    "retroactive_resend_of_handled_threads": false,
+    "template_change_resets_existing_locks_or_terminal_states": false,
+    "refresh_only_unsent_still_eligible_pending_replies": true,
+    "respect_existing_execution_window": true,
     "standing_user_authorization": true,
     "environment_action_time_confirmation_still_applies": true
   },
