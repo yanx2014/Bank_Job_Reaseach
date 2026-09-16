@@ -1107,44 +1107,46 @@
     "status": "SENT_CONFIRMED_WITH_TIMING_INCIDENT"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-16T02:42:14+02:00",
-    "cutoff_status": "AFTER_17_30_READ_CLASSIFY_ONLY",
+    "checked_at": "2026-09-16T04:00:11+02:00",
+    "policy_version": "2.0",
+    "cutoff_status": "BEFORE_08_20_READ_CLASSIFY_ONLY",
+    "pending_refusal_thank_you": 1,
+    "next_refusal_thank_you_at": "2026-09-16T08:20:00+02:00",
+    "pending_manual_request_followups": 0,
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
       "total": 0
     },
-    "external_messages_sent": 0,
-    "idempotency_locks_acquired": [],
     "next_due_at": "2026-09-16T12:31:35+02:00",
-    "pending_manual_request_followups": 0,
-    "pending_refusal_thank_you": 1,
-    "policy_version": "2.0",
     "reconciliation": {
       "gmail_checked": true,
       "gmail_new_messages_after_cursor": 0,
       "gmail_non_campaign_excluded": 0,
-      "new_automatic_absences": 0,
-      "new_human_replies": 0,
-      "new_indeterminate_delivery_failures": 0,
-      "new_manual_outbound_messages": 0,
-      "new_permanent_bounces": 0,
-      "new_temporary_bounces": 0,
       "outlook_checked": true,
-      "outlook_inbound_examined": 0,
       "outlook_new_messages_after_cursor": 0,
+      "outlook_inbound_examined": 0,
       "outlook_self_sent_excluded": 0,
       "sent_folders_checked": true,
+      "new_human_replies": 0,
+      "new_permanent_bounces": 0,
+      "new_temporary_bounces": 0,
+      "new_automatic_absences": 0,
+      "new_indeterminate_delivery_failures": 0,
+      "new_manual_outbound_messages": 0,
+      "linkedin_reply_state_checked_from_registry_at": "2026-09-16T02:57:43+02:00",
       "verification_links_clicked": false
     },
-    "result": "NO_NEW_MESSAGES_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW",
     "sent": {
-      "follow_up_1": 0,
-      "follow_up_2": 0,
+      "refusal_thank_you": 0,
       "manual_request_followup": 0,
-      "refusal_thank_you": 0
+      "follow_up_1": 0,
+      "follow_up_2": 0
     },
-    "trace_id": "EMAIL_FOLLOWUP_20260916_024214"
+    "idempotency_locks_acquired": [],
+    "external_messages_sent": 0,
+    "result": "NO_NEW_MESSAGES_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW",
+    "trace_id": "EMAIL_FOLLOWUP_20260916_040011"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -9275,10 +9277,11 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "refusal_thank_you_last_action": {
-    "checked_at": "2026-09-15T23:10:30+02:00",
+    "checked_at": "2026-09-16T04:00:11+02:00",
     "pending": 1,
-    "result": "BANK_133_DEFERRED_TO_2026_09_16_08_20_AFTER_CUTOFF",
-    "sent_confirmed": 0
+    "sent_confirmed": 0,
+    "eligible_at": "2026-09-16T08:20:00+02:00",
+    "result": "BANK_133_DEFERRED_UNTIL_AUTHORIZED_SLOT"
   },
   "refusal_thank_you_policy": {
     "channels": [
@@ -9326,6 +9329,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T03:50:23+02:00",
+  "updated_at": "2026-09-16T04:00:11+02:00",
   "version": "2.0"
 }
