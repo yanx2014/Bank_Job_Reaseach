@@ -9203,18 +9203,18 @@
       "email": "sebastien.boutin@natixis.com",
       "first_name": "Sébastien",
       "idempotency_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a",
-      "lease_expires_at": null,
+      "lease_expires_at": "2026-09-16T08:43:30+02:00",
       "mailbox": "gmail",
       "name": "Sébastien Boutin",
       "queued_at": "2026-09-15T18:26:55+02:00",
       "reason": "AFTER_DAILY_OUTBOUND_CUTOFF",
-      "reserved_at": null,
+      "reserved_at": "2026-09-16T08:33:30+02:00",
       "sent_at": null,
       "sent_folder_confirmed": false,
       "sent_message_id": null,
       "sequence_step": "refusal_thanks",
       "source_message_id": "1a0a5cfa0a72da63",
-      "status": "DEFERRED_TO_NEXT_AUTHORIZED_SLOT",
+      "status": "RESERVED",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
       "text_content": "Bonjour Sébastien,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
       "thread_id": "1a0a442bffcd829a"
@@ -9336,6 +9336,17 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T08:19:33+02:00",
-  "version": "2.0"
+  "updated_at": "2026-09-16T08:33:30+02:00",
+  "version": "2.0",
+  "email_session_0830_current": {
+    "checked_at": "2026-09-16T08:33:30+02:00",
+    "policy_version": "2.0",
+    "window_start": "2026-09-16T08:20:00+02:00",
+    "window_end": "2026-09-17T08:20:00+02:00",
+    "gmail_initial_reconciled": 0,
+    "outlook_initial_reconciled": 0,
+    "combined_initial_reconciled": 0,
+    "status": "IN_PROGRESS_PRIORITY_ACTION_RESERVED",
+    "current_action_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a"
+  }
 }
