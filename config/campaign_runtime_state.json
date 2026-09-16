@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9113107",
-    "gmail_last_processed_message_id": "1a0ab92bd030815b",
+    "gmail_last_processed_history_id": "9113166",
+    "gmail_last_processed_message_id": "1a0ab957f27b2eb4",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD2AAAA",
     "outlook_last_processed_received_at": "2026-09-16T18:16:09Z"
@@ -2721,38 +2721,38 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T20:55:30+02:00",
+    "checked_at": "2026-09-16T20:58:34+02:00",
     "cursor_advanced_to": {
-      "history_id": "9113107",
-      "message_id": "1a0ab92bd030815b"
+      "history_id": "9113166",
+      "message_id": "1a0ab957f27b2eb4"
     },
-    "decision": "IGNORED_NON_CAMPAIGN_WITH_SIGNIFICANT_INFRASTRUCTURE_INCIDENT",
+    "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab92bd030815b:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab957f27b2eb4:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9113107",
-        "message_id": "1a0ab92bd030815b",
-        "reason": "Notification automatique GitHub Actions distincte des échanges avec les contacts ; échec du workflow de synchronisation CSV vers Excel à traiter manuellement.",
-        "sender": "notifications@github.com",
-        "source_history_id": "9113107",
-        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (dd7536b)",
-        "thread_id": "1a0ab92bd030815b"
+        "history_id": "9113166",
+        "message_id": "1a0ab957f27b2eb4",
+        "reason": "Annonce automatique d’un événement sans lien avec un contact ou un échange de la campagne bancaire.",
+        "sender": "no-reply@fatsomamail.com",
+        "source_history_id": "9113166",
+        "subject": "London Toxic Party just announced an event",
+        "thread_id": "1a0ab957f27b2eb4"
       }
     ],
     "history_ids": [
-      "9113107"
+      "9113166"
     ],
     "message_ids": [
-      "1a0ab92bd030815b"
+      "1a0ab957f27b2eb4"
     ],
     "thread_ids": [
-      "1a0ab92bd030815b"
+      "1a0ab957f27b2eb4"
     ],
     "metrics_effect": "NONE",
-    "note": "Message et fil uniques récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence ou métrique de campagne modifiée. Incident technique GitHub confirmé et journalisé.",
-    "observed_at": "2026-09-16T18:55:22.908850Z",
+    "note": "Message et fil uniques récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-16T18:58:23.325751Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
@@ -2761,10 +2761,10 @@
   },
   "gmail_returns_last_event": {
     "classification": "HORS_CAMPAGNE",
-    "classified_at": "2026-09-16T20:55:30+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab92bd030815b:message_added",
-    "message_id": "1a0ab92bd030815b",
-    "thread_id": "1a0ab92bd030815b"
+    "classified_at": "2026-09-16T20:58:34+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab957f27b2eb4:message_added",
+    "message_id": "1a0ab957f27b2eb4",
+    "thread_id": "1a0ab957f27b2eb4"
   },
   "gmail_returns_processed": [
     {
@@ -4385,6 +4385,22 @@
       "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (dd7536b)",
       "thread_id": "1a0ab92bd030815b",
       "reason": "Notification automatique GitHub Actions, sans identité, fil ni retour lié à la campagne. Elle révèle toutefois un incident technique significatif sur la synchronisation CSV vers Excel."
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T20:58:34+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab957f27b2eb4:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ab957f27b2eb4|1a0ab957f27b2eb4",
+      "message_id": "1a0ab957f27b2eb4",
+      "observed_at": "2026-09-16T18:58:23.325751Z",
+      "provider_history_id": "9113166",
+      "sender": "no-reply@fatsomamail.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9113166",
+      "subject": "London Toxic Party just announced an event",
+      "thread_id": "1a0ab957f27b2eb4",
+      "reason": "Annonce automatique d’un événement London Toxic Party, classée par Gmail en Promotions/Spam, sans identité, fil ni retour lié à la campagne bancaire."
     }
   ],
   "idempotency": {
@@ -14238,7 +14254,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T20:55:30+02:00",
+  "updated_at": "2026-09-16T20:58:34+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14608,13 +14624,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T20:55:30+02:00",
+    "checked_at": "2026-09-16T20:58:34+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab92bd030815b:message_added",
-    "manual_action_required": true,
-    "message_id": "1a0ab92bd030815b",
-    "result": "IGNORED_NO_EXTERNAL_ACTION; SIGNIFICANT_GITHUB_WORKFLOW_FAILURE_LOGGED",
-    "thread_id": "1a0ab92bd030815b"
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab957f27b2eb4:message_added",
+    "manual_action_required": false,
+    "message_id": "1a0ab957f27b2eb4",
+    "result": "IGNORED_NO_EXTERNAL_ACTION",
+    "thread_id": "1a0ab957f27b2eb4"
   },
   "gmail_webhook_events_processed": [
     {
@@ -15166,6 +15182,22 @@
       "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (dd7536b)",
       "thread_id": "1a0ab92bd030815b",
       "reason": "Notification automatique GitHub Actions, sans identité, fil ni retour lié à la campagne. Elle révèle toutefois un incident technique significatif sur la synchronisation CSV vers Excel."
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T20:58:34+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab957f27b2eb4:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ab957f27b2eb4|1a0ab957f27b2eb4",
+      "message_id": "1a0ab957f27b2eb4",
+      "observed_at": "2026-09-16T18:58:23.325751Z",
+      "provider_history_id": "9113166",
+      "sender": "no-reply@fatsomamail.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9113166",
+      "subject": "London Toxic Party just announced an event",
+      "thread_id": "1a0ab957f27b2eb4",
+      "reason": "Annonce automatique d’un événement London Toxic Party, classée par Gmail en Promotions/Spam, sans identité, fil ni retour lié à la campagne bancaire."
     }
   ],
   "outlook_non_campaign_processed": [
