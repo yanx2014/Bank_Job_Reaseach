@@ -2701,38 +2701,38 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T19:51:23+02:00",
+    "checked_at": "2026-09-16T20:01:48+02:00",
     "cursor_advanced_to": {
-      "history_id": "9112108",
-      "message_id": "1a0ab57e1a606042"
+      "history_id": "9112131",
+      "message_id": "1a0ab616f5164f17"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab57e1a606042:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab616f5164f17:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9112108",
-        "message_id": "1a0ab57e1a606042",
-        "reason": "Email promotionnel Momentum/Libertywebi invitant à rejoindre un live, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
-        "sender": "momentum@libertywebi.com",
-        "source_history_id": "9112108",
-        "subject": "(LIVE) on démarre le jour 4 !",
-        "thread_id": "1a0ab57e1a606042"
+        "history_id": "9112131",
+        "message_id": "1a0ab616f5164f17",
+        "reason": "Notification Canva concernant un échec de paiement d'abonnement, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
+        "sender": "no-reply@canva.com",
+        "source_history_id": "9112131",
+        "subject": "Action requise : votre paiement pour Équipe de Yann e Brou n’a pas pu être traité",
+        "thread_id": "1a0ab616f5164f17"
       }
     ],
     "history_ids": [
-      "9112108"
+      "9112131"
     ],
     "message_ids": [
-      "1a0ab57e1a606042"
+      "1a0ab616f5164f17"
     ],
     "thread_ids": [
-      "1a0ab57e1a606042"
+      "1a0ab616f5164f17"
     ],
     "metrics_effect": "NONE",
     "note": "Message réel récupéré dans Gmail et classé hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T17:51:05.191898Z",
+    "observed_at": "2026-09-16T18:01:32.424653Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
@@ -4219,6 +4219,22 @@
       "received_at": "2026-09-16T19:50:53+02:00",
       "sender": "momentum@libertywebi.com",
       "subject": "(LIVE) on démarre le jour 4 !",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T20:01:48+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab616f5164f17:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0ab616f5164f17|1a0ab616f5164f17",
+      "message_id": "1a0ab616f5164f17",
+      "thread_id": "1a0ab616f5164f17",
+      "observed_at": "2026-09-16T18:01:32.424653Z",
+      "received_at": "2026-09-16T20:01:23+02:00",
+      "sender": "no-reply@canva.com",
+      "subject": "Action requise : votre paiement pour Équipe de Yann e Brou n’a pas pu être traité",
       "sequence_effect": "NONE",
       "taxonomy_label": "OUTSIDE_CAMPAIGN",
       "external_action": "NONE"
@@ -13938,7 +13954,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T19:51:23+02:00",
+  "updated_at": "2026-09-16T20:01:48+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14308,13 +14324,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T19:51:23+02:00",
+    "checked_at": "2026-09-16T20:01:48+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab57e1a606042:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab616f5164f17:message_added",
     "manual_action_required": false,
-    "message_id": "1a0ab57e1a606042",
+    "message_id": "1a0ab616f5164f17",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0ab57e1a606042"
+    "thread_id": "1a0ab616f5164f17"
   },
   "gmail_webhook_events_processed": [
     {
@@ -14737,6 +14753,20 @@
       "source_history_id": "9112108",
       "subject": "(LIVE) on démarre le jour 4 !",
       "thread_id": "1a0ab57e1a606042"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T20:01:48+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab616f5164f17:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ab616f5164f17|1a0ab616f5164f17",
+      "message_id": "1a0ab616f5164f17",
+      "observed_at": "2026-09-16T18:01:32.424653Z",
+      "sender": "no-reply@canva.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9112131",
+      "subject": "Action requise : votre paiement pour Équipe de Yann e Brou n’a pas pu être traité",
+      "thread_id": "1a0ab616f5164f17"
     }
   ],
   "outlook_non_campaign_processed": [
