@@ -2612,44 +2612,12 @@
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "batch_event_count": 12,
-    "campaign_match": true,
-    "checked_at": "2026-09-16T12:56:28+02:00",
-    "classification_applied": "BOUNCE_DUR_EMAIL2",
-    "contact_ids": [
-      "BANK-077",
-      "BANK-295",
-      "BANK-314",
-      "BANK-331",
-      "BANK-336",
-      "BANK-337",
-      "BANK-343",
-      "BANK-352",
-      "BANK-356",
-      "BANK-358",
-      "BANK-362",
-      "BANK-372"
-    ],
-    "decision": "CLASSIFIED",
-    "history_id": "9106484",
-    "message_ids": [
-      "1a0a9bf1af460501",
-      "1a0a9c0e1853e3bc",
-      "1a0a9c207404f1bf",
-      "1a0a9c396fcc7e0d",
-      "1a0a9c2b2a660b01",
-      "1a0a9c952f77c292",
-      "1a0a9c330df022f6",
-      "1a0a9c3625114e09",
-      "1a0a9c707c21aa43",
-      "1a0a9c467f16c9e8",
-      "1a0a9c4823c979c3",
-      "1a0a9c4be236e9b0"
-    ],
-    "observed_at": "2026-09-16T12:56:28+02:00",
-    "result": "12_EMAIL2_PERMANENT_BOUNCES_PROCESSED_ONCE",
-    "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN",
-    "verification_links_clicked": false
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa553addb49af:message_added",
+    "message_id": "1a0aa553addb49af",
+    "thread_id": "1a0aa553addb49af",
+    "classified_at": "2026-09-16T15:08:53+02:00",
+    "classification": "HORS_CAMPAGNE",
+    "result": "PROCESSED"
   },
   "gmail_returns_processed": [
     {
@@ -13342,7 +13310,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T15:01:52+02:00",
+  "updated_at": "2026-09-16T15:08:53+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13696,10 +13664,10 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T14:31:12+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa32a2530828f:message_added",
-    "message_id": "1a0aa32a2530828f",
-    "thread_id": "1a0aa32a2530828f",
+    "checked_at": "2026-09-16T15:08:53+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa553addb49af:message_added",
+    "message_id": "1a0aa553addb49af",
+    "thread_id": "1a0aa553addb49af",
     "classification": "HORS_CAMPAGNE",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
     "manual_action_required": false
@@ -13730,6 +13698,20 @@
       "subject": "Yann Emmanuel, Bureau des Talents recrute un Founding ai Engineer - Healthtech H/F",
       "classification": "HORS_CAMPAGNE",
       "idempotency_key": "gmail|outside_campaign|1a0aa32a2530828f|1a0aa32a2530828f",
+      "sequence_effect": "NONE",
+      "external_action": "NONE"
+    },
+    {
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa553addb49af:message_added",
+      "message_id": "1a0aa553addb49af",
+      "thread_id": "1a0aa553addb49af",
+      "source_history_id": "9108730",
+      "observed_at": "2026-09-16T13:08:41.352101Z",
+      "classified_at": "2026-09-16T15:08:53+02:00",
+      "sender": "contact@email.cbssports.com",
+      "subject": "NFL Week 2 picks, fantasy advice | Inside Lane Kiffin's highly anticipated return to Ole Miss",
+      "classification": "HORS_CAMPAGNE",
+      "idempotency_key": "gmail|outside_campaign|1a0aa553addb49af|1a0aa553addb49af",
       "sequence_effect": "NONE",
       "external_action": "NONE"
     }
