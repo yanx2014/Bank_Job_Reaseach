@@ -2673,3 +2673,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab352b3af820f|1a0ab352b3af820f`.
 - Preuve : message Gmail réel lu intégralement ; offre commerciale Bouygues Telecom sans identité, fil ou retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `31fc8634f599d24e2286fa82dea75c617d96ad4b`.
+
+### 2026-09-16 19:21:48 Europe/Paris — Gmail `1a0ab3cdf8271e40`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab3cdf8271e40:message_added`.
+- Fil : `1a0ab3cdf8271e40` ; historique source : `9111844` ; observé à `2026-09-16T17:21:35.392393Z`.
+- Expéditeur : `bulk_fr@news.bulk.com` ; objet : « Durée limitée : Économisez 20 € sur votre prochaine commande ! ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab3cdf8271e40|1a0ab3cdf8271e40`.
+- Preuve : message Gmail réel lu intégralement ; offre promotionnelle Bulk sur des compléments alimentaires sans identité, fil ou retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `62dbfa6a998cedf6f143a4c6e7bda0a62f7ffc55`.
