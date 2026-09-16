@@ -1794,6 +1794,15 @@
       "reason": "HUMAN_REPLY_REFUSAL",
       "return_message_id": "1a0a5cfa0a72da63",
       "stopped_at": "2026-09-15T18:26:55+02:00"
+    },
+    {
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "channel": "all",
+      "contact_id": "BANK-236",
+      "reason": "HUMAN_REPLY_NEUTRAL_LINKEDIN",
+      "return_message_id": "linkedin:2026-09-16T10:35:BANK-236",
+      "stopped_at": "2026-09-16T11:08:08+02:00"
     }
   ],
   "email_sequence_suspensions": [
@@ -8491,6 +8500,23 @@
         "user_followup_displayed_time": "15:15",
         "user_followup_present": true,
         "user_followup_timezone_attested": false
+      },
+      {
+        "classification": "HUMAN_REPLY_NEUTRAL",
+        "contact_id": "BANK-236",
+        "displayed_reply_time": "10:35",
+        "displayed_timezone_attested": false,
+        "name": "Souhaib MARZOUKI",
+        "observed_at": "2026-09-16T11:08:08+02:00",
+        "profile_url": "https://www.linkedin.com/in/souhaib-marzouki-6ba4536a/",
+        "reply_key": "BANK-236|linkedin|human_reply|2026-09-16T10:35",
+        "reply_summary": "Indique être consultant comme Yann, sans acceptation ni refus explicite.",
+        "sequence_effect": "STOP_ALL_LINKEDIN_AND_EMAIL_FOLLOWUPS",
+        "user_followup_displayed_time": "10:45",
+        "user_followup_present": true,
+        "user_followup_summary": "Yann remercie et demande s’il connaît des managers de l’équipe.",
+        "user_followup_timezone_attested": false,
+        "thread_id": "2-MDUyZTMxMzEtMTQxNi00ZDQ2LTlhYjMtMzUwNTk0NmFhYmVjXzEwMA=="
       }
     ],
     "interactive_preflight_last": {
@@ -9219,7 +9245,7 @@
         "profile_url": "https://www.linkedin.com/in/souhaib-marzouki-6ba4536a/",
         "ready_at": "2026-09-15T12:21:18.632+02:00",
         "sequence_step": "follow_up_1",
-        "status": "SENT_CONFIRMED",
+        "status": "HUMAN_REPLY_NEUTRAL_SEQUENCE_CLOSED",
         "thread_id": "2-MDUyZTMxMzEtMTQxNi00ZDQ2LTlhYjMtMzUwNTk0NmFhYmVjXzEwMA==",
         "verification": {
           "bank_id": true,
@@ -9232,7 +9258,9 @@
         "sent_confirmed_at": "2026-09-16T10:14:52+02:00",
         "send_proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
         "displayed_send_time": null,
-        "displayed_send_time_note": "Aucune heure d’envoi LinkedIn lisible dans la preuve DOM; heure exacte non inventée."
+        "displayed_send_time_note": "Aucune heure d’envoi LinkedIn lisible dans la preuve DOM; heure exacte non inventée.",
+        "human_reply_observed_at": "2026-09-16T11:08:08+02:00",
+        "future_followups_cancelled": true
       },
       {
         "channel": "linkedin",
@@ -9433,6 +9461,14 @@
         ],
         "reconciled_at": "2026-09-16T10:15:35+02:00"
       }
+    },
+    "last_reconciliation": {
+      "checked_at": "2026-09-16T11:08:08+02:00",
+      "new_acceptances": 0,
+      "new_human_replies": 1,
+      "contact_id": "BANK-236",
+      "result": "HUMAN_REPLY_CLASSIFIED_SEQUENCE_CLOSED",
+      "proof": "Fil LinkedIn exact: réponse entrante affichée à 10:35, suivie d’une réponse manuelle de Yann affichée à 10:45; aucun autre non-lu de campagne."
     }
   },
   "manual_request_follow_up_policy": {
@@ -10618,7 +10654,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:05:17+02:00",
+  "updated_at": "2026-09-16T11:08:08+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
