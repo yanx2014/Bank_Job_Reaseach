@@ -2681,3 +2681,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Alerte automatique Indeed classée `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+
+<!-- LINKEDIN_CONTROL_20260916_234037 -->
+### Contrôle LinkedIn — 16 septembre 2026 à 23 h 40
+
+- Nouvelle réponse humaine : **0**.
+- Nouvelle acceptation de campagne : **0**.
+- Actions externes : **0**, le créneau quotidien étant clos.
+- **4 FU1** restent dédupliquées et reportées au 17 septembre à 08 h 30 : BANK‑206, BANK‑213, BANK‑175 et BANK‑235.
+- **12 invitations** restent dans la file autorisée après double rebond, sans envoi ni nouveau doublon.
+- Le blob du registre CSV est présent, mais son contenu demeure vide via la lecture du connecteur ; aucune identité n’a donc été revalidée pour une action externe.
