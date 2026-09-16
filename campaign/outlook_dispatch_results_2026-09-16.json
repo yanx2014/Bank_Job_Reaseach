@@ -1,0 +1,35 @@
+{
+  "run_id": "EMAIL-DOUBLE-2026-09-16-BACKEND",
+  "channel": "outlook",
+  "account": "yann.brou222@outlook.com",
+  "provider_count_before": 15,
+  "provider_count_after": 100,
+  "confirmed_count": 85,
+  "failed_count": 0,
+  "queue_source": "dispatch_queue_2026-09-16.json",
+  "queue_selection": "dispatch[channel=outlook][0:85]",
+  "idempotency_keys_sha256": "3261854043f6a1b0201b97eaa689172dba3080dac279b819955e6942d284b482",
+  "contact_ids": [
+    "BANK-189", "BANK-190", "BANK-192", "BANK-193", "BANK-197", "BANK-198",
+    "BANK-220", "BANK-223", "BANK-225", "BANK-226", "BANK-227", "BANK-229",
+    "BANK-230", "BANK-232", "BANK-233", "BANK-240", "BANK-243", "BANK-248",
+    "BANK-249", "BANK-250", "BANK-251", "BANK-252", "BANK-253", "BANK-254",
+    "BANK-255", "BANK-256", "BANK-257", "BANK-258", "BANK-259", "BANK-260",
+    "BANK-261", "BANK-262", "BANK-263", "BANK-264", "BANK-265", "BANK-266",
+    "BANK-267", "BANK-268", "BANK-269", "BANK-270", "BANK-271", "BANK-273",
+    "BANK-274", "BANK-275", "BANK-276", "BANK-277", "BANK-278", "BANK-280",
+    "BANK-281", "BANK-282", "BANK-283", "BANK-284", "BANK-285", "BANK-287",
+    "BANK-288", "BANK-289", "BANK-291", "BANK-292", "BANK-293", "BANK-296",
+    "BANK-298", "BANK-299", "BANK-302", "BANK-339", "BANK-340", "BANK-341",
+    "BANK-342", "BANK-344", "BANK-345", "BANK-346", "BANK-348", "BANK-349",
+    "BANK-350", "BANK-351", "BANK-353", "BANK-354", "BANK-357", "BANK-359",
+    "BANK-360", "BANK-361", "BANK-363", "BANK-364", "BANK-367", "BANK-368",
+    "BANK-370"
+  ],
+  "linkedin_ready_double_invalid_not_previously_invited": [
+    "BANK-077", "BANK-089", "BANK-114", "BANK-120", "BANK-144", "BANK-295",
+    "BANK-314", "BANK-331", "BANK-336", "BANK-337", "BANK-343", "BANK-352",
+    "BANK-356", "BANK-358", "BANK-362", "BANK-372"
+  ],
+  "linkedin_status": "AWAITING_ACTION_TIME_CONFIRMATION"
+}
