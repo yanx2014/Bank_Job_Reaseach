@@ -1810,3 +1810,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
 - Lecture et journalisation uniquement hors créneau ; aucun envoi externe, libellé de campagne ou changement de compteur.
 - Curseur Gmail avancé au message `1a0a78d2463936dc`.
+
+
+<!-- GMAIL_CLASSIFIER_20260916_030415 -->
+## Classification Gmail — 16 septembre 2026 à 03 h 04
+
+- **1 nouveau message hors campagne** : notification « Nouveau profil Marketing » de cofondateurauchomage.fr.
+- Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
+- Lecture et journalisation uniquement hors créneau ; aucun envoi externe, libellé de campagne ou changement de compteur.
+- Curseur Gmail avancé au message `1a0a7aec9a900553`.
