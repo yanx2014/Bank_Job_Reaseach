@@ -1980,3 +1980,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - FU1/FU2 de candidature : 0 due ; prochaine échéance connue à 12:31:35 Europe/Paris.
 - Email 2 : non traité, hors périmètre de cette tâche.
 - Action externe : 0. Compteurs d'emails initiaux inchangés.
+
+
+<!-- OUTLOOK_CLASSIFIER_20260916_081933 -->
+### 2026-09-16 08:19:33 +02:00 — Classification Outlook
+
+- Politique v2.0 vérifiée (`39a5904faf8a13aeef17ebcddfc683a616faf5db`).
+- Réception contrôlée depuis `2026-09-16T06:04:37Z` : aucun message après le curseur. Le message edX portant exactement l'horodatage du curseur était déjà classé hors campagne.
+- Éléments envoyés contrôlés depuis le curseur : aucun nouveau message rédigé par Yann.
+- Réponse humaine, redirection, refus, rebond permanent/temporaire, absence automatique ou échec indéterminé : 0.
+- Relance de demande manuelle créée : 0. Fallback Email 2 créé : 0.
+- Réponse de courtoisie envoyée : 0. Action externe : 0. Curseur inchangé.
