@@ -3435,6 +3435,19 @@
         "delivery_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
         "bounce_message_id": "1a0a9650a8911792",
         "delivery_classified_at": "2026-09-16T10:46:09+02:00"
+      },
+      {
+        "contact_id": "BANK-077",
+        "channel": "gmail",
+        "sequence_step": "email2_fallback",
+        "recipient": "gobi.jules-ferry@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "message_id": "1a0a9bf0c4c0de2f",
+        "thread_id": "1a0a9bf0c4c0de2f",
+        "sent_at": "2026-09-16T10:25:44.885Z",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "idempotency_key": "BANK-077|gmail|email2_fallback|gobi.jules-ferry@bnpparibas.com"
       }
     ],
     "email_followups": [
@@ -12048,7 +12061,7 @@
       "attachment_verified": true
     },
     {
-      "attempts": 0,
+      "attempts": 1,
       "channel": "gmail",
       "confidence": "Forte",
       "contact_id": "BANK-077",
@@ -12067,7 +12080,11 @@
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "name": "Gobi Jules Ferry",
       "pattern": "first.last",
-      "status": "PENDING"
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-16T10:25:44.885Z",
+      "message_id": "1a0a9bf0c4c0de2f",
+      "thread_id": "1a0a9bf0c4c0de2f",
+      "sent_folder_confirmed": true
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -12289,7 +12306,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:23:39.710Z",
+  "updated_at": "2026-09-16T10:25:44.885Z",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -12518,6 +12535,24 @@
       "attachments_verified": true,
       "minimum_inter_email_delay_seconds": 12,
       "persistence_preflight": true
+    },
+    "confirmed_additional": {
+      "gmail": 1,
+      "outlook": 0,
+      "combined": 1
+    },
+    "last_action": {
+      "contact_id": "BANK-077",
+      "channel": "gmail",
+      "sequence_step": "email2_fallback",
+      "recipient": "gobi.jules-ferry@bnpparibas.com",
+      "status": "SENT_CONFIRMED",
+      "message_id": "1a0a9bf0c4c0de2f",
+      "thread_id": "1a0a9bf0c4c0de2f",
+      "sent_at": "2026-09-16T10:25:44.885Z",
+      "sent_folder_confirmed": true,
+      "attachment_verified": true,
+      "idempotency_key": "BANK-077|gmail|email2_fallback|gobi.jules-ferry@bnpparibas.com"
     }
   }
 }
