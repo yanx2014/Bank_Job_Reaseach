@@ -2990,3 +2990,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Preuve : message Gmail réel et fil unique lus intégralement ; newsletter automatique Indie Hackers classée Updates, sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
 - Persistance : état `1a77a52a197f3363350b4b8c6eb64fe76f435a55` ; métriques `0416d58498a3fe2e6d9e884467b82871940e978d`.
+
+<!-- GMAIL_WEBHOOK_1A0ABEE0B654DBD5 -->
+### 2026-09-16 22:35:15 Europe/Paris — Gmail `1a0abee0b654dbd5`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abee0b654dbd5:message_added`.
+- Fil : `1a0abee0b654dbd5` ; historique source et fournisseur : `9113878` ; observé à `2026-09-16T20:35:06.902601Z`.
+- Expéditeur : `close_friend_updates@facebookmail.com` ; objet : « 💬 Brou Narcisse a commenté : « Attention c'est iA » ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0abee0b654dbd5|1a0abee0b654dbd5`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; notification sociale automatique Facebook classée Social, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
+- Persistance : état `1d2158e1444fd133351e369285668459e6b869bf` ; métriques `5f7eddaab691d6c8f9fba74a36e182acaeaab166`.
