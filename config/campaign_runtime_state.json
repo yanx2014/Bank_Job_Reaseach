@@ -166,8 +166,8 @@
     "gmail_last_processed_history_id": "9113940",
     "gmail_last_processed_message_id": "1a0ac2676b1fd521",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA",
-    "outlook_last_processed_received_at": "2026-09-16T19:09:05Z"
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsrAAAA",
+    "outlook_last_processed_received_at": "2026-09-16T22:02:19Z"
   },
   "daily_closure_last": {
     "campaign_population": {
@@ -1308,7 +1308,7 @@
     "thread_id": "1a094d0c02faaa32"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-16T22:17:31+02:00",
+    "checked_at": "2026-09-17T00:07:46+02:00",
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
@@ -1321,27 +1321,29 @@
     "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
     "policy_version": "2.0",
     "reconciliation": {
-      "gmail_candidate_threads_checked": 6,
+      "gmail_candidate_threads_checked": 0,
       "gmail_candidate_threads_with_new_bounce": 0,
       "gmail_candidate_threads_with_new_human_reply": 0,
       "gmail_checked": true,
-      "gmail_latest_message_id": "1a0abda07b20f064",
+      "gmail_latest_message_id": "1a0ac2676b1fd521",
       "gmail_new_messages_after_cursor": 0,
       "outlook_checked": true,
-      "outlook_new_messages_after_cursor": 0,
-      "sent_folders_checked": true
+      "outlook_new_messages_after_cursor": 1,
+      "outlook_campaign_messages_after_cursor": 0,
+      "outlook_non_campaign_excluded": 1,
+      "sent_folders_checked": false
     },
     "registry_path": "data/contacts_bancaires.csv",
     "registry_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
-    "registry_status": "RESTORED_500_CONTACTS_VERIFIED_VIA_BLOB",
-    "result": "NO_DUE_ACTION_READ_ONLY_AFTER_DAILY_CUTOFF",
+    "registry_status": "RESTORED_500_CONTACTS_VERIFIED_VIA_BLOB_SHA",
+    "result": "ONE_OUTLOOK_NON_CAMPAIGN_MESSAGE_EXCLUDED_NO_DUE_ACTION_READ_ONLY_AFTER_DAILY_CUTOFF",
     "sent": {
       "follow_up_1": 0,
       "follow_up_2": 0,
       "manual_request_followup": 0,
       "refusal_thank_you": 0
     },
-    "trace_id": "EMAIL_FOLLOWUP_20260916_221731"
+    "trace_id": "EMAIL_FOLLOWUP_20260917_000746"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -14012,35 +14014,35 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "address_invalidations": 0,
-    "automatic_absences": 0,
-    "campaign_related": 0,
-    "checked_at": "2026-09-16T23:22:53+02:00",
-    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA",
-    "cursor_received_at": "2026-09-16T19:09:05Z",
-    "email1_hard_bounces": 0,
-    "email2_fallbacks_created": 0,
-    "email2_hard_bounces": 0,
-    "explicit_refusals": 0,
-    "external_messages_sent": 0,
-    "hard_bounces": 0,
-    "human_replies": 0,
-    "inbound_examined": 0,
-    "indeterminate": 0,
-    "linkedin_transitions_created": 0,
-    "non_campaign_excluded": 0,
-    "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
+    "checked_at": "2026-09-17T00:07:46+02:00",
     "policy_version": "2.0",
+    "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
+    "trace_id": "EMAIL_FOLLOWUP_20260917_000746",
     "previous_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA",
     "previous_cursor_received_at": "2026-09-16T19:09:05Z",
-    "provider_items_after_cursor": 0,
+    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsrAAAA",
+    "cursor_received_at": "2026-09-16T22:02:19Z",
+    "provider_items_after_cursor": 1,
+    "inbound_examined": 1,
+    "campaign_related": 0,
+    "human_replies": 0,
+    "explicit_refusals": 0,
+    "unfavorable_human_replies": 0,
     "redirections_manual_required": 0,
-    "refusal_thank_you_sent": 0,
-    "registry_status": "RESTORED_500_CONTACTS_VERIFIED_VIA_BLOB_SHA_794748f7af06456955cf5b2ffff760cf3097c060",
-    "result": "NO_NEW_OUTLOOK_MESSAGE_READ_ONLY_AFTER_DAILY_CUTOFF",
+    "automatic_absences": 0,
     "temporary_bounces": 0,
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_232253",
-    "unfavorable_human_replies": 0
+    "hard_bounces": 0,
+    "email1_hard_bounces": 0,
+    "email2_hard_bounces": 0,
+    "indeterminate": 0,
+    "non_campaign_excluded": 1,
+    "refusal_thank_you_sent": 0,
+    "external_messages_sent": 0,
+    "address_invalidations": 0,
+    "email2_fallbacks_created": 0,
+    "linkedin_transitions_created": 0,
+    "result": "ONE_OUTLOOK_NON_CAMPAIGN_MESSAGE_CLASSIFIED_READ_ONLY_AFTER_DAILY_CUTOFF",
+    "registry_status": "RESTORED_500_CONTACTS_VERIFIED_VIA_BLOB_SHA_794748f7af06456955cf5b2ffff760cf3097c060"
   },
   "outlook_delivery_review_required": [
     {
@@ -14153,24 +14155,33 @@
       "sender": "noreply@redditmail.com",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA",
       "subject": "\"[HIRING] Remote Appointment Setter - High Earning Potential\""
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T00:07:46+02:00",
+      "outlook_category_applied": true,
+      "received_at": "2026-09-16T22:02:19Z",
+      "sender": "noreply@em.sauder.ubc.ca",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsrAAAA",
+      "subject": "UBC MBAN First application deadline: October 6, 2026"
     }
   ],
   "outlook_returns_last_poll": {
-    "campaign_related": 0,
-    "checked_at": "2026-09-16T23:22:53+02:00",
-    "cursor_advanced_to": "2026-09-16T19:09:05Z",
-    "external_messages_sent": 0,
-    "inbound_examined": 0,
-    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA",
-    "new_hard_bounces": 0,
-    "new_human_replies": 0,
-    "new_indeterminate_delivery_failures": 0,
-    "non_campaign_excluded": 0,
+    "checked_at": "2026-09-17T00:07:46+02:00",
     "policy_version": "2.0",
+    "trace_id": "EMAIL_FOLLOWUP_20260917_000746",
     "previous_cursor": "2026-09-16T19:09:05Z",
-    "provider_items_after_cursor": 0,
-    "result": "NO_NEW_OUTLOOK_MESSAGE_READ_ONLY_AFTER_DAILY_CUTOFF",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_232253"
+    "cursor_advanced_to": "2026-09-16T22:02:19Z",
+    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsrAAAA",
+    "provider_items_after_cursor": 1,
+    "inbound_examined": 1,
+    "campaign_related": 0,
+    "non_campaign_excluded": 1,
+    "new_human_replies": 0,
+    "new_hard_bounces": 0,
+    "new_indeterminate_delivery_failures": 0,
+    "external_messages_sent": 0,
+    "result": "ONE_OUTLOOK_NON_CAMPAIGN_MESSAGE_CLASSIFIED_READ_ONLY_AFTER_DAILY_CUTOFF"
   },
   "outlook_returns_processed": [
     {
@@ -15763,6 +15774,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T00:04:40+02:00",
+  "updated_at": "2026-09-17T00:07:46+02:00",
   "version": "2.0"
 }
