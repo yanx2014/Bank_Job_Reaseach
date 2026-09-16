@@ -1859,3 +1859,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- GMAIL_CLASSIFIER_20260916_050031 -->
 - 2026-09-16T05:00:31+02:00 — Classification Gmail avant fenêtre : faux message promotionnel Decathlon/Quechua examiné après le curseur `1a0a7c683d007e19`, classé `OUTSIDE_CAMPAIGN_NO_ACTION`. Le message était déjà dans Spam. Aucun rebond Email 1/Email 2, aucune réponse humaine, aucune demande manuelle, aucune action de séquence, aucun libellé de campagne et aucun envoi externe ; curseur avancé à `1a0a805ab2d71e9f`, history_id `9100471`.
+
+
+<!-- EMAIL_FOLLOWUP_20260916_052337 -->
+## Contrôle des relances email — 16 septembre 2026 à 05:23:37 Europe/Paris
+
+- Politique canonique vérifiée : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Gmail : aucun message postérieur au curseur `1a0a805ab2d71e9f`; aucun nouvel envoi de campagne ou demande manuelle.
+- Outlook : aucun message postérieur au curseur du 16 septembre 2026 à 01:05:53Z; aucun nouvel envoi manuel.
+- Réponse de courtoisie BANK-133 : maintenue en attente jusqu'au premier créneau autorisé, le 16 septembre 2026 à 08:20 Europe/Paris.
+- Relances de candidature dues : 0. Prochaine échéance connue : 16 septembre 2026 à 12:31:35 Europe/Paris.
+- Action externe : aucune. Verrou d'idempotence réservé : aucun.
+- Résultat : `NO_NEW_MESSAGES_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW`.
