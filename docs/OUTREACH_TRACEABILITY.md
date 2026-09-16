@@ -2514,3 +2514,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Idempotence : 0 verrou RESERVED orphelin ; 0 doublon de clé GitHub. L’incident de copies Outlook est conservé séparément comme divergence fournisseur.
 - Contrôle final : aucun nouveau message de campagne Gmail après 16:34 ; aucun nouvel Outlook après le curseur 12:34:55Z.
 - Blocage de source : le connecteur GitHub retourne 0 caractère pour le CSV au blob `794748f7af06456955cf5b2ffff760cf3097c060`, malgré la restauration vérifiée antérieure de 500 contacts. La clôture est restée sans action externe.
+
+## 2026-09-16 17:01 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aabbeb4d237c6`.
+- Message : `1a0aabbeb4d237c6` ; fil : `1a0aabbeb4d237c6`.
+- Expéditeur : `alec@entrepreneurs.com`.
+- Objet : « Plus que quelques heures pour candidater à la Méthode Scaling ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences, files et métriques : aucun.
+- Action externe : aucune.
+
