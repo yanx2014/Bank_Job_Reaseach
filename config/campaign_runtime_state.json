@@ -69,7 +69,7 @@
     "verified_at": "2026-09-15T17:12:00+02:00"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-16T06:05:24+02:00",
+    "checked_at": "2026-09-16T07:20:35+02:00",
     "policy_version": "2.0",
     "mode": "READ_CLASSIFY_PERSIST_ONLY",
     "banks_checked": [
@@ -9314,6 +9314,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T07:12:52+02:00",
+  "updated_at": "2026-09-16T07:20:35+02:00",
   "version": "2.0"
 }
