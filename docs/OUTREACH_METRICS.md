@@ -1849,3 +1849,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nouveaux messages sortants manuels : **0**
 - Réponses de courtoisie envoyées : **0**
 - Compteurs d’emails initiaux : **inchangés**
+
+
+<!-- GMAIL_CLASSIFIER_20260916_055525 -->
+## Classification Gmail — 16 septembre 2026 à 05 h 55
+
+- **1 nouveau message hors campagne** : newsletter promotionnelle Petit Bateau « Les pyjamas préférés des petits héros ».
+- Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
+- Lecture et journalisation uniquement avant la fenêtre autorisée ; aucun envoi externe, libellé de campagne ou changement de compteur.
+- Curseur Gmail avancé au message `1a0a846738cb687d`.
