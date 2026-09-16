@@ -2274,3 +2274,25 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Notification Meetup classée `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+<!-- GMAIL_WEBHOOK_1A0AAA26CEBD909F -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 16 h 34
+
+- Notification Meetup classé `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
+
+<!-- GMAIL_WEBHOOK_1A0AAA281B728A7E -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 16 h 34
+
+- Notification Meetup classé `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
+
+<!-- GMAIL_WEBHOOK_1A0AAA3F38581C71 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 16 h 34
+
+- Email marketing n8n classé `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
+
