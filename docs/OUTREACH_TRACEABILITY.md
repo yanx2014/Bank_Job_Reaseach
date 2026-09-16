@@ -2642,3 +2642,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0aafce9f0a56c4|1a0aafce9f0a56c4`.
 - Preuve : message Gmail réel lu intégralement ; contenu promotionnel crypto sans identité, fil ou retour lié à la campagne.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `b0276894d0287232007d318ba8b8d131edbee3a3`.
+
+
+### 2026-09-16 18:16:08 Europe/Paris — Gmail `1a0ab00c42e911ac`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab00c42e911ac:message_added`.
+- Fil : `1a0ab00c42e911ac` ; historique source : `9111563` ; observé à `2026-09-16T16:15:57.058071Z`.
+- Expéditeur : `france@rides-marketing.bolt.eu` ; objet : « Your rating can make a difference ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab00c42e911ac|1a0ab00c42e911ac`.
+- Preuve : message Gmail réel lu intégralement ; sollicitation marketing Bolt sans identité, fil ou retour lié à la campagne.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `d8bd019f255388a5cb7e29176744d690011b904c`.
