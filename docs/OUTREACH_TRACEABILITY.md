@@ -2713,3 +2713,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab4ffa319aeef|1a0ab4ffa319aeef`.
 - Preuve : message Gmail réel lu intégralement ; newsletter Leboncoin sur des locations de vacances sans identité, fil ou retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `9f30c1ad5ceac6398144067b214680a212a304a8`.
+
+
+<!-- LINKEDIN_CONTROL_20260916_194600 -->
+### 2026-09-16 19:46:00 Europe/Paris — Contrôle LinkedIn
+
+- Trace : `LINKEDIN_CONTROL_20260916_194600`.
+- Politique lue intégralement : version `2.0`, SHA `9647b0d5f407e85864773380d5972d1b54b699a5`.
+- Session LinkedIn authentifiée : oui ; aucun CAPTCHA ni avertissement de plateforme.
+- Messagerie : aucun nouveau message humain de campagne ; seul un message sponsorisé reste non lu.
+- Relations triées par ajouts récents : aucune nouvelle relation du 16 septembre 2026 ; les dernières relations restent celles du 15 septembre, déjà rapprochées.
+- Résultat : `NO_CHANGE` ; nouvelles réponses `0`, nouvelles acceptations `0`, actions externes `0`.
+- Fenêtre d’action : contrôle après 17 h 30 ; aucune relance, aucun message initial et aucune invitation autorisés.
+- Blocage conservé : `AUTHORITATIVE_REGISTRY_CSV_EMPTY` ; le connecteur GitHub retourne le fichier `data/contacts_bancaires.csv` vide malgré le SHA `794748f7af06456955cf5b2ffff760cf3097c060`.
+- État persistant : commit `bc2670df1973b3001027a00e0ce6f5829f788b57`.
