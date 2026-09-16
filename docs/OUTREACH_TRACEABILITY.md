@@ -1991,3 +1991,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Réponse humaine, redirection, refus, rebond permanent/temporaire, absence automatique ou échec indéterminé : 0.
 - Relance de demande manuelle créée : 0. Fallback Email 2 créé : 0.
 - Réponse de courtoisie envoyée : 0. Action externe : 0. Curseur inchangé.
+
+
+<!-- LINKEDIN_CONTROL_20260916_095256 -->
+### 2026-09-16 09:52:56 +02:00 — Contrôle LinkedIn planifié
+
+- Politique v2.0 vérifiée (`39a5904faf8a13aeef17ebcddfc683a616faf5db`) ; mode `READ_CLASSIFY_PREPARE`.
+- Session LinkedIn authentifiée ; aucun CAPTCHA, avertissement ou restriction.
+- Messagerie : 0 nouvelle conversation de campagne non lue, 0 nouvelle réponse humaine et 0 refus.
+- Relations récentes : aucune nouvelle acceptation depuis Mouhamadou Gueye ; Amos .J. IDO et Mouhamadou Gueye restent confirmés comme relations de premier niveau.
+- Ouvertures prêtes, fil neuf vide et délai écoulé : `BANK-066`, `BANK-144`, `BANK-052`.
+- FU1 prêtes, seul le message initial de Yann étant visible : `BANK-112`, `BANK-215`, `BANK-236`.
+- Invitations retenues par Email 2 : `BANK-319`, `BANK-329`, `BANK-326` ; aucune invitation préparée ou envoyée.
+- Action externe : 0. La seule page ouverte pour ce contrôle a été refermée ; les pages préexistantes n'ont pas été manipulées.
