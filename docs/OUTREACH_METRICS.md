@@ -2322,3 +2322,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Le connecteur GitHub retourne toujours un contenu vide pour `data/contacts_bancaires.csv` malgré la preuve précédente de restauration de 500 lignes ; aucune nouvelle action externe n’a été effectuée pendant la clôture.
 - Trois redirections humaines ont fermé les séquences multicanales : BANK-148, BANK-304 et BANK-156.
 - Trois échecs Outlook restent en revue sans invalidation : BANK-447, BANK-326 et BANK-302.
+
+<!-- GMAIL_WEBHOOK_1A0AABBEB4D237C6 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 17 h 01
+
+- Email marketing Entrepreneurs.com classé `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
+
