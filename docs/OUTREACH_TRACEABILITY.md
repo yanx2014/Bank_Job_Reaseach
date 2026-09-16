@@ -2142,3 +2142,10 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Déduplication multiboîte et GitHub effectuée ; destinataire exact `jeandenis.theron@bnpparibas.com`.
 - Preuve Gmail Envoyés : `1a0a9602c7befbad`, libellé `SENT`, contenu et CV de l'Email 1.
 - Clé : `BANK-046|email|email2_fallback|jeandenis.theron@bnpparibas.com`. État : `394884c52c0da14bdeb90dbdb3d0d9ad4bc6fa7f`.
+
+
+### 2026-09-16T10:41:34+02:00 — Email 2 confirmé BANK-047
+
+- Déduplication multiboîte et GitHub effectuée ; destinataire exact `jeanmilan.givadinovitch@bnpparibas.com`.
+- Preuve Gmail Envoyés : `1a0a960d92a6dd2e`, libellé `SENT`, contenu et CV de l'Email 1.
+- Clé : `BANK-047|email|email2_fallback|jeanmilan.givadinovitch@bnpparibas.com`. État : `c4eb4d1d7357fad99906fc52a6553a4f2ff6866d`.
