@@ -2071,3 +2071,9 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 - Gmail — `mouhamadou_gueye@bnpparibas.com` — **SENT_CONFIRMED** — pièce jointe présente.
 - Emails initiaux : **8 Gmail / 0 Outlook / 8 combiné**.
+
+
+### Email 2 — 2026-09-16T10:43:04+02:00 — BANK-054
+
+- Gmail — `nicolas.da-silva@bnpparibas.com` — **SENT_CONFIRMED** — pièce jointe présente.
+- Emails initiaux : **9 Gmail / 0 Outlook / 9 combiné**.
