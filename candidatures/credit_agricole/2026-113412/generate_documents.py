@@ -27,29 +27,35 @@ LETTER_PATH = OUT / "Lettre_Yann_Emmanuel_Brou_Credit_Agricole_2026-113412.pdf"
 BLACK = colors.HexColor("#111111")
 GRAY = colors.HexColor("#333333")
 
-pdfmetrics.registerFont(TTFont("FinanceSans", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
-pdfmetrics.registerFont(TTFont("FinanceSans-Bold", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"))
+LIBERATION_FONT_DIR = Path(
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/native/"
+    "libreoffice-headless/libreoffice/share/fonts/truetype"
+)
+
+pdfmetrics.registerFont(TTFont("FinanceSans", str(LIBERATION_FONT_DIR / "LiberationSans-Regular.ttf")))
+pdfmetrics.registerFont(TTFont("FinanceSans-Bold", str(LIBERATION_FONT_DIR / "LiberationSans-Bold.ttf")))
+pdfmetrics.registerFont(TTFont("FinanceSans-Italic", str(LIBERATION_FONT_DIR / "LiberationSans-Italic.ttf")))
 pdfmetrics.registerFontFamily(
     "FinanceSans",
     normal="FinanceSans",
     bold="FinanceSans-Bold",
-    italic="FinanceSans",
+    italic="FinanceSans-Italic",
     boldItalic="FinanceSans-Bold",
 )
 
 
 def section_heading(text, styles):
     return [
-        Spacer(1, 3.5),
+        Spacer(1, 4.5),
         Paragraph(text.upper(), styles["Section"]),
-        HRFlowable(width="100%", thickness=0.8, color=BLACK, spaceBefore=1.5, spaceAfter=4),
+        HRFlowable(width="100%", thickness=0.8, color=BLACK, spaceBefore=1.5, spaceAfter=5.2),
     ]
 
 
 def role_header(company, dates, title, location, styles):
     head = Table(
         [[Paragraph(company.upper(), styles["Company"]), Paragraph(dates, styles["Date"]) ]],
-        colWidths=[13.7 * cm, 4.1 * cm],
+        colWidths=[14.7 * cm, 3.8 * cm],
         hAlign="LEFT",
     )
     head.setStyle(
@@ -83,8 +89,8 @@ def build_cv():
         pagesize=A4,
         rightMargin=1.25 * cm,
         leftMargin=1.25 * cm,
-        topMargin=0.8 * cm,
-        bottomMargin=0.7 * cm,
+        topMargin=0.9 * cm,
+        bottomMargin=0.8 * cm,
         title="CV Yann-Emmanuel Brou - Pilotage opérationnel et processus",
         author="Yann-Emmanuel Brou",
         subject="Candidature Crédit Agricole CIB - Référence 2026-113412",
@@ -96,29 +102,29 @@ def build_cv():
             "NameFinance",
             fontName="FinanceSans-Bold",
             fontSize=18,
-            leading=20,
+            leading=20.5,
             alignment=TA_CENTER,
             textColor=BLACK,
-            spaceAfter=1,
+            spaceAfter=0,
         )
     )
     styles.add(
         ParagraphStyle(
             "TargetFinance",
             fontName="FinanceSans-Bold",
-            fontSize=9.7,
-            leading=11,
+            fontSize=9.8,
+            leading=11.2,
             alignment=TA_CENTER,
             textColor=BLACK,
-            spaceAfter=3,
+            spaceAfter=2,
         )
     )
     styles.add(
         ParagraphStyle(
             "ContactFinance",
             fontName="FinanceSans",
-            fontSize=8.5,
-            leading=10,
+            fontSize=8.7,
+            leading=10.2,
             alignment=TA_CENTER,
             textColor=BLACK,
             spaceAfter=1,
@@ -128,20 +134,20 @@ def build_cv():
         ParagraphStyle(
             "ProfileFinance",
             fontName="FinanceSans",
-            fontSize=8.8,
-            leading=10.7,
+            fontSize=9.25,
+            leading=10.75,
             alignment=TA_JUSTIFY,
             textColor=BLACK,
-            spaceBefore=5,
-            spaceAfter=5,
+            spaceBefore=6,
+            spaceAfter=6,
         )
     )
     styles.add(
         ParagraphStyle(
             "Section",
             fontName="FinanceSans-Bold",
-            fontSize=9.8,
-            leading=11,
+            fontSize=10.3,
+            leading=11.5,
             textColor=BLACK,
             spaceAfter=0,
         )
@@ -150,8 +156,8 @@ def build_cv():
         ParagraphStyle(
             "Company",
             fontName="FinanceSans-Bold",
-            fontSize=8.9,
-            leading=10,
+            fontSize=9.4,
+            leading=10.3,
             textColor=BLACK,
             spaceAfter=0,
         )
@@ -160,8 +166,8 @@ def build_cv():
         ParagraphStyle(
             "Date",
             fontName="FinanceSans-Bold",
-            fontSize=7.8,
-            leading=9.2,
+            fontSize=8.9,
+            leading=10.3,
             alignment=TA_RIGHT,
             textColor=BLACK,
             spaceAfter=0,
@@ -171,40 +177,40 @@ def build_cv():
         ParagraphStyle(
             "Role",
             fontName="FinanceSans",
-            fontSize=8.5,
-            leading=9.8,
+            fontSize=9.1,
+            leading=10.4,
             textColor=BLACK,
-            spaceAfter=2.2,
+            spaceAfter=2.8,
         )
     )
     styles.add(
         ParagraphStyle(
             "BulletFinance",
             fontName="FinanceSans",
-            fontSize=8.35,
-            leading=9.65,
+            fontSize=8.9,
+            leading=10.7,
             leftIndent=0.35 * cm,
             firstLineIndent=-0.25 * cm,
             rightIndent=0.05 * cm,
             textColor=BLACK,
-            spaceAfter=1.7,
+            spaceAfter=3.2,
         )
     )
     styles.add(
         ParagraphStyle(
             "Info",
             fontName="FinanceSans",
-            fontSize=8.45,
-            leading=9.8,
+            fontSize=8.9,
+            leading=10.2,
             textColor=BLACK,
-            spaceAfter=1.7,
+            spaceAfter=3,
         )
     )
 
     story = [
         Paragraph("YANN-EMMANUEL BROU", styles["NameFinance"]),
         Paragraph(
-            "BUSINESS ANALYST | PILOTAGE OPÉRATIONNEL ET AMÉLIORATION DES PROCESSUS",
+            "BUSINESS ANALYST &#160;|&#160; PILOTAGE OPÉRATIONNEL ET AMÉLIORATION DES PROCESSUS",
             styles["TargetFinance"],
         ),
         Paragraph(
@@ -245,7 +251,7 @@ def build_cv():
             "Conçu des parcours vocaux avec Vapi et relié les informations collectées aux outils de suivi métier.",
             styles,
         ),
-        Spacer(1, 2.2),
+        Spacer(1, 4.2),
     ]
     story.append(KeepTogether(block))
 
@@ -277,7 +283,7 @@ def build_cv():
             "Classé 3e sur 19 lors d’un challenge interne après la conception d’un assistant de recherche documentaire fondé sur une API LLM.",
             styles,
         ),
-        Spacer(1, 2.2),
+        Spacer(1, 4.2),
     ]
     story.append(KeepTogether(block))
 
@@ -293,7 +299,7 @@ def build_cv():
             "Représenté l’école lors d’événements et renseigné les visiteurs et futurs étudiants sur les formations.",
             styles,
         ),
-        Spacer(1, 2.2),
+        Spacer(1, 4.2),
     ]
     story.append(KeepTogether(block))
 
@@ -321,6 +327,7 @@ def build_cv():
         styles,
     )
     story.append(KeepTogether(block))
+    story.append(Spacer(1, 5.5))
     story.append(
         KeepTogether(
             role_header(
@@ -332,6 +339,7 @@ def build_cv():
             )
         )
     )
+    story.append(Spacer(1, 5.5))
     story.append(
         KeepTogether(
             role_header(
@@ -339,6 +347,18 @@ def build_cv():
                 "2020 - 2022",
                 "Cycle préparatoire intégré - Top 10 % d’une promotion de 250 élèves",
                 "Rouen",
+                styles,
+            )
+        )
+    )
+    story.append(Spacer(1, 5.5))
+    story.append(
+        KeepTogether(
+            role_header(
+                "La Providence",
+                "2015 - 2020",
+                "Baccalauréat scientifique - Spécialité physique-chimie",
+                "Amiens",
                 styles,
             )
         )
@@ -365,11 +385,6 @@ def build_cv():
 
     story += section_heading("Informations complémentaires", styles)
     story += [
-        info_line(
-            "Qualités",
-            "Rigueur, organisation, autonomie, travail d’équipe, communication, capacité d’analyse et de synthèse",
-            styles,
-        ),
         info_line("Langues", "Français langue maternelle ; anglais B2 - TOEIC 800", styles),
         info_line("Centres d’intérêt", "Football, Jeux de société", styles),
     ]
@@ -493,25 +508,26 @@ def build_letter():
         Paragraph("Madame, Monsieur,", styles["LetterLeft"]),
         Spacer(1, 9),
         Paragraph(
-            "Crédit Agricole CIB accompagne les grandes entreprises et les institutions financières dans leur développement et le financement de leurs projets. "
-            "Au sein de sa Global Markets Division, présente sur les principaux marchés internationaux, la CASH COO Transversal Team soutient le management sur les règles et procédures, les risques opérationnels et réglementaires ainsi que l’optimisation des processus. "
-            "La dimension transverse de cette équipe, entre Vente, Trading, Opérations et Conformité, ainsi que la place donnée à l’amélioration continue et à l’automatisation retiennent particulièrement mon attention.",
+            "Crédit Agricole CIB réunit, au sein de sa Global Markets Division, les métiers qui accompagnent les entreprises et les institutions financières sur les marchés de capitaux. "
+            "L’offre décrit une CASH COO Transversal Team placée au point de rencontre de la Vente, du Trading, des Opérations et de la Conformité. "
+            "Son rôle — suivre les incidents, faire avancer les plans d’action et améliorer les processus — me paraît particulièrement concret : il donne au poste une vision d’ensemble et une utilité directe dans le fonctionnement quotidien des équipes.",
             styles["LetterBody"],
         ),
         Paragraph(
-            "Ingénieur informatique diplômé de l’ECE Paris, j’ai acquis chez Safran Transmission Systems une expérience concrète de l’analyse des besoins, de la fiabilisation des données et de l’automatisation de processus. "
-            "Dans cet environnement industriel exigeant, j’ai conçu des tableaux de bord Power BI pour suivre les impayés, les demandes d’intervention et les réparations. "
-            "J’ai également automatisé avec Python et VBA des traitements issus d’Outlook, de PDF, de bases de données et de SAP. "
-            "Ces réalisations m’ont appris à travailler avec des interlocuteurs métier, à documenter les traitements, à contrôler la qualité des résultats et à accompagner les utilisateurs.",
+            "Chez Safran Transmission Systems, mon travail commençait souvent par un besoin métier à clarifier ou un traitement manuel à sécuriser. "
+            "Je prenais le temps d’écouter les utilisateurs, de comprendre leurs contraintes, puis de construire et de documenter une solution simple et fiable. "
+            "J’ai ainsi créé des tableaux de bord Power BI pour suivre les impayés et les demandes d’intervention, puis automatisé avec Python et VBA des traitements issus d’Outlook, de PDF, de bases de données et de SAP. "
+            "Cette expérience m’a appris à être rigoureux dans l’analyse, patient face à un problème encore mal défini et clair lorsqu’il fallait expliquer une solution à des interlocuteurs non techniques.",
             styles["LetterBody"],
         ),
         Paragraph(
-            "Au sein de la CASH COO Transversal Team, je peux mettre ces compétences au service du suivi opérationnel : structurer des indicateurs et des plans d’action, préparer des supports synthétiques, repérer les tâches automatisables et faciliter la coordination entre les parties prenantes. "
-            "Ma double lecture métier et technique me permettra de contribuer sur les volets organisation, données et amélioration des processus, tout en approfondissant rapidement ma connaissance des activités de marché et de leur cadre réglementaire.",
+            "Au sein de votre équipe, je peux apporter cette manière de travailler : comprendre avant d’automatiser, vérifier les données, documenter les choix et tenir les parties prenantes informées. "
+            "Elle me permettra de contribuer au suivi des incidents et des plans d’action, à la préparation de supports de comité et à l’identification des processus à améliorer. "
+            "Je veux aujourd’hui appliquer ce réflexe aux activités CASH et approfondir la finance de marché ainsi que son cadre réglementaire avec le même sérieux.",
             styles["LetterBody"],
         ),
         Paragraph(
-            "Je vous propose un entretien afin d’échanger sur les priorités de l’équipe et sur la contribution que je peux apporter à ses missions.",
+            "Je serai heureux de vous rencontrer pour vous présenter plus concrètement ma démarche et comprendre les priorités que vous confierez à la personne recrutée.",
             styles["LetterBody"],
         ),
         Paragraph(

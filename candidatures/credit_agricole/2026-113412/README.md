@@ -36,14 +36,16 @@ Power BI sont en revanche compatibles avec le profil.
 
 - `CV_Yann_Emmanuel_Brou_Credit_Agricole_2026-113412.pdf`
 - `Lettre_Yann_Emmanuel_Brou_Credit_Agricole_2026-113412.pdf`
+- `CORRESPONDANCE_OFFRE_CANDIDATURE.md`
 - `generate_documents.py`
 
 Les deux PDF tiennent sur une page, contiennent du texte sélectionnable et
 restent sous la limite de 2 Mo indiquée sur le formulaire de candidature.
 
-Le CV reprend le format finance de la campagne email : monochrome, une colonne,
-police sobre, entreprises en capitales, dates alignées à droite et rubriques
-séparées par des filets noirs. La lettre suit quatre paragraphes distincts :
+Le CV reprend exactement les paramètres du format finance de la campagne email :
+Liberation Sans, marges, tailles, espacements, densité pleine page, une colonne,
+entreprises en capitales, dates alignées à droite et rubriques séparées par des
+filets noirs. La lettre suit quatre paragraphes distincts :
 « Vous », « Moi », « Nous » et invitation à l'entretien.
 
 Politique de production : **PDF uniquement. Aucun nouveau document Word ne doit

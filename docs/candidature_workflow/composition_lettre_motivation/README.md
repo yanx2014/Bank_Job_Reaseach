@@ -19,6 +19,8 @@ Source méthodologique : [France Travail — 10 astuces pour écrire votre lettr
 - lien entre le CV et les attentes, sans paraphraser le CV ;
 - lettre personnalisée pour chaque candidature ;
 - ton proche de l'annonce, professionnel, clair et direct ;
+- ton humain et engageant : la lettre doit donner envie d'échanger, pas seulement
+  démontrer une correspondance technique ;
 - compétences demandées uniquement, sans gonfler le niveau ;
 - phrases courtes, présent et futur plutôt que conditionnel ;
 - mise en page aérée sur une page ;
@@ -57,6 +59,12 @@ des priorités du poste. Éviter les compliments génériques.
 Présenter une ou deux preuves maximum : action réalisée, contexte, outils et
 résultat réel. Relier explicitement ces preuves aux attentes du poste.
 
+Les qualités humaines ne sont jamais ajoutées sous forme d'une liste. Elles
+doivent apparaître dans une situation concrète : écouter un utilisateur avant
+de clarifier son besoin, rester patient face à un problème mal défini, vérifier
+un résultat, documenter une décision ou expliquer simplement une solution à un
+interlocuteur non technique.
+
 Pour Yann-Emmanuel, les preuves prioritaires sont notamment :
 
 - analyse et fiabilisation de données chez Safran ;
@@ -81,6 +89,10 @@ progressivement des responsabilités.
 
 Terminer par une proposition d'entretien ou d'échange de quinze minutes.
 
+Ajouter ensuite un quatrième paragraphe très court consacré uniquement à la
+rencontre. Il doit inviter à l'entretien et, si possible, exprimer un intérêt
+réel pour les priorités de l'équipe.
+
 ## 5. Personnalisation intelligente
 
 Les faits du parcours peuvent rester stables à 75–85 %, mais le texte ne doit
@@ -99,6 +111,11 @@ Personnaliser obligatoirement :
 Le vocabulaire peut reprendre celui de l'offre lorsqu'il décrit fidèlement le
 parcours. Ne pas copier des phrases entières ni accumuler des mots-clés.
 
+Chaque dossier doit inclure une table de correspondance indiquant, pour chaque
+argument important du CV et de la lettre, la mission ou le critère précis de
+l'offre qui le justifie, la preuve réelle du parcours et l'emplacement dans les
+documents. Les écarts restent visibles et ne sont pas compensés par des mots-clés.
+
 ## 6. Style validé
 
 - naturel, professionnel, positif et sobre ;
@@ -107,6 +124,9 @@ parcours. Ne pas copier des phrases entières ni accumuler des mots-clés.
 - aucune prétention ou sentimentalisme ;
 - aucune flatterie vague ;
 - aucune promesse de résultat garanti ;
+- éviter les paragraphes construits comme des inventaires d'outils ou de
+  compétences ; faire apparaître une personne, une situation et une manière de
+  travailler ;
 - aucune formule comme « entreprise prestigieuse », « leader incontournable »,
   « dynamique et motivé » ou « que je vous expliquerai en entretien » ;
 - ne jamais invoquer la proximité géographique ou la facilité du trajet comme
@@ -152,4 +172,3 @@ La lettre n'est pas un outil pour dissimuler un manque important.
 - [ ] La lettre tient sur une page
 - [ ] Orthographe, grammaire et rendu visuel vérifiés
 - [ ] Cohérence finale avec le CV utilisé
-

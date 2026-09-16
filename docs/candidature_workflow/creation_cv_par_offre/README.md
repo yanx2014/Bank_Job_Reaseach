@@ -12,6 +12,15 @@ rendre immédiatement visibles les preuves réelles qui répondent au besoin.
 Principes de forme validés : CV sans photo, une colonne, rubriques classiques,
 mise en page sobre et PDF avec texte sélectionnable.
 
+Le gabarit visuel de référence est celui des campagnes email. Il est obligatoire
+pour toutes les nouvelles variantes : Liberation Sans (équivalent métrique du
+gabarit Arial), nom 18 pt, titre 9,8 pt, corps 8,9 pt, rubriques 10,3 pt,
+marges latérales de 1,25 cm, marge haute de 0,9 cm et marge basse de 0,8 cm.
+Les interlignes, espacements entre puces, filets noirs, dates alignées à droite
+et densité verticale doivent reprendre ce gabarit. Le contenu doit occuper la
+page jusqu'aux informations complémentaires, sans grand vide final, tout en
+restant lisible.
+
 Source France Travail : [Comment rédiger un CV efficace et percutant](https://www.francetravail.fr/candidat/vos-recherches/preparer-votre-candidature/cv-lettre-de-motivation-e-mail/comment-rediger-un-cv-efficace-e.html).
 
 ## 2. Sources de vérité
@@ -116,6 +125,8 @@ Règles obligatoires :
 - ne pas mentionner AKE Chile ;
 - conserver les centres d'intérêt validés : « Football, Jeux de société » ;
 - ne jamais inventer un chiffre pour rendre une réalisation plus forte.
+- ne pas ajouter une liste générique de qualités humaines : les qualités sont
+  montrées par des situations concrètes dans la lettre de motivation.
 
 ## 8. Ce qui peut changer ou non
 
@@ -144,6 +155,10 @@ Règles obligatoires :
 - nom de fichier explicite et stable ;
 - contrôle visuel en PDF et relecture du texte extrait.
 
+Le contrôle visuel doit comparer la nouvelle version au CV de campagne de
+référence. Utiliser une police ou une densité seulement « proche » n'est pas
+suffisant.
+
 La répétition massive de mots-clés est interdite : elle dégrade la lecture et
 signale une candidature artificielle.
 
@@ -162,4 +177,3 @@ positives :
 
 Si un critère obligatoire manque, produire un verdict d'incompatibilité ou de
 candidature ambitieuse. Ne jamais corriger le problème par une invention.
-
