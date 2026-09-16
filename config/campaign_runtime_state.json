@@ -1169,9 +1169,9 @@
     ]
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-16T19:47:13+02:00",
+    "checked_at": "2026-09-16T20:33:43+02:00",
     "policy_version": "2.0",
-    "trace_id": "EMAIL_FOLLOWUP_20260916_194713",
+    "trace_id": "EMAIL_FOLLOWUP_20260916_203343",
     "registry_path": "data/contacts_bancaires.csv",
     "registry_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
     "registry_status": "RESTORED_500_CONTACTS_VERIFIED_VIA_BLOB",
@@ -14050,7 +14050,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T20:33:04+02:00",
+  "updated_at": "2026-09-16T20:33:43+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
