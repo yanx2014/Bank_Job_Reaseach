@@ -1,0 +1,1069 @@
+{
+  "run_id": "EMAIL-DOUBLE-2026-09-16-BACKEND",
+  "provider_counts_before": {
+    "gmail": 68,
+    "outlook": 15
+  },
+  "remaining_capacity": {
+    "gmail": 32,
+    "outlook": 85
+  },
+  "eligible_candidates": 200,
+  "dispatch_count": 117,
+  "dispatch": [
+    {
+      "contact_id": "BANK-059",
+      "name": "REALE Olivier",
+      "recipient": "olivier_reale@bnpparibas.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-059|gmail|initial_email|olivier_reale@bnpparibas.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-142",
+      "name": "Alix Paulze d'Ivoy",
+      "recipient": "alix.paulzedivoy@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-142|gmail|initial_email|alix.paulzedivoy@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-143",
+      "name": "Amine BENNANI",
+      "recipient": "amine.bennani@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-143|gmail|initial_email|amine.bennani@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-145",
+      "name": "Angelique Fraysse",
+      "recipient": "angelique.fraysse@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-145|gmail|initial_email|angelique.fraysse@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-147",
+      "name": "Aubry Laurence",
+      "recipient": "laurence.aubry@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-147|gmail|initial_email|laurence.aubry@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-148",
+      "name": "Carine Clémence",
+      "recipient": "carine.clemence@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-148|gmail|initial_email|carine.clemence@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-151",
+      "name": "François Dartout",
+      "recipient": "francois.dartout@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-151|gmail|initial_email|francois.dartout@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-152",
+      "name": "Francois Majet",
+      "recipient": "francois.majet@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-152|gmail|initial_email|francois.majet@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-153",
+      "name": "Ghita EL HANY",
+      "recipient": "ghita.elhany@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-153|gmail|initial_email|ghita.elhany@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-154",
+      "name": "Guillaume Blanchin",
+      "recipient": "guillaume.blanchin@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-154|gmail|initial_email|guillaume.blanchin@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-156",
+      "name": "Helene Gonzalez",
+      "recipient": "helene.gonzalez@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-156|gmail|initial_email|helene.gonzalez@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+    },
+    {
+      "contact_id": "BANK-157",
+      "name": "Inès Maze-Sencier",
+      "recipient": "ines.mazesencier@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-157|gmail|initial_email|ines.mazesencier@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-158",
+      "name": "Isabelle Motegi",
+      "recipient": "isabelle.motegi@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-158|gmail|initial_email|isabelle.motegi@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf"
+    },
+    {
+      "contact_id": "BANK-159",
+      "name": "Jerome Dezani",
+      "recipient": "jerome.dezani@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-159|gmail|initial_email|jerome.dezani@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-161",
+      "name": "Julia KUMAR",
+      "recipient": "julia.kumar@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-161|gmail|initial_email|julia.kumar@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-162",
+      "name": "Julia Stumpf-Théon",
+      "recipient": "julia.stumpf-theon@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-162|gmail|initial_email|julia.stumpf-theon@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-163",
+      "name": "Julien Coudon",
+      "recipient": "julien.coudon@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-163|gmail|initial_email|julien.coudon@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-164",
+      "name": "Julien Minot",
+      "recipient": "julien.minot@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-164|gmail|initial_email|julien.minot@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-165",
+      "name": "Julien Noble",
+      "recipient": "julien.noble@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-165|gmail|initial_email|julien.noble@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+    },
+    {
+      "contact_id": "BANK-167",
+      "name": "Laurent Francois",
+      "recipient": "laurent.francois@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-167|gmail|initial_email|laurent.francois@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-168",
+      "name": "Laurent Fugoni",
+      "recipient": "laurent.fugoni@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-168|gmail|initial_email|laurent.fugoni@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-171",
+      "name": "Luiza Josuá Cabral",
+      "recipient": "luiza.cabral@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-171|gmail|initial_email|luiza.cabral@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-174",
+      "name": "Mirela Marin",
+      "recipient": "mirela.marin@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-174|gmail|initial_email|mirela.marin@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+    },
+    {
+      "contact_id": "BANK-176",
+      "name": "Nesrine Eddaikra",
+      "recipient": "nesrine.eddaikra@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-176|gmail|initial_email|nesrine.eddaikra@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-177",
+      "name": "Nicolas Pessard",
+      "recipient": "nicolas.pessard@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-177|gmail|initial_email|nicolas.pessard@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-179",
+      "name": "Quentin COCQUIO",
+      "recipient": "quentin.cocquio@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-179|gmail|initial_email|quentin.cocquio@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-181",
+      "name": "Romain Brillaud",
+      "recipient": "romain.brillaud@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-181|gmail|initial_email|romain.brillaud@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-183",
+      "name": "Ségolène Walle",
+      "recipient": "segolene.walle@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-183|gmail|initial_email|segolene.walle@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-184",
+      "name": "Solène Leconte",
+      "recipient": "solene.leconte@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-184|gmail|initial_email|solene.leconte@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-186",
+      "name": "Sophie Ribaud",
+      "recipient": "sophie.ribaud@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-186|gmail|initial_email|sophie.ribaud@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf"
+    },
+    {
+      "contact_id": "BANK-187",
+      "name": "Stephane Caro",
+      "recipient": "stephane.caro@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-187|gmail|initial_email|stephane.caro@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-188",
+      "name": "Yanick BAJAZET",
+      "recipient": "yanick.bajazet@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "gmail",
+      "idempotency_key": "BANK-188|gmail|initial_email|yanick.bajazet@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-189",
+      "name": "Ye-Ha Quan",
+      "recipient": "ye-ha.quan@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-189|outlook|initial_email|ye-ha.quan@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-190",
+      "name": "Biram THIOUB",
+      "recipient": "biram.thioub@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-190|outlook|initial_email|biram.thioub@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-192",
+      "name": "Jean Sebastien Pourchet",
+      "recipient": "jean-sebastien.pourchet@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-192|outlook|initial_email|jean-sebastien.pourchet@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-193",
+      "name": "Julien Varin",
+      "recipient": "julien.varin@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-193|outlook|initial_email|julien.varin@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-197",
+      "name": "Nicolas Sandré",
+      "recipient": "nicolas.sandre@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-197|outlook|initial_email|nicolas.sandre@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-198",
+      "name": "Quoc-Bao Tran",
+      "recipient": "quoc-bao.tran@natixis.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-198|outlook|initial_email|quoc-bao.tran@natixis.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+    },
+    {
+      "contact_id": "BANK-220",
+      "name": "JEAN YVES EBOUA",
+      "recipient": "jean.yves-eboua@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-220|outlook|email2_primary|jean.yves-eboua@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-223",
+      "name": "Joel Todomey KOUKPAKI",
+      "recipient": "joel.todomey-koukpaki@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-223|outlook|email2_primary|joel.todomey-koukpaki@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-225",
+      "name": "Julien LEBSIR",
+      "recipient": "julien.lebsir@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-225|outlook|email2_primary|julien.lebsir@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-226",
+      "name": "Karima T.",
+      "recipient": "karima.t@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-226|outlook|email2_primary|karima.t@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-227",
+      "name": "Laura Amram",
+      "recipient": "laura.amram@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-227|outlook|email2_primary|laura.amram@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-229",
+      "name": "Marine Langlois",
+      "recipient": "marine.langlois@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-229|outlook|email2_primary|marine.langlois@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-230",
+      "name": "Nicolas Delin",
+      "recipient": "nicolas.delin@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-230|outlook|email2_primary|nicolas.delin@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-232",
+      "name": "Norden DAFIR",
+      "recipient": "norden.dafir@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-232|outlook|email2_primary|norden.dafir@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-233",
+      "name": "patrick phengsy",
+      "recipient": "patrick.phengsy@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-233|outlook|email2_primary|patrick.phengsy@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-240",
+      "name": "Véronique DAL",
+      "recipient": "veronique.dal@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-240|outlook|email2_primary|veronique.dal@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-243",
+      "name": "Yamina BRUNEAU",
+      "recipient": "yamina.bruneau@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-243|outlook|email2_primary|yamina.bruneau@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf"
+    },
+    {
+      "contact_id": "BANK-248",
+      "name": "Anass Barrahhou",
+      "recipient": "anass.barrahhou@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-248|outlook|email2_primary|anass.barrahhou@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-249",
+      "name": "Ariane A.",
+      "recipient": "ariane.attali@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-249|outlook|initial_email|ariane.attali@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf"
+    },
+    {
+      "contact_id": "BANK-250",
+      "name": "Aymeric LUCAS",
+      "recipient": "aymeric.lucas@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-250|outlook|email2_primary|aymeric.lucas@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-251",
+      "name": "Bakari Bidanessy",
+      "recipient": "bakari.bidanessy@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-251|outlook|initial_email|bakari.bidanessy@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-252",
+      "name": "Camille COUSTAL",
+      "recipient": "camille.coustal@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-252|outlook|initial_email|camille.coustal@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-253",
+      "name": "Catherine Guédon",
+      "recipient": "catherine.guedon@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-253|outlook|email2_primary|catherine.guedon@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-254",
+      "name": "Christian Noumsi",
+      "recipient": "christian.noumsi@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-254|outlook|email2_primary|christian.noumsi@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-255",
+      "name": "Dimitri Ghattas",
+      "recipient": "dimitri.ghattas@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-255|outlook|initial_email|dimitri.ghattas@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-256",
+      "name": "Emmanuel HESSEMANN",
+      "recipient": "emmanuel.hessemann@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-256|outlook|initial_email|emmanuel.hessemann@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-257",
+      "name": "Fabien ANDRE",
+      "recipient": "fabien.andre@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-257|outlook|initial_email|fabien.andre@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-258",
+      "name": "Fabrice Remondelli",
+      "recipient": "fabrice.remondelli@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-258|outlook|initial_email|fabrice.remondelli@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-259",
+      "name": "Farid Diaf",
+      "recipient": "farid.diaf@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-259|outlook|email2_primary|farid.diaf@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-260",
+      "name": "Faycel Cheurfa",
+      "recipient": "faycel.cheurfa@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-260|outlook|initial_email|faycel.cheurfa@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-261",
+      "name": "Frédéric Debats",
+      "recipient": "frederic.debats@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-261|outlook|initial_email|frederic.debats@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-262",
+      "name": "Frédéric VIROT",
+      "recipient": "frederic.virot@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-262|outlook|initial_email|frederic.virot@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-263",
+      "name": "Guillaume Godart",
+      "recipient": "guillaume.godart@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-263|outlook|initial_email|guillaume.godart@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-264",
+      "name": "hajar elkhalifi",
+      "recipient": "hajar.elkhalifi@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-264|outlook|initial_email|hajar.elkhalifi@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-265",
+      "name": "Hamza Ikni",
+      "recipient": "hamza.ikni@bpce-si.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-265|outlook|initial_email|hamza.ikni@bpce-si.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-266",
+      "name": "Houda El Moussafer",
+      "recipient": "houda.elmoussafer@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-266|outlook|initial_email|houda.elmoussafer@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-267",
+      "name": "Ibtissam Rmal",
+      "recipient": "ibtissam.rmal@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-267|outlook|initial_email|ibtissam.rmal@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-268",
+      "name": "Irina MIKHAILOVA",
+      "recipient": "irina.mikhailova@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-268|outlook|initial_email|irina.mikhailova@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-269",
+      "name": "Isabelle Baux",
+      "recipient": "isabelle.baux@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-269|outlook|initial_email|isabelle.baux@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-270",
+      "name": "Jérôme Delamare",
+      "recipient": "jerome.delamare@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-270|outlook|initial_email|jerome.delamare@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-271",
+      "name": "José Franco",
+      "recipient": "jose.franco@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-271|outlook|initial_email|jose.franco@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-273",
+      "name": "Khalil FARTOUN",
+      "recipient": "khalil.fartoun@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-273|outlook|initial_email|khalil.fartoun@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-274",
+      "name": "Latifa B.",
+      "recipient": "latifa.b@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-274|outlook|email2_primary|latifa.b@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-275",
+      "name": "Lotfi ZAHIR",
+      "recipient": "lotfi.zahir@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-275|outlook|email2_primary|lotfi.zahir@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-276",
+      "name": "Madalina J.",
+      "recipient": "madalina.j@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-276|outlook|email2_primary|madalina.j@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-277",
+      "name": "marianne nyamsi",
+      "recipient": "marianne.nyamsi@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-277|outlook|initial_email|marianne.nyamsi@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-278",
+      "name": "Marine SCHÄFER",
+      "recipient": "marine.schafer@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-278|outlook|initial_email|marine.schafer@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-280",
+      "name": "Maureen C.",
+      "recipient": "maureen.corvo@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-280|outlook|initial_email|maureen.corvo@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-281",
+      "name": "Mohammed Berrada",
+      "recipient": "mohammed.berrada@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-281|outlook|initial_email|mohammed.berrada@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-282",
+      "name": "Morgane MERLAUT",
+      "recipient": "morgane.merlaut@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-282|outlook|email2_primary|morgane.merlaut@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf"
+    },
+    {
+      "contact_id": "BANK-283",
+      "name": "Nikolai Teschner",
+      "recipient": "nikolai.teschner@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-283|outlook|initial_email|nikolai.teschner@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+    },
+    {
+      "contact_id": "BANK-284",
+      "name": "Noemie Hassan",
+      "recipient": "noemie.hassan@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-284|outlook|email2_primary|noemie.hassan@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-285",
+      "name": "Ouafa Fikri Haberkorn",
+      "recipient": "ouafa.haberkorn@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-285|outlook|initial_email|ouafa.haberkorn@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-287",
+      "name": "Raymond ZINGBE",
+      "recipient": "raymond.zingbe@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-287|outlook|email2_primary|raymond.zingbe@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-288",
+      "name": "Sandrine D.",
+      "recipient": "sandrine.d@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-288|outlook|email2_primary|sandrine.d@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-289",
+      "name": "Sébastien Charpiot",
+      "recipient": "sebastien.charpiot@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-289|outlook|initial_email|sebastien.charpiot@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-291",
+      "name": "Stéphanie GARDE",
+      "recipient": "stephanie.garde@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-291|outlook|initial_email|stephanie.garde@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-292",
+      "name": "Tom Senoyer",
+      "recipient": "tom.senoyer@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-292|outlook|email2_primary|tom.senoyer@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-293",
+      "name": "Valerie SOLTANI",
+      "recipient": "valerie.soltani@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-293|outlook|initial_email|valerie.soltani@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-296",
+      "name": "Yosr Moumen",
+      "recipient": "yosr.moumen@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-296|outlook|email2_primary|yosr.moumen@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-298",
+      "name": "Amine Lakhrissi",
+      "recipient": "amine.lakhrissi@bpce.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-298|outlook|email2_primary|amine.lakhrissi@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-299",
+      "name": "catherine conte",
+      "recipient": "catherine.conte@bpce.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-299|outlook|initial_email|catherine.conte@bpce.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-302",
+      "name": "Adja SY - LAM",
+      "recipient": "adja.sy-lam@credit-agricole-sa.fr",
+      "sequence_step": "email2_primary",
+      "channel": "outlook",
+      "idempotency_key": "BANK-302|outlook|email2_primary|adja.sy-lam@credit-agricole-sa.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf"
+    },
+    {
+      "contact_id": "BANK-339",
+      "name": "Anis JAAFOURY",
+      "recipient": "anis.jaafoury@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-339|outlook|initial_email|anis.jaafoury@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-340",
+      "name": "Arsène Djiroué",
+      "recipient": "arsenedjiroue@credit-agricole.net",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-340|outlook|initial_email|arsenedjiroue@credit-agricole.net",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-341",
+      "name": "Brahim B.",
+      "recipient": "brahim.b@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-341|outlook|initial_email|brahim.b@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-342",
+      "name": "Christelle Mouafo Tambo",
+      "recipient": "christelle.mouafo-tambo@ca-assurances.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-342|outlook|initial_email|christelle.mouafo-tambo@ca-assurances.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-344",
+      "name": "Claude OUALIBANGA-TOLO",
+      "recipient": "claude@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-344|outlook|initial_email|claude@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-345",
+      "name": "Clément PAILLARD-GOULON",
+      "recipient": "clement@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-345|outlook|initial_email|clement@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-346",
+      "name": "Cyril GOETZ",
+      "recipient": "cyril.goetz@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-346|outlook|initial_email|cyril.goetz@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-348",
+      "name": "Elisabeth Tallard",
+      "recipient": "elisabeth.tallard@ca-assurances.fr",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-348|outlook|initial_email|elisabeth.tallard@ca-assurances.fr",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-349",
+      "name": "Elodie Dachelet",
+      "recipient": "elodie.dachelet@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-349|outlook|initial_email|elodie.dachelet@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-350",
+      "name": "Fabien Benoit",
+      "recipient": "fabien.benoit@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-350|outlook|initial_email|fabien.benoit@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+    },
+    {
+      "contact_id": "BANK-351",
+      "name": "Fabien Marembert",
+      "recipient": "fabien.marembert@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-351|outlook|initial_email|fabien.marembert@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+    },
+    {
+      "contact_id": "BANK-353",
+      "name": "Fatima Ez Zahrae BENNOUNES",
+      "recipient": "fatima.ezzahraebennounes@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-353|outlook|initial_email|fatima.ezzahraebennounes@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-354",
+      "name": "Fatima Z.",
+      "recipient": "fatima.z@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-354|outlook|initial_email|fatima.z@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf"
+    },
+    {
+      "contact_id": "BANK-357",
+      "name": "Franck Zié",
+      "recipient": "franck.zie@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-357|outlook|initial_email|franck.zie@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-359",
+      "name": "Hakim LOUNIS",
+      "recipient": "hakim.lounis@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-359|outlook|initial_email|hakim.lounis@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-360",
+      "name": "Hedia Falah",
+      "recipient": "hedia.falah@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-360|outlook|initial_email|hedia.falah@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+    },
+    {
+      "contact_id": "BANK-361",
+      "name": "Ibrahima Berete",
+      "recipient": "ibrahima.berete@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-361|outlook|initial_email|ibrahima.berete@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-363",
+      "name": "Jean-Baptiste Cazarelly",
+      "recipient": "jean-baptistecazarelly@credit-agricole.net",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-363|outlook|initial_email|jean-baptistecazarelly@credit-agricole.net",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    },
+    {
+      "contact_id": "BANK-364",
+      "name": "Jorge Ruiz",
+      "recipient": "jorge.ruiz@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-364|outlook|initial_email|jorge.ruiz@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+    },
+    {
+      "contact_id": "BANK-367",
+      "name": "LAKHADER YOUSSEF",
+      "recipient": "youssef.lakhader@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-367|outlook|initial_email|youssef.lakhader@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf"
+    },
+    {
+      "contact_id": "BANK-368",
+      "name": "Lokman BOUIDER",
+      "recipient": "lokmanbouider@credit-agricole.net",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-368|outlook|initial_email|lokmanbouider@credit-agricole.net",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+    },
+    {
+      "contact_id": "BANK-370",
+      "name": "Marie-Immaculée A.",
+      "recipient": "marie-immaculee.a@ca-cib.com",
+      "sequence_step": "initial_email",
+      "channel": "outlook",
+      "idempotency_key": "BANK-370|outlook|initial_email|marie-immaculee.a@ca-cib.com",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    }
+  ],
+  "linkedin_queue_double_invalid": []
+}
