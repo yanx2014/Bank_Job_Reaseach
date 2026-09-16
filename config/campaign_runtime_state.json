@@ -8131,7 +8131,9 @@
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptbAAAA",
         "sent_folder_confirmed": true,
         "attachment_verified": true,
-        "uncertain_reconciled_at": "2026-09-16T11:24:00+02:00"
+        "uncertain_reconciled_at": "2026-09-16T11:25:00+02:00",
+        "confirmed_at": "2026-09-16T09:23:31Z",
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
       }
     ],
     "key_fields": [
@@ -10968,6 +10970,13 @@
       "contact_id": "BANK-315",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
       "result": "SENT_CONFIRMED"
+    },
+    {
+      "at": "2026-09-16T11:25:00+02:00",
+      "contact_id": "BANK-076",
+      "action": "RECONCILED_UNCERTAIN_OUTLOOK_INITIAL_FROM_SENT_ITEMS",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptbAAAA",
+      "result": "SENT_CONFIRMED_NO_RESEND"
     }
   ],
   "redirection_handling_policy": {
@@ -11044,7 +11053,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:24:00+02:00",
+  "updated_at": "2026-09-16T11:25:00+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11102,7 +11111,7 @@
     "combined_sent_confirmed": 36,
     "invalid_skipped_without_external_send": 0,
     "counter_rule": "COUNT_SENT_CONFIRMED_ONLY; INVALID_SKIPPED_NO_EXTERNAL_ACTION_COUNTS_ZERO",
-    "reconciled_at": "2026-09-16T11:24:00+02:00"
+    "reconciled_at": "2026-09-16T11:25:00+02:00"
   },
   "email_counter_policy": {
     "count_sent_confirmed_outbound": true,
@@ -11123,7 +11132,7 @@
       "outlook": 4,
       "combined": 25
     },
-    "status": "IN_PROGRESS",
+    "status": "IN_PROGRESS_AFTER_BANK-076_SENT_RECONCILIATION",
     "session_new_initials_confirmed": 11,
     "current_action_key": null,
     "current_action_lease_expires_at": null,
@@ -11150,9 +11159,9 @@
       "attachment_verified": true
     },
     "reconciled_uncertain_send": {
-      "contact_id": "BANK-074",
-      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
-      "confirmed_at": "2026-09-16T09:20:09Z"
+      "contact_id": "BANK-076",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptbAAAA",
+      "confirmed_at": "2026-09-16T09:23:31Z"
     }
   }
 }
