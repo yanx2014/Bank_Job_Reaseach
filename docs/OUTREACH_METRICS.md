@@ -2173,5 +2173,5 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - BANK-089, BANK-114 et BANK-120 : Email 2 invalidé ; séquences email closes et file LinkedIn autorisée sans doublon.
 - Rebonds permanents Email 2 confirmés dans la fenêtre : 16. Rebonds permanents Email 1 nouvellement confirmés : 1.
 - Compteurs d'emails initiaux inchangés : Gmail 50, Outlook 15, combiné 65. Les quatre messages avaient été attestés dans Envoyés avant leurs rebonds.
-- 4 messages hors campagne ignorés ; aucune réponse humaine, aucun refus et aucun email sortant.
+- 5 messages hors campagne ignorés ; aucune réponse humaine, aucun refus et aucun email sortant.
 
