@@ -5585,6 +5585,17 @@
         "source": "LIVE_SEND_AND_GMAIL_SENT_PROOF",
         "status": "SENT_CONFIRMED",
         "thread_id": "1a0a9758c5691452"
+      },
+      {
+        "channel": "gmail",
+        "confirmed_at": "2026-09-16T11:04:22+02:00",
+        "contact_id": "BANK-062",
+        "message_id": "1a0a975becbfeb94",
+        "recipient": "sebastien.neyrinck@bnpparibas.com",
+        "sequence_step": "initial_email",
+        "source": "LIVE_SEND_AND_GMAIL_SENT_PROOF",
+        "status": "SENT_CONFIRMED",
+        "thread_id": "1a0a975becbfeb94"
       }
     ],
     "email_initial_locks": [
@@ -7684,13 +7695,19 @@
         "eligibility": {
           "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE"
         },
-        "lease_expires_at": "2026-09-16T11:14:12+02:00",
+        "lease_expires_at": null,
         "lock_key": "BANK-062|gmail|initial_email|sebastien.neyrinck@bnpparibas.com",
         "name": "Sebastien NEYRINCK",
         "recipient": "sebastien.neyrinck@bnpparibas.com",
         "reserved_at": "2026-09-16T11:04:12+02:00",
         "sequence_step": "initial_email",
-        "status": "RESERVED"
+        "status": "SENT_CONFIRMED",
+        "confirmed_at": "2026-09-16T11:04:22+02:00",
+        "sent_at": "2026-09-16T11:04:22+02:00",
+        "attachment_verified": true,
+        "message_id": "1a0a975becbfeb94",
+        "thread_id": "1a0a975becbfeb94",
+        "source": "LIVE_SEND_AND_GMAIL_SENT_PROOF"
       }
     ],
     "key_fields": [
@@ -10564,7 +10581,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:04:12+02:00",
+  "updated_at": "2026-09-16T11:04:22+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -10574,22 +10591,22 @@
     "session_target_combined_cumulative": 75,
     "max_new_initial_emails_in_session": 25,
     "initial_reconciled": {
-      "gmail": 19,
+      "gmail": 20,
       "outlook": 4,
-      "combined": 23
+      "combined": 24
     },
-    "current_action_key": "BANK-062|gmail|initial_email|sebastien.neyrinck@bnpparibas.com",
+    "current_action_key": null,
     "status": "IN_PROGRESS",
-    "session_new_initials_confirmed": 23,
-    "current_action_lease_expires_at": "2026-09-16T11:14:12+02:00",
+    "session_new_initials_confirmed": 24,
+    "current_action_lease_expires_at": null,
     "last_initial_action": {
-      "at": "2026-09-16T11:04:09+02:00",
-      "contact_id": "BANK-061",
+      "at": "2026-09-16T11:04:22+02:00",
+      "contact_id": "BANK-062",
       "channel": "gmail",
-      "recipient": "renaud_guillot@bnpparibas.com",
+      "recipient": "sebastien.neyrinck@bnpparibas.com",
       "result": "SENT_CONFIRMED",
-      "message_id": "1a0a9758c5691452",
-      "thread_id": "1a0a9758c5691452",
+      "message_id": "1a0a975becbfeb94",
+      "thread_id": "1a0a975becbfeb94",
       "attachment_verified": true
     }
   }
