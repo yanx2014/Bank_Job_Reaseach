@@ -12366,13 +12366,13 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-16T20:44:31+02:00",
+    "last_preflight_at": "2026-09-16T22:37:17+02:00",
     "last_preflight_result": "FOUR_FU1_DUE_DEFERRED_TO_NEXT_DAY_0830_AFTER_DAILY_CUTOFF",
-    "last_reconciled_at": "2026-09-16T20:44:31+02:00",
+    "last_reconciled_at": "2026-09-16T22:37:17+02:00",
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": null,
-      "checked_at": "2026-09-16T20:44:31+02:00",
+      "checked_at": "2026-09-16T22:37:17+02:00",
       "external_actions_taken": 0,
       "mode": "READ_CLASSIFY_ONLY_AFTER_DAILY_CUTOFF",
       "new_acceptances": 0,
@@ -12381,7 +12381,7 @@
       "new_non_campaign_connections": 0,
       "invitations_prepared": 0,
       "invitations_sent": 0,
-      "policy_sha": "9647b0d5f407e85864773380d5972d1b54b699a5",
+      "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
       "policy_version": "2.0",
       "registry_validation": {
         "path": "data/contacts_bancaires.csv",
@@ -12391,7 +12391,7 @@
         "status": "CONTENT_NOT_RETURNED_BY_CONNECTOR_READ_ONLY_RUN"
       },
       "result": "FOUR_FU1_DUE_DEFERRED_TO_NEXT_DAY_0830_AFTER_DAILY_CUTOFF",
-      "trace_id": "LINKEDIN_CONTROL_20260916_204431",
+      "trace_id": "LINKEDIN_CONTROL_20260916_223717",
       "due_followups_found": 4,
       "deferred_followups": [
         "BANK-206",
@@ -12811,12 +12811,12 @@
       }
     },
     "last_reconciliation": {
-      "checked_at": "2026-09-16T21:14:15+02:00",
+      "checked_at": "2026-09-16T22:37:17+02:00",
       "new_acceptances": 0,
       "new_human_replies": 0,
       "new_human_refusals": 0,
       "result": "NO_NEW_ACTIVITY_AFTER_CUTOFF; DEFERRED_ACTIONS_UNCHANGED",
-      "proof": "Session LinkedIn authentifiée comme Yann-Emmanuel Brou. Messagerie contrôlée : aucun nouveau message humain de campagne ; seul le message sponsorisé Clarisse Djomkam reste non lu. Page Relations triée par Ajouts récents : aucune relation datée du 16 septembre 2026, les plus récentes restent Mouhamadou Gueye, Filipe De Oliveira et Amos .J. IDO au 15 septembre.",
+      "proof": "Session LinkedIn authentifiée comme Yann-Emmanuel Brou. Messagerie contrôlée : aucun nouveau message humain de campagne ; seul le message sponsorisé Clarisse Djomkam reste non lu. Page Relations triée par Ajouts récents : aucune relation datée du 16 septembre 2026, les plus récentes restent Mouhamadou Gueye, Filipe De Oliveira et Amos .J. IDO au 15 septembre. Les quatre fils FU1 visibles restent sans réponse ni relance.",
       "deferred_followups": [
         {
           "contact_id": "BANK-206",
@@ -12868,8 +12868,8 @@
         "deferred_to": "2026-09-17T08:30:00+02:00",
         "external_action_taken": false,
         "provider_reconciliation": {
-          "checked_at": "2026-09-16T20:44:31+02:00",
-          "last_provider_event": "Envoyé le 14/09/2026, 16:32",
+          "checked_at": "2026-09-16T22:37:17+02:00",
+          "last_provider_event": "Message initial confirmé le 2026-09-14T16:32:00+02:00",
           "human_reply_after_source": false,
           "existing_followup_after_source": false
         },
@@ -12892,8 +12892,8 @@
         "deferred_to": "2026-09-17T08:30:00+02:00",
         "external_action_taken": false,
         "provider_reconciliation": {
-          "checked_at": "2026-09-16T20:44:31+02:00",
-          "last_provider_event": "Envoyé le 14/09/2026, 16:33",
+          "checked_at": "2026-09-16T22:37:17+02:00",
+          "last_provider_event": "Message initial confirmé le 2026-09-14T16:33:00+02:00",
           "human_reply_after_source": false,
           "existing_followup_after_source": false
         },
@@ -12916,8 +12916,8 @@
         "deferred_to": "2026-09-17T08:30:00+02:00",
         "external_action_taken": false,
         "provider_reconciliation": {
-          "checked_at": "2026-09-16T20:44:31+02:00",
-          "last_provider_event": "Envoyé le 14/09/2026, 17:01",
+          "checked_at": "2026-09-16T22:37:17+02:00",
+          "last_provider_event": "Message initial confirmé le 2026-09-14T17:01:00+02:00",
           "human_reply_after_source": false,
           "existing_followup_after_source": false
         },
@@ -12940,8 +12940,8 @@
         "deferred_to": "2026-09-17T08:30:00+02:00",
         "external_action_taken": false,
         "provider_reconciliation": {
-          "checked_at": "2026-09-16T20:44:31+02:00",
-          "last_provider_event": "Envoyé le 14/09/2026, 17:02",
+          "checked_at": "2026-09-16T22:37:17+02:00",
+          "last_provider_event": "Message initial confirmé le 2026-09-14T17:02:00+02:00",
           "human_reply_after_source": false,
           "existing_followup_after_source": false
         },
@@ -14286,7 +14286,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T22:35:15+02:00",
+  "updated_at": "2026-09-16T22:37:17+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
