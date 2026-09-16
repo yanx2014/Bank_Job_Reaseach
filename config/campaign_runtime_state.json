@@ -148,7 +148,7 @@
   "cursors": {
     "gmail_last_processed_history_id": "9101020",
     "gmail_last_processed_message_id": "1a0a8c0d7ab18f4a",
-    "linkedin_last_reconciled_at": "2026-09-16T08:10:32+02:00",
+    "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDrAAAA",
     "outlook_last_processed_received_at": "2026-09-16T06:04:37Z"
   },
@@ -7317,7 +7317,7 @@
         "profile_url": "https://www.linkedin.com/in/yacine-seini-753438a6/",
         "relation_first_degree_confirmed": true,
         "status": "READY_FOR_SUPERVISED_SEND",
-        "thread_checked_at": "2026-09-15T10:38:17+02:00",
+        "thread_checked_at": "2026-09-16T09:52:56+02:00",
         "thread_empty": true
       },
       {
@@ -7333,8 +7333,8 @@
         "name": "Amos .J. IDO",
         "profile_url": "https://www.linkedin.com/in/amos-j-i-64821a87/",
         "relation_first_degree_confirmed": true,
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
-        "thread_checked_at": "2026-09-15T19:21:59+02:00",
+        "status": "READY_FOR_SUPERVISED_SEND",
+        "thread_checked_at": "2026-09-16T09:52:56+02:00",
         "thread_empty": true
       },
       {
@@ -7350,8 +7350,8 @@
         "name": "Mouhamadou Gueye",
         "profile_url": "https://www.linkedin.com/in/mouhamadou-gueye-77657163/",
         "relation_first_degree_confirmed": true,
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
-        "thread_checked_at": "2026-09-15T22:35:25+02:00",
+        "status": "READY_FOR_SUPERVISED_SEND",
+        "thread_checked_at": "2026-09-16T09:52:56+02:00",
         "thread_empty": true
       }
     ],
@@ -7401,11 +7401,8 @@
       "campaign_human_replies_confirmed": 2,
       "campaign_initial_messages_confirmed": 11,
       "captcha_or_platform_warning": false,
-      "checked_at": "2026-09-16T08:10:32+02:00",
-      "deferred_initial_messages": [
-        "BANK-144",
-        "BANK-052"
-      ],
+      "checked_at": "2026-09-16T09:52:56+02:00",
+      "deferred_initial_messages": [],
       "external_actions_taken": 0,
       "linkedin_invitations_confirmed_today": 4,
       "new_campaign_connections_today": 2,
@@ -7420,7 +7417,9 @@
         "BANK-236"
       ],
       "pending_overdue_initial_messages": [
-        "BANK-066"
+        "BANK-066",
+        "BANK-144",
+        "BANK-052"
       ],
       "pending_ready_invitations": [],
       "waiting_minimum_delay": []
@@ -7979,15 +7978,12 @@
       "proof": "LinkedIn alert: Invitation envoyée à Abou.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-16T08:10:32+02:00",
+    "last_preflight_at": "2026-09-16T09:52:56+02:00",
     "last_preflight_result": {
       "authenticated": true,
       "blocker": null,
-      "checked_at": "2026-09-16T08:10:32+02:00",
-      "deferred": [
-        "BANK-144",
-        "BANK-052"
-      ],
+      "checked_at": "2026-09-16T09:52:56+02:00",
+      "deferred": [],
       "external_actions_taken": 0,
       "followups_due": 3,
       "initial_messages_due": 3,
@@ -8000,34 +7996,33 @@
       "no_captcha_or_restriction": true,
       "prepared_ready": [
         "BANK-066",
+        "BANK-144",
+        "BANK-052",
         "BANK-112",
         "BANK-215",
         "BANK-236"
       ],
       "recipients": [
         "BANK-066",
+        "BANK-144",
+        "BANK-052",
         "BANK-112",
         "BANK-215",
-        "BANK-236",
-        "BANK-144",
-        "BANK-052"
+        "BANK-236"
       ],
-      "stop_reason": "SCHEDULED_READ_CLASSIFY_PREPARE_BEFORE_AUTHORIZED_ACTION_WINDOW",
-      "trace_id": "LINKEDIN_CONTROL_20260916_081032",
+      "stop_reason": "SCHEDULED_READ_CLASSIFY_PREPARE_ONLY",
+      "trace_id": "LINKEDIN_CONTROL_20260916_095256",
       "unread_campaign_conversations": 0,
       "unread_outside_campaign_old": 3
     },
-    "last_reconciled_at": "2026-09-16T08:10:32+02:00",
+    "last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": null,
       "browser_pages_closed": 1,
       "browser_pages_opened": 1,
-      "checked_at": "2026-09-16T08:10:32+02:00",
-      "deferred_openings": [
-        "BANK-144",
-        "BANK-052"
-      ],
+      "checked_at": "2026-09-16T09:52:56+02:00",
+      "deferred_openings": [],
       "external_actions_taken": 0,
       "followups_due": 3,
       "invitations_held_for_email2": [
@@ -8051,11 +8046,13 @@
         "BANK-236"
       ],
       "ready_openings": [
-        "BANK-066"
+        "BANK-066",
+        "BANK-144",
+        "BANK-052"
       ],
       "registry_email2_columns_checked": true,
-      "result": "NO_CHANGE_SIX_ACTIONS_PREPARED_THREE_INVITATIONS_HELD_EMAIL2",
-      "trace_id": "LINKEDIN_CONTROL_20260916_081032"
+      "result": "NO_CHANGE_SIX_ACTIONS_READY_THREE_INVITATIONS_HELD_EMAIL2",
+      "trace_id": "LINKEDIN_CONTROL_20260916_095256"
     },
     "non_campaign_connections_observed": [
       {
@@ -8119,7 +8116,7 @@
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-15T15:52:10+02:00",
+          "checked_at": "2026-09-16T09:52:56+02:00",
           "empty_thread": true,
           "first_degree_relation": true,
           "no_human_reply": true
@@ -8146,7 +8143,7 @@
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-15T15:52:10+02:00",
+          "checked_at": "2026-09-16T09:52:56+02:00",
           "first_degree_relation": true,
           "no_human_reply": true,
           "thread_has_initial_message": true
@@ -8173,7 +8170,7 @@
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-15T15:52:10+02:00",
+          "checked_at": "2026-09-16T09:52:56+02:00",
           "first_degree_relation": true,
           "no_human_reply": true,
           "thread_has_initial_message": true
@@ -8200,7 +8197,7 @@
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-15T15:52:10+02:00",
+          "checked_at": "2026-09-16T09:52:56+02:00",
           "first_degree_relation": true,
           "no_human_reply": true,
           "thread_has_initial_message": true
@@ -8226,12 +8223,12 @@
         "profile_url": "https://www.linkedin.com/in/amos-j-i-64821a87/",
         "ready_at": "2026-09-16T08:30:00+02:00",
         "sequence_step": "initial_linkedin_message",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "READY_FOR_SUPERVISED_SEND",
         "thread_id": "new:ACoAABJdIBgBbUFLSyei4PoYUOVj6Gkpucl2w6s",
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-15T19:21:59+02:00",
+          "checked_at": "2026-09-16T09:52:56+02:00",
           "empty_thread": true,
           "first_degree_relation": true,
           "no_human_reply": true
@@ -8257,12 +8254,12 @@
         "profile_url": "https://www.linkedin.com/in/mouhamadou-gueye-77657163/",
         "ready_at": "2026-09-16T08:30:00+02:00",
         "sequence_step": "initial_linkedin_message",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "READY_FOR_SUPERVISED_SEND",
         "thread_id": "new:ACoAAA1ubgoB6HCsT02qlkM91CBNPMJJ-YCUzg4",
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-15T22:35:25+02:00",
+          "checked_at": "2026-09-16T09:52:56+02:00",
           "empty_thread": true,
           "first_degree_relation": true,
           "no_human_reply": true
@@ -9336,7 +9333,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T08:33:30+02:00",
+  "updated_at": "2026-09-16T09:52:56+02:00",
   "version": "2.0",
   "email_session_0830_current": {
     "checked_at": "2026-09-16T08:33:30+02:00",
