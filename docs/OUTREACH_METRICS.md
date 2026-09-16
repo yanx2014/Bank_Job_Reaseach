@@ -2183,5 +2183,5 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - 17 emails initiaux Gmail confirmés dans Envoyés depuis le curseur ; quatre confirmations manquantes ont été réconciliées sans renvoi.
 - Cumul de la fenêtre : Gmail 67, Outlook 15, combiné 82. Capacité restante sous les plafonds exceptionnels actifs : Gmail 33, Outlook 85, combiné 118.
 - Rebonds permanents Email 2 confirmés dans la fenêtre : 28. Les messages envoyés puis rejetés restent comptés comme transmissions fournisseur.
-- 4 messages hors campagne ignorés ; aucune réponse humaine, aucun refus et aucun email sortant émis par cette classification.
+- 5 messages hors campagne ignorés ; aucune réponse humaine, aucun refus et aucun email sortant émis par cette classification.
 
