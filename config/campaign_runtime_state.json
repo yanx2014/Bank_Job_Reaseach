@@ -1106,7 +1106,7 @@
     "status": "SENT_CONFIRMED_WITH_TIMING_INCIDENT"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-16T01:52:20+02:00",
+    "checked_at": "2026-09-16T02:42:14+02:00",
     "cutoff_status": "AFTER_17_30_READ_CLASSIFY_ONLY",
     "due_followups": {
       "gmail": 0,
@@ -1143,7 +1143,7 @@
       "manual_request_followup": 0,
       "refusal_thank_you": 0
     },
-    "trace_id": "EMAIL_FOLLOWUP_20260916_015220"
+    "trace_id": "EMAIL_FOLLOWUP_20260916_024214"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -1401,7 +1401,7 @@
       "due": 0,
       "next_due_at": "2026-09-16T12:31:35+02:00"
     },
-    "checked_at": "2026-09-16T01:52:20+02:00",
+    "checked_at": "2026-09-16T02:42:14+02:00",
     "email2_fallbacks": {
       "processed": 0,
       "reason": "OUT_OF_SCOPE_FOR_EMAIL_FOLLOWUP_TASK"
@@ -1409,8 +1409,8 @@
     "external_messages_sent": 0,
     "gmail": {
       "campaign_related": 0,
-      "cursor_history_id": "9100115",
-      "cursor_message_id": "1a0a7230732f3574",
+      "cursor_history_id": "9100287",
+      "cursor_message_id": "1a0a78d2463936dc",
       "excluded_message_ids": [],
       "excluded_subjects": [],
       "new_bounces": 0,
@@ -1443,7 +1443,7 @@
       "manual_request_candidates_created": 0,
       "outlook_new": 0
     },
-    "trace_id": "EMAIL_FOLLOWUP_20260916_015220"
+    "trace_id": "EMAIL_FOLLOWUP_20260916_024214"
   },
   "email_send_gate": {
     "address_eligibility": "NONEMPTY_SYNTACTICALLY_VALID_UNLESS_CONFIRMED_INVALID_STOPPED_OR_DUPLICATE",
@@ -9314,6 +9314,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T02:21:10+02:00",
+  "updated_at": "2026-09-16T02:42:14+02:00",
   "version": "2.0"
 }
