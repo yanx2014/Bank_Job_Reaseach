@@ -1308,7 +1308,7 @@
     "thread_id": "1a094d0c02faaa32"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-17T00:29:26+02:00",
+    "checked_at": "2026-09-17T01:32:45+02:00",
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
@@ -1341,7 +1341,7 @@
       "manual_request_followup": 0,
       "refusal_thank_you": 0
     },
-    "trace_id": "EMAIL_FOLLOWUP_20260917_002926"
+    "trace_id": "EMAIL_FOLLOWUP_20260917_013245"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -15772,6 +15772,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T00:52:23+02:00",
+  "updated_at": "2026-09-17T01:32:45+02:00",
   "version": "2.0"
 }
