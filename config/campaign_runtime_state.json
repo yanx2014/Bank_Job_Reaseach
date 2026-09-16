@@ -11022,7 +11022,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:23:34.981+02:00",
+  "updated_at": "2026-09-16T11:23:38.100+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11101,14 +11101,14 @@
       "outlook": 4,
       "combined": 25
     },
-    "status": "STOPPED_SEND_UNCERTAIN",
-    "session_new_initials_confirmed": 10,
+    "status": "STOPPED_BANK-076_SEND_UNCERTAIN",
+    "session_new_initials_confirmed": 11,
     "current_action_key": null,
-    "current_action_lease_expires_at": "2026-09-16T11:32:46.280+02:00",
+    "current_action_lease_expires_at": null,
     "cumulative_initials_after_session": {
       "gmail": 26,
-      "outlook": 9,
-      "combined": 35
+      "outlook": 10,
+      "combined": 36
     },
     "breakdown": {
       "email1_primary_confirmed": 10,
@@ -11131,6 +11131,7 @@
       "contact_id": "BANK-074",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
       "confirmed_at": "2026-09-16T09:20:09Z"
-    }
+    },
+    "completed_at": "2026-09-16T11:23:38.100+02:00"
   }
 }
