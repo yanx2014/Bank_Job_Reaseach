@@ -2555,3 +2555,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Classification : `HORS_CAMPAGNE`.
 - Effet sur les séquences, files et métriques : aucun.
 - Action externe : aucune.
+
+## 2026-09-16 17:16 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aac999f614eb0`.
+- Message : `1a0aac999f614eb0` ; fil : `1a0aac999f614eb0`.
+- Expéditeur : `support@ugenticai.com`.
+- Objet : « Couldn’t be here live? We have something for you... ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences, files et métriques : aucun.
+- Action externe : aucune.
