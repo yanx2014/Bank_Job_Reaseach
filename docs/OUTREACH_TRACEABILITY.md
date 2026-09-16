@@ -2121,3 +2121,10 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Première tentative sans preuve dans Envoyés ; réconciliation Gmail vide, puis une seule récupération autorisée.
 - Seconde tentative confirmée par lecture directe du message `1a0a95c3778355cd`, libellé `SENT`, destinataire et pièce jointe exacts.
 - Clé : `BANK-023|email|email2_fallback|nicole.zannotti-mangamba@bnpparibas.com`. État : `84101b919b11d61148993a7dc0776863cbc13879`.
+
+
+### 2026-09-16T10:38:21+02:00 — Email 2 confirmé BANK-026
+
+- Déduplication multiboîte et GitHub effectuée ; destinataire exact `anne.de-limerville@bnpparibas.com`.
+- Preuve Gmail Envoyés : `1a0a95ded5dba29b`, libellé `SENT`, contenu et CV de l'Email 1.
+- Clé : `BANK-026|email|email2_fallback|anne.de-limerville@bnpparibas.com`. État : `c4039687c9d1a00aae92ea02f8f444ff120e2ad1`.
