@@ -10562,6 +10562,12 @@
       "recorded_at": "2026-09-16T11:05:17+02:00",
       "source": "Instruction explicite de Yann-Emmanuel BROU",
       "change": "Délai inter-email ramené à 12 secondes; suppression de l'attente fixe de 10 minutes lors d'une exécution bloquée, remplacée par une réconciliation immédiate du dossier Envoyés et du verrou individuel avant reprise."
+    },
+    {
+      "key": "INVALID_SKIPPED_COUNTS_ZERO_2026_09_16",
+      "recorded_at": "2026-09-16T11:09:01+02:00",
+      "source": "Instruction explicite de Yann-Emmanuel BROU",
+      "change": "Toute adresse Email 1 ou Email 2 déjà invalide et exclue avant action externe compte zéro dans les limites de lot et le cumul journalier. Les messages réellement confirmés dans Envoyés restent comptés même s’ils rebondissent ensuite."
     }
   ],
   "policy_version": "2.0",
@@ -10654,7 +10660,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:08:08+02:00",
+  "updated_at": "2026-09-16T11:09:01+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -10669,7 +10675,7 @@
       "combined": 25
     },
     "current_action_key": null,
-    "status": "COMPLETED_25_NEW_INITIALS_CUMULATIVE_TARGET_75",
+    "status": "COMPLETED_25_NEW_INITIALS_CUMULATIVE_25_TARGET75_PARTIAL",
     "session_new_initials_confirmed": 25,
     "current_action_lease_expires_at": null,
     "last_initial_action": {
@@ -10690,6 +10696,11 @@
       "gmail_confirmed": 21,
       "outlook_confirmed": 4,
       "email2_hard_bounces_observed": 13
+    },
+    "cumulative_initials_after_session": {
+      "gmail": 21,
+      "outlook": 4,
+      "combined": 25
     }
   },
   "minimum_inter_email_delay_seconds": 12,
@@ -10698,5 +10709,22 @@
     "policy": "IMMEDIATE_PROVIDER_SENT_AND_PER_RECIPIENT_LOCK_RECONCILIATION",
     "updated_at": "2026-09-16T11:05:17+02:00",
     "source": "Instruction explicite de Yann-Emmanuel BROU"
+  },
+  "email_initial_window_current": {
+    "window_start": "2026-09-16T08:20:00+02:00",
+    "window_end": "2026-09-17T08:20:00+02:00",
+    "gmail_sent_confirmed": 21,
+    "outlook_sent_confirmed": 4,
+    "combined_sent_confirmed": 25,
+    "invalid_skipped_without_external_send": 0,
+    "counter_rule": "COUNT_SENT_CONFIRMED_ONLY; INVALID_SKIPPED_NO_EXTERNAL_ACTION_COUNTS_ZERO",
+    "reconciled_at": "2026-09-16T11:09:01+02:00"
+  },
+  "email_counter_policy": {
+    "count_sent_confirmed_outbound": true,
+    "count_invalid_skipped_without_external_action": false,
+    "count_sent_then_bounced": true,
+    "reason": "Un élément non envoyé ne consomme aucun compteur; un message attesté dans Envoyés reste un envoi fournisseur même si un rebond permanent suit.",
+    "updated_at": "2026-09-16T11:09:01+02:00"
   }
 }
