@@ -326,13 +326,13 @@
     "unique_email2_total": 117
   },
   "email2_fallback_last_action": {
-    "at": "2026-09-16T10:54:33+02:00",
-    "contact_id": "BANK-319",
+    "at": "2026-09-16T10:55:30+02:00",
+    "contact_id": "BANK-326",
     "channel": "outlook",
-    "email2": "francois.bourgade@credit-agricole-sa.fr",
+    "email2": "jedidia.misanasolo@credit-agricole-sa.fr",
     "result": "SENT_CONFIRMED",
-    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptSAAAA",
-    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptSAAAA",
+    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptTAAAA",
+    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptTAAAA",
     "attachment_verified": true
   },
   "email2_fallback_policy": {
@@ -10107,9 +10107,14 @@
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "name": "Jedidia Misanasolo",
       "pattern": "first.last",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "reserved_at": "2026-09-16T10:55:14+02:00",
-      "lease_expires_at": "2026-09-16T11:05:14+02:00"
+      "lease_expires_at": null,
+      "sent_at": "2026-09-16T10:55:30+02:00",
+      "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptTAAAA",
+      "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptTAAAA",
+      "sent_folder_confirmed": true,
+      "attachment_verified": true
     },
     {
       "attempts": 0,
@@ -10345,7 +10350,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:55:14+02:00",
+  "updated_at": "2026-09-16T10:55:47+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -10356,12 +10361,12 @@
     "max_new_initial_emails_in_session": 25,
     "initial_reconciled": {
       "gmail": 13,
-      "outlook": 1,
-      "combined": 14
+      "outlook": 2,
+      "combined": 15
     },
-    "current_action_key": "BANK-326|outlook|email2_fallback|jedidia.misanasolo@credit-agricole-sa.fr",
+    "current_action_key": null,
     "status": "IN_PROGRESS",
-    "session_new_initials_confirmed": 14,
-    "current_action_lease_expires_at": "2026-09-16T11:05:14+02:00"
+    "session_new_initials_confirmed": 15,
+    "current_action_lease_expires_at": null
   }
 }
