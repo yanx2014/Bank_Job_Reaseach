@@ -2775,3 +2775,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab6924b1b3c98|1a0ab6924b1b3c98`.
 - Preuve : message Gmail réel et fil unique lus intégralement ; alerte d’actualité CBS News sur une décision de taux de la Réserve fédérale, sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `b0cad57eaacc402a52bb3102525a6275960ee19a`.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB677451B3DDC -->
+### 2026-09-16 20:13:05 Europe/Paris — Gmail `1a0ab677451b3ddc`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab677451b3ddc:message_added`.
+- Fil : `1a0ab677451b3ddc` ; historique source : `9112257` ; observé à `2026-09-16T18:08:07.327963Z`.
+- Expéditeur : `winggirl@winggirlmethod.com` ; objet : « What does “I’m fine” actually mean? ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab677451b3ddc|1a0ab677451b3ddc`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; contenu marketing Wing Girl Method sur les relations, sans identité, fil ni retour lié à la campagne bancaire.
+- Ordonnancement : événement hors ordre (`9112257` < `9112323`) ; le curseur supérieur déjà persisté n’a pas été régressé.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `1b4c1cdc5f3e97c9b73ea1416e6b2174b8aad60b`.
