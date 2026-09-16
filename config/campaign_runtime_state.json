@@ -13385,5 +13385,36 @@
       "idempotency_key": "BANK-372|gmail|email2_primary|matteo.laguardia@ca-assurances.fr"
     },
     "last_checkpoint_at": "2026-09-16T12:56:28+02:00"
+  },
+  "doubled_quota_backend_2026_09_16": {
+    "run_id": "EMAIL-DOUBLE-2026-09-16-BACKEND",
+    "status": "EXTERNAL_WRITES_SUSPENDED_AFTER_OUTLOOK_DUPLICATE_INCIDENT",
+    "manifest_commit": "e81ff2e1ebe9743c18e674c8d58c8c8af255a921",
+    "results_commit": "d2a2056fc3d76a0a15409e95e9231e522fa4f84c",
+    "incident_commit": "eea70294df562d2b225a44ce29d85ef471e0d702",
+    "gmail": {
+      "baseline_outbound_today": 68,
+      "submitted_unique_actions": 32,
+      "all_32_recipients_confirmed_in_sent": true,
+      "effective_total": 100
+    },
+    "outlook": {
+      "baseline_outbound_today": 15,
+      "submitted_unique_actions": 85,
+      "unique_recipients_confirmed_in_sent": 85,
+      "sent_folder_copies_for_new_actions": 170,
+      "recipients_with_two_distinct_messages": 85,
+      "effective_sent_folder_total": 185
+    },
+    "linkedin": {
+      "execution_suspended": true,
+      "reason": "OUTLOOK_DUPLICATE_SEND_INCIDENT",
+      "new_external_actions_after_incident": 0
+    },
+    "immediate_bounce_scan": {
+      "new_gmail_bounces_from_backend_batch": 0,
+      "new_outlook_ndrs_observed": 0
+    },
+    "completed_at": "2026-09-16T11:50:00Z"
   }
 }
