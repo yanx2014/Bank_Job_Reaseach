@@ -2205,3 +2205,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Toutes les relances email et LinkedIn sont arrêtées pour ce contact.
 - Aucune réponse automatique envoyée ; traitement manuel requis.
 - Message Gmail : `1a0aa1b4f83e1c0c` ; fil : `1a0a9f247f6480dd`.
+
+<!-- OUTLOOK_CLASSIFICATION_20260916_144619 -->
+### Contrôle Outlook — 16 septembre 2026 à 14 h 46
+
+- 2 nouveaux messages examinés, tous deux hors campagne.
+- 0 réponse humaine, refus, redirection, absence automatique ou rebond.
+- 0 action externe et 0 modification des files Email 2 / LinkedIn.
