@@ -2191,3 +2191,26 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Déduplication multiboîte et GitHub effectuée ; destinataire exact `amos.i@natixis.com`.
 - Preuve Gmail Envoyés : `1a0a96500800f700`, libellé `SENT`, contenu et CV de l'Email 1.
 - Clé : `BANK-144|gmail|email2_fallback|amos.i@natixis.com`. État : `2e2c5f743e879266a4526b8f4461bc8d4b356625`.
+
+
+### 2026-09-16T10:46:09+02:00 — 13 rebonds permanents Email 2
+
+- Politique v2.0 vérifiée : `b55aae9fccfa3b01ca73508fcd688911e7762ad6`.
+- Notifications Gmail classées `BOUNCE_DUR_EMAIL2` et libellées `Campagne/Rebond permanent`.
+- Preuves :
+  - BANK-002 — `areta.elice@bnpparibas.com` — Gmail `1a0a958482cc08e3` — 550 5.1.x.
+  - BANK-006 — `gabriel.arnoux@bnpparibas.com` — Gmail `1a0a959f207a3d15` — 550 5.1.x.
+  - BANK-023 — `nicole.zannotti-mangamba@bnpparibas.com` — Gmail `1a0a95c448fb47ee` — 550 5.1.x.
+  - BANK-026 — `anne.de-limerville@bnpparibas.com` — Gmail `1a0a95dfe36d7a1d` — 550 5.1.x.
+  - BANK-030 — `aurelien.clement@bnpparibas.com` — Gmail `1a0a95f88e9599e8` — 550 5.1.x.
+  - BANK-046 — `jeandenis.theron@bnpparibas.com` — Gmail `1a0a9603422142d1` — 550 5.1.x.
+  - BANK-047 — `jeanmilan.givadinovitch@bnpparibas.com` — Gmail `1a0a960e7b7a3ff4` — 550 5.1.x.
+  - BANK-052 — `mouhamadou_gueye@bnpparibas.com` — Gmail `1a0a9619608fa3ab` — 550 5.1.x.
+  - BANK-054 — `nicolas.da-silva@bnpparibas.com` — Gmail `1a0a9624cfc9c2a6` — 550 5.1.x.
+  - BANK-066 — `yacine.seini@bnpparibas.com` — Gmail `1a0a962ffe9c6958` — 550 5.1.x.
+  - BANK-085 — `luke.hill@bnpparibas.com` — Gmail `1a0a963b34c25cfe` — 550 5.1.x.
+  - BANK-090 — `olivier.menard@bnpparibas.com` — Gmail `1a0a964598003425` — 550 5.1.x.
+  - BANK-144 — `amos.i@natixis.com` — Gmail `1a0a9650a8911792` — 550 5.1.x.
+- Effet idempotent : Email 2 invalidé, séquence email close, LinkedIn autorisé ou poursuivi si déjà commencé ; aucune invitation dupliquée.
+- Curseur Gmail avancé à `1a0a9650a8911792` / historique `9102870`.
+- Aucun email envoyé.
