@@ -8360,7 +8360,41 @@
       "MAILBOX_DISCONNECTION",
       "LINKEDIN_SESSION_EXPIRY",
       "CLOUD_BROWSER_ACCESS_UNAVAILABLE"
-    ]
+    ],
+    "interactive_preflight_last": {
+      "checked_at": "2026-09-16T10:04:31+02:00",
+      "browser_authenticated_as": "Yann-Emmanuel Brou",
+      "new_acceptances": 0,
+      "new_human_replies": 0,
+      "new_human_refusals": 0,
+      "captcha_or_platform_warning": false,
+      "restriction": false,
+      "external_actions_taken": 0,
+      "ready_openings": [
+        "BANK-066",
+        "BANK-144",
+        "BANK-052"
+      ],
+      "ready_followups": [
+        "BANK-112",
+        "BANK-215",
+        "BANK-236"
+      ],
+      "invitations_held_for_email2": [
+        "BANK-319",
+        "BANK-329",
+        "BANK-326"
+      ],
+      "recipient_url_thread_checks": {
+        "BANK-066": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
+        "BANK-144": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
+        "BANK-052": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
+        "BANK-112": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY",
+        "BANK-215": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY",
+        "BANK-236": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY"
+      },
+      "result": "READY_AWAITING_ACTION_TIME_CONFIRMATION"
+    }
   },
   "manual_request_follow_up_policy": {
     "attachment": false,
@@ -9333,7 +9367,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T09:52:56+02:00",
+  "updated_at": "2026-09-16T10:04:31+02:00",
   "version": "2.0",
   "email_session_0830_current": {
     "checked_at": "2026-09-16T08:33:30+02:00",
