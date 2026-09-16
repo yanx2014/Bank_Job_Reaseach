@@ -3014,3 +3014,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Invitations : aucune préparée ou envoyée ; `data/contacts_bancaires.csv` retourne encore un contenu vide via le connecteur (blob `794748f7af06456955cf5b2ffff760cf3097c060`).
 - Action externe : aucune.
 - Persistance : état `b372efb9d4027eee7c99365b6848785c00a84e32` ; métriques `2c5528ac6cbee141fb93dc7592c11e01e122ca34`.
+
+<!-- GMAIL_WEBHOOK_1A0AC2676B1FD521 -->
+### 2026-09-16 23:36:58 Europe/Paris — Gmail `1a0ac2676b1fd521`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ac2676b1fd521:message_added`.
+- Fil : `1a0ac2676b1fd521` ; historique source et fournisseur : `9113940` ; observé à `2026-09-16T21:36:45.104308Z`.
+- Expéditeur : `donotreply@jobalert.indeed.com` ; objet : « Technicien support en solutions numériques dentaires en alternance à Ray France. 13 offres d'emploi supplémentaires réseau (Île-de-France) ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ac2676b1fd521|1a0ac2676b1fd521`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; alerte automatique Indeed récapitulant des offres, classée Updates, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
+- Persistance : état `1ace9099d81a766c1465a8a9ff461d1e4814f03a` ; métriques `657e46f4bb3f91503d4b1c4ec38f21eb17a95695`.
