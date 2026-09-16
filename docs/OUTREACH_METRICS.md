@@ -2665,3 +2665,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Notification sociale automatique Facebook classée `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+<!-- LINKEDIN_CONTROL_20260916_223717 -->
+### Contrôle LinkedIn — 16 septembre 2026 à 22 h 37
+
+- Nouvelle réponse humaine : **0**.
+- Nouvelle acceptation de campagne : **0**.
+- Actions externes : **0**, le créneau quotidien étant clos.
+- **4 FU1** restent dédupliquées et reportées au 17 septembre à 08 h 30 : BANK‑206, BANK‑213, BANK‑175 et BANK‑235.
+- Invitations préparées ou envoyées : **0** ; le registre CSV demeure illisible via le connecteur.
