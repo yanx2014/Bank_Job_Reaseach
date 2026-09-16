@@ -2093,3 +2093,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - FU1/FU2 dues : 0 ; prochaine échéance connue à 12:31:35 Europe/Paris.
 - Email 2 non traité dans cette tâche. Aucun message externe envoyé.
 - Compteurs d’emails initiaux inchangés.
+
+
+<!-- EMAIL2_20260916_103207_BANK002 -->
+### 2026-09-16 10:32:07 +02:00 — Email 2 confirmé BANK-002
+
+- Destinataire exact : BANK-002 — Areta ELICE — `areta.elice@bnpparibas.com`.
+- Déduplication Gmail, Outlook et GitHub : aucun envoi antérieur vers Email 2.
+- Contenu et CV repris de l'Email 1 ; nouveau fil Gmail.
+- Preuve : message `1a0a9583c0e61bdb`, libellé `SENT`, pièce jointe présente.
+- Clé : `BANK-002|gmail|email2_fallback|areta.elice@bnpparibas.com`.
+- Résultat : `SENT_CONFIRMED`. État persistant : `8f492a53fb5774c7983773f8d1d89bf1127d1749`.
