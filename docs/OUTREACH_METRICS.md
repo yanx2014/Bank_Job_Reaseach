@@ -1828,3 +1828,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
 - Lecture et journalisation uniquement hors créneau ; aucun envoi externe, libellé de campagne ou changement de compteur.
 - Curseur Gmail avancé au message `1a0a7c683d007e19`.
+
+
+<!-- GMAIL_CLASSIFIER_20260916_050031 -->
+## Classification Gmail — 16 septembre 2026 à 05 h 00
+
+- **1 nouveau message hors campagne** : faux message promotionnel Decathlon/Quechua déjà placé dans Spam par Gmail.
+- Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
+- Lecture et journalisation uniquement avant la fenêtre autorisée ; aucun envoi externe, libellé de campagne ou changement de compteur.
+- Curseur Gmail avancé au message `1a0a805ab2d71e9f`.
