@@ -2302,7 +2302,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
   - BANK-372 — `matteo.laguardia@ca-assurances.fr` — `1a0a9c4be236e9b0` — 550 5.1.10.
 - Effet idempotent : Email 2 invalidé, séquence email close, file LinkedIn ouverte sans doublon ; BANK-077 sort de `EMAIL2_PENDING_BEFORE_LINKEDIN`.
 - Les envois Gmail de BANK-356, BANK-358, BANK-362 et BANK-372 ont été retrouvés dans Envoyés avec le CV attendu, confirmés et persistés sans renvoi.
-- 17 messages Envoyés et 16 entrants examinés ; 4 entrants hors campagne ignorés.
-- Curseur Gmail avancé à `1a0a9d884b79cb75`, historique `9106484`.
+- 17 messages Envoyés et 17 entrants examinés ; 5 entrants hors campagne ignorés.
+- Curseur Gmail avancé à `1a0a9dfd1b2fa591`, historique `9106576`.
 - Aucun email envoyé par cette tâche ; aucune réponse humaine, aucun refus ni redirection.
 
