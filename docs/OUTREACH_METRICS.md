@@ -1892,3 +1892,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Messages externes envoyés : **0**
 - Compteurs d'emails initiaux : **inchangés**
 
+<!-- LINKEDIN_CONTROL_20260916_071252 -->
+### Contrôle LinkedIn — 16 septembre 2026 à 07:12:52 Europe/Paris
+
+- Nouvelles acceptations : **0**
+- Nouvelles réponses humaines / refus : **0 / 0**
+- Actions préparées : **6** — 3 ouvertures, 3 FU1
+- Invitations suspendues pour Email 2 : **3**
+- Réponses de courtoisie LinkedIn en attente : **0**
+- Actions externes : **0**
+
