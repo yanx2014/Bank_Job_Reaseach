@@ -146,8 +146,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9100373",
-    "gmail_last_processed_message_id": "1a0a7aec9a900553",
+    "gmail_last_processed_history_id": "9100445",
+    "gmail_last_processed_message_id": "1a0a7c683d007e19",
     "linkedin_last_reconciled_at": "2026-09-16T02:57:43+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDqAAAA",
     "outlook_last_processed_received_at": "2026-09-16T01:05:53Z"
@@ -2083,10 +2083,10 @@
     }
   ],
   "gmail_classifier_last_run": {
-    "checked_at": "2026-09-16T03:04:15+02:00",
+    "checked_at": "2026-09-16T04:17:18+02:00",
     "policy_version": "2.0",
     "policy_sha": "39a5904faf8a13aeef17ebcddfc683a616faf5db",
-    "previous_cursor_message_id": "1a0a78d2463936dc",
+    "previous_cursor_message_id": "1a0a7aec9a900553",
     "new_messages_examined": 1,
     "new_campaign_related": 0,
     "new_human_replies": 0,
@@ -2100,10 +2100,10 @@
     "new_indeterminate": 0,
     "excluded_non_campaign": 1,
     "excluded_message_ids": [
-      "1a0a7aec9a900553"
+      "1a0a7c683d007e19"
     ],
     "excluded_subjects": [
-      "Nouveau profil Marketing"
+      "A Life of Bliss"
     ],
     "self_sent_messages_examined": 0,
     "manual_request_candidates_created": 0,
@@ -2113,8 +2113,8 @@
     "refusal_thank_you_queued": 0,
     "email2_fallbacks_created": 0,
     "external_messages_sent": 0,
-    "cursor_advanced_to_message_id": "1a0a7aec9a900553",
-    "result": "ONE_NON_CAMPAIGN_MESSAGE_EXCLUDED_AFTER_CUTOFF"
+    "cursor_advanced_to_message_id": "1a0a7c683d007e19",
+    "result": "ONE_NON_CAMPAIGN_SPAM_EXCLUDED_AFTER_CUTOFF"
   },
   "gmail_daily_reconciliation_scan": {
     "already_processed_campaign_returns": 0,
@@ -9314,6 +9314,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T04:11:10+02:00",
+  "updated_at": "2026-09-16T04:17:18+02:00",
   "version": "2.0"
 }
