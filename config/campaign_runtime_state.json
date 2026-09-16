@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9107966",
-    "gmail_last_processed_message_id": "1a0aa1b4f83e1c0c",
+    "gmail_last_processed_history_id": "9108035",
+    "gmail_last_processed_message_id": "1a0aa252161199e4",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA",
     "outlook_last_processed_received_at": "2026-09-16T11:47:37Z"
@@ -2547,41 +2547,41 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-14T02:53:50+02:00",
+    "checked_at": "2026-09-16T14:16:12+02:00",
     "cursor_advanced_to": {
-      "history_id": "9079679",
-      "message_id": "1a09d3378d0d19b0"
+      "history_id": "9108035",
+      "message_id": "1a0aa252161199e4"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a09d3378d0d19b0:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa252161199e4:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9079679",
-        "message_id": "1a09d3378d0d19b0",
-        "reason": "Newsletter promotionnelle de conseils relationnels et de vente d’une masterclass, autonome et sans correspondance avec un contact, un envoi ou un retour de Bank_Job_Reaseach.",
-        "sender": "Marni (Your Wing Girl) <winggirl@winggirlmethod.com>",
-        "source_history_id": "9079679",
-        "subject": "She didn’t feel the spark…",
-        "thread_id": "1a09d3378d0d19b0"
+        "history_id": "9108035",
+        "message_id": "1a0aa252161199e4",
+        "reason": "Newsletter promotionnelle Token Terminal / catalogue de données, sans correspondance avec un contact, un envoi ou un retour de la campagne Bank_Job_Reaseach.",
+        "sender": "Token Terminal <hi@research.tokenterminal.com>",
+        "source_history_id": "9108035",
+        "subject": "Introducing the Token Terminal data catalog",
+        "thread_id": "1a0aa252161199e4"
       }
     ],
     "history_ids": [
-      "9079679"
+      "9108035"
     ],
     "message_ids": [
-      "1a09d3378d0d19b0"
+      "1a0aa252161199e4"
     ],
     "metrics_effect": "NONE",
-    "note": "Message réel récupéré et exclu comme hors campagne. Aucun lien ouvert et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-14T00:02:11.142769Z",
+    "note": "Message réel récupéré dans Gmail et classé hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-16T12:16:03.053267Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
     "sequence_effect": "NONE",
     "thread_ids": [
-      "1a09d3378d0d19b0"
+      "1a0aa252161199e4"
     ],
     "verification_links_clicked": false
   },
@@ -13310,7 +13310,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T14:05:30+02:00",
+  "updated_at": "2026-09-16T14:16:12+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13664,13 +13664,28 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T14:05:30+02:00",
-    "contact_id": "BANK-148",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa1b4f83e1c0c:message_added",
-    "message_id": "1a0aa1b4f83e1c0c",
-    "thread_id": "1a0a9f247f6480dd",
-    "classification": "REDIRECTION_MANUAL_REQUIRED",
-    "result": "CLASSIFIED_LABELED_ALL_FOLLOWUPS_STOPPED_NO_AUTOMATIC_REPLY",
-    "manual_action_required": true
-  }
+    "checked_at": "2026-09-16T14:16:12+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa252161199e4:message_added",
+    "message_id": "1a0aa252161199e4",
+    "thread_id": "1a0aa252161199e4",
+    "classification": "HORS_CAMPAGNE",
+    "result": "IGNORED_NO_EXTERNAL_ACTION",
+    "manual_action_required": false
+  },
+  "gmail_webhook_events_processed": [
+    {
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa252161199e4:message_added",
+      "message_id": "1a0aa252161199e4",
+      "thread_id": "1a0aa252161199e4",
+      "source_history_id": "9108035",
+      "observed_at": "2026-09-16T14:16:03.053267+02:00",
+      "classified_at": "2026-09-16T14:16:12+02:00",
+      "sender": "hi@research.tokenterminal.com",
+      "subject": "Introducing the Token Terminal data catalog",
+      "classification": "HORS_CAMPAGNE",
+      "idempotency_key": "gmail|outside_campaign|1a0aa252161199e4|1a0aa252161199e4",
+      "sequence_effect": "NONE",
+      "external_action": "NONE"
+    }
+  ]
 }
