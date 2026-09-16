@@ -2234,3 +2234,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Messages confirmés par ce contrôle : 0.
 - Registre autoritaire exploitable : non (`data/contacts_bancaires.csv` vide).
 - Trace : `LINKEDIN_CONTROL_20260916_150152`.
+
+
+### EMAIL_FOLLOWUP_20260916_155853
+
+- Relances email envoyées : 6 FU1 Gmail.
+- Relances Outlook envoyées : 0.
+- Réponses de remerciement : 0.
+- Relances de demandes manuelles : 0.
+- Emails initiaux consommés : 0.
+- Envois confirmés dans Envoyés : 6/6.
+- Doublons évités : 0.
+- Prochaine échéance connue : 18 septembre 2026 à 16:01 (FU2 conditionnelle).
