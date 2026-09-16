@@ -2384,3 +2384,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contrôles : 500 contacts, 56 colonnes, 0 ID dupliqué, 118 adresses Email 2 uniques avec métadonnées complètes.
 - Blocage `AUTHORITATIVE_REGISTRY_EMPTY` clôturé ; six FU1 remises en file pour recontrôle fournisseur.
 - Action externe : aucun email envoyé pendant la restauration.
+
+
+## 2026-09-16 15:16 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aa5bf28ab8f83`.
+- Message : `1a0aa5bf28ab8f83` ; fil : `1a0aa5bf28ab8f83`.
+- Expéditeur : `Coursera@m.learn.coursera.org`.
+- Objet : « [Event Invitation] This week’s business webinar digest ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences et métriques de campagne : aucun.
+- Action externe : aucune.
