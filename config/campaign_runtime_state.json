@@ -11686,25 +11686,24 @@
     },
     "last_preflight_at": "2026-09-16T09:52:56+02:00",
     "last_preflight_result": "COMPLETED_6_OF_6_SENT_CONFIRMED",
-    "last_reconciled_at": "2026-09-16T15:01:52+02:00",
+    "last_reconciled_at": "2026-09-16T16:05:00+02:00",
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": "AUTHORITATIVE_REGISTRY_CSV_EMPTY",
-      "checked_at": "2026-09-16T15:01:52+02:00",
+      "checked_at": "2026-09-16T16:05:00+02:00",
       "external_actions_taken": 0,
       "mode": "READ_CLASSIFY_ONLY",
       "new_acceptances": 0,
       "new_human_refusals": 0,
-      "new_human_replies": 1,
+      "new_human_replies": 0,
       "new_non_campaign_connections": 0,
-      "campaign_reply_contact_id": "BANK-215",
       "invitations_prepared": 0,
       "invitations_sent": 0,
       "policy_sha": "9647b0d5f407e85864773380d5972d1b54b699a5",
       "policy_version": "2.0",
       "registry_rows": 0,
-      "result": "HUMAN_REPLY_CLASSIFIED_SEQUENCE_CLOSED_EXTERNAL_WRITES_BLOCKED_EMPTY_REGISTRY",
-      "trace_id": "LINKEDIN_CONTROL_20260916_150152"
+      "result": "NO_NEW_LINKEDIN_ACTIVITY_EXTERNAL_WRITES_BLOCKED_EMPTY_REGISTRY",
+      "trace_id": "LINKEDIN_CONTROL_20260916_160500"
     },
     "non_campaign_connections_observed": [
       {
@@ -12097,12 +12096,11 @@
       }
     },
     "last_reconciliation": {
-      "checked_at": "2026-09-16T15:01:52+02:00",
+      "checked_at": "2026-09-16T16:05:00+02:00",
       "new_acceptances": 0,
-      "new_human_replies": 1,
-      "contact_id": "BANK-215",
-      "result": "HUMAN_REPLY_CLASSIFIED_SEQUENCE_CLOSED",
-      "proof": "Fil LinkedIn exact : réponse entrante affichée à 12:12, suivie d’une réponse manuelle de Yann affichée à 12:14. Page Relations triée par Ajouts récents : aucune nouvelle relation de campagne observée depuis le dernier contrôle."
+      "new_human_replies": 0,
+      "result": "NO_CHANGE",
+      "proof": "Messagerie LinkedIn contrôlée dans la session authentifiée : aucun nouveau message humain de campagne (seul un message sponsorisé non lu). Page Relations triée par ajouts récents : aucune nouvelle relation du 16 septembre 2026; les relations les plus récentes restent celles du 15 septembre déjà rapprochées."
     }
   },
   "manual_request_follow_up_policy": {
@@ -13415,7 +13413,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T16:04:17+02:00",
+  "updated_at": "2026-09-16T16:05:00+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
