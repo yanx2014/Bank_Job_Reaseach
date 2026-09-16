@@ -2631,3 +2631,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Réponse automatique : aucune. Aucun lien ouvert et aucun message envoyé.
 - Clé de déduplication : `BANK-249|outlook|redirection_manual_required|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA|ariane.attali@bpce.fr`.
 
+
+
+### 2026-09-16 18:11:52 Europe/Paris — Gmail `1a0aafce9f0a56c4`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aafce9f0a56c4:message_added`.
+- Fil : `1a0aafce9f0a56c4` ; historique source : `9111448` ; observé à `2026-09-16T16:11:43.865706Z`.
+- Expéditeur : `newsletter@mail1.les-investisseurs.com` ; objet : « Rejoignez le top 0,1 % des traders crypto ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0aafce9f0a56c4|1a0aafce9f0a56c4`.
+- Preuve : message Gmail réel lu intégralement ; contenu promotionnel crypto sans identité, fil ou retour lié à la campagne.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `b0276894d0287232007d318ba8b8d131edbee3a3`.
