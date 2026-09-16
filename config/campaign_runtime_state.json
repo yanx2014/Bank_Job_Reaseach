@@ -326,13 +326,13 @@
     "unique_email2_total": 117
   },
   "email2_fallback_last_action": {
-    "at": "2026-09-16T10:40:49+02:00",
-    "contact_id": "BANK-046",
+    "at": "2026-09-16T10:41:34+02:00",
+    "contact_id": "BANK-047",
     "channel": "gmail",
-    "email2": "jeandenis.theron@bnpparibas.com",
+    "email2": "jeanmilan.givadinovitch@bnpparibas.com",
     "result": "SENT_CONFIRMED",
-    "message_id": "1a0a9602c7befbad",
-    "thread_id": "1a0a9602c7befbad",
+    "message_id": "1a0a960d92a6dd2e",
+    "thread_id": "1a0a960d92a6dd2e",
     "attachment_verified": true
   },
   "email2_fallback_policy": {
@@ -2815,9 +2815,13 @@
         "email": "jeanmilan.givadinovitch@bnpparibas.com",
         "lock_key": "BANK-047|email|email2_fallback|jeanmilan.givadinovitch@bnpparibas.com",
         "sequence_step": "email2_fallback",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-16T10:41:26+02:00",
-        "lease_expires_at": "2026-09-16T10:51:26+02:00"
+        "lease_expires_at": null,
+        "sent_at": "2026-09-16T10:41:34+02:00",
+        "message_id": "1a0a960d92a6dd2e",
+        "thread_id": "1a0a960d92a6dd2e",
+        "sent_folder_confirmed": true
       }
     ],
     "email_followups": [
@@ -7109,7 +7113,7 @@
     "stop_if_github_persistence_fails": true
   },
   "initial_email_quota_window": {
-    "combined_initial_confirmed": 6,
+    "combined_initial_confirmed": 7,
     "combined_limit": 100,
     "excludes": [
       "FU1",
@@ -7119,7 +7123,7 @@
       "copies",
       "other_outbound"
     ],
-    "gmail_initial_confirmed": 6,
+    "gmail_initial_confirmed": 7,
     "gmail_limit": 50,
     "outlook_initial_confirmed": 0,
     "outlook_limit": 50,
@@ -7199,11 +7203,11 @@
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA"
       ]
     },
-    "reconciled_at": "2026-09-16T10:40:49+02:00",
+    "reconciled_at": "2026-09-16T10:41:34+02:00",
     "remaining": {
-      "gmail": 44,
+      "gmail": 43,
       "outlook": 50,
-      "combined": 94
+      "combined": 93
     },
     "reset_time": "08:20",
     "timezone": "Europe/Paris",
@@ -9206,9 +9210,13 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Jean-Milan Givadinovitch",
       "pattern": "first.last",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "reserved_at": "2026-09-16T10:41:26+02:00",
-      "lease_expires_at": "2026-09-16T10:51:26+02:00"
+      "lease_expires_at": null,
+      "sent_at": "2026-09-16T10:41:34+02:00",
+      "sent_message_id": "1a0a960d92a6dd2e",
+      "thread_id": "1a0a960d92a6dd2e",
+      "sent_folder_confirmed": true
     },
     {
       "attempts": 0,
@@ -9620,7 +9628,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:41:26+02:00",
+  "updated_at": "2026-09-16T10:41:34+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -9630,13 +9638,13 @@
     "session_target_combined_cumulative": 75,
     "max_new_initial_emails_in_session": 25,
     "initial_reconciled": {
-      "gmail": 6,
+      "gmail": 7,
       "outlook": 0,
-      "combined": 6
+      "combined": 7
     },
-    "current_action_key": "BANK-047|email|email2_fallback|jeanmilan.givadinovitch@bnpparibas.com",
-    "status": "EMAIL2_RESERVED",
-    "session_new_initials_confirmed": 6,
-    "current_action_lease_expires_at": "2026-09-16T10:51:26+02:00"
+    "current_action_key": null,
+    "status": "IN_PROGRESS",
+    "session_new_initials_confirmed": 7,
+    "current_action_lease_expires_at": null
   }
 }
