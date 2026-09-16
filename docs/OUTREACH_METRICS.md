@@ -2519,3 +2519,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Événement reçu hors ordre ; le curseur Gmail supérieur déjà enregistré est conservé.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB6EE18EAB5C5 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 20 h 16
+
+- Newsletter Entrepreneurs.com faisant la promotion d’un épisode et d’un diagnostic IA classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
