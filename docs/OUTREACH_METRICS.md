@@ -2613,3 +2613,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
 
+
+<!-- OUTLOOK_CLASSIFIER_20260916_213937 -->
+### Classification Outlook — 16 septembre 2026 à 21 h 39
+
+- Nouveau message examiné : **1**.
+- Message de campagne : **0** ; réponse humaine : **0** ; redirection : **0** ; rebond : **0**.
+- Digest automatique Reddit classé `HORS_CAMPAGNE` et catégorie Outlook appliquée.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune réponse ni autre action sortante.
