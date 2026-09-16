@@ -2763,3 +2763,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab665c97da214|1a0ab665c97da214`.
 - Preuve : message Gmail réel et fil unique lus intégralement ; promotion Bulk pour une protéine enrichie en collagène, sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `1fa1d413711760d9f8f90e26483c0e131e2187d4`.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB6924B1B3C98 -->
+### 2026-09-16 20:10:11 Europe/Paris — Gmail `1a0ab6924b1b3c98`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab6924b1b3c98:message_added`.
+- Fil : `1a0ab6924b1b3c98` ; historique source : `9112323` ; observé à `2026-09-16T18:09:56.212226Z`.
+- Expéditeur : `reply@email.cbsnews.com` ; objet : « Federal Reserve raises interest rates for the first time since 2023 ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab6924b1b3c98|1a0ab6924b1b3c98`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; alerte d’actualité CBS News sur une décision de taux de la Réserve fédérale, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `b0cad57eaacc402a52bb3102525a6275960ee19a`.
