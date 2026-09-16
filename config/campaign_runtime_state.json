@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9110752",
-    "gmail_last_processed_message_id": "1a0aac2b86517bda",
+    "gmail_last_processed_history_id": "9110860",
+    "gmail_last_processed_message_id": "1a0aac330f93a4aa",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA",
     "outlook_last_processed_received_at": "2026-09-16T12:34:55Z"
@@ -2680,51 +2680,66 @@
   },
   "gmail_last_webhook_scan": {
     "already_processed": false,
-    "batch_event_count": 1,
+    "batch_event_count": 2,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T17:08:23+02:00",
+    "checked_at": "2026-09-16T17:10:23+02:00",
     "cursor_advanced_to": {
-      "history_id": "9110752",
-      "message_id": "1a0aac2b86517bda"
+      "history_id": "9110860",
+      "message_id": "1a0aac330f93a4aa"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac2b86517bda:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac2c271d75a6:message_added",
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac330f93a4aa:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9110752",
-        "message_id": "1a0aac2b86517bda",
-        "reason": "Newsletter culturelle de la Librairie Martelle, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
-        "sender": "contact@communication.libraires-ensemble.com",
-        "source_history_id": "9110752",
-        "subject": "La Grande Librairie du 16 septembre",
-        "thread_id": "1a0aac2b86517bda"
+        "history_id": "9110677",
+        "message_id": "1a0aac2c271d75a6",
+        "reason": "Newsletter marketing Semrush sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
+        "sender": "news@team.semrush.com",
+        "source_history_id": "9110677",
+        "subject": "How Zero Networks outranked cybersecurity giants",
+        "thread_id": "1a0aac2c271d75a6"
+      },
+      {
+        "history_id": "9110860",
+        "message_id": "1a0aac330f93a4aa",
+        "reason": "Newsletter marketing relationnelle sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
+        "sender": "winggirl@winggirlmethod.com",
+        "source_history_id": "9110860",
+        "subject": "She’s checking if you texted…",
+        "thread_id": "1a0aac330f93a4aa"
       }
     ],
     "history_ids": [
-      "9110752"
+      "9110677",
+      "9110860"
     ],
     "message_ids": [
-      "1a0aac2b86517bda"
+      "1a0aac2c271d75a6",
+      "1a0aac330f93a4aa"
     ],
     "thread_ids": [
-      "1a0aac2b86517bda"
+      "1a0aac2c271d75a6",
+      "1a0aac330f93a4aa"
     ],
     "metrics_effect": "NONE",
-    "note": "Message réel récupéré dans Gmail et classé hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T15:08:12.731146Z",
-    "out_of_order_event": false,
-    "out_of_order_message_ids": [],
+    "note": "Deux messages réels récupérés dans Gmail et classés hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-16T15:08:41.049403Z",
+    "out_of_order_event": true,
+    "out_of_order_message_ids": [
+      "1a0aac2c271d75a6"
+    ],
     "outlook_checked": false,
     "sequence_effect": "NONE",
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac2b86517bda:message_added",
-    "message_id": "1a0aac2b86517bda",
-    "thread_id": "1a0aac2b86517bda",
-    "classified_at": "2026-09-16T17:08:23+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac330f93a4aa:message_added",
+    "message_id": "1a0aac330f93a4aa",
+    "thread_id": "1a0aac330f93a4aa",
+    "classified_at": "2026-09-16T17:10:23+02:00",
     "classification": "HORS_CAMPAGNE",
     "result": "PROCESSED"
   },
@@ -3916,6 +3931,38 @@
       "received_at": "2026-09-16T17:08:03+02:00",
       "sender": "contact@communication.libraires-ensemble.com",
       "subject": "La Grande Librairie du 16 septembre",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:10:23+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac2c271d75a6:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0aac2c271d75a6|1a0aac2c271d75a6",
+      "message_id": "1a0aac2c271d75a6",
+      "thread_id": "1a0aac2c271d75a6",
+      "observed_at": "2026-09-16T15:08:12.731146+00:00",
+      "received_at": "2026-09-16T17:08:05+02:00",
+      "sender": "news@team.semrush.com",
+      "subject": "How Zero Networks outranked cybersecurity giants",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:10:23+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac330f93a4aa:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0aac330f93a4aa|1a0aac330f93a4aa",
+      "message_id": "1a0aac330f93a4aa",
+      "thread_id": "1a0aac330f93a4aa",
+      "observed_at": "2026-09-16T15:08:41.049403+00:00",
+      "received_at": "2026-09-16T17:08:33+02:00",
+      "sender": "winggirl@winggirlmethod.com",
+      "subject": "She’s checking if you texted…",
       "sequence_effect": "NONE",
       "taxonomy_label": "OUTSIDE_CAMPAIGN",
       "external_action": "NONE"
@@ -13623,7 +13670,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T17:08:23+02:00",
+  "updated_at": "2026-09-16T17:10:23+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13993,13 +14040,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T17:08:23+02:00",
+    "checked_at": "2026-09-16T17:10:23+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac2b86517bda:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac330f93a4aa:message_added",
     "manual_action_required": false,
-    "message_id": "1a0aac2b86517bda",
+    "message_id": "1a0aac330f93a4aa",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0aac2b86517bda"
+    "thread_id": "1a0aac330f93a4aa"
   },
   "gmail_webhook_events_processed": [
     {
@@ -14183,6 +14230,34 @@
       "source_history_id": "9110752",
       "subject": "La Grande Librairie du 16 septembre",
       "thread_id": "1a0aac2b86517bda"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:10:23+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac2c271d75a6:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0aac2c271d75a6|1a0aac2c271d75a6",
+      "message_id": "1a0aac2c271d75a6",
+      "observed_at": "2026-09-16T15:08:12.731146Z",
+      "sender": "news@team.semrush.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9110677",
+      "subject": "How Zero Networks outranked cybersecurity giants",
+      "thread_id": "1a0aac2c271d75a6"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:10:23+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac330f93a4aa:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0aac330f93a4aa|1a0aac330f93a4aa",
+      "message_id": "1a0aac330f93a4aa",
+      "observed_at": "2026-09-16T15:08:41.049403Z",
+      "sender": "winggirl@winggirlmethod.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9110860",
+      "subject": "She’s checking if you texted…",
+      "thread_id": "1a0aac330f93a4aa"
     }
   ],
   "outlook_non_campaign_processed": [
