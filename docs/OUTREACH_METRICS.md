@@ -2117,3 +2117,9 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 - Outlook — `thomas_pavie@bnpparibas.com` — **SENT_CONFIRMED** — CV `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf` joint et vérifié.
 - Emails initiaux de la fenêtre : **21 Gmail / 5 Outlook / 26 combinés**.
+
+
+### Session 11h30 — BANK-065 — AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA
+
+- Outlook — `xavier.lefort@bnpparibas.com` — **SENT_CONFIRMED** — CV `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf` joint et vérifié.
+- Emails initiaux de la fenêtre : **21 Gmail / 6 Outlook / 27 combinés**.
