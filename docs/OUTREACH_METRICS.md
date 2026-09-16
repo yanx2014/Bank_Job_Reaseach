@@ -2651,3 +2651,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Gmail et Outlook : aucun nouveau message après les curseurs enregistrés.
 - Prochaine échéance connue : **18 septembre 2026 à 16 h 01**.
 - Aucun envoi effectué après l’arrêt quotidien.
+
+<!-- GMAIL_WEBHOOK_1A0ABDA07B20F064 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 22 h 13
+
+- Newsletter automatique Indie Hackers classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
