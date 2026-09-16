@@ -1855,3 +1855,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- LINKEDIN_CONTROL_20260916_045831 -->
 - 2026-09-16T04:58:31+02:00 — Contrôle LinkedIn planifié en mode `READ_CLASSIFY_PREPARE` après validation de la politique v2.0 (SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`). Session authentifiée; messagerie de campagne et relations récentes vérifiées en lecture seule. Aucune nouvelle réponse humaine, acceptation de campagne, restriction ou refus. Six actions restent préparées (ouvertures BANK-066, BANK-144, BANK-052; FU1 BANK-112, BANK-215, BANK-236) et trois invitations restent suspendues pour Email 2 (BANK-319, BANK-329, BANK-326). Aucune action externe; l’unique page ouverte pour ce contrôle a été refermée.
+
+
+<!-- GMAIL_CLASSIFIER_20260916_050031 -->
+- 2026-09-16T05:00:31+02:00 — Classification Gmail avant fenêtre : faux message promotionnel Decathlon/Quechua examiné après le curseur `1a0a7c683d007e19`, classé `OUTSIDE_CAMPAIGN_NO_ACTION`. Le message était déjà dans Spam. Aucun rebond Email 1/Email 2, aucune réponse humaine, aucune demande manuelle, aucune action de séquence, aucun libellé de campagne et aucun envoi externe ; curseur avancé à `1a0a805ab2d71e9f`, history_id `9100471`.
