@@ -1780,7 +1780,10 @@
     "opened": true,
     "opened_by": "Instruction explicite de Yann-Emmanuel BROU le 11 septembre 2026",
     "status": "OPEN",
-    "status_email_gate_enabled": false
+    "status_email_gate_enabled": false,
+    "registry_status": "BLOCKED_EMPTY",
+    "registry_checked_at": "2026-09-16T16:01:00+02:00",
+    "registry_rows": 0
   },
   "email_sequence_stops": [
     {
@@ -2620,10 +2623,10 @@
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa5bf28ab8f83:message_added",
-    "message_id": "1a0aa5bf28ab8f83",
-    "thread_id": "1a0aa5bf28ab8f83",
-    "classified_at": "2026-09-16T15:16:04+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa84f96073da2:message_added",
+    "message_id": "1a0aa84f96073da2",
+    "thread_id": "1a09b11cea44d332",
+    "classified_at": "2026-09-16T16:01:00+02:00",
     "classification": "HORS_CAMPAGNE",
     "result": "PROCESSED"
   },
@@ -13317,6 +13320,16 @@
       "action": "RECONCILED_UNCERTAIN_OUTLOOK_INITIAL_FROM_SENT_ITEMS",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptbAAAA",
       "result": "SENT_CONFIRMED_NO_RESEND"
+    },
+    {
+      "recovery_key": "REGISTRY_EMPTY_RECURRED_20260916_160100",
+      "detected_at": "2026-09-16T16:01:00+02:00",
+      "issue": "AUTHORITATIVE_REGISTRY_CSV_EMPTY_AFTER_REPORTED_RESTORATION",
+      "path": "data/contacts_bancaires.csv",
+      "observed_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
+      "status": "BLOCKING_EXTERNAL_CAMPAIGN_WRITES",
+      "required_action": "Restore the validated 500-contact registry on main and verify it remains non-empty after synchronization.",
+      "webhook_action": "LEFT_ENABLED"
     }
   ],
   "redirection_handling_policy": {
@@ -13393,7 +13406,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T16:01:02+02:00",
+  "updated_at": "2026-09-16T16:01:00+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13747,10 +13760,10 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T15:16:04+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa5bf28ab8f83:message_added",
-    "message_id": "1a0aa5bf28ab8f83",
-    "thread_id": "1a0aa5bf28ab8f83",
+    "checked_at": "2026-09-16T16:01:00+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa84f96073da2:message_added",
+    "message_id": "1a0aa84f96073da2",
+    "thread_id": "1a09b11cea44d332",
     "classification": "HORS_CAMPAGNE",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
     "manual_action_required": false
@@ -13809,6 +13822,20 @@
       "subject": "[Event Invitation] This week’s business webinar digest",
       "classification": "HORS_CAMPAGNE",
       "idempotency_key": "gmail|outside_campaign|1a0aa5bf28ab8f83|1a0aa5bf28ab8f83",
+      "sequence_effect": "NONE",
+      "external_action": "NONE"
+    },
+    {
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa84f96073da2:message_added",
+      "message_id": "1a0aa84f96073da2",
+      "thread_id": "1a09b11cea44d332",
+      "source_history_id": "9108873",
+      "observed_at": "2026-09-16T14:00:48.041420Z",
+      "classified_at": "2026-09-16T16:01:00+02:00",
+      "sender": "haroon@getprospect.com",
+      "subject": "Re: Your recent registration with GetProspect",
+      "classification": "HORS_CAMPAGNE",
+      "idempotency_key": "gmail|outside_campaign|1a0aa84f96073da2|1a09b11cea44d332",
       "sequence_effect": "NONE",
       "external_action": "NONE"
     }
