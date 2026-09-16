@@ -1,7 +1,7 @@
 # Suivi de performance — prospection emploi bancaire
 
 **Objectif total : 500 contacts qualifiés**  
-**Dernière mise à jour : 15 septembre 2026 à 13 h 22 (Europe/Paris)**  
+**Dernière mise à jour : 16 septembre 2026 à 10 h 46 (Europe/Paris)**  
 **Phase : montée en charge — jour 4**
 
 ## Contrôle Gmail — 15 septembre 2026 à 09 h 01
@@ -2101,3 +2101,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 - Gmail — `amos.i@natixis.com` — **SENT_CONFIRMED** — pièce jointe présente.
 - Emails initiaux : **13 Gmail / 0 Outlook / 13 combiné**.
+
+
+### Contrôle Gmail — 16 septembre 2026 à 10 h 46
+
+- **13 rebonds permanents Email 2** confirmés par Gmail (`550 5.1.x`, adresse introuvable).
+- Contacts : BANK-002, BANK-006, BANK-023, BANK-026, BANK-030, BANK-046, BANK-047, BANK-052, BANK-054, BANK-066, BANK-085, BANK-090, BANK-144.
+- Les 13 adresses Email 2 ont été invalidées sans toucher à une autre adresse.
+- Les séquences email sont closes ; LinkedIn est autorisé ou poursuivi lorsqu’une action avait déjà commencé.
+- Libellé `Campagne/Rebond permanent` appliqué aux 13 notifications.
+- Aucun message sortant envoyé par cette classification.
