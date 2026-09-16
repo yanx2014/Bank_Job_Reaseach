@@ -2978,3 +2978,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Files : 0 réponse de courtoisie non envoyée, 0 demande manuelle échue, 0 FU1/FU2 échue. Prochaine échéance : `2026-09-18T16:01:02+02:00`.
 - Action externe : aucune ; contrôle exécuté après l’arrêt quotidien de 17:30.
 - Persistance : état `8b95fe2b94854a887e6904e7a4c5fe60841e14ca` ; métriques `7e1a240bc8eb1357cdd9e05e6892cd9040d9872f`.
+
+<!-- GMAIL_WEBHOOK_1A0ABDA07B20F064 -->
+### 2026-09-16 22:13:26 Europe/Paris — Gmail `1a0abda07b20f064`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abda07b20f064:message_added`.
+- Fil : `1a0abda07b20f064` ; historique source et fournisseur : `9113792` ; observé à `2026-09-16T20:13:15.887989Z`.
+- Expéditeur : `channing@indiehackers.com` ; objet : « 🗞️ What's New: Four failed products to $12.5k/mo, pause signups to grow, one life-changing insight ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0abda07b20f064|1a0abda07b20f064`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; newsletter automatique Indie Hackers classée Updates, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
+- Persistance : état `1a77a52a197f3363350b4b8c6eb64fe76f435a55` ; métriques `0416d58498a3fe2e6d9e884467b82871940e978d`.
