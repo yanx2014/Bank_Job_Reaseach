@@ -2089,3 +2089,9 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 - Gmail — `luke.hill@bnpparibas.com` — **SENT_CONFIRMED** — pièce jointe présente.
 - Emails initiaux : **11 Gmail / 0 Outlook / 11 combiné**.
+
+
+### Email 2 — 2026-09-16T10:45:19+02:00 — BANK-090
+
+- Gmail — `olivier.menard@bnpparibas.com` — **SENT_CONFIRMED** — pièce jointe présente.
+- Emails initiaux : **12 Gmail / 0 Outlook / 12 combiné**.
