@@ -2822,6 +2822,16 @@
         "message_id": "1a0a960d92a6dd2e",
         "thread_id": "1a0a960d92a6dd2e",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-052",
+        "channel": "gmail",
+        "email": "mouhamadou_gueye@bnpparibas.com",
+        "lock_key": "BANK-052|gmail|email2_fallback|mouhamadou_gueye@bnpparibas.com",
+        "sequence_step": "email2_fallback",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T10:42:10+02:00",
+        "lease_expires_at": "2026-09-16T10:52:10+02:00"
       }
     ],
     "email_followups": [
@@ -9219,7 +9229,7 @@
       "sent_folder_confirmed": true
     },
     {
-      "attempts": 0,
+      "attempts": 1,
       "channel": "gmail",
       "confidence": "Moyenne",
       "contact_id": "BANK-052",
@@ -9238,7 +9248,9 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Mouhamadou Gueye",
       "pattern": "first_last",
-      "status": "EMAIL2_READY_LINKEDIN_CONTINUES"
+      "status": "RESERVED",
+      "reserved_at": "2026-09-16T10:42:10+02:00",
+      "lease_expires_at": "2026-09-16T10:52:10+02:00"
     },
     {
       "attempts": 0,
@@ -9628,7 +9640,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:41:34+02:00",
+  "updated_at": "2026-09-16T10:42:10+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -9642,9 +9654,9 @@
       "outlook": 0,
       "combined": 7
     },
-    "current_action_key": null,
-    "status": "IN_PROGRESS",
+    "current_action_key": "BANK-052|gmail|email2_fallback|mouhamadou_gueye@bnpparibas.com",
+    "status": "EMAIL2_RESERVED",
     "session_new_initials_confirmed": 7,
-    "current_action_lease_expires_at": null
+    "current_action_lease_expires_at": "2026-09-16T10:52:10+02:00"
   }
 }
