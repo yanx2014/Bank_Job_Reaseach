@@ -1927,3 +1927,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Action externe : aucune. Verrou d'idempotence réservé : aucun.
 - Résultat : `NO_NEW_MESSAGES_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW`.
 
+<!-- LINKEDIN_CONTROL_20260916_071252 -->
+## Contrôle LinkedIn — 16 septembre 2026 à 07:12:52 Europe/Paris
+
+- Mode : `READ_CLASSIFY_PREPARE`; aucune action externe effectuée.
+- Session authentifiée ; aucun CAPTCHA, restriction ou blocage.
+- Nouvelles réponses humaines / refus : 0 / 0.
+- Nouvelles acceptations de campagne : 0. Les relations récentes restent BANK-052 — Mouhamadou Gueye et BANK-144 — Amos .J. IDO, déjà enregistrées.
+- Conversations non lues de campagne : 0 ; trois anciennes conversations humaines non lues hors campagne restent exclues.
+- Actions préparées : 6 — ouvertures BANK-066, BANK-144 et BANK-052 ; FU1 BANK-112, BANK-215 et BANK-236.
+- Invitations suspendues pour Email 2 : BANK-319, BANK-329 et BANK-326.
+- Réponse de courtoisie LinkedIn en attente : 0.
+- Une page ouverte pour le contrôle et refermée ; aucune autre page manipulée.
+
