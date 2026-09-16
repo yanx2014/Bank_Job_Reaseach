@@ -2320,3 +2320,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Le registre CSV retournant un contenu vide, aucune mutation irréversible du registre n'a été effectuée. Les rapprochements reposent sur l'état GitHub, le manifeste de lot `e81ff2e1ebe9743c18e674c8d58c8c8af255a921` et les preuves Outlook.
 - Curseur Outlook avancé au message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA` reçu le 16 septembre 2026 à 11:47:37Z.
 - Aucun email envoyé par cette tâche.
+
+
+<!-- GMAIL_WEBHOOK_1A0AA1B4F83E1C0C -->
+### 2026-09-16T14:05:30+02:00 — Redirection humaine Gmail BANK-148
+
+- Compte vérifié : `yannebrou@gmail.com` ; politique v2.0 : `9647b0d5f407e85864773380d5972d1b54b699a5`.
+- Expéditrice : Carine Clémence — `carine.clemence@natixis.com` ; SPF, DKIM et DMARC validés.
+- Preuve : message `1a0aa1b4f83e1c0c`, fil `1a0a9f247f6480dd`, en réponse directe à l’initial confirmé.
+- Classification : `REDIRECTION_MANUAL_REQUIRED` — elle n’est pas en charge du recrutement, recommande une candidature en ligne et indique transmettre le CV à la RH.
+- Effet : FU1/FU2 email et LinkedIn arrêtées pour BANK-148 ; aucune réponse de remerciement automatique, aucun contact automatique avec la RH.
+- Libellé Gmail `Campagne/Redirection` appliqué ; clé d’idempotence `BANK-148|gmail|redirection|1a0aa1b4f83e1c0c`.
