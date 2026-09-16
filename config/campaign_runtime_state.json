@@ -7491,6 +7491,20 @@
         "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF",
         "status": "SENT_CONFIRMED",
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA"
+      },
+      {
+        "channel": "gmail",
+        "contact_id": "BANK-051",
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE"
+        },
+        "lease_expires_at": "2026-09-16T11:11:30+02:00",
+        "lock_key": "BANK-051|gmail|initial_email|lilia.fagnon@bnpparibas.com",
+        "name": "Lilia FAGNON",
+        "recipient": "lilia.fagnon@bnpparibas.com",
+        "reserved_at": "2026-09-16T11:01:30+02:00",
+        "sequence_step": "initial_email",
+        "status": "RESERVED"
       }
     ],
     "key_fields": [
@@ -10364,7 +10378,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:57:40+02:00",
+  "updated_at": "2026-09-16T11:01:30+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -10378,9 +10392,9 @@
       "outlook": 4,
       "combined": 17
     },
-    "current_action_key": null,
+    "current_action_key": "BANK-051|gmail|initial_email|lilia.fagnon@bnpparibas.com",
     "status": "IN_PROGRESS",
     "session_new_initials_confirmed": 17,
-    "current_action_lease_expires_at": null
+    "current_action_lease_expires_at": "2026-09-16T11:11:30+02:00"
   }
 }
