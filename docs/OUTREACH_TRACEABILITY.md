@@ -2351,3 +2351,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Le registre faisant autorité `data/contacts_bancaires.csv` est vide (SHA `794748f7af06456955cf5b2ffff760cf3097c060`) ; aucune relance n’a donc été envoyée et aucun verrou d’envoi n’a été acquis.
 - Les six actions sont persistées avec le statut `BLOCKED_REGISTRY_EMPTY_REVIEW_REQUIRED`.
 - Le fil BANK-148 contient une demande manuelle envoyée après une redirection et deux réponses sortantes quasi identiques ; aucune relance automatique n’est programmée, cas placé en revue.
+
+
+## 2026-09-16 15:01 — Contrôle LinkedIn horaire
+
+- `BANK-215` — Dorian Beuscart : réponse humaine neutre observée à 12:12 dans le fil LinkedIn exact.
+- Résumé : actuellement en mission comme indépendant sur un rôle de PO/PM Data & IA ; conserve le contact pour une éventuelle collaboration future comme indépendant.
+- Réponse manuelle de Yann déjà visible à 12:14 ; aucune réponse automatique ajoutée.
+- Effet : toutes les relances email et LinkedIn sont arrêtées pour BANK-215.
+- Nouvelles acceptations de campagne : 0.
+- Invitations/messages envoyés par ce contrôle : 0.
+- Blocage : `data/contacts_bancaires.csv` est vide sur `main` (0 ligne), donc aucune nouvelle action externe n'est autorisée.
+- Trace : `LINKEDIN_CONTROL_20260916_150152`.
