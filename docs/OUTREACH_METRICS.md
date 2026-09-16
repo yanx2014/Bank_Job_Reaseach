@@ -1943,3 +1943,18 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - FU1/FU2 dues : 0 ; envoyées : 0
 - Messages externes envoyés : 0
 - Quota d'emails initiaux : inchangé (FU1/FU2 et courtoisies exclus)
+
+
+<!-- OUTLOOK_CLASSIFIER_20260916_081933 -->
+### 2026-09-16 08:19:33 +02:00 — Classification Outlook
+
+- Nouveaux messages après curseur : 0
+- Nouveaux messages Envoyés : 0
+- Réponses humaines / refus / redirections : 0 / 0 / 0
+- Rebonds permanents / temporaires / indéterminés : 0 / 0 / 0
+- Absences automatiques : 0
+- Réponses de courtoisie envoyées : 0
+- Relances manuelles créées : 0
+- Fallbacks Email 2 créés : 0
+- Messages externes envoyés : 0
+- Compteurs d'emails initiaux : inchangés
