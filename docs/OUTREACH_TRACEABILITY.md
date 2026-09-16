@@ -2074,3 +2074,11 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Contrôles immédiatement antérieurs : URL et identité exactes, fil exact, message initial seul, aucune réponse humaine/refus, échéance FU1 déjà atteinte, aucune restriction/CAPTCHA.
 - Preuve après action : relance visible après le message initial ; éditeur vidé et bouton Envoyer désactivé. Aucune heure d’envoi lisible dans la preuve DOM, donc aucune heure LinkedIn inventée.
 - Résultat : `SENT_CONFIRMED`. Action externe comptée une seule fois. État persistant : b67b1c4a95ef57f3d5e75fe1a01088fc4aada8c9.
+
+
+## 2026-09-16 10:14 Europe/Paris — Relance LinkedIn FU1 confirmée BANK-236
+
+- Destinataire exact : BANK-236 — Souhaib MARZOUKI — https://www.linkedin.com/in/souhaib-marzouki-6ba4536a/
+- Contrôles immédiatement antérieurs : URL et identité exactes, fil exact, message initial seul, aucune réponse humaine/refus, échéance FU1 déjà atteinte, aucune restriction/CAPTCHA.
+- Preuve après action : relance visible après le message initial ; éditeur vidé et bouton Envoyer désactivé. Aucune heure d’envoi lisible dans la preuve DOM, donc aucune heure LinkedIn inventée.
+- Résultat : `SENT_CONFIRMED`. Action externe comptée une seule fois. Le lot interactif est terminé à 6/6. État persistant : 40be444881eb95605ef1055066a95a9a943d6f8a.
