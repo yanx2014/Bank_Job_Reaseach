@@ -1951,3 +1951,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Catégorie appliquée : aucune. Email 2 créé ou modifié : 0.
 - Réponse de remerciement envoyée : 0. Action externe : aucune.
 - Résultat : `NO_NEW_MESSAGES_AFTER_CURSOR`.
+
+<!-- LINKEDIN_CONTROL_20260916_081032 -->
+## Contrôle LinkedIn — 16 septembre 2026 à 08:10:32 Europe/Paris
+
+- Politique canonique 2.0 vérifiée intégralement ; mode planifié `READ_CLASSIFY_PREPARE` appliqué.
+- Session LinkedIn authentifiée ; aucune restriction ni CAPTCHA.
+- Relations récentes inchangées : aucune nouvelle acceptation de campagne depuis BANK-052 — Mouhamadou Gueye.
+- Messagerie et filtre Non lus contrôlés en lecture seule : aucune nouvelle réponse humaine ou refus de campagne ; trois anciennes conversations humaines non lues restent hors campagne.
+- File préparée inchangée : six actions — ouvertures BANK-066, BANK-144 et BANK-052 ; FU1 BANK-112, BANK-215 et BANK-236. BANK-144 et BANK-052 restent différés jusqu’à 08:30.
+- Trois invitations restent retenues par Email 2 : BANK-319, BANK-329 et BANK-326.
+- Aucun message, invitation ou clic d’envoi effectué. La seule page ouverte pour ce contrôle a été refermée.
