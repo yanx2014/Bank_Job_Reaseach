@@ -2608,3 +2608,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0aaeada63562d4|1a0aaeada63562d4`.
 - Preuve : message Gmail réel lu intégralement ; contenu de newsletter « Le Débrief » sans identité, fil ou retour lié à la campagne.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `86c16b4fa39359d63151b947844ac1fa97547a78`.
+
+
+### 2026-09-16 17:57:00 Europe/Paris — Gmail `1a0aaef429610c9c`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaef429610c9c:message_added`.
+- Fil : `1a0aaef429610c9c` ; historique source : `9111204` ; observé à `2026-09-16T15:56:49.827727Z`.
+- Expéditeur : `no-reply@m.send.coursera.org` ; objet : « Level Up Every Layer of Your Tech Stack This September ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0aaef429610c9c|1a0aaef429610c9c`.
+- Preuve : message Gmail réel lu intégralement ; contenu marketing Edureka/Coursera sans identité, fil ou retour lié à la campagne.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `c6e69c551d4c2dc37d98fc10e23f0f092c514ef9`.
