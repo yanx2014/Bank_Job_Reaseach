@@ -160,8 +160,8 @@
     "gmail_last_processed_history_id": "9111204",
     "gmail_last_processed_message_id": "1a0aaef429610c9c",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA",
-    "outlook_last_processed_received_at": "2026-09-16T12:34:55Z"
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA",
+    "outlook_last_processed_received_at": "2026-09-16T15:20:51Z"
   },
   "daily_closure_last": {
     "checked_at": "2026-09-16T16:43:55+02:00",
@@ -1793,6 +1793,21 @@
       "status": "PENDING_MANUAL_HANDLING",
       "manual_draft_present": true,
       "manual_draft_action": "LEFT_UNCHANGED_UNSENT"
+    },
+    {
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "automatic_outbound_allowed": false,
+      "contact_id": "BANK-249",
+      "original_email": "ariane.attali@bpce.fr",
+      "original_name": "Ariane Attali",
+      "orientation": "Consulter le site du Groupe BPCE et filtrer l’entreprise BPCE Payment Services avec les mots-clés « paiement » et « data ».",
+      "recommendation_url": "https://recrutement.bpce.fr/offres-emploi?keyword=paiement%20data&tax_sector=informatique,digital,autre&tax_brands=bpce-payment-services&external=false",
+      "received_at": "2026-09-16T15:20:51Z",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA",
+      "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA",
+      "status": "PENDING_MANUAL_HANDLING",
+      "manual_action_required": true
     }
   ],
   "email_returns_reconciliation_last": {
@@ -2113,6 +2128,15 @@
       "reason": "HUMAN_REPLY_REDIRECTION",
       "return_message_id": "1a0aa9e188f28625",
       "stopped_at": "2026-09-16T16:30:04+02:00"
+    },
+    {
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "channel": "all",
+      "contact_id": "BANK-249",
+      "reason": "HUMAN_REPLY_REDIRECTION",
+      "return_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA",
+      "stopped_at": "2026-09-16T18:07:42+02:00"
     }
   ],
   "email_sequence_suspensions": [
@@ -12480,33 +12504,33 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "outlook_classification_last": {
-    "checked_at": "2026-09-16T14:46:19+02:00",
+    "checked_at": "2026-09-16T18:07:42+02:00",
     "policy_version": "2.0",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_144619",
-    "previous_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDyAAAA",
-    "previous_cursor_received_at": "2026-09-16T11:47:37Z",
-    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA",
-    "cursor_received_at": "2026-09-16T12:34:55Z",
-    "provider_items_after_cursor": 2,
-    "inbound_examined": 2,
-    "campaign_related": 0,
-    "human_replies": 0,
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_180742",
+    "previous_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA",
+    "previous_cursor_received_at": "2026-09-16T12:34:55Z",
+    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA",
+    "cursor_received_at": "2026-09-16T15:20:51Z",
+    "provider_items_after_cursor": 1,
+    "inbound_examined": 1,
+    "campaign_related": 1,
+    "human_replies": 1,
     "explicit_refusals": 0,
-    "redirections_manual_required": 0,
+    "redirections_manual_required": 1,
     "automatic_absences": 0,
     "temporary_bounces": 0,
     "hard_bounces": 0,
     "email1_hard_bounces": 0,
     "email2_hard_bounces": 0,
     "indeterminate": 0,
-    "non_campaign_excluded": 2,
+    "non_campaign_excluded": 0,
     "refusal_thank_you_sent": 0,
     "external_messages_sent": 0,
     "address_invalidations": 0,
     "email2_fallbacks_created": 0,
     "linkedin_transitions_created": 0,
-    "result": "TWO_NON_CAMPAIGN_MESSAGES_EXCLUDED",
-    "registry_status": "CSV_CONTENT_EMPTY_NO_REGISTRY_MUTATION_REQUIRED"
+    "result": "ONE_HUMAN_REDIRECTION_CLASSIFIED_MANUAL_ACTION_REQUIRED",
+    "registry_status": "RESTORED_500_CONTACTS_VERIFIED_VIA_BLOB_SHA_794748f7af06456955cf5b2ffff760cf3097c060"
   },
   "outlook_initial_sent_reconciliation": {
     "attachment_present": true,
@@ -12521,21 +12545,21 @@
     "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
   },
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-16T14:46:19+02:00",
+    "checked_at": "2026-09-16T18:07:42+02:00",
     "policy_version": "2.0",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260916_144619",
-    "previous_cursor": "2026-09-16T11:47:37Z",
-    "cursor_advanced_to": "2026-09-16T12:34:55Z",
-    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA",
-    "provider_items_after_cursor": 2,
-    "inbound_examined": 2,
-    "campaign_related": 0,
-    "non_campaign_excluded": 2,
-    "new_human_replies": 0,
+    "trace_id": "OUTLOOK_CLASSIFIER_20260916_180742",
+    "previous_cursor": "2026-09-16T12:34:55Z",
+    "cursor_advanced_to": "2026-09-16T15:20:51Z",
+    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA",
+    "provider_items_after_cursor": 1,
+    "inbound_examined": 1,
+    "campaign_related": 1,
+    "non_campaign_excluded": 0,
+    "new_human_replies": 1,
     "new_hard_bounces": 0,
     "new_indeterminate_delivery_failures": 0,
     "external_messages_sent": 0,
-    "result": "TWO_NON_CAMPAIGN_MESSAGES_EXCLUDED"
+    "result": "ONE_HUMAN_REDIRECTION_CLASSIFIED_MANUAL_ACTION_REQUIRED"
   },
   "outlook_returns_processed": [
     {
@@ -12898,6 +12922,18 @@
       ],
       "original_sequence_step": "email2_primary",
       "duplicate_send_incident_related": true
+    },
+    {
+      "classification": "REDIRECTION_MANUAL_REQUIRED",
+      "classified_at": "2026-09-16T18:07:42+02:00",
+      "contact_id": "BANK-249",
+      "email": "ariane.attali@bpce.fr",
+      "name": "Ariane Attali",
+      "proof": "Réponse humaine : ne travaille pas dans les paiements et recommande le site du Groupe BPCE filtré sur BPCE Payment Services avec les mots-clés paiement et data.",
+      "received_at": "2026-09-16T15:20:51Z",
+      "return_key": "BANK-249|outlook|redirection_manual_required|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA|ariane.attali@bpce.fr",
+      "sequence_effect": "STOP_ALL_CHANNEL_FOLLOWUPS_AND_MANUAL_HANDLING",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA"
     }
   ],
   "outlook_sent_reconciliation_last": {
@@ -13767,7 +13803,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T17:57:00+02:00",
+  "updated_at": "2026-09-16T18:07:42+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
