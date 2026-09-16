@@ -4,25 +4,23 @@
     "closing_time": "16:45",
     "cloud_automation_ids": {
       "bank_job_alerts": "6aa3adcb255481918ceb9ffc239e3fbd",
-      "daily_closure": "6aa3de2714f081918ed0abc544d8c1ff",
+      "gmail_classifier_webhook": "6aaa8300458481918589d232e38b7991",
+      "outlook_classifier": "6aa3bcb929708191ba4fee972deff43f",
       "email_followups": "6aa3de25268c81918d6652086042f615",
-      "email_session_0830": "6aa7dd4130908191bbc58cedf9bb8ec6",
-      "email_session_0930": "6aa7dd434484819189735f3113eb2de0",
-      "email_session_1030": "6aa7dd45c50c8191ad2a631f41b4d7bd",
-      "email_session_1130": "6aa7dd47a734819185707005d6512c98",
-      "gmail_classifier": "6aa80429c3948191b0eafd318ccc5453",
-      "linkedin_control": "6aa3b0916ed4819195e7d575d189e5a4",
-      "outlook_classifier": "6aa3bcb929708191ba4fee972deff43f"
+      "linkedin_control": "6aaa837153108191a214f345a13aba6a",
+      "initial_email_consolidated": "6aa7dd4130908191bbc58cedf9bb8ec6",
+      "daily_closure": "6aa3de2714f081918ed0abc544d8c1ff",
+      "final_closure": "6aaa8352548081918a7c0670684ea11d"
     },
     "email_followup_minute": 40,
     "gmail_minute": 0,
     "hard_stop": "17:30",
     "initial_contacts_end": "2026-09-17T17:30:00+02:00",
     "initial_email_sessions": [
-      "08:30",
-      "09:30",
-      "10:30",
-      "11:30"
+      "2026-09-17 08:30",
+      "2026-09-17 09:30",
+      "2026-09-17 10:30",
+      "2026-09-17 11:30"
     ],
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS",
     "linkedin_minute": 20,
@@ -30,7 +28,20 @@
     "outlook_minute": 10,
     "recurring_automations_self_disable": false,
     "scheduled_linkedin_mode": "READ_CLASSIFY_PREPARE",
-    "status": "ACTIVE_AND_VERIFIED"
+    "status": "ACTIVE_AND_VERIFIED_2026_09_16",
+    "rebuilt_at": "2026-09-16T13:54:00+02:00",
+    "architecture_version": "3.0",
+    "gmail_mode": "WEBHOOK_MESSAGE_EVENT",
+    "outlook_mode": "HOURLY_POLL_AT_MINUTE_10",
+    "email_followup_mode": "HOURLY_AT_MINUTE_40",
+    "linkedin_mode": "HOURLY_AT_MINUTE_20_ACTION_TIME_CONFIRMATION_WHEN_REQUIRED",
+    "disabled_legacy_automation_ids": [
+      "6aa80429c3948191b0eafd318ccc5453",
+      "6aa7dd434484819189735f3113eb2de0",
+      "6aa7dd45c50c8191ad2a631f41b4d7bd",
+      "6aa7dd47a734819185707005d6512c98",
+      "6aa3b0916ed4819185e7d575d189e5a4"
+    ]
   },
   "automation_policy_file": {
     "0": "d",
