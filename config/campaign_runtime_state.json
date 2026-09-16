@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9110927",
-    "gmail_last_processed_message_id": "1a0aac999f614eb0",
+    "gmail_last_processed_history_id": "9110951",
+    "gmail_last_processed_message_id": "1a0aad3faa728c7d",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA",
     "outlook_last_processed_received_at": "2026-09-16T12:34:55Z"
@@ -2682,38 +2682,38 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T17:16:02+02:00",
+    "checked_at": "2026-09-16T17:27:18+02:00",
     "cursor_advanced_to": {
-      "history_id": "9110927",
-      "message_id": "1a0aac999f614eb0"
+      "history_id": "9110951",
+      "message_id": "1a0aad3faa728c7d"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac999f614eb0:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aad3faa728c7d:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9110927",
-        "message_id": "1a0aac999f614eb0",
-        "reason": "Newsletter promotionnelle UgenticAI sur un sommet IA, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
-        "sender": "support@ugenticai.com",
-        "source_history_id": "9110927",
-        "subject": "Couldn’t be here live? We have something for you...",
-        "thread_id": "1a0aac999f614eb0"
+        "history_id": "9110951",
+        "message_id": "1a0aad3faa728c7d",
+        "reason": "Newsletter marketing Instantly.ai annonçant un lancement produit, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
+        "sender": "hello@e.instantly.ai",
+        "source_history_id": "9110951",
+        "subject": "2,000+ people are already in. 👀",
+        "thread_id": "1a0aad3faa728c7d"
       }
     ],
     "history_ids": [
-      "9110927"
+      "9110951"
     ],
     "message_ids": [
-      "1a0aac999f614eb0"
+      "1a0aad3faa728c7d"
     ],
     "thread_ids": [
-      "1a0aac999f614eb0"
+      "1a0aad3faa728c7d"
     ],
     "metrics_effect": "NONE",
     "note": "Message réel récupéré dans Gmail et classé hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T15:15:40.907131Z",
+    "observed_at": "2026-09-16T15:27:06.507305Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
@@ -2721,10 +2721,10 @@
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac999f614eb0:message_added",
-    "message_id": "1a0aac999f614eb0",
-    "thread_id": "1a0aac999f614eb0",
-    "classified_at": "2026-09-16T17:16:02+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aad3faa728c7d:message_added",
+    "message_id": "1a0aad3faa728c7d",
+    "thread_id": "1a0aad3faa728c7d",
+    "classified_at": "2026-09-16T17:27:18+02:00",
     "classification": "HORS_CAMPAGNE",
     "result": "PROCESSED"
   },
@@ -3964,6 +3964,22 @@
       "received_at": "2026-09-16T17:15:31+02:00",
       "sender": "support@ugenticai.com",
       "subject": "Couldn’t be here live? We have something for you...",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:27:18+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aad3faa728c7d:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0aad3faa728c7d|1a0aad3faa728c7d",
+      "message_id": "1a0aad3faa728c7d",
+      "thread_id": "1a0aad3faa728c7d",
+      "observed_at": "2026-09-16T15:27:06.507305+00:00",
+      "received_at": "2026-09-16T17:26:53+02:00",
+      "sender": "hello@e.instantly.ai",
+      "subject": "2,000+ people are already in. 👀",
       "sequence_effect": "NONE",
       "taxonomy_label": "OUTSIDE_CAMPAIGN",
       "external_action": "NONE"
@@ -13671,7 +13687,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T17:16:02+02:00",
+  "updated_at": "2026-09-16T17:27:18+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14041,13 +14057,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T17:16:02+02:00",
+    "checked_at": "2026-09-16T17:27:18+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aac999f614eb0:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aad3faa728c7d:message_added",
     "manual_action_required": false,
-    "message_id": "1a0aac999f614eb0",
+    "message_id": "1a0aad3faa728c7d",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0aac999f614eb0"
+    "thread_id": "1a0aad3faa728c7d"
   },
   "gmail_webhook_events_processed": [
     {
@@ -14273,6 +14289,20 @@
       "source_history_id": "9110927",
       "subject": "Couldn’t be here live? We have something for you...",
       "thread_id": "1a0aac999f614eb0"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:27:18+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aad3faa728c7d:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0aad3faa728c7d|1a0aad3faa728c7d",
+      "message_id": "1a0aad3faa728c7d",
+      "observed_at": "2026-09-16T15:27:06.507305Z",
+      "sender": "hello@e.instantly.ai",
+      "sequence_effect": "NONE",
+      "source_history_id": "9110951",
+      "subject": "2,000+ people are already in. 👀",
+      "thread_id": "1a0aad3faa728c7d"
     }
   ],
   "outlook_non_campaign_processed": [
