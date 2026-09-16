@@ -2880,3 +2880,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Action : aucune réponse Gmail, aucun lien du message ouvert, aucune séquence multicanale modifiée. Incident technique ouvert avec action manuelle requise.
 - Persistance : état `7eefae0b05af1915115acfe7699a60c0e16d0954` ; métriques `5e23491b3e379a03f88b0f9268d3356f29df5c00`.
 
+<!-- GMAIL_WEBHOOK_1A0AB957F27B2EB4 -->
+### 2026-09-16 20:58:34 Europe/Paris — Gmail `1a0ab957f27b2eb4`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab957f27b2eb4:message_added`.
+- Fil : `1a0ab957f27b2eb4` ; historique source et fournisseur : `9113166` ; observé à `2026-09-16T18:58:23.325751Z`.
+- Expéditeur : `no-reply@fatsomamail.com` ; objet : « London Toxic Party just announced an event ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab957f27b2eb4|1a0ab957f27b2eb4`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; annonce automatique d’un événement London Toxic Party, classée Promotions/Spam, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
+- Persistance : état `579a79b5b114b50018c2d836303372af5d69f7c9` ; métriques `0eba5c99b8389aca205c1d72ef4856d76ab8c622`.
+
