@@ -2630,3 +2630,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
 
+
+<!-- GMAIL_WEBHOOK_1A0ABC6216A38673 -->
+### Événement Gmail hors campagne avec incident technique — 16 septembre 2026 à 21 h 51
+
+- Notification GitHub Actions classée `HORS_CAMPAGNE` : aucune séquence de prospection modifiée.
+- Le workflow `Synchroniser le CSV vers Excel` a échoué sur le commit `19b460b`, run `35142995309`.
+- Cause confirmée : `scripts/migrate_message_template.py` rejette l’ID 1, dont le corps contient **10 mots** au lieu des **90 à 120** attendus.
+- Conséquence : synchronisation CSV → Excel, validation et génération ignorées ; le classeur n’a pas été actualisé par ce run.
+- Action externe : aucune ; correction manuelle requise.
+
