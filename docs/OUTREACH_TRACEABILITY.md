@@ -2156,3 +2156,10 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Déduplication multiboîte et GitHub effectuée ; destinataire exact `mouhamadou_gueye@bnpparibas.com`.
 - Preuve Gmail Envoyés : `1a0a9618aaa748ad`, libellé `SENT`, contenu et CV de l'Email 1.
 - Clé : `BANK-052|gmail|email2_fallback|mouhamadou_gueye@bnpparibas.com`. État : `fca6ba0166a6eaba82bdc5f42390561a7542ffbf`.
+
+
+### 2026-09-16T10:43:04+02:00 — Email 2 confirmé BANK-054
+
+- Déduplication multiboîte et GitHub effectuée ; destinataire exact `nicolas.da-silva@bnpparibas.com`.
+- Preuve Gmail Envoyés : `1a0a9623f3726bd0`, libellé `SENT`, contenu et CV de l'Email 1.
+- Clé : `BANK-054|gmail|email2_fallback|nicolas.da-silva@bnpparibas.com`. État : `5d0d96975c3b4735f0061765cc5a234ea875ba7c`.
