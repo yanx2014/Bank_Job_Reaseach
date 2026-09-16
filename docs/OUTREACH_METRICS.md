@@ -1801,3 +1801,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 | Messages / invitations envoyés | 0 / 0 |
 
 - Prochain créneau autorisé pour les ouvertures : 16 septembre 2026 à 08 h 30.
+
+
+<!-- GMAIL_CLASSIFIER_20260916_022110 -->
+## Classification Gmail — 16 septembre 2026 à 02 h 21
+
+- **3 nouveaux messages hors campagne** : une alerte emploi Crédit Agricole, un spam usurpant UPS et une newsletter Wing Girl.
+- Aucun retour humain, refus, redirection, rebond `Email 1` ou `Email 2`, ni réponse automatique liée à la campagne.
+- Lecture et journalisation uniquement hors créneau ; aucun envoi externe, libellé de campagne ou changement de compteur.
+- Curseur Gmail avancé au message `1a0a78d2463936dc`.
