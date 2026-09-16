@@ -12276,13 +12276,13 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-16T19:46:00+02:00",
-    "last_preflight_result": "NO_NEW_LINKEDIN_ACTIVITY_AFTER_DAILY_CUTOFF_EXTERNAL_WRITES_BLOCKED_EMPTY_REGISTRY",
-    "last_reconciled_at": "2026-09-16T19:46:00+02:00",
+    "last_preflight_at": "2026-09-16T20:44:31+02:00",
+    "last_preflight_result": "NO_NEW_LINKEDIN_ACTIVITY_AFTER_DAILY_CUTOFF",
+    "last_reconciled_at": "2026-09-16T20:44:31+02:00",
     "last_scheduled_control": {
       "authenticated": true,
-      "blocker": "AUTHORITATIVE_REGISTRY_CSV_EMPTY",
-      "checked_at": "2026-09-16T19:46:00+02:00",
+      "blocker": null,
+      "checked_at": "2026-09-16T20:44:31+02:00",
       "external_actions_taken": 0,
       "mode": "READ_CLASSIFY_ONLY_AFTER_DAILY_CUTOFF",
       "new_acceptances": 0,
@@ -12293,9 +12293,15 @@
       "invitations_sent": 0,
       "policy_sha": "9647b0d5f407e85864773380d5972d1b54b699a5",
       "policy_version": "2.0",
-      "registry_rows": 0,
-      "result": "NO_NEW_LINKEDIN_ACTIVITY_AFTER_DAILY_CUTOFF_EXTERNAL_WRITES_BLOCKED_EMPTY_REGISTRY",
-      "trace_id": "LINKEDIN_CONTROL_20260916_194600"
+      "registry_validation": {
+        "path": "data/contacts_bancaires.csv",
+        "blob_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
+        "state_reported_rows": 500,
+        "connector_content_length": 0,
+        "status": "CONTENT_NOT_RETURNED_BY_CONNECTOR_READ_ONLY_RUN"
+      },
+      "result": "NO_NEW_LINKEDIN_ACTIVITY_AFTER_DAILY_CUTOFF",
+      "trace_id": "LINKEDIN_CONTROL_20260916_204431"
     },
     "non_campaign_connections_observed": [
       {
@@ -12708,7 +12714,7 @@
       }
     },
     "last_reconciliation": {
-      "checked_at": "2026-09-16T19:46:00+02:00",
+      "checked_at": "2026-09-16T20:44:31+02:00",
       "new_acceptances": 0,
       "new_human_replies": 0,
       "result": "NO_CHANGE",
@@ -14050,7 +14056,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T20:33:43+02:00",
+  "updated_at": "2026-09-16T20:44:31+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
