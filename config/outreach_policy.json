@@ -109,7 +109,7 @@
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
   },
-  "updated_at": "2026-09-16T11:09:01+02:00",
+  "updated_at": "2026-09-16T10:22:28.297Z",
   "refusal_thank_you": {
     "status": "ACTIVE_EMAIL_AND_LINKEDIN",
     "validated_at": "2026-09-15",
@@ -148,5 +148,21 @@
     "never_reopens_sequence": true,
     "standing_user_authorization": true,
     "environment_action_time_confirmation_still_applies": true
-  }
+  },
+  "temporary_overrides": [
+    {
+      "date": "2026-09-16",
+      "timezone": "Europe/Paris",
+      "scope": "TODAY_ONLY",
+      "authorized_at": "2026-09-16T10:22:28.296Z",
+      "source": "USER_CURRENT_INSTRUCTION",
+      "email_caps": {
+        "gmail_daily_and_rolling_24h": 100,
+        "outlook_daily_and_rolling_24h": 100,
+        "combined_daily_and_rolling_24h": 200
+      },
+      "linkedin_invitation_cap_daily_and_rolling_24h": 100,
+      "instruction": "Continue confirmed sends until doubled provider caps are full; classify permanent bounces; try Email 2 before new LinkedIn; queue LinkedIn only after Email 1 and Email 2 permanent failures; no routine confirmation."
+    }
+  ]
 }
