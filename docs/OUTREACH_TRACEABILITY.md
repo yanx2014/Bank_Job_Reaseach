@@ -2467,3 +2467,34 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Classification : `HORS_CAMPAGNE`.
 - Effet sur les séquences, files et métriques : aucun.
 - Action externe : aucune.
+
+## 2026-09-16 16:34 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aaa26cebd909f`.
+- Message : `1a0aaa26cebd909f` ; fil : `1a0aaa26cebd909f`.
+- Expéditeur : `info@email.meetup.com`.
+- Objet : « 📅 Programmé à l'instant:  🎲 Apéro Jeux à Communale Saint-Ouen 🍹 ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences, files et métriques : aucun.
+- Action externe : aucune.
+
+## 2026-09-16 16:34 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aaa281b728a7e`.
+- Message : `1a0aaa281b728a7e` ; fil : `1a0aaa281b728a7e`.
+- Expéditeur : `info@email.meetup.com`.
+- Objet : « 📅 Programmé à l'instant:  🍰 Baking Social (20-35 ans) 😋 ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences, files et métriques : aucun.
+- Action externe : aucune.
+
+## 2026-09-16 16:34 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aaa3f38581c71`.
+- Message : `1a0aaa3f38581c71` ; fil : `1a0aaa3f38581c71`.
+- Expéditeur : `events@info.n8n.io`.
+- Objet : « A few more reasons to come to In The Loop ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences, files et métriques : aucun.
+- Action externe : aucune.
+
