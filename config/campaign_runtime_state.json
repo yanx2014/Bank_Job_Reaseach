@@ -69,9 +69,9 @@
     "verified_at": "2026-09-15T17:12:00+02:00"
   },
   "bank_job_alerts_last_run": {
-    "checked_at": "2026-09-16T07:20:35+02:00",
-    "policy_version": "2.0",
-    "mode": "READ_CLASSIFY_PERSIST_ONLY",
+    "admissible_new_offers": [],
+    "application_documents_created": 0,
+    "ats_actions": 0,
     "banks_checked": [
       "BNP Paribas",
       "BPCE",
@@ -86,26 +86,26 @@
     "catalogue_counts": {
       "BNP Paribas": 3749,
       "BPCE/Natixis": 1575,
-      "Crédit Agricole - Île-de-France": 554,
       "Crédit Agricole - risques": 66,
-      "Société Générale": 1084,
+      "Crédit Agricole - Île-de-France": 554,
       "Crédit Mutuel Arkéa": 123,
-      "Crédit Mutuel Arkéa - Île-de-France": 14
+      "Crédit Mutuel Arkéa - Île-de-France": 14,
+      "Société Générale": 1084
     },
+    "checked_at": "2026-09-16T07:20:35+02:00",
+    "mode": "READ_CLASSIFY_PERSIST_ONLY",
+    "newly_classified_and_persisted": 0,
     "notes": {
       "BNP Paribas": "Catalogue officiel stable à 3749 offres; aucune nouvelle publication cible junior en Île-de-France détectée depuis le contrôle précédent.",
       "BPCE/Natixis": "Le portail officiel nécessite JavaScript dans le lecteur; dernier jeu OpenData complet à 1575 et aucune nouvelle référence cible dans l’index officiel.",
       "Crédit Agricole": "Catalogue Île-de-France stable à 554 offres; les références cibles visibles en tête de catalogue sont déjà classées et dédupliquées.",
-      "Société Générale": "Le catalogue direct reste partiellement inaccessible; dernier compteur complet 1084. Aucune nouvelle référence cible officielle détectée.",
-      "Crédit Mutuel Arkéa": "Aucune nouvelle référence cible non enregistrée détectée; derniers compteurs complets 123 offres, dont 14 en Île-de-France."
+      "Crédit Mutuel Arkéa": "Aucune nouvelle référence cible non enregistrée détectée; derniers compteurs complets 123 offres, dont 14 en Île-de-France.",
+      "Société Générale": "Le catalogue direct reste partiellement inaccessible; dernier compteur complet 1084. Aucune nouvelle référence cible officielle détectée."
     },
-    "newly_classified_and_persisted": 0,
-    "admissible_new_offers": [],
-    "significant_blocker": null,
     "notification": "NONE_NO_ADMISSIBLE_NO_SIGNIFICANT_BLOCKER",
-    "ats_actions": 0,
-    "application_documents_created": 0,
-    "registry_sha": "6e9dfad5a598b202962521c2e2322fd85a2fe58c"
+    "policy_version": "2.0",
+    "registry_sha": "6e9dfad5a598b202962521c2e2322fd85a2fe58c",
+    "significant_blocker": null
   },
   "campaign_deadline": "2026-09-17T17:30:00+02:00",
   "catchup_inventory_preflight": {
@@ -146,7 +146,7 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9101577",
+    "gmail_last_processed_history_id": "9101647",
     "gmail_last_processed_message_id": "1a0a938ff3e19687",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDtAAAA",
@@ -1107,47 +1107,47 @@
     "status": "SENT_CONFIRMED_WITH_TIMING_INCIDENT"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-16T10:06:02+02:00",
-    "policy_version": "2.0",
+    "checked_at": "2026-09-16T10:08:49+02:00",
     "cutoff_status": "AUTHORIZED_WINDOW",
-    "pending_refusal_thank_you": 1,
-    "pending_manual_request_followups": 0,
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
       "total": 0
     },
+    "external_messages_sent": 1,
+    "idempotency_locks_acquired": [
+      "BANK-133|email|refusal_thanks|1a0a442bffcd829a"
+    ],
     "next_due_at": "2026-09-16T12:31:35+02:00",
+    "pending_manual_request_followups": 0,
+    "pending_refusal_thank_you": 0,
+    "policy_version": "2.0",
     "reconciliation": {
       "gmail_checked": true,
       "gmail_new_messages_after_cursor": 6,
       "gmail_non_campaign_excluded": 6,
+      "linkedin_reply_state_checked_from_registry_at": "2026-09-16T09:52:56+02:00",
+      "new_automatic_absences": 0,
+      "new_human_replies": 0,
+      "new_indeterminate_delivery_failures": 0,
+      "new_manual_outbound_messages": 0,
+      "new_permanent_bounces": 0,
+      "new_temporary_bounces": 0,
       "outlook_checked": true,
-      "outlook_new_messages_after_cursor": 2,
       "outlook_inbound_examined": 2,
+      "outlook_new_messages_after_cursor": 2,
       "outlook_non_campaign_excluded": 2,
       "outlook_self_sent_excluded": 0,
       "sent_folders_checked": true,
-      "new_human_replies": 0,
-      "new_permanent_bounces": 0,
-      "new_temporary_bounces": 0,
-      "new_automatic_absences": 0,
-      "new_indeterminate_delivery_failures": 0,
-      "new_manual_outbound_messages": 0,
-      "linkedin_reply_state_checked_from_registry_at": "2026-09-16T09:52:56+02:00",
       "verification_links_clicked": false
     },
+    "result": "BANK_133_REFUSAL_THANK_YOU_SENT_CONFIRMED_NO_OTHER_DUE_ACTIONS",
     "sent": {
-      "refusal_thank_you": 0,
-      "manual_request_followup": 0,
       "follow_up_1": 0,
-      "follow_up_2": 0
+      "follow_up_2": 0,
+      "manual_request_followup": 0,
+      "refusal_thank_you": 1
     },
-    "idempotency_locks_acquired": [
-      "BANK-133|email|refusal_thanks|1a0a442bffcd829a"
-    ],
-    "external_messages_sent": 0,
-    "result": "BANK_133_EXPIRED_RESERVATION_RECONCILED_AND_RECLAIMED_AFTER_LIVE_SENT_CHECK",
     "trace_id": "EMAIL_FOLLOWUP_20260916_100602"
   },
   "email_initial_automations": {
@@ -1402,25 +1402,34 @@
     }
   ],
   "email_returns_reconciliation_last": {
+    "candidate_followups": {
+      "due": 0,
+      "next_due_at": "2026-09-16T12:31:35+02:00"
+    },
     "checked_at": "2026-09-16T08:14:08+02:00",
-    "policy_version": "2.0",
+    "email2_fallbacks": {
+      "processed": 0,
+      "reason": "OUT_OF_SCOPE_FOR_EMAIL_FOLLOWUP_TASK"
+    },
+    "external_messages_sent": 0,
     "gmail": {
-      "new_messages": 0,
       "campaign_related": 0,
-      "non_campaign_excluded": 0,
-      "new_human_replies": 0,
-      "new_bounces": 0,
-      "cursor_message_id": "1a0a8c0d7ab18f4a",
       "cursor_history_id": "9101020",
+      "cursor_message_id": "1a0a8c0d7ab18f4a",
       "excluded_message_ids": [],
-      "excluded_subjects": []
+      "excluded_subjects": [],
+      "new_bounces": 0,
+      "new_human_replies": 0,
+      "new_messages": 0,
+      "non_campaign_excluded": 0
+    },
+    "manual_request_followups": {
+      "due": 0,
+      "pending": 0,
+      "sent": 0
     },
     "outlook": {
-      "new_messages": 1,
       "campaign_related": 0,
-      "non_campaign_excluded": 1,
-      "new_human_replies": 0,
-      "new_bounces": 0,
       "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDrAAAA",
       "cursor_received_at": "2026-09-16T06:04:37Z",
       "excluded_message_ids": [
@@ -1428,33 +1437,24 @@
       ],
       "excluded_subjects": [
         "Build new skills and unlock more career opportunities"
-      ]
+      ],
+      "new_bounces": 0,
+      "new_human_replies": 0,
+      "new_messages": 1,
+      "non_campaign_excluded": 1
     },
-    "sent_folders": {
-      "gmail_new": 0,
-      "outlook_new": 0,
-      "manual_request_candidates_created": 0
-    },
+    "policy_version": "2.0",
     "refusal_thank_you": {
+      "next_eligible_at": "2026-09-16T08:20:00+02:00",
       "pending": 1,
-      "sent": 0,
-      "next_eligible_at": "2026-09-16T08:20:00+02:00"
-    },
-    "manual_request_followups": {
-      "pending": 0,
-      "due": 0,
       "sent": 0
     },
-    "candidate_followups": {
-      "due": 0,
-      "next_due_at": "2026-09-16T12:31:35+02:00"
-    },
-    "email2_fallbacks": {
-      "processed": 0,
-      "reason": "OUT_OF_SCOPE_FOR_EMAIL_FOLLOWUP_TASK"
-    },
-    "external_messages_sent": 0,
     "result": "ONE_OUTLOOK_NON_CAMPAIGN_MESSAGE_EXCLUDED_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW",
+    "sent_folders": {
+      "gmail_new": 0,
+      "manual_request_candidates_created": 0,
+      "outlook_new": 0
+    },
     "trace_id": "EMAIL_FOLLOWUP_20260916_081408"
   },
   "email_send_gate": {
@@ -1933,6 +1933,24 @@
       "status": "REVIEW_REQUIRED"
     }
   ],
+  "email_session_0830_current": {
+    "checked_at": "2026-09-16T10:08:49+02:00",
+    "combined_initial_reconciled": 0,
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
+    "gmail_initial_reconciled": 0,
+    "outlook_initial_reconciled": 0,
+    "policy_version": "2.0",
+    "status": "PRIORITY_ACTION_COMPLETED_READY_FOR_INITIALS",
+    "window_end": "2026-09-17T08:20:00+02:00",
+    "window_start": "2026-09-16T08:20:00+02:00",
+    "priority_action_completed": {
+      "idempotency_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a",
+      "sent_message_id": "1a0a942ea33db767",
+      "sent_at": "2026-09-16T10:08:49+02:00",
+      "sent_folder_confirmed": true
+    }
+  },
   "email_session_0830_last_run": {
     "checked_at": "2026-09-15T10:07:37.840+02:00",
     "concurrent_actions_observed": {
@@ -2093,21 +2111,8 @@
   ],
   "gmail_classifier_last_run": {
     "checked_at": "2026-09-16T08:13:18+02:00",
-    "policy_version": "2.0",
-    "policy_sha": "39a5904faf8a13aeef17ebcddfc683a616faf5db",
-    "previous_cursor_message_id": "1a0a846738cb687d",
-    "new_messages_examined": 8,
-    "new_campaign_related": 0,
-    "new_human_replies": 0,
-    "new_human_refusals": 0,
-    "new_redirections_manual_required": 0,
-    "new_hard_bounces": 0,
-    "new_email1_hard_bounces": 0,
-    "new_email2_hard_bounces": 0,
-    "new_temporary_bounces": 0,
-    "new_auto_replies": 0,
-    "new_indeterminate": 0,
-    "excluded_non_campaign": 8,
+    "cursor_advanced_to_message_id": "1a0a8c0d7ab18f4a",
+    "email2_fallbacks_created": 0,
     "excluded_message_ids": [
       "1a0a8c0d7ab18f4a",
       "1a0a8be804db9cfe",
@@ -2118,6 +2123,7 @@
       "1a0a8b0da94a663f",
       "1a0a89da689c0a76"
     ],
+    "excluded_non_campaign": 8,
     "excluded_subjects": [
       "Agents autonomes, responsabilité introuvable : le paradoxe silencieux qui s’installe au cœur de la cybersécurité",
       "Nouveaux emplois pour Paris. Postulez maintenant.",
@@ -2128,16 +2134,28 @@
       "📅 Programmé à l'instant: Promenade : \"De Ménilmontant à Belleville, lieux insolites\"",
       "Your Daily Training Reminder"
     ],
-    "self_sent_messages_examined": 0,
+    "external_messages_sent": 0,
+    "gmail_labels_applied": [],
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
-    "gmail_labels_applied": [],
-    "refusal_thank_you_sent": 0,
+    "new_auto_replies": 0,
+    "new_campaign_related": 0,
+    "new_email1_hard_bounces": 0,
+    "new_email2_hard_bounces": 0,
+    "new_hard_bounces": 0,
+    "new_human_refusals": 0,
+    "new_human_replies": 0,
+    "new_indeterminate": 0,
+    "new_messages_examined": 8,
+    "new_redirections_manual_required": 0,
+    "new_temporary_bounces": 0,
+    "policy_sha": "39a5904faf8a13aeef17ebcddfc683a616faf5db",
+    "policy_version": "2.0",
+    "previous_cursor_message_id": "1a0a846738cb687d",
     "refusal_thank_you_queued": 0,
-    "email2_fallbacks_created": 0,
-    "external_messages_sent": 0,
-    "cursor_advanced_to_message_id": "1a0a8c0d7ab18f4a",
-    "result": "EIGHT_NON_CAMPAIGN_MESSAGES_EXCLUDED_BEFORE_WINDOW"
+    "refusal_thank_you_sent": 0,
+    "result": "EIGHT_NON_CAMPAIGN_MESSAGES_EXCLUDED_BEFORE_WINDOW",
+    "self_sent_messages_examined": 0
   },
   "gmail_daily_reconciliation_scan": {
     "already_processed_campaign_returns": 0,
@@ -6979,13 +6997,17 @@
       {
         "channel": "email",
         "contact_id": "BANK-133",
+        "lease_expires_at": null,
         "lock_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a",
         "reserved_at": "2026-09-16T10:06:02+02:00",
-        "lease_expires_at": "2026-09-16T10:16:02+02:00",
         "sequence_step": "refusal_thanks",
         "source_message_id": "1a0a5cfa0a72da63",
-        "status": "RESERVED",
-        "thread_id": "1a0a442bffcd829a"
+        "status": "SENT_CONFIRMED",
+        "thread_id": "1a0a442bffcd829a",
+        "message_id": "1a0a942ea33db767",
+        "sent_at": "2026-09-16T10:08:49+02:00",
+        "sent_folder_confirmed": true,
+        "history_id": "9101647"
       }
     ],
     "states": [
@@ -7549,6 +7571,40 @@
         "user_followup_timezone_attested": false
       }
     ],
+    "interactive_preflight_last": {
+      "browser_authenticated_as": "Yann-Emmanuel Brou",
+      "captcha_or_platform_warning": false,
+      "checked_at": "2026-09-16T10:04:31+02:00",
+      "external_actions_taken": 0,
+      "invitations_held_for_email2": [
+        "BANK-319",
+        "BANK-329",
+        "BANK-326"
+      ],
+      "new_acceptances": 0,
+      "new_human_refusals": 0,
+      "new_human_replies": 0,
+      "ready_followups": [
+        "BANK-112",
+        "BANK-215",
+        "BANK-236"
+      ],
+      "ready_openings": [
+        "BANK-066",
+        "BANK-144",
+        "BANK-052"
+      ],
+      "recipient_url_thread_checks": {
+        "BANK-052": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
+        "BANK-066": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
+        "BANK-112": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY",
+        "BANK-144": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
+        "BANK-215": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY",
+        "BANK-236": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY"
+      },
+      "restriction": false,
+      "result": "READY_AWAITING_ACTION_TIME_CONFIRMATION"
+    },
     "invalid_email_queue": [
       {
         "added_at": "2026-09-12T10:57:37+02:00",
@@ -8372,41 +8428,7 @@
       "MAILBOX_DISCONNECTION",
       "LINKEDIN_SESSION_EXPIRY",
       "CLOUD_BROWSER_ACCESS_UNAVAILABLE"
-    ],
-    "interactive_preflight_last": {
-      "checked_at": "2026-09-16T10:04:31+02:00",
-      "browser_authenticated_as": "Yann-Emmanuel Brou",
-      "new_acceptances": 0,
-      "new_human_replies": 0,
-      "new_human_refusals": 0,
-      "captcha_or_platform_warning": false,
-      "restriction": false,
-      "external_actions_taken": 0,
-      "ready_openings": [
-        "BANK-066",
-        "BANK-144",
-        "BANK-052"
-      ],
-      "ready_followups": [
-        "BANK-112",
-        "BANK-215",
-        "BANK-236"
-      ],
-      "invitations_held_for_email2": [
-        "BANK-319",
-        "BANK-329",
-        "BANK-326"
-      ],
-      "recipient_url_thread_checks": {
-        "BANK-066": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
-        "BANK-144": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
-        "BANK-052": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
-        "BANK-112": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY",
-        "BANK-215": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY",
-        "BANK-236": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY"
-      },
-      "result": "READY_AWAITING_ACTION_TIME_CONFIRMATION"
-    }
+    ]
   },
   "manual_request_follow_up_policy": {
     "attachment": false,
@@ -8444,31 +8466,31 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "outlook_classification_last": {
-    "checked_at": "2026-09-16T08:19:33+02:00",
-    "policy_version": "2.0",
-    "cursor_received_at": "2026-09-16T06:04:37Z",
-    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDrAAAA",
-    "provider_items_after_cursor": 0,
-    "inbound_examined": 0,
-    "self_sent_items_excluded": 0,
-    "campaign_related": 0,
-    "human_replies": 0,
-    "explicit_refusals": 0,
-    "redirections_manual_required": 0,
-    "hard_bounces": 0,
-    "email1_hard_bounces": 0,
-    "email2_hard_bounces": 0,
-    "temporary_bounces": 0,
     "automatic_absences": 0,
+    "campaign_related": 0,
+    "checked_at": "2026-09-16T08:19:33+02:00",
+    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDrAAAA",
+    "cursor_received_at": "2026-09-16T06:04:37Z",
+    "email1_hard_bounces": 0,
+    "email2_fallbacks_created": 0,
+    "email2_hard_bounces": 0,
+    "explicit_refusals": 0,
+    "external_messages_sent": 0,
+    "hard_bounces": 0,
+    "human_replies": 0,
+    "inbound_examined": 0,
     "indeterminate": 0,
-    "non_campaign_excluded": 0,
-    "refusal_thank_you_sent": 0,
-    "sent_folder_messages_examined": 0,
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
-    "email2_fallbacks_created": 0,
-    "external_messages_sent": 0,
+    "non_campaign_excluded": 0,
+    "policy_version": "2.0",
+    "provider_items_after_cursor": 0,
+    "redirections_manual_required": 0,
+    "refusal_thank_you_sent": 0,
     "result": "NO_NEW_MESSAGES_AFTER_CURSOR",
+    "self_sent_items_excluded": 0,
+    "sent_folder_messages_examined": 0,
+    "temporary_bounces": 0,
     "trace_id": "OUTLOOK_CLASSIFIER_20260916_081933"
   },
   "outlook_initial_sent_reconciliation": {
@@ -8484,21 +8506,21 @@
     "subject": "Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU"
   },
   "outlook_returns_last_poll": {
+    "campaign_related": 0,
     "checked_at": "2026-09-16T08:19:33+02:00",
+    "cursor_advanced_to": "2026-09-16T06:04:37Z",
+    "external_messages_sent": 0,
+    "inbound_examined": 0,
+    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDrAAAA",
+    "new_hard_bounces": 0,
+    "new_human_replies": 0,
+    "new_indeterminate_delivery_failures": 0,
+    "non_campaign_excluded": 0,
     "policy_version": "2.0",
     "previous_cursor": "2026-09-16T06:04:37Z",
     "provider_items_after_cursor": 0,
-    "inbound_examined": 0,
-    "self_sent_items_excluded": 0,
-    "campaign_related": 0,
-    "non_campaign_excluded": 0,
-    "new_human_replies": 0,
-    "new_hard_bounces": 0,
-    "new_indeterminate_delivery_failures": 0,
-    "cursor_advanced_to": "2026-09-16T06:04:37Z",
-    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDrAAAA",
-    "external_messages_sent": 0,
     "result": "NO_NEW_MESSAGES_AFTER_CURSOR",
+    "self_sent_items_excluded": 0,
     "trace_id": "OUTLOOK_CLASSIFIER_20260916_081933"
   },
   "outlook_returns_processed": [
@@ -8813,13 +8835,13 @@
   ],
   "outlook_sent_reconciliation_last": {
     "checked_at": "2026-09-16T07:19:42+02:00",
-    "policy_version": "2.0",
-    "messages_examined": 0,
-    "new_sent_messages_after_cursor": 0,
+    "external_messages_sent": 0,
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
+    "messages_examined": 0,
+    "new_sent_messages_after_cursor": 0,
+    "policy_version": "2.0",
     "refusal_thank_you_duplicates_found": 0,
-    "external_messages_sent": 0,
     "result": "NO_NEW_SENT_MESSAGES",
     "trace_id": "OUTLOOK_CLASSIFIER_20260916_071942"
   },
@@ -9246,22 +9268,28 @@
       "email": "sebastien.boutin@natixis.com",
       "first_name": "Sébastien",
       "idempotency_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a",
-      "lease_expires_at": "2026-09-16T10:16:02+02:00",
+      "lease_expires_at": null,
       "mailbox": "gmail",
       "name": "Sébastien Boutin",
       "queued_at": "2026-09-15T18:26:55+02:00",
       "reason": "AFTER_DAILY_OUTBOUND_CUTOFF",
+      "recovery_from_expired_reservation_at": "2026-09-16T10:06:02+02:00",
       "reserved_at": "2026-09-16T10:06:02+02:00",
-      "sent_at": null,
-      "sent_folder_confirmed": false,
-      "sent_message_id": null,
+      "sent_at": "2026-09-16T10:08:49+02:00",
+      "sent_folder_confirmed": true,
+      "sent_message_id": "1a0a942ea33db767",
       "sequence_step": "refusal_thanks",
       "source_message_id": "1a0a5cfa0a72da63",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
       "text_content": "Bonjour Sébastien,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
       "thread_id": "1a0a442bffcd829a",
-      "recovery_from_expired_reservation_at": "2026-09-16T10:06:02+02:00"
+      "proof": {
+        "gmail_label": "SENT",
+        "thread_id": "1a0a442bffcd829a",
+        "history_id": "9101647",
+        "verified_at": "2026-09-16T10:08:49+02:00"
+      }
     }
   ],
   "policy_amendments": [
@@ -9328,13 +9356,13 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "refusal_thank_you_last_action": {
-    "checked_at": "2026-09-16T10:06:02+02:00",
+    "checked_at": "2026-09-16T10:08:49+02:00",
     "contact_id": "BANK-133",
     "idempotency_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a",
-    "previous_reservation_expired_at": "2026-09-16T08:43:30+02:00",
-    "sent_folder_duplicate_check": "NO_MATCH",
-    "thread_duplicate_check": "NO_MATCH",
-    "result": "RESERVED_AFTER_EXPIRED_LOCK_RECONCILIATION"
+    "sent_message_id": "1a0a942ea33db767",
+    "thread_id": "1a0a442bffcd829a",
+    "sent_folder_confirmed": true,
+    "result": "SENT_CONFIRMED"
   },
   "refusal_thank_you_policy": {
     "channels": [
@@ -9382,18 +9410,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:06:02+02:00",
-  "version": "2.0",
-  "email_session_0830_current": {
-    "checked_at": "2026-09-16T10:06:02+02:00",
-    "policy_version": "2.0",
-    "window_start": "2026-09-16T08:20:00+02:00",
-    "window_end": "2026-09-17T08:20:00+02:00",
-    "gmail_initial_reconciled": 0,
-    "outlook_initial_reconciled": 0,
-    "combined_initial_reconciled": 0,
-    "status": "PRIORITY_ACTION_RECLAIMED_BY_EMAIL_FOLLOWUP",
-    "current_action_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a",
-    "current_action_lease_expires_at": "2026-09-16T10:16:02+02:00"
-  }
+  "updated_at": "2026-09-16T10:08:49+02:00",
+  "version": "2.0"
 }
