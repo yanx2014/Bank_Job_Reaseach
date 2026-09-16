@@ -2212,3 +2212,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - 2 nouveaux messages examinés, tous deux hors campagne.
 - 0 réponse humaine, refus, redirection, absence automatique ou rebond.
 - 0 action externe et 0 modification des files Email 2 / LinkedIn.
+
+
+<!-- EMAIL_FOLLOWUP_20260916_145009 -->
+### Relances email — 16 septembre 2026 à 14 h 50
+
+- FU1 dues détectées : 6 Gmail, 0 Outlook.
+- FU1 envoyées : 0.
+- Actions bloquées par registre CSV vide : 6.
+- Fils fournisseur contrôlés sans réponse, rebond ni doublon : 6 / 6.
+- Demandes manuelles envoyées automatiquement : 0 ; cas en revue : 1 (BANK-148).
+- Emails initiaux et quotas initiaux : inchangés.
