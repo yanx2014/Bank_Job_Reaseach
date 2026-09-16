@@ -2438,3 +2438,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Email promotionnel Bouygues Telecom sur l’iPhone 18 Pro classé `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+<!-- GMAIL_WEBHOOK_1A0AB3CDF8271E40 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 19 h 21
+
+- Email promotionnel Bulk sur une remise commerciale classé `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
