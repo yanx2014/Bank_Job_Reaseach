@@ -1985,3 +1985,22 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Email 2 traités dans cette tâche : **0**
 - Messages externes envoyés : **1**
 - Compteurs d’emails initiaux : **inchangés** (courtoisie exclue)
+
+
+## Lot LinkedIn interactif — 16 septembre 2026 à 10 h 15 Europe/Paris
+
+| Indicateur | Résultat confirmé |
+|---|---:|
+| Messages initiaux envoyés | 3 |
+| Relances FU1 envoyées | 3 |
+| Relances FU2 envoyées | 0 |
+| Invitations envoyées | 0 |
+| Réponses humaines détectées avant ces envois | 0 |
+| Actions incertaines / erreurs | 0 |
+
+- Messages initiaux : BANK-066 Yacine Seini, BANK-144 Amos .J. IDO, BANK-052 Mouhamadou Gueye.
+- Relances FU1 : BANK-112 David DIGRIDI, BANK-215 Dorian Beuscart, BANK-236 Souhaib MARZOUKI.
+- Chaque action a été contrôlée dans le fil exact puis comptée uniquement après visibilité du message envoyé et vidage de l’éditeur.
+- Les invitations BANK-319, BANK-329 et BANK-326 restent retenues par la règle `EMAIL2_PENDING_BEFORE_LINKEDIN` ; aucune invitation n’a été envoyée.
+- Aucune heure d’envoi LinkedIn non lisible n’a été inventée ; les horodatages consignés sont ceux des observations de confirmation.
+- État runtime réconcilié : commit `e5e99a1b145c430c341d21a91436bed306692cac`.
