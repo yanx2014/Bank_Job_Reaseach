@@ -2587,3 +2587,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Action Gmail confirmée : libellé `Campagne/Redirection` appliqué.
 - Réponse automatique : aucune.
 - Action manuelle supplémentaire : aucune à ce stade ; attendre un éventuel retour du responsable.
+
+## 2026-09-16 17:50 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aae98a852f827`.
+- Message : `1a0aae98a852f827` ; fil : `1a0aae98a852f827`.
+- Expéditeur : `momentum@libertywebi.com`.
+- Objet : « on arrive chez toi dans 2h ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences, files et métriques : aucun.
+- Action externe : aucune.
