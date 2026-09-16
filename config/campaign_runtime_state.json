@@ -8046,14 +8046,24 @@
         "profile_url": "https://www.linkedin.com/in/yacine-seini-753438a6/",
         "sequence_step": "initial_linkedin_message",
         "proof": "Message visible dans le fil LinkedIn exact de Yacine Seini après envoi; éditeur vidé et bouton Envoyer désactivé."
+      },
+      {
+        "confirmed_at": "2026-09-16T10:11:25+02:00",
+        "contact_id": "BANK-144",
+        "displayed_send_time": null,
+        "displayed_send_time_note": "Non lisible dans la preuve DOM",
+        "name": "Amos .J. IDO",
+        "profile_url": "https://www.linkedin.com/in/amos-j-i-64821a87/",
+        "sequence_step": "initial_linkedin_message",
+        "proof": "Message visible dans le fil LinkedIn exact de Amos .J. IDO après envoi; éditeur vidé et bouton Envoyer désactivé."
       }
     ],
     "last_external_action": {
       "action": "INITIAL_LINKEDIN_MESSAGE",
       "channel": "linkedin",
-      "checked_at": "2026-09-16T10:10:23+02:00",
-      "contact_id": "BANK-066",
-      "proof": "Message visible dans le fil LinkedIn exact de Yacine Seini après envoi; éditeur vidé et bouton Envoyer désactivé.",
+      "checked_at": "2026-09-16T10:11:25+02:00",
+      "contact_id": "BANK-144",
+      "proof": "Message visible dans le fil LinkedIn exact de Amos .J. IDO après envoi; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
     "last_preflight_at": "2026-09-16T09:52:56+02:00",
@@ -8093,7 +8103,7 @@
       "unread_campaign_conversations": 0,
       "unread_outside_campaign_old": 3
     },
-    "last_reconciled_at": "2026-09-16T10:10:23+02:00",
+    "last_reconciled_at": "2026-09-16T10:11:25+02:00",
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": null,
@@ -8288,7 +8298,7 @@
       {
         "channel": "linkedin",
         "contact_id": "BANK-144",
-        "external_action_taken": false,
+        "external_action_taken": true,
         "first_authorized_action_at": "2026-09-16T08:30:00+02:00",
         "idempotency_candidate_key": "BANK-144|linkedin|initial_linkedin_message|new:ACoAABJdIBgBbUFLSyei4PoYUOVj6Gkpucl2w6s",
         "live_evidence": "Relation de 1er niveau confirmée ; profil Natixis CIB ; nouveau composeur vide ; aucun message existant ni réponse humaine.",
@@ -8305,7 +8315,7 @@
         "profile_url": "https://www.linkedin.com/in/amos-j-i-64821a87/",
         "ready_at": "2026-09-16T08:30:00+02:00",
         "sequence_step": "initial_linkedin_message",
-        "status": "READY_FOR_SUPERVISED_SEND",
+        "status": "SENT_CONFIRMED",
         "thread_id": "new:ACoAABJdIBgBbUFLSyei4PoYUOVj6Gkpucl2w6s",
         "verification": {
           "bank_id": true,
@@ -8314,7 +8324,11 @@
           "empty_thread": true,
           "first_degree_relation": true,
           "no_human_reply": true
-        }
+        },
+        "sent_confirmed_at": "2026-09-16T10:11:25+02:00",
+        "send_proof": "Message visible dans le fil LinkedIn exact de Amos .J. IDO après envoi; éditeur vidé et bouton Envoyer désactivé.",
+        "displayed_send_time": null,
+        "displayed_send_time_note": "Aucune heure d’envoi LinkedIn lisible dans la preuve DOM; heure exacte non inventée."
       },
       {
         "channel": "linkedin",
@@ -8446,9 +8460,10 @@
     "interactive_send_session": {
       "started_at": "2026-09-16T10:10:23+02:00",
       "confirmed_contact_ids": [
-        "BANK-066"
+        "BANK-066",
+        "BANK-144"
       ],
-      "last_updated_at": "2026-09-16T10:10:23+02:00",
+      "last_updated_at": "2026-09-16T10:11:25+02:00",
       "status": "IN_PROGRESS"
     }
   },
