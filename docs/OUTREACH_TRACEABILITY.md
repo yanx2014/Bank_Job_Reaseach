@@ -2939,3 +2939,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Preuve : digest Reddit automatique reçu le `2026-09-16T19:09:05Z`, sans identité, fil ni retour lié à la campagne bancaire ; catégorie Outlook `HORS_CAMPAGNE` confirmée.
 - Action : aucune réponse, aucun effet multicanal, aucun compteur de campagne modifié.
 - Persistance : état `048743dd15eed8af5fc0764086536b51956fb84f` ; métriques `8f91a3e571030796d1454e5c89b7e5d9a9f372ea`.
+
+<!-- GMAIL_WEBHOOK_1A0ABC1AD13E5EC6 -->
+### 2026-09-16 21:46:50 Europe/Paris — Gmail `1a0abc1ad13e5ec6`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc1ad13e5ec6:message_added`.
+- Fil : `1a0abc1ad13e5ec6` ; historique source et fournisseur : `9113646` ; observé à `2026-09-16T19:46:40.942987Z`.
+- Expéditeur : `contact@email.cbssports.com` ; objet : « What to watch Wednesday: Marlins-Diamondbacks, Phillies-Nationals + more best bets ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0abc1ad13e5ec6|1a0abc1ad13e5ec6`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; newsletter sportive automatique CBS Sports classée Updates, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
+- Persistance : état `1ea3a5a1107d1a74de64cf92ab26bbbea6afb701` ; métriques `9af0de1614f493b3436f7cc8b3208358104bb30c`.
+
