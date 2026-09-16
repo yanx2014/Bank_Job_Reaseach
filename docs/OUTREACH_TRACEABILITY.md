@@ -1915,3 +1915,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Réponse de remerciement envoyée : 0. Action externe : aucune.
 - Résultat : `NO_NEW_MESSAGES_AFTER_CURSOR`.
 
+<!-- EMAIL_FOLLOWUP_20260916_062706 -->
+## Contrôle des relances email — 16 septembre 2026 à 06:27:06 Europe/Paris
+
+- Politique canonique vérifiée : version 2.0, SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`.
+- Gmail : aucun message postérieur au curseur `1a0a846738cb687d`; aucun nouvel envoi de campagne ou demande manuelle.
+- Outlook : aucun message postérieur au curseur du 16 septembre 2026 à 01:05:53Z; aucun nouvel envoi manuel.
+- Réponse de courtoisie BANK-133 : maintenue en attente jusqu'au premier créneau autorisé, le 16 septembre 2026 à 08:20 Europe/Paris.
+- Demandes manuelles dues : 0.
+- Relances de candidature dues : 0. Prochaine échéance connue : 16 septembre 2026 à 12:31:35 Europe/Paris.
+- Action externe : aucune. Verrou d'idempotence réservé : aucun.
+- Résultat : `NO_NEW_MESSAGES_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW`.
+
