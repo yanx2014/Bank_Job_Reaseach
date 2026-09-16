@@ -1730,6 +1730,21 @@
       "source_message_id": "1a0aa8ef9dd7aa08",
       "source_thread_id": "1a0a9c1383b6bd4a",
       "status": "PENDING_MANUAL_HANDLING"
+    },
+    {
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "automatic_outbound_allowed": false,
+      "contact_id": "BANK-156",
+      "original_email": "helene.gonzalez@natixis.com",
+      "original_name": "Hélène Gonzalez",
+      "orientation": "Espaces de recrutement officiels Natixis et Groupe BPCE ; aucun poste correspondant connu dans son périmètre.",
+      "received_at": "2026-09-16T14:27:59Z",
+      "source_message_id": "1a0aa9e188f28625",
+      "source_thread_id": "1a0a9f3488dbe7f4",
+      "status": "PENDING_MANUAL_HANDLING",
+      "manual_draft_present": true,
+      "manual_draft_action": "LEFT_UNCHANGED_UNSENT"
     }
   ],
   "email_returns_reconciliation_last": {
@@ -2041,6 +2056,15 @@
       "reason": "HUMAN_REPLY_REDIRECTION",
       "return_message_id": "1a0aa8ef9dd7aa08",
       "stopped_at": "2026-09-16T16:12:12+02:00"
+    },
+    {
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "channel": "all",
+      "contact_id": "BANK-156",
+      "reason": "HUMAN_REPLY_REDIRECTION",
+      "return_message_id": "1a0aa9e188f28625",
+      "stopped_at": "2026-09-16T16:30:04+02:00"
     }
   ],
   "email_sequence_suspensions": [
@@ -2653,10 +2677,10 @@
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa8ef9dd7aa08:message_added",
-    "message_id": "1a0aa8ef9dd7aa08",
-    "thread_id": "1a0a9c1383b6bd4a",
-    "classified_at": "2026-09-16T16:12:12+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa9e188f28625:message_added",
+    "message_id": "1a0aa9e188f28625",
+    "thread_id": "1a0a9f3488dbe7f4",
+    "classified_at": "2026-09-16T16:30:04+02:00",
     "classification": "REDIRECTION_MANUAL_REQUIRED",
     "result": "PROCESSED"
   },
@@ -3724,6 +3748,36 @@
         "dkim": "pass",
         "dmarc": "pass",
         "in_reply_to": "<CAJYKiDYyFjxv2X2=F=GnwDWd0SXCrQPEEDLO9WdJkZiQC=Ya+w@mail.gmail.com>"
+      }
+    },
+    {
+      "classification": "REDIRECTION_MANUAL_REQUIRED",
+      "classified_at": "2026-09-16T16:30:04+02:00",
+      "contact_id": "BANK-156",
+      "email": "helene.gonzalez@natixis.com",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa9e188f28625:message_added",
+      "human": true,
+      "idempotency_key": "BANK-156|gmail|redirection|1a0aa9e188f28625",
+      "message_id": "1a0aa9e188f28625",
+      "thread_id": "1a0a9f3488dbe7f4",
+      "name": "Hélène Gonzalez",
+      "observed_at": "2026-09-16T16:28:06.390429+02:00",
+      "received_at": "2026-09-16T16:27:59+02:00",
+      "sender": "helene.gonzalez@natixis.com",
+      "subject": "RE: Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU",
+      "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "taxonomy_label": "HUMAN_REPLY_REDIRECTION",
+      "gmail_label_applied": "Campagne/Redirection",
+      "automatic_reply_sent": false,
+      "manual_action_required": true,
+      "manual_draft_present": true,
+      "manual_draft_action": "LEFT_UNCHANGED_UNSENT",
+      "orientation": "Surveiller et candidater via les espaces de recrutement officiels de Natixis et du Groupe BPCE ; aucun poste correspondant connu dans son périmètre.",
+      "evidence": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass",
+        "in_reply_to": "<CAJYKiDbmuKa0ML8irABBvtO=erTEf63R4P3WWeSxwiv=3b_GpA@mail.gmail.com>"
       }
     }
   ],
@@ -12104,6 +12158,16 @@
         "reason": "HUMAN_REPLY_REDIRECTION_ON_EMAIL",
         "return_message_id": "1a0aa8ef9dd7aa08",
         "stopped_at": "2026-09-16T16:12:12+02:00"
+      },
+      {
+        "all_future_followups_cancelled": true,
+        "all_future_email_followups_cancelled": true,
+        "all_future_linkedin_followups_cancelled": true,
+        "channel": "all",
+        "contact_id": "BANK-156",
+        "reason": "HUMAN_REPLY_REDIRECTION_ON_EMAIL",
+        "return_message_id": "1a0aa9e188f28625",
+        "stopped_at": "2026-09-16T16:30:04+02:00"
       }
     ],
     "standing_send_authorization": {
@@ -13487,7 +13551,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T16:12:12+02:00",
+  "updated_at": "2026-09-16T16:30:04+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13841,14 +13905,14 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T16:12:12+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa8ef9dd7aa08:message_added",
-    "message_id": "1a0aa8ef9dd7aa08",
-    "thread_id": "1a0a9c1383b6bd4a",
+    "checked_at": "2026-09-16T16:30:04+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa9e188f28625:message_added",
+    "message_id": "1a0aa9e188f28625",
+    "thread_id": "1a0a9f3488dbe7f4",
     "classification": "REDIRECTION_MANUAL_REQUIRED",
-    "result": "HUMAN_REPLY_CLASSIFIED_SEQUENCE_CLOSED_NO_AUTOMATIC_REPLY",
+    "result": "HUMAN_REPLY_CLASSIFIED_SEQUENCE_CLOSED_NO_AUTOMATIC_REPLY_DRAFT_LEFT_UNCHANGED",
     "manual_action_required": true,
-    "contact_id": "BANK-304"
+    "contact_id": "BANK-156"
   },
   "gmail_webhook_events_processed": [
     {
@@ -13932,6 +13996,20 @@
       "subject": "RE: Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU",
       "classification": "REDIRECTION_MANUAL_REQUIRED",
       "idempotency_key": "BANK-304|gmail|redirection|1a0aa8ef9dd7aa08",
+      "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "external_action": "GMAIL_LABEL_APPLIED_CAMPAGNE_REDIRECTION"
+    },
+    {
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa9e188f28625:message_added",
+      "message_id": "1a0aa9e188f28625",
+      "thread_id": "1a0a9f3488dbe7f4",
+      "source_history_id": "9109725",
+      "observed_at": "2026-09-16T14:28:06.390429Z",
+      "classified_at": "2026-09-16T16:30:04+02:00",
+      "sender": "helene.gonzalez@natixis.com",
+      "subject": "RE: Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU",
+      "classification": "REDIRECTION_MANUAL_REQUIRED",
+      "idempotency_key": "BANK-156|gmail|redirection|1a0aa9e188f28625",
       "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
       "external_action": "GMAIL_LABEL_APPLIED_CAMPAGNE_REDIRECTION"
     }
