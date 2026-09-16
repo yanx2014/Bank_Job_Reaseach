@@ -2031,3 +2031,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Email 2 : non traité, hors périmètre de cette tâche.
 - Compteurs d’emails initiaux inchangés ; la réponse de courtoisie est tracée séparément.
 - État persistant : commit `dc21e1cf9d2eddaf257c541b637314888d42ea59`.
+
+
+## 2026-09-16 10:10 Europe/Paris — Envoi LinkedIn confirmé BANK-066
+
+- Destinataire exact : BANK-066 — Yacine Seini — https://www.linkedin.com/in/yacine-seini-753438a6/
+- Étape : message initial LinkedIn.
+- Contrôles immédiatement antérieurs : URL et identité exactes, relation de premier niveau, fil vide, aucune réponse humaine, aucune restriction/CAPTCHA.
+- Preuve après action : message visible dans le fil exact ; éditeur vidé et bouton Envoyer désactivé. Aucune heure d’envoi lisible dans la preuve DOM, donc aucune heure LinkedIn inventée.
+- Résultat : `SENT_CONFIRMED`. Action externe comptée une seule fois. État persistant : d0ba0613b61dbe1868460cf83fb5389e23299d2f.
