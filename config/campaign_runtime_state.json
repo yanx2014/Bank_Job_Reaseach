@@ -8084,7 +8084,9 @@
         "attachment_verified": true,
         "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
-        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
+        "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF",
+        "sent_folder_confirmed": true,
+        "uncertain_reconciled_at": "2026-09-16T11:21:00+02:00"
       }
     ],
     "key_fields": [
@@ -10997,7 +10999,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:20:30+02:00",
+  "updated_at": "2026-09-16T11:21:00+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11051,11 +11053,11 @@
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
     "gmail_sent_confirmed": 26,
-    "outlook_sent_confirmed": 8,
-    "combined_sent_confirmed": 34,
+    "outlook_sent_confirmed": 9,
+    "combined_sent_confirmed": 35,
     "invalid_skipped_without_external_send": 0,
     "counter_rule": "COUNT_SENT_CONFIRMED_ONLY; INVALID_SKIPPED_NO_EXTERNAL_ACTION_COUNTS_ZERO",
-    "reconciled_at": "2026-09-16T11:20:17.171+02:00"
+    "reconciled_at": "2026-09-16T11:21:00+02:00"
   },
   "email_counter_policy": {
     "count_sent_confirmed_outbound": true,
@@ -11076,29 +11078,28 @@
       "outlook": 4,
       "combined": 25
     },
-    "status": "IN_PROGRESS_RECONCILED",
+    "status": "IN_PROGRESS",
     "session_new_initials_confirmed": 10,
     "current_action_key": null,
     "current_action_lease_expires_at": null,
-    "completed_at": "2026-09-16T11:20:12.400+02:00",
     "cumulative_initials_after_session": {
       "gmail": 26,
       "outlook": 9,
       "combined": 35
     },
     "breakdown": {
-      "email1_primary_confirmed": 9,
+      "email1_primary_confirmed": 10,
       "email2_fallback_confirmed": 0,
       "email2_primary_when_email1_blank_confirmed": 0,
       "gmail_confirmed": 5,
-      "outlook_confirmed": 4
+      "outlook_confirmed": 5
     },
     "last_initial_action": {
       "at": "2026-09-16T09:20:09Z",
       "contact_id": "BANK-074",
       "channel": "outlook",
       "recipient": "fadoua.elhorfi@bnpparibas.com",
-      "result": "SENT_CONFIRMED",
+      "result": "SENT_CONFIRMED_RECONCILED_FROM_SENT",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
       "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
       "attachment_verified": true
