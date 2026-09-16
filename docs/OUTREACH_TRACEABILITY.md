@@ -2223,3 +2223,12 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-064|outlook|initial_email|thomas_pavie@bnpparibas.com`.
 - Preuve Outlook Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA`, objet exact, pièce jointe présente.
 - Politique v2.0 : `9647b0d5f407e85864773380d5972d1b54b699a5`.
+
+
+### 2026-09-16T09:18:40Z — Initial Outlook confirmé BANK-065
+
+- Destinataire résolu depuis le registre : Xavier L. — `xavier.lefort@bnpparibas.com`.
+- Déduplication Gmail, Outlook et GitHub effectuée avant réservation.
+- Clé : `BANK-065|outlook|initial_email|xavier.lefort@bnpparibas.com`.
+- Preuve Outlook Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA`, objet exact, pièce jointe présente.
+- Politique v2.0 : `9647b0d5f407e85864773380d5972d1b54b699a5`.
