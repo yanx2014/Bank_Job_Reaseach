@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9113715",
-    "gmail_last_processed_message_id": "1a0abc6216a38673",
+    "gmail_last_processed_history_id": "9113792",
+    "gmail_last_processed_message_id": "1a0abda07b20f064",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA",
     "outlook_last_processed_received_at": "2026-09-16T19:09:05Z"
@@ -2744,38 +2744,38 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T21:51:50+02:00",
+    "checked_at": "2026-09-16T22:13:26+02:00",
     "cursor_advanced_to": {
-      "history_id": "9113715",
-      "message_id": "1a0abc6216a38673"
+      "history_id": "9113792",
+      "message_id": "1a0abda07b20f064"
     },
-    "decision": "IGNORED_NON_CAMPAIGN_WITH_INCIDENT",
+    "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc6216a38673:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abda07b20f064:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9113715",
-        "message_id": "1a0abc6216a38673",
-        "reason": "Notification automatique GitHub Actions sans contact de campagne ; elle révèle toutefois un nouvel échec significatif du workflow de synchronisation CSV vers Excel.",
-        "sender": "notifications@github.com",
-        "source_history_id": "9113715",
-        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (19b460b)",
-        "thread_id": "1a0abc6216a38673"
+        "history_id": "9113792",
+        "message_id": "1a0abda07b20f064",
+        "reason": "Newsletter automatique Indie Hackers sur l’entrepreneuriat et des outils de création, sans identité, fil ni retour lié à la campagne bancaire.",
+        "sender": "channing@indiehackers.com",
+        "source_history_id": "9113792",
+        "subject": "🗞️ What's New: Four failed products to $12.5k/mo, pause signups to grow, one life-changing insight",
+        "thread_id": "1a0abda07b20f064"
       }
     ],
     "history_ids": [
-      "9113715"
+      "9113792"
     ],
     "message_ids": [
-      "1a0abc6216a38673"
+      "1a0abda07b20f064"
     ],
     "thread_ids": [
-      "1a0abc6216a38673"
+      "1a0abda07b20f064"
     ],
-    "metrics_effect": "INCIDENT_ONLY",
-    "note": "Message et fil uniques récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence de campagne modifiée. Incident GitHub Actions confirmé et ouvert.",
-    "observed_at": "2026-09-16T19:51:36.124531Z",
+    "metrics_effect": "NONE",
+    "note": "Message et fil uniques récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-16T20:13:15.887989Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
@@ -14286,7 +14286,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T22:07:12+02:00",
+  "updated_at": "2026-09-16T22:13:26+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14656,13 +14656,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T21:51:50+02:00",
+    "checked_at": "2026-09-16T22:13:26+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc6216a38673:message_added",
-    "manual_action_required": true,
-    "message_id": "1a0abc6216a38673",
-    "result": "IGNORED_NO_EXTERNAL_ACTION_INCIDENT_OPENED",
-    "thread_id": "1a0abc6216a38673"
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abda07b20f064:message_added",
+    "manual_action_required": false,
+    "message_id": "1a0abda07b20f064",
+    "result": "IGNORED_NO_EXTERNAL_ACTION",
+    "thread_id": "1a0abda07b20f064"
   },
   "gmail_webhook_events_processed": [
     {
@@ -15294,6 +15294,22 @@
       "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (19b460b)",
       "thread_id": "1a0abc6216a38673",
       "reason": "Notification automatique GitHub Actions, sans identité, fil ni retour lié à la campagne. Elle révèle toutefois un nouvel incident technique significatif sur la synchronisation CSV vers Excel."
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T22:13:26+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abda07b20f064:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0abda07b20f064|1a0abda07b20f064",
+      "message_id": "1a0abda07b20f064",
+      "observed_at": "2026-09-16T20:13:15.887989Z",
+      "provider_history_id": "9113792",
+      "sender": "channing@indiehackers.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9113792",
+      "subject": "🗞️ What's New: Four failed products to $12.5k/mo, pause signups to grow, one life-changing insight",
+      "thread_id": "1a0abda07b20f064",
+      "reason": "Newsletter automatique Indie Hackers, classée Updates, sans identité, fil ni retour lié à la campagne bancaire."
     }
   ],
   "outlook_non_campaign_processed": [
