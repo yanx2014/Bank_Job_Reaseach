@@ -1843,3 +1843,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 
 <!-- GMAIL_CLASSIFIER_20260916_041718 -->
 - 2026-09-16T04:17:18+02:00 — Classification Gmail nocturne : spam/newsletter « A Life of Bliss » examiné après le curseur `1a0a7aec9a900553`, classé `OUTSIDE_CAMPAIGN_NO_ACTION`. Aucun rebond Email 1/Email 2, aucune réponse humaine, aucune demande manuelle, aucune action de séquence, aucun libellé de campagne et aucun envoi externe ; curseur avancé à `1a0a7c683d007e19`, history_id `9100445`.
+
+
+<!-- LINKEDIN_CONTROL_20260916_041806 -->
+- 2026-09-16T04:18:06+02:00 — Contrôle LinkedIn planifié en mode `READ_CLASSIFY_PREPARE` après validation de la politique v2.0 (SHA `39a5904faf8a13aeef17ebcddfc683a616faf5db`). Session authentifiée; messagerie de campagne et relations récentes vérifiées en lecture seule. Aucune nouvelle réponse humaine, acceptation de campagne, restriction ou refus. Six actions restent préparées (ouvertures BANK-066, BANK-144, BANK-052; FU1 BANK-112, BANK-215, BANK-236) et trois invitations restent suspendues pour Email 2 (BANK-319, BANK-329, BANK-326). Aucune action externe; l’unique page ouverte pour ce contrôle a été refermée.
