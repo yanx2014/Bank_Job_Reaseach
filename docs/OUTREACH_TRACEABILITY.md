@@ -2250,3 +2250,10 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé : `BANK-073|outlook|initial_email|corentin.herbinet@bnpparibas.com`.
 - Preuve Outlook Éléments envoyés : `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA`, objet exact, pièce jointe présente.
 - Politique v2.0 : `9647b0d5f407e85864773380d5972d1b54b699a5`.
+
+
+### 2026-09-16T09:20:09Z — Initial Outlook confirmé BANK-074
+
+- Envoi d’abord marqué incertain, puis retrouvé sans réexpédition dans Éléments envoyés.
+- Destinataire : Fadoua EL HORFI — `fadoua.elhorfi@bnpparibas.com`; preuve `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA`; pièce jointe présente.
+- Clé : `BANK-074|outlook|initial_email|fadoua.elhorfi@bnpparibas.com`. Aucun doublon créé.
