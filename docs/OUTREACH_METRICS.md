@@ -2605,3 +2605,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
 
+
+<!-- GMAIL_WEBHOOK_1A0ABB4D05E32259 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 21 h 32
+
+- Suggestion automatique Indeed pour une offre de Gérant Actif-Passif confirmé classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
+
