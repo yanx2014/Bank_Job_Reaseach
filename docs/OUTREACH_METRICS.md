@@ -2195,3 +2195,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - 0 réponse humaine, refus, redirection ou absence automatique.
 - 0 message sortant émis par cette classification.
 - Le registre CSV est indisponible ou vide ; aucune mutation irréversible n'a été appliquée.
+
+
+<!-- GMAIL_WEBHOOK_1A0AA1B4F83E1C0C -->
+### Réponse Gmail — 16 septembre 2026 à 14 h 05
+
+- **BANK-148 — Carine Clémence** : réponse humaine classée `REDIRECTION_MANUAL_REQUIRED`.
+- Orientation : candidater en ligne ; Carine indique transmettre le CV à la RH Natixis.
+- Toutes les relances email et LinkedIn sont arrêtées pour ce contact.
+- Aucune réponse automatique envoyée ; traitement manuel requis.
+- Message Gmail : `1a0aa1b4f83e1c0c` ; fil : `1a0a9f247f6480dd`.
