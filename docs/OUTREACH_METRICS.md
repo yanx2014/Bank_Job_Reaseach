@@ -2185,3 +2185,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Rebonds permanents Email 2 confirmés dans la fenêtre : 28. Les messages envoyés puis rejetés restent comptés comme transmissions fournisseur.
 - 5 messages hors campagne ignorés ; aucune réponse humaine, aucun refus et aucun email sortant émis par cette classification.
 
+
+<!-- OUTLOOK_CLASSIFICATION_20260916_140539 -->
+### Contrôle Outlook — 16 septembre 2026 à 14 h 05
+
+- 5 nouveaux messages examinés : 3 échecs de livraison liés à la campagne et 2 messages hors campagne.
+- 3 échecs classés `REBOND_INDETERMINE / REVIEW_REQUIRED` : BANK-447, BANK-326 et BANK-302.
+- 0 rebond permanent confirmé ; 0 adresse invalidée ; 0 bascule Email 2 ou LinkedIn.
+- 0 réponse humaine, refus, redirection ou absence automatique.
+- 0 message sortant émis par cette classification.
+- Le registre CSV est indisponible ou vide ; aucune mutation irréversible n'a été appliquée.
