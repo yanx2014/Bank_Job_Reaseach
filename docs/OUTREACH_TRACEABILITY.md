@@ -2395,3 +2395,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Classification : `HORS_CAMPAGNE`.
 - Effet sur les séquences et métriques de campagne : aucun.
 - Action externe : aucune.
+
+
+## 2026-09-16 16:01 — Événement Gmail hors campagne et blocage registre
+
+- Trace : `GMAIL_WEBHOOK_1a0aa84f96073da2`.
+- Message : `1a0aa84f96073da2` ; fil : `1a09b11cea44d332`.
+- Expéditeur : `haroon@getprospect.com` ; objet : « Re: Your recent registration with GetProspect ».
+- Classification : `HORS_CAMPAGNE` ; aucun effet sur une séquence et aucune action externe.
+- Blocage détecté : `data/contacts_bancaires.csv` contient 0 ligne sur `main`, SHA `794748f7af06456955cf5b2ffff760cf3097c060`, malgré la restauration annoncée.
+- Conséquence : toute écriture externe de campagne reste bloquée jusqu’à restauration stable du registre de 500 contacts.
+- Webhook Gmail conservé actif.
