@@ -7847,6 +7847,18 @@
         "thread_id": "1a0a9814e68862e1",
         "sent_folder_confirmed": true,
         "attachment_verified": true
+      },
+      {
+        "lock_key": "BANK-070|gmail|initial_email|carl.dossoukoko@bnpparibas.com",
+        "contact_id": "BANK-070",
+        "name": "Carl Dossou-koko",
+        "email": "carl.dossoukoko@bnpparibas.com",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T11:17:12.057+02:00",
+        "lease_expires_at": "2026-09-16T11:27:12.057+02:00",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf"
       }
     ],
     "key_fields": [
@@ -10759,7 +10771,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:17:00.861+02:00",
+  "updated_at": "2026-09-16T11:17:12.057+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -10838,10 +10850,10 @@
       "outlook": 4,
       "combined": 25
     },
-    "current_action_key": null,
+    "current_action_key": "BANK-070|gmail|initial_email|carl.dossoukoko@bnpparibas.com",
     "status": "IN_PROGRESS",
     "session_new_initials_confirmed": 3,
-    "current_action_lease_expires_at": null,
+    "current_action_lease_expires_at": "2026-09-16T11:27:12.057+02:00",
     "cumulative_before_session": {
       "gmail": 21,
       "outlook": 4,
