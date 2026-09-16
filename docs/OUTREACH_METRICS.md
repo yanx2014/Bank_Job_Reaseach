@@ -2502,3 +2502,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Email promotionnel Bulk sur une protéine enrichie en collagène classé `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB6924B1B3C98 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 20 h 10
+
+- Alerte d’actualité CBS News sur une hausse des taux de la Réserve fédérale classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
