@@ -2114,3 +2114,10 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Preuve Gmail Envoyés : `1a0a959e2d4121d4`, libellé `SENT`, pièce jointe présente.
 - Clé : `BANK-006|email|email2_fallback|gabriel.arnoux@bnpparibas.com`. Résultat : `SENT_CONFIRMED`.
 - État persistant : `c8c51dd1bc1ff758057c2008f99c3bb2170a452d`.
+
+
+### 2026-09-16T10:36:56+02:00 — Email 2 confirmé BANK-023
+
+- Première tentative sans preuve dans Envoyés ; réconciliation Gmail vide, puis une seule récupération autorisée.
+- Seconde tentative confirmée par lecture directe du message `1a0a95c3778355cd`, libellé `SENT`, destinataire et pièce jointe exacts.
+- Clé : `BANK-023|email|email2_fallback|nicole.zannotti-mangamba@bnpparibas.com`. État : `84101b919b11d61148993a7dc0776863cbc13879`.
