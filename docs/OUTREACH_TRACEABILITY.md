@@ -2892,3 +2892,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
 - Persistance : état `579a79b5b114b50018c2d836303372af5d69f7c9` ; métriques `0eba5c99b8389aca205c1d72ef4856d76ab8c622`.
 
+<!-- LINKEDIN_CONTROL_20260916_211415 -->
+### 2026-09-16 21:14:15 Europe/Paris — contrôle LinkedIn
+
+- Politique et modèles relus sur `main` avant le contrôle : `docs/AUTOMATION_POLICY_FINAL.md`, `config/campaign_runtime_state.json`, `templates/message_motivation.md` et `templates/refusal_thank_you.md`.
+- Session authentifiée : Yann-Emmanuel Brou ; aucune restriction, alerte de plateforme ou CAPTCHA observé.
+- Messagerie : aucun nouveau message humain de campagne. Le seul élément non lu récent est un message sponsorisé Clarisse Djomkam ; les fils Dorian Beuscart et Souhaib MARZOUKI restent clos par les réponses déjà enregistrées.
+- Relations triées par Ajouts récents : aucune nouvelle relation datée du 16 septembre ; les plus récentes restent celles du 15 septembre déjà rapprochées.
+- Les FU1 de `BANK-206`, `BANK-213`, `BANK-175` et `BANK-235` restent `DEFERRED_TO_NEXT_DAY_0830` au 17 septembre 2026 à 08:30.
+- Action externe : aucune, l’arrêt quotidien de 17:30 étant dépassé.
+- Persistance : état `b92238722d58ddbbe43e5cdbc885116e97009482` ; métriques `a73ef406acc4967f62320a1c7db32a658326e704`.
+
