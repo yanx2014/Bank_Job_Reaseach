@@ -2256,3 +2256,21 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Toutes les relances email et LinkedIn sont arrêtées pour ce contact.
 - Aucune réponse automatique envoyée ; traitement manuel requis.
 - Message Gmail : `1a0aa8ef9dd7aa08` ; fil : `1a0a9c1383b6bd4a`.
+
+
+<!-- GMAIL_WEBHOOK_1A0AA9E188F28625 -->
+### Réponse Gmail — 16 septembre 2026 à 16 h 30
+
+- **BANK-156 — Hélène Gonzalez** : réponse humaine classée `REDIRECTION_MANUAL_REQUIRED`.
+- Orientation : surveiller et candidater via les espaces de recrutement officiels de Natixis et du Groupe BPCE.
+- Toutes les relances email et LinkedIn sont arrêtées pour ce contact.
+- Aucune réponse automatique envoyée.
+- Un brouillon manuel incomplet déjà présent dans le fil a été laissé intact et non envoyé.
+- Message Gmail : `1a0aa9e188f28625` ; fil : `1a0a9f3488dbe7f4`.
+
+<!-- GMAIL_WEBHOOK_1A0AAA23D84FDD99 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 16 h 32
+
+- Notification Meetup classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
