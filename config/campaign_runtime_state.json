@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9111136",
-    "gmail_last_processed_message_id": "1a0aaeada63562d4",
+    "gmail_last_processed_history_id": "9111204",
+    "gmail_last_processed_message_id": "1a0aaef429610c9c",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA",
     "outlook_last_processed_received_at": "2026-09-16T12:34:55Z"
@@ -2686,38 +2686,38 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T17:52:49+02:00",
+    "checked_at": "2026-09-16T17:57:00+02:00",
     "cursor_advanced_to": {
-      "history_id": "9111136",
-      "message_id": "1a0aaeada63562d4"
+      "history_id": "9111204",
+      "message_id": "1a0aaef429610c9c"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaeada63562d4:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaef429610c9c:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9111136",
-        "message_id": "1a0aaeada63562d4",
-        "reason": "Newsletter éditoriale L’Usine Nouvelle (« Le Débrief »), sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
-        "sender": "usine-nouvelle@b2b.infopro-digital.com",
-        "source_history_id": "9111136",
-        "subject": "Un projet de gigafactory de batteries à l'arrêt",
-        "thread_id": "1a0aaeada63562d4"
+        "history_id": "9111204",
+        "message_id": "1a0aaef429610c9c",
+        "reason": "Email marketing Edureka/Coursera sur des formations technologiques, sans lien avec un contact, un envoi ou une réponse de la campagne Bank_Job_Reaseach.",
+        "sender": "no-reply@m.send.coursera.org",
+        "source_history_id": "9111204",
+        "subject": "Level Up Every Layer of Your Tech Stack This September",
+        "thread_id": "1a0aaef429610c9c"
       }
     ],
     "history_ids": [
-      "9111136"
+      "9111204"
     ],
     "message_ids": [
-      "1a0aaeada63562d4"
+      "1a0aaef429610c9c"
     ],
     "thread_ids": [
-      "1a0aaeada63562d4"
+      "1a0aaef429610c9c"
     ],
     "metrics_effect": "NONE",
     "note": "Message réel récupéré dans Gmail et classé hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T15:52:02.954679Z",
+    "observed_at": "2026-09-16T15:56:49.827727Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
@@ -2725,10 +2725,10 @@
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaeada63562d4:message_added",
-    "message_id": "1a0aaeada63562d4",
-    "thread_id": "1a0aaeada63562d4",
-    "classified_at": "2026-09-16T17:52:49+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaef429610c9c:message_added",
+    "message_id": "1a0aaef429610c9c",
+    "thread_id": "1a0aaef429610c9c",
+    "classified_at": "2026-09-16T17:57:00+02:00",
     "classification": "HORS_CAMPAGNE",
     "result": "PROCESSED"
   },
@@ -4044,6 +4044,22 @@
       "received_at": "2026-09-16T17:51:51+02:00",
       "sender": "usine-nouvelle@b2b.infopro-digital.com",
       "subject": "Un projet de gigafactory de batteries à l'arrêt",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:57:00+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaef429610c9c:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0aaef429610c9c|1a0aaef429610c9c",
+      "message_id": "1a0aaef429610c9c",
+      "thread_id": "1a0aaef429610c9c",
+      "observed_at": "2026-09-16T15:56:49.827727Z",
+      "received_at": "2026-09-16T17:56:41+02:00",
+      "sender": "no-reply@m.send.coursera.org",
+      "subject": "Level Up Every Layer of Your Tech Stack This September",
       "sequence_effect": "NONE",
       "taxonomy_label": "OUTSIDE_CAMPAIGN",
       "external_action": "NONE"
@@ -13751,7 +13767,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T17:52:49+02:00",
+  "updated_at": "2026-09-16T17:57:00+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14121,13 +14137,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T17:52:49+02:00",
+    "checked_at": "2026-09-16T17:57:00+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaeada63562d4:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaef429610c9c:message_added",
     "manual_action_required": false,
-    "message_id": "1a0aaeada63562d4",
+    "message_id": "1a0aaef429610c9c",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0aaeada63562d4"
+    "thread_id": "1a0aaef429610c9c"
   },
   "gmail_webhook_events_processed": [
     {
@@ -14410,6 +14426,20 @@
       "source_history_id": "9111136",
       "subject": "Un projet de gigafactory de batteries à l'arrêt",
       "thread_id": "1a0aaeada63562d4"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T17:57:00+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaef429610c9c:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0aaef429610c9c|1a0aaef429610c9c",
+      "message_id": "1a0aaef429610c9c",
+      "observed_at": "2026-09-16T15:56:49.827727Z",
+      "sender": "no-reply@m.send.coursera.org",
+      "sequence_effect": "NONE",
+      "source_history_id": "9111204",
+      "subject": "Level Up Every Layer of Your Tech Stack This September",
+      "thread_id": "1a0aaef429610c9c"
     }
   ],
   "outlook_non_campaign_processed": [
