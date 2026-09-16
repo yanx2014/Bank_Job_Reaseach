@@ -2739,3 +2739,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Clé d’idempotence : `gmail|outside_campaign|1a0ab57e1a606042|1a0ab57e1a606042`.
 - Preuve : message Gmail réel et fil unique lus intégralement ; invitation marketing Momentum à rejoindre un live, sans identité, fil ou retour lié à la campagne bancaire.
 - Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `215c63f651756591ee5352aeaea785866a0d6c58`.
+
+
+<!-- GMAIL_WEBHOOK_1A0AB616F5164F17 -->
+### 2026-09-16 20:01:48 Europe/Paris — Gmail `1a0ab616f5164f17`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ab616f5164f17:message_added`.
+- Fil : `1a0ab616f5164f17` ; historique source : `9112131` ; observé à `2026-09-16T18:01:32.424653Z`.
+- Expéditeur : `no-reply@canva.com` ; objet : « Action requise : votre paiement pour Équipe de Yann e Brou n’a pas pu être traité ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ab616f5164f17|1a0ab616f5164f17`.
+- Preuve : message Gmail réel et fil unique lus ; notification de facturation Canva sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune action Gmail sortante, aucun lien ouvert, aucun effet multicanal. État persistant mis à jour par le commit `f5ec45194c40268c1ecfab0367d0c4aeaa82b701`.
