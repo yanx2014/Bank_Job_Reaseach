@@ -1107,7 +1107,7 @@
     "status": "SENT_CONFIRMED_WITH_TIMING_INCIDENT"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-16T05:23:37+02:00",
+    "checked_at": "2026-09-16T06:27:06+02:00",
     "policy_version": "2.0",
     "cutoff_status": "BEFORE_08_20_READ_CLASSIFY_ONLY",
     "pending_refusal_thank_you": 1,
@@ -1134,7 +1134,7 @@
       "new_automatic_absences": 0,
       "new_indeterminate_delivery_failures": 0,
       "new_manual_outbound_messages": 0,
-      "linkedin_reply_state_checked_from_registry_at": "2026-09-16T04:58:31+02:00",
+      "linkedin_reply_state_checked_from_registry_at": "2026-09-16T06:16:14+02:00",
       "verification_links_clicked": false
     },
     "sent": {
@@ -1146,7 +1146,7 @@
     "idempotency_locks_acquired": [],
     "external_messages_sent": 0,
     "result": "NO_NEW_MESSAGES_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW",
-    "trace_id": "EMAIL_FOLLOWUP_20260916_052337"
+    "trace_id": "EMAIL_FOLLOWUP_20260916_062706"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -1400,53 +1400,53 @@
     }
   ],
   "email_returns_reconciliation_last": {
+    "checked_at": "2026-09-16T06:27:06+02:00",
+    "policy_version": "2.0",
+    "gmail": {
+      "new_messages": 0,
+      "campaign_related": 0,
+      "non_campaign_excluded": 0,
+      "new_human_replies": 0,
+      "new_bounces": 0,
+      "cursor_message_id": "1a0a846738cb687d",
+      "cursor_history_id": "9100492",
+      "excluded_message_ids": [],
+      "excluded_subjects": []
+    },
+    "outlook": {
+      "new_messages": 0,
+      "campaign_related": 0,
+      "new_human_replies": 0,
+      "new_bounces": 0,
+      "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDqAAAA",
+      "cursor_received_at": "2026-09-16T01:05:53Z"
+    },
+    "sent_folders": {
+      "gmail_new": 0,
+      "outlook_new": 0,
+      "manual_request_candidates_created": 0
+    },
+    "refusal_thank_you": {
+      "pending": 1,
+      "sent": 0,
+      "next_eligible_at": "2026-09-16T08:20:00+02:00"
+    },
+    "manual_request_followups": {
+      "pending": 0,
+      "due": 0,
+      "sent": 0
+    },
     "candidate_followups": {
       "due": 0,
       "next_due_at": "2026-09-16T12:31:35+02:00"
     },
-    "checked_at": "2026-09-16T02:42:14+02:00",
     "email2_fallbacks": {
       "processed": 0,
       "reason": "OUT_OF_SCOPE_FOR_EMAIL_FOLLOWUP_TASK"
     },
     "external_messages_sent": 0,
-    "gmail": {
-      "campaign_related": 0,
-      "cursor_history_id": "9100287",
-      "cursor_message_id": "1a0a78d2463936dc",
-      "excluded_message_ids": [],
-      "excluded_subjects": [],
-      "new_bounces": 0,
-      "new_human_replies": 0,
-      "new_messages": 0,
-      "non_campaign_excluded": 0
-    },
-    "manual_request_followups": {
-      "due": 0,
-      "pending": 0,
-      "sent": 0
-    },
-    "outlook": {
-      "campaign_related": 0,
-      "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsWAAAA",
-      "cursor_received_at": "2026-09-15T19:17:07Z",
-      "new_bounces": 0,
-      "new_human_replies": 0,
-      "new_messages": 0
-    },
-    "policy_version": "2.0",
-    "refusal_thank_you": {
-      "next_eligible_at": "2026-09-16T08:20:00+02:00",
-      "pending": 1,
-      "sent": 0
-    },
     "result": "NO_NEW_MESSAGES_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW",
-    "sent_folders": {
-      "gmail_new": 0,
-      "manual_request_candidates_created": 0,
-      "outlook_new": 0
-    },
-    "trace_id": "EMAIL_FOLLOWUP_20260916_024214"
+    "trace_id": "EMAIL_FOLLOWUP_20260916_062706"
   },
   "email_send_gate": {
     "address_eligibility": "NONEMPTY_SYNTACTICALLY_VALID_UNLESS_CONFIRMED_INVALID_STOPPED_OR_DUPLICATE",
@@ -9262,7 +9262,7 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "refusal_thank_you_last_action": {
-    "checked_at": "2026-09-16T05:23:37+02:00",
+    "checked_at": "2026-09-16T06:27:06+02:00",
     "pending": 1,
     "sent_confirmed": 0,
     "eligible_at": "2026-09-16T08:20:00+02:00",
@@ -9314,6 +9314,6 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T06:19:46+02:00",
+  "updated_at": "2026-09-16T06:27:06+02:00",
   "version": "2.0"
 }
