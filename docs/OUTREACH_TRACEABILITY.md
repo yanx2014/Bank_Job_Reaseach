@@ -2406,3 +2406,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Blocage détecté : `data/contacts_bancaires.csv` contient 0 ligne sur `main`, SHA `794748f7af06456955cf5b2ffff760cf3097c060`, malgré la restauration annoncée.
 - Conséquence : toute écriture externe de campagne reste bloquée jusqu’à restauration stable du registre de 500 contacts.
 - Webhook Gmail conservé actif.
+
+
+## 2026-09-16 16:05 — Contrôle LinkedIn sans changement
+
+- Trace : `LINKEDIN_CONTROL_20260916_160500`.
+- Session LinkedIn authentifiée contrôlée en lecture seule.
+- Réponses humaines : aucune nouvelle réponse de campagne ; seul un message sponsorisé est non lu.
+- Acceptations : aucune nouvelle relation de campagne le 16 septembre ; les ajouts les plus récents restent ceux du 15 septembre déjà rapprochés.
+- Relances FU1/FU2 dues : aucune nouvelle action due et validable.
+- Invitations : aucune préparée ni envoyée.
+- Blocage conservé : `data/contacts_bancaires.csv` est vide sur `main` (0 ligne, SHA `794748f7af06456955cf5b2ffff760cf3097c060`) ; aucune action externe n’a été tentée.
