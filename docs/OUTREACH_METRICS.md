@@ -2141,3 +2141,26 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 - Outlook — `fadoua.elhorfi@bnpparibas.com` — **SENT_CONFIRMED** après réconciliation directe — CV `CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf` joint.
 - Emails initiaux de la fenêtre : **26 Gmail / 9 Outlook / 35 combinés**.
+
+
+## Bilan opérationnel — 16 septembre 2026 à 11 h 38
+
+| Indicateur | Résultat |
+|---|---:|
+| Emails initiaux confirmés — Email 1 | 40 |
+| Emails initiaux confirmés — Email 2 après rebond Email 1 | 17 |
+| Emails initiaux confirmés — Email 2 car Email 1 vide | 8 |
+| Emails initiaux Gmail | 50 / 50 |
+| Emails initiaux Outlook | 15 / 50 |
+| Emails initiaux combinés | 65 / 100 |
+| Email 2 — rebonds permanents confirmés | 13 |
+| Email 2 Outlook — résultat de livraison encore en observation | 4 |
+| Adresses invalides écartées avant envoi | 0 envoi compté |
+| Réponses email nouvelles exigeant une réponse | 0 |
+| LinkedIn — ouvertures / FU1 / invitations | 3 / 3 / 0 |
+| LinkedIn — réponse humaine nouvelle | 1 (BANK-236, neutre) |
+
+- Capacité technique restante : Gmail 0, Outlook 35, combiné 35.
+- Stock actuellement sûr, non contacté et sans conflit multicanal dans la sélection validée : 0. Le volume n'a pas été forcé avec des contacts déjà approchés ou des adresses invalidées.
+- Prochaine relance email connue : 16 septembre 2026 à 12 h 31 min 35 s, jamais avant l'échéance.
+- Règle de comptage : seul `SENT_CONFIRMED` consomme les plafonds ; une adresse Email 1/2 invalide ignorée avant action externe vaut zéro, tandis qu'un envoi confirmé puis rebondi reste un envoi fournisseur.
