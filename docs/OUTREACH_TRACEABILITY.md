@@ -2417,3 +2417,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Relances FU1/FU2 dues : aucune nouvelle action due et validable.
 - Invitations : aucune préparée ni envoyée.
 - Blocage conservé : `data/contacts_bancaires.csv` est vide sur `main` (0 ligne, SHA `794748f7af06456955cf5b2ffff760cf3097c060`) ; aucune action externe n’a été tentée.
+
+
+### EMAIL_FOLLOWUP_20260916_155853
+
+- Réconciliation Gmail/Outlook terminée : aucune nouvelle réponse humaine ni rebond affectant les six contacts.
+- FU1 Gmail envoyées et confirmées dans les fils existants : BANK-021, BANK-022, BANK-024, BANK-025, BANK-028 et BANK-029.
+- Aucun objet nouveau, aucune pièce jointe, aucun CC/CCI.
+- Intervalle minimal de 30 secondes respecté après confirmation dans Envoyés et persistance GitHub.
+- Six FU2 programmées le 18 septembre 2026 entre 16:01 et 16:06, annulables dès toute réponse humaine.
+- Compteur d’emails initiaux inchangé ; six relances tracées séparément.
