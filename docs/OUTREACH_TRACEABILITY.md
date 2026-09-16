@@ -2442,3 +2442,28 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Réponse automatique : aucune, conformément à la politique des redirections.
 - Action manuelle : Yann peut décider de candidater aux offres pertinentes publiées en ligne.
 - Registre CSV : toujours vide sur `main` ; aucune mutation du registre n’a été possible.
+
+
+## 2026-09-16 16:30 — Redirection humaine Gmail BANK-156
+
+- Trace : `GMAIL_WEBHOOK_1a0aa9e188f28625`.
+- Contact : `BANK-156` — Hélène Gonzalez — `helene.gonzalez@natixis.com`.
+- Message : `1a0aa9e188f28625` ; fil : `1a0a9f3488dbe7f4`.
+- BANK-ID rapproché avec le manifeste fournisseur du commit `e81ff2e1ebe9743c18e674c8d58c8c8af255a921`.
+- Classification : `REDIRECTION_MANUAL_REQUIRED` / `HUMAN_REPLY_REDIRECTION`.
+- Preuve : SPF, DKIM et DMARC valides ; aucun poste correspondant connu dans son périmètre et orientation vers les espaces de recrutement officiels Natixis/BPCE.
+- Effet : toutes les relances email et LinkedIn de BANK-156 sont arrêtées.
+- Action Gmail confirmée : libellé `Campagne/Redirection` appliqué.
+- Réponse automatique : aucune.
+- Brouillon manuel : un brouillon incomplet existait déjà ; il a été laissé intact et non envoyé.
+- Registre CSV : toujours vide sur `main` ; aucune mutation du registre n’a été possible.
+
+## 2026-09-16 16:32 — Événement Gmail hors campagne
+
+- Trace : `GMAIL_WEBHOOK_1a0aaa23d84fdd99`.
+- Message : `1a0aaa23d84fdd99` ; fil : `1a0aaa23d84fdd99`.
+- Expéditeur : `info@email.meetup.com`.
+- Objet : « 📅 Programmé à l'instant: 🌳🧺 Picnic Social (20-35 ans) 🌞 ».
+- Classification : `HORS_CAMPAGNE`.
+- Effet sur les séquences, files et métriques : aucun.
+- Action externe : aucune.
