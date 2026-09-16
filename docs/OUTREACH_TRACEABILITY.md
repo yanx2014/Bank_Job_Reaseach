@@ -2257,3 +2257,15 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Envoi d’abord marqué incertain, puis retrouvé sans réexpédition dans Éléments envoyés.
 - Destinataire : Fadoua EL HORFI — `fadoua.elhorfi@bnpparibas.com`; preuve `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA`; pièce jointe présente.
 - Clé : `BANK-074|outlook|initial_email|fadoua.elhorfi@bnpparibas.com`. Aucun doublon créé.
+
+
+### 2026-09-16T11:38:14+02:00 — Clôture des envois email et contrôle des réponses
+
+- Règle compteur appliquée : toute adresse Email 1 ou Email 2 déjà invalidée et écartée avant envoi compte zéro ; tout message confirmé dans Envoyés reste compté même en cas de rebond ultérieur.
+- Session 10h30 : 25 initiaux confirmés — 8 Email 1 et 17 Email 2 de repli. Les 13 Email 2 Gmail de BANK-002, BANK-006, BANK-023, BANK-026, BANK-030, BANK-046, BANK-047, BANK-052, BANK-054, BANK-066, BANK-085, BANK-090 et BANK-144 ont ensuite produit un rebond permanent ; les 4 Email 2 Outlook de BANK-319, BANK-326, BANK-329 et BANK-447 restent confirmés dans Envoyés sans rebond permanent observé à cette heure.
+- Session 11h30 : 25 initiaux confirmés — Gmail 19 (BANK-067, BANK-068, BANK-069, BANK-070, BANK-071, BANK-077, BANK-078, BANK-079, BANK-080, BANK-081, BANK-082, BANK-083, BANK-084, BANK-087, BANK-088, BANK-091, BANK-093, BANK-094, BANK-096) ; Outlook 6 (BANK-064, BANK-065, BANK-072, BANK-073, BANK-074, BANK-076).
+- BANK-071, BANK-074 et BANK-076 ont été réconciliés depuis Envoyés après interruption ou résultat incertain ; aucun doublon n'a été créé. Les identifiants de messages, destinataires, pièces jointes et horodatages sont conservés individuellement dans `config/campaign_runtime_state.json`.
+- Lot de rattrapage : 15 initiaux confirmés — Email 1 : BANK-097, BANK-098, BANK-099, BANK-138, BANK-139, BANK-140, BANK-141 ; Email 2 utilisé comme adresse principale lorsque Email 1 était vide : BANK-089, BANK-114, BANK-120, BANK-127, BANK-169, BANK-180, BANK-203, BANK-204.
+- Contrôle final Gmail et Outlook : aucune nouvelle réponse humaine de campagne exigeant un envoi ; aucune réponse automatique ou rebond nouveau lié à ce dernier lot au moment du contrôle.
+- Cumul fenêtre 08h20–08h20 : Gmail 50, Outlook 15, combiné 65. Aucune adresse invalidée écartée avant envoi n'a consommé un compteur.
+- LinkedIn : 3 ouvertures et 3 FU1 confirmées aujourd'hui ; réponse humaine neutre de BANK-236 classée, séquences futures arrêtées ; aucune autre action LinkedIn échue au contrôle.
