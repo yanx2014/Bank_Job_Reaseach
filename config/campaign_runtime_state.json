@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9108058",
-    "gmail_last_processed_message_id": "1a0aa32a2530828f",
+    "gmail_last_processed_history_id": "9110538",
+    "gmail_last_processed_message_id": "1a0aaa3f38581c71",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD0AAAA",
     "outlook_last_processed_received_at": "2026-09-16T12:34:55Z"
@@ -2636,51 +2636,77 @@
   },
   "gmail_last_webhook_scan": {
     "already_processed": false,
-    "batch_event_count": 1,
+    "batch_event_count": 3,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T14:31:12+02:00",
+    "checked_at": "2026-09-16T16:34:51+02:00",
     "cursor_advanced_to": {
-      "history_id": "9108058",
-      "message_id": "1a0aa32a2530828f"
+      "history_id": "9110538",
+      "message_id": "1a0aaa3f38581c71"
     },
-    "decision": "IGNORED_NON_CAMPAIGN",
+    "decision": "IGNORED_NON_CAMPAIGN_BATCH",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aa32a2530828f:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa26cebd909f:message_added",
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa281b728a7e:message_added",
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa3f38581c71:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9108058",
-        "message_id": "1a0aa32a2530828f",
-        "reason": "Alerte automatisée Hellowork proposant six offres d’emploi générales, sans correspondance avec un contact, un envoi ou un retour de la campagne Bank_Job_Reaseach.",
-        "sender": "Hellowork notifications <notification@emails.hellowork.com>",
-        "source_history_id": "9108058",
-        "subject": "Yann Emmanuel, Bureau des Talents recrute un Founding ai Engineer - Healthtech H/F",
-        "thread_id": "1a0aa32a2530828f"
+        "history_id": "9110266",
+        "message_id": "1a0aaa26cebd909f",
+        "reason": "Notification promotionnelle Meetup sans lien avec un contact, un envoi ou une réponse de la campagne.",
+        "sender": "info@email.meetup.com",
+        "source_history_id": "9110266",
+        "subject": "📅 Programmé à l'instant:  🎲 Apéro Jeux à Communale Saint-Ouen 🍹",
+        "thread_id": "1a0aaa26cebd909f"
+      },
+      {
+        "history_id": "9110346",
+        "message_id": "1a0aaa281b728a7e",
+        "reason": "Notification promotionnelle Meetup sans lien avec un contact, un envoi ou une réponse de la campagne.",
+        "sender": "info@email.meetup.com",
+        "source_history_id": "9110346",
+        "subject": "📅 Programmé à l'instant:  🍰 Baking Social (20-35 ans) 😋",
+        "thread_id": "1a0aaa281b728a7e"
+      },
+      {
+        "history_id": "9110538",
+        "message_id": "1a0aaa3f38581c71",
+        "reason": "Email marketing n8n au sujet de la conférence In The Loop, sans lien avec un contact, un envoi ou une réponse de la campagne.",
+        "sender": "events@info.n8n.io",
+        "source_history_id": "9110538",
+        "subject": "A few more reasons to come to In The Loop",
+        "thread_id": "1a0aaa3f38581c71"
       }
     ],
     "history_ids": [
-      "9108058"
+      "9110266",
+      "9110346",
+      "9110538"
     ],
     "message_ids": [
-      "1a0aa32a2530828f"
+      "1a0aaa26cebd909f",
+      "1a0aaa281b728a7e",
+      "1a0aaa3f38581c71"
+    ],
+    "thread_ids": [
+      "1a0aaa26cebd909f",
+      "1a0aaa281b728a7e",
+      "1a0aaa3f38581c71"
     ],
     "metrics_effect": "NONE",
-    "note": "Message réel récupéré dans Gmail et classé hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T12:30:50.445455Z",
+    "note": "Trois messages réels récupérés dans Gmail et classés hors campagne. Aucun lien ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-16T14:34:33.563390Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
     "sequence_effect": "NONE",
-    "thread_ids": [
-      "1a0aa32a2530828f"
-    ],
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa23d84fdd99:message_added",
-    "message_id": "1a0aaa23d84fdd99",
-    "thread_id": "1a0aaa23d84fdd99",
-    "classified_at": "2026-09-16T16:32:49+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa3f38581c71:message_added",
+    "message_id": "1a0aaa3f38581c71",
+    "thread_id": "1a0aaa3f38581c71",
+    "classified_at": "2026-09-16T16:34:51+02:00",
     "classification": "HORS_CAMPAGNE",
     "result": "PROCESSED"
   },
@@ -3792,6 +3818,54 @@
       "received_at": "2026-09-16T16:32:32+02:00",
       "sender": "info@email.meetup.com",
       "subject": "📅 Programmé à l'instant: 🌳🧺 Picnic Social (20-35 ans) 🌞",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T16:34:51+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa26cebd909f:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0aaa26cebd909f|1a0aaa26cebd909f",
+      "message_id": "1a0aaa26cebd909f",
+      "thread_id": "1a0aaa26cebd909f",
+      "observed_at": "2026-09-16T16:32:53.626382+02:00",
+      "received_at": "2026-09-16T16:32:45+02:00",
+      "sender": "info@email.meetup.com",
+      "subject": "📅 Programmé à l'instant:  🎲 Apéro Jeux à Communale Saint-Ouen 🍹",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T16:34:51+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa281b728a7e:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0aaa281b728a7e|1a0aaa281b728a7e",
+      "message_id": "1a0aaa281b728a7e",
+      "thread_id": "1a0aaa281b728a7e",
+      "observed_at": "2026-09-16T16:32:53.626382+02:00",
+      "received_at": "2026-09-16T16:32:50+02:00",
+      "sender": "info@email.meetup.com",
+      "subject": "📅 Programmé à l'instant:  🍰 Baking Social (20-35 ans) 😋",
+      "sequence_effect": "NONE",
+      "taxonomy_label": "OUTSIDE_CAMPAIGN",
+      "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T16:34:51+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa3f38581c71:message_added",
+      "human": false,
+      "idempotency_key": "gmail|outside_campaign|1a0aaa3f38581c71|1a0aaa3f38581c71",
+      "message_id": "1a0aaa3f38581c71",
+      "thread_id": "1a0aaa3f38581c71",
+      "observed_at": "2026-09-16T16:34:33.563390+02:00",
+      "received_at": "2026-09-16T16:34:26+02:00",
+      "sender": "events@info.n8n.io",
+      "subject": "A few more reasons to come to In The Loop",
       "sequence_effect": "NONE",
       "taxonomy_label": "OUTSIDE_CAMPAIGN",
       "external_action": "NONE"
@@ -13567,7 +13641,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T16:32:49+02:00",
+  "updated_at": "2026-09-16T16:34:51+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13921,13 +13995,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T16:32:49+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa23d84fdd99:message_added",
-    "message_id": "1a0aaa23d84fdd99",
-    "thread_id": "1a0aaa23d84fdd99",
+    "checked_at": "2026-09-16T16:34:51+02:00",
     "classification": "HORS_CAMPAGNE",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa3f38581c71:message_added",
+    "manual_action_required": false,
+    "message_id": "1a0aaa3f38581c71",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "manual_action_required": false
+    "thread_id": "1a0aaa3f38581c71"
   },
   "gmail_webhook_events_processed": [
     {
@@ -14041,6 +14115,48 @@
       "idempotency_key": "gmail|outside_campaign|1a0aaa23d84fdd99|1a0aaa23d84fdd99",
       "sequence_effect": "NONE",
       "external_action": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T16:34:51+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa26cebd909f:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0aaa26cebd909f|1a0aaa26cebd909f",
+      "message_id": "1a0aaa26cebd909f",
+      "observed_at": "2026-09-16T14:32:53.626382Z",
+      "sender": "info@email.meetup.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9110266",
+      "subject": "📅 Programmé à l'instant:  🎲 Apéro Jeux à Communale Saint-Ouen 🍹",
+      "thread_id": "1a0aaa26cebd909f"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T16:34:51+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa281b728a7e:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0aaa281b728a7e|1a0aaa281b728a7e",
+      "message_id": "1a0aaa281b728a7e",
+      "observed_at": "2026-09-16T14:32:53.626382Z",
+      "sender": "info@email.meetup.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9110346",
+      "subject": "📅 Programmé à l'instant:  🍰 Baking Social (20-35 ans) 😋",
+      "thread_id": "1a0aaa281b728a7e"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T16:34:51+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aaa3f38581c71:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0aaa3f38581c71|1a0aaa3f38581c71",
+      "message_id": "1a0aaa3f38581c71",
+      "observed_at": "2026-09-16T14:34:33.563390Z",
+      "sender": "events@info.n8n.io",
+      "sequence_effect": "NONE",
+      "source_history_id": "9110538",
+      "subject": "A few more reasons to come to In The Loop",
+      "thread_id": "1a0aaa3f38581c71"
     }
   ],
   "outlook_non_campaign_processed": [
