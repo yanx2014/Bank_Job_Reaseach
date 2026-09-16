@@ -1119,14 +1119,15 @@
     "cutoff_status": "AUTHORIZED_WINDOW",
     "registry_path": "data/contacts_bancaires.csv",
     "registry_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
-    "registry_status": "AUTHORITATIVE_CSV_EMPTY_EXTERNAL_SEND_BLOCKED",
+    "registry_status": "RESTORED_500_CONTACTS_VERIFIED",
     "pending_refusal_thank_you": 0,
     "pending_manual_request_followups": 0,
     "due_followups": {
       "gmail": 6,
       "outlook": 0,
       "total": 6,
-      "blocked_registry_empty": 6
+      "blocked_registry_empty": 0,
+      "ready_provider_recheck": 6
     },
     "next_due_at": "2026-09-15T10:51:27.109+02:00",
     "reconciliation": {
@@ -1151,7 +1152,7 @@
     },
     "idempotency_locks_acquired": [],
     "external_messages_sent": 0,
-    "result": "SIX_DUE_GMAIL_FU1_BLOCKED_BY_EMPTY_AUTHORITATIVE_REGISTRY_NO_EXTERNAL_SEND"
+    "result": "REGISTRY_RESTORED_SIX_DUE_GMAIL_FU1_READY_FOR_PROVIDER_RECHECK_NO_EXTERNAL_SEND"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -2509,7 +2510,10 @@
       ],
       "containment": "NO_EXTERNAL_SEND; PROVIDER_THREADS_RECONCILED; DUE_ACTIONS_PERSISTED_FOR_REVIEW",
       "duplicate_risk": false,
-      "external_action_taken": false
+      "external_action_taken": false,
+      "status": "RESOLVED",
+      "resolved_at": "2026-09-16T14:50:09+02:00",
+      "resolution": "AUTHORITATIVE_REGISTRY_RESTORED_FROM_CURRENT_CONSOLIDATED_WORKBOOK_AND_VERIFIED_NONEMPTY"
     }
   ],
   "gmail_classifier_last_run": {
@@ -13310,7 +13314,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T15:08:53+02:00",
+  "updated_at": "2026-09-16T14:50:09+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -13749,9 +13753,7 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-021|gmail|follow_up_1|1a094d07df163617|gael.figuiere@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "BLOCKED_REGISTRY_EMPTY_REVIEW_REQUIRED",
-      "blocked_at": "2026-09-16T14:50:09+02:00",
-      "block_reason": "AUTHORITATIVE_REGISTRY_CSV_EMPTY",
+      "status": "READY_PROVIDER_RECHECK_REQUIRED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
@@ -13760,7 +13762,15 @@
         "existing_followup_after_source": false,
         "checked_at": "2026-09-16T14:50:09+02:00"
       },
-      "external_action_taken": false
+      "external_action_taken": false,
+      "registry_recovered_at": "2026-09-16T14:50:09+02:00",
+      "registry_validation": {
+        "path": "data/contacts_bancaires.csv",
+        "blob_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
+        "row_count": 500,
+        "column_count": 56,
+        "contact_present": true
+      }
     },
     {
       "contact_id": "BANK-022",
@@ -13776,9 +13786,7 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-022|gmail|follow_up_1|1a094d0865fee370|laurent.minot@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "BLOCKED_REGISTRY_EMPTY_REVIEW_REQUIRED",
-      "blocked_at": "2026-09-16T14:50:09+02:00",
-      "block_reason": "AUTHORITATIVE_REGISTRY_CSV_EMPTY",
+      "status": "READY_PROVIDER_RECHECK_REQUIRED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
@@ -13787,7 +13795,15 @@
         "existing_followup_after_source": false,
         "checked_at": "2026-09-16T14:50:09+02:00"
       },
-      "external_action_taken": false
+      "external_action_taken": false,
+      "registry_recovered_at": "2026-09-16T14:50:09+02:00",
+      "registry_validation": {
+        "path": "data/contacts_bancaires.csv",
+        "blob_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
+        "row_count": 500,
+        "column_count": 56,
+        "contact_present": true
+      }
     },
     {
       "contact_id": "BANK-024",
@@ -13803,9 +13819,7 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-024|gmail|follow_up_1|1a094d0954debae1|laurence.beaumanoir@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "BLOCKED_REGISTRY_EMPTY_REVIEW_REQUIRED",
-      "blocked_at": "2026-09-16T14:50:09+02:00",
-      "block_reason": "AUTHORITATIVE_REGISTRY_CSV_EMPTY",
+      "status": "READY_PROVIDER_RECHECK_REQUIRED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
@@ -13814,7 +13828,15 @@
         "existing_followup_after_source": false,
         "checked_at": "2026-09-16T14:50:09+02:00"
       },
-      "external_action_taken": false
+      "external_action_taken": false,
+      "registry_recovered_at": "2026-09-16T14:50:09+02:00",
+      "registry_validation": {
+        "path": "data/contacts_bancaires.csv",
+        "blob_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
+        "row_count": 500,
+        "column_count": 56,
+        "contact_present": true
+      }
     },
     {
       "contact_id": "BANK-025",
@@ -13830,9 +13852,7 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-025|gmail|follow_up_1|1a094d09d4312d93|alexandra_zarri@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "BLOCKED_REGISTRY_EMPTY_REVIEW_REQUIRED",
-      "blocked_at": "2026-09-16T14:50:09+02:00",
-      "block_reason": "AUTHORITATIVE_REGISTRY_CSV_EMPTY",
+      "status": "READY_PROVIDER_RECHECK_REQUIRED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
@@ -13841,7 +13861,15 @@
         "existing_followup_after_source": false,
         "checked_at": "2026-09-16T14:50:09+02:00"
       },
-      "external_action_taken": false
+      "external_action_taken": false,
+      "registry_recovered_at": "2026-09-16T14:50:09+02:00",
+      "registry_validation": {
+        "path": "data/contacts_bancaires.csv",
+        "blob_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
+        "row_count": 500,
+        "column_count": 56,
+        "contact_present": true
+      }
     },
     {
       "contact_id": "BANK-028",
@@ -13857,9 +13885,7 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-028|gmail|follow_up_1|1a094d0b6e8c6749|arnaud.tulipe@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "BLOCKED_REGISTRY_EMPTY_REVIEW_REQUIRED",
-      "blocked_at": "2026-09-16T14:50:09+02:00",
-      "block_reason": "AUTHORITATIVE_REGISTRY_CSV_EMPTY",
+      "status": "READY_PROVIDER_RECHECK_REQUIRED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
@@ -13868,7 +13894,15 @@
         "existing_followup_after_source": false,
         "checked_at": "2026-09-16T14:50:09+02:00"
       },
-      "external_action_taken": false
+      "external_action_taken": false,
+      "registry_recovered_at": "2026-09-16T14:50:09+02:00",
+      "registry_validation": {
+        "path": "data/contacts_bancaires.csv",
+        "blob_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
+        "row_count": 500,
+        "column_count": 56,
+        "contact_present": true
+      }
     },
     {
       "contact_id": "BANK-029",
@@ -13884,9 +13918,7 @@
       "sequence_step": "follow_up_1",
       "idempotency_key": "BANK-029|gmail|follow_up_1|1a094d0c02faaa32|aurelie.burfin@bnpparibas.com",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
-      "status": "BLOCKED_REGISTRY_EMPTY_REVIEW_REQUIRED",
-      "blocked_at": "2026-09-16T14:50:09+02:00",
-      "block_reason": "AUTHORITATIVE_REGISTRY_CSV_EMPTY",
+      "status": "READY_PROVIDER_RECHECK_REQUIRED",
       "provider_reconciliation": {
         "thread_message_count": 1,
         "original_in_sent": true,
@@ -13895,7 +13927,15 @@
         "existing_followup_after_source": false,
         "checked_at": "2026-09-16T14:50:09+02:00"
       },
-      "external_action_taken": false
+      "external_action_taken": false,
+      "registry_recovered_at": "2026-09-16T14:50:09+02:00",
+      "registry_validation": {
+        "path": "data/contacts_bancaires.csv",
+        "blob_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
+        "row_count": 500,
+        "column_count": 56,
+        "contact_present": true
+      }
     }
   ],
   "manual_request_followup_review_required": [
@@ -13914,5 +13954,22 @@
       "external_action_taken": false,
       "created_at": "2026-09-16T14:50:09+02:00"
     }
-  ]
+  ],
+  "registry_recovery_last": {
+    "completed_at": "2026-09-16T14:50:09+02:00",
+    "policy_version": "2.0",
+    "registry_path": "data/contacts_bancaires.csv",
+    "workbook_path": "data/Contacts_bancaires_consolides_2026-09-07.xlsx",
+    "restoration_commit": "fedc07dd33db11e6aa3076d6d363ceb0bccc9ccb",
+    "final_csv_blob_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
+    "final_workbook_blob_sha": "d2a680fff286a4d671e8c2a6e687a361361f7360",
+    "row_count": 500,
+    "column_count": 56,
+    "duplicate_contact_ids": 0,
+    "email2_nonblank": 118,
+    "email2_unique": 118,
+    "email2_metadata_complete": true,
+    "external_messages_sent": 0,
+    "result": "RESTORED_AND_VERIFIED"
+  }
 }
