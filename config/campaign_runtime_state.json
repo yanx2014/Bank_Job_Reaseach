@@ -157,8 +157,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9113572",
-    "gmail_last_processed_message_id": "1a0abb4d05e32259",
+    "gmail_last_processed_history_id": "9113646",
+    "gmail_last_processed_message_id": "1a0abc1ad13e5ec6",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA",
     "outlook_last_processed_received_at": "2026-09-16T19:09:05Z"
@@ -2721,38 +2721,38 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T21:32:53+02:00",
+    "checked_at": "2026-09-16T21:46:50+02:00",
     "cursor_advanced_to": {
-      "history_id": "9113572",
-      "message_id": "1a0abb4d05e32259"
+      "history_id": "9113646",
+      "message_id": "1a0abc1ad13e5ec6"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abb4d05e32259:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc1ad13e5ec6:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9113572",
-        "message_id": "1a0abb4d05e32259",
-        "reason": "Suggestion automatique Indeed pour une offre de Gérant Actif-Passif confirmé, sans identité, fil ni retour lié à la campagne bancaire.",
-        "sender": "donotreply@match.indeed.com",
-        "source_history_id": "9113572",
-        "subject": "Gérant Actif - Passif en Assurances Confirmé (H/F) – KOREGE",
-        "thread_id": "1a0abb4d05e32259"
+        "history_id": "9113646",
+        "message_id": "1a0abc1ad13e5ec6",
+        "reason": "Newsletter sportive automatique CBS Sports, sans identité, fil ni retour lié à la campagne bancaire.",
+        "sender": "contact@email.cbssports.com",
+        "source_history_id": "9113646",
+        "subject": "What to watch Wednesday: Marlins-Diamondbacks, Phillies-Nationals + more best bets",
+        "thread_id": "1a0abc1ad13e5ec6"
       }
     ],
     "history_ids": [
-      "9113572"
+      "9113646"
     ],
     "message_ids": [
-      "1a0abb4d05e32259"
+      "1a0abc1ad13e5ec6"
     ],
     "thread_ids": [
-      "1a0abb4d05e32259"
+      "1a0abc1ad13e5ec6"
     ],
     "metrics_effect": "NONE",
     "note": "Message et fil uniques récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T19:32:39.366230Z",
+    "observed_at": "2026-09-16T19:46:40.942987Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
@@ -14263,7 +14263,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T21:39:37+02:00",
+  "updated_at": "2026-09-16T21:46:50+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -14633,13 +14633,13 @@
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T21:32:53+02:00",
+    "checked_at": "2026-09-16T21:46:50+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abb4d05e32259:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc1ad13e5ec6:message_added",
     "manual_action_required": false,
-    "message_id": "1a0abb4d05e32259",
+    "message_id": "1a0abc1ad13e5ec6",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0abb4d05e32259"
+    "thread_id": "1a0abc1ad13e5ec6"
   },
   "gmail_webhook_events_processed": [
     {
@@ -15239,6 +15239,22 @@
       "subject": "Gérant Actif - Passif en Assurances Confirmé (H/F) – KOREGE",
       "thread_id": "1a0abb4d05e32259",
       "reason": "Suggestion automatique Indeed, classée Updates, sans identité, fil ni retour lié à la campagne d’approche bancaire."
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-16T21:46:50+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0abc1ad13e5ec6:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0abc1ad13e5ec6|1a0abc1ad13e5ec6",
+      "message_id": "1a0abc1ad13e5ec6",
+      "observed_at": "2026-09-16T19:46:40.942987Z",
+      "provider_history_id": "9113646",
+      "sender": "contact@email.cbssports.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9113646",
+      "subject": "What to watch Wednesday: Marlins-Diamondbacks, Phillies-Nationals + more best bets",
+      "thread_id": "1a0abc1ad13e5ec6",
+      "reason": "Newsletter sportive automatique CBS Sports, classée Updates, sans identité, fil ni retour lié à la campagne bancaire."
     }
   ],
   "outlook_non_campaign_processed": [
