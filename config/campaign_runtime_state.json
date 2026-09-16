@@ -146,11 +146,11 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9101020",
-    "gmail_last_processed_message_id": "1a0a8c0d7ab18f4a",
+    "gmail_last_processed_history_id": "9101577",
+    "gmail_last_processed_message_id": "1a0a938ff3e19687",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDrAAAA",
-    "outlook_last_processed_received_at": "2026-09-16T06:04:37Z"
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDtAAAA",
+    "outlook_last_processed_received_at": "2026-09-16T06:23:34Z"
   },
   "daily_closure_last": {
     "all_outbound_email": {
@@ -1107,11 +1107,10 @@
     "status": "SENT_CONFIRMED_WITH_TIMING_INCIDENT"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-16T08:14:08+02:00",
+    "checked_at": "2026-09-16T10:06:02+02:00",
     "policy_version": "2.0",
-    "cutoff_status": "BEFORE_08_20_READ_CLASSIFY_ONLY",
+    "cutoff_status": "AUTHORIZED_WINDOW",
     "pending_refusal_thank_you": 1,
-    "next_refusal_thank_you_at": "2026-09-16T08:20:00+02:00",
     "pending_manual_request_followups": 0,
     "due_followups": {
       "gmail": 0,
@@ -1121,12 +1120,12 @@
     "next_due_at": "2026-09-16T12:31:35+02:00",
     "reconciliation": {
       "gmail_checked": true,
-      "gmail_new_messages_after_cursor": 0,
-      "gmail_non_campaign_excluded": 0,
+      "gmail_new_messages_after_cursor": 6,
+      "gmail_non_campaign_excluded": 6,
       "outlook_checked": true,
-      "outlook_new_messages_after_cursor": 1,
-      "outlook_inbound_examined": 1,
-      "outlook_non_campaign_excluded": 1,
+      "outlook_new_messages_after_cursor": 2,
+      "outlook_inbound_examined": 2,
+      "outlook_non_campaign_excluded": 2,
       "outlook_self_sent_excluded": 0,
       "sent_folders_checked": true,
       "new_human_replies": 0,
@@ -1135,7 +1134,7 @@
       "new_automatic_absences": 0,
       "new_indeterminate_delivery_failures": 0,
       "new_manual_outbound_messages": 0,
-      "linkedin_reply_state_checked_from_registry_at": "2026-09-16T08:10:32+02:00",
+      "linkedin_reply_state_checked_from_registry_at": "2026-09-16T09:52:56+02:00",
       "verification_links_clicked": false
     },
     "sent": {
@@ -1144,10 +1143,12 @@
       "follow_up_1": 0,
       "follow_up_2": 0
     },
-    "idempotency_locks_acquired": [],
+    "idempotency_locks_acquired": [
+      "BANK-133|email|refusal_thanks|1a0a442bffcd829a"
+    ],
     "external_messages_sent": 0,
-    "result": "ONE_OUTLOOK_NON_CAMPAIGN_MESSAGE_EXCLUDED_NO_DUE_ACTIONS_BEFORE_AUTHORIZED_WINDOW",
-    "trace_id": "EMAIL_FOLLOWUP_20260916_081408"
+    "result": "BANK_133_EXPIRED_RESERVATION_RECONCILED_AND_RECLAIMED_AFTER_LIVE_SENT_CHECK",
+    "trace_id": "EMAIL_FOLLOWUP_20260916_100602"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -6974,6 +6975,17 @@
         "source_message_id": "1a0a443fe634393e",
         "status": "SKIPPED_MANUAL_REPLY_ALREADY_SENT",
         "thread_id": "1a08f5168dceece0"
+      },
+      {
+        "channel": "email",
+        "contact_id": "BANK-133",
+        "lock_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a",
+        "reserved_at": "2026-09-16T10:06:02+02:00",
+        "lease_expires_at": "2026-09-16T10:16:02+02:00",
+        "sequence_step": "refusal_thanks",
+        "source_message_id": "1a0a5cfa0a72da63",
+        "status": "RESERVED",
+        "thread_id": "1a0a442bffcd829a"
       }
     ],
     "states": [
@@ -9234,12 +9246,12 @@
       "email": "sebastien.boutin@natixis.com",
       "first_name": "Sébastien",
       "idempotency_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a",
-      "lease_expires_at": "2026-09-16T08:43:30+02:00",
+      "lease_expires_at": "2026-09-16T10:16:02+02:00",
       "mailbox": "gmail",
       "name": "Sébastien Boutin",
       "queued_at": "2026-09-15T18:26:55+02:00",
       "reason": "AFTER_DAILY_OUTBOUND_CUTOFF",
-      "reserved_at": "2026-09-16T08:33:30+02:00",
+      "reserved_at": "2026-09-16T10:06:02+02:00",
       "sent_at": null,
       "sent_folder_confirmed": false,
       "sent_message_id": null,
@@ -9248,7 +9260,8 @@
       "status": "RESERVED",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
       "text_content": "Bonjour Sébastien,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
-      "thread_id": "1a0a442bffcd829a"
+      "thread_id": "1a0a442bffcd829a",
+      "recovery_from_expired_reservation_at": "2026-09-16T10:06:02+02:00"
     }
   ],
   "policy_amendments": [
@@ -9315,11 +9328,13 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "refusal_thank_you_last_action": {
-    "checked_at": "2026-09-16T08:14:08+02:00",
-    "pending": 1,
-    "sent_confirmed": 0,
-    "eligible_at": "2026-09-16T08:20:00+02:00",
-    "result": "BANK_133_DEFERRED_UNTIL_AUTHORIZED_SLOT"
+    "checked_at": "2026-09-16T10:06:02+02:00",
+    "contact_id": "BANK-133",
+    "idempotency_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a",
+    "previous_reservation_expired_at": "2026-09-16T08:43:30+02:00",
+    "sent_folder_duplicate_check": "NO_MATCH",
+    "thread_duplicate_check": "NO_MATCH",
+    "result": "RESERVED_AFTER_EXPIRED_LOCK_RECONCILIATION"
   },
   "refusal_thank_you_policy": {
     "channels": [
@@ -9367,17 +9382,18 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:04:31+02:00",
+  "updated_at": "2026-09-16T10:06:02+02:00",
   "version": "2.0",
   "email_session_0830_current": {
-    "checked_at": "2026-09-16T08:33:30+02:00",
+    "checked_at": "2026-09-16T10:06:02+02:00",
     "policy_version": "2.0",
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
     "gmail_initial_reconciled": 0,
     "outlook_initial_reconciled": 0,
     "combined_initial_reconciled": 0,
-    "status": "IN_PROGRESS_PRIORITY_ACTION_RESERVED",
-    "current_action_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a"
+    "status": "PRIORITY_ACTION_RECLAIMED_BY_EMAIL_FOLLOWUP",
+    "current_action_key": "BANK-133|email|refusal_thanks|1a0a442bffcd829a",
+    "current_action_lease_expires_at": "2026-09-16T10:16:02+02:00"
   }
 }
