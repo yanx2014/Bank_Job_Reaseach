@@ -1884,3 +1884,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Catégorie appliquée : aucune. Email 2 créé ou modifié : 0.
 - Réponse de remerciement envoyée : 0. Action externe : aucune.
 - Résultat : `NO_NEW_MESSAGES_AFTER_CURSOR`.
+
+
+<!-- GMAIL_CLASSIFIER_20260916_055525 -->
+- 2026-09-16T05:55:25+02:00 — Classification Gmail avant fenêtre : newsletter Petit Bateau examinée après le curseur `1a0a805ab2d71e9f`, classée `OUTSIDE_CAMPAIGN_NO_ACTION`. Aucun rebond Email 1/Email 2, aucune réponse humaine, aucune demande manuelle, aucune action de séquence, aucun libellé de campagne et aucun envoi externe ; curseur avancé à `1a0a846738cb687d`, history_id `9100492`.
