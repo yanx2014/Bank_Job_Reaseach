@@ -1169,46 +1169,37 @@
     ]
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-16T16:06:21+02:00",
+    "checked_at": "2026-09-16T19:47:13+02:00",
     "policy_version": "2.0",
-    "trace_id": "EMAIL_FOLLOWUP_20260916_155853",
+    "trace_id": "EMAIL_FOLLOWUP_20260916_194713",
     "registry_path": "data/contacts_bancaires.csv",
     "registry_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
-    "registry_status": "RESTORED_500_CONTACTS_VERIFIED",
+    "registry_status": "RESTORED_500_CONTACTS_VERIFIED_VIA_BLOB",
     "pending_refusal_thank_you": 0,
     "pending_manual_request_followups": 0,
     "due_followups": {
-      "gmail": 6,
+      "gmail": 0,
       "outlook": 0,
-      "total": 6
+      "total": 0
     },
     "reconciliation": {
       "gmail_checked": true,
       "gmail_candidate_threads_checked": 6,
-      "gmail_candidate_threads_without_reply_bounce_or_prior_followup": 6,
+      "gmail_candidate_threads_with_new_human_reply": 0,
+      "gmail_candidate_threads_with_new_bounce": 0,
       "outlook_checked": true,
-      "outlook_new_campaign_messages_after_cursor": 0,
-      "new_human_replies_affecting_due_candidates": 0,
-      "new_permanent_bounces_affecting_due_candidates": 0,
+      "outlook_new_messages_after_cursor": 0,
       "sent_folders_checked": true
     },
     "sent": {
       "refusal_thank_you": 0,
       "manual_request_followup": 0,
-      "follow_up_1": 6,
+      "follow_up_1": 0,
       "follow_up_2": 0
     },
-    "idempotency_locks_acquired": [
-      "BANK-021|gmail|follow_up_1|1a094d07df163617|gael.figuiere@bnpparibas.com",
-      "BANK-022|gmail|follow_up_1|1a094d0865fee370|laurent.minot@bnpparibas.com",
-      "BANK-024|gmail|follow_up_1|1a094d0954debae1|laurence.beaumanoir@bnpparibas.com",
-      "BANK-025|gmail|follow_up_1|1a094d09d4312d93|alexandra_zarri@bnpparibas.com",
-      "BANK-028|gmail|follow_up_1|1a094d0b6e8c6749|arnaud.tulipe@bnpparibas.com",
-      "BANK-029|gmail|follow_up_1|1a094d0c02faaa32|aurelie.burfin@bnpparibas.com"
-    ],
-    "external_messages_sent": 6,
+    "external_messages_sent": 0,
     "next_due_at": "2026-09-18T16:01:02+02:00",
-    "result": "SIX_DUE_GMAIL_FU1_SENT_CONFIRMED_AND_PERSISTED"
+    "result": "NO_DUE_FOLLOWUP_READ_ONLY_AFTER_DAILY_CUTOFF"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -13931,7 +13922,7 @@
     "outlook_duplicate_recipient_groups": 85,
     "outlook_excess_duplicate_copies": 85
   },
-  "updated_at": "2026-09-16T19:42:40+02:00",
+  "updated_at": "2026-09-16T19:47:13+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
