@@ -2004,3 +2004,14 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - FU1 prêtes, seul le message initial de Yann étant visible : `BANK-112`, `BANK-215`, `BANK-236`.
 - Invitations retenues par Email 2 : `BANK-319`, `BANK-329`, `BANK-326` ; aucune invitation préparée ou envoyée.
 - Action externe : 0. La seule page ouverte pour ce contrôle a été refermée ; les pages préexistantes n'ont pas été manipulées.
+
+## 2026-09-16 10:04 Europe/Paris — Préflight interactif LinkedIn avant envoi
+
+- Compte authentifié vérifié : Yann-Emmanuel Brou ; aucune alerte LinkedIn, restriction ni CAPTCHA.
+- Relations récentes et messagerie contrôlées : aucune nouvelle acceptation de campagne, réponse humaine ou refus depuis le dernier rapprochement.
+- Ouvertures éligibles, identité/URL/relation de premier niveau/fil vide vérifiés : BANK-066 Yacine Seini, BANK-144 Amos .J. IDO, BANK-052 Mouhamadou Gueye.
+- FU1 éligibles, identité/URL/fil exact/message initial seul/absence de réponse vérifiés : BANK-112 David DIGRIDI, BANK-215 Dorian Beuscart, BANK-236 Souhaib MARZOUKI.
+- Invitations maintenues en attente d’Email 2 : BANK-319, BANK-329 et BANK-326 ; aucune invitation envoyée.
+- Aucune saisie ni communication externe effectuée pendant ce préflight. Résultat : `READY_AWAITING_ACTION_TIME_CONFIRMATION`.
+- État persistant : commit `518691641f4ec5fa54e95845ed67375e94587f41`.
+
