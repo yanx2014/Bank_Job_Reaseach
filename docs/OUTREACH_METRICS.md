@@ -2337,3 +2337,16 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
 
+<!-- GMAIL_WEBHOOK_1A0AAC2C271D75A6 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 17 h 10
+
+- Newsletter Semrush classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
+
+<!-- GMAIL_WEBHOOK_1A0AAC330F93A4AA -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 17 h 10
+
+- Newsletter Wing Girl Method classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
