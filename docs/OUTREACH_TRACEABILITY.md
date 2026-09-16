@@ -2929,3 +2929,13 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
 - Persistance : état `c1f23c4265e1fb65a156b554c90697c92264ba45` ; métriques `ca49a7a14ecdefb6bf2d2536dccc716f22f7f157`.
 
+
+<!-- OUTLOOK_CLASSIFIER_20260916_213937 -->
+### 2026-09-16 21:39:37 Europe/Paris — Outlook `AQMk…H7BjsqAAAA`
+
+- Expéditeur : `noreply@redditmail.com` ; objet : « [HIRING] Remote Appointment Setter - High Earning Potential ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé de traitement : `outlook|outside_campaign|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsqAAAA`.
+- Preuve : digest Reddit automatique reçu le `2026-09-16T19:09:05Z`, sans identité, fil ni retour lié à la campagne bancaire ; catégorie Outlook `HORS_CAMPAGNE` confirmée.
+- Action : aucune réponse, aucun effet multicanal, aucun compteur de campagne modifié.
+- Persistance : état `048743dd15eed8af5fc0764086536b51956fb84f` ; métriques `8f91a3e571030796d1454e5c89b7e5d9a9f372ea`.
