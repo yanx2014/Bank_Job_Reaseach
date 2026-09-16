@@ -2279,7 +2279,7 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - BANK-114 — `doha.el-abdi@natixis.com` — Gmail `1a0a991ed4c40745` — `550 5.1.0 Address rejected`. Email 2 invalidé ; LinkedIn autorisé et mis en file sans doublon.
 - BANK-120 — `genevieve.filho@natixis.com` — Gmail `1a0a9922b83c9ad8` — `550 5.1.0 Address rejected`. Email 2 invalidé ; LinkedIn autorisé et mis en file sans doublon.
 - Libellé `Campagne/Rebond permanent` appliqué aux quatre notifications.
-- 37 messages Envoyés et 8 messages entrants examinés depuis le curseur ; les 4 autres entrants étaient hors campagne, dont le plus récent en spam.
-- Curseur Gmail avancé à `1a0a9a064f71e1c0`, historique `9105123`.
+- 37 messages Envoyés et 9 messages entrants examinés depuis le curseur ; les 5 autres entrants étaient hors campagne (spam, promotions ou newsletters).
+- Curseur Gmail avancé à `1a0a9a191841133c`, historique `9105146`.
 - Aucun email envoyé ; compteurs d'initiaux inchangés à Gmail 50, Outlook 15, combiné 65.
 
