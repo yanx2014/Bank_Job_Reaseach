@@ -6463,6 +6463,118 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+      },
+      {
+        "idempotency_key": "BANK-330|gmail|email2_primary|meryem.bousebata@credit-agricole-sa.fr",
+        "contact_id": "BANK-330",
+        "channel": "gmail",
+        "sequence_step": "email2_primary",
+        "recipient": "meryem.bousebata@credit-agricole-sa.fr",
+        "status": "SENT_CONFIRMED",
+        "message_id": "1a0a9c1fe97cca72",
+        "thread_id": "1a0a9c1fe97cca72",
+        "sent_at": "2026-09-16T10:29:29.754Z",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+      },
+      {
+        "idempotency_key": "BANK-331|gmail|email2_primary|pierre.de-witte@credit-agricole-sa.fr",
+        "contact_id": "BANK-331",
+        "channel": "gmail",
+        "sequence_step": "email2_primary",
+        "recipient": "pierre.de-witte@credit-agricole-sa.fr",
+        "status": "SENT_CONFIRMED",
+        "message_id": "1a0a9c2316a36bc4",
+        "thread_id": "1a0a9c2316a36bc4",
+        "sent_at": "2026-09-16T10:29:29.754Z",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+      },
+      {
+        "idempotency_key": "BANK-335|gmail|email2_primary|vincent.janot@ca-assurances.fr",
+        "contact_id": "BANK-335",
+        "channel": "gmail",
+        "sequence_step": "email2_primary",
+        "recipient": "vincent.janot@ca-assurances.fr",
+        "status": "SENT_CONFIRMED",
+        "message_id": "1a0a9c2646ab683d",
+        "thread_id": "1a0a9c2646ab683d",
+        "sent_at": "2026-09-16T10:29:29.754Z",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+      },
+      {
+        "idempotency_key": "BANK-336|gmail|email2_primary|virginie.buile@ca-assurances.fr",
+        "contact_id": "BANK-336",
+        "channel": "gmail",
+        "sequence_step": "email2_primary",
+        "recipient": "virginie.buile@ca-assurances.fr",
+        "status": "SENT_CONFIRMED",
+        "message_id": "1a0a9c29638c592f",
+        "thread_id": "1a0a9c29638c592f",
+        "sent_at": "2026-09-16T10:29:29.754Z",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf"
+      },
+      {
+        "idempotency_key": "BANK-337|gmail|email2_primary|alexandre.stoll@credit-agricole-sa.fr",
+        "contact_id": "BANK-337",
+        "channel": "gmail",
+        "sequence_step": "email2_primary",
+        "recipient": "alexandre.stoll@credit-agricole-sa.fr",
+        "status": "SENT_CONFIRMED",
+        "message_id": "1a0a9c2edb507e5a",
+        "thread_id": "1a0a9c2edb507e5a",
+        "sent_at": "2026-09-16T10:29:29.754Z",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+      },
+      {
+        "idempotency_key": "BANK-343|gmail|email2_primary|cindy.klaiany@ca-cib.com",
+        "contact_id": "BANK-343",
+        "channel": "gmail",
+        "sequence_step": "email2_primary",
+        "recipient": "cindy.klaiany@ca-cib.com",
+        "status": "SENT_CONFIRMED",
+        "message_id": "1a0a9c321fbdb470",
+        "thread_id": "1a0a9c321fbdb470",
+        "sent_at": "2026-09-16T10:29:29.754Z",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
+      },
+      {
+        "idempotency_key": "BANK-352|gmail|email2_primary|farida.t@ca-cib.com",
+        "contact_id": "BANK-352",
+        "channel": "gmail",
+        "sequence_step": "email2_primary",
+        "recipient": "farida.t@ca-cib.com",
+        "status": "SENT_CONFIRMED",
+        "message_id": "1a0a9c352655bcc2",
+        "thread_id": "1a0a9c352655bcc2",
+        "sent_at": "2026-09-16T10:29:29.754Z",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+      },
+      {
+        "idempotency_key": "BANK-355|gmail|email2_primary|fiona.raquin@ca-cib.com",
+        "contact_id": "BANK-355",
+        "channel": "gmail",
+        "sequence_step": "email2_primary",
+        "recipient": "fiona.raquin@ca-cib.com",
+        "status": "SENT_CONFIRMED",
+        "message_id": "1a0a9c3847992720",
+        "thread_id": "1a0a9c3847992720",
+        "sent_at": "2026-09-16T10:29:29.754Z",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf"
       }
     ],
     "email_initial_locks": [
@@ -12362,7 +12474,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:27:13.014Z",
+  "updated_at": "2026-09-16T10:29:29.754Z",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -12593,9 +12705,9 @@
       "persistence_preflight": true
     },
     "confirmed_additional": {
-      "gmail": 5,
+      "gmail": 13,
       "outlook": 0,
-      "combined": 5
+      "combined": 13
     },
     "last_action": {
       "contact_id": "BANK-077",
@@ -12610,6 +12722,6 @@
       "attachment_verified": true,
       "idempotency_key": "BANK-077|gmail|email2_fallback|gobi.jules-ferry@bnpparibas.com"
     },
-    "last_checkpoint_at": "2026-09-16T10:27:13.014Z"
+    "last_checkpoint_at": "2026-09-16T10:29:29.754Z"
   }
 }
