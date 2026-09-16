@@ -2424,3 +2424,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Objet : « Your rating can make a difference ».
 - Classification : `HORS_CAMPAGNE` — email marketing Bolt sans lien avec la campagne bancaire.
 - Effet : aucun changement de séquence, de quota ou de métrique de campagne ; aucune action externe.
+
+<!-- GMAIL_WEBHOOK_1A0AB294AC32E43D -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 19 h 04
+
+- Notification Cofondateur au chômage sur deux visites de profil classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
