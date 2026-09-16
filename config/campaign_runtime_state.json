@@ -11515,7 +11515,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:29:44.155+02:00",
+  "updated_at": "2026-09-16T11:30:35.978+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -11594,7 +11594,7 @@
       "outlook": 4,
       "combined": 25
     },
-    "status": "IN_PROGRESS_AFTER_BANK-076_SENT_RECONCILIATION",
+    "status": "COMPLETED_25_NEW_INITIALS_CUMULATIVE_50_TARGET100_PARTIAL",
     "session_new_initials_confirmed": 25,
     "current_action_key": null,
     "current_action_lease_expires_at": null,
@@ -11624,6 +11624,13 @@
       "contact_id": "BANK-076",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptbAAAA",
       "confirmed_at": "2026-09-16T09:23:31Z"
-    }
+    },
+    "completed_at": "2026-09-16T11:30:35.978+02:00"
+  },
+  "email_reply_reconciliation_last": {
+    "checked_at": "2026-09-16T11:30:35.978+02:00",
+    "gmail_new_human_replies_requiring_action": 0,
+    "outlook_new_human_replies_requiring_action": 0,
+    "result": "NO_NEW_EMAIL_REPLY_TO_SEND"
   }
 }
