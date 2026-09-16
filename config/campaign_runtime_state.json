@@ -7615,6 +7615,20 @@
         "message_id": "1a0a97529c027fc4",
         "thread_id": "1a0a97529c027fc4",
         "source": "LIVE_SEND_AND_GMAIL_SENT_PROOF"
+      },
+      {
+        "channel": "gmail",
+        "contact_id": "BANK-060",
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE"
+        },
+        "lease_expires_at": "2026-09-16T11:13:47+02:00",
+        "lock_key": "BANK-060|gmail|initial_email|regis_morin@bnpparibas.com",
+        "name": "Regis Morin",
+        "recipient": "regis_morin@bnpparibas.com",
+        "reserved_at": "2026-09-16T11:03:47+02:00",
+        "sequence_step": "initial_email",
+        "status": "RESERVED"
       }
     ],
     "key_fields": [
@@ -10488,7 +10502,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:03:44+02:00",
+  "updated_at": "2026-09-16T11:03:47+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -10502,10 +10516,10 @@
       "outlook": 4,
       "combined": 21
     },
-    "current_action_key": null,
+    "current_action_key": "BANK-060|gmail|initial_email|regis_morin@bnpparibas.com",
     "status": "IN_PROGRESS",
     "session_new_initials_confirmed": 21,
-    "current_action_lease_expires_at": null,
+    "current_action_lease_expires_at": "2026-09-16T11:13:47+02:00",
     "last_initial_action": {
       "at": "2026-09-16T11:03:44+02:00",
       "contact_id": "BANK-058",
