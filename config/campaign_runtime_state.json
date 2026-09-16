@@ -7957,6 +7957,21 @@
         "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA",
         "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA",
         "source": "LIVE_SEND_AND_OUTLOOK_SENT_ITEMS_PROOF"
+      },
+      {
+        "channel": "outlook",
+        "contact_id": "BANK-072",
+        "eligibility": {
+          "rule": "NONEMPTY_VALID_FORMAT_NO_CONFIDENCE_GATE"
+        },
+        "lease_expires_at": "2026-09-16T11:29:03.633+02:00",
+        "lock_key": "BANK-072|outlook|initial_email|celine.khamly@bnpparibas.com",
+        "name": "Céline Khamly",
+        "recipient": "celine.khamly@bnpparibas.com",
+        "reserved_at": "2026-09-16T11:19:02.942+02:00",
+        "sequence_step": "initial_email",
+        "status": "RESERVED",
+        "address_slot": "Email 1"
       }
     ],
     "key_fields": [
@@ -10869,7 +10884,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T11:18:44.140+02:00",
+  "updated_at": "2026-09-16T11:19:03.633+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -10937,7 +10952,7 @@
     "updated_at": "2026-09-16T11:09:01+02:00"
   },
   "email_session_1130_current": {
-    "checked_at": "2026-09-16T11:10:31+02:00",
+    "checked_at": "2026-09-16T11:19:02.942+02:00",
     "policy_version": "2.0",
     "window_start": "2026-09-16T08:20:00+02:00",
     "window_end": "2026-09-17T08:20:00+02:00",
@@ -10950,22 +10965,7 @@
     },
     "status": "IN_PROGRESS",
     "session_new_initials_confirmed": 2,
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
-    "last_initial_action": {
-      "at": "2026-09-16T09:18:40Z",
-      "contact_id": "BANK-065",
-      "channel": "outlook",
-      "recipient": "xavier.lefort@bnpparibas.com",
-      "result": "SENT_CONFIRMED",
-      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA",
-      "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA",
-      "attachment_verified": true
-    },
-    "cumulative_initials_after_session": {
-      "gmail": 21,
-      "outlook": 6,
-      "combined": 27
-    }
+    "current_action_key": "BANK-072|outlook|initial_email|celine.khamly@bnpparibas.com",
+    "current_action_lease_expires_at": "2026-09-16T11:29:03.633+02:00"
   }
 }
