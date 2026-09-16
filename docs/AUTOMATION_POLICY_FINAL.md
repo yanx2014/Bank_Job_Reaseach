@@ -5,9 +5,9 @@
 **Entrée en vigueur : 14 septembre 2026**  
 **Fuseau : Europe/Paris**  
 **Source canonique : `docs/AUTOMATION_POLICY_FINAL.md`**  
-**Amendement : 15 septembre 2026 — redirections manuelles, demandes sortantes sans réponse et fallback `Email 2`**
+**Amendements : 15 septembre 2026 — redirections manuelles, demandes sortantes sans réponse et fallback `Email 2` ; 16 septembre 2026 — intervalle de 12 secondes et reprise immédiate après réconciliation**
 
-**Clé d’amendement : `EMAIL2_FALLBACK_2026_09_15`**
+**Clés d’amendement : `EMAIL2_FALLBACK_2026_09_15`, `PACING_12S_AND_NO_FIXED_RECOVERY_WAIT_2026_09_16`**
 
 Cette politique gouverne les automatisations Gmail, Outlook, LinkedIn, les relances, la classification des retours, la veille d’offres et la persistance GitHub du projet `yanx2014/Bank_Job_Reaseach`.
 
@@ -53,6 +53,8 @@ Un clic, une saisie ou un appel de connecteur n’est jamais une preuve d’envo
 
 Clé d’idempotence : `contact_id + channel + sequence_step + thread_id`.  
 Un résultat incertain interdit toute répétition tant que le fil ou le dossier Envoyés n’a pas été réconcilié.
+
+Lorsqu’une exécution paraît bloquée ou qu’un état global reste `IN_PROGRESS`, aucune attente fixe de dix minutes n’est imposée. Réconcilier immédiatement le dossier Envoyés du fournisseur et le verrou individuel du destinataire. Reprendre seulement si l’absence du message dans Envoyés est attestée et qu’aucune réservation individuelle active ou aucun résultat incertain n’existe. Une réservation active reste prioritaire et ne doit jamais être doublée.
 
 ## 4. Éligibilité d’un premier email
 
@@ -111,7 +113,7 @@ La croissance quotidienne est une cible de montée jusqu’à 100, pas une oblig
 
 Aucun envoi concurrent sur une même boîte. Deux automatisations ne doivent jamais envoyer simultanément.
 
-Respecter un délai minimum de **30 secondes entre deux emails sortants**, toutes boîtes et tous types d’envoi confondus. Le délai commence après la confirmation du message précédent dans Envoyés et sa persistance GitHub.
+Respecter un délai minimum de **12 secondes entre deux emails sortants**, toutes boîtes et tous types d’envoi confondus. Le délai commence après la confirmation du message précédent dans Envoyés et sa persistance GitHub.
 
 ## 6. Séquence email et relances
 
