@@ -2223,3 +2223,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Fils fournisseur contrôlés sans réponse, rebond ni doublon : 6 / 6.
 - Demandes manuelles envoyées automatiquement : 0 ; cas en revue : 1 (BANK-148).
 - Emails initiaux et quotas initiaux : inchangés.
+
+
+## 2026-09-16 15:01 — LinkedIn
+
+- Nouvelles réponses humaines classées : 1 (BANK-215).
+- Séquences multicanales fermées après réponse humaine : 1.
+- Nouvelles acceptations : 0.
+- Invitations confirmées par ce contrôle : 0.
+- Messages confirmés par ce contrôle : 0.
+- Registre autoritaire exploitable : non (`data/contacts_bancaires.csv` vide).
+- Trace : `LINKEDIN_CONTROL_20260916_150152`.
