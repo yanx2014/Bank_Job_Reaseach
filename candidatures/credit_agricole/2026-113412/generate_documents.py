@@ -1,323 +1,532 @@
 from pathlib import Path
 
-from docx import Document
-from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.oxml import OxmlElement
-from docx.oxml.ns import qn
-from docx.shared import Cm, Pt, RGBColor
+from reportlab.lib import colors
+from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT, TA_RIGHT
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
+from reportlab.lib.units import cm
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfbase import pdfmetrics
+from reportlab.platypus import (
+    HRFlowable,
+    KeepTogether,
+    Paragraph,
+    SimpleDocTemplate,
+    Spacer,
+    Table,
+    TableStyle,
+)
 
 
-OUT = Path(__file__).resolve().parent / "deliverables" / "credit_agricole_2026_113412"
+OUT = Path(__file__).resolve().parent / "output" / "pdf" / "credit_agricole_2026_113412"
 OUT.mkdir(parents=True, exist_ok=True)
 
-NAVY = RGBColor(18, 43, 70)
-TEAL = RGBColor(0, 112, 120)
-GRAY = RGBColor(70, 78, 88)
+CV_PATH = OUT / "CV_Yann_Emmanuel_Brou_Credit_Agricole_2026-113412.pdf"
+LETTER_PATH = OUT / "Lettre_Yann_Emmanuel_Brou_Credit_Agricole_2026-113412.pdf"
+
+BLACK = colors.HexColor("#111111")
+GRAY = colors.HexColor("#333333")
+
+pdfmetrics.registerFont(TTFont("FinanceSans", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
+pdfmetrics.registerFont(TTFont("FinanceSans-Bold", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"))
+pdfmetrics.registerFontFamily(
+    "FinanceSans",
+    normal="FinanceSans",
+    bold="FinanceSans-Bold",
+    italic="FinanceSans",
+    boldItalic="FinanceSans-Bold",
+)
 
 
-def set_page(doc, top, bottom, left, right):
-    section = doc.sections[0]
-    section.page_height = Cm(29.7)
-    section.page_width = Cm(21)
-    section.top_margin = Cm(top)
-    section.bottom_margin = Cm(bottom)
-    section.left_margin = Cm(left)
-    section.right_margin = Cm(right)
-    section.header_distance = Cm(0.45)
-    section.footer_distance = Cm(0.45)
+def section_heading(text, styles):
+    return [
+        Spacer(1, 3.5),
+        Paragraph(text.upper(), styles["Section"]),
+        HRFlowable(width="100%", thickness=0.8, color=BLACK, spaceBefore=1.5, spaceAfter=4),
+    ]
 
 
-def set_defaults(doc, size=9.0):
-    normal = doc.styles["Normal"]
-    normal.font.name = "Aptos"
-    normal.font.size = Pt(size)
-    normal.font.color.rgb = GRAY
-    normal.paragraph_format.space_after = Pt(1.4)
-    normal.paragraph_format.line_spacing = 1.0
-
-    for style_name in ("Title", "Subtitle", "Heading 1", "Heading 2"):
-        style = doc.styles[style_name]
-        style.font.name = "Aptos Display"
-        style.font.color.rgb = NAVY
-
-
-def add_bottom_rule(paragraph, color="007078", size="8"):
-    p_pr = paragraph._p.get_or_add_pPr()
-    borders = OxmlElement("w:pBdr")
-    bottom = OxmlElement("w:bottom")
-    bottom.set(qn("w:val"), "single")
-    bottom.set(qn("w:sz"), size)
-    bottom.set(qn("w:space"), "1")
-    bottom.set(qn("w:color"), color)
-    borders.append(bottom)
-    p_pr.append(borders)
+def role_header(company, dates, title, location, styles):
+    head = Table(
+        [[Paragraph(company.upper(), styles["Company"]), Paragraph(dates, styles["Date"]) ]],
+        colWidths=[13.7 * cm, 4.1 * cm],
+        hAlign="LEFT",
+    )
+    head.setStyle(
+        TableStyle(
+            [
+                ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                ("LEFTPADDING", (0, 0), (-1, -1), 0),
+                ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+                ("TOPPADDING", (0, 0), (-1, -1), 0),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 0),
+            ]
+        )
+    )
+    return [
+        head,
+        Paragraph(f"<b>{title}</b>  |  <i>{location}</i>", styles["Role"]),
+    ]
 
 
-def section_title(doc, text):
-    p = doc.add_paragraph()
-    p.paragraph_format.space_before = Pt(4)
-    p.paragraph_format.space_after = Pt(2)
-    r = p.add_run(text.upper())
-    r.bold = True
-    r.font.name = "Aptos Display"
-    r.font.size = Pt(9.6)
-    r.font.color.rgb = TEAL
-    add_bottom_rule(p, color="82BFC2", size="5")
+def bullet(text, styles):
+    return Paragraph(f"• {text}", styles["BulletFinance"])
 
 
-def add_role(doc, role, company, dates, location=None):
-    p = doc.add_paragraph()
-    p.paragraph_format.space_before = Pt(2)
-    p.paragraph_format.space_after = Pt(0)
-    r = p.add_run(role)
-    r.bold = True
-    r.font.size = Pt(9.1)
-    r.font.color.rgb = NAVY
-    r = p.add_run(f" — {company}")
-    r.bold = True
-    r.font.size = Pt(9.0)
-    p = doc.add_paragraph()
-    p.paragraph_format.space_after = Pt(0.4)
-    r = p.add_run(dates + (f" · {location}" if location else ""))
-    r.italic = True
-    r.font.size = Pt(7.8)
-    r.font.color.rgb = TEAL
-
-
-def add_bullet(doc, text):
-    p = doc.add_paragraph(style="List Bullet")
-    p.paragraph_format.left_indent = Cm(0.42)
-    p.paragraph_format.first_line_indent = Cm(-0.22)
-    p.paragraph_format.space_after = Pt(0.7)
-    p.paragraph_format.line_spacing = 0.98
-    p.add_run(text)
-
-
-def add_info_line(doc, label, text):
-    p = doc.add_paragraph()
-    p.paragraph_format.space_after = Pt(1)
-    r = p.add_run(label)
-    r.bold = True
-    r.font.color.rgb = NAVY
-    p.add_run(text)
-
-
-def add_metadata(doc, title, subject):
-    doc.core_properties.title = title
-    doc.core_properties.subject = subject
-    doc.core_properties.author = "Yann-Emmanuel Brou"
-    settings = doc.settings.element
-    lang = settings.find(qn("w:themeFontLang"))
-    if lang is None:
-        lang = OxmlElement("w:themeFontLang")
-        settings.append(lang)
-    lang.set(qn("w:val"), "fr-FR")
+def info_line(label, text, styles):
+    return Paragraph(f"<b>{label}</b>  {text}", styles["Info"])
 
 
 def build_cv():
-    doc = Document()
-    set_page(doc, top=0.7, bottom=0.65, left=1.15, right=1.15)
-    set_defaults(doc, size=8.45)
-
-    p = doc.add_paragraph()
-    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_after = Pt(0)
-    r = p.add_run("YANN-EMMANUEL BROU")
-    r.bold = True
-    r.font.name = "Aptos Display"
-    r.font.size = Pt(18)
-    r.font.color.rgb = NAVY
-
-    p = doc.add_paragraph()
-    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_after = Pt(2)
-    r = p.add_run("BUSINESS ANALYST  |  PILOTAGE OPÉRATIONNEL & AUTOMATISATION")
-    r.bold = True
-    r.font.size = Pt(10)
-    r.font.color.rgb = TEAL
-
-    p = doc.add_paragraph()
-    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_after = Pt(3)
-    r = p.add_run(
-        "Nanterre, Île-de-France  ·  +33 7 63 74 88 36  ·  "
-        "yann.brou222@outlook.com  ·  LinkedIn : Yann-Emmanuel Brou"
+    doc = SimpleDocTemplate(
+        str(CV_PATH),
+        pagesize=A4,
+        rightMargin=1.25 * cm,
+        leftMargin=1.25 * cm,
+        topMargin=0.8 * cm,
+        bottomMargin=0.7 * cm,
+        title="CV Yann-Emmanuel Brou - Pilotage opérationnel et processus",
+        author="Yann-Emmanuel Brou",
+        subject="Candidature Crédit Agricole CIB - Référence 2026-113412",
     )
-    r.font.size = Pt(7.7)
-    r.font.color.rgb = GRAY
-    add_bottom_rule(p, color="007078", size="9")
 
-    intro = doc.add_paragraph()
-    intro.paragraph_format.space_before = Pt(3)
-    intro.paragraph_format.space_after = Pt(3)
-    intro.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
-    r = intro.add_run(
-        "Ingénieur informatique diplômé de l’ECE Paris, j’associe analyse des besoins, "
-        "fiabilisation des données et automatisation de processus. Chez Safran, j’ai transformé "
-        "des flux issus d’Outlook, de PDF, de bases de données et de SAP en traitements et "
-        "indicateurs utiles aux équipes métier. Je souhaite mettre cette expérience industrielle "
-        "transférable au service du pilotage opérationnel et de l’amélioration continue."
+    styles = getSampleStyleSheet()
+    styles.add(
+        ParagraphStyle(
+            "NameFinance",
+            fontName="FinanceSans-Bold",
+            fontSize=18,
+            leading=20,
+            alignment=TA_CENTER,
+            textColor=BLACK,
+            spaceAfter=1,
+        )
     )
-    r.font.size = Pt(8.55)
-    r.font.color.rgb = NAVY
-
-    section_title(doc, "Expériences professionnelles")
-    add_role(doc, "Responsable stratégie — entrepreneur individuel", "Technfirms", "Oct. 2025 – Sept. 2026", "Île-de-France")
-    add_bullet(doc, "Structuré une étude de marché, une offre et des profils clients prioritaires afin d’orienter les décisions commerciales.")
-    add_bullet(doc, "Prototypé des agents IA et des automatisations métier : génération de sites, assistant vocal Vapi, qualification de signaux et agent de prise de contact.")
-
-    add_role(doc, "Data Analyst — alternance, équipe commerciale", "Safran Transmission Systems", "Oct. 2023 – Sept. 2025", "Colombes")
-    add_bullet(doc, "Analysé les besoins métiers et conçu des tableaux de bord Power BI pour le suivi des impayés, des demandes d’intervention et des réparations.")
-    add_bullet(doc, "Automatisé des flux Outlook, PDF, bases de données et SAP avec Python, VBA et Linux, en réduisant les traitements manuels.")
-    add_bullet(doc, "Contrôlé et fiabilisé des données multi-sources ; documenté les traitements et accompagné les utilisateurs dans leur appropriation.")
-    add_bullet(doc, "Étudié et mis en œuvre un traitement OCR, puis suivi la qualité des résultats et les points d’amélioration du processus.")
-
-    add_role(doc, "Ambassadeur étudiant", "ECE", "2022 – 2025", "Paris")
-    add_bullet(doc, "Présenté l’école, animé des événements et répondu avec clarté aux questions des candidats et de leurs familles.")
-
-    add_role(doc, "Assistant commercial", "OMNES Education", "2022", "Paris")
-    add_bullet(doc, "Qualifié des contacts, suivi leurs demandes et appuyé les actions de l’équipe commerciale.")
-
-    section_title(doc, "Formation")
-    add_role(doc, "Diplôme d’ingénieur — informatique, systèmes d’information et data", "ECE Paris", "2022 – 2026", "Paris")
-    add_bullet(doc, "Semestre académique à Londres ; projets en analyse de données, systèmes d’information et développement.")
-    add_info_line(doc, "Formation antérieure  ·  ", "Cycle préparatoire — ESIGELEC ; baccalauréat scientifique")
-
-    section_title(doc, "Compétences")
-    add_info_line(doc, "Pilotage & méthodes  ·  ", "Analyse des besoins, amélioration de processus, suivi d’indicateurs, coordination transverse, documentation, accompagnement des utilisateurs")
-    add_info_line(doc, "Data & automatisation  ·  ", "Python, SQL, Power BI, DAX, Power Query, Excel, VBA, Power Automate, OCR")
-    add_info_line(doc, "Systèmes  ·  ", "SAP, SharePoint, Outlook, PDF, Linux")
-    add_info_line(doc, "Langues  ·  ", "Français — langue maternelle ; anglais — B2, TOEIC 800")
-    add_info_line(doc, "Centres d’intérêt  ·  ", "Football, Jeux de société")
-
-    foot = doc.sections[0].footer.paragraphs[0]
-    foot.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    r = foot.add_run("Candidature ciblée · Crédit Agricole CIB · Réf. 2026-113412")
-    r.font.size = Pt(6.5)
-    r.font.color.rgb = GRAY
-
-    add_metadata(
-        doc,
-        "CV Yann-Emmanuel Brou — Pilotage opérationnel et automatisation",
-        "Candidature Crédit Agricole CIB — Référence 2026-113412",
+    styles.add(
+        ParagraphStyle(
+            "TargetFinance",
+            fontName="FinanceSans-Bold",
+            fontSize=9.7,
+            leading=11,
+            alignment=TA_CENTER,
+            textColor=BLACK,
+            spaceAfter=3,
+        )
     )
-    path = OUT / "CV_Yann_Emmanuel_Brou_Credit_Agricole_2026-113412.docx"
-    doc.save(path)
-    return path
+    styles.add(
+        ParagraphStyle(
+            "ContactFinance",
+            fontName="FinanceSans",
+            fontSize=8.5,
+            leading=10,
+            alignment=TA_CENTER,
+            textColor=BLACK,
+            spaceAfter=1,
+        )
+    )
+    styles.add(
+        ParagraphStyle(
+            "ProfileFinance",
+            fontName="FinanceSans",
+            fontSize=8.8,
+            leading=10.7,
+            alignment=TA_JUSTIFY,
+            textColor=BLACK,
+            spaceBefore=5,
+            spaceAfter=5,
+        )
+    )
+    styles.add(
+        ParagraphStyle(
+            "Section",
+            fontName="FinanceSans-Bold",
+            fontSize=9.8,
+            leading=11,
+            textColor=BLACK,
+            spaceAfter=0,
+        )
+    )
+    styles.add(
+        ParagraphStyle(
+            "Company",
+            fontName="FinanceSans-Bold",
+            fontSize=8.9,
+            leading=10,
+            textColor=BLACK,
+            spaceAfter=0,
+        )
+    )
+    styles.add(
+        ParagraphStyle(
+            "Date",
+            fontName="FinanceSans-Bold",
+            fontSize=7.8,
+            leading=9.2,
+            alignment=TA_RIGHT,
+            textColor=BLACK,
+            spaceAfter=0,
+        )
+    )
+    styles.add(
+        ParagraphStyle(
+            "Role",
+            fontName="FinanceSans",
+            fontSize=8.5,
+            leading=9.8,
+            textColor=BLACK,
+            spaceAfter=2.2,
+        )
+    )
+    styles.add(
+        ParagraphStyle(
+            "BulletFinance",
+            fontName="FinanceSans",
+            fontSize=8.35,
+            leading=9.65,
+            leftIndent=0.35 * cm,
+            firstLineIndent=-0.25 * cm,
+            rightIndent=0.05 * cm,
+            textColor=BLACK,
+            spaceAfter=1.7,
+        )
+    )
+    styles.add(
+        ParagraphStyle(
+            "Info",
+            fontName="FinanceSans",
+            fontSize=8.45,
+            leading=9.8,
+            textColor=BLACK,
+            spaceAfter=1.7,
+        )
+    )
+
+    story = [
+        Paragraph("YANN-EMMANUEL BROU", styles["NameFinance"]),
+        Paragraph(
+            "BUSINESS ANALYST | PILOTAGE OPÉRATIONNEL ET AMÉLIORATION DES PROCESSUS",
+            styles["TargetFinance"],
+        ),
+        Paragraph(
+            "07 63 74 88 36  |  yann.brou222@outlook.com  |  Nanterre",
+            styles["ContactFinance"],
+        ),
+        Paragraph(
+            "linkedin.com/in/yann-emmanuel-brou-502a95186",
+            styles["ContactFinance"],
+        ),
+        Paragraph(
+            "Ingénieur informatique diplômé de l’ECE Paris, orienté analyse des besoins, pilotage opérationnel et amélioration des processus. "
+            "Chez Safran Transmission Systems, j’ai automatisé des traitements, fiabilisé des données et produit des indicateurs de suivi pour des équipes métier. "
+            "Je souhaite mettre ces compétences transférables au service d’une fonction de Business Analyst au sein d’une banque de financement et d’investissement.",
+            styles["ProfileFinance"],
+        ),
+    ]
+
+    story += section_heading("Expérience professionnelle", styles)
+
+    block = role_header(
+        "Technfirms",
+        "Oct. 2025 - sept. 2026",
+        "Responsable stratégie - entrepreneur individuel",
+        "Île-de-France",
+        styles,
+    )
+    block += [
+        bullet(
+            "Mené des études de marché, défini des offres et ciblé des profils clients prioritaires afin d’orienter les décisions commerciales.",
+            styles,
+        ),
+        bullet(
+            "Prototypé des agents IA et des automatisations métier pour structurer l’information, qualifier des demandes et simplifier des tâches répétitives.",
+            styles,
+        ),
+        bullet(
+            "Conçu des parcours vocaux avec Vapi et relié les informations collectées aux outils de suivi métier.",
+            styles,
+        ),
+        Spacer(1, 2.2),
+    ]
+    story.append(KeepTogether(block))
+
+    block = role_header(
+        "Safran Transmission Systems",
+        "Oct. 2023 - sept. 2025",
+        "Data Analyst en alternance - Département commercial",
+        "Colombes",
+        styles,
+    )
+    block += [
+        bullet(
+            "Analysé les besoins métier et conçu des tableaux de bord Power BI pour suivre les impayés, les demandes d’intervention et les réparations.",
+            styles,
+        ),
+        bullet(
+            "Automatisé avec Python et VBA des traitements issus d’Outlook, de PDF, de bases de données et de SAP, avec des tâches planifiées sous Linux.",
+            styles,
+        ),
+        bullet(
+            "Fiabilisé les données, documenté les traitements et accompagné les utilisateurs dans l’adoption de solutions Power Automate, Power Apps et SharePoint.",
+            styles,
+        ),
+        bullet(
+            "Développé un traitement OCR interne ayant évité environ 10 000 € de coûts externes et facilité le traitement de documents commerciaux.",
+            styles,
+        ),
+        bullet(
+            "Classé 3e sur 19 lors d’un challenge interne après la conception d’un assistant de recherche documentaire fondé sur une API LLM.",
+            styles,
+        ),
+        Spacer(1, 2.2),
+    ]
+    story.append(KeepTogether(block))
+
+    block = role_header(
+        "ECE Paris",
+        "Oct. 2023 - juil. 2024",
+        "Ambassadeur étudiant",
+        "Paris",
+        styles,
+    )
+    block += [
+        bullet(
+            "Représenté l’école lors d’événements et renseigné les visiteurs et futurs étudiants sur les formations.",
+            styles,
+        ),
+        Spacer(1, 2.2),
+    ]
+    story.append(KeepTogether(block))
+
+    block = role_header(
+        "OMNES Education",
+        "Juil. - sept. 2023",
+        "Assistant commercial",
+        "Paris",
+        styles,
+    )
+    block += [
+        bullet(
+            "Renseigné et accompagné des étudiants dans le choix de leur parcours, puis assuré le suivi de leurs demandes au sein du centre d’appels.",
+            styles,
+        )
+    ]
+    story.append(KeepTogether(block))
+
+    story += section_heading("Formation", styles)
+    block = role_header(
+        "ECE Paris",
+        "Sept. 2022 - avr. 2026",
+        "Diplôme d’ingénieur en informatique - Systèmes d’information et cybersécurité",
+        "Paris",
+        styles,
+    )
+    story.append(KeepTogether(block))
+    story.append(
+        KeepTogether(
+            role_header(
+                "OMNES Education London School",
+                "Janv. - avr. 2023",
+                "Semestre international - Computer Engineering",
+                "Londres",
+                styles,
+            )
+        )
+    )
+    story.append(
+        KeepTogether(
+            role_header(
+                "ESIGELEC",
+                "2020 - 2022",
+                "Cycle préparatoire intégré - Top 10 % d’une promotion de 250 élèves",
+                "Rouen",
+                styles,
+            )
+        )
+    )
+
+    story += section_heading("Compétences", styles)
+    story += [
+        info_line(
+            "Pilotage et processus",
+            "Analyse des besoins, amélioration de processus, suivi d’indicateurs, documentation, accompagnement des utilisateurs",
+            styles,
+        ),
+        info_line(
+            "Data et reporting",
+            "Python, SQL, Power BI, DAX, Excel, VBA, Power Query, SAP, OCR",
+            styles,
+        ),
+        info_line(
+            "Automatisation",
+            "Power Automate, Power Apps, SharePoint, API OpenAI, Vapi, API REST",
+            styles,
+        ),
+    ]
+
+    story += section_heading("Informations complémentaires", styles)
+    story += [
+        info_line(
+            "Qualités",
+            "Rigueur, organisation, autonomie, travail d’équipe, communication, capacité d’analyse et de synthèse",
+            styles,
+        ),
+        info_line("Langues", "Français langue maternelle ; anglais B2 - TOEIC 800", styles),
+        info_line("Centres d’intérêt", "Football, Jeux de société", styles),
+    ]
+
+    doc.build(story)
 
 
 def build_letter():
-    doc = Document()
-    set_page(doc, top=1.25, bottom=1.15, left=1.75, right=1.75)
-    set_defaults(doc, size=10.0)
-
-    p = doc.add_paragraph()
-    p.paragraph_format.space_after = Pt(0)
-    r = p.add_run("YANN-EMMANUEL BROU")
-    r.bold = True
-    r.font.name = "Aptos Display"
-    r.font.size = Pt(16)
-    r.font.color.rgb = NAVY
-    p = doc.add_paragraph("Ingénieur informatique — data, processus et automatisation")
-    p.paragraph_format.space_after = Pt(1)
-    p.runs[0].font.size = Pt(9)
-    p.runs[0].font.color.rgb = TEAL
-    p = doc.add_paragraph(
-        "Nanterre, Île-de-France · +33 7 63 74 88 36 · yann.brou222@outlook.com"
+    doc = SimpleDocTemplate(
+        str(LETTER_PATH),
+        pagesize=A4,
+        rightMargin=1.8 * cm,
+        leftMargin=1.8 * cm,
+        topMargin=1.35 * cm,
+        bottomMargin=1.25 * cm,
+        title="Lettre de motivation Yann-Emmanuel Brou - Crédit Agricole CIB",
+        author="Yann-Emmanuel Brou",
+        subject="Analyste COO - Pilotage Opérationnel & Réglementaire CASH - 2026-113412",
     )
-    p.paragraph_format.space_after = Pt(8)
-    p.runs[0].font.size = Pt(8.5)
-    add_bottom_rule(p, color="007078", size="8")
 
-    p = doc.add_paragraph()
-    p.paragraph_format.space_before = Pt(8)
-    p.paragraph_format.space_after = Pt(0)
-    r = p.add_run("Crédit Agricole CIB")
-    r.bold = True
-    r.font.color.rgb = NAVY
-    p = doc.add_paragraph("Global Markets Division — COO Office\nCASH COO Transversal Team\nMontrouge")
-    p.paragraph_format.space_after = Pt(7)
-
-    p = doc.add_paragraph("Nanterre, le 16 septembre 2026")
-    p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-    p.paragraph_format.space_after = Pt(8)
-
-    p = doc.add_paragraph()
-    p.paragraph_format.space_after = Pt(9)
-    r = p.add_run(
-        "Objet : Candidature — Analyste COO – Pilotage Opérationnel & Réglementaire CASH — "
-        "Yann-Emmanuel BROU\nRéférence : 2026-113412"
+    styles = getSampleStyleSheet()
+    styles.add(
+        ParagraphStyle(
+            "LetterName",
+            fontName="FinanceSans-Bold",
+            fontSize=15,
+            leading=17,
+            textColor=BLACK,
+            spaceAfter=2,
+        )
     )
-    r.bold = True
-    r.font.size = Pt(9.2)
-    r.font.color.rgb = NAVY
-    add_bottom_rule(p, color="007078", size="6")
+    styles.add(
+        ParagraphStyle(
+            "LetterContact",
+            fontName="FinanceSans",
+            fontSize=9.2,
+            leading=11.5,
+            textColor=BLACK,
+            spaceAfter=0,
+        )
+    )
+    styles.add(
+        ParagraphStyle(
+            "LetterBody",
+            fontName="FinanceSans",
+            fontSize=10.25,
+            leading=13.1,
+            alignment=TA_JUSTIFY,
+            textColor=BLACK,
+            spaceAfter=9,
+        )
+    )
+    styles.add(
+        ParagraphStyle(
+            "LetterLeft",
+            fontName="FinanceSans",
+            fontSize=10.2,
+            leading=12.5,
+            alignment=TA_LEFT,
+            textColor=BLACK,
+        )
+    )
+    styles.add(
+        ParagraphStyle(
+            "LetterRight",
+            fontName="FinanceSans",
+            fontSize=10.2,
+            leading=12.5,
+            alignment=TA_RIGHT,
+            textColor=BLACK,
+        )
+    )
+    styles.add(
+        ParagraphStyle(
+            "LetterObject",
+            fontName="FinanceSans-Bold",
+            fontSize=10.1,
+            leading=12.2,
+            textColor=BLACK,
+            spaceAfter=11,
+        )
+    )
 
-    p = doc.add_paragraph("Madame, Monsieur,")
-    p.paragraph_format.space_after = Pt(8)
+    header = Table(
+        [
+            [
+                Paragraph(
+                    "<b>YANN-EMMANUEL BROU</b><br/>Nanterre, Île-de-France<br/>07 63 74 88 36<br/>yann.brou222@outlook.com",
+                    styles["LetterContact"],
+                ),
+                Paragraph(
+                    "<b>Crédit Agricole CIB</b><br/>Global Markets Division - COO Office<br/>CASH COO Transversal Team<br/>Montrouge",
+                    styles["LetterRight"],
+                ),
+            ]
+        ],
+        colWidths=[8.6 * cm, 8.8 * cm],
+        hAlign="LEFT",
+    )
+    header.setStyle(
+        TableStyle(
+            [
+                ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                ("LEFTPADDING", (0, 0), (-1, -1), 0),
+                ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+                ("TOPPADDING", (0, 0), (-1, -1), 0),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 0),
+            ]
+        )
+    )
 
-    paragraphs = [
-        (
-            "Au sein de Global Markets Division, la CASH COO Transversal Team accompagne le management "
-            "dans la mise en œuvre des règles et procédures, le pilotage des risques opérationnels et "
-            "réglementaires ainsi que l’optimisation des processus. Le poste relie les équipes de vente, "
-            "de trading, d’opérations et de conformité autour d’enjeux concrets : préparer les instances, "
-            "suivre les plans d’action et améliorer la fiabilité du support apporté à CASH et à ses clients. "
-            "Cette dimension transversale et opérationnelle donne un rôle direct à l’analyse et à l’amélioration continue."
+    story = [
+        header,
+        Spacer(1, 17),
+        Paragraph("Nanterre, le 16 septembre 2026", styles["LetterRight"]),
+        Spacer(1, 13),
+        Paragraph(
+            "Objet : Candidature - Analyste COO - Pilotage Opérationnel &amp; Réglementaire CASH - Réf. 2026-113412",
+            styles["LetterObject"],
         ),
-        (
-            "Ingénieur informatique diplômé de l’ECE Paris, j’ai développé chez Safran une expérience de "
-            "terrain en analyse de besoins, fiabilisation des données et automatisation. Dans un environnement "
-            "industriel exigeant, j’ai conçu des tableaux de bord Power BI pour suivre les impayés, les demandes "
-            "d’intervention et les réparations. J’ai également automatisé avec Python et VBA des flux issus "
-            "d’Outlook, de PDF, de bases de données et de SAP. Ces projets m’ont appris à travailler avec des "
-            "interlocuteurs métier, à documenter les traitements, à contrôler la qualité des résultats et à "
-            "accompagner les utilisateurs lors de la mise en place de nouvelles solutions."
+        Paragraph("Madame, Monsieur,", styles["LetterLeft"]),
+        Spacer(1, 9),
+        Paragraph(
+            "Crédit Agricole CIB accompagne les grandes entreprises et les institutions financières dans leur développement et le financement de leurs projets. "
+            "Au sein de sa Global Markets Division, présente sur les principaux marchés internationaux, la CASH COO Transversal Team soutient le management sur les règles et procédures, les risques opérationnels et réglementaires ainsi que l’optimisation des processus. "
+            "La dimension transverse de cette équipe, entre Vente, Trading, Opérations et Conformité, ainsi que la place donnée à l’amélioration continue et à l’automatisation retiennent particulièrement mon attention.",
+            styles["LetterBody"],
         ),
-        (
-            "Je mettrai ces acquis au service du suivi opérationnel de CASH : structurer des indicateurs et des "
-            "plans d’action, préparer des supports clairs, identifier les tâches automatisables et coordonner les "
-            "contributions des parties prenantes. Ma formation technique et mon expérience des processus me "
-            "permettront de contribuer rapidement sur les volets data, organisation et amélioration continue, "
-            "tout en approfondissant le cadre propre aux activités de marché et à leurs exigences réglementaires. "
-            "Je vous propose un échange de quinze minutes pour discuter des priorités de l’équipe et de la contribution "
-            "que je peux apporter."
+        Paragraph(
+            "Ingénieur informatique diplômé de l’ECE Paris, j’ai acquis chez Safran Transmission Systems une expérience concrète de l’analyse des besoins, de la fiabilisation des données et de l’automatisation de processus. "
+            "Dans cet environnement industriel exigeant, j’ai conçu des tableaux de bord Power BI pour suivre les impayés, les demandes d’intervention et les réparations. "
+            "J’ai également automatisé avec Python et VBA des traitements issus d’Outlook, de PDF, de bases de données et de SAP. "
+            "Ces réalisations m’ont appris à travailler avec des interlocuteurs métier, à documenter les traitements, à contrôler la qualité des résultats et à accompagner les utilisateurs.",
+            styles["LetterBody"],
         ),
+        Paragraph(
+            "Au sein de la CASH COO Transversal Team, je peux mettre ces compétences au service du suivi opérationnel : structurer des indicateurs et des plans d’action, préparer des supports synthétiques, repérer les tâches automatisables et faciliter la coordination entre les parties prenantes. "
+            "Ma double lecture métier et technique me permettra de contribuer sur les volets organisation, données et amélioration des processus, tout en approfondissant rapidement ma connaissance des activités de marché et de leur cadre réglementaire.",
+            styles["LetterBody"],
+        ),
+        Paragraph(
+            "Je vous propose un entretien afin d’échanger sur les priorités de l’équipe et sur la contribution que je peux apporter à ses missions.",
+            styles["LetterBody"],
+        ),
+        Paragraph(
+            "Je vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées.",
+            styles["LetterLeft"],
+        ),
+        Spacer(1, 17),
+        Paragraph("<b>Yann-Emmanuel Brou</b>", styles["LetterLeft"]),
     ]
-    for text in paragraphs:
-        p = doc.add_paragraph(text)
-        p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
-        p.paragraph_format.space_after = Pt(8)
-        p.paragraph_format.line_spacing = 1.05
 
-    p = doc.add_paragraph(
-        "Je vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées."
-    )
-    p.paragraph_format.space_before = Pt(1)
-    p.paragraph_format.space_after = Pt(12)
-
-    p = doc.add_paragraph()
-    r = p.add_run("Yann-Emmanuel Brou")
-    r.bold = True
-    r.font.size = Pt(11)
-    r.font.color.rgb = NAVY
-
-    foot = doc.sections[0].footer.paragraphs[0]
-    foot.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    r = foot.add_run("Candidature personnalisée · Crédit Agricole CIB · Réf. 2026-113412")
-    r.font.size = Pt(7)
-    r.font.color.rgb = GRAY
-
-    add_metadata(
-        doc,
-        "Lettre de motivation Yann-Emmanuel Brou — Crédit Agricole CIB",
-        "Analyste COO — Pilotage Opérationnel & Réglementaire CASH — 2026-113412",
-    )
-    path = OUT / "Lettre_Yann_Emmanuel_Brou_Credit_Agricole_2026-113412.docx"
-    doc.save(path)
-    return path
+    doc.build(story)
 
 
 if __name__ == "__main__":
-    print(build_cv())
-    print(build_letter())
+    build_cv()
+    build_letter()
+    print(CV_PATH)
+    print(LETTER_PATH)
