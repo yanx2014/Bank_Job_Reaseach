@@ -2864,6 +2864,16 @@
         "message_id": "1a0a962f583ad8a4",
         "thread_id": "1a0a962f583ad8a4",
         "sent_folder_confirmed": true
+      },
+      {
+        "contact_id": "BANK-085",
+        "channel": "gmail",
+        "email": "luke.hill@bnpparibas.com",
+        "lock_key": "BANK-085|gmail|email2_fallback|luke.hill@bnpparibas.com",
+        "sequence_step": "email2_fallback",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-16T10:44:28+02:00",
+        "lease_expires_at": "2026-09-16T10:54:28+02:00"
       }
     ],
     "email_followups": [
@@ -9345,7 +9355,7 @@
       "sent_folder_confirmed": true
     },
     {
-      "attempts": 0,
+      "attempts": 1,
       "channel": "gmail",
       "confidence": "Forte",
       "contact_id": "BANK-085",
@@ -9364,7 +9374,9 @@
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Luke Hill",
       "pattern": "first.last",
-      "status": "EMAIL2_READY_LINKEDIN_CONTINUES"
+      "status": "RESERVED",
+      "reserved_at": "2026-09-16T10:44:28+02:00",
+      "lease_expires_at": "2026-09-16T10:54:28+02:00"
     },
     {
       "attempts": 0,
@@ -9688,7 +9700,7 @@
     "refusal_thank_you_sent_outlook": 2,
     "unique_contacts_approached": 100
   },
-  "updated_at": "2026-09-16T10:43:51+02:00",
+  "updated_at": "2026-09-16T10:44:28+02:00",
   "version": "2.0",
   "email_session_1030_current": {
     "checked_at": "2026-09-16T10:29:00+02:00",
@@ -9702,9 +9714,9 @@
       "outlook": 0,
       "combined": 10
     },
-    "current_action_key": null,
-    "status": "IN_PROGRESS",
+    "current_action_key": "BANK-085|gmail|email2_fallback|luke.hill@bnpparibas.com",
+    "status": "EMAIL2_RESERVED",
     "session_new_initials_confirmed": 10,
-    "current_action_lease_expires_at": null
+    "current_action_lease_expires_at": "2026-09-16T10:54:28+02:00"
   }
 }
