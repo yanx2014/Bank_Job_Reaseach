@@ -2622,3 +2622,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Digest automatique Reddit classé `HORS_CAMPAGNE` et catégorie Outlook appliquée.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune réponse ni autre action sortante.
+
+<!-- GMAIL_WEBHOOK_1A0ABC1AD13E5EC6 -->
+### Événement Gmail hors campagne — 16 septembre 2026 à 21 h 46
+
+- Newsletter sportive automatique CBS Sports classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
+
