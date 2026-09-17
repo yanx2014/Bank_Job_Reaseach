@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9124691",
-    "gmail_last_processed_message_id": "1a0b07da8d3c7c39",
+    "gmail_last_processed_history_id": "9124721",
+    "gmail_last_processed_message_id": "1a0b090df63a2092",
     "linkedin_last_reconciled_at": "2026-09-17T17:23:05+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEDAAAA",
     "outlook_last_processed_received_at": "2026-09-17T12:57:48Z",
@@ -4915,29 +4915,29 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T19:50:37+02:00",
+    "checked_at": "2026-09-17T20:11:37+02:00",
     "event_count": 1,
-    "latest_message_id": "1a0b07da8d3c7c39",
-    "latest_thread_id": "1a0b07da8d3c7c39",
-    "latest_history_id": "9124691",
+    "latest_message_id": "1a0b090df63a2092",
+    "latest_thread_id": "1a0b090df63a2092",
+    "latest_history_id": "9124721",
     "permanent_bounces": 0,
     "outside_campaign": 1,
     "human_replies": 0
   },
   "gmail_returns_last_event": {
     "classification": "HORS_CAMPAGNE",
-    "classified_at": "2026-09-17T19:50:37+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b07da8d3c7c39:message_added",
+    "classified_at": "2026-09-17T20:11:37+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b090df63a2092:message_added",
     "external_action": "LABEL_APPLIED_AND_MARKED_READ",
-    "idempotency_key": "gmail|outside_campaign|1a0b07da8d3c7c39|1a0b07da8d3c7c39",
-    "message_id": "1a0b07da8d3c7c39",
-    "thread_id": "1a0b07da8d3c7c39",
-    "observed_at": "2026-09-17T17:50:27.186607Z",
-    "source_history_id": "9124691",
-    "provider_history_id": "9124691",
-    "reason": "Email promotionnel automatique de Jean & Jody / Liberty Webi annonçant un live, sans lien avec une réponse, une absence ou un rebond de la campagne de prospection bancaire.",
+    "idempotency_key": "gmail|outside_campaign|1a0b090df63a2092|1a0b090df63a2092",
+    "message_id": "1a0b090df63a2092",
+    "thread_id": "1a0b090df63a2092",
+    "observed_at": "2026-09-17T18:11:26.686188Z",
+    "source_history_id": "9124721",
+    "provider_history_id": "9124721",
+    "reason": "Email promotionnel automatique de Jean & Jody / Liberty Webi annonçant le live final Momentum, sans lien avec une réponse, une absence ou un rebond de la campagne de prospection bancaire.",
     "sender": "Jean & Jody <momentum@libertywebi.com>",
-    "subject": "🔴 on est en LIVE",
+    "subject": "(urgent) on balance TOUT maintenant",
     "sequence_effect": "NONE",
     "gmail_label": "Campagne/Hors campagne",
     "gmail_label_applied": true,
@@ -7701,6 +7701,29 @@
         "SPAM",
         "CATEGORY_UPDATES"
       ]
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T20:11:37+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b090df63a2092:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b090df63a2092|1a0b090df63a2092",
+      "message_id": "1a0b090df63a2092",
+      "thread_id": "1a0b090df63a2092",
+      "observed_at": "2026-09-17T18:11:26.686188Z",
+      "source_history_id": "9124721",
+      "provider_history_id": "9124721",
+      "reason": "Email promotionnel automatique de Jean & Jody / Liberty Webi annonçant le live final Momentum, sans lien avec une réponse, une absence ou un rebond de la campagne de prospection bancaire.",
+      "sender": "Jean & Jody <momentum@libertywebi.com>",
+      "subject": "(urgent) on balance TOUT maintenant",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "SPAM",
+        "CATEGORY_UPDATES"
+      ]
     }
   ],
   "gmail_webhook_events_processed": [
@@ -10429,15 +10452,38 @@
         "SPAM",
         "CATEGORY_UPDATES"
       ]
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T20:11:37+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b090df63a2092:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b090df63a2092|1a0b090df63a2092",
+      "message_id": "1a0b090df63a2092",
+      "thread_id": "1a0b090df63a2092",
+      "observed_at": "2026-09-17T18:11:26.686188Z",
+      "source_history_id": "9124721",
+      "provider_history_id": "9124721",
+      "reason": "Email promotionnel automatique de Jean & Jody / Liberty Webi annonçant le live final Momentum, sans lien avec une réponse, une absence ou un rebond de la campagne de prospection bancaire.",
+      "sender": "Jean & Jody <momentum@libertywebi.com>",
+      "subject": "(urgent) on balance TOUT maintenant",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "SPAM",
+        "CATEGORY_UPDATES"
+      ]
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T19:50:37+02:00",
+    "checked_at": "2026-09-17T20:11:37+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b07da8d3c7c39:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b090df63a2092:message_added",
     "manual_action_required": false,
-    "message_id": "1a0b07da8d3c7c39",
-    "thread_id": "1a0b07da8d3c7c39",
+    "message_id": "1a0b090df63a2092",
+    "thread_id": "1a0b090df63a2092",
     "result": "CLASSIFIED_LABELED_AND_PERSISTED",
     "summary": {
       "events": 1,
@@ -31562,7 +31608,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 2
   },
-  "updated_at": "2026-09-17T19:50:37+02:00",
+  "updated_at": "2026-09-17T20:11:37+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
