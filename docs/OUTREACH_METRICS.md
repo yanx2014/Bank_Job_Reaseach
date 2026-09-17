@@ -2842,3 +2842,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nature : newsletter automatique Medium Daily Digest.
 - Effet sur les séquences et les métriques de campagne : aucun.
 - Action externe : aucune.
+
+<!-- GMAIL_WEBHOOK_20260917_074225 -->
+## Événement Gmail — 17 septembre 2026 à 07 h 42
+
+- Message : `1a0ade2fdd38ca55`.
+- Classification : `HORS_CAMPAGNE`.
+- Nature : newsletter automatique hebdomadaire de Tekkit.
+- Effet sur les séquences et les métriques de campagne : aucun.
+- Action externe : aucune.
