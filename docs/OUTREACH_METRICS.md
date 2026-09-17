@@ -3212,3 +3212,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - 1 message examiné et classé **hors campagne** : promotion automatique Netflix.
 - Réponses humaines : **0** ; rebonds permanents ou temporaires : **0** ; file LinkedIn : **aucun changement**.
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu. Aucun email ni réponse automatique envoyé.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 13 h 01
+
+<!-- GMAIL_EVENT_20260917_130146_1a0af074c0db178b -->
+
+- 1 message examiné et classé **hors campagne** : newsletter d’actualité KPRC 2.
+- Réponses humaines : **0** ; rebonds permanents ou temporaires : **0** ; file LinkedIn : **aucun changement**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu. Aucun email ni réponse automatique envoyé.
