@@ -3301,3 +3301,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
 - Commit état : `eca1d048b583b9ba6bf69e3679dc77cf7ea0913c` ; blob : `50a1934e121c0d7b6a36ef1cd88dd423653d17dd`.
 - Commit métriques : `b1c95d8bbdb357d16f14c6b73706861a635d5979` ; blob : `286a7bd4c3a86dea011a072cf25907b0ef3b7ff1`.
+
+<!-- GMAIL_WEBHOOK_20260917_081437 -->
+## 2026-09-17 08:14 Europe/Paris — webhook Gmail hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae006f096a357:message_added`.
+- Message et fil : `1a0ae006f096a357` ; historique fournisseur : `9114764`.
+- Expéditeur : `Emplois Glassdoor <noreply@glassdoor.com>`.
+- Objet : « Nouveaux emplois pour Paris. Postulez maintenant. ».
+- Preuve fournisseur : alerte emploi automatique Glassdoor, classée `CATEGORY_UPDATES` par Gmail, sans lien avec un fil de prospection.
+- Classification : `HORS_CAMPAGNE`.
+- Déduplication : événement, message, fil et clé `gmail|outside_campaign|1a0ae006f096a357|1a0ae006f096a357` absents avant écriture.
+- Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
+- Commit état : `2bdb7257aa23ba4e7d192e11aa56239587f5b821` ; blob : `ede545f75293a88d90396a944366a607bf4347c6`.
+- Commit métriques : `ab11e525d89c72f1411d680313ace60455c16387` ; blob : `1629756e2dee2416f876457ca19682f6d3627586`.
