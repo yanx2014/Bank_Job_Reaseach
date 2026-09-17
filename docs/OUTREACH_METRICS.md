@@ -3100,3 +3100,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Échec technique vérifié : **1** nouveau run CSV → Excel, sixième occurrence consécutive avec la même cause
 - Réponses humaines / rebonds / actions sortantes : **0 / 0 / 0**
 - Effet sur les séquences, quotas et file LinkedIn : **aucun**
+
+
+<!-- GMAIL_WEBHOOK_20260917_115227_SYNC_FAILURE -->
+### Gmail webhook — 17 septembre 2026, 11:52 CEST
+
+- Événements traités / hors campagne : **1 / 1**
+- Échec technique vérifié : **1** nouveau run CSV → Excel, septième occurrence consécutive avec la même cause
+- Réponses humaines / rebonds / actions sortantes : **0 / 0 / 0**
+- Effet sur les séquences, quotas et file LinkedIn : **aucun**
