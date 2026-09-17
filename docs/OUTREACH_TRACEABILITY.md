@@ -4526,3 +4526,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Report conservé : 4 ouvertures et 4 FU1 au prochain contrôle autorisé, le 18 septembre 2026 à 08 h 30.
 - Invitations : aucune nouvelle invitation autorisée après la limite du 17 septembre à 17 h 30.
 - Persistance : état `b9347d254a1a72493e5339cc8974fc7b1ba31fc3`, métriques `3be45e6366ae28fd40138a620dc955d21ab0c8df`.
+
+## Événement Gmail 1a0b148e1a4a90f2
+
+- Traité à : `2026-09-17T23:32:36+02:00`.
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b148e1a4a90f2:message_added`.
+- Message / fil : `1a0b148e1a4a90f2` / `1a0b148e1a4a90f2`.
+- History ID source : `9125455`.
+- Expéditeur : `LinkedIn <updates-noreply@linkedin.com>`.
+- Objet : `Coopérative U PDG recently posted`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : notification automatique LinkedIn concernant une publication du PDG de Coopérative U, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b148e1a4a90f2|1a0b148e1a4a90f2`.
+- Preuve fournisseur avant action : `INBOX`, `CATEGORY_UPDATES`, `UNREAD`.
+- Action vérifiée : libellé `Campagne/Hors campagne` appliqué (`Label_5`) et `UNREAD` retiré ; état final `INBOX`, `CATEGORY_UPDATES`, `Label_5`.
+- Effet de séquence : aucun ; aucune file créée ; aucun envoi.
+- Persistance : état `c5efc542c7d652dda403b6d7562e968c9c58095c`, métriques `7ec89b3534aabf1e01d8a7b8dcc410514c5a749d`.
