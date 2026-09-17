@@ -3753,3 +3753,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Newsletter de fitness et nutrition sans lien avec la campagne bancaire.
 - Gmail : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, un quota ou la file LinkedIn ; aucune réponse envoyée.
+
+
+## Contrôle LinkedIn — 2026-09-17T12:14:44+02:00
+
+<!-- LINKEDIN_CONTROL_20260917_121444 -->
+
+- Politique, état et modèles relus sur `main` avant contrôle ; session LinkedIn authentifiée.
+- Réponses humaines : aucune nouvelle réponse de campagne. Acceptations : aucune nouvelle acceptation nécessitant un premier message ; les connexions de campagne les plus récentes ont déjà un message initial confirmé.
+- FU1 vérifiées dans leurs fils exacts, sans réponse humaine ni relance déjà envoyée : BANK-206 — Anouar KOUROUT ; BANK-213 — Divyanshu Gupta ; BANK-175 — Mohamed YAKOUBOU ; BANK-235 — Sonia IMREK.
+- Invitations sans note vérifiées sur les profils exacts après échec permanent Email 1 puis Email 2 : BANK-398 — Younes CHIBOUB ; BANK-397 — Yannis BIDEAU ; BANK-392 — Stéphanie SALVIN ; BANK-387 — Rihab BAKKALI KASMI ; BANK-385 — Raphael Samama ; BANK-382 — Paulin kamhoua ; BANK-381 — Omayma BEN ABOUBOU ; BANK-379 — Nakani CAMARA ; BANK-373 — Melika KHELIL ; BANK-386 — Ricardo H. ; BANK-394 — Vanessa FONSECA ; BANK-399 — Zakaria El Jedoui.
+- Preuve fournisseur : l’action « Se connecter » est disponible directement ou dans le menu « Plus » pour les 12 profils ; aucun état « En attente » et aucune relation de premier niveau n’ont été observés.
+- Aucun texte saisi, aucune relance envoyée et aucune invitation envoyée. L’action représentative exige une confirmation au moment de l’envoi ; statut : `READY_AWAITING_ACTION_TIME_CONFIRMATION`.
