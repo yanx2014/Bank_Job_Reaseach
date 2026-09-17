@@ -4542,3 +4542,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action vérifiée : libellé `Campagne/Hors campagne` appliqué (`Label_5`) et `UNREAD` retiré ; état final `INBOX`, `CATEGORY_UPDATES`, `Label_5`.
 - Effet de séquence : aucun ; aucune file créée ; aucun envoi.
 - Persistance : état `c5efc542c7d652dda403b6d7562e968c9c58095c`, métriques `7ec89b3534aabf1e01d8a7b8dcc410514c5a749d`.
+
+## Événement Gmail 1a0b172a769cb5f0
+
+- Traité à : `2026-09-18T00:18:15+02:00`.
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b172a769cb5f0:message_added`.
+- Message / fil : `1a0b172a769cb5f0` / `1a0b172a769cb5f0`.
+- History ID source : `9125642`.
+- Expéditeur : `Call of Duty <callofduty@comms.activision.com>`.
+- Objet : `Everything Has Led Here. Prepare for Modern Warfare 4.`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : email promotionnel automatique Call of Duty / Activision annonçant Modern Warfare 4, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b172a769cb5f0|1a0b172a769cb5f0`.
+- Preuve fournisseur avant action : `INBOX`, `CATEGORY_PROMOTIONS`, `UNREAD`.
+- Action vérifiée : libellé `Campagne/Hors campagne` appliqué (`Label_5`) et `UNREAD` retiré ; état final `INBOX`, `CATEGORY_PROMOTIONS`, `Label_5`.
+- Effet de séquence : aucun ; aucune file créée ; aucun envoi.
+- Persistance : état `e8fab2dc8443d9d2357c3ee56c8f01e1dc38eec8`, métriques `59191d1feec2d34f5f9cac26914282a85db9c931`.
