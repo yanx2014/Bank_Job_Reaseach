@@ -4255,3 +4255,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `22078caea6f44a45b9365ff1c008bcceb7be2b5c`, métriques `d8d8091cd168288e26620a410ad9df4f0ff3260e`.
+
+
+## GMAIL_WEBHOOK_20260917_185555_1a0b04b967977bf9
+
+- Traité à : 2026-09-17T18:55:55+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b04b967977bf9:message_added`
+- Message / fil : `1a0b04b967977bf9` / `1a0b04b967977bf9`
+- Historique fournisseur : `9124478`
+- Expéditeur : David at How To Beast <david@howtobeast.com>
+- Objet : this is the end
+- Classification : **HORS_CAMPAGNE**
+- Motif : Newsletter automatique annonçant une vidéo personnelle, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b04b967977bf9|1a0b04b967977bf9`
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `7019facf35ff063d13e62d397cb255061c14637c`, métriques `a16eeae9c27ff2b8beac63646632be3b7bcec18d`.
