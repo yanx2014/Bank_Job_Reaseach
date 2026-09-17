@@ -2728,3 +2728,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Email promotionnel Liberty Webi classé `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+
+<!-- LINKEDIN_CONTROL_20260917_021554 -->
+### Contrôle LinkedIn — 17 septembre 2026 à 02 h 15
+
+- Nouvelle réponse humaine : **0**.
+- Nouvelle acceptation de campagne : **0**.
+- Actions externes : **0**, hors créneau d’action.
+- **4 FU1** restent dédupliquées pour 08 h 30 : BANK‑206, BANK‑213, BANK‑175 et BANK‑235.
+- **12 invitations** restent dans la file autorisée, sans envoi ni nouveau doublon.
