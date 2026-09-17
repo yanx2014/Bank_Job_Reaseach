@@ -3820,3 +3820,16 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Classification : `HORS_CAMPAGNE`. Motif : newsletter d’actualité locale de Houston, sans relation avec les contacts ou séquences de la campagne bancaire.
 - Déduplication : clé `gmail|outside_campaign|1a0af074c0db178b|1a0af074c0db178b`, absente avant traitement.
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et libellé `UNREAD` retiré. Aucun message envoyé, aucune séquence arrêtée ou créée, aucune file LinkedIn modifiée.
+
+
+## LINKEDIN_CONTROL_20260917_131452
+
+- Contrôle effectué le 17 septembre 2026 à 13:20 Europe/Paris avec une session LinkedIn authentifiée.
+- Messagerie : aucune nouvelle réponse humaine de campagne ; seul un message sponsorisé était non lu.
+- Relations récentes : aucune nouvelle acceptation de campagne après le 15 septembre 2026.
+- FU1 dues : BANK-206, BANK-213, BANK-175 et BANK-235 restent sans réponse humaine et sans FU1 visible ; aucune relance envoyée pendant ce contrôle.
+- Réconciliation des invitations : LinkedIn affiche l’état `En attente` pour BANK-398, BANK-397, BANK-392, BANK-387, BANK-385, BANK-382, BANK-381, BANK-379, BANK-373, BANK-394 et BANK-399. La liste des invitations envoyées expose dix de ces profils avec des temps relatifs de 1 à 5 minutes ; le profil exact de BANK-399 expose aussi `En attente`. L’heure exacte n’a pas été inventée.
+- BANK-386 (Ricardo H.) ne possède pas de preuve fournisseur confirmant une invitation envoyée et reste dans la file prête.
+- Aucune action externe effectuée par cette exécution planifiée.
+- Les quatre FU1 et l’invitation BANK-386 restent en attente d’une confirmation au moment de l’action.
+- Persistance d’état : commit `09b08214614796329132b235a9a33d8a471fff16`.
