@@ -1311,10 +1311,10 @@
     "thread_id": "1a094d0c02faaa32"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-17T09:45:27.931+02:00",
+    "checked_at": "2026-09-17T10:23:13.079+02:00",
     "policy_version": "2.0",
     "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
-    "trace_id": "EMAIL_FOLLOWUP_20260917_0945",
+    "trace_id": "EMAIL_FOLLOWUP_20260917_1022",
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
@@ -1325,18 +1325,18 @@
     "next_due_at": "2026-09-18T16:01:02+02:00",
     "reconciliation": {
       "gmail_checked": true,
+      "gmail_latest_message_id": "1a0ae580977d0b76",
       "gmail_new_human_replies_after_cursor": 0,
       "outlook_checked": true,
       "outlook_latest_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
-      "outlook_new_messages_after_cursor": 1,
-      "outlook_human_replies": 1,
-      "outlook_redirections_manual_required": 1,
+      "outlook_provider_inclusive_cursor_duplicate_ignored": true,
+      "outlook_new_messages_after_cursor": 0,
       "sent_folders_checked": true
     },
     "registry_path": "data/contacts_bancaires.csv",
-    "registry_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
+    "registry_sha": "c7ce05a21fb3e61c89ca5ac227e34f6547d815ba",
     "registry_status": "CONNECTOR_CONTENT_EMPTY_OR_UNAVAILABLE; NO_AMBIGUOUS_EXTERNAL_ACTION",
-    "result": "NO_DUE_FOLLOWUPS_REDIRECTION_MANUAL_REQUIRED_RECONCILED",
+    "result": "NO_DUE_ACTIONS_RECONCILED",
     "sent": {
       "refusal_thank_you": 0,
       "manual_request_followup": 0,
@@ -22036,7 +22036,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 469
   },
-  "updated_at": "2026-09-17T10:05:44+02:00",
+  "updated_at": "2026-09-17T10:23:13.079+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
