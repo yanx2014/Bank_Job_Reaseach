@@ -3217,3 +3217,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
 - Commit état : `d1c2c8571890c6bd32aadc478f854e2279e109a0` ; blob : `98655b66a4300a23646a1b64178ca89c7fd94e5e`.
 - Commit métriques : `56ba1385c79a214f85f7cc3cf44cb215e1201a58` ; blob : `40728447d21650eee4fae2bdefe0794ef16120e4`.
+
+<!-- GMAIL_WEBHOOK_20260917_064220 -->
+## 2026-09-17 06:42 Europe/Paris — webhook Gmail hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0adabfd3321dc0:message_added`.
+- Message et fil : `1a0adabfd3321dc0` ; historique fournisseur : `9114364`.
+- Expéditeur : `"Livraison UPS 🇫🇷" <UoAOAmsP@qnhzp0hx.us>`.
+- Objet : « 🔶 Dernière chance de récupérer votre colis UPS ».
+- Preuve fournisseur : message classé `CATEGORY_UPDATES` et `SPAM` par Gmail, expéditeur sans rapport avec UPS et contenu réclamant une confirmation de livraison.
+- Classification : `HORS_CAMPAGNE`.
+- Déduplication : événement, message, fil et clé `gmail|outside_campaign|1a0adabfd3321dc0|1a0adabfd3321dc0` absents avant écriture.
+- Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
+- Commit état : `d42171be4af7ec1b7215ce6071e340a8e19ca943` ; blob : `23477be90ef4d77ad35730c1a930b6994bb1b8b3`.
+- Commit métriques : `852df8bc42593ddcd92c3978667068859b997e2d` ; blob : `3ad1726c7d6de193c156d2847d5cf799d9a43691`.
