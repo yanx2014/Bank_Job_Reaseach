@@ -3592,3 +3592,7 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 
 <!-- EMAIL2_FALLBACK_BANK-379_20260917 -->
 - BANK-379 : Email 2 nakanicamara@ca-cib.com envoyé via Outlook, nouveau fil AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwsAAAA, contenu et CV CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf repris à l’identique ; preuve Envoyés et pièce jointe confirmées.
+
+
+<!-- EMAIL2_FALLBACK_BANK-381_20260917 -->
+- BANK-381 : Email 2 omayma.ben-aboubou@ca-cib.com envoyé via Outlook, nouveau fil AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwtAAAA, contenu et CV CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf repris à l’identique ; preuve Envoyés et pièce jointe confirmées.
