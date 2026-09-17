@@ -4399,3 +4399,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré ; Spam conservé.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `fec06e281016623ad6ddaa721771fe3b127acff0`, métriques `5917e011684dadd68cc20cff324f4f154a7c5ab9`.
+
+
+## Événement Gmail 1a0b0de229916e06
+
+- Traité à : 2026-09-17T21:35:57+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0de229916e06:message_added`
+- Message / fil : `1a0b0de229916e06` / `1a0b0de229916e06`
+- Historique fournisseur : `9124962`
+- Expéditeur : Marni (Your Wing Girl) <winggirl@winggirlmethod.com>
+- Objet : She likes you. That’s the problem.
+- Classification : **HORS_CAMPAGNE**
+- Motif : email promotionnel automatique sur les relations amoureuses, sans lien avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b0de229916e06|1a0b0de229916e06`
+- Preuve fournisseur : message présent sous les libellés `INBOX`, `CATEGORY_PROMOTIONS` et `UNREAD` avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `ea1cd0304548b4078c6a2e19eaeaa8eba2fbd938`, métriques `b1a1b4cc937eef1d584f983a228cc3df2f130bbb`.
