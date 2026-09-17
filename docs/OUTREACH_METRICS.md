@@ -3600,3 +3600,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `ea1cd0304548b4078c6a2e19eaeaa8eba2fbd938`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 21 h 45
+
+- Notification promotionnelle « London Toxic Party just announced an event » classée **HORS_CAMPAGNE**.
+- Message dans Spam ; libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `88da32db4edb0b6b7bf158f5f8f5dfd552df3a23`.
