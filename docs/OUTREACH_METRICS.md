@@ -3061,3 +3061,16 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 <!-- EMAIL2_FALLBACK_BANK-381_20260917 -->
 - BANK-381 : 1 repli Email 2 Outlook SENT_CONFIRMED ; compte dans les emails initiaux, pas comme nouveau contact unique.
+
+
+<!-- GMAIL_WEBHOOK_20260917_114631_OUTSIDE_AND_SYNC_FAILURES -->
+### Gmail webhook — 17 septembre 2026, 11:46 CEST
+
+- Événements traités : **6**
+- Hors campagne : **6** — 2 promotions et 4 alertes GitHub Actions
+- Réponses humaines / redirections / absences automatiques : **0 / 0 / 0**
+- Rebonds permanents / temporaires : **0 / 0**
+- Réponses de courtoisie envoyées : **0**
+- Nouveaux contacts LinkedIn en file : **0**
+- Échecs techniques vérifiés : **4** runs CSV → Excel, même cause `ID 1: 10 mots` au lieu de `90–120`
+- Effet sur les séquences et quotas : **aucun**
