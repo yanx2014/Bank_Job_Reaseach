@@ -3683,3 +3683,9 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Destinataire: `youneschiboub@ca-cib.com`
 - Outlook: `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwzAAAA`; CV vérifié: `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`.
 - Contenu et CV repris à l'identique du premier contact Email 1.
+
+
+### 2026-09-17T09:55:00Z — BANK-452 — REVIEW_REQUIRED
+- Profil et groupe: Société Générale.
+- Adresse Email 1 renseignée: `azzalouati@credit-agricole.net`.
+- Action externe bloquée pour incohérence d’identité; aucun envoi.
