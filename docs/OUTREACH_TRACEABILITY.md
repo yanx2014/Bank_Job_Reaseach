@@ -3776,3 +3776,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Classification : `HORS_CAMPAGNE`. Motif : newsletter promotionnelle automatique sur l’investissement immobilier, sans relation avec les contacts ou séquences de la campagne bancaire.
 - Déduplication : clé `gmail|outside_campaign|1a0aef1216d7dd24|1a0aef1216d7dd24`, absente avant traitement.
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et libellé `UNREAD` retiré. Aucun message envoyé, aucune séquence arrêtée ou créée, aucune file LinkedIn modifiée.
+
+
+## Événement Gmail — 2026-09-17T12:46:41+02:00
+
+<!-- GMAIL_EVENT_20260917_124641_1a0aef98ad06a803 -->
+
+- Compte vérifié : `yannebrou@gmail.com`.
+- Message Gmail `1a0aef98ad06a803`, fil `1a0aef98ad06a803`, history ID `9120559` ; expéditeur Fnac Spectacles `newsletter@newsletter.fnacspectacles.com` ; objet « Paris vous réserve des sorties mémorables ! ».
+- Classification : `HORS_CAMPAGNE`. Motif : newsletter promotionnelle automatique sur des sorties culturelles, sans relation avec les contacts ou séquences de la campagne bancaire.
+- Déduplication : clé `gmail|outside_campaign|1a0aef98ad06a803|1a0aef98ad06a803`, absente avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et libellé `UNREAD` retiré. Aucun message envoyé, aucune séquence arrêtée ou créée, aucune file LinkedIn modifiée.
