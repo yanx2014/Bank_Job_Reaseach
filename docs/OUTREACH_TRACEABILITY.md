@@ -3833,3 +3833,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucune action externe effectuée par cette exécution planifiée.
 - Les quatre FU1 et l’invitation BANK-386 restent en attente d’une confirmation au moment de l’action.
 - Persistance d’état : commit `09b08214614796329132b235a9a33d8a471fff16`.
+
+
+## GMAIL_WEBHOOK_1a0af26b2a7e5613
+
+- Événement observé le 17 septembre 2026 à 13:35:51 Europe/Paris ; classé à 13:36.
+- Compte : yannebrou@gmail.com.
+- Expéditeur : Spotlight by Semrush <news@team.semrush.com>.
+- Objet : « Does AI trust your brand? ».
+- Classification : `HORS_CAMPAGNE` (promotion automatique Semrush/Spotlight sans rapport avec la campagne bancaire).
+- Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
+- Réponse, rebond, redirection ou modification de séquence : aucune.
+- État persistant : commit `a7d436456fcc2abca3b2ceb03cbb0f99a5f9efc6`.
