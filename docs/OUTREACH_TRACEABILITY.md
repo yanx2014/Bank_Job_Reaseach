@@ -3203,3 +3203,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Résultat : `NO_CHANGE_FOUR_FU1_AND_TWELVE_INVITATIONS_RETAINED_FOR_0830`.
 - Commit état : `1666eee8563f11f1bc1a5173c64734030007d3be` ; blob : `61157986a248dc8a2a21f781451105ce711bb745`.
 - Commit métriques : `42ab9d47c393a8dac14843fca1a5c2820f997674` ; blob : `b8cafe49472be948cd070cc4f2ab4627e0625a7c`.
+
+<!-- GMAIL_WEBHOOK_20260917_062355 -->
+## 2026-09-17 06:23 Europe/Paris — webhook Gmail hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ad9b0b3e0245c:message_added`.
+- Message et fil : `1a0ad9b0b3e0245c` ; historique fournisseur : `9114288`.
+- Expéditeur : `Apollo <hello@mail.apollo.io>`.
+- Objet : « 90 days on Apollo—let's close this deal ».
+- Preuve fournisseur : email commercial automatique classé `CATEGORY_PROMOTIONS` par Gmail, sans relation avec un contact ou un fil de la campagne bancaire.
+- Classification : `HORS_CAMPAGNE`.
+- Déduplication : événement, message, fil et clé `gmail|outside_campaign|1a0ad9b0b3e0245c|1a0ad9b0b3e0245c` absents avant écriture.
+- Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
+- Commit état : `d1c2c8571890c6bd32aadc478f854e2279e109a0` ; blob : `98655b66a4300a23646a1b64178ca89c7fd94e5e`.
+- Commit métriques : `56ba1385c79a214f85f7cc3cf44cb215e1201a58` ; blob : `40728447d21650eee4fae2bdefe0794ef16120e4`.
