@@ -1480,15 +1480,15 @@
       "source": "config/outreach_policy.json"
     },
     "gmail_unique_initial_actions_confirmed": 50,
-    "outlook_unique_initial_actions_confirmed": 32,
-    "combined_unique_initial_actions_confirmed": 82,
+    "outlook_unique_initial_actions_confirmed": 33,
+    "combined_unique_initial_actions_confirmed": 83,
     "email1_actions_confirmed": 36,
     "email2_primary_actions_confirmed": 37,
-    "email2_fallback_actions_confirmed": 9,
+    "email2_fallback_actions_confirmed": 10,
     "provider_copies": {
       "gmail": 50,
-      "outlook": 33,
-      "combined": 83
+      "outlook": 34,
+      "combined": 84
     },
     "reconciled_at": "2026-09-17T08:51:00Z",
     "reconciliation_note": "75 unique initial actions confirmed in the 08:20–08:20 window: Gmail 50, Outlook 25. Composition: 36 Email 1, 37 Email 2 primary, 2 Email 2 fallback. Provider copies: 76 because one Outlook duplicate copy for BANK-265 was detected and excluded from unique initial quotas."
@@ -14433,6 +14433,30 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "outlook"
+      },
+      {
+        "contact_id": "BANK-397",
+        "channel": "outlook",
+        "sequence_step": "email2_fallback",
+        "email": "yannis.bideau@ca-cib.com",
+        "recipient": "yannis.bideau@ca-cib.com",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwyAAAA",
+        "lock_key": "BANK-397|outlook|email2_fallback|yannis.bideau@ca-cib.com",
+        "idempotency_key": "BANK-397|outlook|email2_fallback|yannis.bideau@ca-cib.com",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T09:52:20Z",
+        "lease_expires_at": null,
+        "template_source": "ORIGINAL_EMAIL1_REUSED",
+        "template_version": "ORIGINAL_SENT_CONTENT",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf",
+        "email_source": "email2_fallback_after_email1_hard_bounce",
+        "sent_at": "2026-09-17T09:52:37Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwyAAAA",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "outlook",
+        "reconciliation_note": "Reservation persisted before send, but absent after concurrent state writer; reconstructed only from exact Outlook Sent proof without resend."
       }
     ],
     "email_initial_locks": [
@@ -19495,6 +19519,30 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "outlook"
+      },
+      {
+        "contact_id": "BANK-397",
+        "channel": "outlook",
+        "sequence_step": "email2_fallback",
+        "email": "yannis.bideau@ca-cib.com",
+        "recipient": "yannis.bideau@ca-cib.com",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwyAAAA",
+        "lock_key": "BANK-397|outlook|email2_fallback|yannis.bideau@ca-cib.com",
+        "idempotency_key": "BANK-397|outlook|email2_fallback|yannis.bideau@ca-cib.com",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T09:52:20Z",
+        "lease_expires_at": null,
+        "template_source": "ORIGINAL_EMAIL1_REUSED",
+        "template_version": "ORIGINAL_SENT_CONTENT",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf",
+        "email_source": "email2_fallback_after_email1_hard_bounce",
+        "sent_at": "2026-09-17T09:52:37Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwyAAAA",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "outlook",
+        "reconciliation_note": "Reservation persisted before send, but absent after concurrent state writer; reconstructed only from exact Outlook Sent proof without resend."
       }
     ],
     "key_fields": [
@@ -24011,10 +24059,15 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "yannis.bideau@ca-cib.com",
       "idempotency_key": "BANK-397|outlook|email2_fallback|yannis.bideau@ca-cib.com",
-      "status": "READY",
+      "status": "SENT_CONFIRMED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
-      "linkedin_action_started": false
+      "linkedin_action_started": false,
+      "sent_at": "2026-09-17T09:52:37Z",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwyAAAA",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf",
+      "sent_folder_confirmed": true,
+      "attachment_verified": true
     },
     {
       "contact_id": "BANK-398",
@@ -24635,14 +24688,14 @@
     "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 82,
+    "email_initial_actions_combined": 83,
     "email_initial_actions_gmail": 50,
-    "email_initial_actions_outlook": 32,
+    "email_initial_actions_outlook": 33,
     "email_initial_email1": 36,
-    "email_initial_email2_fallback_after_email1_hard_bounce": 9,
+    "email_initial_email2_fallback_after_email1_hard_bounce": 10,
     "email_initial_email2_primary_when_email1_blank": 37,
     "email_outbound_total_gmail": 135,
-    "email_outbound_total_outlook": 218,
+    "email_outbound_total_outlook": 219,
     "gmail_email1_hard_bounces_confirmed": 1,
     "gmail_email2_hard_bounces_confirmed": 38,
     "gmail_hard_bounces_confirmed": 39,
@@ -24661,9 +24714,9 @@
     "outlook_hard_bounces_confirmed": 15,
     "outlook_indeterminate_delivery_failures": 4,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 83,
+    "provider_initial_copies_combined": 84,
     "provider_initial_copies_gmail": 50,
-    "provider_initial_copies_outlook": 33,
+    "provider_initial_copies_outlook": 34,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
@@ -25027,7 +25080,8 @@
       "BANK-382",
       "BANK-385",
       "BANK-387",
-      "BANK-392"
+      "BANK-392",
+      "BANK-397"
     ]
   }
 }
