@@ -3715,3 +3715,12 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Destinataire: `bakhti@societegenerale.fr`.
 - L’appel d’envoi s’est terminé, mais le message est absent d’Envoyés après les deux contrôles autorisés.
 - Verrou conservé; aucun renvoi; aucune confirmation SENT_CONFIRMED; quota inchangé; exécution arrêtée.
+
+
+<!-- GMAIL_WEBHOOK_20260917_115658_SYNC_FAILURE -->
+## Gmail — dixième alerte d’échec CSV → Excel — 2026-09-17T11:56:58+02:00
+
+- Message `1a0aecc15aa2ebf4`, history `9119559`, classification `HORS_CAMPAGNE`.
+- Run [35207799738](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35207799738), commit `373c3b278bb572d43eed95f3f09ef9adca98cd54`.
+- Cause : `ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120`.
+- Gmail étiqueté hors campagne et marqué comme lu ; aucun effet sur les séquences, quotas ou LinkedIn.
