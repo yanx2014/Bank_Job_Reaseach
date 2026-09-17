@@ -2917,3 +2917,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nouvel ajout à la file LinkedIn sans doublon : **1** — BANK-011, avec vérification de profil requise.
 - Séquence LinkedIn déjà engagée : **1** — BANK-012, aucune nouvelle invitation créée.
 - Actions externes déclenchées par le classement : aucune.
+
+
+### GMAIL_WEBHOOK_20260917_094202_BATCH7
+
+- 7 événements Gmail classés : 6 rebonds permanents Email 2 et 1 notification GitHub hors campagne.
+- 6 séquences email fermées et 6 contacts ajoutés à la file LinkedIn sans doublon.
+- Totaux Gmail du 17 septembre : 37 rebonds permanents, dont 36 sur Email 2.
+- Incident GitHub Actions 35195437388 : migration du modèle échouée (10 mots au lieu de 90–120); synchronisation, validation et génération non exécutées.
