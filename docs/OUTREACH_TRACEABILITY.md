@@ -4091,3 +4091,17 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et état non lu retiré. Aucun email envoyé.
 - Effet séquence : `NONE` ; files et compteurs de campagne inchangés.
 - État persistant : commit `a49096ce84b2845e604ef9aebe02a73fa8d55e14`.
+
+
+<!-- GMAIL_WEBHOOK_20260917_173912_1a0b0055f63e8f03 -->
+## GMAIL_WEBHOOK_20260917_173912 — message hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0055f63e8f03:message_added`.
+- Message / fil : `1a0b0055f63e8f03` ; historique fournisseur : `9123448` ; observation : 2026-09-17T15:39:04.408743Z.
+- Compte : `yannebrou@gmail.com`.
+- Expéditeur : `Kraken <no-reply@email.kraken.com>` ; objet : `How your xStocks can actually earn`.
+- Classification : `HORS_CAMPAGNE`. Motif : courriel promotionnel automatique sur les rendements de produits xStocks, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Déduplication : clé `gmail|outside_campaign|1a0b0055f63e8f03|1a0b0055f63e8f03`, absente avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et état non lu retiré. Aucun email envoyé.
+- Effet séquence : `NONE` ; files et compteurs de campagne inchangés.
+- État persistant : commit `51abae6bce7053a32001cb96342abe34b3695456`.
