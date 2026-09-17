@@ -4639,3 +4639,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action confirmée : libellé appliqué et message marqué comme lu.
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `817285821727558fa34a77973e26e8be8351d9ce`
+
+
+## Contrôle LinkedIn authentifié — 18 septembre 2026 à 01 h 51
+
+- Capacité réellement testée : session LinkedIn authentifiée ; pages Relations et Messagerie accessibles.
+- Relations triées par ajouts récents : aucune nouvelle acceptation de campagne après BANK-399 Zakaria El Jedoui. Mohamed Bellahcene reste hors campagne et déjà enregistré comme tel.
+- Messagerie : aucun nouveau message humain de campagne ni entretien ; le seul non-lu visible est un message sponsorisé hors campagne.
+- Ouvertures recontrôlées : BANK-381 Omayma BEN ABOUBOU, BANK-373 Melika KHELIL, BANK-385 Raphael Samama et BANK-399 Zakaria El Jedoui. Destinataires visibles, composeurs vides, boutons Envoyer désactivés, aucun message initial détecté.
+- FU1 recontrôlées : BANK-206 Anouar KOUROUT, BANK-213 Divyanshu Gupta, BANK-175 Mohamed YAKOUBOU et BANK-235 Sonia IMREK. Chaque fil exact contient seulement le message initial du 14 septembre ; aucune réponse humaine et aucune FU1.
+- Fenêtre : contrôle effectué après l’arrêt quotidien de 17 h 30 ; aucun envoi autorisé. Les huit actions restent reportées au 18 septembre à 08 h 30.
+- Résultat : `NO_NEW_EVENT_FOUR_OPENINGS_AND_FOUR_FU1_RETAINED_FOR_0830`.
+- Persistance : état `45fd293bd84780f280b63aac328d4c48dffed9b3`.
