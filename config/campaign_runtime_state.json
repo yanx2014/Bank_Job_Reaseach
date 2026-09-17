@@ -166,8 +166,8 @@
     "gmail_last_processed_history_id": "9114200",
     "gmail_last_processed_message_id": "1a0acf57c4bee91e",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsrAAAA",
-    "outlook_last_processed_received_at": "2026-09-16T22:02:19Z"
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD3AAAA",
+    "outlook_last_processed_received_at": "2026-09-17T01:07:12Z"
   },
   "daily_closure_last": {
     "campaign_population": {
@@ -1308,40 +1308,41 @@
     "thread_id": "1a094d0c02faaa32"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-17T02:13:34+02:00",
+    "checked_at": "2026-09-17T03:56:01+02:00",
+    "policy_version": "2.0",
+    "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
+    "trace_id": "EMAIL_FOLLOWUP_20260917_035601",
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
       "total": 0
     },
-    "external_messages_sent": 0,
-    "next_due_at": "2026-09-18T16:01:02+02:00",
-    "pending_manual_request_followups": 0,
     "pending_refusal_thank_you": 0,
-    "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
-    "policy_version": "2.0",
+    "pending_manual_request_followups": 0,
+    "next_due_at": "2026-09-18T16:01:02+02:00",
     "reconciliation": {
-      "gmail_candidate_threads_checked": 0,
-      "gmail_candidate_threads_with_new_bounce": 0,
-      "gmail_candidate_threads_with_new_human_reply": 0,
       "gmail_checked": true,
-      "gmail_latest_message_id": "1a0acaa69b0aab4d",
+      "gmail_latest_message_id": "1a0acf57c4bee91e",
       "gmail_new_messages_after_cursor": 0,
+      "gmail_candidate_threads_checked": 0,
+      "gmail_candidate_threads_with_new_human_reply": 0,
+      "gmail_candidate_threads_with_new_bounce": 0,
       "outlook_checked": true,
-      "outlook_new_messages_after_cursor": 0,
+      "outlook_new_messages_after_cursor": 1,
+      "outlook_non_campaign_excluded": 1,
       "sent_folders_checked": false
     },
     "registry_path": "data/contacts_bancaires.csv",
     "registry_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
     "registry_status": "CONNECTOR_CONTENT_EMPTY_OR_UNAVAILABLE_BUT_NO_ACTION_DUE_READ_ONLY",
-    "result": "NO_DUE_ACTION_READ_ONLY_AFTER_DAILY_CUTOFF",
+    "result": "ONE_OUTLOOK_NON_CAMPAIGN_ALERT_CLASSIFIED_NO_DUE_ACTION_READ_ONLY_AFTER_DAILY_CUTOFF",
     "sent": {
-      "follow_up_1": 0,
-      "follow_up_2": 0,
+      "refusal_thank_you": 0,
       "manual_request_followup": 0,
-      "refusal_thank_you": 0
+      "follow_up_1": 0,
+      "follow_up_2": 0
     },
-    "trace_id": "EMAIL_FOLLOWUP_20260917_021334"
+    "external_messages_sent": 0
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -14229,21 +14230,21 @@
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-17T02:58:59+02:00",
+    "checked_at": "2026-09-17T03:56:01+02:00",
     "policy_version": "2.0",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260917_025859",
+    "trace_id": "EMAIL_FOLLOWUP_20260917_035601",
     "previous_cursor": "2026-09-16T22:02:19Z",
-    "cursor_advanced_to": "2026-09-16T22:02:19Z",
-    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsrAAAA",
-    "provider_items_after_cursor": 0,
-    "inbound_examined": 0,
+    "cursor_advanced_to": "2026-09-17T01:07:12Z",
+    "last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD3AAAA",
+    "provider_items_after_cursor": 1,
+    "inbound_examined": 1,
     "campaign_related": 0,
-    "non_campaign_excluded": 0,
+    "non_campaign_excluded": 1,
     "new_human_replies": 0,
     "new_hard_bounces": 0,
     "new_indeterminate_delivery_failures": 0,
     "external_messages_sent": 0,
-    "result": "NO_NEW_OUTLOOK_MESSAGE_READ_ONLY_AFTER_DAILY_CUTOFF"
+    "result": "ONE_OUTLOOK_NON_CAMPAIGN_ALERT_CLASSIFIED"
   },
   "outlook_returns_processed": [
     {
@@ -14618,6 +14619,19 @@
       "return_key": "BANK-249|outlook|redirection_manual_required|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA|ariane.attali@bpce.fr",
       "sequence_effect": "STOP_ALL_CHANNEL_FOLLOWUPS_AND_MANUAL_HANDLING",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T03:56:01+02:00",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD3AAAA",
+      "received_at": "2026-09-17T01:07:12Z",
+      "sender": "groupecreditagricole@profils.org",
+      "subject": "A new job matches your search criteria.",
+      "reason": "Alerte automatique Talentsoft du Groupe Crédit Agricole listant une offre de stage, sans réponse, rebond ni fil lié à un contact de la campagne bancaire.",
+      "external_action": "CATEGORY_HORS_CAMPAGNE_APPLIED",
+      "sequence_effect": "NONE",
+      "metrics_effect": "NONE",
+      "idempotency_key": "outlook|outside_campaign|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD3AAAA|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD3AAAA"
     }
   ],
   "outlook_sent_reconciliation_last": {
@@ -15836,6 +15850,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T03:26:05+02:00",
+  "updated_at": "2026-09-17T03:56:01+02:00",
   "version": "2.0"
 }
