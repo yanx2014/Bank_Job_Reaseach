@@ -1480,15 +1480,15 @@
       "source": "config/outreach_policy.json"
     },
     "gmail_unique_initial_actions_confirmed": 50,
-    "outlook_unique_initial_actions_confirmed": 30,
-    "combined_unique_initial_actions_confirmed": 80,
+    "outlook_unique_initial_actions_confirmed": 31,
+    "combined_unique_initial_actions_confirmed": 81,
     "email1_actions_confirmed": 36,
     "email2_primary_actions_confirmed": 37,
-    "email2_fallback_actions_confirmed": 7,
+    "email2_fallback_actions_confirmed": 8,
     "provider_copies": {
       "gmail": 50,
-      "outlook": 31,
-      "combined": 81
+      "outlook": 32,
+      "combined": 82
     },
     "reconciled_at": "2026-09-17T08:51:00Z",
     "reconciliation_note": "75 unique initial actions confirmed in the 08:20–08:20 window: Gmail 50, Outlook 25. Composition: 36 Email 1, 37 Email 2 primary, 2 Email 2 fallback. Provider copies: 76 because one Outlook duplicate copy for BANK-265 was detected and excluded from unique initial quotas."
@@ -14267,6 +14267,31 @@
         "attachment_verified": true,
         "provider": "outlook",
         "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN%2Ba3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwvAAAA&exvsurl=1&viewmodel=ReadMessageItem"
+      },
+      {
+        "contact_id": "BANK-387",
+        "channel": "outlook",
+        "sequence_step": "email2_fallback",
+        "email": "rihab.bakkali-kasmi@ca-cib.com",
+        "recipient": "rihab.bakkali-kasmi@ca-cib.com",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA",
+        "lock_key": "BANK-387|outlook|email2_fallback|rihab.bakkali-kasmi@ca-cib.com",
+        "idempotency_key": "BANK-387|outlook|email2_fallback|rihab.bakkali-kasmi@ca-cib.com",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T09:49:42.547Z",
+        "lease_expires_at": null,
+        "template_source": "ORIGINAL_EMAIL1_REUSED",
+        "template_version": "ORIGINAL_SENT_CONTENT",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email2_fallback_after_email1_hard_bounce",
+        "email1_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpweAAAA",
+        "sent_at": "2026-09-17T09:49:52Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "outlook",
+        "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN%2Ba3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA&exvsurl=1&viewmodel=ReadMessageItem"
       }
     ],
     "email_initial_locks": [
@@ -19287,18 +19312,24 @@
         "sequence_step": "email2_fallback",
         "email": "rihab.bakkali-kasmi@ca-cib.com",
         "recipient": "rihab.bakkali-kasmi@ca-cib.com",
-        "thread_id": "NEW_THREAD_PENDING",
+        "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA",
         "lock_key": "BANK-387|outlook|email2_fallback|rihab.bakkali-kasmi@ca-cib.com",
         "idempotency_key": "BANK-387|outlook|email2_fallback|rihab.bakkali-kasmi@ca-cib.com",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-17T09:49:42.547Z",
-        "lease_expires_at": "2026-09-17T09:59:44.759Z",
+        "lease_expires_at": null,
         "template_source": "ORIGINAL_EMAIL1_REUSED",
         "template_version": "ORIGINAL_SENT_CONTENT",
         "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
         "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
         "email_source": "email2_fallback_after_email1_hard_bounce",
-        "email1_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpweAAAA"
+        "email1_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpweAAAA",
+        "sent_at": "2026-09-17T09:49:52Z",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "outlook",
+        "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN%2Ba3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA&exvsurl=1&viewmodel=ReadMessageItem"
       }
     ],
     "key_fields": [
@@ -23754,10 +23785,15 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "rihab.bakkali-kasmi@ca-cib.com",
       "idempotency_key": "BANK-387|outlook|email2_fallback|rihab.bakkali-kasmi@ca-cib.com",
-      "status": "READY",
+      "status": "SENT_CONFIRMED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
-      "linkedin_action_started": false
+      "linkedin_action_started": false,
+      "sent_at": "2026-09-17T09:49:52Z",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA",
+      "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+      "sent_folder_confirmed": true,
+      "attachment_verified": true
     },
     {
       "contact_id": "BANK-391",
@@ -24429,14 +24465,14 @@
     "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 80,
+    "email_initial_actions_combined": 81,
     "email_initial_actions_gmail": 50,
-    "email_initial_actions_outlook": 30,
+    "email_initial_actions_outlook": 31,
     "email_initial_email1": 36,
-    "email_initial_email2_fallback_after_email1_hard_bounce": 7,
+    "email_initial_email2_fallback_after_email1_hard_bounce": 8,
     "email_initial_email2_primary_when_email1_blank": 37,
     "email_outbound_total_gmail": 135,
-    "email_outbound_total_outlook": 216,
+    "email_outbound_total_outlook": 217,
     "gmail_email1_hard_bounces_confirmed": 1,
     "gmail_email2_hard_bounces_confirmed": 38,
     "gmail_hard_bounces_confirmed": 39,
@@ -24455,9 +24491,9 @@
     "outlook_hard_bounces_confirmed": 15,
     "outlook_indeterminate_delivery_failures": 4,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 81,
+    "provider_initial_copies_combined": 82,
     "provider_initial_copies_gmail": 50,
-    "provider_initial_copies_outlook": 31,
+    "provider_initial_copies_outlook": 32,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
@@ -24812,14 +24848,15 @@
       "BANK-377",
       "BANK-391"
     ],
-    "current_action_key": "BANK-387|outlook|email2_fallback|rihab.bakkali-kasmi@ca-cib.com",
-    "current_action_lease_expires_at": "2026-09-17T09:59:44.759Z",
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "email2_fallbacks_confirmed": [
       "BANK-373",
       "BANK-379",
       "BANK-381",
       "BANK-382",
-      "BANK-385"
+      "BANK-385",
+      "BANK-387"
     ]
   }
 }
