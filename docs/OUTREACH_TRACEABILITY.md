@@ -4337,3 +4337,17 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré ; le classement Spam est conservé.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `9288061fa29f1e67a4f56c454bb30aea36345e69`, métriques `fc459fef12358416b23f3ddac5af9eb0fa9c3925`.
+
+
+## Contrôle LinkedIn 2026-09-17T20:13:55+02:00
+
+- Trace : `LINKEDIN_CONTROL_20260917_201355`
+- Capacité : navigateur LinkedIn authentifié confirmé ; aucune alerte, restriction ou CAPTCHA.
+- Sources contrôlées : Relations triées par ajouts récents, liste de messagerie et fils exacts de BANK-206, BANK-213, BANK-175 et BANK-235.
+- Acceptations déjà enregistrées sans ouverture confirmée : BANK-381, BANK-373, BANK-385 et BANK-399 restent relations de premier niveau ; `first_observed_at` conservés, sans réinitialisation.
+- Réponses humaines / entretiens / refus nouveaux : aucun.
+- FU1 : les quatre fils contrôlés contiennent uniquement le message initial du 14 septembre ; aucune réponse humaine ni FU1 déjà envoyée.
+- Actions externes : aucune. Arrêt quotidien après 17 h 30 appliqué.
+- Report conservé : 4 ouvertures et 4 FU1 au prochain contrôle autorisé, le 18 septembre 2026 à 08 h 30.
+- Invitations : aucune file prête ; aucune nouvelle invitation après la limite du 17 septembre à 17 h 30.
+- Persistance : état `151483dc0bea292c4b860657e3e407a2cd3ce9bf`, métriques `510c06ef3827726434a3996f7a5758de1d81745d`.
