@@ -2967,3 +2967,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 - 1 message Bolt automatique classé hors campagne.
 - Aucun effet sur la campagne, les séquences ou les compteurs d’envoi.
+
+
+### LINKEDIN_CONTROL_20260917_100544
+
+- Nouvelles réponses humaines : **0**.
+- Nouvelles acceptations de campagne : **0**.
+- FU1 LinkedIn dues et prêtes : **4**.
+- Invitations LinkedIn prêtes sans note : **12**.
+- Invitations déjà en attente exclues : **3**.
+- Messages ou invitations envoyés pendant ce contrôle : **0**, en attente de confirmation au moment de l’action.
