@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9116719",
-    "gmail_last_processed_message_id": "1a0ae469c3f451fa",
+    "gmail_last_processed_history_id": "9116894",
+    "gmail_last_processed_message_id": "1a0ae4898c2bf007",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwQAAAA",
     "outlook_last_processed_received_at": "2026-09-17T06:34:54Z"
@@ -2051,6 +2051,26 @@
       "smtp_status": "5.1.0",
       "source_message_id": "1a0ae17ec9d9a23d",
       "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-011",
+      "email": "marie-eve.lamartiniere@bnpparibas.com",
+      "invalidated_at": "2026-09-17T09:33:20+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "1a0ae47cbeb10f61",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-012",
+      "email": "filipe.de-oliveira@bnpparibas.com",
+      "invalidated_at": "2026-09-17T09:33:20+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "1a0ae4898c2bf007",
+      "status": "PERMANENTLY_INVALID"
     }
   ],
   "email_inventory_2026_09_16": {
@@ -2735,6 +2755,24 @@
       "stopped_at": "2026-09-17T08:47:12+02:00",
       "all_future_email_followups_cancelled": true,
       "linkedin_queue_required": false
+    },
+    {
+      "contact_id": "BANK-011",
+      "channel": "email",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "return_message_id": "1a0ae47cbeb10f61",
+      "stopped_at": "2026-09-17T09:33:20+02:00",
+      "all_future_email_followups_cancelled": true,
+      "linkedin_queue_required": true
+    },
+    {
+      "contact_id": "BANK-012",
+      "channel": "email",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "return_message_id": "1a0ae4898c2bf007",
+      "stopped_at": "2026-09-17T09:33:20+02:00",
+      "all_future_email_followups_cancelled": true,
+      "linkedin_queue_required": false
     }
   ],
   "email_sequence_suspensions": [
@@ -3039,21 +3077,23 @@
       "channel": "gmail",
       "contact_id": "BANK-011",
       "email": "eve@bnpparibas.com",
-      "reason": "EMAIL1_PERMANENT_BOUNCE",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
       "source_message_id": "1a0ae17ec9d9a23d",
       "suspended_at": "2026-09-17T08:49:03+02:00",
-      "status": "EMAIL2_REQUIRED",
-      "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT"
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_LOOKUP_REQUIRED",
+      "closed_at": "2026-09-17T09:33:20+02:00"
     },
     {
       "channel": "gmail",
       "contact_id": "BANK-012",
       "email": "filipe.oliveira@bnpparibas.com",
-      "reason": "EMAIL1_PERMANENT_BOUNCE",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
       "source_message_id": "1a0ae1a2760028cf",
       "suspended_at": "2026-09-17T08:49:03+02:00",
-      "status": "EMAIL2_REQUIRED",
-      "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT"
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "closed_at": "2026-09-17T09:33:20+02:00"
     }
   ],
   "email_session_0830_current": {
@@ -3514,13 +3554,13 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T09:31:13+02:00",
-    "event_count": 1,
-    "latest_message_id": "1a0ae469c3f451fa",
-    "latest_thread_id": "1a0ae469c3f451fa",
-    "latest_source_history_id": "9116719",
-    "permanent_bounces": 0,
-    "outside_campaign": 1,
+    "checked_at": "2026-09-17T09:33:20+02:00",
+    "event_count": 2,
+    "latest_message_id": "1a0ae4898c2bf007",
+    "latest_thread_id": "1a0ae488de8a1ca1",
+    "latest_source_history_id": "9116894",
+    "permanent_bounces": 2,
+    "outside_campaign": 0,
     "human_replies": 0
   },
   "gmail_returns_last_event": {
@@ -5579,6 +5619,42 @@
       "sender": "CV-Library <Admin@careers.cv-library.co.uk>",
       "subject": "20 new Cyber Security Trainee jobs in Croydon",
       "sequence_effect": "NONE"
+    },
+    {
+      "classification": "PERMANENT_BOUNCE",
+      "classified_at": "2026-09-17T09:33:20+02:00",
+      "contact_id": "BANK-011",
+      "email": "marie-eve.lamartiniere@bnpparibas.com",
+      "address_slot": "Email 2",
+      "message_id": "1a0ae47cbeb10f61",
+      "thread_id": "1a0ae47bcfc305da",
+      "received_at": "2026-09-17T07:32:17.686596Z",
+      "sender": "Mail Delivery Subsystem mailer-daemon@googlemail.com",
+      "subject": "Delivery Status Notification (Failure)",
+      "smtp_status": "5.1.0",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "human": false,
+      "external_action": "NONE",
+      "sequence_effect": "STOP_EMAIL_SEQUENCE_QUEUE_LINKEDIN_WITHOUT_DUPLICATE",
+      "idempotency_key": "BANK-011|gmail|permanent_bounce|1a0ae47cbeb10f61|marie-eve.lamartiniere@bnpparibas.com"
+    },
+    {
+      "classification": "PERMANENT_BOUNCE",
+      "classified_at": "2026-09-17T09:33:20+02:00",
+      "contact_id": "BANK-012",
+      "email": "filipe.de-oliveira@bnpparibas.com",
+      "address_slot": "Email 2",
+      "message_id": "1a0ae4898c2bf007",
+      "thread_id": "1a0ae488de8a1ca1",
+      "received_at": "2026-09-17T07:33:10.738296Z",
+      "sender": "Mail Delivery Subsystem mailer-daemon@googlemail.com",
+      "subject": "Delivery Status Notification (Failure)",
+      "smtp_status": "5.1.0",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "human": false,
+      "external_action": "NONE",
+      "sequence_effect": "STOP_EMAIL_SEQUENCE_CONTINUE_LINKEDIN_ALREADY_STARTED",
+      "idempotency_key": "BANK-012|gmail|permanent_bounce|1a0ae4898c2bf007|filipe.de-oliveira@bnpparibas.com"
     }
   ],
   "gmail_webhook_events_processed": [
@@ -6951,23 +7027,64 @@
       "sender": "Journal du Net <actualite@ga.journaldunet.com>",
       "subject": "Claude le destructeur, AIO & AI Mode vs éditeurs, Réussir sa Série A, Pubs créées par IA, Supply chain...",
       "sequence_effect": "NONE"
+    },
+    {
+      "classification": "REBOND_PERMANENT",
+      "classified_at": "2026-09-17T09:33:20+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae47cbeb10f61:message_added",
+      "contact_id": "BANK-011",
+      "name": "Marie-Eve",
+      "email": "marie-eve.lamartiniere@bnpparibas.com",
+      "address_slot": "Email 2",
+      "message_id": "1a0ae47cbeb10f61",
+      "thread_id": "1a0ae47bcfc305da",
+      "observed_at": "2026-09-17T07:32:17.686596Z",
+      "source_history_id": "9116823",
+      "provider_history_id": "9116823",
+      "idempotency_key": "BANK-011|gmail|permanent_bounce|1a0ae47cbeb10f61|marie-eve.lamartiniere@bnpparibas.com",
+      "smtp_status": "5.1.0",
+      "proof": "550 5.1.0 Address rejected",
+      "external_action": "NONE",
+      "human": false,
+      "sequence_effect": "STOP_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN"
+    },
+    {
+      "classification": "REBOND_PERMANENT",
+      "classified_at": "2026-09-17T09:33:20+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae4898c2bf007:message_added",
+      "contact_id": "BANK-012",
+      "name": "Filipe",
+      "email": "filipe.de-oliveira@bnpparibas.com",
+      "address_slot": "Email 2",
+      "message_id": "1a0ae4898c2bf007",
+      "thread_id": "1a0ae488de8a1ca1",
+      "observed_at": "2026-09-17T07:33:10.738296Z",
+      "source_history_id": "9116894",
+      "provider_history_id": "9116894",
+      "idempotency_key": "BANK-012|gmail|permanent_bounce|1a0ae4898c2bf007|filipe.de-oliveira@bnpparibas.com",
+      "smtp_status": "5.1.0",
+      "proof": "550 5.1.0 Address rejected",
+      "external_action": "NONE",
+      "human": false,
+      "sequence_effect": "STOP_EMAIL_SEQUENCE_LINKEDIN_ALREADY_STARTED"
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T09:31:13+02:00",
-    "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae469c3f451fa:message_added",
+    "checked_at": "2026-09-17T09:33:20+02:00",
+    "classification": "REBOND_PERMANENT",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae4898c2bf007:message_added",
     "manual_action_required": false,
-    "message_id": "1a0ae469c3f451fa",
-    "result": "CLASSIFIED_AND_PERSISTED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0ae469c3f451fa",
+    "message_id": "1a0ae4898c2bf007",
+    "result": "BATCH_CLASSIFIED_AND_PERSISTED",
+    "thread_id": "1a0ae488de8a1ca1",
     "summary": {
-      "events": 1,
-      "permanent_bounces": 0,
-      "temporary_bounces": 0,
-      "human_replies": 0,
-      "redirections": 0,
-      "outside_campaign": 1
+      "events": 2,
+      "permanent_bounces": 2,
+      "email1_bounces": 0,
+      "email2_bounces": 2,
+      "new_linkedin_queue_entries": 1,
+      "linkedin_already_started_no_duplicate": 1,
+      "outside_campaign": 0
     }
   },
   "idempotency": {
@@ -7593,6 +7710,46 @@
         "sequence_step": "email2_primary",
         "status": "SENT_CONFIRMED",
         "thread_id": "1a0ae1e9155f64d6"
+      },
+      {
+        "address_slot": "Email 2",
+        "attachment_verified": true,
+        "bounce_message_id": "1a0ae47cbeb10f61",
+        "bounced_at": "2026-09-17T09:33:20+02:00",
+        "channel": "gmail",
+        "contact_id": "BANK-011",
+        "delivery_status": "PERMANENT_BOUNCE",
+        "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "email_sequence_status": "STOPPED",
+        "idempotency_key": "BANK-011|gmail|email2_fallback|marie-eve.lamartiniere@bnpparibas.com",
+        "linkedin_queue_status": "QUEUED_PENDING_PROFILE_VERIFICATION",
+        "message_id": "1a0ae47bcfc305da",
+        "recipient": "marie-eve.lamartiniere@bnpparibas.com",
+        "sent_at": "2026-09-17T07:31:00Z",
+        "sent_folder_confirmed": true,
+        "sequence_step": "email2_fallback",
+        "status": "SENT_CONFIRMED",
+        "thread_id": "1a0ae47bcfc305da"
+      },
+      {
+        "address_slot": "Email 2",
+        "attachment_verified": true,
+        "bounce_message_id": "1a0ae4898c2bf007",
+        "bounced_at": "2026-09-17T09:33:20+02:00",
+        "channel": "gmail",
+        "contact_id": "BANK-012",
+        "delivery_status": "PERMANENT_BOUNCE",
+        "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+        "email_sequence_status": "STOPPED",
+        "idempotency_key": "BANK-012|gmail|email2_fallback|filipe.de-oliveira@bnpparibas.com",
+        "linkedin_queue_status": "LINKEDIN_ALREADY_STARTED",
+        "message_id": "1a0ae488de8a1ca1",
+        "recipient": "filipe.de-oliveira@bnpparibas.com",
+        "sent_at": "2026-09-17T07:31:20Z",
+        "sent_folder_confirmed": true,
+        "sequence_step": "email2_fallback",
+        "status": "SENT_CONFIRMED",
+        "thread_id": "1a0ae488de8a1ca1"
       }
     ],
     "email_followups": [
@@ -11621,7 +11778,11 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail",
-        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU"
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "delivery_status": "PERMANENT_BOUNCE",
+        "bounce_message_id": "1a0ae47cbeb10f61",
+        "bounced_at": "2026-09-17T09:33:20+02:00",
+        "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED"
       },
       {
         "contact_id": "BANK-012",
@@ -11644,7 +11805,11 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail",
-        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU"
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "delivery_status": "PERMANENT_BOUNCE",
+        "bounce_message_id": "1a0ae4898c2bf007",
+        "bounced_at": "2026-09-17T09:33:20+02:00",
+        "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED"
       }
     ],
     "email_initial_locks": [
@@ -16092,6 +16257,19 @@
       "source": "gmail_email2_permanent_bounce",
       "source_message_id": "1a0ae1a69ae41518",
       "status": "LINKEDIN_ALREADY_ACTIVE_NO_DUPLICATE"
+    },
+    {
+      "added_at": "2026-09-17T09:33:20+02:00",
+      "contact_id": "BANK-011",
+      "name": "Marie-Eve Lamartinière",
+      "email2": "marie-eve.lamartiniere@bnpparibas.com",
+      "email2_bounce_message_id": "1a0ae47cbeb10f61",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T09:33:20+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_LOOKUP_REQUIRED",
+      "source": "gmail_email2_permanent_bounce",
+      "source_message_id": "1a0ae47cbeb10f61",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_LOOKUP_REQUIRED"
     }
   ],
   "late_gmail_bounce_reconciliation_2026_09_14": {
@@ -16951,6 +17129,17 @@
         "source_message_id": "1a0ae1a69ae41518",
         "source_thread_id": "1a0ae1a5e1ace295",
         "status": "LINKEDIN_ALREADY_ACTIVE_NO_DUPLICATE",
+        "external_action_taken": false
+      },
+      {
+        "added_at": "2026-09-17T09:33:20+02:00",
+        "contact_id": "BANK-011",
+        "name": "Marie-Eve Lamartinière",
+        "email": "marie-eve.lamartiniere@bnpparibas.com",
+        "source": "gmail_email2_permanent_bounce",
+        "source_message_id": "1a0ae47cbeb10f61",
+        "source_thread_id": "1a0ae47bcfc305da",
+        "status": "PENDING_PROFILE_LOOKUP",
         "external_action_taken": false
       }
     ],
@@ -19035,10 +19224,10 @@
       "group": "BNP Paribas",
       "idempotency_key": "BANK-011|gmail|email2_fallback|marie-eve.lamartiniere@bnpparibas.com",
       "linkedin_action_started": false,
-      "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_LOOKUP_REQUIRED",
       "name": "Marie-Eve Lamartinière",
       "pattern": "first.last",
-      "status": "SENT_CONFIRMED",
+      "status": "PERMANENTLY_INVALID",
       "review_reason": "Le nom de famille vérifié est absent de l’état autoritaire; aucune adresse Email 2 ne peut être inventée.",
       "external_action_taken": true,
       "identity_verified": true,
@@ -19050,7 +19239,13 @@
       "message_id": "1a0ae47bcfc305da",
       "thread_id": "1a0ae47bcfc305da",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "email2_bounce_message_id": "1a0ae47cbeb10f61",
+      "email2_invalidated_at": "2026-09-17T09:33:20+02:00",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_status": "PERMANENTLY_INVALID",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "attempts": 0,
@@ -19069,10 +19264,10 @@
       "group": "BNP Paribas",
       "idempotency_key": "BANK-012|gmail|email2_fallback|filipe.de-oliveira@bnpparibas.com",
       "linkedin_action_started": true,
-      "linkedin_effect": "HOLD_NO_NEW_LINKEDIN_ACTION_UNTIL_EMAIL2_RESULT",
+      "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "name": "Filipe De Oliveira",
       "pattern": "first.last_compound_preserved",
-      "status": "SENT_CONFIRMED",
+      "status": "PERMANENTLY_INVALID",
       "review_reason": "Nom complet observé sur LinkedIn, mais le rattachement du profil au BANK-ID doit être confirmé avant envoi.",
       "external_action_taken": true,
       "identity_verified": true,
@@ -19084,7 +19279,13 @@
       "message_id": "1a0ae488de8a1ca1",
       "thread_id": "1a0ae488de8a1ca1",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "email2_bounce_message_id": "1a0ae4898c2bf007",
+      "email2_invalidated_at": "2026-09-17T09:33:20+02:00",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_status": "PERMANENTLY_INVALID",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     }
   ],
   "pending_email_followups": [
@@ -19697,8 +19898,8 @@
     "email_outbound_total_gmail": 112,
     "email_outbound_total_outlook": 185,
     "gmail_email1_hard_bounces_confirmed": 1,
-    "gmail_email2_hard_bounces_confirmed": 28,
-    "gmail_hard_bounces_confirmed": 29,
+    "gmail_email2_hard_bounces_confirmed": 30,
+    "gmail_hard_bounces_confirmed": 31,
     "human_redirections_email": 3,
     "human_refusals_email": 0,
     "human_replies_email": 3,
@@ -19722,7 +19923,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 446
   },
-  "updated_at": "2026-09-17T09:31:20+02:00",
+  "updated_at": "2026-09-17T09:33:20+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
