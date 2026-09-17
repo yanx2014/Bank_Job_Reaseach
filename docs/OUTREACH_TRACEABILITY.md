@@ -3231,3 +3231,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
 - Commit état : `d42171be4af7ec1b7215ce6071e340a8e19ca943` ; blob : `23477be90ef4d77ad35730c1a930b6994bb1b8b3`.
 - Commit métriques : `852df8bc42593ddcd92c3978667068859b997e2d` ; blob : `3ad1726c7d6de193c156d2847d5cf799d9a43691`.
+
+<!-- GMAIL_WEBHOOK_20260917_070527 -->
+## 2026-09-17 07:05 Europe/Paris — webhook Gmail hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0adc1239e826b3:message_added`.
+- Message et fil : `1a0adc1239e826b3` ; historique fournisseur : `9114385`.
+- Expéditeur : `Lumosity <info@notifications.lumosity.com>`.
+- Objet : « Your Daily Training Reminder ».
+- Preuve fournisseur : message automatique authentifié de Lumosity, classé `CATEGORY_UPDATES` par Gmail, consacré à un rappel d’entraînement personnel sans rapport avec la campagne bancaire.
+- Classification : `HORS_CAMPAGNE`.
+- Déduplication : événement, message, fil et clé `gmail|outside_campaign|1a0adc1239e826b3|1a0adc1239e826b3` absents avant écriture.
+- Aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
+- Commit état : `d3d743ed9d8c237efa77b7db8e769a8fcc71b680` ; blob : `29e860dfa4efc76262ab421a7a464b7319fe2e27`.
+- Commit métriques : `3f4d2b74a29ed2f9585934e1b8a84b2be94460e0` ; blob : `1daeae0c312611804ee3ed528278a3752b60a1b7`.
