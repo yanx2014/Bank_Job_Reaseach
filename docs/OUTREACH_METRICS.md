@@ -3331,3 +3331,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Message `1a0af995a2846eb7` classé **hors campagne** : courriel indésirable usurpant l’administration fiscale au sujet d’une prétendue « aide au rouleur ».
 - Étiquette `Campagne/Hors campagne` appliquée et message marqué comme lu ; aucun lien ouvert et aucune réponse envoyée.
 - Effet campagne : aucun contact, rebond, réponse humaine, quota ou séquence modifié.
+
+
+<!-- OUTLOOK_RECONCILIATION_20260917_154501_INSEAD -->
+## Contrôle Outlook — 17 septembre 2026 à 15 h 45
+
+- Message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEDAAAA` classé `HORS_CAMPAGNE`.
+- Expéditeur : INSEAD Master in Management <mim.info@info.insead.edu>.
+- Objet : « Reminder: Finalise your INSEAD MIM application by 6 October ».
+- Nature : rappel marketing automatique relatif au Master in Management de l’INSEAD.
+- Effet sur les séquences, les relances et les quotas : aucun.
+- Réponse ou autre action externe : aucune.
