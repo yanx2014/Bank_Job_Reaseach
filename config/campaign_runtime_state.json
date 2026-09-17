@@ -166,8 +166,8 @@
     "gmail_last_processed_history_id": "9118105",
     "gmail_last_processed_message_id": "1a0ae580977d0b76",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
-    "outlook_last_processed_received_at": "2026-09-17T07:15:52Z"
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtBAAAA",
+    "outlook_last_processed_received_at": "2026-09-17T09:55:00Z"
   },
   "daily_closure_last": {
     "campaign_population": {
@@ -1311,10 +1311,10 @@
     "thread_id": "1a094d0c02faaa32"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-17T10:23:13.079+02:00",
+    "checked_at": "2026-09-17T11:56:54+02:00",
     "policy_version": "2.0",
     "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
-    "trace_id": "EMAIL_FOLLOWUP_20260917_1022",
+    "trace_id": "EMAIL_FOLLOWUP_20260917_1156",
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
@@ -1325,18 +1325,12 @@
     "next_due_at": "2026-09-18T16:01:02+02:00",
     "reconciliation": {
       "gmail_checked": true,
-      "gmail_latest_message_id": "1a0ae580977d0b76",
       "gmail_new_human_replies_after_cursor": 0,
       "outlook_checked": true,
-      "outlook_latest_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
-      "outlook_provider_inclusive_cursor_duplicate_ignored": true,
-      "outlook_new_messages_after_cursor": 0,
+      "outlook_new_email2_permanent_bounces": 9,
       "sent_folders_checked": true
     },
-    "registry_path": "data/contacts_bancaires.csv",
-    "registry_sha": "c7ce05a21fb3e61c89ca5ac227e34f6547d815ba",
-    "registry_status": "CONNECTOR_CONTENT_EMPTY_OR_UNAVAILABLE; NO_AMBIGUOUS_EXTERNAL_ACTION",
-    "result": "NO_DUE_ACTIONS_RECONCILED",
+    "result": "NO_DUE_FOLLOWUPS_EMAIL2_BOUNCES_CLOSED",
     "sent": {
       "refusal_thank_you": 0,
       "manual_request_followup": 0,
@@ -1344,7 +1338,8 @@
       "follow_up_2": 0,
       "email2_fallback": 0
     },
-    "external_messages_sent": 0
+    "external_messages_sent": 0,
+    "linkedin_contacts_queued": 12
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -2149,6 +2144,126 @@
       "provider_status": "ACCESS_DENIED_PERMANENT",
       "smtp_status": "5.7.1",
       "source_message_id": "1a0ae51c673d470e",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-398",
+      "email": "youneschiboub@ca-cib.com",
+      "invalidated_at": "2026-09-17T11:56:54+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtBAAAA",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-397",
+      "email": "yannis.bideau@ca-cib.com",
+      "invalidated_at": "2026-09-17T11:56:54+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtAAAAA",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-392",
+      "email": "stephanie.salvin@ca-cib.com",
+      "invalidated_at": "2026-09-17T11:56:54+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs-AAAA",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-387",
+      "email": "rihab.bakkali-kasmi@ca-cib.com",
+      "invalidated_at": "2026-09-17T11:56:54+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs_AAAA",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-385",
+      "email": "raphaelsamama@ca-cib.com",
+      "invalidated_at": "2026-09-17T11:56:54+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs9AAAA",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-382",
+      "email": "paulinkamhoua@ca-cib.com",
+      "invalidated_at": "2026-09-17T11:56:54+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs8AAAA",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-381",
+      "email": "omayma.ben-aboubou@ca-cib.com",
+      "invalidated_at": "2026-09-17T11:56:54+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs7AAAAAA==",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-379",
+      "email": "nakanicamara@ca-cib.com",
+      "invalidated_at": "2026-09-17T11:56:54+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs6AAAA",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-373",
+      "email": "melikakhelil@ca-cib.com",
+      "invalidated_at": "2026-09-17T11:56:54+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs5AAAA",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-386",
+      "email": "ricardo.h@ca-cib.com",
+      "invalidated_at": "2026-09-17T11:40:00+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsyAAAA",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-394",
+      "email": "vanessa.fonseca@ca-assurances.fr",
+      "invalidated_at": "2026-09-17T11:40:00+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.10",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD_AAAA",
+      "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "address_slot": "Email 2",
+      "contact_id": "BANK-399",
+      "email": "zakaria.el-jedoui@ca-cib.com",
+      "invalidated_at": "2026-09-17T11:40:00+02:00",
+      "provider_status": "RECIPIENT_NOT_FOUND",
+      "smtp_status": "5.1.0",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs4AAAA",
       "status": "PERMANENTLY_INVALID"
     }
   ],
@@ -3268,6 +3383,172 @@
       "status": "EMAIL_SEQUENCE_CLOSED",
       "linkedin_effect": "CONTINUE_LINKEDIN_ALREADY_STARTED",
       "closed_at": "2026-09-17T09:33:20+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-398",
+      "email": "youneschiboub@ca-cib.com",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtBAAAA",
+      "suspended_at": "2026-09-17T11:56:54+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:56:54+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-397",
+      "email": "yannis.bideau@ca-cib.com",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtAAAAA",
+      "suspended_at": "2026-09-17T11:56:54+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:56:54+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-392",
+      "email": "stephanie.salvin@ca-cib.com",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs-AAAA",
+      "suspended_at": "2026-09-17T11:56:54+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:56:54+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-387",
+      "email": "rihab.bakkali-kasmi@ca-cib.com",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs_AAAA",
+      "suspended_at": "2026-09-17T11:56:54+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:56:54+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-385",
+      "email": "raphaelsamama@ca-cib.com",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs9AAAA",
+      "suspended_at": "2026-09-17T11:56:54+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:56:54+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-382",
+      "email": "paulinkamhoua@ca-cib.com",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs8AAAA",
+      "suspended_at": "2026-09-17T11:56:54+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:56:54+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-381",
+      "email": "omayma.ben-aboubou@ca-cib.com",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs7AAAAAA==",
+      "suspended_at": "2026-09-17T11:56:54+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:56:54+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-379",
+      "email": "nakanicamara@ca-cib.com",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs6AAAA",
+      "suspended_at": "2026-09-17T11:56:54+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:56:54+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-373",
+      "email": "melikakhelil@ca-cib.com",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs5AAAA",
+      "suspended_at": "2026-09-17T11:56:54+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:56:54+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-386",
+      "email": "ricardo.h@ca-cib.com",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsyAAAA",
+      "suspended_at": "2026-09-17T11:40:00+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:40:00+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-394",
+      "email": "vanessa.fonseca@ca-assurances.fr",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD_AAAA",
+      "suspended_at": "2026-09-17T11:40:00+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:40:00+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-399",
+      "email": "zakaria.el-jedoui@ca-cib.com",
+      "reason": "EMAIL2_PERMANENT_BOUNCE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs4AAAA",
+      "suspended_at": "2026-09-17T11:40:00+02:00",
+      "status": "EMAIL_SEQUENCE_CLOSED",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "closed_at": "2026-09-17T11:40:00+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "channel": "outlook",
+      "contact_id": "BANK-380",
+      "email": "nesrine.nasri@credit-agricole-sa.fr",
+      "followups_resume_on": null,
+      "human_reply": false,
+      "reason": "INDETERMINATE_DELIVERY_FAILURE_REVIEW_REQUIRED",
+      "received_at": "2026-09-17T08:43:18Z",
+      "review_required": true,
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD9AAAA",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "channel": "outlook",
+      "contact_id": "BANK-378",
+      "followups_resume_on": "2026-09-24T10:40:14+02:00",
+      "human_reply": false,
+      "reason": "AUTOMATIC_ABSENCE_NO_DATE",
+      "received_at": "2026-09-17T08:40:14Z",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD8AAAA"
     }
   ],
   "email_session_0830_current": {
@@ -20717,6 +20998,174 @@
       "source": "gmail_email2_permanent_bounce",
       "source_message_id": "1a0ae51c673d470e",
       "status": "QUEUED_FOR_INVITATION_PROFILE_LOOKUP_REQUIRED"
+    },
+    {
+      "added_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-398",
+      "name": "Younes CHIBOUB",
+      "email2": "youneschiboub@ca-cib.com",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtBAAAA",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:56:54+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/younes-chiboub-86384b159/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtBAAAA",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+    },
+    {
+      "added_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-397",
+      "name": "Yannis BIDEAU",
+      "email2": "yannis.bideau@ca-cib.com",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtAAAAA",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:56:54+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/yannis-bideau/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtAAAAA",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+    },
+    {
+      "added_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-392",
+      "name": "Stéphanie SALVIN",
+      "email2": "stephanie.salvin@ca-cib.com",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs-AAAA",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:56:54+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/st%C3%A9phanie-salvin-73171659/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs-AAAA",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+    },
+    {
+      "added_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-387",
+      "name": "Rihab BAKKALI KASMI",
+      "email2": "rihab.bakkali-kasmi@ca-cib.com",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs_AAAA",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:56:54+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/rihab-bakkali-kasmi-078475111/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs_AAAA",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+    },
+    {
+      "added_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-385",
+      "name": "Raphael Samama",
+      "email2": "raphaelsamama@ca-cib.com",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs9AAAA",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:56:54+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/raphael-samama-3676a968/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs9AAAA",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+    },
+    {
+      "added_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-382",
+      "name": "Paulin kamhoua",
+      "email2": "paulinkamhoua@ca-cib.com",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs8AAAA",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:56:54+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/paulin-kamhoua-a78ba887/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs8AAAA",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+    },
+    {
+      "added_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-381",
+      "name": "Omayma BEN ABOUBOU",
+      "email2": "omayma.ben-aboubou@ca-cib.com",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs7AAAAAA==",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:56:54+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/omayma-ben-aboubou-415a46267/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs7AAAAAA==",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+    },
+    {
+      "added_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-379",
+      "name": "Nakani CAMARA",
+      "email2": "nakanicamara@ca-cib.com",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs6AAAA",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:56:54+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/nakani-camara/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs6AAAA",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+    },
+    {
+      "added_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-373",
+      "name": "Melika KHELIL",
+      "email2": "melikakhelil@ca-cib.com",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs5AAAA",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:56:54+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/melika-khelil/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs5AAAA",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+    },
+    {
+      "added_at": "2026-09-17T11:40:00+02:00",
+      "contact_id": "BANK-386",
+      "name": "Ricardo H.",
+      "email2": "ricardo.h@ca-cib.com",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsyAAAA",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:40:00+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/ricardohenaomartinez/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsyAAAA",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+    },
+    {
+      "added_at": "2026-09-17T11:40:00+02:00",
+      "contact_id": "BANK-394",
+      "name": "Vanessa FONSECA",
+      "email2": "vanessa.fonseca@ca-assurances.fr",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD_AAAA",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:40:00+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/vanessa-fonseca-9073b8163/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD_AAAA",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+    },
+    {
+      "added_at": "2026-09-17T11:40:00+02:00",
+      "contact_id": "BANK-399",
+      "name": "Zakaria El Jedoui",
+      "email2": "zakaria.el-jedoui@ca-cib.com",
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs4AAAA",
+      "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
+      "linkedin_authorized_at": "2026-09-17T11:40:00+02:00",
+      "linkedin_effect": "QUEUE_LINKEDIN_PROFILE_VERIFIED",
+      "profile_url": "https://www.linkedin.com/in/zakaria-el-jedoui-73829329/",
+      "source": "outlook_email2_permanent_bounce",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs4AAAA",
+      "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
     }
   ],
   "late_gmail_bounce_reconciliation_2026_09_14": {
@@ -21676,6 +22125,138 @@
         "source_thread_id": "1a0ae4cb844cbb0b",
         "status": "PENDING_PROFILE_LOOKUP",
         "external_action_taken": false
+      },
+      {
+        "added_at": "2026-09-17T11:56:54+02:00",
+        "contact_id": "BANK-398",
+        "email": "youneschiboub@ca-cib.com",
+        "name": "Younes CHIBOUB",
+        "profile_url": "https://www.linkedin.com/in/younes-chiboub-86384b159/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtBAAAA",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwzAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+      },
+      {
+        "added_at": "2026-09-17T11:56:54+02:00",
+        "contact_id": "BANK-397",
+        "email": "yannis.bideau@ca-cib.com",
+        "name": "Yannis BIDEAU",
+        "profile_url": "https://www.linkedin.com/in/yannis-bideau/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtAAAAA",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwyAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+      },
+      {
+        "added_at": "2026-09-17T11:56:54+02:00",
+        "contact_id": "BANK-392",
+        "email": "stephanie.salvin@ca-cib.com",
+        "name": "Stéphanie SALVIN",
+        "profile_url": "https://www.linkedin.com/in/st%C3%A9phanie-salvin-73171659/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs-AAAA",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwxAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+      },
+      {
+        "added_at": "2026-09-17T11:56:54+02:00",
+        "contact_id": "BANK-387",
+        "email": "rihab.bakkali-kasmi@ca-cib.com",
+        "name": "Rihab BAKKALI KASMI",
+        "profile_url": "https://www.linkedin.com/in/rihab-bakkali-kasmi-078475111/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs_AAAA",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+      },
+      {
+        "added_at": "2026-09-17T11:56:54+02:00",
+        "contact_id": "BANK-385",
+        "email": "raphaelsamama@ca-cib.com",
+        "name": "Raphael Samama",
+        "profile_url": "https://www.linkedin.com/in/raphael-samama-3676a968/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs9AAAA",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwvAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+      },
+      {
+        "added_at": "2026-09-17T11:56:54+02:00",
+        "contact_id": "BANK-382",
+        "email": "paulinkamhoua@ca-cib.com",
+        "name": "Paulin kamhoua",
+        "profile_url": "https://www.linkedin.com/in/paulin-kamhoua-a78ba887/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs8AAAA",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwuAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+      },
+      {
+        "added_at": "2026-09-17T11:56:54+02:00",
+        "contact_id": "BANK-381",
+        "email": "omayma.ben-aboubou@ca-cib.com",
+        "name": "Omayma BEN ABOUBOU",
+        "profile_url": "https://www.linkedin.com/in/omayma-ben-aboubou-415a46267/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs7AAAAAA==",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwtAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+      },
+      {
+        "added_at": "2026-09-17T11:56:54+02:00",
+        "contact_id": "BANK-379",
+        "email": "nakanicamara@ca-cib.com",
+        "name": "Nakani CAMARA",
+        "profile_url": "https://www.linkedin.com/in/nakani-camara/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs6AAAA",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwsAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+      },
+      {
+        "added_at": "2026-09-17T11:56:54+02:00",
+        "contact_id": "BANK-373",
+        "email": "melikakhelil@ca-cib.com",
+        "name": "Melika KHELIL",
+        "profile_url": "https://www.linkedin.com/in/melika-khelil/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs5AAAA",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwrAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+      },
+      {
+        "added_at": "2026-09-17T11:40:00+02:00",
+        "contact_id": "BANK-386",
+        "email": "ricardo.h@ca-cib.com",
+        "name": "Ricardo H.",
+        "profile_url": "https://www.linkedin.com/in/ricardohenaomartinez/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsyAAAA",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwdAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+      },
+      {
+        "added_at": "2026-09-17T11:40:00+02:00",
+        "contact_id": "BANK-394",
+        "email": "vanessa.fonseca@ca-assurances.fr",
+        "name": "Vanessa FONSECA",
+        "profile_url": "https://www.linkedin.com/in/vanessa-fonseca-9073b8163/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD_AAAA",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwlAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+      },
+      {
+        "added_at": "2026-09-17T11:40:00+02:00",
+        "contact_id": "BANK-399",
+        "email": "zakaria.el-jedoui@ca-cib.com",
+        "name": "Zakaria El Jedoui",
+        "profile_url": "https://www.linkedin.com/in/zakaria-el-jedoui-73829329/",
+        "source": "outlook_email2_permanent_bounce",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs4AAAA",
+        "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwqAAAA",
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
       }
     ],
     "last_confirmed_invitations": [
@@ -23320,6 +23901,159 @@
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD8AAAA",
       "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD8AAAA",
       "sequence_effect": "SUSPEND_5_BUSINESS_DAYS_UNTIL_2026-09-24T10:40:14+02:00"
+    },
+    {
+      "address_slot": "Email 2",
+      "classification": "REBOND_PERMANENT",
+      "classified_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-398",
+      "email": "youneschiboub@ca-cib.com",
+      "name": "Younes CHIBOUB",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwzAAAA"
+      ],
+      "original_sequence_step": "email2_fallback",
+      "proof": "SMTP 5.1.0 Unknown address / Address rejected : Email 2 inexistante.",
+      "received_at": "2026-09-17T09:55:00Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtBAAAA",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN_DEDUPED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtBAAAA"
+    },
+    {
+      "address_slot": "Email 2",
+      "classification": "REBOND_PERMANENT",
+      "classified_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-397",
+      "email": "yannis.bideau@ca-cib.com",
+      "name": "Yannis BIDEAU",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwyAAAA"
+      ],
+      "original_sequence_step": "email2_fallback",
+      "proof": "SMTP 5.1.0 Unknown address / Address rejected : Email 2 inexistante.",
+      "received_at": "2026-09-17T09:52:48Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtAAAAA",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN_DEDUPED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtAAAAA"
+    },
+    {
+      "address_slot": "Email 2",
+      "classification": "REBOND_PERMANENT",
+      "classified_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-392",
+      "email": "stephanie.salvin@ca-cib.com",
+      "name": "Stéphanie SALVIN",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwxAAAA"
+      ],
+      "original_sequence_step": "email2_fallback",
+      "proof": "SMTP 5.1.0 Unknown address / Address rejected : Email 2 inexistante.",
+      "received_at": "2026-09-17T09:51:05Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs-AAAA",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN_DEDUPED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs-AAAA"
+    },
+    {
+      "address_slot": "Email 2",
+      "classification": "REBOND_PERMANENT",
+      "classified_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-387",
+      "email": "rihab.bakkali-kasmi@ca-cib.com",
+      "name": "Rihab BAKKALI KASMI",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA"
+      ],
+      "original_sequence_step": "email2_fallback",
+      "proof": "SMTP 5.1.0 Unknown address / Address rejected : Email 2 inexistante.",
+      "received_at": "2026-09-17T09:49:58Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs_AAAA",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN_DEDUPED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs_AAAA"
+    },
+    {
+      "address_slot": "Email 2",
+      "classification": "REBOND_PERMANENT",
+      "classified_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-385",
+      "email": "raphaelsamama@ca-cib.com",
+      "name": "Raphael Samama",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwvAAAA"
+      ],
+      "original_sequence_step": "email2_fallback",
+      "proof": "SMTP 5.1.0 Unknown address / Address rejected : Email 2 inexistante.",
+      "received_at": "2026-09-17T09:49:26Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs9AAAA",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN_DEDUPED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs9AAAA"
+    },
+    {
+      "address_slot": "Email 2",
+      "classification": "REBOND_PERMANENT",
+      "classified_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-382",
+      "email": "paulinkamhoua@ca-cib.com",
+      "name": "Paulin kamhoua",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwuAAAA"
+      ],
+      "original_sequence_step": "email2_fallback",
+      "proof": "SMTP 5.1.0 Unknown address / Address rejected : Email 2 inexistante.",
+      "received_at": "2026-09-17T09:48:54Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs8AAAA",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN_DEDUPED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs8AAAA"
+    },
+    {
+      "address_slot": "Email 2",
+      "classification": "REBOND_PERMANENT",
+      "classified_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-381",
+      "email": "omayma.ben-aboubou@ca-cib.com",
+      "name": "Omayma BEN ABOUBOU",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwtAAAA"
+      ],
+      "original_sequence_step": "email2_fallback",
+      "proof": "SMTP 5.1.0 Unknown address / Address rejected : Email 2 inexistante.",
+      "received_at": "2026-09-17T09:45:57Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs7AAAAAA==",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN_DEDUPED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs7AAAAAA=="
+    },
+    {
+      "address_slot": "Email 2",
+      "classification": "REBOND_PERMANENT",
+      "classified_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-379",
+      "email": "nakanicamara@ca-cib.com",
+      "name": "Nakani CAMARA",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwsAAAA"
+      ],
+      "original_sequence_step": "email2_fallback",
+      "proof": "SMTP 5.1.0 Unknown address / Address rejected : Email 2 inexistante.",
+      "received_at": "2026-09-17T09:45:15Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs6AAAA",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN_DEDUPED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs6AAAA"
+    },
+    {
+      "address_slot": "Email 2",
+      "classification": "REBOND_PERMANENT",
+      "classified_at": "2026-09-17T11:56:54+02:00",
+      "contact_id": "BANK-373",
+      "email": "melikakhelil@ca-cib.com",
+      "name": "Melika KHELIL",
+      "original_sent_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwrAAAA"
+      ],
+      "original_sequence_step": "email2_fallback",
+      "proof": "SMTP 5.1.0 Unknown address / Address rejected : Email 2 inexistante.",
+      "received_at": "2026-09-17T09:44:31Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs5AAAA",
+      "sequence_effect": "CLOSE_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN_DEDUPED",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs5AAAA"
     }
   ],
   "outlook_sent_reconciliation_last": {
@@ -24038,7 +24772,7 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "melikakhelil@ca-cib.com",
       "idempotency_key": "BANK-373|outlook|email2_fallback|melikakhelil@ca-cib.com",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "linkedin_action_started": false,
@@ -24049,7 +24783,13 @@
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwrAAAA",
       "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwrAAAA",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs5AAAA",
+      "email2_invalidated_at": "2026-09-17T11:56:54+02:00",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_status": "PERMANENTLY_INVALID",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "contact_id": "BANK-374",
@@ -24097,7 +24837,7 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "nakanicamara@ca-cib.com",
       "idempotency_key": "BANK-379|outlook|email2_fallback|nakanicamara@ca-cib.com",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "linkedin_action_started": false,
@@ -24108,7 +24848,13 @@
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwsAAAA",
       "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwsAAAA",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs6AAAA",
+      "email2_invalidated_at": "2026-09-17T11:56:54+02:00",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_status": "PERMANENTLY_INVALID",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "contact_id": "BANK-381",
@@ -24122,7 +24868,7 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "omayma.ben-aboubou@ca-cib.com",
       "idempotency_key": "BANK-381|outlook|email2_fallback|omayma.ben-aboubou@ca-cib.com",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "linkedin_action_started": false,
@@ -24133,7 +24879,13 @@
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwtAAAA",
       "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwtAAAA",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs7AAAAAA==",
+      "email2_invalidated_at": "2026-09-17T11:56:54+02:00",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_status": "PERMANENTLY_INVALID",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "contact_id": "BANK-382",
@@ -24147,7 +24899,7 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "paulinkamhoua@ca-cib.com",
       "idempotency_key": "BANK-382|outlook|email2_fallback|paulinkamhoua@ca-cib.com",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "linkedin_action_started": false,
@@ -24155,7 +24907,13 @@
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwuAAAA",
       "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs8AAAA",
+      "email2_invalidated_at": "2026-09-17T11:56:54+02:00",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_status": "PERMANENTLY_INVALID",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "contact_id": "BANK-385",
@@ -24169,7 +24927,7 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "raphaelsamama@ca-cib.com",
       "idempotency_key": "BANK-385|outlook|email2_fallback|raphaelsamama@ca-cib.com",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "linkedin_action_started": false,
@@ -24177,7 +24935,13 @@
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwvAAAA",
       "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs9AAAA",
+      "email2_invalidated_at": "2026-09-17T11:56:54+02:00",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_status": "PERMANENTLY_INVALID",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "contact_id": "BANK-387",
@@ -24191,7 +24955,7 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "rihab.bakkali-kasmi@ca-cib.com",
       "idempotency_key": "BANK-387|outlook|email2_fallback|rihab.bakkali-kasmi@ca-cib.com",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "linkedin_action_started": false,
@@ -24199,7 +24963,13 @@
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA",
       "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs_AAAA",
+      "email2_invalidated_at": "2026-09-17T11:56:54+02:00",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_status": "PERMANENTLY_INVALID",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "contact_id": "BANK-391",
@@ -24230,7 +25000,7 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "stephanie.salvin@ca-cib.com",
       "idempotency_key": "BANK-392|outlook|email2_fallback|stephanie.salvin@ca-cib.com",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "linkedin_action_started": false,
@@ -24238,7 +25008,13 @@
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwxAAAA",
       "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs-AAAA",
+      "email2_invalidated_at": "2026-09-17T11:56:54+02:00",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_status": "PERMANENTLY_INVALID",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "contact_id": "BANK-397",
@@ -24252,7 +25028,7 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "yannis.bideau@ca-cib.com",
       "idempotency_key": "BANK-397|outlook|email2_fallback|yannis.bideau@ca-cib.com",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "linkedin_action_started": false,
@@ -24260,7 +25036,13 @@
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwyAAAA",
       "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtAAAAA",
+      "email2_invalidated_at": "2026-09-17T11:56:54+02:00",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_status": "PERMANENTLY_INVALID",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     },
     {
       "contact_id": "BANK-398",
@@ -24274,7 +25056,7 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "youneschiboub@ca-cib.com",
       "idempotency_key": "BANK-398|outlook|email2_fallback|youneschiboub@ca-cib.com",
-      "status": "SENT_CONFIRMED",
+      "status": "EMAIL2_HARD_BOUNCE_CONFIRMED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "linkedin_action_started": false,
@@ -24282,7 +25064,13 @@
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwzAAAA",
       "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
       "sent_folder_confirmed": true,
-      "attachment_verified": true
+      "attachment_verified": true,
+      "email2_bounce_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtBAAAA",
+      "email2_invalidated_at": "2026-09-17T11:56:54+02:00",
+      "email2_provider_status": "RECIPIENT_NOT_FOUND",
+      "email2_status": "PERMANENTLY_INVALID",
+      "email_sequence_closed": true,
+      "linkedin_queue_authorized": true
     }
   ],
   "pending_email_followups": [
@@ -24920,7 +25708,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 494
   },
-  "updated_at": "2026-09-17T11:56:58+02:00",
+  "updated_at": "2026-09-17T11:56:54+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
