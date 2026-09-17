@@ -16204,6 +16204,28 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-257",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "fabien.andre@bpce.fr",
+        "recipient": "fabien.andre@bpce.fr",
+        "thread_id": "NEW_THREAD_PENDING",
+        "lock_key": "BANK-257|gmail|initial_email|NEW_THREAD_PENDING|fabien.andre@bpce.fr",
+        "idempotency_key": "BANK-257|gmail|initial_email|NEW_THREAD_PENDING|fabien.andre@bpce.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T07:42:16.090Z",
+        "lease_expires_at": "2026-09-17T08:02:16.090Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email1",
+        "variable2": "Fabien",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Groupe BPCE",
+        "identity_source": "https://www.linkedin.com/in/fabien-andre-7066b524/details/experience/"
       }
     ],
     "key_fields": [
@@ -20734,7 +20756,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 461
   },
-  "updated_at": "2026-09-17T09:42:02.115+02:00",
+  "updated_at": "2026-09-17T09:42:16.801+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -20911,10 +20933,11 @@
       "BANK-253",
       "BANK-254",
       "BANK-255",
-      "BANK-256"
+      "BANK-256",
+      "BANK-257"
     ],
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-257|gmail|initial_email|NEW_THREAD_PENDING|fabien.andre@bpce.fr",
+    "current_action_lease_expires_at": "2026-09-17T08:02:16.090Z",
     "last_initial_action": {
       "contact_id": "BANK-256",
       "recipient": "emmanuel.hessemann@bpce.fr",
