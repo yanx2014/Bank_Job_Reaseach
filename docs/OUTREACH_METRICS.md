@@ -3265,3 +3265,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet sur les séquences et quotas : aucun.
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Réponse envoyée : non.
+
+## Gmail — 17 septembre 2026, 14:07 Europe/Paris
+
+- Message `1a0af4313cbcc39a` classé `HORS_CAMPAGNE`.
+- Expéditeur : Nicolas Boucher <hello@nicolasboucher.online>.
+- Objet : « This CPA almost cried after automating 2 years of Amazon receipts (steal this) ».
+- Effet sur les séquences et quotas : aucun.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Réponse envoyée : non.
+
