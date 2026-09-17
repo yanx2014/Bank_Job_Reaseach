@@ -19543,6 +19543,25 @@
         "attachment_verified": true,
         "provider": "outlook",
         "reconciliation_note": "Reservation persisted before send, but absent after concurrent state writer; reconstructed only from exact Outlook Sent proof without resend."
+      },
+      {
+        "contact_id": "BANK-398",
+        "channel": "outlook",
+        "sequence_step": "email2_fallback",
+        "email": "youneschiboub@ca-cib.com",
+        "recipient": "youneschiboub@ca-cib.com",
+        "thread_id": "NEW_THREAD_PENDING",
+        "lock_key": "BANK-398|outlook|email2_fallback|youneschiboub@ca-cib.com",
+        "idempotency_key": "BANK-398|outlook|email2_fallback|youneschiboub@ca-cib.com",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T09:54:42.996Z",
+        "lease_expires_at": "2026-09-17T10:04:42.996Z",
+        "template_source": "ORIGINAL_EMAIL1_REUSED",
+        "template_version": "ORIGINAL_SENT_CONTENT",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email2_fallback_after_email1_hard_bounce",
+        "email1_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwpAAAA"
       }
     ],
     "key_fields": [
@@ -25071,8 +25090,8 @@
       "BANK-377",
       "BANK-391"
     ],
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-398|outlook|email2_fallback|youneschiboub@ca-cib.com",
+    "current_action_lease_expires_at": "2026-09-17T10:04:42.996Z",
     "email2_fallbacks_confirmed": [
       "BANK-373",
       "BANK-379",
