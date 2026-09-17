@@ -3491,3 +3491,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `938a1d4568f68d0f502b508e9742888bdeac3106`.
+
+## Contrôle Gmail — 17 septembre 2026 à 18 h 20
+
+- Alerte cofondateurauchomage « Nouveau profil Marketing, Growth » classée **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `a51754cc9441d2cfc0fb472902a0e6be00c20180`.
