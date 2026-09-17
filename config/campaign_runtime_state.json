@@ -3802,11 +3802,11 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T09:50:12+02:00",
+    "checked_at": "2026-09-17T10:40:17+02:00",
     "event_count": 1,
-    "latest_message_id": "1a0ae580977d0b76",
-    "latest_thread_id": "1a0ae580977d0b76",
-    "latest_source_history_id": "9118105",
+    "latest_message_id": "1a0ae85d4b6eb4cf",
+    "latest_thread_id": "1a0ae85d4b6eb4cf",
+    "latest_source_history_id": "9118210",
     "permanent_bounces": 0,
     "outside_campaign": 1,
     "human_replies": 0
@@ -6107,6 +6107,25 @@
       "sender": "Bolt France <receipts-france@bolt.eu>",
       "subject": "Your Bolt ride on Thursday",
       "sequence_effect": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T10:40:17+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae85d4b6eb4cf:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0ae85d4b6eb4cf|1a0ae85d4b6eb4cf",
+      "message_id": "1a0ae85d4b6eb4cf",
+      "thread_id": "1a0ae85d4b6eb4cf",
+      "observed_at": "2026-09-17T08:40:08.176176Z",
+      "source_history_id": "9118210",
+      "provider_history_id": "9118210",
+      "reason": "Newsletter promotionnelle automatique GUESS sans lien avec la campagne bancaire.",
+      "sender": "GUESS <newsletter@official.guess.eu>",
+      "subject": "-80€ spécialement pour vous",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true
     }
   ],
   "gmail_webhook_events_processed": [
@@ -7743,16 +7762,35 @@
       "sender": "Bolt France <receipts-france@bolt.eu>",
       "subject": "Your Bolt ride on Thursday",
       "sequence_effect": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T10:40:17+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae85d4b6eb4cf:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0ae85d4b6eb4cf|1a0ae85d4b6eb4cf",
+      "message_id": "1a0ae85d4b6eb4cf",
+      "thread_id": "1a0ae85d4b6eb4cf",
+      "observed_at": "2026-09-17T08:40:08.176176Z",
+      "source_history_id": "9118210",
+      "provider_history_id": "9118210",
+      "reason": "Newsletter promotionnelle automatique GUESS sans lien avec la campagne bancaire.",
+      "sender": "GUESS <newsletter@official.guess.eu>",
+      "subject": "-80€ spécialement pour vous",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T09:50:12+02:00",
+    "checked_at": "2026-09-17T10:40:17+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae580977d0b76:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae85d4b6eb4cf:message_added",
     "manual_action_required": false,
-    "message_id": "1a0ae580977d0b76",
-    "result": "CLASSIFIED_AND_PERSISTED",
-    "thread_id": "1a0ae580977d0b76",
+    "message_id": "1a0ae85d4b6eb4cf",
+    "result": "CLASSIFIED_LABELED_AND_PERSISTED",
+    "thread_id": "1a0ae85d4b6eb4cf",
     "summary": {
       "events": 1,
       "permanent_bounces": 0,
@@ -22605,7 +22643,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 477
   },
-  "updated_at": "2026-09-17T10:41:30+02:00",
+  "updated_at": "2026-09-17T10:40:17+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
