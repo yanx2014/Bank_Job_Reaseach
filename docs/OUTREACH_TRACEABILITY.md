@@ -4271,3 +4271,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `7019facf35ff063d13e62d397cb255061c14637c`, métriques `a16eeae9c27ff2b8beac63646632be3b7bcec18d`.
+
+
+## GMAIL_WEBHOOK_20260917_192117_1a0b056325f3843b
+
+- Traité à : 2026-09-17T19:21:17+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b056325f3843b:message_added`
+- Message / fil : `1a0b056325f3843b` / `1a0b056325f3843b`
+- Historique fournisseur : `9124594`
+- Expéditeur : Deliveroo <hello@announcements.deliveroo.com>
+- Objet : 8 € offerts sur vos courses 🍋🧀🥖 avec le code MESCOURSES8 !
+- Classification : **HORS_CAMPAGNE**
+- Motif : Email promotionnel automatique de Deliveroo offrant 8 € sur une commande de courses, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b056325f3843b|1a0b056325f3843b`
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `1c37deac7726a9ac7ef9fa2cf2c44398df4b213f`, métriques `45ddd1503967030ca2bafc9a4a1a9701ccb5b0fa`.
