@@ -13470,7 +13470,7 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-17T05:09:44+02:00",
+    "last_preflight_at": "2026-09-17T06:18:41+02:00",
     "last_preflight_result": "READ_CLASSIFY_COMPLETE_NO_EXTERNAL_ACTION_OUTSIDE_ACTION_WINDOW",
     "last_reconciled_at": "2026-09-16T22:37:17+02:00",
     "last_reconciliation": {
@@ -13516,9 +13516,9 @@
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": null,
-      "checked_at": "2026-09-17T05:09:44+02:00",
+      "checked_at": "2026-09-17T06:18:41+02:00",
       "mode": "READ_CLASSIFY_ONLY_OUTSIDE_ACTION_WINDOW",
-      "trace_id": "LINKEDIN_CONTROL_20260917_050944",
+      "trace_id": "LINKEDIN_CONTROL_20260917_061841",
       "policy_version": "2.0",
       "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
       "new_human_replies": 0,
@@ -13607,7 +13607,7 @@
         "prepared_message": "Bonjour Anouar,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T05:09:44+02:00",
+          "checked_at": "2026-09-17T06:18:41+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T16:32:00+02:00"
@@ -13631,7 +13631,7 @@
         "prepared_message": "Bonjour Divyanshu,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T05:09:44+02:00",
+          "checked_at": "2026-09-17T06:18:41+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T16:33:00+02:00"
@@ -13655,7 +13655,7 @@
         "prepared_message": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T05:09:44+02:00",
+          "checked_at": "2026-09-17T06:18:41+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T17:01:00+02:00"
@@ -13679,7 +13679,7 @@
         "prepared_message": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T05:09:44+02:00",
+          "checked_at": "2026-09-17T06:18:41+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T17:02:00+02:00"
@@ -15859,6 +15859,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T06:15:19+02:00",
+  "updated_at": "2026-09-17T06:18:41+02:00",
   "version": "2.0"
 }
