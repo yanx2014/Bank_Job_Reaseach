@@ -2756,3 +2756,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Newsletter automatique Andrew Tate / The Real World intitulée « Violin Day », classée `HORS_CAMPAGNE`.
 - Aucun effet sur une séquence, une file ou un compteur de campagne.
 - Aucune action externe.
+
+
+<!-- GMAIL_WEBHOOK_1A0ACF57C4BEE91E -->
+### Événement Gmail hors campagne — 17 septembre 2026 à 03 h 26
+
+- Alerte automatique Talentsoft du Groupe Crédit Agricole listant des offres d’emploi, classée `HORS_CAMPAGNE`.
+- Aucun lien ouvert et aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
