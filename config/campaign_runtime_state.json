@@ -15448,6 +15448,28 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-413",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "davina.von-buch@socgen.com",
+        "recipient": "davina.von-buch@socgen.com",
+        "thread_id": "NEW_THREAD_PENDING",
+        "lock_key": "BANK-413|gmail|initial_email|NEW_THREAD_PENDING|davina.von-buch@socgen.com",
+        "idempotency_key": "BANK-413|gmail|initial_email|NEW_THREAD_PENDING|davina.von-buch@socgen.com",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T07:37:53.797Z",
+        "lease_expires_at": "2026-09-17T07:57:53.797Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Davina",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Société Générale",
+        "identity_source": "https://www.linkedin.com/in/davina-von-buch-a071423/"
       }
     ],
     "key_fields": [
@@ -19978,7 +20000,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 447
   },
-  "updated_at": "2026-09-17T09:37:39.957+02:00",
+  "updated_at": "2026-09-17T09:37:54.459+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -20127,10 +20149,11 @@
       "BANK-012"
     ],
     "selected_contact_ids": [
-      "BANK-302"
+      "BANK-302",
+      "BANK-413"
     ],
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-413|gmail|initial_email|NEW_THREAD_PENDING|davina.von-buch@socgen.com",
+    "current_action_lease_expires_at": "2026-09-17T07:57:53.797Z",
     "last_initial_action": {
       "contact_id": "BANK-302",
       "recipient": "adja.sy-lam@credit-agricole-sa.fr",
