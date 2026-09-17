@@ -18461,6 +18461,29 @@
         "attachment_verified": true,
         "provider": "outlook",
         "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN%2Ba3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwjAAAA&exvsurl=1&viewmodel=ReadMessageItem"
+      },
+      {
+        "contact_id": "BANK-393",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "email": "steve.deramaux@ca-assurances.fr",
+        "recipient": "steve.deramaux@ca-assurances.fr",
+        "thread_id": "NEW_THREAD_PENDING",
+        "lock_key": "BANK-393|outlook|initial_email|NEW_THREAD_PENDING|steve.deramaux@ca-assurances.fr",
+        "idempotency_key": "BANK-393|outlook|initial_email|NEW_THREAD_PENDING|steve.deramaux@ca-assurances.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T08:46:30Z",
+        "lease_expires_at": "2026-09-17T09:46:30Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email1",
+        "variable2": "Steve",
+        "variable3": "la transformation des processus bancaires",
+        "variable6": "Crédit Agricole",
+        "identity_source": "https://www.linkedin.com/in/steve-deramaux-08605612/",
+        "provider_inventory_proof": "OUTLOOK_312_AND_GMAIL_267_SENT_MESSAGES_RECONCILED"
       }
     ],
     "key_fields": [
@@ -23200,7 +23223,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 487
   },
-  "updated_at": "2026-09-17T08:46:19Z",
+  "updated_at": "2026-09-17T10:46:30+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -23451,7 +23474,8 @@
       "BANK-389",
       "BANK-390",
       "BANK-391",
-      "BANK-392"
+      "BANK-392",
+      "BANK-393"
     ],
     "confirmed_contact_ids": [
       "BANK-371",
@@ -23473,8 +23497,8 @@
       "BANK-391",
       "BANK-392"
     ],
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-393|outlook|initial_email|NEW_THREAD_PENDING|steve.deramaux@ca-assurances.fr",
+    "current_action_lease_expires_at": "2026-09-17T09:46:30Z",
     "duplicate_copy_contact_id": "BANK-265",
     "duplicate_copy_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwRAAAA",
     "new_unique_initials_confirmed": 18,
