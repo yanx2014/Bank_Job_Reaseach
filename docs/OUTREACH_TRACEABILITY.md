@@ -4320,3 +4320,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré ; le classement Spam est conservé.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `bf08bda6ec2bf089d8c1743aa771a749ea16e6b5`, métriques `2e6fd22376c2a4f4f6f4e58d4a04e8b7f1468361`.
+
+
+## Événement Gmail 1a0b090df63a2092
+
+- Traité à : 2026-09-17T20:11:37+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b090df63a2092:message_added`
+- Message / fil : `1a0b090df63a2092` / `1a0b090df63a2092`
+- Historique fournisseur : `9124721`
+- Expéditeur : Jean & Jody <momentum@libertywebi.com>
+- Objet : (urgent) on balance TOUT maintenant
+- Classification : **HORS_CAMPAGNE**
+- Motif : Email promotionnel automatique annonçant le live final Momentum de Liberty Webi, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b090df63a2092|1a0b090df63a2092`
+- Preuve fournisseur : message présent sous les libellés `SPAM`, `CATEGORY_UPDATES` et `UNREAD` avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré ; le classement Spam est conservé.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `9288061fa29f1e67a4f56c454bb30aea36345e69`, métriques `fc459fef12358416b23f3ddac5af9eb0fa9c3925`.
