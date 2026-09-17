@@ -3440,3 +3440,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Réponse humaine, rebond, redirection, file d’action ou effet sur les séquences : aucun.
 - Aucun email envoyé.
 - État persistant : commit `51abae6bce7053a32001cb96342abe34b3695456`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 17 h 41
+
+- Message Clay « Watch Grok Bot build and run a campaign from one prompt » classé `HORS_CAMPAGNE`.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Réponse humaine, rebond, redirection, file d’action ou effet sur les séquences : aucun.
+- Aucun email envoyé.
+- État persistant : commit `96962129885a5b8c4350e9cf48e6e702506d6180`.
