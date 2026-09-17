@@ -170,128 +170,277 @@
     "outlook_last_processed_received_at": "2026-09-17T12:57:48Z"
   },
   "daily_closure_last": {
-    "campaign_population": {
-      "contacts_remaining_to_approach": 79,
-      "source": "PRE_RUN_304_PLUS_117_MANIFEST_CONTACTS",
-      "total_contacts": 500,
-      "unique_contacts_approached": 421
+    "checked_at": "2026-09-17T16:47:30+02:00",
+    "window": {
+      "timezone": "Europe/Paris",
+      "date": "2026-09-17",
+      "start": "2026-09-17T00:00:00+02:00",
+      "end": "2026-09-17T16:47:30+02:00"
     },
-    "checked_at": "2026-09-16T16:43:55+02:00",
-    "idempotency": {
-      "duplicate_action_keys_detected": 0,
-      "provider_duplicate_incident": "85_OUTLOOK_RECIPIENTS_TWO_DISTINCT_MESSAGES_EACH",
-      "reserved_orphan_locks": 0
+    "policy_version": "2.0",
+    "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
+    "registry": {
+      "path": "data/contacts_bancaires.csv",
+      "sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
+      "row_count": 500,
+      "duplicate_contact_ids": 0,
+      "corrected_confirmed_outlook_contacts": [
+        "BANK-400",
+        "BANK-448",
+        "BANK-449",
+        "BANK-450",
+        "BANK-451"
+      ]
     },
     "initial_email": {
-      "address_slot_breakdown": {
-        "email1": 130,
-        "email2_fallback_after_email1_hard_bounce": 18,
-        "email2_primary_when_email1_blank": 51
-      },
-      "logical_unique_actions": {
-        "combined": 199,
-        "gmail": 99,
-        "outlook": 100
-      },
-      "outlook_duplicate_incident": {
-        "affected_unique_recipients": 85,
-        "copies_for_affected_recipients": 170,
-        "excess_duplicate_copies": 85
+      "unique_actions": {
+        "gmail": 50,
+        "outlook": 39,
+        "total": 89
       },
       "provider_copies": {
-        "combined": 284,
-        "gmail": 99,
-        "outlook": 185
+        "gmail": 50,
+        "outlook": 40,
+        "total": 90
       },
-      "remaining_under_exceptional_caps": {
-        "combined": 1,
-        "gmail": 1,
-        "outlook": 0
-      }
-    },
-    "latest_provider_checks": {
-      "gmail_recent_inbound": "NO_NEW_CAMPAIGN_MESSAGE_AFTER_16_34",
-      "gmail_sent_folder_count": 110,
-      "outlook_after_cursor": "NO_NEW_MESSAGE_AFTER_2026-09-16T12:34:55Z",
-      "outlook_sent_folder_count": 185
-    },
-    "linkedin": {
-      "acceptances_detected_today": 0,
-      "fu1_sent_confirmed": 3,
-      "fu2_sent_confirmed": 0,
-      "human_replies_today": [
-        "BANK-236",
-        "BANK-215"
-      ],
-      "initial_messages_sent_confirmed": 3,
-      "invitations_sent_today": 0,
-      "last_live_check_at": "2026-09-16T16:05:00+02:00",
-      "last_live_check_result": "NO_CHANGE"
-    },
-    "next_actions": {
-      "linkedin_new_actions_suspended_after_duplicate_incident": true,
-      "next_email_followup_due_at": "2026-09-18T16:01:02+02:00",
-      "no_more_initials_today": true,
-      "stop_new_initials_after": "2026-09-17T17:30:00+02:00"
+      "breakdown": {
+        "email1": 40,
+        "email2_primary": 38,
+        "email2_fallback": 11
+      },
+      "new_unique_contacts": {
+        "gmail": 48,
+        "outlook": 30,
+        "total": 78
+      },
+      "duplicates_today": {
+        "groups": 1,
+        "excess_copies": 1,
+        "details": [
+          {
+            "contact_id": "BANK-265",
+            "channel": "outlook",
+            "sequence_step": "initial_email",
+            "provider_copies": 2,
+            "excess_copies": 1
+          }
+        ]
+      },
+      "provider_result_unknown": [
+        {
+          "contact_id": "BANK-446",
+          "recipient": "bakhti@societegenerale.fr",
+          "channel": "outlook",
+          "status": "PROVIDER_RESULT_UNKNOWN",
+          "automatic_resend_prohibited": true
+        }
+      ]
     },
     "other_email_outbound": {
-      "candidate_followups": {
-        "fu2": 0,
-        "gmail_fu1": 6,
-        "outlook_fu1": 0
+      "provider_messages": {
+        "gmail": 2,
+        "outlook": 7,
+        "total": 9
       },
-      "manual_or_personal_replies_gmail": 4,
-      "provider_total_outbound": {
-        "gmail": 110,
-        "outlook": 185
+      "refusal_thank_you_authorized": {
+        "gmail": 2,
+        "outlook": 0,
+        "total": 2,
+        "contact_ids": [
+          "BANK-207",
+          "BANK-209"
+        ]
       },
-      "refusal_thank_you": {
-        "gmail": 1,
-        "outlook": 0
+      "manual_personal_replies": {
+        "gmail": 0,
+        "outlook": 1,
+        "total": 1,
+        "contact_ids": [
+          "BANK-258"
+        ]
+      },
+      "followups": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
+      },
+      "policy_breach_duplicates": {
+        "channel": "outlook",
+        "contact_id": "BANK-249",
+        "provider_copies": 6,
+        "excess_copies": 5,
+        "status": "LOCKED_NO_FURTHER_SEND"
       }
     },
-    "policy_sha": "9647b0d5f407e85864773380d5972d1b54b699a5",
-    "policy_version": "2.0",
-    "registry": {
-      "blob_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
-      "connector_content_chars": 0,
-      "last_verified_restore": {
-        "column_count": 56,
-        "email2_nonblank": 118,
-        "row_count": 500
-      },
-      "path": "data/contacts_bancaires.csv",
-      "status": "READ_AMBIGUOUS_EMPTY_CONTENT_DESPITE_PRIOR_500_CONTACT_RESTORE_PROOF"
-    },
-    "result": "CLOSED_WITH_OUTLOOK_DUPLICATE_INCIDENT_AND_REGISTRY_CONNECTOR_READ_BLOCKER",
     "returns": {
-      "automatic_absences": 0,
-      "human_email_replies": 3,
-      "human_refusals": 0,
-      "indeterminate_outlook": [
-        "BANK-447",
-        "BANK-326",
-        "BANK-302"
-      ],
-      "permanent_bounces": {
-        "gmail_email1": 1,
-        "gmail_email2": 28,
-        "outlook": 0
+      "permanent_bounce_events": {
+        "gmail": 31,
+        "outlook": 24,
+        "total": 55
       },
-      "redirections_manual_required": [
-        "BANK-148",
-        "BANK-304",
-        "BANK-156"
-      ],
+      "permanent_bounce_unique_contacts": {
+        "gmail": 29,
+        "outlook": 15,
+        "total": 44
+      },
+      "by_address_slot": {
+        "gmail": {
+          "email1": 2,
+          "email2": 29
+        },
+        "outlook": {
+          "email1": 12,
+          "email2": 12
+        }
+      },
       "temporary_bounces": {
         "gmail": 0,
-        "outlook": 0
+        "outlook": 0,
+        "total": 0
+      },
+      "indeterminate_delivery_failures": {
+        "gmail": 0,
+        "outlook": 4,
+        "total": 4,
+        "contact_ids": [
+          "BANK-380",
+          "BANK-448",
+          "BANK-449",
+          "BANK-450"
+        ]
+      },
+      "automatic_absences": {
+        "gmail": 0,
+        "outlook": 1,
+        "total": 1,
+        "contact_ids": [
+          "BANK-378"
+        ]
+      },
+      "human_replies": {
+        "gmail": 0,
+        "outlook": 1,
+        "total": 1
+      },
+      "refusals": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
+      },
+      "redirections": {
+        "gmail": 0,
+        "outlook": 1,
+        "total": 1,
+        "contact_ids": [
+          "BANK-258"
+        ]
       }
     },
-    "window": {
-      "end": "2026-09-17T08:20:00+02:00",
-      "start": "2026-09-16T08:20:00+02:00"
-    }
+    "linkedin": {
+      "invitations_sent_confirmed": 12,
+      "invitation_contact_ids": [
+        "BANK-398",
+        "BANK-397",
+        "BANK-392",
+        "BANK-387",
+        "BANK-385",
+        "BANK-382",
+        "BANK-381",
+        "BANK-379",
+        "BANK-373",
+        "BANK-394",
+        "BANK-399",
+        "BANK-386"
+      ],
+      "acceptances_confirmed": 2,
+      "acceptance_contact_ids": [
+        "BANK-381",
+        "BANK-373"
+      ],
+      "initial_messages_sent": 0,
+      "followups_fu1_sent": 0,
+      "followups_fu2_sent": 0,
+      "human_replies_confirmed": 0,
+      "openings_waiting_minimum_delay": {
+        "count": 2,
+        "contact_ids": [
+          "BANK-381",
+          "BANK-373"
+        ],
+        "eligible_at": "2026-09-17T16:56:52+02:00",
+        "first_hourly_check": "2026-09-17T17:20:00+02:00"
+      },
+      "due_unsent_followups": {
+        "count": 4,
+        "contact_ids": [
+          "BANK-206",
+          "BANK-213",
+          "BANK-175",
+          "BANK-235"
+        ],
+        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION"
+      },
+      "latest_provider_reconciliation_at": "2026-09-17T16:46:52+02:00",
+      "exact_invitation_send_times_available": false
+    },
+    "campaign_population": {
+      "total": 500,
+      "unique_people_approached": 499,
+      "remaining_to_approach": 1,
+      "remaining_contact_ids": [
+        "BANK-446"
+      ]
+    },
+    "idempotency": {
+      "reserved_orphan_locks": 0,
+      "active_reserved_locks": 0,
+      "duplicate_state_keys": 0,
+      "duplicate_provider_groups_today": 2,
+      "duplicate_provider_excess_copies_today": 6,
+      "cumulative_outlook_duplicate_groups_known": 87,
+      "cumulative_outlook_excess_duplicate_copies_known": 91
+    },
+    "provider_github_reconciliation": {
+      "registry_discrepancies_resolved": 5,
+      "state_initial_count_corrected_from": 84,
+      "state_initial_count_corrected_to": 89,
+      "open_discrepancies": [
+        {
+          "contact_id": "BANK-446",
+          "type": "PROVIDER_RESULT_UNKNOWN",
+          "detail": "Outlook send call completed but no message was found in Sent after two checks.",
+          "effect": "Not counted; terminal no-resend protection retained."
+        }
+      ],
+      "gmail_sent_folder_messages": 52,
+      "outlook_sent_folder_messages": 47,
+      "total_provider_outbound_messages": 99,
+      "latest_gmail_cursor": {
+        "history_id": "9122704",
+        "message_id": "1a0afc5643d9e52b"
+      },
+      "latest_outlook_cursor": {
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEDAAAA",
+        "received_at": "2026-09-17T12:57:48Z"
+      },
+      "latest_linkedin_check_at": "2026-09-17T16:46:52+02:00"
+    },
+    "next_actions": {
+      "new_initial_email_after_2026_09_17": "PROHIBITED",
+      "new_linkedin_invitation_after_2026_09_17": "PROHIBITED",
+      "next_email_followup_due_at": "2026-09-18T16:01:02+02:00",
+      "continue_through": "2026-09-30",
+      "allowed": [
+        "classifications",
+        "authorized_refusal_thank_you",
+        "manual_request_followup",
+        "email_followups",
+        "linkedin_openings_for_existing_acceptances",
+        "linkedin_followups"
+      ],
+      "bank446": "DO_NOT_RESEND_AUTOMATICALLY"
+    },
+    "result": "RECONCILED_WITH_ONE_PROVIDER_RESULT_UNKNOWN_AND_RECORDED_DUPLICATE_INCIDENTS"
   },
   "daily_reconciliation_last": {
     "automatic_absences_gmail": 2,
@@ -1475,18 +1624,18 @@
       "source": "config/outreach_policy.json"
     },
     "gmail_unique_initial_actions_confirmed": 50,
-    "outlook_unique_initial_actions_confirmed": 34,
-    "combined_unique_initial_actions_confirmed": 84,
-    "email1_actions_confirmed": 36,
-    "email2_primary_actions_confirmed": 37,
+    "outlook_unique_initial_actions_confirmed": 39,
+    "combined_unique_initial_actions_confirmed": 89,
+    "email1_actions_confirmed": 40,
+    "email2_primary_actions_confirmed": 38,
     "email2_fallback_actions_confirmed": 11,
     "provider_copies": {
       "gmail": 50,
-      "outlook": 35,
-      "combined": 85
+      "outlook": 40,
+      "combined": 90
     },
-    "reconciled_at": "2026-09-17T08:51:00Z",
-    "reconciliation_note": "75 unique initial actions confirmed in the 08:20–08:20 window: Gmail 50, Outlook 25. Composition: 36 Email 1, 37 Email 2 primary, 2 Email 2 fallback. Provider copies: 76 because one Outlook duplicate copy for BANK-265 was detected and excluded from unique initial quotas."
+    "reconciled_at": "2026-09-17T16:47:30+02:00",
+    "reconciliation_note": "89 unique initial actions confirmed by provider for 2026-09-17: Gmail 50, Outlook 39. Composition: 40 Email 1, 38 Email 2 primary, 11 Email 2 fallback. Provider copies: 90 because BANK-265 produced one extra Outlook copy. Five later Outlook initials (BANK-400, BANK-448, BANK-449, BANK-450, BANK-451) were added from Sent proof; BANK-446 remains PROVIDER_RESULT_UNKNOWN and is not counted."
   },
   "email_invalid_addresses": [
     {
@@ -27176,45 +27325,52 @@
   "timezone": "Europe/Paris",
   "today": {
     "automatic_absences_confirmed": 1,
-    "contacts_remaining_to_approach": 6,
+    "contacts_remaining_to_approach": 1,
     "date": "2026-09-17",
-    "email_followups_sent_gmail": 6,
+    "email_followups_sent_gmail": 0,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 84,
+    "email_initial_actions_combined": 89,
     "email_initial_actions_gmail": 50,
-    "email_initial_actions_outlook": 34,
-    "email_initial_email1": 36,
+    "email_initial_actions_outlook": 39,
+    "email_initial_email1": 40,
     "email_initial_email2_fallback_after_email1_hard_bounce": 11,
-    "email_initial_email2_primary_when_email1_blank": 37,
-    "email_outbound_total_gmail": 135,
-    "email_outbound_total_outlook": 220,
-    "gmail_email1_hard_bounces_confirmed": 1,
-    "gmail_email2_hard_bounces_confirmed": 38,
-    "gmail_hard_bounces_confirmed": 39,
-    "human_redirections_email": 3,
+    "email_initial_email2_primary_when_email1_blank": 38,
+    "email_outbound_total_gmail": 52,
+    "email_outbound_total_outlook": 47,
+    "gmail_email1_hard_bounces_confirmed": 2,
+    "gmail_email2_hard_bounces_confirmed": 29,
+    "gmail_hard_bounces_confirmed": 31,
+    "human_redirections_email": 1,
     "human_refusals_email": 0,
-    "human_replies_email": 3,
+    "human_replies_email": 1,
     "linkedin_acceptances_confirmed": 2,
-    "linkedin_followups_fu1_sent": 3,
+    "linkedin_followups_fu1_sent": 0,
     "linkedin_followups_fu2_sent": 0,
-    "linkedin_human_replies_confirmed": 2,
-    "linkedin_initial_messages_sent": 3,
+    "linkedin_human_replies_confirmed": 0,
+    "linkedin_initial_messages_sent": 0,
     "linkedin_invitations_sent": 12,
-    "manual_or_personal_replies_sent_gmail": 4,
-    "outlook_duplicate_recipient_groups": 86,
-    "outlook_excess_duplicate_copies": 86,
-    "outlook_hard_bounces_confirmed": 15,
+    "manual_or_personal_replies_sent_gmail": 0,
+    "outlook_duplicate_recipient_groups": 87,
+    "outlook_excess_duplicate_copies": 91,
+    "outlook_hard_bounces_confirmed": 24,
     "outlook_indeterminate_delivery_failures": 4,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 85,
+    "provider_initial_copies_combined": 90,
     "provider_initial_copies_gmail": 50,
-    "provider_initial_copies_outlook": 35,
-    "refusal_thank_you_sent_gmail": 1,
+    "provider_initial_copies_outlook": 40,
+    "refusal_thank_you_sent_gmail": 2,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
-    "unique_contacts_approached": 494
+    "unique_contacts_approached": 499,
+    "manual_or_personal_replies_sent_outlook": 1,
+    "outlook_email1_hard_bounces_confirmed": 12,
+    "outlook_email2_hard_bounces_confirmed": 12,
+    "linkedin_followups_due_unsent": 4,
+    "linkedin_openings_waiting": 2,
+    "duplicate_provider_groups_today": 2,
+    "duplicate_provider_excess_copies_today": 6
   },
-  "updated_at": "2026-09-17T16:46:52+02:00",
+  "updated_at": "2026-09-17T16:47:30+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -27532,7 +27688,7 @@
     "stop_reason": "SESSION_NEW_INITIAL_LIMIT_25_REACHED"
   },
   "finish_initial_contacts_20260917_1130_current": {
-    "status": "HALTED_OUTLOOK_PROVIDER_RESULT_UNKNOWN",
+    "status": "HALTED_PROVIDER_RESULT_UNKNOWN_RECONCILED_AT_DAILY_CLOSURE",
     "started_at": "2026-09-17T09:32:51Z",
     "window_start": "2026-09-17T08:20:00+02:00",
     "window_end": "2026-09-18T08:20:00+02:00",
@@ -27563,7 +27719,7 @@
       "BANK-377",
       "BANK-391"
     ],
-    "current_action_key": "BANK-446|outlook|initial_email|NEW_THREAD_PENDING|bakhti@societegenerale.fr",
+    "current_action_key": null,
     "current_action_lease_expires_at": null,
     "email2_fallbacks_confirmed": [
       "BANK-373",
@@ -27579,7 +27735,20 @@
     "halt_reason": "BANK-446 send call completed but message absent from Outlook Sent after two checks; active result unknown, no further sends.",
     "unconfirmed_not_counted": [
       "BANK-446"
-    ]
+    ],
+    "closure_reconciliation": {
+      "checked_at": "2026-09-17T16:47:30+02:00",
+      "bank446_status": "PROVIDER_RESULT_UNKNOWN",
+      "active_reserved_lock": false,
+      "automatic_resend_prohibited": true,
+      "later_confirmed_outlook_initial_contact_ids": [
+        "BANK-400",
+        "BANK-448",
+        "BANK-449",
+        "BANK-450",
+        "BANK-451"
+      ]
+    }
   },
   "outlook_manual_replies_processed": [
     {
