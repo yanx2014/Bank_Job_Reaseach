@@ -3255,3 +3255,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet sur les séquences et quotas : aucun.
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Réponse envoyée : non.
+
+
+## Gmail — 17 septembre 2026, 13:55 Europe/Paris
+
+- Message `1a0af38e466d66a7` classé `HORS_CAMPAGNE`.
+- Expéditeur : Hellowork notifications <notification@emails.hellowork.com>.
+- Objet : « Yann Emmanuel, Finaïa recrute un Data Analyst H/F ».
+- Effet sur les séquences et quotas : aucun.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Réponse envoyée : non.
