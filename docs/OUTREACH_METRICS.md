@@ -3302,3 +3302,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Réponse envoyée : non.
 
+## Gmail — 17 septembre 2026, 15:08 Europe/Paris
+
+- Message `1a0af7ad5ca7e2db` classé `HORS_CAMPAGNE`.
+- Expéditeur : CBS Sports Staff <contact@email.cbssports.com>.
+- Objet : « Previewing high-octane Bills-Lions matchup | LSU QB Sam Leavitt doubtful vs. Ole Miss ».
+- Effet sur les séquences et quotas : aucun.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Réponse envoyée : non.
+
