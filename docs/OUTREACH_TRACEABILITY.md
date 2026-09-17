@@ -3287,3 +3287,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
 - Commit état : `c48f76d7486bd581575f880f2bf8bb93dfc58578` ; blob : `a27da08ca83b5f2a5a81171acceccc63ade50e4f`.
 - Commit métriques : `e4b19fd9b3793ecb0bd2ea5a5c0c2b65f56757c7` ; blob : `6c3ed00bbdba40252275e1aef3997959f0c715fd`.
+
+<!-- GMAIL_WEBHOOK_20260917_080655 -->
+## 2026-09-17 08:06 Europe/Paris — webhook Gmail hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0adf94d4382769:message_added`.
+- Message et fil : `1a0adf94d4382769` ; historique fournisseur : `9114703`.
+- Expéditeur : `Coursera <Coursera@m.learn.coursera.org>`.
+- Objet : « 🎓 Ends soon: Save 40% on Coursera Plus today ».
+- Preuve fournisseur : newsletter promotionnelle automatique Coursera, classée `CATEGORY_PROMOTIONS` par Gmail, proposant une remise sur Coursera Plus et des parcours de formation, sans lien avec un fil de prospection.
+- Classification : `HORS_CAMPAGNE`.
+- Déduplication : événement, message, fil et clé `gmail|outside_campaign|1a0adf94d4382769|1a0adf94d4382769` absents avant écriture.
+- Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
+- Commit état : `eca1d048b583b9ba6bf69e3679dc77cf7ea0913c` ; blob : `50a1934e121c0d7b6a36ef1cd88dd423653d17dd`.
+- Commit métriques : `b1c95d8bbdb357d16f14c6b73706861a635d5979` ; blob : `286a7bd4c3a86dea011a072cf25907b0ef3b7ff1`.
