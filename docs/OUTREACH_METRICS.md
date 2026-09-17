@@ -3245,3 +3245,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet sur les séquences et quotas : aucun.
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Réponse envoyée : non.
+
+
+## Gmail — 17 septembre 2026, 13:46 Europe/Paris
+
+- Message `1a0af3030f659ac1` classé `HORS_CAMPAGNE`.
+- Expéditeur : The Guardian <info@editorial.theguardian.com>.
+- Objet : « Reminder: Yann e, we will unsubscribe you soon ».
+- Effet sur les séquences et quotas : aucun.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Réponse envoyée : non.
