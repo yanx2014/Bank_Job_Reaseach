@@ -3029,3 +3029,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet sur les séquences et quotas : aucun
 - Message dédupliqué : `1a0aeaff6f16ed84`
 
+### Gmail webhook — 2026-09-17 11:34:15 CEST — U.S. Bank
+- Événements traités : 1
+- Hors campagne : 1
+- Réponses humaines / redirections / absences automatiques : 0 / 0 / 0
+- Rebonds permanents / temporaires : 0 / 0
+- Réponses de courtoisie envoyées : 0
+- Nouveaux contacts LinkedIn en file : 0
+- Effet sur les séquences et quotas : aucun
+- Message dédupliqué : `1a0aeb7272826770`
+
