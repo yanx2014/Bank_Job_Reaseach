@@ -3616,3 +3616,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `aac1e389eca68209e4fd46291730eeaa4d55aa29`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 22 h 00
+
+- Alerte immobilière SeLoger « 1 nouvelle annonce : Bezons » classée **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `a0759f5f3694c3b578e4acd79773d44677a6533a`.
