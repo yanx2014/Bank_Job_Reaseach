@@ -3009,3 +3009,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet sur les séquences et quotas : aucun
 - Message dédupliqué : `1a0ae9a6b380bfc9`
 
+### Gmail webhook — 2026-09-17 11:02:03 CEST — LexisNexis
+- Événements traités : 1
+- Hors campagne : 1
+- Réponses humaines / redirections / absences automatiques : 0 / 0 / 0
+- Rebonds permanents / temporaires : 0 / 0
+- Réponses de courtoisie envoyées : 0
+- Nouveaux contacts LinkedIn en file : 0
+- Effet sur les séquences et quotas : aucun
+- Message dédupliqué : `1a0ae99b5501d01c`
+
