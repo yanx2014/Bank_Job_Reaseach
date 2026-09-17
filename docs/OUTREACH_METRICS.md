@@ -3498,3 +3498,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `a51754cc9441d2cfc0fb472902a0e6be00c20180`.
+
+## Contrôle Gmail — 17 septembre 2026 à 18 h 22
+
+- Newsletter L’Usine Nouvelle « De généraliste à spécialiste : Sanofi fait le tri dans ses usines » classée **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `3b2cfdb4c7947faa0a4bc5193a53b8f3b9fff1f6`.
