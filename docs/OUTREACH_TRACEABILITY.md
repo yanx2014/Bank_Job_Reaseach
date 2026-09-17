@@ -3066,3 +3066,28 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Invitations : les douze candidats autorisés après double rebond restent en file, sans envoi ni réintégration des trois invitations déjà en attente.
 - Action externe : aucune.
 - Persistance : état `13908dff1a83be077850337df14a751b639fae39` ; métriques `3640a806648aecca68d5051b2829db86f44ca787`.
+
+
+<!-- GMAIL_WEBHOOK_1A0ACAA1C23D0645 -->
+### 2026-09-17 02:00:42 Europe/Paris — Gmail `1a0acaa1c23d0645`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acaa1c23d0645:message_added`.
+- Fil : `1a0acaa1c23d0645` ; historique fournisseur : `9114083` ; observé à `2026-09-17T00:00:32.960121Z`.
+- Expéditeur : `no-reply@kaggle.com` ; objet : « Competition Launch: Enveda CASMI 2026 - Molecule ID From Mass Spectra ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0acaa1c23d0645|1a0acaa1c23d0645`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; annonce automatique Kaggle classée Updates, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
+
+
+<!-- GMAIL_WEBHOOK_1A0ACAA69B0AAB4D -->
+### 2026-09-17 02:02:43 Europe/Paris — Gmail `1a0acaa69b0aab4d`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acaa69b0aab4d:message_added`.
+- Fil : `1a0acaa69b0aab4d` ; historique fournisseur : `9114153` ; observé à `2026-09-17T00:00:51.485520Z`.
+- Expéditeur : `momentum@libertywebi.com` ; objet : « on recherche 20 motivés ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0acaa69b0aab4d|1a0acaa69b0aab4d`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; email promotionnel Liberty Webi classé Updates/Spam, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
+- Persistance commune : état `fcc88a320ccdaeb4df3160411902d44d08d88ea8` ; métriques `00ab000929eae8ab0c22fe5794abf3a6b51f03d3`.
