@@ -4036,3 +4036,16 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Population : 499 personnes uniques approchées ; 1 contact restant, BANK-446.
 - Aucune action externe exécutée par cette clôture. Après le 17 septembre : aucun nouvel email initial et aucune nouvelle invitation ; classifications, réponses autorisées et relances seulement jusqu’au 30 septembre.
 - État persisté : commit `d221693f6f8b25bdd908c411b8f1135210e61f7a`.
+
+<!-- GMAIL_WEBHOOK_20260917_165427_1a0afdc65cc71f81 -->
+## GMAIL_WEBHOOK_20260917_165427 — message hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afdc65cc71f81:message_added`.
+- Message / fil : `1a0afdc65cc71f81` ; historique fournisseur : `9123127` ; observation : 2026-09-17T14:54:19.033948Z.
+- Expéditeur : `yanx2014 <notifications@github.com>` ; objet : `[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (6667b25)`.
+- Classification : `HORS_CAMPAGNE`. Motif : notification automatique GitHub Actions, sans lien avec une réponse, une absence ou un rebond d’un contact.
+- Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucun email envoyé.
+- Preuve GitHub : run [35236624664](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35236624664), job `105254070390`, étape `python scripts/migrate_message_template.py`, erreur `ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120`.
+- Incident déjà connu et inchangé ; notification utilisateur supprimée pour éviter une alerte répétitive.
+- Clé d’idempotence : `gmail|outside_campaign|1a0afdc65cc71f81|1a0afdc65cc71f81`.
+- Effet séquence : `NONE` ; compteurs de campagne inchangés.
