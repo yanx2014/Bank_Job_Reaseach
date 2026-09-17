@@ -2786,3 +2786,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Invitations sans note conservées dans la file dédupliquée : 12.
 - Résultat : `NO_CHANGE_FOUR_FU1_AND_TWELVE_INVITATIONS_RETAINED_FOR_0830`.
 - Trace : `LINKEDIN_CONTROL_20260917_050944`.
+
+<!-- GMAIL_WEBHOOK_20260917_060154 -->
+## Événement Gmail — 17 septembre 2026 à 06 h 01
+
+- Message : `1a0ad86e9f2ecba2`.
+- Classification : `HORS_CAMPAGNE`.
+- Nature : promotion frauduleuse usurpant LIDL, déjà classée Promotions/Spam par Gmail.
+- Effet sur les séquences et les métriques de campagne : aucun.
+- Action externe : aucune.
