@@ -2860,3 +2860,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nature : newsletter financière automatique Trading Central / BNP Paribas.
 - Effet sur les séquences et les métriques de campagne : aucun.
 - Action externe : aucune.
+
+<!-- GMAIL_WEBHOOK_20260917_080655 -->
+## Événement Gmail — 17 septembre 2026 à 08 h 06
+
+- Message : `1a0adf94d4382769`.
+- Classification : `HORS_CAMPAGNE`.
+- Nature : newsletter promotionnelle automatique Coursera sur Coursera Plus et des parcours de formation.
+- Effet sur les séquences et les métriques de campagne : aucun.
+- Action externe : aucune.
