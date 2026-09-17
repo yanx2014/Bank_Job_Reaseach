@@ -3470,3 +3470,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `9d6c420db317e09df17f97c056e158a3092fc3ea`.
+
+## Contrôle Gmail — 17 septembre 2026 à 18 h 10
+
+- Alerte Hellowork « Yann Emmanuel, Bee Engineering recrute un Ingénieur·e Data Analyst H/F » classée **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `eb98d0be16c0a26434675e8ff4b7f854f716f0ae`.
