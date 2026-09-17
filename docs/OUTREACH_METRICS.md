@@ -3235,3 +3235,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Actions externes effectuées par ce contrôle : 0.
 - Motif du reliquat : confirmation au moment de l’action requise par l’environnement.
 - Trace : `LINKEDIN_CONTROL_20260917_131452`.
+
+
+## Gmail — 17 septembre 2026, 13:36 Europe/Paris
+
+- Message `1a0af26b2a7e5613` classé `HORS_CAMPAGNE`.
+- Expéditeur : Spotlight by Semrush <news@team.semrush.com>.
+- Objet : « Does AI trust your brand? ».
+- Effet sur les séquences et quotas : aucun.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Réponse envoyée : non.
