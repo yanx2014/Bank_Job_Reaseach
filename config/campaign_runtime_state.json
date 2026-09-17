@@ -1420,16 +1420,16 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "contact_id": "BANK-259",
-    "email": "farid.diaf@bpce.fr",
-    "address_slot": "Email 2",
-    "email_source": "email2_primary",
+    "contact_id": "BANK-260",
+    "email": "faycel.cheurfa@bpce.fr",
+    "address_slot": "Email 1",
+    "email_source": "email1",
     "channel": "gmail",
     "status": "SENT_CONFIRMED",
-    "sent_at": "2026-09-17T07:42:55.898Z",
-    "message_id": "1a0ae518d70c6cfe",
-    "thread_id": "1a0ae518d70c6cfe",
-    "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+    "sent_at": "2026-09-17T07:43:14.022Z",
+    "message_id": "1a0ae51d46d6359c",
+    "thread_id": "1a0ae51d46d6359c",
+    "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
     "template_version": "FINAL_VALIDATED_2026-09-16"
   },
   "email_initial_resume_last": {
@@ -1481,18 +1481,18 @@
       "combined": 100,
       "source": "config/outreach_policy.json"
     },
-    "gmail_unique_initial_actions_confirmed": 45,
+    "gmail_unique_initial_actions_confirmed": 46,
     "outlook_unique_initial_actions_confirmed": 0,
-    "combined_unique_initial_actions_confirmed": 45,
-    "email1_actions_confirmed": 10,
+    "combined_unique_initial_actions_confirmed": 46,
+    "email1_actions_confirmed": 11,
     "email2_primary_actions_confirmed": 33,
     "email2_fallback_actions_confirmed": 2,
     "provider_copies": {
-      "gmail": 45,
+      "gmail": 46,
       "outlook": 0,
-      "combined": 45
+      "combined": 46
     },
-    "reconciled_at": "2026-09-17T07:42:55.898Z",
+    "reconciled_at": "2026-09-17T07:43:14.022Z",
     "reconciliation_note": "25 Gmail initial actions confirmed individually in Sent with exact subject and attachment, then persisted before each next recipient. Personal/refusal replies excluded from the initial quota."
   },
   "email_invalid_addresses": [
@@ -12297,6 +12297,33 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-260",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "faycel.cheurfa@bpce.fr",
+        "recipient": "faycel.cheurfa@bpce.fr",
+        "thread_id": "1a0ae51d46d6359c",
+        "lock_key": "BANK-260|gmail|initial_email|NEW_THREAD_PENDING|faycel.cheurfa@bpce.fr",
+        "idempotency_key": "BANK-260|gmail|initial_email|NEW_THREAD_PENDING|faycel.cheurfa@bpce.fr",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T07:43:10.607Z",
+        "lease_expires_at": null,
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email1",
+        "variable2": "Faycel",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Groupe BPCE",
+        "identity_source": "https://www.linkedin.com/in/faycel-cheurfa-5908a1b2/details/experience/",
+        "sent_at": "2026-09-17T07:43:14.022Z",
+        "message_id": "1a0ae51d46d6359c",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "email_initial_locks": [
@@ -16373,12 +16400,12 @@
         "sequence_step": "initial_email",
         "email": "faycel.cheurfa@bpce.fr",
         "recipient": "faycel.cheurfa@bpce.fr",
-        "thread_id": "NEW_THREAD_PENDING",
+        "thread_id": "1a0ae51d46d6359c",
         "lock_key": "BANK-260|gmail|initial_email|NEW_THREAD_PENDING|faycel.cheurfa@bpce.fr",
         "idempotency_key": "BANK-260|gmail|initial_email|NEW_THREAD_PENDING|faycel.cheurfa@bpce.fr",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-17T07:43:10.607Z",
-        "lease_expires_at": "2026-09-17T08:03:10.607Z",
+        "lease_expires_at": null,
         "template_source": "templates/message_motivation.md#Email",
         "template_version": "FINAL_VALIDATED_2026-09-16",
         "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
@@ -16387,7 +16414,12 @@
         "variable2": "Faycel",
         "variable3": "la donnée et le reporting de risque",
         "variable6": "Groupe BPCE",
-        "identity_source": "https://www.linkedin.com/in/faycel-cheurfa-5908a1b2/details/experience/"
+        "identity_source": "https://www.linkedin.com/in/faycel-cheurfa-5908a1b2/details/experience/",
+        "sent_at": "2026-09-17T07:43:14.022Z",
+        "message_id": "1a0ae51d46d6359c",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "key_fields": [
@@ -20880,17 +20912,17 @@
   "timezone": "Europe/Paris",
   "today": {
     "automatic_absences_confirmed": 0,
-    "contacts_remaining_to_approach": 36,
+    "contacts_remaining_to_approach": 35,
     "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 45,
-    "email_initial_actions_gmail": 45,
+    "email_initial_actions_combined": 46,
+    "email_initial_actions_gmail": 46,
     "email_initial_actions_outlook": 0,
-    "email_initial_email1": 10,
+    "email_initial_email1": 11,
     "email_initial_email2_fallback_after_email1_hard_bounce": 2,
     "email_initial_email2_primary_when_email1_blank": 33,
-    "email_outbound_total_gmail": 130,
+    "email_outbound_total_gmail": 131,
     "email_outbound_total_outlook": 185,
     "gmail_email1_hard_bounces_confirmed": 1,
     "gmail_email2_hard_bounces_confirmed": 30,
@@ -20910,15 +20942,15 @@
     "outlook_hard_bounces_confirmed": 0,
     "outlook_indeterminate_delivery_failures": 3,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 45,
-    "provider_initial_copies_gmail": 45,
+    "provider_initial_copies_combined": 46,
+    "provider_initial_copies_gmail": 46,
     "provider_initial_copies_outlook": 0,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
-    "unique_contacts_approached": 464
+    "unique_contacts_approached": 465
   },
-  "updated_at": "2026-09-17T09:43:11.334+02:00",
+  "updated_at": "2026-09-17T09:43:14.695+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -21073,7 +21105,8 @@
       "BANK-256",
       "BANK-257",
       "BANK-258",
-      "BANK-259"
+      "BANK-259",
+      "BANK-260"
     ],
     "notes": [
       "Provider Sent folders reconciled before reservations.",
@@ -21104,15 +21137,15 @@
       "BANK-259",
       "BANK-260"
     ],
-    "current_action_key": "BANK-260|gmail|initial_email|NEW_THREAD_PENDING|faycel.cheurfa@bpce.fr",
-    "current_action_lease_expires_at": "2026-09-17T08:03:10.607Z",
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "last_initial_action": {
-      "contact_id": "BANK-259",
-      "recipient": "farid.diaf@bpce.fr",
+      "contact_id": "BANK-260",
+      "recipient": "faycel.cheurfa@bpce.fr",
       "channel": "gmail",
-      "message_id": "1a0ae518d70c6cfe",
-      "thread_id": "1a0ae518d70c6cfe",
-      "sent_at": "2026-09-17T07:42:55.898Z",
+      "message_id": "1a0ae51d46d6359c",
+      "thread_id": "1a0ae51d46d6359c",
+      "sent_at": "2026-09-17T07:43:14.022Z",
       "attachment_verified": true,
       "result": "SENT_CONFIRMED"
     }
