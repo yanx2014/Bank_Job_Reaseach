@@ -3452,3 +3452,12 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 | BANK-262 | frederic.virot@bpce.fr | Email 1 | `1a0ae52609701bb8` |
 | BANK-263 | guillaume.godart@bpce.fr | Email 1 | `1a0ae52a918e3094` |
 | BANK-264 | hajar.elkhalifi@bpce.fr | Email 1 | `1a0ae52f58cbc686` |
+
+
+### GMAIL_WEBHOOK_20260917_094416_BATCH2
+
+- Horodatage : 2026-09-17T09:44:16+02:00
+- Messages : 1a0ae51a0ee8ee16, 1a0ae51c673d470e
+- Preuves fournisseur : BANK-259 — 550 5.1.0 Address rejected; BANK-302 — 554 5.7.1 Recipient address rejected: Access denied; permanent fatal error.
+- Effet : Email 2 invalidé, séquence email fermée, file LinkedIn ouverte sans action externe.
+- Déduplication contact_id/message_id/thread_id/idempotence vérifiée avant écriture.
