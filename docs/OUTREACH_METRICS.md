@@ -3633,3 +3633,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Doublons évités : les quatre fils FU1 contiennent uniquement le message initial ; aucune réponse ni FU1 déjà envoyée.
 - Aucun message ni invitation envoyé après l’arrêt quotidien de 17 h 30 ; aucune nouvelle invitation n’est autorisée après cette clôture.
 - État persistant : `ec1eccecccb56d7f9416ec059a51ee87e5d5d5a4`.
+
+## Contrôle Gmail — 17 septembre 2026 à 22 h 40
+
+- Notification sociale Facebook concernant Marie Allouette Epse Assamoi classée **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `1c0bc01ce6925e9f177b789cb810cb471cf75b81`.
