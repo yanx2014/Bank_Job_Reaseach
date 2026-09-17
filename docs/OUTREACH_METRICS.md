@@ -3113,3 +3113,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - 2026-09-17T09:52:37Z — BANK-397: Email 2 fallback Outlook SENT_CONFIRMED, réconcilié sans renvoi après écriture concurrente.
 
 - 2026-09-17T09:54:52Z — BANK-398: Email 2 fallback Outlook SENT_CONFIRMED (quota initial; contact unique inchangé).
+
+
+<!-- GMAIL_WEBHOOK_20260917_115445_SYNC_FAILURE -->
+### Gmail webhook — 17 septembre 2026, 11:54 CEST
+
+- Événements traités / hors campagne : **1 / 1**
+- Échec technique vérifié : **1** nouveau run CSV → Excel, huitième occurrence consécutive avec la même cause
+- Réponses humaines / rebonds / actions sortantes : **0 / 0 / 0**
+- Effet sur les séquences, quotas et file LinkedIn : **aucun**
