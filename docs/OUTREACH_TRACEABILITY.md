@@ -3344,3 +3344,36 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Réconciliation : BANK-230 avait régressé de `SENT_CONFIRMED` à `RESERVED` après une écriture concurrente ; preuve Gmail Envoyés `1a0ae1c93a6acf67` retrouvée et confirmation restaurée sans renvoi.
 - Registre : 500 lignes et 56 colonnes vérifiées directement dans le blob GitHub ; le diagnostic antérieur « registre vide » provenait de la troncature de lecture du connecteur.
 - Compteurs initiaux de la fenêtre après clôture : Gmail 25, Outlook 0, combiné 25.
+
+
+## Gmail — classification consolidée du 17 septembre 2026 à 08:49
+
+Tous les retours ci-dessous sont des DSN fournisseur explicites « adresse introuvable » (550 5.1.0 ou 550 5.1.10). Aucune réponse automatique n’a été envoyée.
+
+| Contact | Adresse | Étape | Effet |
+|---|---|---|---|
+| BANK-011 | eve@bnpparibas.com | Email 1 | Email 1 invalidé ; Email 2 en revue faute de nom de famille vérifié ; LinkedIn maintenu en attente |
+| BANK-012 | filipe.oliveira@bnpparibas.com | Email 1 | Email 1 invalidé ; variante composée Email 2 préparée, en revue avant envoi |
+| BANK-115 | essi.king@natixis.com | Email 2 | Séquence multicanal fermée ; réponse humaine LinkedIn préexistante |
+| BANK-206 | anouar.kourout@bpce.fr | Email 2 | Séquence email fermée ; LinkedIn déjà engagé, aucune invitation créée |
+| BANK-210 | brahim.atmani@bpce.fr | Email 2 | Séquence multicanal fermée ; réponse humaine LinkedIn préexistante |
+| BANK-213 | divyanshu.gupta@bpce.fr | Email 2 | Séquence email fermée ; LinkedIn déjà engagé, aucune invitation créée |
+| BANK-218 | hajar.nakiri@bpce.fr | Email 2 | Séquence email fermée ; LinkedIn déjà engagé, aucune invitation créée |
+| BANK-220 | jean.yves-eboua@bpce.fr | Email 2 | Séquence email fermée ; ajouté à la file LinkedIn avec vérification de profil requise |
+| BANK-223 | joel.todomey-koukpaki@bpce.fr | Email 2 | Séquence email fermée ; ajouté à la file LinkedIn avec vérification de profil requise |
+| BANK-225 | julien.lebsir@bpce.fr | Email 2 | Séquence email fermée ; ajouté à la file LinkedIn avec vérification de profil requise |
+| BANK-226 | karima.t@bpce.fr | Email 2 | Séquence email fermée ; ajouté à la file LinkedIn avec vérification de profil requise |
+| BANK-227 | laura.amram@bpce.fr | Email 2 | Séquence email fermée ; ajouté à la file LinkedIn avec vérification de profil requise |
+| BANK-229 | marine.langlois@bpce.fr | Email 2 | Séquence email fermée ; ajouté à la file LinkedIn avec vérification de profil requise |
+| BANK-230 | nicolas.delin@bpce.fr | Email 2 | Envoi réconcilié dans Gmail, séquence email fermée ; ajouté à la file LinkedIn |
+| BANK-232 | norden.dafir@bpce.fr | Email 2 | Séquence email fermée ; ajouté à la file LinkedIn avec vérification de profil requise |
+| BANK-233 | patrick.phengsy@bpce.fr | Email 2 | Séquence email fermée ; ajouté à la file LinkedIn avec vérification de profil requise |
+| BANK-235 | sonia.imrek@bpce.fr | Email 2 | Séquence email fermée ; LinkedIn déjà engagé, aucune invitation créée |
+| BANK-243 | yamina.bruneau@bpce.fr | Email 2 | Séquence email fermée ; ajouté à la file LinkedIn avec vérification de profil requise |
+| BANK-173 | mehdi.quarmochi@natixis.com | Email 2 | Séquence email fermée ; LinkedIn déjà engagé, aucune invitation créée |
+| BANK-248 | anass.barrahhou@bpce.fr | Email 2 | Séquence email fermée ; ajouté à la file LinkedIn avec vérification de profil requise |
+| BANK-250 | aymeric.lucas@bpce.fr | Email 2 | Séquence email fermée ; ajouté à la file LinkedIn avec vérification de profil requise |
+
+Hors campagne : 1a0ae1cf21ac587e (Liberty Webi) et 1a0ae1db761ade88 (CV-Library), sans effet de séquence.
+
+Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_reply : le lot initial a envoyé un email à BANK-115 et BANK-210 alors que leurs réponses humaines LinkedIn imposaient déjà un arrêt multicanal. Les envois ont rebondi ; des marqueurs terminaux tous canaux ont été persistés et aucune nouvelle action externe n’a été déclenchée.
