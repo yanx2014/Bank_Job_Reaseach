@@ -3857,3 +3857,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
 - Réponse, rebond, redirection ou modification de séquence : aucune.
 - État persistant : commit `48c42dd49ce2fb0c4da52869041789f810db2e6b`.
+
+
+## GMAIL_WEBHOOK_1a0af38e466d66a7
+
+- Événement observé le 17 septembre 2026 à 13:55:46 Europe/Paris ; classé à 13:55.
+- Compte : yannebrou@gmail.com.
+- Expéditeur : Hellowork notifications <notification@emails.hellowork.com>.
+- Objet : « Yann Emmanuel, Finaïa recrute un Data Analyst H/F ».
+- Classification : `HORS_CAMPAGNE` (alerte automatique d’offres, sans lien avec un contact ou un fil de prospection bancaire).
+- Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
+- Réponse, rebond, redirection ou modification de séquence : aucune.
+- État persistant : commit `34356fc7f8d6218a56956007b22df37fcc5137ef`.
