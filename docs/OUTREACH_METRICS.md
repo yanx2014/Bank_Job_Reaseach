@@ -2795,3 +2795,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nature : promotion frauduleuse usurpant LIDL, déjà classée Promotions/Spam par Gmail.
 - Effet sur les séquences et les métriques de campagne : aucun.
 - Action externe : aucune.
+
+<!-- LINKEDIN_CONTROL_20260917_061841 -->
+## Contrôle LinkedIn — 17 septembre 2026 à 06 h 18
+
+- Réponses humaines nouvelles : 0.
+- Acceptations nouvelles sans message initial : 0.
+- Actions externes : 0 (lecture et classification uniquement hors créneau).
+- Relances LinkedIn FU1 conservées pour 08 h 30 : 4 — BANK-206, BANK-213, BANK-175 et BANK-235.
+- Invitations sans note conservées dans la file dédupliquée : 12.
+- Résultat : `NO_CHANGE_FOUR_FU1_AND_TWELVE_INVITATIONS_RETAINED_FOR_0830`.
+- Trace : `LINKEDIN_CONTROL_20260917_061841`.
