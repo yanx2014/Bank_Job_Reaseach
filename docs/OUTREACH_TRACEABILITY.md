@@ -4287,3 +4287,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `1c37deac7726a9ac7ef9fa2cf2c44398df4b213f`, métriques `45ddd1503967030ca2bafc9a4a1a9701ccb5b0fa`.
+
+
+## LINKEDIN_CONTROL_20260917_193104
+
+- Contrôlé à : 2026-09-17T19:31:04+02:00
+- Capacité : navigateur LinkedIn authentifié opérationnel ; lecture de la page Relations et des fils exacts confirmée.
+- Nouvelle acceptation : `BANK-399` — Zakaria El Jedoui — https://www.linkedin.com/in/zakaria-el-jedoui-73829329/
+- Preuve d’acceptation : page Relations triée par ajouts récents, « Connexion le 17 septembre 2026 », relation de premier niveau ; première observation fiable à 19:31 ; heure exacte non attestée.
+- Déduplication BANK-399 : correspondance exacte avec le registre ; invitation auparavant `INVITATION_SENT_CONFIRMED` ; recherche de messagerie exacte sans conversation existante, sans premier message et sans réponse humaine.
+- Ouverture BANK-399 : modèle `templates/message_motivation.md` SHA `89e04e84dc9e94072ce0e8d27229e2b9c87dadab` ; variables vérifiées : Zakaria / les parcours et opérations de paiement / Crédit Agricole CIB ; clé `BANK-399|linkedin|initial_linkedin_message|new:ACoAAAXqGVwB0iaPRSxC1NBnezkVOX_Q1UZ3SRQ`.
+- Ouvertures non envoyées et reportées au 18 septembre à 08:30 : BANK-381 Omayma BEN ABOUBOU, BANK-373 Melika KHELIL, BANK-385 Raphael Samama, BANK-399 Zakaria El Jedoui.
+- Fils FU1 recontrôlés : BANK-206 Anouar KOUROUT (message initial 14:32 uniquement), BANK-213 Divyanshu Gupta (14:33 uniquement), BANK-175 Mohamed YAKOUBOU (15:01 uniquement), BANK-235 Sonia IMREK (15:02 uniquement). Aucune réponse humaine et aucune FU1 existante.
+- Messagerie récente : aucune nouvelle réponse humaine ni proposition d’entretien de campagne ; Dorian Beuscart et Souhaib MARZOUKI restent des retours déjà traités.
+- Action externe : aucune. Arrêt quotidien après 17:30 appliqué ; aucune invitation autorisée après l’échéance des nouveaux contacts.
+- Prochain créneau autorisé : 2026-09-18T08:30:00+02:00.
+- Persistance : état `2594a2854954a7f26e24258088bd3c07260af08b`, métriques `5af0fef1a7f7879da96494dedbc17e829b30b4b2`.
