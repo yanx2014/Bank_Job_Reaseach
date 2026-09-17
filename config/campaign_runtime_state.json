@@ -1420,16 +1420,16 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "contact_id": "BANK-257",
-    "email": "fabien.andre@bpce.fr",
+    "contact_id": "BANK-258",
+    "email": "fabrice.remondelli@bpce.fr",
     "address_slot": "Email 1",
     "email_source": "email1",
     "channel": "gmail",
     "status": "SENT_CONFIRMED",
-    "sent_at": "2026-09-17T07:42:19.527Z",
-    "message_id": "1a0ae50fea288edf",
-    "thread_id": "1a0ae50fea288edf",
-    "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+    "sent_at": "2026-09-17T07:42:37.562Z",
+    "message_id": "1a0ae5147c764fe5",
+    "thread_id": "1a0ae5147c764fe5",
+    "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
     "template_version": "FINAL_VALIDATED_2026-09-16"
   },
   "email_initial_resume_last": {
@@ -1481,18 +1481,18 @@
       "combined": 100,
       "source": "config/outreach_policy.json"
     },
-    "gmail_unique_initial_actions_confirmed": 43,
+    "gmail_unique_initial_actions_confirmed": 44,
     "outlook_unique_initial_actions_confirmed": 0,
-    "combined_unique_initial_actions_confirmed": 43,
-    "email1_actions_confirmed": 9,
+    "combined_unique_initial_actions_confirmed": 44,
+    "email1_actions_confirmed": 10,
     "email2_primary_actions_confirmed": 32,
     "email2_fallback_actions_confirmed": 2,
     "provider_copies": {
-      "gmail": 43,
+      "gmail": 44,
       "outlook": 0,
-      "combined": 43
+      "combined": 44
     },
-    "reconciled_at": "2026-09-17T07:42:19.527Z",
+    "reconciled_at": "2026-09-17T07:42:37.562Z",
     "reconciliation_note": "25 Gmail initial actions confirmed individually in Sent with exact subject and attachment, then persisted before each next recipient. Personal/refusal replies excluded from the initial quota."
   },
   "email_invalid_addresses": [
@@ -12243,6 +12243,33 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-258",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "fabrice.remondelli@bpce.fr",
+        "recipient": "fabrice.remondelli@bpce.fr",
+        "thread_id": "1a0ae5147c764fe5",
+        "lock_key": "BANK-258|gmail|initial_email|NEW_THREAD_PENDING|fabrice.remondelli@bpce.fr",
+        "idempotency_key": "BANK-258|gmail|initial_email|NEW_THREAD_PENDING|fabrice.remondelli@bpce.fr",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T07:42:34.237Z",
+        "lease_expires_at": null,
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email1",
+        "variable2": "Fabrice",
+        "variable3": "la transformation des processus bancaires",
+        "variable6": "Groupe BPCE",
+        "identity_source": "https://www.linkedin.com/in/fabrice-remondelli-92aa1461/details/experience/",
+        "sent_at": "2026-09-17T07:42:37.562Z",
+        "message_id": "1a0ae5147c764fe5",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "email_initial_locks": [
@@ -16265,12 +16292,12 @@
         "sequence_step": "initial_email",
         "email": "fabrice.remondelli@bpce.fr",
         "recipient": "fabrice.remondelli@bpce.fr",
-        "thread_id": "NEW_THREAD_PENDING",
+        "thread_id": "1a0ae5147c764fe5",
         "lock_key": "BANK-258|gmail|initial_email|NEW_THREAD_PENDING|fabrice.remondelli@bpce.fr",
         "idempotency_key": "BANK-258|gmail|initial_email|NEW_THREAD_PENDING|fabrice.remondelli@bpce.fr",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-17T07:42:34.237Z",
-        "lease_expires_at": "2026-09-17T08:02:34.237Z",
+        "lease_expires_at": null,
         "template_source": "templates/message_motivation.md#Email",
         "template_version": "FINAL_VALIDATED_2026-09-16",
         "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
@@ -16279,7 +16306,12 @@
         "variable2": "Fabrice",
         "variable3": "la transformation des processus bancaires",
         "variable6": "Groupe BPCE",
-        "identity_source": "https://www.linkedin.com/in/fabrice-remondelli-92aa1461/details/experience/"
+        "identity_source": "https://www.linkedin.com/in/fabrice-remondelli-92aa1461/details/experience/",
+        "sent_at": "2026-09-17T07:42:37.562Z",
+        "message_id": "1a0ae5147c764fe5",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "key_fields": [
@@ -20772,17 +20804,17 @@
   "timezone": "Europe/Paris",
   "today": {
     "automatic_absences_confirmed": 0,
-    "contacts_remaining_to_approach": 38,
+    "contacts_remaining_to_approach": 37,
     "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 43,
-    "email_initial_actions_gmail": 43,
+    "email_initial_actions_combined": 44,
+    "email_initial_actions_gmail": 44,
     "email_initial_actions_outlook": 0,
-    "email_initial_email1": 9,
+    "email_initial_email1": 10,
     "email_initial_email2_fallback_after_email1_hard_bounce": 2,
     "email_initial_email2_primary_when_email1_blank": 32,
-    "email_outbound_total_gmail": 128,
+    "email_outbound_total_gmail": 129,
     "email_outbound_total_outlook": 185,
     "gmail_email1_hard_bounces_confirmed": 1,
     "gmail_email2_hard_bounces_confirmed": 30,
@@ -20802,15 +20834,15 @@
     "outlook_hard_bounces_confirmed": 0,
     "outlook_indeterminate_delivery_failures": 3,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 43,
-    "provider_initial_copies_gmail": 43,
+    "provider_initial_copies_combined": 44,
+    "provider_initial_copies_gmail": 44,
     "provider_initial_copies_outlook": 0,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
-    "unique_contacts_approached": 462
+    "unique_contacts_approached": 463
   },
-  "updated_at": "2026-09-17T09:42:34.961+02:00",
+  "updated_at": "2026-09-17T09:42:38.217+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -20963,7 +20995,8 @@
       "BANK-254",
       "BANK-255",
       "BANK-256",
-      "BANK-257"
+      "BANK-257",
+      "BANK-258"
     ],
     "notes": [
       "Provider Sent folders reconciled before reservations.",
@@ -20992,15 +21025,15 @@
       "BANK-257",
       "BANK-258"
     ],
-    "current_action_key": "BANK-258|gmail|initial_email|NEW_THREAD_PENDING|fabrice.remondelli@bpce.fr",
-    "current_action_lease_expires_at": "2026-09-17T08:02:34.237Z",
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "last_initial_action": {
-      "contact_id": "BANK-257",
-      "recipient": "fabien.andre@bpce.fr",
+      "contact_id": "BANK-258",
+      "recipient": "fabrice.remondelli@bpce.fr",
       "channel": "gmail",
-      "message_id": "1a0ae50fea288edf",
-      "thread_id": "1a0ae50fea288edf",
-      "sent_at": "2026-09-17T07:42:19.527Z",
+      "message_id": "1a0ae5147c764fe5",
+      "thread_id": "1a0ae5147c764fe5",
+      "sent_at": "2026-09-17T07:42:37.562Z",
       "attachment_verified": true,
       "result": "SENT_CONFIRMED"
     }
