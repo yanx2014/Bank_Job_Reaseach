@@ -3787,3 +3787,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Classification : `HORS_CAMPAGNE`. Motif : newsletter promotionnelle automatique sur des sorties culturelles, sans relation avec les contacts ou séquences de la campagne bancaire.
 - Déduplication : clé `gmail|outside_campaign|1a0aef98ad06a803|1a0aef98ad06a803`, absente avant traitement.
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et libellé `UNREAD` retiré. Aucun message envoyé, aucune séquence arrêtée ou créée, aucune file LinkedIn modifiée.
+
+
+## Événement Gmail — 2026-09-17T12:56:19+02:00
+
+<!-- GMAIL_EVENT_20260917_125619_1a0af0244e84e5e6 -->
+
+- Compte vérifié : `yannebrou@gmail.com`.
+- Message Gmail `1a0af0244e84e5e6`, fil `1a0af0244e84e5e6`, history ID `9121145` ; expéditeur AlloVoisins Pro `info@allovoisins.com` ; objet relatif à une demande de ménage à Marly-le-Roi.
+- Classification : `HORS_CAMPAGNE`. Motif : alerte automatique de services entre particuliers, sans relation avec les contacts ou séquences de la campagne bancaire.
+- Déduplication : clé `gmail|outside_campaign|1a0af0244e84e5e6|1a0af0244e84e5e6`, absente avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et libellé `UNREAD` retiré. Aucun message envoyé, aucune séquence arrêtée ou créée, aucune file LinkedIn modifiée.
