@@ -3882,3 +3882,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Réponse, rebond, redirection ou modification de séquence : aucune.
 - État persistant : commit `733757aa46bda00860b02a5dbde59b269047e88d`.
 
+## GMAIL_WEBHOOK_1a0af441be358ec6
+
+- Événement observé le 17 septembre 2026 à 14:07:58 Europe/Paris ; classé à 14:09.
+- Compte : yannebrou@gmail.com.
+- Expéditeur : Bolt <france@business-email.bolt.eu>.
+- Objet : « 3 reasons to travel for work with Bolt ».
+- Classification : `HORS_CAMPAGNE` (promotion automatique pour la création d’un profil professionnel Bolt, sans lien avec un contact ou un fil de prospection bancaire).
+- Déduplication : clé `gmail|outside_campaign|1a0af441be358ec6|1a0af441be358ec6`, absente avant traitement.
+- Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
+- Réponse, rebond, redirection ou modification de séquence : aucune.
+- État persistant : commit `44a9fbb75b6d33a50f384959bc81b63602e61b84`.
+
