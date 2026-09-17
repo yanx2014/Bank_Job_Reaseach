@@ -3074,3 +3074,5 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nouveaux contacts LinkedIn en file : **0**
 - Échecs techniques vérifiés : **4** runs CSV → Excel, même cause `ID 1: 10 mots` au lieu de `90–120`
 - Effet sur les séquences et quotas : **aucun**
+
+- 2026-09-17T09:48:43Z — BANK-382: Email 2 fallback Outlook SENT_CONFIRMED (quota email initial; contact unique inchangé).
