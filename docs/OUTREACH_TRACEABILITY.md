@@ -3845,3 +3845,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
 - Réponse, rebond, redirection ou modification de séquence : aucune.
 - État persistant : commit `a7d436456fcc2abca3b2ceb03cbb0f99a5f9efc6`.
+
+
+## GMAIL_WEBHOOK_1a0af3030f659ac1
+
+- Événement observé le 17 septembre 2026 à 13:46:13 Europe/Paris ; classé à 13:46.
+- Compte : yannebrou@gmail.com.
+- Expéditeur : The Guardian <info@editorial.theguardian.com>.
+- Objet : « Reminder: Yann e, we will unsubscribe you soon ».
+- Classification : `HORS_CAMPAGNE` (notification automatique de désinscription prochaine de newsletters).
+- Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
+- Réponse, rebond, redirection ou modification de séquence : aucune.
+- État persistant : commit `48c42dd49ce2fb0c4da52869041789f810db2e6b`.
