@@ -3608,3 +3608,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Message dans Spam ; libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `88da32db4edb0b6b7bf158f5f8f5dfd552df3a23`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 21 h 47
+
+- Newsletter CBS Sports « What to watch Thursday… » classée **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `aac1e389eca68209e4fd46291730eeaa4d55aa29`.
