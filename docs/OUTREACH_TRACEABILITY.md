@@ -3689,3 +3689,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Profil et groupe: Société Générale.
 - Adresse Email 1 renseignée: `azzalouati@credit-agricole.net`.
 - Action externe bloquée pour incohérence d’identité; aucun envoi.
+
+
+<!-- GMAIL_WEBHOOK_20260917_115445_SYNC_FAILURE -->
+## Gmail — huitième alerte d’échec CSV → Excel — 2026-09-17T11:54:45+02:00
+
+- Message `1a0aeca09390bcc6`, fil `1a0aeca09390bcc6`, history `9119404` ; classification `HORS_CAMPAGNE`.
+- Run [35207612873](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35207612873), commit `484e73b2730d28b9aa767ff26410429fdf7d822e`.
+- Cause confirmée : `ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120`.
+- Synchronisation CSV → Excel, validation et génération ignorées.
+- Gmail : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, un quota ou la file LinkedIn ; aucune réponse envoyée.
