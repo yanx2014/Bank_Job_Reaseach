@@ -3521,3 +3521,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `7019facf35ff063d13e62d397cb255061c14637c`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 19 h 21
+
+- Email promotionnel Deliveroo « 8 € offerts sur vos courses 🍋🧀🥖 avec le code MESCOURSES8 ! » classé **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `1c37deac7726a9ac7ef9fa2cf2c44398df4b213f`.
