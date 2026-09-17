@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9113940",
-    "gmail_last_processed_message_id": "1a0ac2676b1fd521",
+    "gmail_last_processed_history_id": "9114153",
+    "gmail_last_processed_message_id": "1a0acaa69b0aab4d",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsrAAAA",
     "outlook_last_processed_received_at": "2026-09-16T22:02:19Z"
@@ -3042,43 +3042,56 @@
   },
   "gmail_last_webhook_scan": {
     "already_processed": false,
-    "batch_event_count": 1,
+    "batch_event_count": 2,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-16T23:36:58+02:00",
+    "checked_at": "2026-09-17T02:02:43+02:00",
     "cursor_advanced_to": {
-      "history_id": "9113940",
-      "message_id": "1a0ac2676b1fd521"
+      "history_id": "9114153",
+      "message_id": "1a0acaa69b0aab4d"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ac2676b1fd521:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acaa1c23d0645:message_added",
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acaa69b0aab4d:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9113940",
-        "message_id": "1a0ac2676b1fd521",
-        "reason": "Alerte automatique Indeed récapitulant des offres d’emploi, classée Updates, sans identité, fil ni retour lié à la campagne bancaire.",
-        "sender": "donotreply@jobalert.indeed.com",
-        "source_history_id": "9113940",
-        "subject": "Technicien support en solutions numériques dentaires en alternance à Ray France. 13 offres d'emploi supplémentaires réseau (Île-de-France)",
-        "thread_id": "1a0ac2676b1fd521"
+        "history_id": "9114083",
+        "message_id": "1a0acaa1c23d0645",
+        "reason": "Annonce automatique Kaggle d’un concours de machine learning, classée Updates, sans identité, fil ni retour lié à la campagne bancaire.",
+        "sender": "no-reply@kaggle.com",
+        "source_history_id": "9114083",
+        "subject": "Competition Launch: Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+        "thread_id": "1a0acaa1c23d0645"
+      },
+      {
+        "history_id": "9114153",
+        "message_id": "1a0acaa69b0aab4d",
+        "reason": "Email promotionnel automatique Liberty Webi proposant un appel commercial pour développer un business en ligne, classé Updates/Spam, sans identité, fil ni retour lié à la campagne bancaire.",
+        "sender": "momentum@libertywebi.com",
+        "source_history_id": "9114153",
+        "subject": "on recherche 20 motivés",
+        "thread_id": "1a0acaa69b0aab4d"
       }
     ],
     "history_ids": [
-      "9113940"
+      "9114083",
+      "9114153"
     ],
     "message_ids": [
-      "1a0ac2676b1fd521"
+      "1a0acaa1c23d0645",
+      "1a0acaa69b0aab4d"
     ],
     "metrics_effect": "NONE",
-    "note": "Message et fil uniques récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-16T21:36:45.104308Z",
+    "note": "Deux messages et leurs fils uniques récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-17T00:00:51.485520Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
     "sequence_effect": "NONE",
     "thread_ids": [
-      "1a0ac2676b1fd521"
+      "1a0acaa1c23d0645",
+      "1a0acaa69b0aab4d"
     ],
     "verification_links_clicked": false
   },
@@ -5404,16 +5417,48 @@
       "source_history_id": "9113940",
       "subject": "Technicien support en solutions numériques dentaires en alternance à Ray France. 13 offres d'emploi supplémentaires réseau (Île-de-France)",
       "thread_id": "1a0ac2676b1fd521"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T02:00:42+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acaa1c23d0645:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0acaa1c23d0645|1a0acaa1c23d0645",
+      "message_id": "1a0acaa1c23d0645",
+      "observed_at": "2026-09-17T00:00:32.960121Z",
+      "provider_history_id": "9114083",
+      "reason": "Annonce automatique Kaggle d’un concours de machine learning, classée Updates, sans identité, fil ni retour lié à la campagne bancaire.",
+      "sender": "no-reply@kaggle.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9114083",
+      "subject": "Competition Launch: Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+      "thread_id": "1a0acaa1c23d0645"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T02:02:43+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acaa69b0aab4d:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0acaa69b0aab4d|1a0acaa69b0aab4d",
+      "message_id": "1a0acaa69b0aab4d",
+      "observed_at": "2026-09-17T00:00:51.485520Z",
+      "provider_history_id": "9114153",
+      "reason": "Email promotionnel automatique Liberty Webi proposant un appel commercial pour développer un business en ligne, classé Updates/Spam, sans identité, fil ni retour lié à la campagne bancaire.",
+      "sender": "momentum@libertywebi.com",
+      "sequence_effect": "NONE",
+      "source_history_id": "9114153",
+      "subject": "on recherche 20 motivés",
+      "thread_id": "1a0acaa69b0aab4d"
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-16T23:36:58+02:00",
+    "checked_at": "2026-09-17T02:02:43+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ac2676b1fd521:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acaa69b0aab4d:message_added",
     "manual_action_required": false,
-    "message_id": "1a0ac2676b1fd521",
+    "message_id": "1a0acaa69b0aab4d",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0ac2676b1fd521"
+    "thread_id": "1a0acaa69b0aab4d"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -15772,6 +15817,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T01:33:36+02:00",
+  "updated_at": "2026-09-17T02:02:43+02:00",
   "version": "2.0"
 }
