@@ -3670,3 +3670,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `e8fab2dc8443d9d2357c3ee56c8f01e1dc38eec8`.
+
+## Contrôle Gmail — 18 septembre 2026 à 00 h 40
+
+- Alerte automatique Indeed « Alternant Support Applicatif POS - H/F à Zucchetti France. 13 offres d'emploi supplémentaires réseau (Île-de-France) » classée **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `c5d80b6a7354594e8f125d6216f8151084836c3c`.
