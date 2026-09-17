@@ -4303,3 +4303,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action externe : aucune. Arrêt quotidien après 17:30 appliqué ; aucune invitation autorisée après l’échéance des nouveaux contacts.
 - Prochain créneau autorisé : 2026-09-18T08:30:00+02:00.
 - Persistance : état `2594a2854954a7f26e24258088bd3c07260af08b`, métriques `5af0fef1a7f7879da96494dedbc17e829b30b4b2`.
+
+
+## GMAIL_WEBHOOK_20260917_195037_1a0b07da8d3c7c39
+
+- Traité à : 2026-09-17T19:50:37+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b07da8d3c7c39:message_added`
+- Message / fil : `1a0b07da8d3c7c39` / `1a0b07da8d3c7c39`
+- Historique fournisseur : `9124691`
+- Expéditeur : Jean & Jody <momentum@libertywebi.com>
+- Objet : 🔴 on est en LIVE
+- Classification : **HORS_CAMPAGNE**
+- Motif : Email promotionnel automatique annonçant un live Liberty Webi, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b07da8d3c7c39|1a0b07da8d3c7c39`
+- Preuve fournisseur : message présent sous les libellés `SPAM`, `CATEGORY_UPDATES` et `UNREAD` avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré ; le classement Spam est conservé.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `bf08bda6ec2bf089d8c1743aa771a749ea16e6b5`, métriques `2e6fd22376c2a4f4f6f4e58d4a04e8b7f1468361`.
