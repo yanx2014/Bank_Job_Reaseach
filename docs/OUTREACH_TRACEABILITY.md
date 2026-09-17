@@ -3488,3 +3488,16 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Classification : HORS_CAMPAGNE.
 - Motif : reçu Bolt personnel automatique, sans lien avec la campagne bancaire.
 - Action externe : aucune.
+
+
+### LINKEDIN_CONTROL_20260917_100544
+
+- Horodatage : 2026-09-17T10:05:44+02:00
+- Session LinkedIn authentifiée : oui ; aucun CAPTCHA ni avertissement de plateforme.
+- Réponses humaines nouvelles : 0 ; acceptations de campagne nouvelles : 0.
+- Les quatre fils exacts de BANK-206 (Anouar KOUROUT), BANK-213 (Divyanshu Gupta), BANK-175 (Mohamed YAKOUBOU) et BANK-235 (Sonia IMREK) contiennent uniquement le message initial ; aucune réponse humaine ni FU1 existante.
+- Les quatre FU1 sont dues et préparées avec leurs clés d’idempotence existantes.
+- File d’invitations dédupliquée : 12 profils restent prêts sans note — BANK-077, 295, 314, 331, 336, 337, 343, 352, 356, 358, 362 et 372.
+- Invitations déjà en attente, exclues du lot : BANK-089, BANK-114 et BANK-120.
+- Action externe : aucune. Le lot est en statut READY_AWAITING_ACTION_TIME_CONFIRMATION, conformément à la protection fournisseur imposant une confirmation immédiatement avant toute communication LinkedIn.
+- État persistant : config/campaign_runtime_state.json mis à jour dans le commit da75994eef6cd9b64010cdd41eb418871da78ec7.
