@@ -3049,3 +3049,7 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Absence automatique sans date : **1**.
 - Replis Email 2 prêts : **9** ; revue requise : **3**.
 - Compteurs initiaux avant nouveaux replis : **50 Gmail + 25 Outlook = 75**.
+
+
+<!-- EMAIL2_FALLBACK_BANK-373_20260917 -->
+- BANK-373 : 1 repli Email 2 Outlook SENT_CONFIRMED ; compte dans les emails initiaux, pas comme nouveau contact unique.
