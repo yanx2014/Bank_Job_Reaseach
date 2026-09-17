@@ -3567,3 +3567,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Doublons évités : aucun premier message ou FU1 déjà présent dans les fils contrôlés ; aucune action externe après l’arrêt quotidien de 17 h 30.
 - Invitations prêtes : **0** ; aucune nouvelle invitation autorisée après la clôture du 17 septembre.
 - État persistant : `151483dc0bea292c4b860657e3e407a2cd3ce9bf`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 20 h 31
+
+- Courriel indésirable « Des profils vous ont déjà liké » classé **HORS_CAMPAGNE**.
+- Message dans Spam ; libellé `Campagne/Hors campagne` appliqué et message marqué comme lu. Les liens suspects n’ont pas été ouverts.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `0adafdb9d0ad6f67f12bd8bb0be72a00d1e7ec90`.
