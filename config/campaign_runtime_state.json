@@ -1485,7 +1485,8 @@
       "outlook": 0,
       "combined": 25
     },
-    "reconciled_at": "2026-09-17T06:40:15.845Z"
+    "reconciled_at": "2026-09-17T06:48:34.123Z",
+    "reconciliation_note": "25 Gmail initial actions confirmed individually in Sent with exact subject and attachment, then persisted before each next recipient. Personal/refusal replies excluded from the initial quota."
   },
   "email_invalid_addresses": [
     {
@@ -17444,14 +17445,14 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 446
   },
-  "updated_at": "2026-09-17T06:48:15.509Z",
+  "updated_at": "2026-09-17T06:48:34.123Z",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
     "window_end": "2026-09-18T08:20:00+02:00",
     "max_new_initial_emails_in_session": 25,
     "policy_version": "2.0",
-    "status": "IN_PROGRESS",
+    "status": "COMPLETED_SESSION_LIMIT_25",
     "initial_reconciled": {
       "gmail": 0,
       "outlook": 0,
@@ -17525,6 +17526,42 @@
       "sent_at": "2026-09-17T06:47:15.695Z",
       "attachment_verified": true,
       "result": "SENT_CONFIRMED"
+    },
+    "completed_at": "2026-09-17T06:48:34.123Z",
+    "provider_reconciliation": {
+      "checked_at": "2026-09-17T06:48:34.123Z",
+      "gmail_exact_subject_matches": 25,
+      "gmail_message_ids": [
+        "1a0ae1e9155f64d6",
+        "1a0ae1e5ed7dbdf8",
+        "1a0ae1e2b316bc78",
+        "1a0ae1df98fe41c2",
+        "1a0ae1dc4e80a58b",
+        "1a0ae1d92e0d75df",
+        "1a0ae1d5ff83af95",
+        "1a0ae1d2c87afb46",
+        "1a0ae1cf9950050a",
+        "1a0ae1cc65aae5de",
+        "1a0ae1c93a6acf67",
+        "1a0ae1c5ed08a524",
+        "1a0ae1c2c7cfd1da",
+        "1a0ae1bf8014e79f",
+        "1a0ae1bc74ae6767",
+        "1a0ae1b9378122b3",
+        "1a0ae1b619751f7b",
+        "1a0ae1b2cf686f87",
+        "1a0ae1afa3af15cd",
+        "1a0ae1ac584c58de",
+        "1a0ae1a92a339fa8",
+        "1a0ae1a5e1ace295",
+        "1a0ae1a2c8186391",
+        "1a0ae19f8896b661",
+        "1a0ae17c5e979a02"
+      ],
+      "outlook_initials": 0,
+      "all_attachments_verified_individually": true,
+      "all_selected_sent_confirmed": true,
+      "active_reserved_locks": 0
     }
   }
 }
