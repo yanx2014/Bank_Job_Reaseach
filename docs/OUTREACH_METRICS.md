@@ -3130,3 +3130,5 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Événements traités / hors campagne : **1 / 1**
 - Échec CSV → Excel identique : **1**, neuvième occurrence consécutive
 - Réponses humaines / rebonds / actions sortantes : **0 / 0 / 0**
+
+- 2026-09-17T09:57:55.258Z — BANK-446: résultat Outlook incertain, absent d’Envoyés après 2 contrôles; **0** email initial compté; aucun renvoi.
