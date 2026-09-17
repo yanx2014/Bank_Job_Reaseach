@@ -3505,3 +3505,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `3b2cfdb4c7947faa0a4bc5193a53b8f3b9fff1f6`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 18 h 47
+
+- Newsletter Marni / Wing Girl Method « What’s pushing women away? » classée **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `22078caea6f44a45b9365ff1c008bcceb7be2b5c`.
