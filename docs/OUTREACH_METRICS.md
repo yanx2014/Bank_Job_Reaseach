@@ -3549,3 +3549,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Le message se trouvait dans le dossier Spam ; libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `bf08bda6ec2bf089d8c1743aa771a749ea16e6b5`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 20 h 11
+
+- Email promotionnel Jean & Jody / Liberty Webi « (urgent) on balance TOUT maintenant » classé **HORS_CAMPAGNE**.
+- Le message se trouvait dans le dossier Spam ; libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `9288061fa29f1e67a4f56c454bb30aea36345e69`.
