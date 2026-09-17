@@ -3501,3 +3501,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Invitations déjà en attente, exclues du lot : BANK-089, BANK-114 et BANK-120.
 - Action externe : aucune. Le lot est en statut READY_AWAITING_ACTION_TIME_CONFIRMATION, conformément à la protection fournisseur imposant une confirmation immédiatement avant toute communication LinkedIn.
 - État persistant : config/campaign_runtime_state.json mis à jour dans le commit da75994eef6cd9b64010cdd41eb418871da78ec7.
+
+
+### GMAIL_WEBHOOK_20260917_104017_GUESS_OUTSIDE
+
+- Horodatage : 2026-09-17T10:40:17+02:00
+- Message Gmail : 1a0ae85d4b6eb4cf ; fil : 1a0ae85d4b6eb4cf ; historique fournisseur : 9118210.
+- Expéditeur : GUESS <newsletter@official.guess.eu> ; objet : `-80€ spécialement pour vous`.
+- Classification : HORS_CAMPAGNE — newsletter promotionnelle automatique sans lien avec la campagne bancaire.
+- Preuve Gmail : label `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet sur les séquences, la file LinkedIn et les quotas : aucun.
+- Déduplication : message_id, thread_id, event_id et clé `gmail|outside_campaign|1a0ae85d4b6eb4cf|1a0ae85d4b6eb4cf` vérifiés.
