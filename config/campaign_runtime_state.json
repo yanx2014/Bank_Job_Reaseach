@@ -19484,8 +19484,8 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-17T06:18:41+02:00",
-    "last_preflight_result": "READ_CLASSIFY_COMPLETE_NO_EXTERNAL_ACTION_OUTSIDE_ACTION_WINDOW",
+    "last_preflight_at": "2026-09-17T10:05:44+02:00",
+    "last_preflight_result": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
     "last_reconciled_at": "2026-09-16T22:37:17+02:00",
     "last_reconciliation": {
       "checked_at": "2026-09-16T22:37:17+02:00",
@@ -19530,9 +19530,9 @@
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": null,
-      "checked_at": "2026-09-17T06:18:41+02:00",
-      "mode": "READ_CLASSIFY_ONLY_OUTSIDE_ACTION_WINDOW",
-      "trace_id": "LINKEDIN_CONTROL_20260917_061841",
+      "checked_at": "2026-09-17T10:05:44+02:00",
+      "mode": "READ_CLASSIFY_PREPARE",
+      "trace_id": "LINKEDIN_CONTROL_20260917_100544",
       "policy_version": "2.0",
       "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
       "new_human_replies": 0,
@@ -19540,13 +19540,13 @@
       "new_acceptances": 0,
       "new_non_campaign_connections": 0,
       "due_followups_found": 4,
-      "deferred_followups": [
+      "due_followup_contact_ids": [
         "BANK-206",
         "BANK-213",
         "BANK-175",
         "BANK-235"
       ],
-      "deferred_to": "2026-09-17T08:30:00+02:00",
+      "due_followups_status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
       "invitation_candidates_retained": 12,
       "invitation_candidate_contact_ids": [
         "BANK-077",
@@ -19562,21 +19562,27 @@
         "BANK-362",
         "BANK-372"
       ],
+      "already_pending_invitation_contact_ids": [
+        "BANK-089",
+        "BANK-114",
+        "BANK-120"
+      ],
       "invitations_sent": 0,
+      "followups_sent": 0,
       "external_actions_taken": 0,
       "provider_evidence": {
-        "inbox": "Unread list unchanged: sponsored or pre-campaign conversations only; no banking-campaign reply.",
-        "recent_connections": "No campaign connection dated 16 or 17 September; latest connections remain dated 15 September and already classified.",
-        "due_threads": "Unread campaign list contains none of the four due contacts; four FU1 remain deferred and no FU1 appears after their source messages."
+        "inbox": "No unread banking-campaign conversation; Dorian and Souhaib already reconciled.",
+        "recent_connections": "No campaign connection dated 16 or 17 September; latest campaign connections remain dated 15 September and initial messages already confirmed.",
+        "due_threads": "Exact four threads opened from stored thread IDs; only the confirmed initial message is present in each, with no human reply and no FU1.",
+        "invitation_queue": "Prior live proof retains 12 inviteable profiles and 3 already pending; BANK-077 was re-opened live and remains inviteable via Se connecter."
       },
-      "registry_validation": {
-        "blob_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
-        "connector_content_length": 0,
-        "path": "data/contacts_bancaires.csv",
-        "state_reported_rows": 500,
-        "status": "CONTENT_NOT_RETURNED_BY_CONNECTOR_READ_ONLY_RUN"
+      "confirmation_required": {
+        "reason": "LinkedIn send and invitation actions are representational communications requiring action-time confirmation.",
+        "followups": 4,
+        "invitations": 12,
+        "status": "AWAITING_USER_CONFIRMATION"
       },
-      "result": "NO_CHANGE_FOUR_FU1_AND_TWELVE_INVITATIONS_RETAINED_FOR_0830"
+      "result": "NO_NEW_REPLY_OR_ACCEPTANCE_FOUR_FU1_AND_TWELVE_INVITATIONS_READY_AWAITING_CONFIRMATION"
     },
     "non_campaign_connections_observed": [
       {
@@ -19621,14 +19627,14 @@
         "prepared_message": "Bonjour Anouar,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T06:18:41+02:00",
+          "checked_at": "2026-09-17T10:05:44+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T16:32:00+02:00"
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T16:32:00+02:00",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
         "variable2": "Anouar",
@@ -19645,14 +19651,14 @@
         "prepared_message": "Bonjour Divyanshu,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T06:18:41+02:00",
+          "checked_at": "2026-09-17T10:05:44+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T16:33:00+02:00"
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T16:33:00+02:00",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
         "variable2": "Divyanshu",
@@ -19669,14 +19675,14 @@
         "prepared_message": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T06:18:41+02:00",
+          "checked_at": "2026-09-17T10:05:44+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T17:01:00+02:00"
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T17:01:00+02:00",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
         "variable2": "Mohamed",
@@ -19693,14 +19699,14 @@
         "prepared_message": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T06:18:41+02:00",
+          "checked_at": "2026-09-17T10:05:44+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T17:02:00+02:00"
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T17:02:00+02:00",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
         "variable2": "Sonia",
@@ -22030,7 +22036,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 469
   },
-  "updated_at": "2026-09-17T10:03:20.330+02:00",
+  "updated_at": "2026-09-17T10:05:44+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
