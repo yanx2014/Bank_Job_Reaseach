@@ -3319,4 +3319,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet sur les séquences et quotas : aucun.
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Réponse envoyée : non.
+## Contrôle LinkedIn — 17 septembre 2026 à 15 h 25
 
+- Session LinkedIn authentifiée contrôlée en lecture seule.
+- Nouvelles réponses humaines : **0** ; nouvelles acceptations de campagne : **0**.
+- Invitations du jour confirmées par l’état fournisseur : **12**. L’invitation de **BANK-386 — Ricardo H.** est désormais affichée **En attente** sur son profil exact.
+- Relances FU1 encore dues et non envoyées : **4** — BANK-206, BANK-213, BANK-175 et BANK-235.
+- Actions externes effectuées pendant ce contrôle : **0**. Les quatre FU1 restent soumises à une confirmation au moment de l’envoi.
