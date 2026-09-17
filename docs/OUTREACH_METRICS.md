@@ -3656,3 +3656,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Doublons évités : aucun premier message dans les quatre composeurs ; les quatre fils FU1 contiennent uniquement le message initial.
 - Aucun message ni invitation envoyé après l’arrêt quotidien de 17 h 30.
 - État persistant : `b9347d254a1a72493e5339cc8974fc7b1ba31fc3`.
+
+## Contrôle Gmail — 17 septembre 2026 à 23 h 32
+
+- Notification automatique LinkedIn « Coopérative U PDG recently posted » classée **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `c5efc542c7d652dda403b6d7562e968c9c58095c`.
