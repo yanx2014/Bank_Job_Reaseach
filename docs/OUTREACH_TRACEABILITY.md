@@ -3584,3 +3584,7 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - 9 Email 2 dérivés sans ambiguïté et réservables ; BANK-374, 377 et 391 placés en revue requise.
 - BANK-378 : absence automatique sans date, suspension cinq jours ouvrés ; redirection automatique non suivie.
 - Compteurs initiaux inchangés : les rebonds restent des transmissions fournisseur.
+
+
+<!-- EMAIL2_FALLBACK_BANK-373_20260917 -->
+- BANK-373 : Email 2 melikakhelil@ca-cib.com envoyé via Outlook, nouveau fil AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwrAAAA, contenu et CV CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf repris à l’identique ; preuve Envoyés et pièce jointe confirmées.
