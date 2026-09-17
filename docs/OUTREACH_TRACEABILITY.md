@@ -3399,3 +3399,13 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Déduplication : messages, fils, contacts et clés d’idempotence contrôlés avant écriture.
 - Registre CSV actualisé : Email 1 et Email 2 marqués invalides pour les deux contacts.
 - Aucune réponse automatique ni autre action externe envoyée.
+
+
+### GMAIL_WEBHOOK_20260917_094202_BATCH7
+
+- Horodatage : 2026-09-17T09:42:02+02:00
+- Messages : 1a0ae4cd460dce8e, 1a0ae4d0dbb0bb58, 1a0ae4d4e9f4e7e1, 1a0ae4d9608328f3, 1a0ae4e71c0f5897, 1a0ae4ff0ad6504f, 1a0ae503cc7d0606
+- Rebonds 550 5.1.0 : BANK-413 (davina.von-buch@socgen.com); BANK-415 (djamel.s@socgen.com); BANK-421 (francis.w@socgen.com); BANK-439 (typhen.ndoungou@socgen.com); BANK-253 (catherine.guedon@bpce.fr); BANK-254 (christian.noumsi@bpce.fr).
+- Effet : Email 2 invalidé, séquence email fermée, file LinkedIn ouverte sans action externe.
+- Notification GitHub 1a0ae4cd460dce8e classée hors campagne; incident manuel enregistré pour le run 35195437388.
+- Déduplication : contact_id, message_id, thread_id et clé d’idempotence vérifiés avant écriture.
