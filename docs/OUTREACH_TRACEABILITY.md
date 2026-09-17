@@ -3479,3 +3479,12 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Classification : HORS_CAMPAGNE (notification GitHub Actions).
 - Incident : github_actions|sync-csv-to-xlsx|run_35196210121; correction manuelle requise.
 - Action externe : aucune.
+
+
+### GMAIL_WEBHOOK_20260917_095012_OUTSIDE
+
+- Horodatage : 2026-09-17T09:50:12+02:00
+- Message Gmail : 1a0ae580977d0b76
+- Classification : HORS_CAMPAGNE.
+- Motif : reçu Bolt personnel automatique, sans lien avec la campagne bancaire.
+- Action externe : aucune.
