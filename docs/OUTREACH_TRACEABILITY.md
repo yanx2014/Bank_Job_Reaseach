@@ -3671,3 +3671,9 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Synchronisation CSV → Excel, validation et génération ignorées.
 - Gmail : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, un quota ou la file LinkedIn ; aucune réponse envoyée.
+
+
+### 2026-09-17T09:52:37Z — BANK-397 — EMAIL2_FALLBACK SENT_CONFIRMED (réconcilié)
+- Destinataire: `yannis.bideau@ca-cib.com`
+- Message Outlook: `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwyAAAA`; CV: `CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf` vérifié.
+- Aucun renvoi; verrou reconstruit depuis la preuve exacte Envoyés après écriture concurrente.
