@@ -12590,6 +12590,27 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-223",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "joel.todomey-koukpaki@bpce.fr",
+        "recipient": "joel.todomey-koukpaki@bpce.fr",
+        "lock_key": "BANK-223|gmail|initial_email|NEW_THREAD_PENDING|joel.todomey-koukpaki@bpce.fr",
+        "idempotency_key": "BANK-223|gmail|initial_email|NEW_THREAD_PENDING|joel.todomey-koukpaki@bpce.fr",
+        "thread_id": "NEW_THREAD_PENDING",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T06:43:49.777Z",
+        "lease_expires_at": "2026-09-17T06:58:49.777Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Joel",
+        "variable3": "la transformation des processus bancaires",
+        "variable6": "Groupe BPCE"
       }
     ],
     "key_fields": [
@@ -16473,7 +16494,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 430
   },
-  "updated_at": "2026-09-17T06:43:46.741Z",
+  "updated_at": "2026-09-17T06:43:49.777Z",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -16496,7 +16517,8 @@
       "BANK-210",
       "BANK-213",
       "BANK-218",
-      "BANK-220"
+      "BANK-220",
+      "BANK-223"
     ],
     "confirmed_contact_ids": [
       "BANK-011",
@@ -16511,8 +16533,8 @@
     ],
     "skipped_provider_duplicates": [],
     "started_at": "2026-09-17T06:39:08.513Z",
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-223|gmail|initial_email|NEW_THREAD_PENDING|joel.todomey-koukpaki@bpce.fr",
+    "current_action_lease_expires_at": "2026-09-17T06:58:49.777Z",
     "last_initial_action": {
       "contact_id": "BANK-220",
       "recipient": "jean.yves-eboua@bpce.fr",
