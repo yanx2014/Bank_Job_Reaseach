@@ -2940,3 +2940,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Contacts uniques approchés : **469** ; contacts restant à approcher : **31**.
 - Capacité initiale restante : Gmail **0**, Outlook **50**, combinée **50**.
 - Les rebonds permanents déjà reçus restent comptés comme transmissions fournisseur et sont suivis séparément.
+
+
+### GMAIL_WEBHOOK_20260917_094416_BATCH2
+
+- 2 rebonds permanents Email 2 : BANK-259 (550 5.1.0) et BANK-302 (554 5.7.1, accès refusé permanent).
+- 2 séquences email fermées et 2 contacts ajoutés à la file LinkedIn sans doublon.
+- Totaux Gmail du 17 septembre : 39 rebonds permanents, dont 38 sur Email 2.
