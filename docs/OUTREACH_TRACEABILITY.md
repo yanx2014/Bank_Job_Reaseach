@@ -3624,3 +3624,10 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Fournisseur: Outlook; message: `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwvAAAA`
 - Pièce jointe vérifiée: `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`
 - Contenu et CV repris à l'identique du premier contact Email 1.
+
+
+### 2026-09-17T09:49:52Z — BANK-387 — EMAIL2_FALLBACK SENT_CONFIRMED
+- Destinataire: `rihab.bakkali-kasmi@ca-cib.com`
+- Fournisseur: Outlook; message: `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA`
+- Pièce jointe vérifiée: `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`
+- Contenu et CV repris à l'identique du premier contact Email 1.
