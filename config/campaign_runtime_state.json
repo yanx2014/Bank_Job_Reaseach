@@ -4369,11 +4369,11 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T12:56:19+02:00",
+    "checked_at": "2026-09-17T12:59:44+02:00",
     "event_count": 1,
-    "latest_message_id": "1a0af0244e84e5e6",
-    "latest_thread_id": "1a0af0244e84e5e6",
-    "latest_source_history_id": "9121145",
+    "latest_message_id": "1a0af0583c926187",
+    "latest_thread_id": "1a0af0583c926187",
+    "latest_source_history_id": "9121187",
     "permanent_bounces": 0,
     "outside_campaign": 1,
     "human_replies": 0
@@ -6750,6 +6750,25 @@
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
       "marked_read": true
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T12:59:44+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0af0583c926187:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0af0583c926187|1a0af0583c926187",
+      "message_id": "1a0af0583c926187",
+      "thread_id": "1a0af0583c926187",
+      "observed_at": "2026-09-17T10:59:35.990706Z",
+      "source_history_id": "9121187",
+      "provider_history_id": "9121187",
+      "reason": "Email promotionnel automatique Netflix invitant à reprendre un abonnement, sans lien avec la campagne bancaire.",
+      "sender": "Netflix <info@join.netflix.com>",
+      "subject": "The Gentlemen Season 2 is now here",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true
     }
   ],
   "gmail_webhook_events_processed": [
@@ -8823,16 +8842,35 @@
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
       "marked_read": true
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T12:59:44+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0af0583c926187:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0af0583c926187|1a0af0583c926187",
+      "message_id": "1a0af0583c926187",
+      "thread_id": "1a0af0583c926187",
+      "observed_at": "2026-09-17T10:59:35.990706Z",
+      "source_history_id": "9121187",
+      "provider_history_id": "9121187",
+      "reason": "Email promotionnel automatique Netflix invitant à reprendre un abonnement, sans lien avec la campagne bancaire.",
+      "sender": "Netflix <info@join.netflix.com>",
+      "subject": "The Gentlemen Season 2 is now here",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T12:56:19+02:00",
+    "checked_at": "2026-09-17T12:59:44+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0af0244e84e5e6:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0af0583c926187:message_added",
     "manual_action_required": false,
-    "message_id": "1a0af0244e84e5e6",
+    "message_id": "1a0af0583c926187",
     "result": "CLASSIFIED_LABELED_AND_PERSISTED",
-    "thread_id": "1a0af0244e84e5e6",
+    "thread_id": "1a0af0583c926187",
     "summary": {
       "events": 1,
       "permanent_bounces": 0,
@@ -26248,7 +26286,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 494
   },
-  "updated_at": "2026-09-17T12:56:19+02:00",
+  "updated_at": "2026-09-17T12:59:44+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
