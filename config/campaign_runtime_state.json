@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9114181",
-    "gmail_last_processed_message_id": "1a0acf03ff3fe28f",
+    "gmail_last_processed_history_id": "9114200",
+    "gmail_last_processed_message_id": "1a0acf57c4bee91e",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsrAAAA",
     "outlook_last_processed_received_at": "2026-09-16T22:02:19Z"
@@ -3044,41 +3044,41 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-17T03:17:18+02:00",
+    "checked_at": "2026-09-17T03:26:05+02:00",
     "cursor_advanced_to": {
-      "history_id": "9114181",
-      "message_id": "1a0acf03ff3fe28f"
+      "history_id": "9114200",
+      "message_id": "1a0acf57c4bee91e"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acf03ff3fe28f:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acf57c4bee91e:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9114181",
-        "message_id": "1a0acf03ff3fe28f",
-        "reason": "Newsletter automatique Andrew Tate / The Real World, distribuée par Listmonk et classée Updates/Spam, sans identité, fil ni retour lié à la campagne bancaire.",
-        "sender": "topg@therealworldjoin.co",
-        "source_history_id": "9114181",
-        "subject": "Violin Day",
-        "thread_id": "1a0acf03ff3fe28f"
+        "history_id": "9114200",
+        "message_id": "1a0acf57c4bee91e",
+        "reason": "Alerte automatique Talentsoft du Groupe Crédit Agricole listant des offres d’emploi, classée Updates, sans réponse, rebond ni fil lié à un contact de la campagne bancaire.",
+        "sender": "groupecreditagricole@profils.org",
+        "source_history_id": "9114200",
+        "subject": "Une nouvelle offre correspond à vos recherches",
+        "thread_id": "1a0acf57c4bee91e"
       }
     ],
     "history_ids": [
-      "9114181"
+      "9114200"
     ],
     "message_ids": [
-      "1a0acf03ff3fe28f"
+      "1a0acf57c4bee91e"
     ],
     "metrics_effect": "NONE",
-    "note": "Le message et son fil unique ont été récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-17T01:17:08.895890Z",
+    "note": "Le message et son fil unique ont été récupérés intégralement dans Gmail et classés hors campagne. Aucun lien d’offre ouvert, aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-17T01:22:53.957446Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
     "sequence_effect": "NONE",
     "thread_ids": [
-      "1a0acf03ff3fe28f"
+      "1a0acf57c4bee91e"
     ],
     "verification_links_clicked": false
   },
@@ -5452,16 +5452,32 @@
       "source_history_id": "9114181",
       "subject": "Violin Day",
       "thread_id": "1a0acf03ff3fe28f"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T03:26:05+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acf57c4bee91e:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0acf57c4bee91e|1a0acf57c4bee91e",
+      "message_id": "1a0acf57c4bee91e",
+      "observed_at": "2026-09-17T01:22:53.957446Z",
+      "provider_history_id": "9114200",
+      "reason": "Alerte automatique Talentsoft du Groupe Crédit Agricole listant des offres d’emploi, classée Updates, sans réponse, rebond ni fil lié à un contact de la campagne bancaire.",
+      "sender": "groupecreditagricole@profils.org",
+      "sequence_effect": "NONE",
+      "source_history_id": "9114200",
+      "subject": "Une nouvelle offre correspond à vos recherches",
+      "thread_id": "1a0acf57c4bee91e"
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T03:17:18+02:00",
+    "checked_at": "2026-09-17T03:26:05+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acf03ff3fe28f:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acf57c4bee91e:message_added",
     "manual_action_required": false,
-    "message_id": "1a0acf03ff3fe28f",
+    "message_id": "1a0acf57c4bee91e",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0acf03ff3fe28f"
+    "thread_id": "1a0acf57c4bee91e"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -15820,6 +15836,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T03:17:18+02:00",
+  "updated_at": "2026-09-17T03:26:05+02:00",
   "version": "2.0"
 }
