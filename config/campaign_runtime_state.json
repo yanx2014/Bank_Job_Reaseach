@@ -1308,10 +1308,10 @@
     "thread_id": "1a094d0c02faaa32"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-17T06:42:10+02:00",
+    "checked_at": "2026-09-17T07:13:36+02:00",
     "policy_version": "2.0",
     "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
-    "trace_id": "EMAIL_FOLLOWUP_20260917_064210",
+    "trace_id": "EMAIL_FOLLOWUP_20260917_071336",
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
@@ -1322,7 +1322,7 @@
     "next_due_at": "2026-09-18T16:01:02+02:00",
     "reconciliation": {
       "gmail_checked": true,
-      "gmail_latest_message_id": "1a0ad9b0b3e0245c",
+      "gmail_latest_message_id": "1a0adc1239e826b3",
       "gmail_new_messages_after_cursor": 0,
       "gmail_candidate_threads_checked": 0,
       "gmail_candidate_threads_with_new_human_reply": 0,
@@ -15907,6 +15907,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T07:05:27+02:00",
+  "updated_at": "2026-09-17T07:13:36+02:00",
   "version": "2.0"
 }
