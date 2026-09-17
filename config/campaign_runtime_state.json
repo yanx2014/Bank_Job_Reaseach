@@ -18909,36 +18909,6 @@
       "thread_id": "1a0a9bf0c4c0de2f"
     },
     {
-      "contact_id": "BANK-012",
-      "name": "Filipe",
-      "email1": "filipe.oliveira@bnpparibas.com",
-      "email1_bounce_message_id": "1a0ae1a2760028cf",
-      "source_message_id": "1a0ae1a2760028cf",
-      "source_thread_id": "1a0ae19f8896b661",
-      "channel": "gmail",
-      "sequence_step": "email2_fallback",
-      "status": "REVIEW_REQUIRED_REGISTRY_EMPTY",
-      "queued_at": "2026-09-17T08:47:12+02:00",
-      "external_action_taken": false,
-      "linkedin_effect": "NONE_BEFORE_EMAIL2",
-      "reason": "AUTHORITATIVE_REGISTRY_CONTENT_EMPTY_OR_UNAVAILABLE; EMAIL2_NOT_PROVEN"
-    },
-    {
-      "contact_id": "BANK-011",
-      "name": "Marie-Eve",
-      "email1": "eve@bnpparibas.com",
-      "email1_bounce_message_id": "1a0ae17ec9d9a23d",
-      "source_message_id": "1a0ae17ec9d9a23d",
-      "source_thread_id": "1a0ae17c5e979a02",
-      "channel": "gmail",
-      "sequence_step": "email2_fallback",
-      "status": "REVIEW_REQUIRED_REGISTRY_EMPTY",
-      "queued_at": "2026-09-17T08:47:12+02:00",
-      "external_action_taken": false,
-      "linkedin_effect": "NONE_BEFORE_EMAIL2",
-      "reason": "AUTHORITATIVE_REGISTRY_CONTENT_EMPTY_OR_UNAVAILABLE; EMAIL2_NOT_PROVEN"
-    },
-    {
       "attempts": 0,
       "channel": "gmail",
       "contact_id": "BANK-011",
@@ -18948,16 +18918,19 @@
       "email1_bounce_message_id": "1a0ae17ec9d9a23d",
       "email1_sent_message_id": "1a0ae17c5e979a02",
       "email1_thread_id": "1a0ae17c5e979a02",
+      "source_message_id": "1a0ae17ec9d9a23d",
+      "source_thread_id": "1a0ae17c5e979a02",
       "email2": null,
       "evidence_count": 16,
       "group": "BNP Paribas",
-      "idempotency_key": "BANK-011|gmail|email2_fallback|REVIEW_REQUIRED_MISSING_VERIFIED_SURNAME",
+      "idempotency_key": "BANK-011|gmail|email2_fallback|1a0ae17ec9d9a23d",
       "linkedin_action_started": false,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
       "name": "Marie-Eve",
       "pattern": "first.last",
       "status": "REVIEW_REQUIRED_MISSING_VERIFIED_SURNAME",
-      "review_reason": "Le nom de famille vérifié est absent de l’état autoritaire; aucune adresse Email 2 ne peut être inventée."
+      "review_reason": "Le nom de famille vérifié est absent de l’état autoritaire; aucune adresse Email 2 ne peut être inventée.",
+      "external_action_taken": false
     },
     {
       "attempts": 0,
@@ -18969,16 +18942,19 @@
       "email1_bounce_message_id": "1a0ae1a2760028cf",
       "email1_sent_message_id": "1a0ae19f8896b661",
       "email1_thread_id": "1a0ae19f8896b661",
+      "source_message_id": "1a0ae1a2760028cf",
+      "source_thread_id": "1a0ae19f8896b661",
       "email2": "filipe.de-oliveira@bnpparibas.com",
       "evidence_count": 16,
       "group": "BNP Paribas",
-      "idempotency_key": "BANK-012|gmail|email2_fallback|filipe.de-oliveira@bnpparibas.com",
+      "idempotency_key": "BANK-012|gmail|email2_fallback|1a0ae1a2760028cf",
       "linkedin_action_started": true,
       "linkedin_effect": "HOLD_NO_NEW_LINKEDIN_ACTION_UNTIL_EMAIL2_RESULT",
       "name": "Filipe De Oliveira",
       "pattern": "first.last_compound_preserved",
       "status": "REVIEW_REQUIRED_BEFORE_SEND",
-      "review_reason": "Nom complet observé sur LinkedIn, mais le rattachement du profil au BANK-ID doit être confirmé avant envoi."
+      "review_reason": "Nom complet observé sur LinkedIn, mais le rattachement du profil au BANK-ID doit être confirmé avant envoi.",
+      "external_action_taken": false
     }
   ],
   "pending_email_followups": [
@@ -19616,7 +19592,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 446
   },
-  "updated_at": "2026-09-17T08:49:03+02:00",
+  "updated_at": "2026-09-17T08:50:00+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
