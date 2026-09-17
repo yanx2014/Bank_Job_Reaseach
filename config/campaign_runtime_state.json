@@ -1420,16 +1420,17 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "contact_id": "BANK-012",
-    "email": "filipe.de-oliveira@bnpparibas.com",
+    "contact_id": "BANK-302",
+    "email": "adja.sy-lam@credit-agricole-sa.fr",
     "address_slot": "Email 2",
-    "email_source": "email2_fallback",
+    "email_source": "email2_primary",
     "channel": "gmail",
     "status": "SENT_CONFIRMED",
-    "sent_at": "2026-09-17T07:31:20Z",
-    "message_id": "1a0ae488de8a1ca1",
-    "thread_id": "1a0ae488de8a1ca1",
-    "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
+    "sent_at": "2026-09-17T07:37:39.228Z",
+    "message_id": "1a0ae4cb844cbb0b",
+    "thread_id": "1a0ae4cb844cbb0b",
+    "cv_filename": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf",
+    "template_version": "FINAL_VALIDATED_2026-09-16"
   },
   "email_initial_resume_last": {
     "checked_at": "2026-09-14T11:36:30Z",
@@ -1480,18 +1481,18 @@
       "combined": 100,
       "source": "config/outreach_policy.json"
     },
-    "gmail_unique_initial_actions_confirmed": 27,
+    "gmail_unique_initial_actions_confirmed": 28,
     "outlook_unique_initial_actions_confirmed": 0,
-    "combined_unique_initial_actions_confirmed": 27,
+    "combined_unique_initial_actions_confirmed": 28,
     "email1_actions_confirmed": 3,
-    "email2_primary_actions_confirmed": 22,
+    "email2_primary_actions_confirmed": 23,
     "email2_fallback_actions_confirmed": 2,
     "provider_copies": {
-      "gmail": 27,
+      "gmail": 28,
       "outlook": 0,
-      "combined": 27
+      "combined": 28
     },
-    "reconciled_at": "2026-09-17T07:31:20Z",
+    "reconciled_at": "2026-09-17T07:37:39.228Z",
     "reconciliation_note": "25 Gmail initial actions confirmed individually in Sent with exact subject and attachment, then persisted before each next recipient. Personal/refusal replies excluded from the initial quota."
   },
   "email_invalid_addresses": [
@@ -11810,6 +11811,33 @@
         "bounce_message_id": "1a0ae4898c2bf007",
         "bounced_at": "2026-09-17T09:33:20+02:00",
         "email2_status": "EMAIL2_HARD_BOUNCE_CONFIRMED"
+      },
+      {
+        "contact_id": "BANK-302",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "adja.sy-lam@credit-agricole-sa.fr",
+        "recipient": "adja.sy-lam@credit-agricole-sa.fr",
+        "thread_id": "1a0ae4cb844cbb0b",
+        "lock_key": "BANK-302|gmail|initial_email|NEW_THREAD_PENDING|adja.sy-lam@credit-agricole-sa.fr",
+        "idempotency_key": "BANK-302|gmail|initial_email|NEW_THREAD_PENDING|adja.sy-lam@credit-agricole-sa.fr",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T07:37:36.123Z",
+        "lease_expires_at": null,
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Adja",
+        "variable3": "les incidents, contrôles et plans d'action",
+        "variable6": "Crédit Agricole",
+        "identity_source": "https://www.linkedin.com/in/adjasylam1/",
+        "sent_at": "2026-09-17T07:37:39.228Z",
+        "message_id": "1a0ae4cb844cbb0b",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "email_initial_locks": [
@@ -15400,12 +15428,12 @@
         "sequence_step": "initial_email",
         "email": "adja.sy-lam@credit-agricole-sa.fr",
         "recipient": "adja.sy-lam@credit-agricole-sa.fr",
-        "thread_id": "NEW_THREAD_PENDING",
+        "thread_id": "1a0ae4cb844cbb0b",
         "lock_key": "BANK-302|gmail|initial_email|NEW_THREAD_PENDING|adja.sy-lam@credit-agricole-sa.fr",
         "idempotency_key": "BANK-302|gmail|initial_email|NEW_THREAD_PENDING|adja.sy-lam@credit-agricole-sa.fr",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-17T07:37:36.123Z",
-        "lease_expires_at": "2026-09-17T07:57:36.123Z",
+        "lease_expires_at": null,
         "template_source": "templates/message_motivation.md#Email",
         "template_version": "FINAL_VALIDATED_2026-09-16",
         "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
@@ -15414,7 +15442,12 @@
         "variable2": "Adja",
         "variable3": "les incidents, contrôles et plans d'action",
         "variable6": "Crédit Agricole",
-        "identity_source": "https://www.linkedin.com/in/adjasylam1/"
+        "identity_source": "https://www.linkedin.com/in/adjasylam1/",
+        "sent_at": "2026-09-17T07:37:39.228Z",
+        "message_id": "1a0ae4cb844cbb0b",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "key_fields": [
@@ -19907,17 +19940,17 @@
   "timezone": "Europe/Paris",
   "today": {
     "automatic_absences_confirmed": 0,
-    "contacts_remaining_to_approach": 54,
+    "contacts_remaining_to_approach": 53,
     "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 27,
-    "email_initial_actions_gmail": 27,
+    "email_initial_actions_combined": 28,
+    "email_initial_actions_gmail": 28,
     "email_initial_actions_outlook": 0,
     "email_initial_email1": 3,
     "email_initial_email2_fallback_after_email1_hard_bounce": 2,
-    "email_initial_email2_primary_when_email1_blank": 22,
-    "email_outbound_total_gmail": 112,
+    "email_initial_email2_primary_when_email1_blank": 23,
+    "email_outbound_total_gmail": 113,
     "email_outbound_total_outlook": 185,
     "gmail_email1_hard_bounces_confirmed": 1,
     "gmail_email2_hard_bounces_confirmed": 30,
@@ -19937,15 +19970,15 @@
     "outlook_hard_bounces_confirmed": 0,
     "outlook_indeterminate_delivery_failures": 3,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 27,
-    "provider_initial_copies_gmail": 27,
+    "provider_initial_copies_combined": 28,
+    "provider_initial_copies_gmail": 28,
     "provider_initial_copies_outlook": 0,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
-    "unique_contacts_approached": 446
+    "unique_contacts_approached": 447
   },
-  "updated_at": "2026-09-17T09:37:36.752+02:00",
+  "updated_at": "2026-09-17T09:37:39.957+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -20082,7 +20115,8 @@
     "new_initials_planned_max": 23,
     "confirmed_contact_ids": [
       "BANK-011",
-      "BANK-012"
+      "BANK-012",
+      "BANK-302"
     ],
     "notes": [
       "Provider Sent folders reconciled before reservations.",
@@ -20095,7 +20129,17 @@
     "selected_contact_ids": [
       "BANK-302"
     ],
-    "current_action_key": "BANK-302|gmail|initial_email|NEW_THREAD_PENDING|adja.sy-lam@credit-agricole-sa.fr",
-    "current_action_lease_expires_at": "2026-09-17T07:57:36.123Z"
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
+    "last_initial_action": {
+      "contact_id": "BANK-302",
+      "recipient": "adja.sy-lam@credit-agricole-sa.fr",
+      "channel": "gmail",
+      "message_id": "1a0ae4cb844cbb0b",
+      "thread_id": "1a0ae4cb844cbb0b",
+      "sent_at": "2026-09-17T07:37:39.228Z",
+      "attachment_verified": true,
+      "result": "SENT_CONFIRMED"
+    }
   }
 }
