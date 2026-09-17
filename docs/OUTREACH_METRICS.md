@@ -2984,3 +2984,17 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Messages classés : **1 hors campagne**.
 - Nature : newsletter promotionnelle GUESS.
 - Réponses humaines, rebonds et actions de campagne : **0**.
+
+
+<!-- FINISH_INITIAL_CONTACTS_METRICS_20260917_1030 -->
+## Session de premiers contacts — 17 septembre 2026, 10:30–10:51
+
+- Nouveaux contacts uniques confirmés dans la session : **25**.
+- Répartition : **21 Email 1**, **4 Email 2 primaires**.
+- Copie dupliquée fournisseur : **1** — BANK-265 ; exclue des quotas et des contacts uniques.
+- Cumul de la fenêtre 08:20–08:20 : **50 Gmail + 25 Outlook = 75** emails initiaux uniques.
+- Composition cumulée : **36 Email 1 + 37 Email 2 primaires + 2 replis Email 2**.
+- Copies fournisseur : **76**, dont **26 Outlook**.
+- Pièces jointes Outlook au nouvel objet : **26/26**.
+- Contacts uniques approchés : **494** ; contacts restant à approcher : **6**.
+- Capacité unique restante : Gmail **0**, Outlook **25**, combinée **25**.
