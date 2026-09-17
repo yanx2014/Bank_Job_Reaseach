@@ -4416,3 +4416,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `ea1cd0304548b4078c6a2e19eaeaa8eba2fbd938`, métriques `b1a1b4cc937eef1d584f983a228cc3df2f130bbb`.
+
+
+## Événement Gmail 1a0b0e70d16a1936
+
+- Traité à : 2026-09-17T21:45:51+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0e70d16a1936:message_added`
+- Message / fil : `1a0b0e70d16a1936` / `1a0b0e70d16a1936`
+- Historique fournisseur : `9125078`
+- Expéditeur : London Toxic Party <no-reply@fatsomamail.com>
+- Objet : London Toxic Party just announced an event
+- Classification : **HORS_CAMPAGNE**
+- Motif : notification promotionnelle automatique annonçant un événement, sans lien avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b0e70d16a1936|1a0b0e70d16a1936`
+- Preuve fournisseur : message présent sous les libellés `SPAM`, `CATEGORY_PROMOTIONS` et `UNREAD` avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré ; Spam conservé.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `88da32db4edb0b6b7bf158f5f8f5dfd552df3a23`, métriques `0be1c6b2f6ddc7dc672e63bb6a1b6439cfa5fcd4`.
