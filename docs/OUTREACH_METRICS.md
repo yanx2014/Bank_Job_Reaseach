@@ -3347,3 +3347,8 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Message `1a0afaafcee38bfd` classé **hors campagne** : courriel promotionnel automatique de GetProspect sur l’enrichissement de fichiers CSV.
 - Étiquette `Campagne/Hors campagne` appliquée et message marqué comme lu ; aucune réponse envoyée.
 - Effet campagne : aucun contact, rebond, quota ou séquence modifié.
+## Contrôle Gmail — 17 septembre 2026 à 16 h 04
+
+- Message `1a0afae7869b3617` classé **hors campagne** : alerte automatique AlloVoisins concernant une demande de ménage.
+- Étiquette `Campagne/Hors campagne` appliquée et message marqué comme lu ; aucune réponse envoyée.
+- Effet campagne : aucun contact, rebond, quota ou séquence modifié.
