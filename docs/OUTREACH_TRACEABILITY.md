@@ -3930,3 +3930,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Réponse, rebond, redirection ou modification de séquence : aucune.
 - État persistant : commit `99fa53f935dba62d3bd64749691bdc8e396f9edb`.
 
+## GMAIL_WEBHOOK_1a0af86ccd701b80
+
+- Événement observé le 17 septembre 2026 à 15:20:49 Europe/Paris ; classé à 15:21.
+- Compte : yannebrou@gmail.com.
+- Expéditeur : Les investisseurs <newsletter@mail1.les-investisseurs.com>.
+- Objet : « Panique crypto : Lucas se frotte les mains… ».
+- Classification : `HORS_CAMPAGNE` (newsletter promotionnelle automatique sur une stratégie d’investissement crypto, sans lien avec la campagne bancaire).
+- Déduplication : clé `gmail|outside_campaign|1a0af86ccd701b80|1a0af86ccd701b80`, absente avant traitement.
+- Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
+- Réponse, rebond, redirection ou modification de séquence : aucune.
+- État persistant : commit `759f41e3c477f509d040cdec596026f3ea437162`.
+
