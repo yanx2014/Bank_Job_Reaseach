@@ -3076,3 +3076,5 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet sur les séquences et quotas : **aucun**
 
 - 2026-09-17T09:48:43Z — BANK-382: Email 2 fallback Outlook SENT_CONFIRMED (quota email initial; contact unique inchangé).
+
+- 2026-09-17T09:49:18Z — BANK-385: Email 2 fallback Outlook SENT_CONFIRMED (quota email initial; contact unique inchangé).
