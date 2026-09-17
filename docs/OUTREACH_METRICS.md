@@ -3395,3 +3395,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Idempotence : aucun verrou `RESERVED` orphelin et aucune clé d’état dupliquée.
 - Le registre a été corrigé pour cinq envois Outlook confirmés : BANK-400, BANK-448, BANK-449, BANK-450 et BANK-451.
 - À partir du 18 septembre, aucun nouvel email initial ni aucune nouvelle invitation LinkedIn ne doit être envoyé. Prochaines relances email prévues le **18 septembre à partir de 16 h 01**, sous réserve de l’absence de réponse ou de verrou terminal.
+
+<!-- GMAIL_WEBHOOK_20260917_165427_1a0afdc65cc71f81 -->
+## Contrôle Gmail — 17 septembre 2026 à 16 h 54
+
+- Message `1a0afdc65cc71f81` classé **hors campagne** : notification automatique GitHub Actions pour le workflow `Synchroniser le CSV vers Excel`.
+- Étiquette `Campagne/Hors campagne` appliquée et message marqué comme lu ; aucun email envoyé.
+- Échec confirmé sur le run [35236624664](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35236624664) : `ID 1: corps de 10 mots, attendu entre 90 et 120`.
+- Incident identique au blocage déjà ouvert : preuve ajoutée sans nouvelle alerte utilisateur.
+- Effet campagne : aucun contact, rebond, réponse humaine, quota ou séquence modifié.
