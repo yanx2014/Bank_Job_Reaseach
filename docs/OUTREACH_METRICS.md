@@ -2954,3 +2954,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - 1 notification GitHub automatique classée hors campagne.
 - Run 35196072747 : échec récurrent de migrate_message_template.py, ID 1 à 10 mots au lieu de 90–120.
 - Synchronisation CSV → Excel, validation et génération non exécutées ; aucune action de campagne déclenchée par l’alerte.
+
+
+### GMAIL_WEBHOOK_20260917_094709_SYNC_ALERT
+
+- 1 notification GitHub automatique classée hors campagne.
+- Run 35196210121 : échec récurrent de migrate_message_template.py, ID 1 à 10 mots au lieu de 90–120.
+- Synchronisation CSV → Excel, validation et génération non exécutées ; aucune action de campagne déclenchée par l’alerte.
