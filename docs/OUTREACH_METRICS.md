@@ -2833,3 +2833,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nature : rappel d’entraînement automatique de Lumosity.
 - Effet sur les séquences et les métriques de campagne : aucun.
 - Action externe : aucune.
+
+<!-- GMAIL_WEBHOOK_20260917_074027 -->
+## Événement Gmail — 17 septembre 2026 à 07 h 40
+
+- Message : `1a0ade10ef2f0d3b`.
+- Classification : `HORS_CAMPAGNE`.
+- Nature : newsletter automatique Medium Daily Digest.
+- Effet sur les séquences et les métriques de campagne : aucun.
+- Action externe : aucune.
