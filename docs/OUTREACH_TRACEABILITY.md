@@ -3573,3 +3573,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet séquence : aucun ; aucune réponse, relance, invalidation d’adresse ou mise en file LinkedIn.
 - Clé d’idempotence : `gmail|outside_campaign|1a0aeb7272826770|1a0aeb7272826770`.
 
+
+
+<!-- OUTLOOK_RECONCILIATION_20260917_1140 -->
+## 2026-09-17 11:40 — Réconciliation des retours Outlook
+
+- 12 rebonds permanents Email 1 : BANK-373, 374, 377, 379, 381, 382, 385, 387, 391, 392, 397 et 398.
+- 3 rebonds permanents Email 2 : BANK-386, 394 et 399 ; séquences email closes, LinkedIn autorisé sans action automatique.
+- 1 rejet 554 5.7.1 Access denied : BANK-380, classé indéterminé sans invalidation ni transition LinkedIn.
+- 9 Email 2 dérivés sans ambiguïté et réservables ; BANK-374, 377 et 391 placés en revue requise.
+- BANK-378 : absence automatique sans date, suspension cinq jours ouvrés ; redirection automatique non suivie.
+- Compteurs initiaux inchangés : les rebonds restent des transmissions fournisseur.
