@@ -166,8 +166,8 @@
     "gmail_last_processed_history_id": "9124721",
     "gmail_last_processed_message_id": "1a0b090df63a2092",
     "linkedin_last_reconciled_at": "2026-09-17T20:13:55+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEDAAAA",
-    "outlook_last_processed_received_at": "2026-09-17T12:57:48Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtDAAAA",
+    "outlook_last_processed_received_at": "2026-09-17T17:21:19Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw5AAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-17T10:54:50Z"
   },
@@ -25605,30 +25605,30 @@
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
     "automatic_absences": 0,
-    "checked_at": "2026-09-17T17:18:36+02:00",
-    "classified": 0,
+    "checked_at": "2026-09-17T20:25:34+02:00",
+    "classified": 1,
     "classification_and_queue_only": true,
     "courtesy_replies_queued": 0,
     "courtesy_replies_sent": 0,
-    "cursor_advanced": false,
-    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEDAAAA",
-    "cursor_received_at": "2026-09-17T12:57:48Z",
+    "cursor_advanced": true,
+    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtDAAAA",
+    "cursor_received_at": "2026-09-17T17:21:19Z",
     "external_messages_sent": 0,
     "human_replies": 0,
     "indeterminate_bounces": 0,
-    "messages_after_cursor": 0,
-    "outside_campaign": 0,
+    "messages_after_cursor": 1,
+    "outside_campaign": 1,
     "permanent_bounces": 0,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "policy_version": "2.0",
     "provider_pages_examined": 1,
     "provider_rows_equal_to_cursor": 1,
-    "provider_rows_returned": 1,
+    "provider_rows_returned": 2,
     "redirections_manual_required": 0,
-    "result": "NO_NEW_MESSAGES_AFTER_CURSOR",
+    "result": "ONE_OUT_OF_CAMPAIGN_MESSAGE_CLASSIFIED_CURSOR_ADVANCED",
     "review_required": 0,
     "temporary_bounces": 0,
-    "trace_id": "OUTLOOK_RECONCILIATION_20260917_171836"
+    "trace_id": "OUTLOOK_RECONCILIATION_20260917_202534"
   },
   "outlook_delivery_review_required": [
     {
@@ -25860,17 +25860,29 @@
       "sequence_effect": "NONE",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEDAAAA",
       "subject": "Reminder: Finalise your INSEAD MIM application by 6 October"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T20:25:34+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "reason": "Message commercial sur l’IA agentique provenant d’Azaris, sans lien avec un contact ni un fil de la campagne bancaire.",
+      "received_at": "2026-09-17T17:21:19Z",
+      "sender": "Luke <luke@azaris.ai>",
+      "sequence_effect": "NONE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtDAAAA",
+      "subject": "quick question"
     }
   ],
   "outlook_returns_last_poll": {
     "automatic_absences": 0,
-    "checked_at": "2026-09-17T17:18:36+02:00",
-    "cursor_received_at": "2026-09-17T12:57:48Z",
+    "checked_at": "2026-09-17T20:25:34+02:00",
+    "cursor_received_at": "2026-09-17T17:21:19Z",
     "indeterminate_bounces": 0,
-    "messages_after_cursor": 0,
-    "outside_campaign": 0,
+    "messages_after_cursor": 1,
+    "outside_campaign": 1,
     "permanent_bounces": 0,
-    "result": "NO_NEW_MESSAGES_CURSOR_UNCHANGED"
+    "result": "ONE_OUT_OF_CAMPAIGN_MESSAGE_CLASSIFIED_CURSOR_ADVANCED"
   },
   "outlook_returns_processed": [
     {
@@ -26674,7 +26686,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-17T17:18:36+02:00",
+    "checked_at": "2026-09-17T20:25:34+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "excluded_initial_or_email2_messages": 40,
@@ -26694,7 +26706,7 @@
     "policy_version": "2.0",
     "provider_pages_examined": 1,
     "refusal_thank_you_duplicates_found": 0,
-    "result": "DISTINCT_SENT_CURSOR_INITIALIZED_NO_MANUAL_REQUEST_CANDIDATE",
+    "result": "NO_NEW_SENT_MESSAGES_CURSOR_UNCHANGED",
     "scan_from": "2026-09-17T00:00:00Z",
     "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260917_171836",
     "cross_channel_checks": {
@@ -31603,7 +31615,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-17T20:13:55+02:00",
+  "updated_at": "2026-09-17T20:25:34+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
