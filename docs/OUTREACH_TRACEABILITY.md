@@ -4105,3 +4105,17 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et état non lu retiré. Aucun email envoyé.
 - Effet séquence : `NONE` ; files et compteurs de campagne inchangés.
 - État persistant : commit `51abae6bce7053a32001cb96342abe34b3695456`.
+
+
+<!-- GMAIL_WEBHOOK_20260917_174117_1a0b0072836acc02 -->
+## GMAIL_WEBHOOK_20260917_174117 — message hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0072836acc02:message_added`.
+- Message / fil : `1a0b0072836acc02` ; historique fournisseur : `9123559` ; observation : 2026-09-17T15:41:01.835575Z.
+- Compte : `yannebrou@gmail.com`.
+- Expéditeur : `Davide at Clay <updates@clay.com>` ; objet : `Watch Grok Bot build and run a campaign from one prompt`.
+- Classification : `HORS_CAMPAGNE`. Motif : invitation promotionnelle automatique à une démonstration de Grok Bot pour automatiser une campagne GTM, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Déduplication : clé `gmail|outside_campaign|1a0b0072836acc02|1a0b0072836acc02`, absente avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et état non lu retiré. Aucun email envoyé.
+- Effet séquence : `NONE` ; files et compteurs de campagne inchangés.
+- État persistant : commit `96962129885a5b8c4350e9cf48e6e702506d6180`.
