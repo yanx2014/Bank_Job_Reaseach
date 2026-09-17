@@ -1,38 +1,51 @@
 {
-  "version": "2.0",
-  "updated_at": "2026-09-15T10:03:57+02:00",
+  "version": "2.1",
+  "updated_on": "2026-09-17",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
+  "execution_amendment_file": "docs/FOLLOWUP_EXECUTION_AMENDMENT_2026-09-17.md",
+  "execution_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
   "timezone": "Europe/Paris",
   "exact_ten_minute_trigger_supported": false,
   "active_automation": {
-    "id": "6aa3b0916ed4819195e7d575d189e5a4",
-    "title": "Contrôle LinkedIn horaire",
+    "id": "6aaa837153108191a214f345a13aba6a",
+    "title": "Contrôler LinkedIn campagne",
     "enabled": true,
     "minute": 20,
-    "active_from": "2026-09-15T08:20:00+02:00",
+    "active_from": "2026-09-16T14:20:00+02:00",
     "active_through": "2026-09-30T17:20:00+02:00",
-    "scheduled_mode": "READ_CLASSIFY_PREPARE",
-    "interactive_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
+    "scheduled_mode": "EXECUTE_VALIDATED_ACTIONS_WHEN_TOOL_PERMITS",
+    "interactive_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS",
+    "service_update_confirmed_at": "2026-09-17T14:47:29.589351Z",
+    "service_update_status": "SUCCESS",
+    "schedule_changed": false
   },
   "invitation_rules": {
     "no_note": true,
     "eligible_when": [
-      "EMAIL_BLANK",
-      "EMAIL_PERMANENTLY_INVALID_WITH_DELIVERY_PROOF"
+      "EMAIL_BLANK_AND_NO_USABLE_EMAIL2_AS_ALLOWED_BY_POLICY",
+      "EMAIL2_PERMANENTLY_INVALID_WITH_DELIVERY_PROOF"
     ],
+    "email1_hard_bounce_alone_requires_email2_first": true,
     "cap_calendar_day": 50,
     "cap_rolling_24h": 50,
     "soft_completion_target": "13:00",
-    "hard_stop": "17:30"
+    "hard_stop": "17:30",
+    "no_new_invitations_after": "2026-09-17T17:30:00+02:00"
   },
   "acceptance_and_sequence": {
     "opening_delay_minutes": 10,
     "fallback_when_accepted_at_unknown": "first_observed_at_plus_10_minutes",
-    "execution": "first_hourly_check_after_due",
+    "preserve_first_observed_at_across_runs_and_restores": true,
+    "scan_new_and_existing_accepted_contacts_without_confirmed_opening": true,
+    "execution": "first_hourly_check_after_due_when_tool_permits",
+    "opening_template": "templates/message_motivation.md",
+    "opening_template_version": "FINAL_VALIDATED_2026_09_16",
     "follow_up_1": "2_business_days_after_opening_confirmed",
-    "follow_up_2": "2_business_days_after_follow_up_1_confirmed",
+    "follow_up_2": "2_business_days_after_follow_up_1_actually_confirmed",
     "third_follow_up": false,
-    "stop_on_human_reply_across_channels": true
+    "stop_on_human_reply_across_channels": true,
+    "continue_existing_sequences_after_initial_contact_deadline": true,
+    "messages_excluded_from_invitation_quota": true
   },
   "priority": [
     "human_replies_and_interviews",
@@ -44,6 +57,12 @@
     "blank_email_invitations"
   ],
   "retired_automations": [
+    {
+      "id": "6aa3b0916ed4819195e7d575d189e5a4",
+      "title": "Contrôle LinkedIn horaire",
+      "enabled": false,
+      "reason": "REPLACED_BY_6aaa837153108191a214f345a13aba6a"
+    },
     {
       "id": "6aa3bce9e81081919c2e1080572fba48",
       "title": "Ancien préflight LinkedIn retiré",
@@ -66,13 +85,19 @@
       "AUTHENTICATION_REQUIRED",
       "AMBIGUOUS_RECIPIENT",
       "UNCERTAIN_SEND",
-      "PERSISTENCE_FAILURE"
-    ]
+      "PERSISTENCE_FAILURE",
+      "BLOCKED_STATE_READ",
+      "BLOCKED_LINKEDIN_CAPABILITY"
+    ],
+    "required_confirmation_status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+    "never_bypass_actual_tool_confirmation": true,
+    "never_clear_actual_blocker_without_new_evidence": true,
+    "empty_fetch_file_fallback": "GitHub.fetch on the same Contents URL with ref=main; read the complete returned resource"
   },
   "refusal_thank_you": {
     "enabled": true,
     "template": "templates/refusal_thank_you.md",
-    "trigger": "EXPLICIT_HUMAN_REFUSAL_ONLY",
+    "trigger": "HUMAN_UNFAVORABLE_WITHOUT_REDIRECTION_UNDER_UNFAVORABLE_REPLY_2026_09_16",
     "priority_after_human_reply_classification": true,
     "same_thread": true,
     "no_subject": true,
@@ -80,8 +105,15 @@
     "stop_all_followups_first": true,
     "skip_on_do_not_contact": true,
     "skip_neutral_and_automated_replies": true,
+    "skip_redirections_and_already_handled_replies": true,
     "idempotency_key": "contact_id+linkedin+refusal_thanks+thread_id",
-    "scheduled_mode": "READ_CLASSIFY_PREPARE",
+    "scheduled_mode": "EXECUTE_VALIDATED_ACTIONS_WHEN_TOOL_PERMITS",
     "interactive_mode": "SEND_AFTER_LIVE_IDENTITY_THREAD_AND_DUPLICATE_CHECKS"
+  },
+  "validation": {
+    "configuration_update_confirmed": true,
+    "live_linkedin_browser_tested_in_this_correction": false,
+    "autonomous_send_end_to_end_verified": false,
+    "note": "No authenticated LinkedIn browser was available for an end-to-end send test during this interactive correction. The scheduled run must verify its actual tools, preserve real confirmation requirements and report any blocker. An enabled automation is not a proof of sending."
   }
 }
