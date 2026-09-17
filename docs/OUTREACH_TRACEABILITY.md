@@ -3980,3 +3980,12 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucune réponse envoyée.
 - Clé d’idempotence : `gmail|outside_campaign|1a0afaafcee38bfd|1a0afaafcee38bfd`.
 - Effet séquence : `NONE` ; compteurs de campagne inchangés.
+## GMAIL_WEBHOOK_20260917_160426 — message hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afae7869b3617:message_added`.
+- Message / fil : `1a0afae7869b3617` ; historique fournisseur : `9122480` ; observation : 2026-09-17T14:04:09.981899Z.
+- Expéditeur : `AlloVoisins Pro <info@allovoisins.com>` ; objet : demande de ménage par Najoua au Vésinet.
+- Classification : `HORS_CAMPAGNE`. Motif : alerte automatique sans lien avec une réponse ou un rebond de la campagne bancaire.
+- Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucune réponse envoyée.
+- Clé d’idempotence : `gmail|outside_campaign|1a0afae7869b3617|1a0afae7869b3617`.
+- Effet séquence : `NONE` ; compteurs de campagne inchangés.
