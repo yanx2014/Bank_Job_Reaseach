@@ -3362,3 +3362,8 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Message `1a0afba8c48f0fad` classé **hors campagne** : courriel promotionnel automatique d’UgenticAI concernant son sommet et ses offres.
 - Étiquette `Campagne/Hors campagne` appliquée et message marqué comme lu ; aucun lien ouvert et aucune réponse envoyée.
 - Effet campagne : aucun contact, rebond, réponse humaine, quota ou séquence modifié.
+## Contrôle Gmail — 17 septembre 2026 à 16 h 29
+
+- Message `1a0afc5643d9e52b` classé **hors campagne** : newsletter promotionnelle de la Librairie Martelle.
+- Étiquette `Campagne/Hors campagne` appliquée et message marqué comme lu ; aucune réponse envoyée.
+- Effet campagne : aucun contact, rebond, réponse humaine, quota ou séquence modifié.
