@@ -3463,3 +3463,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `51fd58010b7a38de8098b7da41b6c0cb54ae3dcd`.
+
+## Contrôle Gmail — 17 septembre 2026 à 17 h 57
+
+- Message Leboncoin « Disque SSD et autres biens les plus demandés 🔎 cette semaine » classé **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `9d6c420db317e09df17f97c056e158a3092fc3ea`.
