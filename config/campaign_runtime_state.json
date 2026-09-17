@@ -21611,38 +21611,71 @@
       }
     ],
     "interactive_preflight_last": {
-      "browser_authenticated_as": "Yann-Emmanuel Brou",
-      "captcha_or_platform_warning": false,
-      "checked_at": "2026-09-16T10:04:31+02:00",
-      "external_actions_taken": 0,
-      "invitations_held_for_email2": [
-        "BANK-319",
-        "BANK-329",
-        "BANK-326"
-      ],
-      "new_acceptances": 0,
-      "new_human_refusals": 0,
+      "authenticated": true,
+      "blocker": null,
+      "checked_at": "2026-09-17T12:14:44+02:00",
+      "mode": "READ_CLASSIFY_PREPARE",
+      "trace_id": "LINKEDIN_CONTROL_20260917_121444",
+      "policy_version": "2.0",
+      "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
       "new_human_replies": 0,
-      "ready_followups": [
-        "BANK-112",
-        "BANK-215",
-        "BANK-236"
+      "new_human_refusals": 0,
+      "new_acceptances": 0,
+      "new_non_campaign_connections": 0,
+      "due_followups_found": 4,
+      "due_followup_contact_ids": [
+        "BANK-206",
+        "BANK-213",
+        "BANK-175",
+        "BANK-235"
       ],
-      "ready_openings": [
-        "BANK-066",
-        "BANK-144",
-        "BANK-052"
+      "due_followups_status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+      "invitation_candidates_retained": 12,
+      "invitation_candidate_contact_ids": [
+        "BANK-398",
+        "BANK-397",
+        "BANK-392",
+        "BANK-387",
+        "BANK-385",
+        "BANK-382",
+        "BANK-381",
+        "BANK-379",
+        "BANK-373",
+        "BANK-386",
+        "BANK-394",
+        "BANK-399"
       ],
-      "recipient_url_thread_checks": {
-        "BANK-052": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
-        "BANK-066": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
-        "BANK-112": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY",
-        "BANK-144": "VERIFIED_FIRST_DEGREE_EMPTY_THREAD",
-        "BANK-215": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY",
-        "BANK-236": "VERIFIED_INITIAL_ONLY_NO_HUMAN_REPLY"
+      "invitation_candidate_names": [
+        "Younes CHIBOUB",
+        "Yannis BIDEAU",
+        "Stéphanie SALVIN",
+        "Rihab BAKKALI KASMI",
+        "Raphael Samama",
+        "Paulin kamhoua",
+        "Omayma BEN ABOUBOU",
+        "Nakani CAMARA",
+        "Melika KHELIL",
+        "Ricardo H.",
+        "Vanessa FONSECA",
+        "Zakaria El Jedoui"
+      ],
+      "already_pending_invitation_contact_ids": [],
+      "invitations_sent": 0,
+      "followups_sent": 0,
+      "external_actions_taken": 0,
+      "provider_evidence": {
+        "inbox": "Authenticated LinkedIn messaging checked: no new banking-campaign human reply.",
+        "recent_connections": "Recent connections checked: no new campaign acceptance needing an initial message; the campaign connections dated 15 September already have confirmed initial messages.",
+        "due_threads": "BANK-206, BANK-213, BANK-175 and BANK-235 opened live; each contains the confirmed initial message only, with no human reply and no FU1.",
+        "invitation_queue": "All 12 current double-bounce candidates were opened live on their exact stored profiles; each exposes a Connect action directly or in More, with no Pending state and no first-degree connection."
       },
-      "restriction": false,
-      "result": "READY_AWAITING_ACTION_TIME_CONFIRMATION"
+      "confirmation_required": {
+        "reason": "LinkedIn follow-up and invitation actions require action-time confirmation.",
+        "followups": 4,
+        "invitations": 12,
+        "status": "AWAITING_USER_CONFIRMATION"
+      },
+      "result": "NO_NEW_REPLY_OR_ACCEPTANCE_FOUR_FU1_AND_TWELVE_CURRENT_DOUBLE_BOUNCE_INVITATIONS_READY_AWAITING_CONFIRMATION"
     },
     "interactive_send_session": {
       "completed_at": "2026-09-16T10:15:35+02:00",
@@ -22232,7 +22265,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtBAAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwzAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       },
       {
         "added_at": "2026-09-17T11:56:54+02:00",
@@ -22243,7 +22285,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtAAAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwyAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       },
       {
         "added_at": "2026-09-17T11:56:54+02:00",
@@ -22254,7 +22305,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs-AAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwxAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       },
       {
         "added_at": "2026-09-17T11:56:54+02:00",
@@ -22265,7 +22325,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs_AAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwwAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       },
       {
         "added_at": "2026-09-17T11:56:54+02:00",
@@ -22276,7 +22345,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs9AAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwvAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       },
       {
         "added_at": "2026-09-17T11:56:54+02:00",
@@ -22287,7 +22365,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs8AAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwuAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       },
       {
         "added_at": "2026-09-17T11:56:54+02:00",
@@ -22298,7 +22385,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs7AAAAAA==",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwtAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       },
       {
         "added_at": "2026-09-17T11:56:54+02:00",
@@ -22309,7 +22405,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs6AAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwsAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       },
       {
         "added_at": "2026-09-17T11:56:54+02:00",
@@ -22320,7 +22425,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs5AAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwrAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       },
       {
         "added_at": "2026-09-17T11:40:00+02:00",
@@ -22331,7 +22445,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsyAAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwdAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       },
       {
         "added_at": "2026-09-17T11:40:00+02:00",
@@ -22342,7 +22465,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD_AAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwlAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       },
       {
         "added_at": "2026-09-17T11:40:00+02:00",
@@ -22353,7 +22485,16 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs4AAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwqAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED"
+        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "live_preflight": {
+          "checked_at": "2026-09-17T12:14:44+02:00",
+          "exact_profile_match": true,
+          "connection_action_available": true,
+          "already_pending": false,
+          "already_connected": false,
+          "external_action_taken": false,
+          "confirmation_required": true
+        }
       }
     ],
     "last_confirmed_invitations": [
@@ -22601,7 +22742,7 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-17T10:05:44+02:00",
+    "last_preflight_at": "2026-09-17T12:14:44+02:00",
     "last_preflight_result": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
     "last_reconciled_at": "2026-09-16T22:37:17+02:00",
     "last_reconciliation": {
@@ -22647,9 +22788,9 @@
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": null,
-      "checked_at": "2026-09-17T10:05:44+02:00",
+      "checked_at": "2026-09-17T12:14:44+02:00",
       "mode": "READ_CLASSIFY_PREPARE",
-      "trace_id": "LINKEDIN_CONTROL_20260917_100544",
+      "trace_id": "LINKEDIN_CONTROL_20260917_121444",
       "policy_version": "2.0",
       "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
       "new_human_replies": 0,
@@ -22666,40 +22807,50 @@
       "due_followups_status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
       "invitation_candidates_retained": 12,
       "invitation_candidate_contact_ids": [
-        "BANK-077",
-        "BANK-295",
-        "BANK-314",
-        "BANK-331",
-        "BANK-336",
-        "BANK-337",
-        "BANK-343",
-        "BANK-352",
-        "BANK-356",
-        "BANK-358",
-        "BANK-362",
-        "BANK-372"
+        "BANK-398",
+        "BANK-397",
+        "BANK-392",
+        "BANK-387",
+        "BANK-385",
+        "BANK-382",
+        "BANK-381",
+        "BANK-379",
+        "BANK-373",
+        "BANK-386",
+        "BANK-394",
+        "BANK-399"
       ],
-      "already_pending_invitation_contact_ids": [
-        "BANK-089",
-        "BANK-114",
-        "BANK-120"
+      "invitation_candidate_names": [
+        "Younes CHIBOUB",
+        "Yannis BIDEAU",
+        "Stéphanie SALVIN",
+        "Rihab BAKKALI KASMI",
+        "Raphael Samama",
+        "Paulin kamhoua",
+        "Omayma BEN ABOUBOU",
+        "Nakani CAMARA",
+        "Melika KHELIL",
+        "Ricardo H.",
+        "Vanessa FONSECA",
+        "Zakaria El Jedoui"
       ],
+      "already_pending_invitation_contact_ids": [],
       "invitations_sent": 0,
       "followups_sent": 0,
       "external_actions_taken": 0,
       "provider_evidence": {
-        "inbox": "No unread banking-campaign conversation; Dorian and Souhaib already reconciled.",
-        "recent_connections": "No campaign connection dated 16 or 17 September; latest campaign connections remain dated 15 September and initial messages already confirmed.",
-        "due_threads": "Exact four threads opened from stored thread IDs; only the confirmed initial message is present in each, with no human reply and no FU1.",
-        "invitation_queue": "Prior live proof retains 12 inviteable profiles and 3 already pending; BANK-077 was re-opened live and remains inviteable via Se connecter."
+        "inbox": "Authenticated LinkedIn messaging checked: no new banking-campaign human reply.",
+        "recent_connections": "Recent connections checked: no new campaign acceptance needing an initial message; the campaign connections dated 15 September already have confirmed initial messages.",
+        "due_threads": "BANK-206, BANK-213, BANK-175 and BANK-235 opened live; each contains the confirmed initial message only, with no human reply and no FU1.",
+        "invitation_queue": "All 12 current double-bounce candidates were opened live on their exact stored profiles; each exposes a Connect action directly or in More, with no Pending state and no first-degree connection."
       },
       "confirmation_required": {
-        "reason": "LinkedIn send and invitation actions are representational communications requiring action-time confirmation.",
+        "reason": "LinkedIn follow-up and invitation actions require action-time confirmation.",
         "followups": 4,
         "invitations": 12,
         "status": "AWAITING_USER_CONFIRMATION"
       },
-      "result": "NO_NEW_REPLY_OR_ACCEPTANCE_FOUR_FU1_AND_TWELVE_INVITATIONS_READY_AWAITING_CONFIRMATION"
+      "result": "NO_NEW_REPLY_OR_ACCEPTANCE_FOUR_FU1_AND_TWELVE_CURRENT_DOUBLE_BOUNCE_INVITATIONS_READY_AWAITING_CONFIRMATION"
     },
     "non_campaign_connections_observed": [
       {
@@ -22744,7 +22895,7 @@
         "prepared_message": "Bonjour Anouar,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T10:05:44+02:00",
+          "checked_at": "2026-09-17T12:14:44+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T16:32:00+02:00"
@@ -22768,7 +22919,7 @@
         "prepared_message": "Bonjour Divyanshu,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T10:05:44+02:00",
+          "checked_at": "2026-09-17T12:14:44+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T16:33:00+02:00"
@@ -22792,7 +22943,7 @@
         "prepared_message": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T10:05:44+02:00",
+          "checked_at": "2026-09-17T12:14:44+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T17:01:00+02:00"
@@ -22816,7 +22967,7 @@
         "prepared_message": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T10:05:44+02:00",
+          "checked_at": "2026-09-17T12:14:44+02:00",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T17:02:00+02:00"
@@ -25805,7 +25956,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 494
   },
-  "updated_at": "2026-09-17T12:04:56+02:00",
+  "updated_at": "2026-09-17T12:14:44+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
