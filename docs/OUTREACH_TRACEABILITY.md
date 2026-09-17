@@ -4382,3 +4382,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Report conservé : 4 ouvertures et 4 FU1 au prochain contrôle autorisé, le 18 septembre 2026 à 08 h 30.
 - Invitations : aucune nouvelle invitation autorisée après la limite du 17 septembre à 17 h 30.
 - Persistance : état `6e0215fe71b21e931e8bddd95a593f1d645aeff4`, métriques `5435a34b3c5cd7ac2c24a5266d66c9f9eea5b44e`.
+
+
+## Événement Gmail 1a0b0dc1d94f1318
+
+- Traité à : 2026-09-17T21:33:46+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0dc1d94f1318:message_added`
+- Message / fil : `1a0b0dc1d94f1318` / `1a0b0dc1d94f1318`
+- Historique fournisseur : `9124937`
+- Expéditeur : Token Terminal <hi@research.tokenterminal.com>
+- Objet : The tokenization platforms onboarding TradFi asset managers
+- Classification : **HORS_CAMPAGNE**
+- Motif : newsletter automatique consacrée aux plateformes de tokenisation, aux nouveaux actifs et aux mises à jour produit, sans lien avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b0dc1d94f1318|1a0b0dc1d94f1318`
+- Preuve fournisseur : message présent sous les libellés `SPAM`, `CATEGORY_UPDATES` et `UNREAD` avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré ; Spam conservé.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `fec06e281016623ad6ddaa721771fe3b127acff0`, métriques `5917e011684dadd68cc20cff324f4f154a7c5ab9`.
