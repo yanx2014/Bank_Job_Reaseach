@@ -3411,3 +3411,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Message `1a0afeb4fa34d143` classé **hors campagne** : notification automatique Meetup annonçant un événement WeRoad Afterwork.
 - Étiquette `Campagne/Hors campagne` appliquée et message marqué comme lu ; aucun email envoyé.
 - Effet campagne : aucun contact, rebond, réponse humaine, quota ou séquence modifié.
+
+
+## Contrôle LinkedIn — 17 septembre 2026 à 17 h 23
+
+- Capacité testée : session LinkedIn authentifiée, lecture des relations récentes et des fils exacts opérationnelle.
+- Nouvelle acceptation : **BANK-385 — Raphael Samama**. L’heure exacte n’est pas attestée ; première observation à 17 h 16, délai minimal à 17 h 26. L’ouverture est reportée au **18 septembre 2026 à 08 h 30**, car l’échéance tombe après le seuil quotidien de 17 h 20.
+- Ouvertures dues et vérifiées : **2** — BANK-381 Omayma BEN ABOUBOU et BANK-373 Melika KHELIL. Relations de premier niveau, fils vides, aucune réponse ni ouverture déjà envoyée.
+- FU1 dues et vérifiées : **4** — BANK-206 Anouar KOUROUT, BANK-213 Divyanshu Gupta, BANK-175 Mohamed YAKOUBOU et BANK-235 Sonia IMREK. Chaque fil exact contient uniquement le message initial.
+- Aucun nouveau retour humain, aucune nouvelle invitation due et aucun envoi effectué.
+- Les **2 ouvertures et 4 FU1** sont `AWAITING_REQUIRED_TOOL_CONFIRMATION`, conformément à la confirmation imposée au moment de l’action.
+- État persistant : commit `23c51ee6f6f7dca8b89308595848db89f9cb8853`.
