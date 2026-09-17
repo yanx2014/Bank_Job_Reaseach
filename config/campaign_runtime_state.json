@@ -1308,10 +1308,10 @@
     "thread_id": "1a094d0c02faaa32"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-17T04:47:41+02:00",
+    "checked_at": "2026-09-17T05:19:00+02:00",
     "policy_version": "2.0",
     "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
-    "trace_id": "EMAIL_FOLLOWUP_20260917_044741",
+    "trace_id": "EMAIL_FOLLOWUP_20260917_051900",
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
@@ -15843,6 +15843,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T05:12:19+02:00",
+  "updated_at": "2026-09-17T05:19:00+02:00",
   "version": "2.0"
 }
