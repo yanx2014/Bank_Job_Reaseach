@@ -3894,3 +3894,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Réponse, rebond, redirection ou modification de séquence : aucune.
 - État persistant : commit `44a9fbb75b6d33a50f384959bc81b63602e61b84`.
 
+## GMAIL_WEBHOOK_1a0af638935454c6
+
+- Événement observé le 17 septembre 2026 à 14:42:19 Europe/Paris ; classé à 14:42.
+- Compte : yannebrou@gmail.com.
+- Expéditeur : La Poste <laposte@info.laposte.fr>.
+- Objet : « Permis, études, budget : aidez votre enfant dans ses projets ».
+- Classification : `HORS_CAMPAGNE` (email promotionnel automatique sur des offres et conseils pour accompagner un enfant vers l’autonomie).
+- Déduplication : clé `gmail|outside_campaign|1a0af638935454c6|1a0af638935454c6`, absente avant traitement.
+- Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
+- Réponse, rebond, redirection ou modification de séquence : aucune.
+- État persistant : commit `bb64595a0a3835477b4c519bb968e0747992f7a0`.
+
