@@ -2925,3 +2925,18 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - 6 séquences email fermées et 6 contacts ajoutés à la file LinkedIn sans doublon.
 - Totaux Gmail du 17 septembre : 37 rebonds permanents, dont 36 sur Email 2.
 - Incident GitHub Actions 35195437388 : migration du modèle échouée (10 mots au lieu de 90–120); synchronisation, validation et génération non exécutées.
+
+
+<!-- FINISH_INITIAL_CONTACTS_METRICS_20260917_0930 -->
+## Session de premiers contacts — 17 septembre 2026, 09:30–09:45
+
+- Actions initiales confirmées dans la session : **25**.
+- Replis Email 2 après rebond permanent d’Email 1 : **2** — BANK-011, BANK-012.
+- Nouveaux contacts uniques : **23**.
+- Répartition des 23 nouveaux : **12 Email 1** et **11 Email 2 primaires**.
+- Cumul de la fenêtre 08:20–08:20 : **50 Gmail + 0 Outlook = 50** emails initiaux.
+- Composition cumulée : **15 Email 1 + 33 Email 2 primaires + 2 replis Email 2**.
+- Pièces jointes validées dans Envoyés : **50/50**.
+- Contacts uniques approchés : **469** ; contacts restant à approcher : **31**.
+- Capacité initiale restante : Gmail **0**, Outlook **50**, combinée **50**.
+- Les rebonds permanents déjà reçus restent comptés comme transmissions fournisseur et sont suivis séparément.
