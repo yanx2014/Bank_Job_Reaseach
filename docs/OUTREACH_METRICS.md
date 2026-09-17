@@ -3449,3 +3449,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Réponse humaine, rebond, redirection, file d’action ou effet sur les séquences : aucun.
 - Aucun email envoyé.
 - État persistant : commit `96962129885a5b8c4350e9cf48e6e702506d6180`.
+
+## Contrôle Gmail — 17 septembre 2026 à 17 h 48
+
+- Message Voyage-Langue « 🌴 3 séjours linguistiques au bord de l’eau » classé **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `d1bdcd7fe5482641c61ee0fcb9ee5a87d809c795`.
