@@ -3701,3 +3701,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `92a545c48c9a980d60de766ecb42f12be1415f7b`.
+
+
+## Contrôle Gmail — 18 septembre 2026 à 01 h 44
+
+- Message `1a0b1c13362f1624` : alerte automatique du site de recrutement Crédit Agricole annonçant plusieurs nouvelles offres.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `817285821727558fa34a77973e26e8be8351d9ce`.
