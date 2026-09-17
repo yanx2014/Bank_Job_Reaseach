@@ -17297,6 +17297,28 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-265",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "email": "hamza.ikni@bpce-si.fr",
+        "recipient": "hamza.ikni@bpce-si.fr",
+        "thread_id": "NEW_THREAD_PENDING",
+        "lock_key": "BANK-265|outlook|initial_email|NEW_THREAD_PENDING|hamza.ikni@bpce-si.fr",
+        "idempotency_key": "BANK-265|outlook|initial_email|NEW_THREAD_PENDING|hamza.ikni@bpce-si.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T08:30:00.000Z",
+        "lease_expires_at": "2026-09-17T08:50:00.000Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email1",
+        "variable2": "Hamza",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Groupe BPCE",
+        "identity_source": "https://www.linkedin.com/in/hamza-ikni-6575681a/details/experience/"
       }
     ],
     "key_fields": [
@@ -22036,7 +22058,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 469
   },
-  "updated_at": "2026-09-17T10:23:13.079+02:00",
+  "updated_at": "2026-09-17T10:30:00.000+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -22255,5 +22277,24 @@
     },
     "stop_reason": "GMAIL_PROVIDER_CAP_REACHED",
     "remaining_contacts_to_approach": 31
+  },
+  "finish_initial_contacts_20260917_1030_current": {
+    "status": "IN_PROGRESS",
+    "started_at": "2026-09-17T08:30:00Z",
+    "window_start": "2026-09-17T08:20:00+02:00",
+    "window_end": "2026-09-18T08:20:00+02:00",
+    "session_cap": 25,
+    "provider_before": {
+      "gmail_initial_confirmed": 50,
+      "outlook_initial_confirmed": 0,
+      "combined_initial_confirmed": 50
+    },
+    "pending_email2_fallbacks_ready": 0,
+    "selected_contact_ids": [
+      "BANK-265"
+    ],
+    "confirmed_contact_ids": [],
+    "current_action_key": "BANK-265|outlook|initial_email|NEW_THREAD_PENDING|hamza.ikni@bpce-si.fr",
+    "current_action_lease_expires_at": "2026-09-17T08:50:00.000Z"
   }
 }
