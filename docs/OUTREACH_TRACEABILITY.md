@@ -3377,3 +3377,13 @@ Tous les retours ci-dessous sont des DSN fournisseur explicites « adresse intro
 Hors campagne : 1a0ae1cf21ac587e (Liberty Webi) et 1a0ae1db761ade88 (CV-Library), sans effet de séquence.
 
 Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_reply : le lot initial a envoyé un email à BANK-115 et BANK-210 alors que leurs réponses humaines LinkedIn imposaient déjà un arrêt multicanal. Les envois ont rebondi ; des marqueurs terminaux tous canaux ont été persistés et aucune nouvelle action externe n’a été déclenchée.
+
+<!-- GMAIL_WEBHOOK_20260917_093113 -->
+## 2026-09-17 09:31 — Classification Gmail hors campagne
+
+- Message : `1a0ae469c3f451fa` ; fil : `1a0ae469c3f451fa` ; historique fournisseur : `9116719`.
+- Expéditeur : Journal du Net <actualite@ga.journaldunet.com>.
+- Objet : « Claude le destructeur, AIO & AI Mode vs éditeurs, Réussir sa Série A, Pubs créées par IA, Supply chain... ».
+- Classification : `HORS_CAMPAGNE` — newsletter automatique sans identité ni fil lié à la campagne bancaire.
+- Déduplication : clé `gmail|outside_campaign|1a0ae469c3f451fa|1a0ae469c3f451fa` absente avant insertion.
+- Effet : aucun arrêt ou démarrage de séquence ; aucun email, message LinkedIn ou invitation envoyé.
