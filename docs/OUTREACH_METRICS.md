@@ -3166,3 +3166,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Événements traités / hors campagne : **1 / 1**
 - Réponses humaines / rebonds / actions sortantes : **0 / 0 / 0**
 - Effet sur les séquences, quotas et file LinkedIn : **aucun**
+
+
+## Contrôle LinkedIn — 17 septembre 2026 à 12 h 14
+
+<!-- LINKEDIN_CONTROL_20260917_121444 -->
+
+- Session LinkedIn authentifiée ; aucune nouvelle réponse humaine de campagne et aucune nouvelle acceptation nécessitant un message initial.
+- **4 FU1 dues** restent éligibles après ouverture des fils : BANK-206, BANK-213, BANK-175 et BANK-235.
+- **12 invitations sans note** issues d’un échec permanent d’Email 1 puis d’Email 2 ont été vérifiées sur les profils exacts : action « Se connecter » disponible, aucune invitation déjà en attente et aucune relation existante.
+- Actions externes confirmées : **0**. Lot exact en attente de confirmation au moment de l’action : **4 FU1 + 12 invitations**.
