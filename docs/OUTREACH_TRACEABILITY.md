@@ -4224,3 +4224,18 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `a51754cc9441d2cfc0fb472902a0e6be00c20180`, métriques `6245833de545e0a914f0df88d13ea084d113aef2`.
+
+## GMAIL_WEBHOOK_20260917_182224_1a0b02cbcdf6d4fa
+
+- Traité à : 2026-09-17T18:22:24+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b02cbcdf6d4fa:message_added`
+- Message / fil : `1a0b02cbcdf6d4fa` / `1a0b02cbcdf6d4fa`
+- Historique fournisseur : `9124261`
+- Expéditeur : Le Débrief de L'Usine Nouvelle <usine-nouvelle@b2b.infopro-digital.com>
+- Objet : De généraliste à spécialiste : Sanofi fait le tri dans ses usines
+- Classification : **HORS_CAMPAGNE**
+- Motif : Newsletter automatique d’actualité industrielle de L’Usine Nouvelle, sans lien avec une réponse, une absence ou un rebond de la campagne de prospection bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b02cbcdf6d4fa|1a0b02cbcdf6d4fa`
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `3b2cfdb4c7947faa0a4bc5193a53b8f3b9fff1f6`, métriques `5ca18311cef77e5d5220f2b0cb9591170013e5f2`.
