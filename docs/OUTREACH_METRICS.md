@@ -2977,3 +2977,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Invitations LinkedIn prêtes sans note : **12**.
 - Invitations déjà en attente exclues : **3**.
 - Messages ou invitations envoyés pendant ce contrôle : **0**, en attente de confirmation au moment de l’action.
+
+
+### GMAIL_WEBHOOK_20260917_104017_GUESS_OUTSIDE
+
+- Messages classés : **1 hors campagne**.
+- Nature : newsletter promotionnelle GUESS.
+- Réponses humaines, rebonds et actions de campagne : **0**.
