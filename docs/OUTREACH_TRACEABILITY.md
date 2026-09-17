@@ -4433,3 +4433,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré ; Spam conservé.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `88da32db4edb0b6b7bf158f5f8f5dfd552df3a23`, métriques `0be1c6b2f6ddc7dc672e63bb6a1b6439cfa5fcd4`.
+
+
+## Événement Gmail 1a0b0e88a430b2c0
+
+- Traité à : 2026-09-17T21:47:52+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0e88a430b2c0:message_added`
+- Message / fil : `1a0b0e88a430b2c0` / `1a0b0e88a430b2c0`
+- Historique fournisseur : `9125104`
+- Expéditeur : CBS Sports Staff <contact@email.cbssports.com>
+- Objet : What to watch Thursday: Lions face Bills on Thursday Night Football, MLB + more best bets
+- Classification : **HORS_CAMPAGNE**
+- Motif : newsletter sportive automatique sur les programmes et paris du jour, sans lien avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b0e88a430b2c0|1a0b0e88a430b2c0`
+- Preuve fournisseur : message présent sous les libellés `INBOX`, `CATEGORY_UPDATES` et `UNREAD` avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `aac1e389eca68209e4fd46291730eeaa4d55aa29`, métriques `e698f862e8f60214df5ede1a49ce4c83838a600b`.
