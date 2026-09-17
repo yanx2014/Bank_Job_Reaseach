@@ -2869,3 +2869,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nature : newsletter promotionnelle automatique Coursera sur Coursera Plus et des parcours de formation.
 - Effet sur les séquences et les métriques de campagne : aucun.
 - Action externe : aucune.
+
+<!-- GMAIL_WEBHOOK_20260917_081437 -->
+## Événement Gmail — 17 septembre 2026 à 08 h 14
+
+- Message : `1a0ae006f096a357`.
+- Classification : `HORS_CAMPAGNE`.
+- Nature : alerte emploi automatique Glassdoor présentant de nouvelles offres à Paris.
+- Effet sur les séquences et les métriques de campagne : aucun.
+- Action externe : aucune.
