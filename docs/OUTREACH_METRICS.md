@@ -3039,3 +3039,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet sur les séquences et quotas : aucun
 - Message dédupliqué : `1a0aeb7272826770`
 
+
+
+<!-- OUTLOOK_RECONCILIATION_20260917_1140 -->
+### Retours Outlook — 17 septembre 2026, 11:40
+
+- Rebonds permanents nouveaux : **15** — Email 1 : **12**, Email 2 : **3**.
+- Rejet indéterminé : **1** — 554 5.7.1 Access denied.
+- Absence automatique sans date : **1**.
+- Replis Email 2 prêts : **9** ; revue requise : **3**.
+- Compteurs initiaux avant nouveaux replis : **50 Gmail + 25 Outlook = 75**.
