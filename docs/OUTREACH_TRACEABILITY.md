@@ -3117,3 +3117,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Invitations : les douze candidats autorisés après double rebond restent en file, sans envoi et sans réintégration des trois invitations déjà en attente.
 - Action externe : aucune.
 - Persistance : état `be2a3dcb8270fcb3e86d47deda8a80d3704b263e` ; métriques `8d3521d34a86ab72036d7ddd32028b7a444b6460`.
+
+
+<!-- GMAIL_WEBHOOK_1A0ACF03FF3FE28F -->
+### 2026-09-17 03:17:18 Europe/Paris — Gmail `1a0acf03ff3fe28f`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acf03ff3fe28f:message_added`.
+- Fil : `1a0acf03ff3fe28f` ; historique fournisseur : `9114181` ; observé à `2026-09-17T01:17:08.895890Z`.
+- Expéditeur : `topg@therealworldjoin.co` ; objet : « Violin Day ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0acf03ff3fe28f|1a0acf03ff3fe28f`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; newsletter automatique Andrew Tate / The Real World distribuée par Listmonk et classée Updates/Spam, sans identité, fil ni retour lié à la campagne bancaire.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
+- Persistance : état `26438b20e4d82de533fa5661974459aa168bc68f` ; métriques `760fc121aec7966afc3e990eb75ad6d1e9e9b962`.
