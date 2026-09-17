@@ -1490,8 +1490,8 @@
       "outlook": 26,
       "combined": 76
     },
-    "reconciled_at": "2026-09-17T08:50:31Z",
-    "reconciliation_note": "50 Gmail initial actions confirmed in Sent during the 08:20–08:20 window: 15 Email 1, 33 Email 2 primary, 2 Email 2 fallbacks. Outlook initial actions: 0. All 50 have the validated CV attachment."
+    "reconciled_at": "2026-09-17T08:51:00Z",
+    "reconciliation_note": "75 unique initial actions confirmed in the 08:20–08:20 window: Gmail 50, Outlook 25. Composition: 36 Email 1, 37 Email 2 primary, 2 Email 2 fallback. Provider copies: 76 because one Outlook duplicate copy for BANK-265 was detected and excluded from unique initial quotas."
   },
   "email_invalid_addresses": [
     {
@@ -23606,7 +23606,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 494
   },
-  "updated_at": "2026-09-17T08:50:31Z",
+  "updated_at": "2026-09-17T10:51:00+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -23827,7 +23827,7 @@
     "remaining_contacts_to_approach": 31
   },
   "finish_initial_contacts_20260917_1030_current": {
-    "status": "IN_PROGRESS_AFTER_FULL_PROVIDER_RECONCILIATION",
+    "status": "COMPLETED_NEW_INITIAL_LIMIT_25",
     "started_at": "2026-09-17T08:30:00Z",
     "window_start": "2026-09-17T08:20:00+02:00",
     "window_end": "2026-09-18T08:20:00+02:00",
@@ -23908,6 +23908,19 @@
       "sent_at": "2026-09-17T08:50:31Z",
       "attachment_verified": true,
       "result": "SENT_CONFIRMED"
-    }
+    },
+    "completed_at": "2026-09-17T10:51:00+02:00",
+    "duplicate_copies_excluded_from_unique_initial_quota": 1,
+    "provider_after": {
+      "gmail_unique_initials": 50,
+      "outlook_unique_initials": 25,
+      "combined_unique_initials": 75,
+      "outlook_provider_copies": 26,
+      "combined_provider_copies": 76,
+      "outlook_exact_subject_messages": 26,
+      "outlook_exact_subject_with_attachment": 26
+    },
+    "remaining_contacts_to_approach": 6,
+    "stop_reason": "SESSION_NEW_INITIAL_LIMIT_25_REACHED"
   }
 }
