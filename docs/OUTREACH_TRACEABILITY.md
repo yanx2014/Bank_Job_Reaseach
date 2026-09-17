@@ -3951,3 +3951,12 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Invitations : le profil exact de BANK-386 — Ricardo H. affiche « En attente ». La file préparée du jour est donc entièrement réconciliée à 12 invitations confirmées, sans heure exacte inventée et sans action externe pendant ce contrôle.
 - FU1 dues inchangées : BANK-206, BANK-213, BANK-175 et BANK-235. Aucune FU1 envoyée ; validation au moment de l’action toujours requise.
 - Résultat : `NO_NEW_REPLY_OR_ACCEPTANCE_FINAL_INVITATION_PROVIDER_CONFIRMED_FOUR_FU1_REMAIN_AWAITING_CONFIRMATION`.
+## GMAIL_WEBHOOK_20260917_154116 — message hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0af995a2846eb7:message_added`.
+- Message / fil : `1a0af995a2846eb7` ; historique fournisseur : `9122320` ; observation : 2026-09-17T13:41:05.569032Z.
+- Expéditeur : `"Impôts Gouv" <help@gouvs-noreply.help>` ; objet : `RAPPELS : BROU YANN EMMANUEL – Dispositif d'aide au rouleur, clôture le 30 septembre 2026`.
+- Classification : `HORS_CAMPAGNE`. Motif : courriel indésirable usurpant l’administration fiscale, déjà placé dans le spam par Gmail, provenant du domaine non officiel `gouvs-noreply.help`.
+- Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucun lien ouvert, aucune réponse ni autre action sortante.
+- Clé d’idempotence : `gmail|outside_campaign|1a0af995a2846eb7|1a0af995a2846eb7`.
+- Effet séquence : `NONE` ; compteurs de campagne inchangés.
