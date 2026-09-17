@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9121405",
-    "gmail_last_processed_message_id": "1a0af26b2a7e5613",
+    "gmail_last_processed_history_id": "9121520",
+    "gmail_last_processed_message_id": "1a0af3030f659ac1",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfECAAAA",
     "outlook_last_processed_received_at": "2026-09-17T10:54:53Z"
@@ -4369,11 +4369,11 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T13:36:00+02:00",
+    "checked_at": "2026-09-17T13:46:26+02:00",
     "event_count": 1,
-    "latest_message_id": "1a0af26b2a7e5613",
-    "latest_thread_id": "1a0af26b2a7e5613",
-    "latest_source_history_id": "9121405",
+    "latest_message_id": "1a0af3030f659ac1",
+    "latest_thread_id": "1a0af3030f659ac1",
+    "latest_source_history_id": "9121520",
     "permanent_bounces": 0,
     "outside_campaign": 1,
     "human_replies": 0
@@ -8918,16 +8918,35 @@
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
       "marked_read": true
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T13:46:26+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0af3030f659ac1:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0af3030f659ac1|1a0af3030f659ac1",
+      "message_id": "1a0af3030f659ac1",
+      "thread_id": "1a0af3030f659ac1",
+      "observed_at": "2026-09-17T11:46:13.621534Z",
+      "source_history_id": "9121520",
+      "provider_history_id": "9121520",
+      "reason": "Email automatique de The Guardian annonçant la désinscription prochaine de newsletters, sans lien avec la campagne bancaire.",
+      "sender": "The Guardian <info@editorial.theguardian.com>",
+      "subject": "Reminder: Yann e, we will unsubscribe you soon",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T13:36:00+02:00",
+    "checked_at": "2026-09-17T13:46:26+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0af26b2a7e5613:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0af3030f659ac1:message_added",
     "manual_action_required": false,
-    "message_id": "1a0af26b2a7e5613",
+    "message_id": "1a0af3030f659ac1",
     "result": "CLASSIFIED_LABELED_AND_PERSISTED",
-    "thread_id": "1a0af26b2a7e5613",
+    "thread_id": "1a0af3030f659ac1",
     "summary": {
       "events": 1,
       "permanent_bounces": 0,
@@ -26589,7 +26608,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 494
   },
-  "updated_at": "2026-09-17T13:36:00+02:00",
+  "updated_at": "2026-09-17T13:46:26+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
