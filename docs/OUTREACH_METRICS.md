@@ -2899,3 +2899,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nouveaux contacts ajoutés à la file LinkedIn, sans doublon : **12** — BANK-220, BANK-223, BANK-225, BANK-226, BANK-227, BANK-229, BANK-230, BANK-232, BANK-233, BANK-243, BANK-248 et BANK-250.
 - Contacts déjà engagés sur LinkedIn, sans nouvelle invitation : **5** — BANK-206, BANK-213, BANK-218, BANK-235 et BANK-173.
 - Incident multicanal détecté : **2 emails envoyés malgré une réponse humaine LinkedIn antérieure** (BANK-115 et BANK-210). Arrêt total désormais persisté ; aucune nouvelle action externe effectuée par ce classement.
+
+<!-- GMAIL_WEBHOOK_20260917_093113 -->
+## Événement Gmail — 17 septembre 2026 à 09 h 31
+
+- Message : `1a0ae469c3f451fa`.
+- Classification : `HORS_CAMPAGNE`.
+- Nature : newsletter éditoriale automatique Journal du Net.
+- Effet sur les séquences et les métriques de campagne : aucun.
+- Action externe : aucune.
