@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9114764",
-    "gmail_last_processed_message_id": "1a0ae006f096a357",
+    "gmail_last_processed_history_id": "9114868",
+    "gmail_last_processed_message_id": "1a0ae021b87697b9",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD3AAAA",
     "outlook_last_processed_received_at": "2026-09-17T01:07:12Z"
@@ -3045,50 +3045,50 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-17T08:14:37+02:00",
+    "checked_at": "2026-09-17T08:16:37+02:00",
     "cursor_advanced_to": {
-      "history_id": "9114764",
-      "message_id": "1a0ae006f096a357"
+      "history_id": "9114868",
+      "message_id": "1a0ae021b87697b9"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae006f096a357:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae021b87697b9:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9114764",
-        "message_id": "1a0ae006f096a357",
-        "reason": "Alerte emploi automatique Glassdoor présentant de nouvelles offres à Paris, sans identité, fil ni réponse liée à la campagne bancaire.",
-        "sender": "Emplois Glassdoor <noreply@glassdoor.com>",
-        "source_history_id": "9114764",
-        "subject": "Nouveaux emplois pour Paris. Postulez maintenant.",
-        "thread_id": "1a0ae006f096a357"
+        "history_id": "9114868",
+        "message_id": "1a0ae021b87697b9",
+        "reason": "Newsletter promotionnelle automatique Ornikar sur une offre de rentrée pour le permis de conduire, sans identité, fil ni réponse liée à la campagne bancaire.",
+        "sender": "L'auto-école Ornikar <info@conduite.ornikar.com>",
+        "source_history_id": "9114868",
+        "subject": "Ce soir à minuit : fin de l'offre de rentrée⚡️",
+        "thread_id": "1a0ae021b87697b9"
       }
     ],
     "history_ids": [
-      "9114764"
+      "9114868"
     ],
     "message_ids": [
-      "1a0ae006f096a357"
+      "1a0ae021b87697b9"
     ],
     "metrics_effect": "NONE",
     "note": "Le message a été récupéré intégralement dans Gmail et classé hors campagne. Aucun lien ouvert, aucune réponse envoyée et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-17T06:14:26.398503Z",
+    "observed_at": "2026-09-17T06:16:16.146552Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
     "sequence_effect": "NONE",
     "thread_ids": [
-      "1a0ae006f096a357"
+      "1a0ae021b87697b9"
     ],
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
     "classification": "HORS_CAMPAGNE",
-    "classified_at": "2026-09-17T08:14:37+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae006f096a357:message_added",
-    "message_id": "1a0ae006f096a357",
-    "thread_id": "1a0ae006f096a357"
+    "classified_at": "2026-09-17T08:16:37+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae021b87697b9:message_added",
+    "message_id": "1a0ae021b87697b9",
+    "thread_id": "1a0ae021b87697b9"
   },
   "gmail_returns_processed": [
     {
@@ -5613,16 +5613,32 @@
       "source_history_id": "9114764",
       "subject": "Nouveaux emplois pour Paris. Postulez maintenant.",
       "thread_id": "1a0ae006f096a357"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T08:16:37+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae021b87697b9:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ae021b87697b9|1a0ae021b87697b9",
+      "message_id": "1a0ae021b87697b9",
+      "observed_at": "2026-09-17T06:16:16.146552Z",
+      "provider_history_id": "9114868",
+      "reason": "Newsletter promotionnelle automatique Ornikar sur une offre de rentrée pour le permis de conduire, sans identité, fil ni réponse liée à la campagne bancaire.",
+      "sender": "L'auto-école Ornikar <info@conduite.ornikar.com>",
+      "sequence_effect": "NONE",
+      "source_history_id": "9114868",
+      "subject": "Ce soir à minuit : fin de l'offre de rentrée⚡️",
+      "thread_id": "1a0ae021b87697b9"
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T08:14:37+02:00",
+    "checked_at": "2026-09-17T08:16:37+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae006f096a357:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae021b87697b9:message_added",
     "manual_action_required": false,
-    "message_id": "1a0ae006f096a357",
+    "message_id": "1a0ae021b87697b9",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0ae006f096a357"
+    "thread_id": "1a0ae021b87697b9"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -15987,6 +16003,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T08:14:37+02:00",
+  "updated_at": "2026-09-17T08:16:37+02:00",
   "version": "2.0"
 }
