@@ -2908,3 +2908,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nature : newsletter éditoriale automatique Journal du Net.
 - Effet sur les séquences et les métriques de campagne : aucun.
 - Action externe : aucune.
+
+<!-- GMAIL_WEBHOOK_20260917_093320_EMAIL2_BOUNCES_BANK011_012 -->
+## Gmail — deux rebonds permanents Email 2, 17 septembre 2026 à 09 h 33
+
+- Rebonds permanents Email 2 : **2** — BANK-011 et BANK-012.
+- Séquences email fermées : **2**.
+- Nouvel ajout à la file LinkedIn sans doublon : **1** — BANK-011, avec vérification de profil requise.
+- Séquence LinkedIn déjà engagée : **1** — BANK-012, aucune nouvelle invitation créée.
+- Actions externes déclenchées par le classement : aucune.
