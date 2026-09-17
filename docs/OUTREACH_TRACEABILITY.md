@@ -3461,3 +3461,12 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Preuves fournisseur : BANK-259 — 550 5.1.0 Address rejected; BANK-302 — 554 5.7.1 Recipient address rejected: Access denied; permanent fatal error.
 - Effet : Email 2 invalidé, séquence email fermée, file LinkedIn ouverte sans action externe.
 - Déduplication contact_id/message_id/thread_id/idempotence vérifiée avant écriture.
+
+
+### GMAIL_WEBHOOK_20260917_094621_SYNC_ALERT
+
+- Horodatage : 2026-09-17T09:46:21+02:00
+- Message Gmail : 1a0ae53d4a701783
+- Classification : HORS_CAMPAGNE (notification GitHub Actions).
+- Incident : github_actions|sync-csv-to-xlsx|run_35196072747; correction manuelle requise.
+- Action externe : aucune.
