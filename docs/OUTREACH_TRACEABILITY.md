@@ -3528,3 +3528,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Réconciliation finale : 50 Gmail + 25 Outlook = **75 emails initiaux uniques** ; 76 copies fournisseur en comptant la copie BANK-265.
 - Tous les 26 messages Outlook au nouvel objet possèdent une pièce jointe.
 - Contacts uniques approchés : **494** ; contacts restant à approcher : **6**.
+
+### GMAIL_WEBHOOK_20260917_110406_LEHIBOU_OUTSIDE
+- Horodatage : 2026-09-17T11:04:06+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae9a6b380bfc9:message_added`
+- Message / fil / history : `1a0ae9a6b380bfc9` / `1a0ae9a6b380bfc9` / `9118364`
+- Expéditeur : LeHibou 🦉 <p.totain@lehibou.com>
+- Objet : Votre invitation personnelle à notre prochain Afterwork en compagnie de nos partenaires
+- Classification : `HORS_CAMPAGNE` — invitation marketing automatisée à un afterwork partenaires, sans lien avec la campagne bancaire.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet séquence : aucun ; aucune réponse, relance, invalidation d’adresse ou mise en file LinkedIn.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ae9a6b380bfc9|1a0ae9a6b380bfc9`.
+
