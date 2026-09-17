@@ -3259,3 +3259,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
 - Commit état : `fab986a8fbd66dd4f086835c04e7a935a7754626` ; blob : `2bb778fc39d602d3fad8f3c26927ec10ce12088b`.
 - Commit métriques : `03e25abe4913961b49b0944d16d5210c1bce7098` ; blob : `3db1756eb7641d38d6e1859aa77f22608437ee5b`.
+
+<!-- GMAIL_WEBHOOK_20260917_074225 -->
+## 2026-09-17 07:42 Europe/Paris — webhook Gmail hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ade2fdd38ca55:message_added`.
+- Message et fil : `1a0ade2fdd38ca55` ; historique fournisseur : `9114557`.
+- Expéditeur : `Tekkit <contact-tekkit@tekkit.io>`.
+- Objet : « L'actualité de votre métier sur Tekkit cette semaine ».
+- Preuve fournisseur : newsletter hebdomadaire automatique Tekkit, classée `CATEGORY_UPDATES` par Gmail, sans rapport avec un fil de la campagne bancaire.
+- Classification : `HORS_CAMPAGNE`.
+- Déduplication : événement, message, fil et clé `gmail|outside_campaign|1a0ade2fdd38ca55|1a0ade2fdd38ca55` absents avant écriture.
+- Aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
+- Commit état : `0b2c1e909ade07531f4fd5a66cdb9bf837cb8ba1` ; blob : `be014b409e57658b0531c130a4d2600bf9b69d67`.
+- Commit métriques : `8664c80f8fbf664e08b5769e9a42e46c8a20c7ff` ; blob : `2d31596d62a4cc4f531b2e758f3513698c03982c`.
