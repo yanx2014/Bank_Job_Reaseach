@@ -3404,3 +3404,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Échec confirmé sur le run [35236624664](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35236624664) : `ID 1: corps de 10 mots, attendu entre 90 et 120`.
 - Incident identique au blocage déjà ouvert : preuve ajoutée sans nouvelle alerte utilisateur.
 - Effet campagne : aucun contact, rebond, réponse humaine, quota ou séquence modifié.
+
+<!-- GMAIL_WEBHOOK_20260917_171048_1a0afeb4fa34d143 -->
+## Contrôle Gmail — 17 septembre 2026 à 17 h 10
+
+- Message `1a0afeb4fa34d143` classé **hors campagne** : notification automatique Meetup annonçant un événement WeRoad Afterwork.
+- Étiquette `Campagne/Hors campagne` appliquée et message marqué comme lu ; aucun email envoyé.
+- Effet campagne : aucun contact, rebond, réponse humaine, quota ou séquence modifié.
