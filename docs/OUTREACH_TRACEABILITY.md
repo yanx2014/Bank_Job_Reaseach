@@ -3159,3 +3159,18 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Résultat : `NO_CHANGE_FOUR_FU1_AND_TWELVE_INVITATIONS_RETAINED_FOR_0830`.
 - Commit état : `9bbc552c3f9f0f8c1ab4a4fdf51a57a3a8d30939` ; blob : `8691954fed882bbe7c6ab48af95155342499d805`.
 - Commit métriques : `e475c01339ad5932d3d6cdc99c3be8c3690deb66` ; blob : `c9378dedd26b4998ae3bfe0ddc099b333f15deb7`.
+
+<!-- LINKEDIN_CONTROL_20260917_050944 -->
+## 2026-09-17 05:09 Europe/Paris — contrôle LinkedIn en lecture seule
+
+- Trace : `LINKEDIN_CONTROL_20260917_050944`.
+- Politique, état et modèles lus intégralement avant contrôle depuis `main`.
+- Session fournisseur authentifiée : Yann-Emmanuel Brou.
+- Messagerie non lue : aucune réponse nouvelle de la campagne ; aucun des quatre contacts à relancer n’apparaît parmi les non-lus.
+- Relations récentes : aucune acceptation datée du 16 ou du 17 septembre ; les plus récentes restent datées du 15 septembre et sont déjà classées.
+- Quatre FU1 restent dédupliquées et reportées au 17 septembre à 08:30 : BANK-206, BANK-213, BANK-175, BANK-235.
+- Douze invitations sans note restent dans la file autorisée et dédupliquée : BANK-077, BANK-295, BANK-314, BANK-331, BANK-336, BANK-337, BANK-343, BANK-352, BANK-356, BANK-358, BANK-362, BANK-372.
+- Aucune action externe : contrôle exécuté hors créneau d’action.
+- Résultat : `NO_CHANGE_FOUR_FU1_AND_TWELVE_INVITATIONS_RETAINED_FOR_0830`.
+- Commit état : `2d1933ae8fad5c92a0d4f3c8b4834b3243de6529` ; blob : `d6d6b5e70e39886f63c7d0eea870222e2a411bb6`.
+- Commit métriques : `866661a7b7118a9c2dd6d75ad10920b6a9a35cf3` ; blob : `9d09d820b354dcd8c33a56132b5b21c6d7ff6ead`.
