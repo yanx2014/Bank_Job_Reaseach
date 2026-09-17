@@ -3684,3 +3684,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Message dans Spam ; libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Déduplication historique respectée sur le fil ; aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `e5eb25855f00c9ff532330c790a69ed567f27d09`.
+
+## Contrôle LinkedIn — 18 septembre 2026 à 01 h 23
+
+- Capacité testée : session LinkedIn authentifiée disponible ; relations récentes, boîte de réception, quatre fils FU1 exacts et quatre composeurs d’ouverture contrôlés.
+- Nouveaux événements : **0** réponse humaine, **0** nouvelle acceptation de campagne, **0** nouveau refus.
+- Actions conservées pour 08 h 30 : **4 ouvertures** (BANK-381, BANK-373, BANK-385, BANK-399) et **4 FU1** (BANK-206, BANK-213, BANK-175, BANK-235).
+- Doublons évités : les quatre fils FU1 contiennent uniquement le message initial ; les quatre composeurs d’ouverture sont vides.
+- Aucun message ni invitation envoyé pendant l’arrêt quotidien ; prochain créneau autorisé le 18 septembre à 08 h 30.
+- Une reconnexion technique a suffi ; aucun CAPTCHA ni restriction de plateforme.
+- État persistant : `a090de0ef8b832d082987ee7540a70f6c5864243`.
