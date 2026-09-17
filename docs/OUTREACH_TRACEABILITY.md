@@ -4606,3 +4606,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Report conservé : 4 ouvertures et 4 FU1.
 - Incident technique : une expiration de session de contrôle, récupérée lors de la première reconnexion ; aucune perte d’état et aucun second essai requis.
 - Persistance : état `a090de0ef8b832d082987ee7540a70f6c5864243`, métriques `842dd851354a364c682d2cf5b14fde3c2daf33cf`.
+
+## Événement Gmail 1a0b1b6ba127f901
+
+- Traité à : `2026-09-18T01:32:39+02:00`.
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b1b6ba127f901:message_added`.
+- Message / fil : `1a0b1b6ba127f901` / `1a0b1b6ba127f901`.
+- History ID source : `9125925`.
+- Expéditeur : `LinkedIn <messages-noreply@linkedin.com>`.
+- Objet : `👤 You may know Pierre Monnet`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : notification automatique LinkedIn de suggestion de relation, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b1b6ba127f901|1a0b1b6ba127f901`.
+- Preuve fournisseur avant action : `INBOX`, `CATEGORY_SOCIAL`, `UNREAD`.
+- Action vérifiée : libellé `Campagne/Hors campagne` appliqué (`Label_5`) et `UNREAD` retiré ; état final `INBOX`, `CATEGORY_SOCIAL`, `Label_5`.
+- Effet de séquence : aucun ; aucune file créée ; aucun envoi.
+- Persistance : état `92a545c48c9a980d60de766ecb42f12be1415f7b`, métriques `614e86a64565709099349d0f5eecfcd15a4d0263`.
