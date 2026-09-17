@@ -2815,3 +2815,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nature : promotion commerciale automatique d’Apollo, classée Promotions par Gmail.
 - Effet sur les séquences et les métriques de campagne : aucun.
 - Action externe : aucune.
+
+<!-- GMAIL_WEBHOOK_20260917_064220 -->
+## Événement Gmail — 17 septembre 2026 à 06 h 42
+
+- Message : `1a0adabfd3321dc0`.
+- Classification : `HORS_CAMPAGNE`.
+- Nature : fraude usurpant UPS, déjà classée Updates/Spam par Gmail.
+- Effet sur les séquences et les métriques de campagne : aucun.
+- Action externe : aucune.
