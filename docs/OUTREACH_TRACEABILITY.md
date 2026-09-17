@@ -4060,3 +4060,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucun email envoyé.
 - Clé d’idempotence : `gmail|outside_campaign|1a0afeb4fa34d143|1a0afeb4fa34d143`.
 - Effet séquence : `NONE` ; compteurs de campagne inchangés.
+
+
+<!-- LINKEDIN_CONTROL_20260917_172305 -->
+## LINKEDIN_CONTROL_20260917_172305 — vérification fournisseur et préparation
+
+- Horodatage : 2026-09-17T17:23:05+02:00.
+- Sources relues intégralement sur `main` : politique canonique, amendement `FOLLOWUP_EXECUTION_2026_09_17`, état d’exécution, registre CSV et trois modèles LinkedIn/refus.
+- Capacité fournisseur : session LinkedIn authentifiée au nom de Yann-Emmanuel Brou ; pages Relations et Messagerie accessibles ; aucun CAPTCHA, avertissement, blocage ou reconnexion.
+- Messagerie : aucun nouveau retour humain de campagne ; seul un élément sponsorisé est non lu.
+- Nouvelle acceptation : BANK-385 — Raphael Samama, profil exact `https://www.linkedin.com/in/raphael-samama-3676a968/`, relation de premier niveau, composeur vide. `accepted_at` reste inconnu ; `first_observed_at=2026-09-17T17:16:25+02:00`, `eligible_at=2026-09-17T17:26:25+02:00`.
+- Report : BANK-385 est `DEFERRED_TO_NEXT_DAY_0830` au 18 septembre 2026, l’échéance minimale tombant après 17 h 20. Le message préparé reprend exactement le modèle final avec les faits vérifiés Raphael / transformation des processus bancaires / Crédit Agricole CIB.
+- Ouvertures dues : BANK-381 — Omayma BEN ABOUBOU et BANK-373 — Melika KHELIL. Profils exacts, relations de premier niveau, fils vides, aucune réponse humaine ni ouverture déjà confirmée.
+- FU1 dues : BANK-206, BANK-213, BANK-175 et BANK-235. Les quatre fils exacts ont été ouverts : chacun contient uniquement le message initial de Yann, sans réponse humaine et sans FU1.
+- Déduplication : BANK-ID, URL, relation, fil, historique et clés d’idempotence contrôlés ; aucun doublon à envoyer.
+- Action externe : **0**. Les 2 ouvertures et 4 FU1 sont `AWAITING_REQUIRED_TOOL_CONFIRMATION` ; la confirmation imposée par l’outil n’a pas été contournée.
+- Invitations : aucune nouvelle invitation due ; le lot précédent de 12 reste réconcilié.
+- Persistance : état mis à jour sans écraser la révision concurrente, commit `23c51ee6f6f7dca8b89308595848db89f9cb8853`.
