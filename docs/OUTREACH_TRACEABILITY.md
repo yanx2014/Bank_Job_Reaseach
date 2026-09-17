@@ -3649,3 +3649,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Fournisseur: Outlook; message: `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwxAAAA`
 - Pièce jointe vérifiée: `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`
 - Confirmation obtenue par réconciliation immédiate d’Envoyés; aucun renvoi.
+
+
+<!-- GMAIL_WEBHOOK_20260917_115137_SYNC_FAILURE -->
+## Gmail — sixième alerte d’échec CSV → Excel — 2026-09-17T11:51:37+02:00
+
+- Message `1a0aec5df003f052`, fil `1a0aec5df003f052`, history `9119183` ; classification `HORS_CAMPAGNE`.
+- Run [35207208059](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35207208059), commit `c7d77728d52e9f4cac1ae6ba203e0665bd319183`.
+- Cause confirmée : `ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120`.
+- Synchronisation CSV → Excel, validation et génération ignorées.
+- Gmail : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, un quota ou la file LinkedIn ; aucune réponse envoyée.
