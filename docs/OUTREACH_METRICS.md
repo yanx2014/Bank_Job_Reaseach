@@ -2748,3 +2748,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Actions externes : **0**, hors créneau d’action.
 - **4 FU1** restent dédupliquées pour 08 h 30 : BANK‑206, BANK‑213, BANK‑175 et BANK‑235.
 - **12 invitations** restent dans la file autorisée, sans envoi ni nouveau doublon.
+
+
+<!-- GMAIL_WEBHOOK_1A0ACF03FF3FE28F -->
+### Événement Gmail hors campagne — 17 septembre 2026 à 03 h 17
+
+- Newsletter automatique Andrew Tate / The Real World intitulée « Violin Day », classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
