@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9125885",
-    "gmail_last_processed_message_id": "1a0b18a271413840",
+    "gmail_last_processed_history_id": "9125925",
+    "gmail_last_processed_message_id": "1a0b1b6ba127f901",
     "linkedin_last_reconciled_at": "2026-09-18T01:23:52+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtEAAAA",
     "outlook_last_processed_received_at": "2026-09-17T19:08:26Z",
@@ -4916,12 +4916,12 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-18T00:43:57+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b18a271413840:message_added",
-    "message_id": "1a0b18a271413840",
-    "thread_id": "1a0b0e70d16a1936",
+    "checked_at": "2026-09-18T01:32:39+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b1b6ba127f901:message_added",
+    "message_id": "1a0b1b6ba127f901",
+    "thread_id": "1a0b1b6ba127f901",
     "classification": "HORS_CAMPAGNE",
-    "provider_history_id": "9125885",
+    "provider_history_id": "9125925",
     "result": "PROCESSED_CONFIRMED"
   },
   "gmail_returns_last_event": {
@@ -10779,15 +10779,38 @@
       ],
       "historical_thread_match": true,
       "historical_thread_message_id": "1a0b0e70d16a1936"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-18T01:32:39+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b1b6ba127f901:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b1b6ba127f901|1a0b1b6ba127f901",
+      "message_id": "1a0b1b6ba127f901",
+      "thread_id": "1a0b1b6ba127f901",
+      "observed_at": "2026-09-17T23:32:25.271377Z",
+      "source_history_id": "9125925",
+      "provider_history_id": "9125925",
+      "reason": "Notification automatique LinkedIn de suggestion de relation (« You may know Pierre Monnet »), sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sender": "LinkedIn <messages-noreply@linkedin.com>",
+      "subject": "👤 You may know Pierre Monnet",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "INBOX",
+        "CATEGORY_SOCIAL"
+      ]
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-18T00:43:57+02:00",
+    "checked_at": "2026-09-18T01:32:39+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b18a271413840:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b1b6ba127f901:message_added",
     "manual_action_required": false,
-    "message_id": "1a0b18a271413840",
-    "thread_id": "1a0b0e70d16a1936",
+    "message_id": "1a0b1b6ba127f901",
+    "thread_id": "1a0b1b6ba127f901",
     "result": "CLASSIFIED_LABELED_AND_PERSISTED",
     "summary": {
       "events": 1,
@@ -31947,7 +31970,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T01:23:52+02:00",
+  "updated_at": "2026-09-18T01:32:39+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
