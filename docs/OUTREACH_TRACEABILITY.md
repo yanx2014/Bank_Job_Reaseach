@@ -4496,3 +4496,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `1c0bc01ce6925e9f177b789cb810cb471cf75b81`, métriques `a9af41b5dcff21b8d038a7f4f81f2e6cd4159348`.
+
+## Événement Gmail 1a0b13075cd3c54d
+
+- Traité à : 2026-09-17T23:05:54+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b13075cd3c54d:message_added`
+- Message / fil : `1a0b13075cd3c54d` / `1a0b13075cd3c54d`
+- Historique fournisseur : `9125428`
+- Expéditeur : Jean & Jody <momentum@libertywebi.com>
+- Objet : re: ton appel avec Jean & Jody
+- Classification : **HORS_CAMPAGNE**
+- Motif : email promotionnel automatique envoyé via ActiveCampaign, sans lien avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b13075cd3c54d|1a0b13075cd3c54d`
+- Preuve fournisseur : message présent sous les libellés `SPAM`, `CATEGORY_PROMOTIONS` et `UNREAD` avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré ; Spam conservé.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `f09833f49cbecaf18fb12bd827bac7ff14234146`, métriques `05eb4cba24e69d7aadfd6ee0d516529ef10a86c3`.
