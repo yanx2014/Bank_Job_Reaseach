@@ -4077,3 +4077,17 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action externe : **0**. Les 2 ouvertures et 4 FU1 sont `AWAITING_REQUIRED_TOOL_CONFIRMATION` ; la confirmation imposée par l’outil n’a pas été contournée.
 - Invitations : aucune nouvelle invitation due ; le lot précédent de 12 reste réconcilié.
 - Persistance : état mis à jour sans écraser la révision concurrente, commit `23c51ee6f6f7dca8b89308595848db89f9cb8853`.
+
+
+<!-- GMAIL_WEBHOOK_20260917_173415_1a0afffd8e86ac2c -->
+## GMAIL_WEBHOOK_20260917_173415 — message hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afffd8e86ac2c:message_added`.
+- Message / fil : `1a0afffd8e86ac2c` ; historique fournisseur : `9123341` ; observation : 2026-09-17T15:33:02.847401Z.
+- Compte : `yannebrou@gmail.com`.
+- Expéditeur : `"DeepLearning.AI" <no-reply@m.learn.coursera.org>` ; objet : `Agentic AI is now on Coursera`.
+- Classification : `HORS_CAMPAGNE`. Motif : courriel promotionnel automatique annonçant un cours Coursera, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Déduplication : clé `gmail|outside_campaign|1a0afffd8e86ac2c|1a0afffd8e86ac2c`, absente avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et état non lu retiré. Aucun email envoyé.
+- Effet séquence : `NONE` ; files et compteurs de campagne inchangés.
+- État persistant : commit `a49096ce84b2845e604ef9aebe02a73fa8d55e14`.
