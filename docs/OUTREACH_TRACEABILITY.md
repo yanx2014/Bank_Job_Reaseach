@@ -3960,3 +3960,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucun lien ouvert, aucune réponse ni autre action sortante.
 - Clé d’idempotence : `gmail|outside_campaign|1a0af995a2846eb7|1a0af995a2846eb7`.
 - Effet séquence : `NONE` ; compteurs de campagne inchangés.
+
+
+<!-- OUTLOOK_RECONCILIATION_20260917_154501_INSEAD -->
+## Contrôle Outlook — 17 septembre 2026 à 15 h 45
+
+- Message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEDAAAA` classé `HORS_CAMPAGNE`.
+- Expéditeur : INSEAD Master in Management <mim.info@info.insead.edu>.
+- Objet : « Reminder: Finalise your INSEAD MIM application by 6 October ».
+- Nature : rappel marketing automatique relatif au Master in Management de l’INSEAD.
+- Effet sur les séquences, les relances et les quotas : aucun.
+- Réponse ou autre action externe : aucune.
