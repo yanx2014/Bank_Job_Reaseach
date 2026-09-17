@@ -3971,3 +3971,12 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Nature : rappel marketing automatique relatif au Master in Management de l’INSEAD.
 - Effet sur les séquences, les relances et les quotas : aucun.
 - Réponse ou autre action externe : aucune.
+## GMAIL_WEBHOOK_20260917_160038 — message hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afaafcee38bfd:message_added`.
+- Message / fil : `1a0afaafcee38bfd` ; historique fournisseur : `9122351` ; observation : 2026-09-17T14:00:23.329401Z.
+- Expéditeur : `GetProspect <support@getprospect.com>` ; objet : `Yann E, let's enrich your CSV file`.
+- Classification : `HORS_CAMPAGNE`. Motif : communication promotionnelle automatique relative à l’enrichissement d’un CSV, sans lien avec une réponse ou un rebond de la campagne bancaire.
+- Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucune réponse envoyée.
+- Clé d’idempotence : `gmail|outside_campaign|1a0afaafcee38bfd|1a0afaafcee38bfd`.
+- Effet séquence : `NONE` ; compteurs de campagne inchangés.
