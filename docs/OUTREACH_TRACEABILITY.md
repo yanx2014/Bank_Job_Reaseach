@@ -4622,3 +4622,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action vérifiée : libellé `Campagne/Hors campagne` appliqué (`Label_5`) et `UNREAD` retiré ; état final `INBOX`, `CATEGORY_SOCIAL`, `Label_5`.
 - Effet de séquence : aucun ; aucune file créée ; aucun envoi.
 - Persistance : état `92a545c48c9a980d60de766ecb42f12be1415f7b`, métriques `614e86a64565709099349d0f5eecfcd15a4d0263`.
+
+
+## Événement Gmail 1a0b1c13362f1624
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b1c13362f1624:message_added`
+- Message / fil : `1a0b1c13362f1624` / `1a0b1c13362f1624`
+- Historique source : `9126026`
+- Expéditeur : `Groupe Crédit Agricole <groupecreditagricole@profils.org>`
+- Objet : `Une nouvelle offre correspond à vos recherches`
+- Classification : `HORS_CAMPAGNE`
+- Motif : alerte automatique du site de recrutement Crédit Agricole annonçant plusieurs nouvelles offres, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b1c13362f1624|1a0b1c13362f1624`
+- Libellés avant : `UNREAD`, `CATEGORY_UPDATES`, `INBOX`
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `817285821727558fa34a77973e26e8be8351d9ce`
