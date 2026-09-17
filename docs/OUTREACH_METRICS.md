@@ -3176,3 +3176,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - **4 FU1 dues** restent éligibles après ouverture des fils : BANK-206, BANK-213, BANK-175 et BANK-235.
 - **12 invitations sans note** issues d’un échec permanent d’Email 1 puis d’Email 2 ont été vérifiées sur les profils exacts : action « Se connecter » disponible, aucune invitation déjà en attente et aucune relation existante.
 - Actions externes confirmées : **0**. Lot exact en attente de confirmation au moment de l’action : **4 FU1 + 12 invitations**.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 12 h 37
+
+<!-- GMAIL_EVENT_20260917_123730_1a0aef1216d7dd24 -->
+
+- 1 message examiné et classé **hors campagne** : newsletter promotionnelle Equimmox sur l’investissement immobilier.
+- Réponses humaines : **0** ; rebonds permanents ou temporaires : **0** ; file LinkedIn : **aucun changement**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu. Aucun email ni réponse automatique envoyé.
