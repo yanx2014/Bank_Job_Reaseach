@@ -1416,12 +1416,12 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "contact_id": "BANK-220",
-    "recipient": "jean.yves-eboua@bpce.fr",
+    "contact_id": "BANK-223",
+    "recipient": "joel.todomey-koukpaki@bpce.fr",
     "channel": "gmail",
-    "message_id": "1a0ae1b619751f7b",
-    "thread_id": "1a0ae1b619751f7b",
-    "sent_at": "2026-09-17T06:43:46.741Z",
+    "message_id": "1a0ae1b9378122b3",
+    "thread_id": "1a0ae1b9378122b3",
+    "sent_at": "2026-09-17T06:43:59.686Z",
     "attachment_verified": true,
     "result": "SENT_CONFIRMED"
   },
@@ -1474,16 +1474,16 @@
       "combined": 100,
       "source": "config/outreach_policy.json"
     },
-    "gmail_unique_initial_actions_confirmed": 9,
+    "gmail_unique_initial_actions_confirmed": 10,
     "outlook_unique_initial_actions_confirmed": 0,
-    "combined_unique_initial_actions_confirmed": 9,
+    "combined_unique_initial_actions_confirmed": 10,
     "email1_actions_confirmed": 2,
-    "email2_primary_actions_confirmed": 7,
+    "email2_primary_actions_confirmed": 8,
     "email2_fallback_actions_confirmed": 0,
     "provider_copies": {
-      "gmail": 9,
+      "gmail": 10,
       "outlook": 0,
-      "combined": 9
+      "combined": 10
     },
     "reconciled_at": "2026-09-17T06:40:15.845Z"
   },
@@ -9471,6 +9471,32 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-223",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "joel.todomey-koukpaki@bpce.fr",
+        "recipient": "joel.todomey-koukpaki@bpce.fr",
+        "lock_key": "BANK-223|gmail|initial_email|NEW_THREAD_PENDING|joel.todomey-koukpaki@bpce.fr",
+        "idempotency_key": "BANK-223|gmail|initial_email|NEW_THREAD_PENDING|joel.todomey-koukpaki@bpce.fr",
+        "thread_id": "1a0ae1b9378122b3",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T06:43:49.777Z",
+        "lease_expires_at": null,
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Joel",
+        "variable3": "la transformation des processus bancaires",
+        "variable6": "Groupe BPCE",
+        "sent_at": "2026-09-17T06:43:59.686Z",
+        "message_id": "1a0ae1b9378122b3",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "email_initial_locks": [
@@ -12599,10 +12625,10 @@
         "recipient": "joel.todomey-koukpaki@bpce.fr",
         "lock_key": "BANK-223|gmail|initial_email|NEW_THREAD_PENDING|joel.todomey-koukpaki@bpce.fr",
         "idempotency_key": "BANK-223|gmail|initial_email|NEW_THREAD_PENDING|joel.todomey-koukpaki@bpce.fr",
-        "thread_id": "NEW_THREAD_PENDING",
-        "status": "RESERVED",
+        "thread_id": "1a0ae1b9378122b3",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-17T06:43:49.777Z",
-        "lease_expires_at": "2026-09-17T06:58:49.777Z",
+        "lease_expires_at": null,
         "template_source": "templates/message_motivation.md#Email",
         "template_version": "FINAL_VALIDATED_2026-09-16",
         "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
@@ -12610,7 +12636,12 @@
         "email_source": "email2_primary",
         "variable2": "Joel",
         "variable3": "la transformation des processus bancaires",
-        "variable6": "Groupe BPCE"
+        "variable6": "Groupe BPCE",
+        "sent_at": "2026-09-17T06:43:59.686Z",
+        "message_id": "1a0ae1b9378122b3",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "key_fields": [
@@ -16456,16 +16487,16 @@
   "timezone": "Europe/Paris",
   "today": {
     "automatic_absences_confirmed": 0,
-    "contacts_remaining_to_approach": 70,
+    "contacts_remaining_to_approach": 69,
     "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 9,
-    "email_initial_actions_gmail": 9,
+    "email_initial_actions_combined": 10,
+    "email_initial_actions_gmail": 10,
     "email_initial_actions_outlook": 0,
     "email_initial_email1": 2,
     "email_initial_email2_fallback_after_email1_hard_bounce": 0,
-    "email_initial_email2_primary_when_email1_blank": 7,
+    "email_initial_email2_primary_when_email1_blank": 8,
     "email_outbound_total_gmail": 110,
     "email_outbound_total_outlook": 185,
     "gmail_email1_hard_bounces_confirmed": 1,
@@ -16486,15 +16517,15 @@
     "outlook_hard_bounces_confirmed": 0,
     "outlook_indeterminate_delivery_failures": 3,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 9,
-    "provider_initial_copies_gmail": 9,
+    "provider_initial_copies_combined": 10,
+    "provider_initial_copies_gmail": 10,
     "provider_initial_copies_outlook": 0,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
-    "unique_contacts_approached": 430
+    "unique_contacts_approached": 431
   },
-  "updated_at": "2026-09-17T06:43:49.777Z",
+  "updated_at": "2026-09-17T06:43:59.686Z",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -16507,7 +16538,7 @@
       "outlook": 0,
       "combined": 0
     },
-    "session_new_initials_confirmed": 9,
+    "session_new_initials_confirmed": 10,
     "selected_contact_ids": [
       "BANK-011",
       "BANK-012",
@@ -16529,19 +16560,20 @@
       "BANK-210",
       "BANK-213",
       "BANK-218",
-      "BANK-220"
+      "BANK-220",
+      "BANK-223"
     ],
     "skipped_provider_duplicates": [],
     "started_at": "2026-09-17T06:39:08.513Z",
-    "current_action_key": "BANK-223|gmail|initial_email|NEW_THREAD_PENDING|joel.todomey-koukpaki@bpce.fr",
-    "current_action_lease_expires_at": "2026-09-17T06:58:49.777Z",
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "last_initial_action": {
-      "contact_id": "BANK-220",
-      "recipient": "jean.yves-eboua@bpce.fr",
+      "contact_id": "BANK-223",
+      "recipient": "joel.todomey-koukpaki@bpce.fr",
       "channel": "gmail",
-      "message_id": "1a0ae1b619751f7b",
-      "thread_id": "1a0ae1b619751f7b",
-      "sent_at": "2026-09-17T06:43:46.741Z",
+      "message_id": "1a0ae1b9378122b3",
+      "thread_id": "1a0ae1b9378122b3",
+      "sent_at": "2026-09-17T06:43:59.686Z",
       "attachment_verified": true,
       "result": "SENT_CONFIRMED"
     }
