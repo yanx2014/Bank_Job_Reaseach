@@ -2998,3 +2998,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Pièces jointes Outlook au nouvel objet : **26/26**.
 - Contacts uniques approchés : **494** ; contacts restant à approcher : **6**.
 - Capacité unique restante : Gmail **0**, Outlook **25**, combinée **25**.
+
+### Gmail webhook — 2026-09-17 11:04:06 CEST — LeHibou
+- Événements traités : 1
+- Hors campagne : 1
+- Réponses humaines / redirections / absences automatiques : 0 / 0 / 0
+- Rebonds permanents / temporaires : 0 / 0
+- Réponses de courtoisie envoyées : 0
+- Nouveaux contacts LinkedIn en file : 0
+- Effet sur les séquences et quotas : aucun
+- Message dédupliqué : `1a0ae9a6b380bfc9`
+
