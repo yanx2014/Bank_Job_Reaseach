@@ -3540,3 +3540,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet séquence : aucun ; aucune réponse, relance, invalidation d’adresse ou mise en file LinkedIn.
 - Clé d’idempotence : `gmail|outside_campaign|1a0ae9a6b380bfc9|1a0ae9a6b380bfc9`.
 
+### GMAIL_WEBHOOK_20260917_110203_LEXIS_OUTSIDE
+- Horodatage : 2026-09-17T11:02:03+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae99b5501d01c:message_added`
+- Message / fil / history : `1a0ae99b5501d01c` / `1a0ae99b5501d01c` / `9118344`
+- Expéditeur : LexisNexis <information@communication.b2b-actualites.com>
+- Objet : Professionnels du droit : découvrez l’IA juridique qui va plus loin que la recherche
+- Classification : `HORS_CAMPAGNE` — newsletter commerciale sans lien avec la campagne bancaire.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet séquence : aucun.
+- Clé d’idempotence : `gmail|outside_campaign|1a0ae99b5501d01c|1a0ae99b5501d01c`.
+
