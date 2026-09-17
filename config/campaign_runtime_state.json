@@ -1416,14 +1416,14 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "at": "2026-09-16T09:20:09Z",
+    "contact_id": "BANK-011",
+    "recipient": "eve@bnpparibas.com",
+    "channel": "gmail",
+    "message_id": "1a0ae17c5e979a02",
+    "thread_id": "1a0ae17c5e979a02",
+    "sent_at": "2026-09-17T06:40:15.845Z",
     "attachment_verified": true,
-    "channel": "outlook",
-    "contact_id": "BANK-074",
-    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
-    "recipient": "fadoua.elhorfi@bnpparibas.com",
-    "result": "SENT_CONFIRMED",
-    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA"
+    "result": "SENT_CONFIRMED"
   },
   "email_initial_resume_last": {
     "checked_at": "2026-09-14T11:36:30Z",
@@ -1466,27 +1466,26 @@
     "run_id": "EMAIL-2026-09-14-SUPERVISED-RESUME"
   },
   "email_initial_window_current": {
+    "window_start": "2026-09-17T08:20:00+02:00",
+    "window_end": "2026-09-18T08:20:00+02:00",
     "active_limits": {
-      "combined": 200,
-      "gmail": 100,
-      "outlook": 100,
-      "source": "USER_AUTHORIZED_DOUBLE_QUOTA_2026_09_16"
+      "gmail": 50,
+      "outlook": 50,
+      "combined": 100,
+      "source": "config/outreach_policy.json"
     },
-    "combined_unique_initial_actions_confirmed": 199,
-    "email1_actions_confirmed": 130,
-    "email2_fallback_actions_confirmed": 18,
-    "email2_primary_actions_confirmed": 51,
-    "gmail_unique_initial_actions_confirmed": 99,
-    "outlook_unique_initial_actions_confirmed": 100,
+    "gmail_unique_initial_actions_confirmed": 1,
+    "outlook_unique_initial_actions_confirmed": 0,
+    "combined_unique_initial_actions_confirmed": 1,
+    "email1_actions_confirmed": 1,
+    "email2_primary_actions_confirmed": 0,
+    "email2_fallback_actions_confirmed": 0,
     "provider_copies": {
-      "combined": 284,
-      "gmail": 99,
-      "outlook": 185
+      "gmail": 1,
+      "outlook": 0,
+      "combined": 1
     },
-    "reconciled_at": "2026-09-16T16:43:55+02:00",
-    "reconciliation_note": "Outlook provider shows two distinct sent copies for each of 85 backend recipients; logical actions remain 85 and actual provider copies are 170 for that subset.",
-    "window_end": "2026-09-17T08:20:00+02:00",
-    "window_start": "2026-09-16T08:20:00+02:00"
+    "reconciled_at": "2026-09-17T06:40:15.845Z"
   },
   "email_invalid_addresses": [
     {
@@ -9238,6 +9237,32 @@
         "sequence_step": "email2_primary",
         "status": "SENT_CONFIRMED",
         "thread_id": "1a0a9c4a82ad3a9c"
+      },
+      {
+        "contact_id": "BANK-011",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "eve@bnpparibas.com",
+        "recipient": "eve@bnpparibas.com",
+        "lock_key": "BANK-011|gmail|initial_email|NEW_THREAD_PENDING|eve@bnpparibas.com",
+        "idempotency_key": "BANK-011|gmail|initial_email|NEW_THREAD_PENDING|eve@bnpparibas.com",
+        "thread_id": "1a0ae17c5e979a02",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T06:39:08.513Z",
+        "lease_expires_at": null,
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf",
+        "email_source": "email1",
+        "variable2": "Marie-Eve",
+        "variable3": "les processus de cartes commerciales et de cash management",
+        "variable6": "BNP Paribas",
+        "sent_at": "2026-09-17T06:40:15.845Z",
+        "message_id": "1a0ae17c5e979a02",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "email_initial_locks": [
@@ -12132,10 +12157,10 @@
         "recipient": "eve@bnpparibas.com",
         "lock_key": "BANK-011|gmail|initial_email|NEW_THREAD_PENDING|eve@bnpparibas.com",
         "idempotency_key": "BANK-011|gmail|initial_email|NEW_THREAD_PENDING|eve@bnpparibas.com",
-        "thread_id": "NEW_THREAD_PENDING",
-        "status": "RESERVED",
+        "thread_id": "1a0ae17c5e979a02",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-17T06:39:08.513Z",
-        "lease_expires_at": "2026-09-17T06:54:08.514Z",
+        "lease_expires_at": null,
         "template_source": "templates/message_motivation.md#Email",
         "template_version": "FINAL_VALIDATED_2026-09-16",
         "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
@@ -12143,7 +12168,12 @@
         "email_source": "email1",
         "variable2": "Marie-Eve",
         "variable3": "les processus de cartes commerciales et de cash management",
-        "variable6": "BNP Paribas"
+        "variable6": "BNP Paribas",
+        "sent_at": "2026-09-17T06:40:15.845Z",
+        "message_id": "1a0ae17c5e979a02",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "key_fields": [
@@ -15989,16 +16019,16 @@
   "timezone": "Europe/Paris",
   "today": {
     "automatic_absences_confirmed": 0,
-    "contacts_remaining_to_approach": 79,
-    "date": "2026-09-16",
+    "contacts_remaining_to_approach": 78,
+    "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 199,
-    "email_initial_actions_gmail": 99,
-    "email_initial_actions_outlook": 100,
-    "email_initial_email1": 130,
-    "email_initial_email2_fallback_after_email1_hard_bounce": 18,
-    "email_initial_email2_primary_when_email1_blank": 51,
+    "email_initial_actions_combined": 1,
+    "email_initial_actions_gmail": 1,
+    "email_initial_actions_outlook": 0,
+    "email_initial_email1": 1,
+    "email_initial_email2_fallback_after_email1_hard_bounce": 0,
+    "email_initial_email2_primary_when_email1_blank": 0,
     "email_outbound_total_gmail": 110,
     "email_outbound_total_outlook": 185,
     "gmail_email1_hard_bounces_confirmed": 1,
@@ -16019,15 +16049,15 @@
     "outlook_hard_bounces_confirmed": 0,
     "outlook_indeterminate_delivery_failures": 3,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 284,
-    "provider_initial_copies_gmail": 99,
-    "provider_initial_copies_outlook": 185,
+    "provider_initial_copies_combined": 1,
+    "provider_initial_copies_gmail": 1,
+    "provider_initial_copies_outlook": 0,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
-    "unique_contacts_approached": 421
+    "unique_contacts_approached": 422
   },
-  "updated_at": "2026-09-17T06:39:08.513Z",
+  "updated_at": "2026-09-17T06:40:15.845Z",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -16040,14 +16070,26 @@
       "outlook": 0,
       "combined": 0
     },
-    "session_new_initials_confirmed": 0,
+    "session_new_initials_confirmed": 1,
     "selected_contact_ids": [
       "BANK-011"
     ],
-    "confirmed_contact_ids": [],
+    "confirmed_contact_ids": [
+      "BANK-011"
+    ],
     "skipped_provider_duplicates": [],
     "started_at": "2026-09-17T06:39:08.513Z",
-    "current_action_key": "BANK-011|gmail|initial_email|NEW_THREAD_PENDING|eve@bnpparibas.com",
-    "current_action_lease_expires_at": "2026-09-17T06:54:08.514Z"
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
+    "last_initial_action": {
+      "contact_id": "BANK-011",
+      "recipient": "eve@bnpparibas.com",
+      "channel": "gmail",
+      "message_id": "1a0ae17c5e979a02",
+      "thread_id": "1a0ae17c5e979a02",
+      "sent_at": "2026-09-17T06:40:15.845Z",
+      "attachment_verified": true,
+      "result": "SENT_CONFIRMED"
+    }
   }
 }
