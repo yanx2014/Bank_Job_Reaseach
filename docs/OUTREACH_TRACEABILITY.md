@@ -4194,3 +4194,18 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `5cc17a3f6d0e8e7402cff0624f0c79f63f4cb117`, métriques `54f73138ce3e25e8ed57c5bf4c42730f2a75a293`.
+
+## GMAIL_WEBHOOK_20260917_181728_1a0b0286b25fc2dc
+
+- Traité à : 2026-09-17T18:17:28+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0286b25fc2dc:message_added`
+- Message / fil : `1a0b0286b25fc2dc` / `1a0b0286b25fc2dc`
+- Historique fournisseur : `9124056`
+- Expéditeur : TF1 + <actu@info.tf1.fr>
+- Objet : L'intégrale de la série phénomène est de retour sur TF1+
+- Classification : **HORS_CAMPAGNE**
+- Motif : Newsletter promotionnelle automatique de TF1+ présentant des programmes de divertissement, sans lien avec une réponse, une absence ou un rebond de la campagne de prospection bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b0286b25fc2dc|1a0b0286b25fc2dc`
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `938a1d4568f68d0f502b508e9742888bdeac3106`, métriques `ebd09405f5092336d2ef057197cd8d35c7cfeffd`.
