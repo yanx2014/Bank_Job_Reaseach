@@ -4049,3 +4049,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Incident déjà connu et inchangé ; notification utilisateur supprimée pour éviter une alerte répétitive.
 - Clé d’idempotence : `gmail|outside_campaign|1a0afdc65cc71f81|1a0afdc65cc71f81`.
 - Effet séquence : `NONE` ; compteurs de campagne inchangés.
+
+<!-- GMAIL_WEBHOOK_20260917_171048_1a0afeb4fa34d143 -->
+## GMAIL_WEBHOOK_20260917_171048 — message hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afeb4fa34d143:message_added`.
+- Message / fil : `1a0afeb4fa34d143` ; historique fournisseur : `9123222` ; observation : 2026-09-17T15:10:36.633525Z.
+- Expéditeur : `"WeMeet - 20/30/40 ans (Paris & Nord France)" <info@email.meetup.com>` ; objet : `📅 Programmé à l'instant:  WeRoad Afterwork : La Rentrée en Ville - Quartier Latin`.
+- Classification : `HORS_CAMPAGNE`. Motif : notification automatique Meetup annonçant un événement social, sans lien avec une réponse, une absence ou un rebond d’un contact.
+- Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucun email envoyé.
+- Clé d’idempotence : `gmail|outside_campaign|1a0afeb4fa34d143|1a0afeb4fa34d143`.
+- Effet séquence : `NONE` ; compteurs de campagne inchangés.
