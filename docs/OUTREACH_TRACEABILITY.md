@@ -3998,3 +3998,12 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucune réponse ou candidature envoyée.
 - Clé d’idempotence : `gmail|outside_campaign|1a0afb9ffb1981bd|1a0afb9ffb1981bd`.
 - Effet séquence : `NONE` ; compteurs de campagne inchangés.
+## GMAIL_WEBHOOK_20260917_161902 — message hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afba8c48f0fad:message_added`.
+- Message / fil : `1a0afba8c48f0fad` ; historique fournisseur : `9122648` ; observation : 2026-09-17T14:17:21.006372Z.
+- Expéditeur : `Anik Singal - UgenticAI <support@ugenticai.com>` ; objet : `Here’s what you missed at the UgenticAI Summit...`.
+- Classification : `HORS_CAMPAGNE`. Motif : communication promotionnelle automatique d’UgenticAI, sans lien avec une réponse ou un rebond de la campagne bancaire.
+- Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucune réponse envoyée.
+- Clé d’idempotence : `gmail|outside_campaign|1a0afba8c48f0fad|1a0afba8c48f0fad`.
+- Effet séquence : `NONE` ; compteurs de campagne inchangés.
