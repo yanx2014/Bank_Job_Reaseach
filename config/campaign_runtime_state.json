@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9114153",
-    "gmail_last_processed_message_id": "1a0acaa69b0aab4d",
+    "gmail_last_processed_history_id": "9114181",
+    "gmail_last_processed_message_id": "1a0acf03ff3fe28f",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsrAAAA",
     "outlook_last_processed_received_at": "2026-09-16T22:02:19Z"
@@ -3042,56 +3042,43 @@
   },
   "gmail_last_webhook_scan": {
     "already_processed": false,
-    "batch_event_count": 2,
+    "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-17T02:02:43+02:00",
+    "checked_at": "2026-09-17T03:17:18+02:00",
     "cursor_advanced_to": {
-      "history_id": "9114153",
-      "message_id": "1a0acaa69b0aab4d"
+      "history_id": "9114181",
+      "message_id": "1a0acf03ff3fe28f"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acaa1c23d0645:message_added",
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acaa69b0aab4d:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acf03ff3fe28f:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9114083",
-        "message_id": "1a0acaa1c23d0645",
-        "reason": "Annonce automatique Kaggle d’un concours de machine learning, classée Updates, sans identité, fil ni retour lié à la campagne bancaire.",
-        "sender": "no-reply@kaggle.com",
-        "source_history_id": "9114083",
-        "subject": "Competition Launch: Enveda CASMI 2026 - Molecule ID From Mass Spectra",
-        "thread_id": "1a0acaa1c23d0645"
-      },
-      {
-        "history_id": "9114153",
-        "message_id": "1a0acaa69b0aab4d",
-        "reason": "Email promotionnel automatique Liberty Webi proposant un appel commercial pour développer un business en ligne, classé Updates/Spam, sans identité, fil ni retour lié à la campagne bancaire.",
-        "sender": "momentum@libertywebi.com",
-        "source_history_id": "9114153",
-        "subject": "on recherche 20 motivés",
-        "thread_id": "1a0acaa69b0aab4d"
+        "history_id": "9114181",
+        "message_id": "1a0acf03ff3fe28f",
+        "reason": "Newsletter automatique Andrew Tate / The Real World, distribuée par Listmonk et classée Updates/Spam, sans identité, fil ni retour lié à la campagne bancaire.",
+        "sender": "topg@therealworldjoin.co",
+        "source_history_id": "9114181",
+        "subject": "Violin Day",
+        "thread_id": "1a0acf03ff3fe28f"
       }
     ],
     "history_ids": [
-      "9114083",
-      "9114153"
+      "9114181"
     ],
     "message_ids": [
-      "1a0acaa1c23d0645",
-      "1a0acaa69b0aab4d"
+      "1a0acf03ff3fe28f"
     ],
     "metrics_effect": "NONE",
-    "note": "Deux messages et leurs fils uniques récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-17T00:00:51.485520Z",
+    "note": "Le message et son fil unique ont été récupérés intégralement dans Gmail et classés hors campagne. Aucun message envoyé et aucune séquence ou métrique de campagne modifiée.",
+    "observed_at": "2026-09-17T01:17:08.895890Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
     "sequence_effect": "NONE",
     "thread_ids": [
-      "1a0acaa1c23d0645",
-      "1a0acaa69b0aab4d"
+      "1a0acf03ff3fe28f"
     ],
     "verification_links_clicked": false
   },
@@ -5449,16 +5436,32 @@
       "source_history_id": "9114153",
       "subject": "on recherche 20 motivés",
       "thread_id": "1a0acaa69b0aab4d"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T03:17:18+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acf03ff3fe28f:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0acf03ff3fe28f|1a0acf03ff3fe28f",
+      "message_id": "1a0acf03ff3fe28f",
+      "observed_at": "2026-09-17T01:17:08.895890Z",
+      "provider_history_id": "9114181",
+      "reason": "Newsletter automatique Andrew Tate / The Real World, distribuée par Listmonk et classée Updates/Spam, sans identité, fil ni retour lié à la campagne bancaire.",
+      "sender": "topg@therealworldjoin.co",
+      "sequence_effect": "NONE",
+      "source_history_id": "9114181",
+      "subject": "Violin Day",
+      "thread_id": "1a0acf03ff3fe28f"
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T02:02:43+02:00",
+    "checked_at": "2026-09-17T03:17:18+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acaa69b0aab4d:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acf03ff3fe28f:message_added",
     "manual_action_required": false,
-    "message_id": "1a0acaa69b0aab4d",
+    "message_id": "1a0acf03ff3fe28f",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0acaa69b0aab4d"
+    "thread_id": "1a0acf03ff3fe28f"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -15817,6 +15820,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T02:58:59+02:00",
+  "updated_at": "2026-09-17T03:17:18+02:00",
   "version": "2.0"
 }
