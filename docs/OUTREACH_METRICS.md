@@ -2824,3 +2824,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nature : fraude usurpant UPS, déjà classée Updates/Spam par Gmail.
 - Effet sur les séquences et les métriques de campagne : aucun.
 - Action externe : aucune.
+
+<!-- GMAIL_WEBHOOK_20260917_070527 -->
+## Événement Gmail — 17 septembre 2026 à 07 h 05
+
+- Message : `1a0adc1239e826b3`.
+- Classification : `HORS_CAMPAGNE`.
+- Nature : rappel d’entraînement automatique de Lumosity.
+- Effet sur les séquences et les métriques de campagne : aucun.
+- Action externe : aucune.
