@@ -3798,3 +3798,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Classification : `HORS_CAMPAGNE`. Motif : alerte automatique de services entre particuliers, sans relation avec les contacts ou séquences de la campagne bancaire.
 - Déduplication : clé `gmail|outside_campaign|1a0af0244e84e5e6|1a0af0244e84e5e6`, absente avant traitement.
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et libellé `UNREAD` retiré. Aucun message envoyé, aucune séquence arrêtée ou créée, aucune file LinkedIn modifiée.
+
+
+## Événement Gmail — 2026-09-17T12:59:44+02:00
+
+<!-- GMAIL_EVENT_20260917_125944_1a0af0583c926187 -->
+
+- Compte vérifié : `yannebrou@gmail.com`.
+- Message Gmail `1a0af0583c926187`, fil `1a0af0583c926187`, history ID `9121187` ; expéditeur Netflix `info@join.netflix.com` ; objet « The Gentlemen Season 2 is now here ».
+- Classification : `HORS_CAMPAGNE`. Motif : promotion automatique invitant à reprendre un abonnement Netflix, sans relation avec les contacts ou séquences de la campagne bancaire.
+- Déduplication : clé `gmail|outside_campaign|1a0af0583c926187|1a0af0583c926187`, absente avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et libellé `UNREAD` retiré. Aucun message envoyé, aucune séquence arrêtée ou créée, aucune file LinkedIn modifiée.
