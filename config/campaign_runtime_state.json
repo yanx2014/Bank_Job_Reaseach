@@ -1420,15 +1420,15 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "contact_id": "BANK-263",
-    "email": "guillaume.godart@bpce.fr",
+    "contact_id": "BANK-264",
+    "email": "hajar.elkhalifi@bpce.fr",
     "address_slot": "Email 1",
     "email_source": "email1",
     "channel": "gmail",
     "status": "SENT_CONFIRMED",
-    "sent_at": "2026-09-17T07:44:08.139Z",
-    "message_id": "1a0ae52a918e3094",
-    "thread_id": "1a0ae52a918e3094",
+    "sent_at": "2026-09-17T07:44:27.877Z",
+    "message_id": "1a0ae52f58cbc686",
+    "thread_id": "1a0ae52f58cbc686",
     "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
     "template_version": "FINAL_VALIDATED_2026-09-16"
   },
@@ -1481,18 +1481,18 @@
       "combined": 100,
       "source": "config/outreach_policy.json"
     },
-    "gmail_unique_initial_actions_confirmed": 49,
+    "gmail_unique_initial_actions_confirmed": 50,
     "outlook_unique_initial_actions_confirmed": 0,
-    "combined_unique_initial_actions_confirmed": 49,
-    "email1_actions_confirmed": 14,
+    "combined_unique_initial_actions_confirmed": 50,
+    "email1_actions_confirmed": 15,
     "email2_primary_actions_confirmed": 33,
     "email2_fallback_actions_confirmed": 2,
     "provider_copies": {
-      "gmail": 49,
+      "gmail": 50,
       "outlook": 0,
-      "combined": 49
+      "combined": 50
     },
-    "reconciled_at": "2026-09-17T07:44:08.139Z",
+    "reconciled_at": "2026-09-17T07:44:27.877Z",
     "reconciliation_note": "25 Gmail initial actions confirmed individually in Sent with exact subject and attachment, then persisted before each next recipient. Personal/refusal replies excluded from the initial quota."
   },
   "email_invalid_addresses": [
@@ -12405,6 +12405,33 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-264",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "hajar.elkhalifi@bpce.fr",
+        "recipient": "hajar.elkhalifi@bpce.fr",
+        "thread_id": "1a0ae52f58cbc686",
+        "lock_key": "BANK-264|gmail|initial_email|NEW_THREAD_PENDING|hajar.elkhalifi@bpce.fr",
+        "idempotency_key": "BANK-264|gmail|initial_email|NEW_THREAD_PENDING|hajar.elkhalifi@bpce.fr",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T07:44:22.729Z",
+        "lease_expires_at": null,
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email1",
+        "variable2": "Hajar",
+        "variable3": "la transformation des processus bancaires",
+        "variable6": "Groupe BPCE",
+        "identity_source": "https://www.linkedin.com/in/elkhalifihajar/details/experience/",
+        "sent_at": "2026-09-17T07:44:27.877Z",
+        "message_id": "1a0ae52f58cbc686",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "email_initial_locks": [
@@ -16589,12 +16616,12 @@
         "sequence_step": "initial_email",
         "email": "hajar.elkhalifi@bpce.fr",
         "recipient": "hajar.elkhalifi@bpce.fr",
-        "thread_id": "NEW_THREAD_PENDING",
+        "thread_id": "1a0ae52f58cbc686",
         "lock_key": "BANK-264|gmail|initial_email|NEW_THREAD_PENDING|hajar.elkhalifi@bpce.fr",
         "idempotency_key": "BANK-264|gmail|initial_email|NEW_THREAD_PENDING|hajar.elkhalifi@bpce.fr",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-17T07:44:22.729Z",
-        "lease_expires_at": "2026-09-17T08:04:22.729Z",
+        "lease_expires_at": null,
         "template_source": "templates/message_motivation.md#Email",
         "template_version": "FINAL_VALIDATED_2026-09-16",
         "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
@@ -16603,7 +16630,12 @@
         "variable2": "Hajar",
         "variable3": "la transformation des processus bancaires",
         "variable6": "Groupe BPCE",
-        "identity_source": "https://www.linkedin.com/in/elkhalifihajar/details/experience/"
+        "identity_source": "https://www.linkedin.com/in/elkhalifihajar/details/experience/",
+        "sent_at": "2026-09-17T07:44:27.877Z",
+        "message_id": "1a0ae52f58cbc686",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "key_fields": [
@@ -21096,17 +21128,17 @@
   "timezone": "Europe/Paris",
   "today": {
     "automatic_absences_confirmed": 0,
-    "contacts_remaining_to_approach": 32,
+    "contacts_remaining_to_approach": 31,
     "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 49,
-    "email_initial_actions_gmail": 49,
+    "email_initial_actions_combined": 50,
+    "email_initial_actions_gmail": 50,
     "email_initial_actions_outlook": 0,
-    "email_initial_email1": 14,
+    "email_initial_email1": 15,
     "email_initial_email2_fallback_after_email1_hard_bounce": 2,
     "email_initial_email2_primary_when_email1_blank": 33,
-    "email_outbound_total_gmail": 134,
+    "email_outbound_total_gmail": 135,
     "email_outbound_total_outlook": 185,
     "gmail_email1_hard_bounces_confirmed": 1,
     "gmail_email2_hard_bounces_confirmed": 30,
@@ -21126,15 +21158,15 @@
     "outlook_hard_bounces_confirmed": 0,
     "outlook_indeterminate_delivery_failures": 3,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 49,
-    "provider_initial_copies_gmail": 49,
+    "provider_initial_copies_combined": 50,
+    "provider_initial_copies_gmail": 50,
     "provider_initial_copies_outlook": 0,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
-    "unique_contacts_approached": 468
+    "unique_contacts_approached": 469
   },
-  "updated_at": "2026-09-17T09:44:23.313+02:00",
+  "updated_at": "2026-09-17T09:44:28.595+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -21293,7 +21325,8 @@
       "BANK-260",
       "BANK-261",
       "BANK-262",
-      "BANK-263"
+      "BANK-263",
+      "BANK-264"
     ],
     "notes": [
       "Provider Sent folders reconciled before reservations.",
@@ -21328,15 +21361,15 @@
       "BANK-263",
       "BANK-264"
     ],
-    "current_action_key": "BANK-264|gmail|initial_email|NEW_THREAD_PENDING|hajar.elkhalifi@bpce.fr",
-    "current_action_lease_expires_at": "2026-09-17T08:04:22.729Z",
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "last_initial_action": {
-      "contact_id": "BANK-263",
-      "recipient": "guillaume.godart@bpce.fr",
+      "contact_id": "BANK-264",
+      "recipient": "hajar.elkhalifi@bpce.fr",
       "channel": "gmail",
-      "message_id": "1a0ae52a918e3094",
-      "thread_id": "1a0ae52a918e3094",
-      "sent_at": "2026-09-17T07:44:08.139Z",
+      "message_id": "1a0ae52f58cbc686",
+      "thread_id": "1a0ae52f58cbc686",
+      "sent_at": "2026-09-17T07:44:27.877Z",
       "attachment_verified": true,
       "result": "SENT_CONFIRMED"
     }
