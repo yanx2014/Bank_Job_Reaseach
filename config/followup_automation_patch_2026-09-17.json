@@ -1,0 +1,65 @@
+{
+  "amendment": "FOLLOWUP_EXECUTION_2026_09_17",
+  "date": "2026-09-17",
+  "timezone": "Europe/Paris",
+  "policy_file": "docs/FOLLOWUP_EXECUTION_AMENDMENT_2026-09-17.md",
+  "new_automations_created": 0,
+  "existing_automations_updated": 4,
+  "schedules_changed": false,
+  "models_changed": false,
+  "updates": [
+    {
+      "id": "6aa3de25268c81918d6652086042f615",
+      "title": "Exécuter relances email",
+      "service_result": "SUCCESS",
+      "service_updated_at": "2026-09-17T14:46:52.581559Z",
+      "enabled": true,
+      "frequency": "HOURLY",
+      "changes": ["discover new sent requests and initial-send evidence", "recompute each open sequence using two business days", "sole email sender for follow-ups and courtesy replies", "preserve historical deduplication keys", "Contents-URL read fallback", "explicit overdue and blocker reporting"]
+    },
+    {
+      "id": "6aaa837153108191a214f345a13aba6a",
+      "title": "Contrôler LinkedIn campagne",
+      "service_result": "SUCCESS",
+      "service_updated_at": "2026-09-17T14:47:29.589351Z",
+      "enabled": true,
+      "frequency": "HOURLY",
+      "changes": ["scan new and existing acceptances without confirmed opening", "preserve first observation across restores", "ten-minute minimum, next hourly check", "execute validated actions only when actual tools permit", "preserve genuine tool confirmations", "report unavailable capability instead of zero changes"]
+    },
+    {
+      "id": "6aaa8300458481918589d232e38b7991",
+      "title": "Classer Gmail campagne",
+      "service_result": "SUCCESS",
+      "service_updated_at": "2026-09-17T14:48:07.332837Z",
+      "enabled": true,
+      "trigger": "EXISTING_GMAIL_EVENT_TRIGGER_UNMODIFIED",
+      "changes": ["classify and enqueue only; no direct email sending", "retain human-reply stop rules and courtesy exclusions", "pass eligible outgoing requests to shared queue", "Contents-URL read fallback"]
+    },
+    {
+      "id": "6aa3bcb929708191ba4fee972deff43f",
+      "title": "Classer Outlook campagne",
+      "service_result": "SUCCESS",
+      "service_updated_at": "2026-09-17T14:48:30.379484Z",
+      "enabled": true,
+      "frequency": "HOURLY",
+      "changes": ["classify and enqueue only; no direct email sending", "inspect new sent requests with a separate cursor", "retain human-reply stop rules and courtesy exclusions", "Contents-URL read fallback"]
+    }
+  ],
+  "validation": {
+    "service_update_results_verified": true,
+    "state_contents_url_returned_nonempty_content": true,
+    "emails_sent_during_correction": 0,
+    "linkedin_messages_sent_during_correction": 0,
+    "live_linkedin_browser_available_for_test": false,
+    "post_update_email_send_end_to_end_tested": false,
+    "post_update_linkedin_send_end_to_end_tested": false,
+    "no_claim_of_complete_backlog_processing": true
+  },
+  "preservation": {
+    "contact_register_and_runtime_evidence_not_rewritten_by_this_patch": true,
+    "actual_confirmation_and_platform_restrictions_preserved": true,
+    "daily_outbound_cutoff": "17:30",
+    "existing_sequences_end": "2026-09-30",
+    "no_exact_ten_minute_delivery_guarantee": true
+  }
+}
