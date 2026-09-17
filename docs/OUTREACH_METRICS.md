@@ -3694,3 +3694,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun message ni invitation envoyé pendant l’arrêt quotidien ; prochain créneau autorisé le 18 septembre à 08 h 30.
 - Une reconnexion technique a suffi ; aucun CAPTCHA ni restriction de plateforme.
 - État persistant : `a090de0ef8b832d082987ee7540a70f6c5864243`.
+
+## Contrôle Gmail — 18 septembre 2026 à 01 h 32
+
+- Notification automatique LinkedIn « You may know Pierre Monnet » classée **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `92a545c48c9a980d60de766ecb42f12be1415f7b`.
