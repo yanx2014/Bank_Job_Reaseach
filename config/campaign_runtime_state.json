@@ -19632,6 +19632,29 @@
         "attachment_verified": true,
         "provider": "outlook",
         "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN%2Ba3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwzAAAA&exvsurl=1&viewmodel=ReadMessageItem"
+      },
+      {
+        "contact_id": "BANK-446",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "email": "bakhti@societegenerale.fr",
+        "recipient": "bakhti@societegenerale.fr",
+        "thread_id": "NEW_THREAD_PENDING",
+        "lock_key": "BANK-446|outlook|initial_email|NEW_THREAD_PENDING|bakhti@societegenerale.fr",
+        "idempotency_key": "BANK-446|outlook|initial_email|NEW_THREAD_PENDING|bakhti@societegenerale.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T09:56:56.431Z",
+        "lease_expires_at": "2026-09-17T10:06:56.431Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email1",
+        "variable2": "Abderrahime",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Société Générale",
+        "identity_source": "https://www.linkedin.com/in/abderrahime-bakhti/",
+        "provider_inventory_proof": "EXHAUSTIVE_GMAIL_AND_OUTLOOK_SENT_RECONCILIATION_2026-09-17_1132"
       }
     ],
     "key_fields": [
@@ -25165,8 +25188,8 @@
       "BANK-377",
       "BANK-391"
     ],
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-446|outlook|initial_email|NEW_THREAD_PENDING|bakhti@societegenerale.fr",
+    "current_action_lease_expires_at": "2026-09-17T10:06:56.431Z",
     "email2_fallbacks_confirmed": [
       "BANK-373",
       "BANK-379",
