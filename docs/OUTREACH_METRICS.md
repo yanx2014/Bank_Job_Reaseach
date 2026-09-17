@@ -3541,3 +3541,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucune nouvelle réponse humaine ou proposition d’entretien détectée dans les conversations récentes.
 - Aucun message ni invitation envoyé : arrêt quotidien appliqué après 17 h 30.
 - État persistant : commit `2594a2854954a7f26e24258088bd3c07260af08b`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 19 h 50
+
+- Email promotionnel Jean & Jody / Liberty Webi « 🔴 on est en LIVE » classé **HORS_CAMPAGNE**.
+- Le message se trouvait dans le dossier Spam ; libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `bf08bda6ec2bf089d8c1743aa771a749ea16e6b5`.
