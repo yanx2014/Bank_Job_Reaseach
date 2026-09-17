@@ -3275,3 +3275,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Réponse envoyée : non.
 
+## Gmail — 17 septembre 2026, 14:09 Europe/Paris
+
+- Message `1a0af441be358ec6` classé `HORS_CAMPAGNE`.
+- Expéditeur : Bolt <france@business-email.bolt.eu>.
+- Objet : « 3 reasons to travel for work with Bolt ».
+- Effet sur les séquences et quotas : aucun.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Réponse envoyée : non.
+
