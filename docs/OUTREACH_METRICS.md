@@ -3111,3 +3111,5 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet sur les séquences, quotas et file LinkedIn : **aucun**
 
 - 2026-09-17T09:52:37Z — BANK-397: Email 2 fallback Outlook SENT_CONFIRMED, réconcilié sans renvoi après écriture concurrente.
+
+- 2026-09-17T09:54:52Z — BANK-398: Email 2 fallback Outlook SENT_CONFIRMED (quota initial; contact unique inchangé).
