@@ -16096,6 +16096,28 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-255",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "dimitri.ghattas@bpce.fr",
+        "recipient": "dimitri.ghattas@bpce.fr",
+        "thread_id": "NEW_THREAD_PENDING",
+        "lock_key": "BANK-255|gmail|initial_email|NEW_THREAD_PENDING|dimitri.ghattas@bpce.fr",
+        "idempotency_key": "BANK-255|gmail|initial_email|NEW_THREAD_PENDING|dimitri.ghattas@bpce.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T07:41:40.787Z",
+        "lease_expires_at": "2026-09-17T08:01:40.787Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email1",
+        "variable2": "Dimitri",
+        "variable3": "la transformation des processus bancaires",
+        "variable6": "Groupe BPCE",
+        "identity_source": "https://www.linkedin.com/in/dimitrighattas/details/experience/"
       }
     ],
     "key_fields": [
@@ -20626,7 +20648,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 459
   },
-  "updated_at": "2026-09-17T09:41:26.078+02:00",
+  "updated_at": "2026-09-17T09:41:41.502+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -20799,10 +20821,11 @@
       "BANK-251",
       "BANK-252",
       "BANK-253",
-      "BANK-254"
+      "BANK-254",
+      "BANK-255"
     ],
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-255|gmail|initial_email|NEW_THREAD_PENDING|dimitri.ghattas@bpce.fr",
+    "current_action_lease_expires_at": "2026-09-17T08:01:40.787Z",
     "last_initial_action": {
       "contact_id": "BANK-254",
       "recipient": "christian.noumsi@bpce.fr",
