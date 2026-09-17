@@ -2887,3 +2887,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nature : newsletter promotionnelle automatique Ornikar sur une offre de rentrée pour le permis de conduire.
 - Effet sur les séquences et les métriques de campagne : aucun.
 - Action externe : aucune.
+
+
+## Gmail — lot de retours 2026-09-17 08:49
+
+- Événements classés : **23**.
+- Rebonds permanents : **21** — dont **2 Email 1** et **19 Email 2**.
+- Hors campagne : **2** (Liberty Webi et CV-Library).
+- Email 1 invalidés : **BANK-011, BANK-012** ; deux variantes Email 2 préparées mais bloquées en revue avant envoi.
+- Séquences email fermées après rebond Email 2 : **19**.
+- Nouveaux contacts ajoutés à la file LinkedIn, sans doublon : **12** — BANK-220, BANK-223, BANK-225, BANK-226, BANK-227, BANK-229, BANK-230, BANK-232, BANK-233, BANK-243, BANK-248 et BANK-250.
+- Contacts déjà engagés sur LinkedIn, sans nouvelle invitation : **5** — BANK-206, BANK-213, BANK-218, BANK-235 et BANK-173.
+- Incident multicanal détecté : **2 emails envoyés malgré une réponse humaine LinkedIn antérieure** (BANK-115 et BANK-210). Arrêt total désormais persisté ; aucune nouvelle action externe effectuée par ce classement.
