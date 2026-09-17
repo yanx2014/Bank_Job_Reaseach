@@ -3562,3 +3562,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet séquence : aucun ; aucune réponse, relance, invalidation d’adresse ou mise en file LinkedIn.
 - Clé d’idempotence : `gmail|outside_campaign|1a0aeaff6f16ed84|1a0aeaff6f16ed84`.
 
+### GMAIL_WEBHOOK_20260917_113415_USBANK_OUTSIDE
+- Horodatage : 2026-09-17T11:34:15+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aeb7272826770:message_added`
+- Message / fil / history : `1a0aeb7272826770` / `1a0aeb7272826770` / `9118594`
+- Expéditeur : U.S. Bank <opportunities@careeralerts.usbank.com>
+- Objet : Hiring: Underwriters, analysts and lending professionals
+- Classification : `HORS_CAMPAGNE` — alerte générique de recrutement américaine, sans lien avec la campagne bancaire française.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet séquence : aucun ; aucune réponse, relance, invalidation d’adresse ou mise en file LinkedIn.
+- Clé d’idempotence : `gmail|outside_campaign|1a0aeb7272826770|1a0aeb7272826770`.
+
