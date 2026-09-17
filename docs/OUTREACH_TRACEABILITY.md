@@ -4149,3 +4149,18 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `51fd58010b7a38de8098b7da41b6c0cb54ae3dcd`, métriques `3998fdb29e5559b519652e5fa926520fb4b0c45e`.
+
+## GMAIL_WEBHOOK_20260917_175751_1a0b0166998b8fc5
+
+- Traité à : 2026-09-17T17:57:51+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0166998b8fc5:message_added`
+- Message / fil : `1a0b0166998b8fc5` / `1a0b0166998b8fc5`
+- Historique fournisseur : `9123715`
+- Expéditeur : leboncoin <info@news.leboncoin.fr>
+- Objet : Disque SSD et autres biens les plus demandés 🔎 cette semaine
+- Classification : **HORS_CAMPAGNE**
+- Motif : Courriel promotionnel automatique de Leboncoin présentant les biens les plus demandés de la semaine, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b0166998b8fc5|1a0b0166998b8fc5`
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `9d6c420db317e09df17f97c056e158a3092fc3ea`, métriques `85aede9208fa111fd51a4ad3e4efb5e92a1808a9`.
