@@ -3660,3 +3660,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Synchronisation CSV → Excel, validation et génération ignorées.
 - Gmail : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, un quota ou la file LinkedIn ; aucune réponse envoyée.
+
+
+<!-- GMAIL_WEBHOOK_20260917_115227_SYNC_FAILURE -->
+## Gmail — septième alerte d’échec CSV → Excel — 2026-09-17T11:52:27+02:00
+
+- Message `1a0aec7f1956e726`, fil `1a0aec7f1956e726`, history `9119310` ; classification `HORS_CAMPAGNE`.
+- Run [35207405350](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35207405350), commit `aeaf9b56992b09261e893deafea2fab242b1e85d`.
+- Cause confirmée : `ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120`.
+- Synchronisation CSV → Excel, validation et génération ignorées.
+- Gmail : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, un quota ou la file LinkedIn ; aucune réponse envoyée.
