@@ -4209,3 +4209,18 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `938a1d4568f68d0f502b508e9742888bdeac3106`, métriques `ebd09405f5092336d2ef057197cd8d35c7cfeffd`.
+
+## GMAIL_WEBHOOK_20260917_182023_1a0b02b123622905
+
+- Traité à : 2026-09-17T18:20:23+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b02b123622905:message_added`
+- Message / fil : `1a0b02b123622905` / `1a0b02b123622905`
+- Historique fournisseur : `9124152`
+- Expéditeur : cofondateurauchomage <nouveau-profil@cofondateurauchomage.fr>
+- Objet : Nouveau profil Marketing, Growth
+- Classification : **HORS_CAMPAGNE**
+- Motif : Alerte automatique de cofondateurauchomage présentant un nouveau profil marketing/growth, sans lien avec une réponse, une absence ou un rebond de la campagne de prospection bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b02b123622905|1a0b02b123622905`
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `a51754cc9441d2cfc0fb472902a0e6be00c20180`, métriques `6245833de545e0a914f0df88d13ea084d113aef2`.
