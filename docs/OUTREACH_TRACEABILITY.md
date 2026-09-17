@@ -3765,3 +3765,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Invitations sans note vérifiées sur les profils exacts après échec permanent Email 1 puis Email 2 : BANK-398 — Younes CHIBOUB ; BANK-397 — Yannis BIDEAU ; BANK-392 — Stéphanie SALVIN ; BANK-387 — Rihab BAKKALI KASMI ; BANK-385 — Raphael Samama ; BANK-382 — Paulin kamhoua ; BANK-381 — Omayma BEN ABOUBOU ; BANK-379 — Nakani CAMARA ; BANK-373 — Melika KHELIL ; BANK-386 — Ricardo H. ; BANK-394 — Vanessa FONSECA ; BANK-399 — Zakaria El Jedoui.
 - Preuve fournisseur : l’action « Se connecter » est disponible directement ou dans le menu « Plus » pour les 12 profils ; aucun état « En attente » et aucune relation de premier niveau n’ont été observés.
 - Aucun texte saisi, aucune relance envoyée et aucune invitation envoyée. L’action représentative exige une confirmation au moment de l’envoi ; statut : `READY_AWAITING_ACTION_TIME_CONFIRMATION`.
+
+
+## Événement Gmail — 2026-09-17T12:37:30+02:00
+
+<!-- GMAIL_EVENT_20260917_123730_1a0aef1216d7dd24 -->
+
+- Compte vérifié : `yannebrou@gmail.com`.
+- Message Gmail `1a0aef1216d7dd24`, fil `1a0aef1216d7dd24`, history ID `9120458` ; expéditeur Equimmox `hello@equimmox.com` ; objet « Quels sont les meilleurs investissements immobiliers en 2026 ? ».
+- Classification : `HORS_CAMPAGNE`. Motif : newsletter promotionnelle automatique sur l’investissement immobilier, sans relation avec les contacts ou séquences de la campagne bancaire.
+- Déduplication : clé `gmail|outside_campaign|1a0aef1216d7dd24|1a0aef1216d7dd24`, absente avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et libellé `UNREAD` retiré. Aucun message envoyé, aucune séquence arrêtée ou créée, aucune file LinkedIn modifiée.
