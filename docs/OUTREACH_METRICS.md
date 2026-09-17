@@ -2947,3 +2947,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - 2 rebonds permanents Email 2 : BANK-259 (550 5.1.0) et BANK-302 (554 5.7.1, accès refusé permanent).
 - 2 séquences email fermées et 2 contacts ajoutés à la file LinkedIn sans doublon.
 - Totaux Gmail du 17 septembre : 39 rebonds permanents, dont 38 sur Email 2.
+
+
+### GMAIL_WEBHOOK_20260917_094621_SYNC_ALERT
+
+- 1 notification GitHub automatique classée hors campagne.
+- Run 35196072747 : échec récurrent de migrate_message_template.py, ID 1 à 10 mots au lieu de 90–120.
+- Synchronisation CSV → Excel, validation et génération non exécutées ; aucune action de campagne déclenchée par l’alerte.
