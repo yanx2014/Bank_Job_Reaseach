@@ -2878,3 +2878,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Nature : alerte emploi automatique Glassdoor présentant de nouvelles offres à Paris.
 - Effet sur les séquences et les métriques de campagne : aucun.
 - Action externe : aucune.
+
+<!-- GMAIL_WEBHOOK_20260917_081637 -->
+## Événement Gmail — 17 septembre 2026 à 08 h 16
+
+- Message : `1a0ae021b87697b9`.
+- Classification : `HORS_CAMPAGNE`.
+- Nature : newsletter promotionnelle automatique Ornikar sur une offre de rentrée pour le permis de conduire.
+- Effet sur les séquences et les métriques de campagne : aucun.
+- Action externe : aucune.
