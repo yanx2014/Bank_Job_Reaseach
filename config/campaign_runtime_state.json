@@ -1420,16 +1420,16 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "contact_id": "BANK-251",
-    "email": "bakari.bidanessy@bpce.fr",
+    "contact_id": "BANK-252",
+    "email": "camille.coustal@bpce.fr",
     "address_slot": "Email 1",
     "email_source": "email1",
     "channel": "gmail",
     "status": "SENT_CONFIRMED",
-    "sent_at": "2026-09-17T07:40:31.455Z",
-    "message_id": "1a0ae4f59dcb4a29",
-    "thread_id": "1a0ae4f59dcb4a29",
-    "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+    "sent_at": "2026-09-17T07:40:49.246Z",
+    "message_id": "1a0ae4f9f78b5720",
+    "thread_id": "1a0ae4f9f78b5720",
+    "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
     "template_version": "FINAL_VALIDATED_2026-09-16"
   },
   "email_initial_resume_last": {
@@ -1481,18 +1481,18 @@
       "combined": 100,
       "source": "config/outreach_policy.json"
     },
-    "gmail_unique_initial_actions_confirmed": 37,
+    "gmail_unique_initial_actions_confirmed": 38,
     "outlook_unique_initial_actions_confirmed": 0,
-    "combined_unique_initial_actions_confirmed": 37,
-    "email1_actions_confirmed": 5,
+    "combined_unique_initial_actions_confirmed": 38,
+    "email1_actions_confirmed": 6,
     "email2_primary_actions_confirmed": 30,
     "email2_fallback_actions_confirmed": 2,
     "provider_copies": {
-      "gmail": 37,
+      "gmail": 38,
       "outlook": 0,
-      "combined": 37
+      "combined": 38
     },
-    "reconciled_at": "2026-09-17T07:40:31.455Z",
+    "reconciled_at": "2026-09-17T07:40:49.246Z",
     "reconciliation_note": "25 Gmail initial actions confirmed individually in Sent with exact subject and attachment, then persisted before each next recipient. Personal/refusal replies excluded from the initial quota."
   },
   "email_invalid_addresses": [
@@ -12081,6 +12081,33 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-252",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "camille.coustal@bpce.fr",
+        "recipient": "camille.coustal@bpce.fr",
+        "thread_id": "1a0ae4f9f78b5720",
+        "lock_key": "BANK-252|gmail|initial_email|NEW_THREAD_PENDING|camille.coustal@bpce.fr",
+        "idempotency_key": "BANK-252|gmail|initial_email|NEW_THREAD_PENDING|camille.coustal@bpce.fr",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T07:40:45.783Z",
+        "lease_expires_at": null,
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email1",
+        "variable2": "Camille",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Groupe BPCE",
+        "identity_source": "https://www.linkedin.com/in/camille-coustal/details/experience/",
+        "sent_at": "2026-09-17T07:40:49.246Z",
+        "message_id": "1a0ae4f9f78b5720",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "email_initial_locks": [
@@ -15941,12 +15968,12 @@
         "sequence_step": "initial_email",
         "email": "camille.coustal@bpce.fr",
         "recipient": "camille.coustal@bpce.fr",
-        "thread_id": "NEW_THREAD_PENDING",
+        "thread_id": "1a0ae4f9f78b5720",
         "lock_key": "BANK-252|gmail|initial_email|NEW_THREAD_PENDING|camille.coustal@bpce.fr",
         "idempotency_key": "BANK-252|gmail|initial_email|NEW_THREAD_PENDING|camille.coustal@bpce.fr",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-17T07:40:45.783Z",
-        "lease_expires_at": "2026-09-17T08:00:45.783Z",
+        "lease_expires_at": null,
         "template_source": "templates/message_motivation.md#Email",
         "template_version": "FINAL_VALIDATED_2026-09-16",
         "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
@@ -15955,7 +15982,12 @@
         "variable2": "Camille",
         "variable3": "la donnée et le reporting de risque",
         "variable6": "Groupe BPCE",
-        "identity_source": "https://www.linkedin.com/in/camille-coustal/details/experience/"
+        "identity_source": "https://www.linkedin.com/in/camille-coustal/details/experience/",
+        "sent_at": "2026-09-17T07:40:49.246Z",
+        "message_id": "1a0ae4f9f78b5720",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "key_fields": [
@@ -20448,17 +20480,17 @@
   "timezone": "Europe/Paris",
   "today": {
     "automatic_absences_confirmed": 0,
-    "contacts_remaining_to_approach": 44,
+    "contacts_remaining_to_approach": 43,
     "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 37,
-    "email_initial_actions_gmail": 37,
+    "email_initial_actions_combined": 38,
+    "email_initial_actions_gmail": 38,
     "email_initial_actions_outlook": 0,
-    "email_initial_email1": 5,
+    "email_initial_email1": 6,
     "email_initial_email2_fallback_after_email1_hard_bounce": 2,
     "email_initial_email2_primary_when_email1_blank": 30,
-    "email_outbound_total_gmail": 122,
+    "email_outbound_total_gmail": 123,
     "email_outbound_total_outlook": 185,
     "gmail_email1_hard_bounces_confirmed": 1,
     "gmail_email2_hard_bounces_confirmed": 30,
@@ -20478,15 +20510,15 @@
     "outlook_hard_bounces_confirmed": 0,
     "outlook_indeterminate_delivery_failures": 3,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 37,
-    "provider_initial_copies_gmail": 37,
+    "provider_initial_copies_combined": 38,
+    "provider_initial_copies_gmail": 38,
     "provider_initial_copies_outlook": 0,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
-    "unique_contacts_approached": 456
+    "unique_contacts_approached": 457
   },
-  "updated_at": "2026-09-17T09:40:46.542+02:00",
+  "updated_at": "2026-09-17T09:40:49.854+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -20633,7 +20665,8 @@
       "BANK-439",
       "BANK-444",
       "BANK-445",
-      "BANK-251"
+      "BANK-251",
+      "BANK-252"
     ],
     "notes": [
       "Provider Sent folders reconciled before reservations.",
@@ -20656,15 +20689,15 @@
       "BANK-251",
       "BANK-252"
     ],
-    "current_action_key": "BANK-252|gmail|initial_email|NEW_THREAD_PENDING|camille.coustal@bpce.fr",
-    "current_action_lease_expires_at": "2026-09-17T08:00:45.783Z",
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "last_initial_action": {
-      "contact_id": "BANK-251",
-      "recipient": "bakari.bidanessy@bpce.fr",
+      "contact_id": "BANK-252",
+      "recipient": "camille.coustal@bpce.fr",
       "channel": "gmail",
-      "message_id": "1a0ae4f59dcb4a29",
-      "thread_id": "1a0ae4f59dcb4a29",
-      "sent_at": "2026-09-17T07:40:31.455Z",
+      "message_id": "1a0ae4f9f78b5720",
+      "thread_id": "1a0ae4f9f78b5720",
+      "sent_at": "2026-09-17T07:40:49.246Z",
       "attachment_verified": true,
       "result": "SENT_CONFIRMED"
     }
