@@ -4164,3 +4164,18 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `9d6c420db317e09df17f97c056e158a3092fc3ea`, métriques `85aede9208fa111fd51a4ad3e4efb5e92a1808a9`.
+
+## GMAIL_WEBHOOK_20260917_181012_1a0b021b7b1a8d96
+
+- Traité à : 2026-09-17T18:10:12+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b021b7b1a8d96:message_added`
+- Message / fil : `1a0b021b7b1a8d96` / `1a0b021b7b1a8d96`
+- Historique fournisseur : `9123841`
+- Expéditeur : Hellowork notifications <notification@emails.hellowork.com>
+- Objet : Yann Emmanuel, Bee Engineering recrute un Ingénieur·e Data Analyst H/F
+- Classification : **HORS_CAMPAGNE**
+- Motif : Alerte automatique Hellowork présentant une offre d’emploi, sans lien avec une réponse, une absence ou un rebond de la campagne de prospection bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b021b7b1a8d96|1a0b021b7b1a8d96`
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `eb98d0be16c0a26434675e8ff4b7f854f716f0ae`, métriques `71c6276050a47595e22a89b3156e35f724c6aef1`.
