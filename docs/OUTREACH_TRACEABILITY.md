@@ -4591,3 +4591,18 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action vérifiée : libellé `Campagne/Hors campagne` appliqué (`Label_5`) et `UNREAD` retiré ; état final `SPAM`, `CATEGORY_PROMOTIONS`, `Label_5`.
 - Effet de séquence : aucun ; aucune file créée ; aucun envoi.
 - Persistance : état `e5eb25855f00c9ff532330c790a69ed567f27d09`, métriques `d86248e0c352d79dd358b5e926c53ed55fbe807e`.
+
+## Contrôle LinkedIn 2026-09-18T01:23:52+02:00
+
+- Trace : `LINKEDIN_CONTROL_20260918_012352`.
+- Capacité : navigateur LinkedIn authentifié confirmé ; aucune alerte, restriction ou CAPTCHA.
+- Sources contrôlées : Relations triées par ajouts récents, boîte de réception récente, fils exacts BANK-206, BANK-213, BANK-175 et BANK-235, puis composeurs exacts BANK-381, BANK-373, BANK-385 et BANK-399.
+- Acceptations déjà enregistrées sans ouverture confirmée : BANK-381, BANK-373, BANK-385 et BANK-399 restent les dernières acceptations de campagne ; leurs `first_observed_at` historiques sont conservés.
+- Réponses humaines / entretiens / refus nouveaux : aucun.
+- FU1 : chaque fil exact contient uniquement le message initial du 14 septembre ; aucune réponse humaine ni FU1 déjà envoyée.
+- Ouvertures : les quatre composeurs sont vides, les identités et relations de premier niveau sont confirmées ; aucun premier message déjà envoyé.
+- Relation hors campagne : Mohamed Bellahcene reste correctement exclu, sans correspondance dans le registre et sans action.
+- Actions externes : aucune. Arrêt quotidien après 17 h 30 appliqué ; prochain créneau autorisé le 18 septembre à 08 h 30.
+- Report conservé : 4 ouvertures et 4 FU1.
+- Incident technique : une expiration de session de contrôle, récupérée lors de la première reconnexion ; aucune perte d’état et aucun second essai requis.
+- Persistance : état `a090de0ef8b832d082987ee7540a70f6c5864243`, métriques `842dd851354a364c682d2cf5b14fde3c2daf33cf`.
