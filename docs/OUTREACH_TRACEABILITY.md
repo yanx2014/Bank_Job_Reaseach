@@ -3596,3 +3596,17 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 
 <!-- EMAIL2_FALLBACK_BANK-381_20260917 -->
 - BANK-381 : Email 2 omayma.ben-aboubou@ca-cib.com envoyé via Outlook, nouveau fil AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwtAAAA, contenu et CV CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf repris à l’identique ; preuve Envoyés et pièce jointe confirmées.
+
+
+<!-- GMAIL_WEBHOOK_20260917_114631_OUTSIDE_AND_SYNC_FAILURES -->
+## Gmail — événements hors campagne et blocage CSV → Excel — 2026-09-17T11:46:31+02:00
+
+- Événements classés : 6, tous `HORS_CAMPAGNE` ; aucune réponse humaine, absence automatique ou rebond de contact.
+- Messages promotionnels : Tiege Hanley `1a0aec06e850e9ec` et Momentum `1a0aec1f562e2c1b`.
+- Alertes GitHub Actions : `1a0aebf395cb0584`, `1a0aec08d1bc859a`, `1a0aec20784052df` et `1a0aec2747a6fbc2`.
+- Runs vérifiés : [35206544648](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35206544648), [35206682286](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35206682286), [35206824971](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35206824971) et [35206873849](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35206873849).
+- Cause identique confirmée dans chaque journal : `ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120`.
+- Impact : synchronisation CSV → Excel, validation et génération ignorées ; aucun message de campagne déclenché par ces alertes.
+- Actions Gmail confirmées : libellé `Campagne/Hors campagne` appliqué et état lu sur les six messages.
+- Effet sur les séquences, quotas et file LinkedIn : aucun.
+- Incident maintenu `OPEN` et `manual_action_required=true` pour chaque run ; déduplication par `message_id`, `thread_id` et `github_actions|sync-csv-to-xlsx|run_<id>`.
