@@ -3869,3 +3869,16 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
 - Réponse, rebond, redirection ou modification de séquence : aucune.
 - État persistant : commit `34356fc7f8d6218a56956007b22df37fcc5137ef`.
+
+## GMAIL_WEBHOOK_1a0af4313cbcc39a
+
+- Événement observé le 17 septembre 2026 à 14:06:51 Europe/Paris ; classé à 14:07.
+- Compte : yannebrou@gmail.com.
+- Expéditeur : Nicolas Boucher <hello@nicolasboucher.online>.
+- Objet : « This CPA almost cried after automating 2 years of Amazon receipts (steal this) ».
+- Classification : `HORS_CAMPAGNE` (newsletter promotionnelle automatique sur l’automatisation des rapprochements bancaires avec l’IA, sans lien avec un contact ou un fil de prospection bancaire).
+- Déduplication : clé `gmail|outside_campaign|1a0af4313cbcc39a|1a0af4313cbcc39a`, absente avant traitement.
+- Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
+- Réponse, rebond, redirection ou modification de séquence : aucune.
+- État persistant : commit `733757aa46bda00860b02a5dbde59b269047e88d`.
+
