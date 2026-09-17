@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9124721",
-    "gmail_last_processed_message_id": "1a0b090df63a2092",
+    "gmail_last_processed_history_id": "9124751",
+    "gmail_last_processed_message_id": "1a0b0a28344aa03b",
     "linkedin_last_reconciled_at": "2026-09-17T20:13:55+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtDAAAA",
     "outlook_last_processed_received_at": "2026-09-17T17:21:19Z",
@@ -4915,37 +4915,38 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T20:11:37+02:00",
+    "checked_at": "2026-09-17T20:31:00+02:00",
     "event_count": 1,
-    "latest_message_id": "1a0b090df63a2092",
-    "latest_thread_id": "1a0b090df63a2092",
-    "latest_history_id": "9124721",
+    "latest_message_id": "1a0b0a28344aa03b",
+    "latest_thread_id": "1a0b0a28344aa03b",
+    "latest_history_id": "9124751",
     "permanent_bounces": 0,
     "outside_campaign": 1,
     "human_replies": 0
   },
   "gmail_returns_last_event": {
     "classification": "HORS_CAMPAGNE",
-    "classified_at": "2026-09-17T20:11:37+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b090df63a2092:message_added",
+    "classified_at": "2026-09-17T20:31:00+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0a28344aa03b:message_added",
     "external_action": "LABEL_APPLIED_AND_MARKED_READ",
-    "idempotency_key": "gmail|outside_campaign|1a0b090df63a2092|1a0b090df63a2092",
-    "message_id": "1a0b090df63a2092",
-    "thread_id": "1a0b090df63a2092",
-    "observed_at": "2026-09-17T18:11:26.686188Z",
-    "source_history_id": "9124721",
-    "provider_history_id": "9124721",
-    "reason": "Email promotionnel automatique de Jean & Jody / Liberty Webi annonçant le live final Momentum, sans lien avec une réponse, une absence ou un rebond de la campagne de prospection bancaire.",
-    "sender": "Jean & Jody <momentum@libertywebi.com>",
-    "subject": "(urgent) on balance TOUT maintenant",
+    "idempotency_key": "gmail|outside_campaign|1a0b0a28344aa03b|1a0b0a28344aa03b",
+    "message_id": "1a0b0a28344aa03b",
+    "thread_id": "1a0b0a28344aa03b",
+    "observed_at": "2026-09-17T18:30:42.961430Z",
+    "source_history_id": "9124751",
+    "provider_history_id": "9124751",
+    "reason": "Courriel indésirable de type rencontre, envoyé depuis une adresse Hotmail et contenant des liens suspects vers smartviewhub17, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.",
+    "sender": "Anna <suzijamal3ug@hotmail.com>",
+    "subject": "Des profils vous ont déjà liké",
     "sequence_effect": "NONE",
     "gmail_label": "Campagne/Hors campagne",
     "gmail_label_applied": true,
     "marked_read": true,
     "provider_labels": [
       "SPAM",
-      "CATEGORY_UPDATES"
-    ]
+      "CATEGORY_PERSONAL"
+    ],
+    "security_note": "Liens externes non ouverts."
   },
   "gmail_returns_processed": [
     {
@@ -7724,6 +7725,30 @@
         "SPAM",
         "CATEGORY_UPDATES"
       ]
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T20:31:00+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0a28344aa03b:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b0a28344aa03b|1a0b0a28344aa03b",
+      "message_id": "1a0b0a28344aa03b",
+      "thread_id": "1a0b0a28344aa03b",
+      "observed_at": "2026-09-17T18:30:42.961430Z",
+      "source_history_id": "9124751",
+      "provider_history_id": "9124751",
+      "reason": "Courriel indésirable de type rencontre, envoyé depuis une adresse Hotmail et contenant des liens suspects vers smartviewhub17, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sender": "Anna <suzijamal3ug@hotmail.com>",
+      "subject": "Des profils vous ont déjà liké",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "SPAM",
+        "CATEGORY_PERSONAL"
+      ],
+      "security_note": "Liens externes non ouverts."
     }
   ],
   "gmail_webhook_events_processed": [
@@ -10475,15 +10500,39 @@
         "SPAM",
         "CATEGORY_UPDATES"
       ]
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T20:31:00+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0a28344aa03b:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b0a28344aa03b|1a0b0a28344aa03b",
+      "message_id": "1a0b0a28344aa03b",
+      "thread_id": "1a0b0a28344aa03b",
+      "observed_at": "2026-09-17T18:30:42.961430Z",
+      "source_history_id": "9124751",
+      "provider_history_id": "9124751",
+      "reason": "Courriel indésirable de type rencontre, envoyé depuis une adresse Hotmail et contenant des liens suspects vers smartviewhub17, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sender": "Anna <suzijamal3ug@hotmail.com>",
+      "subject": "Des profils vous ont déjà liké",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "SPAM",
+        "CATEGORY_PERSONAL"
+      ],
+      "security_note": "Liens externes non ouverts."
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T20:11:37+02:00",
+    "checked_at": "2026-09-17T20:31:00+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b090df63a2092:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0a28344aa03b:message_added",
     "manual_action_required": false,
-    "message_id": "1a0b090df63a2092",
-    "thread_id": "1a0b090df63a2092",
+    "message_id": "1a0b0a28344aa03b",
+    "thread_id": "1a0b0a28344aa03b",
     "result": "CLASSIFIED_LABELED_AND_PERSISTED",
     "summary": {
       "events": 1,
@@ -31615,7 +31664,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-17T20:25:34+02:00",
+  "updated_at": "2026-09-17T20:31:00+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
