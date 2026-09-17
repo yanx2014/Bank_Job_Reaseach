@@ -3140,3 +3140,21 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Événements traités / hors campagne : **1 / 1**
 - Échec CSV → Excel identique : **1**, dixième occurrence consécutive
 - Réponses humaines / rebonds / actions sortantes : **0 / 0 / 0**
+
+
+<!-- GMAIL_WEBHOOK_20260917_115859_SYNC_FAILURE -->
+### Gmail webhook — 17 septembre 2026, 11:58:59 CEST
+
+- Événements traités / hors campagne : **1 / 1**
+- Échec CSV → Excel identique : **1**, onzième occurrence consécutive
+- Réponses humaines / rebonds / actions sortantes : **0 / 0 / 0**
+- Effet sur les séquences, quotas et file LinkedIn : **aucun**
+
+
+<!-- GMAIL_WEBHOOK_20260917_120139_SYNC_FAILURE -->
+### Gmail webhook — 17 septembre 2026, 12:01:39 CEST
+
+- Événements traités / hors campagne : **1 / 1**
+- Échec CSV → Excel identique : **1**, douzième occurrence consécutive
+- Réponses humaines / rebonds / actions sortantes : **0 / 0 / 0**
+- Effet sur les séquences, quotas et file LinkedIn : **aucun**
