@@ -3470,3 +3470,12 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Classification : HORS_CAMPAGNE (notification GitHub Actions).
 - Incident : github_actions|sync-csv-to-xlsx|run_35196072747; correction manuelle requise.
 - Action externe : aucune.
+
+
+### GMAIL_WEBHOOK_20260917_094709_SYNC_ALERT
+
+- Horodatage : 2026-09-17T09:47:09+02:00
+- Message Gmail : 1a0ae55367fb6bf5
+- Classification : HORS_CAMPAGNE (notification GitHub Actions).
+- Incident : github_actions|sync-csv-to-xlsx|run_35196210121; correction manuelle requise.
+- Action externe : aucune.
