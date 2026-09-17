@@ -472,17 +472,17 @@
     "unique_email2_total": 118
   },
   "email2_fallback_last_action": {
-    "contact_id": "BANK-011",
-    "email2": "marie-eve.lamartiniere@bnpparibas.com",
+    "contact_id": "BANK-012",
+    "email2": "filipe.de-oliveira@bnpparibas.com",
     "status": "SENT_CONFIRMED",
     "channel": "gmail",
-    "sent_at": "2026-09-17T07:31:00Z",
-    "message_id": "1a0ae47bcfc305da",
-    "thread_id": "1a0ae47bcfc305da",
-    "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf",
+    "sent_at": "2026-09-17T07:31:20Z",
+    "message_id": "1a0ae488de8a1ca1",
+    "thread_id": "1a0ae488de8a1ca1",
+    "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
     "sent_folder_confirmed": true,
     "attachment_verified": true,
-    "idempotency_key": "BANK-011|gmail|email2_fallback|marie-eve.lamartiniere@bnpparibas.com"
+    "idempotency_key": "BANK-012|gmail|email2_fallback|filipe.de-oliveira@bnpparibas.com"
   },
   "email2_fallback_policy": {
     "amendment_key": "EMAIL2_FALLBACK_2026_09_15",
@@ -1420,16 +1420,16 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "contact_id": "BANK-011",
-    "email": "marie-eve.lamartiniere@bnpparibas.com",
+    "contact_id": "BANK-012",
+    "email": "filipe.de-oliveira@bnpparibas.com",
     "address_slot": "Email 2",
     "email_source": "email2_fallback",
     "channel": "gmail",
     "status": "SENT_CONFIRMED",
-    "sent_at": "2026-09-17T07:31:00Z",
-    "message_id": "1a0ae47bcfc305da",
-    "thread_id": "1a0ae47bcfc305da",
-    "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf"
+    "sent_at": "2026-09-17T07:31:20Z",
+    "message_id": "1a0ae488de8a1ca1",
+    "thread_id": "1a0ae488de8a1ca1",
+    "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf"
   },
   "email_initial_resume_last": {
     "checked_at": "2026-09-14T11:36:30Z",
@@ -1480,18 +1480,18 @@
       "combined": 100,
       "source": "config/outreach_policy.json"
     },
-    "gmail_unique_initial_actions_confirmed": 26,
+    "gmail_unique_initial_actions_confirmed": 27,
     "outlook_unique_initial_actions_confirmed": 0,
-    "combined_unique_initial_actions_confirmed": 26,
+    "combined_unique_initial_actions_confirmed": 27,
     "email1_actions_confirmed": 3,
     "email2_primary_actions_confirmed": 22,
-    "email2_fallback_actions_confirmed": 1,
+    "email2_fallback_actions_confirmed": 2,
     "provider_copies": {
-      "gmail": 26,
+      "gmail": 27,
       "outlook": 0,
-      "combined": 26
+      "combined": 27
     },
-    "reconciled_at": "2026-09-17T07:31:00Z",
+    "reconciled_at": "2026-09-17T07:31:20Z",
     "reconciliation_note": "25 Gmail initial actions confirmed individually in Sent with exact subject and attachment, then persisted before each next recipient. Personal/refusal replies excluded from the initial quota."
   },
   "email_invalid_addresses": [
@@ -11622,6 +11622,29 @@
         "attachment_verified": true,
         "provider": "gmail",
         "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU"
+      },
+      {
+        "contact_id": "BANK-012",
+        "channel": "gmail",
+        "sequence_step": "email2_fallback",
+        "email": "filipe.de-oliveira@bnpparibas.com",
+        "recipient": "filipe.de-oliveira@bnpparibas.com",
+        "thread_id": "1a0ae488de8a1ca1",
+        "lock_key": "BANK-012|gmail|email2_fallback|filipe.de-oliveira@bnpparibas.com",
+        "idempotency_key": "BANK-012|gmail|email2_fallback|filipe.de-oliveira@bnpparibas.com",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T07:30:00Z",
+        "lease_expires_at": null,
+        "original_email1_message_id": "1a0ae19f8896b661",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email2_fallback",
+        "identity_evidence": "DERIVED_FROM_VERIFIED_CSV_LINKEDIN_IDENTITY_AND_16_SAME_GROUP_COMPOUND_NAME_SAMPLES",
+        "sent_at": "2026-09-17T07:31:20Z",
+        "message_id": "1a0ae488de8a1ca1",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU"
       }
     ],
     "email_initial_locks": [
@@ -15189,16 +15212,22 @@
         "sequence_step": "email2_fallback",
         "email": "filipe.de-oliveira@bnpparibas.com",
         "recipient": "filipe.de-oliveira@bnpparibas.com",
-        "thread_id": "NEW_THREAD_PENDING",
+        "thread_id": "1a0ae488de8a1ca1",
         "lock_key": "BANK-012|gmail|email2_fallback|filipe.de-oliveira@bnpparibas.com",
         "idempotency_key": "BANK-012|gmail|email2_fallback|filipe.de-oliveira@bnpparibas.com",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-17T07:30:00Z",
-        "lease_expires_at": "2026-09-17T07:50:00Z",
+        "lease_expires_at": null,
         "original_email1_message_id": "1a0ae19f8896b661",
         "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
         "email_source": "email2_fallback",
-        "identity_evidence": "DERIVED_FROM_VERIFIED_CSV_LINKEDIN_IDENTITY_AND_16_SAME_GROUP_COMPOUND_NAME_SAMPLES"
+        "identity_evidence": "DERIVED_FROM_VERIFIED_CSV_LINKEDIN_IDENTITY_AND_16_SAME_GROUP_COMPOUND_NAME_SAMPLES",
+        "sent_at": "2026-09-17T07:31:20Z",
+        "message_id": "1a0ae488de8a1ca1",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU"
       }
     ],
     "key_fields": [
@@ -19043,14 +19072,19 @@
       "linkedin_effect": "HOLD_NO_NEW_LINKEDIN_ACTION_UNTIL_EMAIL2_RESULT",
       "name": "Filipe De Oliveira",
       "pattern": "first.last_compound_preserved",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "review_reason": "Nom complet observé sur LinkedIn, mais le rattachement du profil au BANK-ID doit être confirmé avant envoi.",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "identity_verified": true,
       "identity_evidence": "DERIVED_FROM_VERIFIED_CSV_LINKEDIN_IDENTITY_AND_16_SAME_GROUP_COMPOUND_NAME_SAMPLES",
       "email2_source": "DERIVED_FROM_VERIFIED_CSV_LINKEDIN_IDENTITY_AND_16_SAME_GROUP_COMPOUND_NAME_SAMPLES",
       "reserved_at": "2026-09-17T07:30:00Z",
-      "lease_expires_at": "2026-09-17T07:50:00Z"
+      "lease_expires_at": null,
+      "sent_at": "2026-09-17T07:31:20Z",
+      "message_id": "1a0ae488de8a1ca1",
+      "thread_id": "1a0ae488de8a1ca1",
+      "sent_folder_confirmed": true,
+      "attachment_verified": true
     }
   ],
   "pending_email_followups": [
@@ -19654,13 +19688,13 @@
     "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 26,
-    "email_initial_actions_gmail": 26,
+    "email_initial_actions_combined": 27,
+    "email_initial_actions_gmail": 27,
     "email_initial_actions_outlook": 0,
     "email_initial_email1": 3,
-    "email_initial_email2_fallback_after_email1_hard_bounce": 1,
+    "email_initial_email2_fallback_after_email1_hard_bounce": 2,
     "email_initial_email2_primary_when_email1_blank": 22,
-    "email_outbound_total_gmail": 111,
+    "email_outbound_total_gmail": 112,
     "email_outbound_total_outlook": 185,
     "gmail_email1_hard_bounces_confirmed": 1,
     "gmail_email2_hard_bounces_confirmed": 28,
@@ -19680,15 +19714,15 @@
     "outlook_hard_bounces_confirmed": 0,
     "outlook_indeterminate_delivery_failures": 3,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 26,
-    "provider_initial_copies_gmail": 26,
+    "provider_initial_copies_combined": 27,
+    "provider_initial_copies_gmail": 27,
     "provider_initial_copies_outlook": 0,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 446
   },
-  "updated_at": "2026-09-17T09:31:13+02:00",
+  "updated_at": "2026-09-17T09:31:20+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -19824,14 +19858,16 @@
     ],
     "new_initials_planned_max": 23,
     "confirmed_contact_ids": [
-      "BANK-011"
+      "BANK-011",
+      "BANK-012"
     ],
     "notes": [
       "Provider Sent folders reconciled before reservations.",
       "CSV identity and LinkedIn source confirmed for BANK-011 and BANK-012."
     ],
     "email2_fallbacks_confirmed": [
-      "BANK-011"
+      "BANK-011",
+      "BANK-012"
     ]
   }
 }
