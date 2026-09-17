@@ -3743,3 +3743,13 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Cause : `ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120`.
 - Synchronisation CSV → Excel, validation et génération ignorées.
 - Gmail étiqueté hors campagne et marqué comme lu ; aucun effet sur les séquences, quotas ou LinkedIn.
+
+
+<!-- GMAIL_WEBHOOK_20260917_120456_OUTSIDE -->
+## Gmail — newsletter hors campagne — 2026-09-17T12:04:56+02:00
+
+- Message `1a0aed3576849d48`, fil `1a0aed3576849d48`, history `9119874` ; classification `HORS_CAMPAGNE`.
+- Expéditeur : `Arnold Schwarzenegger <updates@schwarzenegger.com>` ; objet : `the search for the muscle-building gene`.
+- Newsletter de fitness et nutrition sans lien avec la campagne bancaire.
+- Gmail : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, un quota ou la file LinkedIn ; aucune réponse envoyée.
