@@ -3431,3 +3431,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Réponse humaine, rebond, redirection, file d’action ou effet sur les séquences : aucun.
 - Aucun email envoyé.
 - État persistant : commit `a49096ce84b2845e604ef9aebe02a73fa8d55e14`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 17 h 39
+
+- Message Kraken « How your xStocks can actually earn » classé `HORS_CAMPAGNE`.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Réponse humaine, rebond, redirection, file d’action ou effet sur les séquences : aucun.
+- Aucun email envoyé.
+- État persistant : commit `51abae6bce7053a32001cb96342abe34b3695456`.
