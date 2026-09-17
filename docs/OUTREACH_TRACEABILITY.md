@@ -4134,3 +4134,18 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `d1bdcd7fe5482641c61ee0fcb9ee5a87d809c795`, métriques `fe5cc95307f66596671ac987934168e02520af32`.
+
+## GMAIL_WEBHOOK_20260917_175116_1a0b010622fbd11a
+
+- Traité à : 2026-09-17T17:51:16+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b010622fbd11a:message_added`
+- Message / fil : `1a0b010622fbd11a` / `1a0b010622fbd11a`
+- Historique fournisseur : `9123688`
+- Expéditeur : Jean & Jody <momentum@libertywebi.com>
+- Objet : 🚨 2h avant le live final
+- Classification : **HORS_CAMPAGNE**
+- Motif : Courriel promotionnel automatique de Liberty Webi annonçant un live de formation commerciale, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b010622fbd11a|1a0b010622fbd11a`
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `51fd58010b7a38de8098b7da41b6c0cb54ae3dcd`, métriques `3998fdb29e5559b519652e5fa926520fb4b0c45e`.
