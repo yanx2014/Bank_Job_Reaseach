@@ -3221,3 +3221,17 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - 1 message examiné et classé **hors campagne** : newsletter d’actualité KPRC 2.
 - Réponses humaines : **0** ; rebonds permanents ou temporaires : **0** ; file LinkedIn : **aucun changement**.
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu. Aucun email ni réponse automatique envoyé.
+
+
+## Contrôle LinkedIn — 17 septembre 2026, 13:20 Europe/Paris
+
+- Mode : READ_CLASSIFY_PREPARE.
+- Nouvelles réponses humaines : 0.
+- Nouvelles acceptations de campagne : 0.
+- Invitations nouvellement confirmées par le fournisseur depuis le contrôle précédent : 11 (BANK-398, BANK-397, BANK-392, BANK-387, BANK-385, BANK-382, BANK-381, BANK-379, BANK-373, BANK-394, BANK-399).
+- Invitations LinkedIn confirmées le 17 septembre : 11.
+- Invitation restante sans preuve d’envoi : 1 (BANK-386, Ricardo H.).
+- FU1 LinkedIn toujours dues et non envoyées : 4 (BANK-206, BANK-213, BANK-175, BANK-235).
+- Actions externes effectuées par ce contrôle : 0.
+- Motif du reliquat : confirmation au moment de l’action requise par l’environnement.
+- Trace : `LINKEDIN_CONTROL_20260917_131452`.
