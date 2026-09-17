@@ -166,8 +166,8 @@
     "gmail_last_processed_history_id": "9117581",
     "gmail_last_processed_message_id": "1a0ae503cc7d0606",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwQAAAA",
-    "outlook_last_processed_received_at": "2026-09-17T06:34:54Z"
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
+    "outlook_last_processed_received_at": "2026-09-17T07:15:52Z"
   },
   "daily_closure_last": {
     "campaign_population": {
@@ -1311,10 +1311,10 @@
     "thread_id": "1a094d0c02faaa32"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-17T08:47:12+02:00",
+    "checked_at": "2026-09-17T09:45:27.931+02:00",
     "policy_version": "2.0",
     "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
-    "trace_id": "EMAIL_FOLLOWUP_20260917_084712",
+    "trace_id": "EMAIL_FOLLOWUP_20260917_0945",
     "due_followups": {
       "gmail": 0,
       "outlook": 0,
@@ -1325,20 +1325,18 @@
     "next_due_at": "2026-09-18T16:01:02+02:00",
     "reconciliation": {
       "gmail_checked": true,
-      "gmail_latest_message_id": "1a0ae1e9c2d7ddea",
-      "gmail_new_messages_after_cursor": 21,
-      "gmail_permanent_bounces": 21,
-      "gmail_email1_permanent_bounces": 2,
-      "gmail_email2_permanent_bounces": 19,
+      "gmail_new_human_replies_after_cursor": 0,
       "outlook_checked": true,
-      "outlook_latest_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwQAAAA",
-      "outlook_new_messages_after_cursor": 0,
+      "outlook_latest_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
+      "outlook_new_messages_after_cursor": 1,
+      "outlook_human_replies": 1,
+      "outlook_redirections_manual_required": 1,
       "sent_folders_checked": true
     },
     "registry_path": "data/contacts_bancaires.csv",
     "registry_sha": "794748f7af06456955cf5b2ffff760cf3097c060",
-    "registry_status": "CONNECTOR_CONTENT_EMPTY_OR_UNAVAILABLE; EMAIL2_EXTERNAL_SEND_BLOCKED",
-    "result": "NO_DUE_FOLLOWUPS_21_PERMANENT_BOUNCES_RECONCILED",
+    "registry_status": "CONNECTOR_CONTENT_EMPTY_OR_UNAVAILABLE; NO_AMBIGUOUS_EXTERNAL_ACTION",
+    "result": "NO_DUE_FOLLOWUPS_REDIRECTION_MANUAL_REQUIRED_RECONCILED",
     "sent": {
       "refusal_thank_you": 0,
       "manual_request_followup": 0,
@@ -2309,6 +2307,20 @@
       "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD1AAAA",
       "status": "PENDING_MANUAL_HANDLING_OUTBOUND_POLICY_BREACH_DETECTED",
       "outbound_policy_breach_incident_key": "2026-09-17|outlook|BANK-249|duplicate_refusal_thanks_redirection_policy_breach"
+    },
+    {
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "automatic_outbound_allowed": false,
+      "contact_id": "BANK-258",
+      "manual_action_required": true,
+      "orientation": "Fabrice Remondelli indique ne pas avoir de poste ouvert et avoir transmis le profil en interne à d’autres départements susceptibles d’être intéressés, sans garantie de retour.",
+      "original_email": "fabrice.remondelli@bpce.fr",
+      "original_name": "Fabrice Remondelli",
+      "received_at": "2026-09-17T07:15:52Z",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
+      "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
+      "status": "PENDING_MANUAL_HANDLING"
     }
   ],
   "email_reply_reconciliation_last": {
@@ -2888,6 +2900,15 @@
       "stopped_at": "2026-09-17T09:42:02+02:00",
       "all_future_email_followups_cancelled": true,
       "linkedin_queue_required": true
+    },
+    {
+      "contact_id": "BANK-258",
+      "channel": "all",
+      "reason": "HUMAN_REPLY_REDIRECTION_ON_EMAIL",
+      "return_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
+      "stopped_at": "2026-09-17T09:45:27.931+02:00",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true
     }
   ],
   "email_sequence_suspensions": [
@@ -19703,6 +19724,16 @@
         "reason": "HUMAN_REPLY_REDIRECTION_ON_EMAIL",
         "return_message_id": "1a0aa9e188f28625",
         "stopped_at": "2026-09-16T16:30:04+02:00"
+      },
+      {
+        "all_future_email_followups_cancelled": true,
+        "all_future_followups_cancelled": true,
+        "all_future_linkedin_followups_cancelled": true,
+        "channel": "all",
+        "contact_id": "BANK-258",
+        "reason": "HUMAN_REPLY_REDIRECTION_ON_EMAIL",
+        "return_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
+        "stopped_at": "2026-09-17T09:45:27.931+02:00"
       }
     ],
     "standing_send_authorization": {
@@ -19789,28 +19820,27 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-17T08:41:47+02:00",
+    "checked_at": "2026-09-17T09:45:27.931+02:00",
     "policy_version": "2.0",
     "policy_amendment": "UNFAVORABLE_REPLY_2026_09_16",
-    "trace_id": "OUTLOOK_CLASSIFICATION_20260917_084147",
-    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwQAAAA",
-    "cursor_received_at": "2026-09-17T06:34:54Z",
-    "messages_after_cursor": 8,
-    "classified": 2,
-    "human_replies": 0,
-    "redirections_manual_required": 0,
+    "trace_id": "OUTLOOK_CLASSIFICATION_20260917_0945",
+    "previous_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwQAAAA",
+    "previous_cursor_received_at": "2026-09-17T06:34:54Z",
+    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
+    "cursor_received_at": "2026-09-17T07:15:52Z",
+    "messages_after_cursor": 1,
+    "classified": 1,
+    "human_replies": 1,
+    "redirections_manual_required": 1,
     "automatic_absences": 0,
     "temporary_bounces": 0,
     "permanent_bounces": 0,
-    "outside_campaign": 2,
-    "review_required": 1,
+    "outside_campaign": 0,
+    "review_required": 0,
     "courtesy_replies_queued": 0,
     "courtesy_replies_sent": 0,
-    "courtesy_replies_observed_in_sent_folder": 6,
-    "outbound_policy_breaches": 1,
     "external_messages_sent": 0,
-    "external_messages_observed": 6,
-    "result": "OUTSIDE_CAMPAIGN_CLASSIFIED_AND_DUPLICATE_OUTBOUND_POLICY_BREACH"
+    "result": "REDIRECTION_MANUAL_REQUIRED_SEQUENCE_CLOSED"
   },
   "outlook_delivery_review_required": [
     {
@@ -20359,6 +20389,18 @@
       "sequence_effect": "NONE",
       "metrics_effect": "NONE",
       "idempotency_key": "outlook|outside_campaign|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD3AAAA|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD3AAAA"
+    },
+    {
+      "classification": "REDIRECTION_MANUAL_REQUIRED",
+      "classified_at": "2026-09-17T09:45:27.931+02:00",
+      "contact_id": "BANK-258",
+      "email": "fabrice.remondelli@bpce.fr",
+      "name": "Fabrice Remondelli",
+      "proof": "Réponse humaine : aucun poste ouvert dans son équipe ; le profil a été transmis en interne à d’autres départements, sans garantie de retour.",
+      "received_at": "2026-09-17T07:15:52Z",
+      "return_key": "BANK-258|outlook|redirection_manual_required|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA|fabrice.remondelli@bpce.fr",
+      "sequence_effect": "STOP_ALL_CHANNEL_FOLLOWUPS_AND_MANUAL_HANDLING",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA"
     }
   ],
   "outlook_sent_reconciliation_last": {
@@ -21701,7 +21743,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 469
   },
-  "updated_at": "2026-09-17T09:45:00+02:00",
+  "updated_at": "2026-09-17T09:45:27.931+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
