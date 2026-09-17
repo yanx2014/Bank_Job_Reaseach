@@ -3512,3 +3512,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Preuve Gmail : label `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet sur les séquences, la file LinkedIn et les quotas : aucun.
 - Déduplication : message_id, thread_id, event_id et clé `gmail|outside_campaign|1a0ae85d4b6eb4cf|1a0ae85d4b6eb4cf` vérifiés.
+
+
+<!-- FINISH_INITIAL_CONTACTS_20260917_1030 -->
+## 2026-09-17 10:30–10:51 — Session de finalisation des premiers contacts Outlook
+
+- Sources relues avant action : politique 2.0, état, registre CSV, modèle final du 16 septembre et plafonds sur `main`.
+- Réconciliation d’ouverture : 50 emails initiaux Gmail, 0 Outlook, 50 combinés ; aucun repli Email 2 admissible en attente.
+- Incident BANK-265 : une première recherche Outlook a renvoyé zéro résultat ; après l’envoi, l’inventaire exhaustif a retrouvé deux messages antérieurs du 16 septembre. Le nouveau message `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwRAAAA` est tracé comme copie dupliquée, exclue des contacts uniques et du quota initial.
+- Mesure corrective : arrêt immédiat, puis inventaire complet de 312 messages Outlook et 267 messages Gmail avant reprise.
+- Nouveaux contacts uniques confirmés : **25** — BANK-371, BANK-373, BANK-374, BANK-377, BANK-378, BANK-379, BANK-380, BANK-381, BANK-382, BANK-383, BANK-385, BANK-386, BANK-387, BANK-388, BANK-389, BANK-390, BANK-391, BANK-392, BANK-393, BANK-394, BANK-395, BANK-396, BANK-397, BANK-398, BANK-399.
+- Répartition : **21 Email 1** et **4 Email 2 primaires**.
+- Pour chaque nouveau contact : absence d’historique fournisseur confirmée, verrou individuel persisté, envoi Outlook, contrôle du message dans Envoyés, vérification du nom exact du CV, puis persistance avant le suivant.
+- Espacement minimal de 12 secondes respecté.
+- Réconciliation finale : 50 Gmail + 25 Outlook = **75 emails initiaux uniques** ; 76 copies fournisseur en comptant la copie BANK-265.
+- Tous les 26 messages Outlook au nouvel objet possèdent une pièce jointe.
+- Contacts uniques approchés : **494** ; contacts restant à approcher : **6**.
