@@ -12919,6 +12919,27 @@
         "variable2": "Nicolas",
         "variable3": "la donnée et le reporting de risque",
         "variable6": "Groupe BPCE"
+      },
+      {
+        "contact_id": "BANK-232",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "norden.dafir@bpce.fr",
+        "recipient": "norden.dafir@bpce.fr",
+        "lock_key": "BANK-232|gmail|initial_email|NEW_THREAD_PENDING|norden.dafir@bpce.fr",
+        "idempotency_key": "BANK-232|gmail|initial_email|NEW_THREAD_PENDING|norden.dafir@bpce.fr",
+        "thread_id": "NEW_THREAD_PENDING",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T06:45:11.801Z",
+        "lease_expires_at": "2026-09-17T07:00:11.801Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Norden",
+        "variable3": "la transformation des processus bancaires",
+        "variable6": "Groupe BPCE"
       }
     ],
     "key_fields": [
@@ -16881,7 +16902,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 435
   },
-  "updated_at": "2026-09-17T06:44:55.619Z",
+  "updated_at": "2026-09-17T06:45:11.801Z",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -16910,7 +16931,8 @@
       "BANK-226",
       "BANK-227",
       "BANK-229",
-      "BANK-230"
+      "BANK-230",
+      "BANK-232"
     ],
     "confirmed_contact_ids": [
       "BANK-011",
@@ -16930,8 +16952,8 @@
     ],
     "skipped_provider_duplicates": [],
     "started_at": "2026-09-17T06:39:08.513Z",
-    "current_action_key": "BANK-230|gmail|initial_email|NEW_THREAD_PENDING|nicolas.delin@bpce.fr",
-    "current_action_lease_expires_at": "2026-09-17T06:59:55.619Z",
+    "current_action_key": "BANK-232|gmail|initial_email|NEW_THREAD_PENDING|norden.dafir@bpce.fr",
+    "current_action_lease_expires_at": "2026-09-17T07:00:11.801Z",
     "last_initial_action": {
       "contact_id": "BANK-229",
       "recipient": "marine.langlois@bpce.fr",
