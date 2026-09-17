@@ -4119,3 +4119,18 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et état non lu retiré. Aucun email envoyé.
 - Effet séquence : `NONE` ; files et compteurs de campagne inchangés.
 - État persistant : commit `96962129885a5b8c4350e9cf48e6e702506d6180`.
+
+## GMAIL_WEBHOOK_20260917_174829_1a0b00ddfd0a4a2f
+
+- Traité à : 2026-09-17T17:48:29+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b00ddfd0a4a2f:message_added`
+- Message / fil : `1a0b00ddfd0a4a2f` / `1a0b00ddfd0a4a2f`
+- Historique fournisseur : `9123658`
+- Expéditeur : Matthieu de Voyage-Langue <matthieu@voyage-langue.com>
+- Objet : 🌴 3 séjours linguistiques au bord de l’eau
+- Classification : **HORS_CAMPAGNE**
+- Motif : Newsletter promotionnelle automatique de Voyage-Langue présentant des séjours linguistiques, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b00ddfd0a4a2f|1a0b00ddfd0a4a2f`
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `d1bdcd7fe5482641c61ee0fcb9ee5a87d809c795`, métriques `fe5cc95307f66596671ac987934168e02520af32`.
