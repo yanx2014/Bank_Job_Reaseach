@@ -3809,3 +3809,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Classification : `HORS_CAMPAGNE`. Motif : promotion automatique invitant à reprendre un abonnement Netflix, sans relation avec les contacts ou séquences de la campagne bancaire.
 - Déduplication : clé `gmail|outside_campaign|1a0af0583c926187|1a0af0583c926187`, absente avant traitement.
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et libellé `UNREAD` retiré. Aucun message envoyé, aucune séquence arrêtée ou créée, aucune file LinkedIn modifiée.
+
+
+## Événement Gmail — 2026-09-17T13:01:46+02:00
+
+<!-- GMAIL_EVENT_20260917_130146_1a0af074c0db178b -->
+
+- Compte vérifié : `yannebrou@gmail.com`.
+- Message Gmail `1a0af074c0db178b`, fil `1a0af074c0db178b`, history ID `9121290` ; expéditeur KPRC 2 `kprc2@newsletters.click2houston.com` ; objet relatif à la météo et à un vote fiscal dans le comté de Harris.
+- Classification : `HORS_CAMPAGNE`. Motif : newsletter d’actualité locale de Houston, sans relation avec les contacts ou séquences de la campagne bancaire.
+- Déduplication : clé `gmail|outside_campaign|1a0af074c0db178b|1a0af074c0db178b`, absente avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et libellé `UNREAD` retiré. Aucun message envoyé, aucune séquence arrêtée ou créée, aucune file LinkedIn modifiée.
