@@ -1416,12 +1416,12 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "contact_id": "BANK-232",
-    "recipient": "norden.dafir@bpce.fr",
+    "contact_id": "BANK-233",
+    "recipient": "patrick.phengsy@bpce.fr",
     "channel": "gmail",
-    "message_id": "1a0ae1cc65aae5de",
-    "thread_id": "1a0ae1cc65aae5de",
-    "sent_at": "2026-09-17T06:45:18.085Z",
+    "message_id": "1a0ae1cf9950050a",
+    "thread_id": "1a0ae1cf9950050a",
+    "sent_at": "2026-09-17T06:45:31.596Z",
     "attachment_verified": true,
     "result": "SENT_CONFIRMED"
   },
@@ -1474,16 +1474,16 @@
       "combined": 100,
       "source": "config/outreach_policy.json"
     },
-    "gmail_unique_initial_actions_confirmed": 15,
+    "gmail_unique_initial_actions_confirmed": 16,
     "outlook_unique_initial_actions_confirmed": 0,
-    "combined_unique_initial_actions_confirmed": 15,
+    "combined_unique_initial_actions_confirmed": 16,
     "email1_actions_confirmed": 2,
-    "email2_primary_actions_confirmed": 13,
+    "email2_primary_actions_confirmed": 14,
     "email2_fallback_actions_confirmed": 0,
     "provider_copies": {
-      "gmail": 15,
+      "gmail": 16,
       "outlook": 0,
-      "combined": 15
+      "combined": 16
     },
     "reconciled_at": "2026-09-17T06:40:15.845Z"
   },
@@ -9675,6 +9675,32 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-233",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "patrick.phengsy@bpce.fr",
+        "recipient": "patrick.phengsy@bpce.fr",
+        "lock_key": "BANK-233|gmail|initial_email|NEW_THREAD_PENDING|patrick.phengsy@bpce.fr",
+        "idempotency_key": "BANK-233|gmail|initial_email|NEW_THREAD_PENDING|patrick.phengsy@bpce.fr",
+        "thread_id": "1a0ae1cf9950050a",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T06:45:21.474Z",
+        "lease_expires_at": null,
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Patrick",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Groupe BPCE",
+        "sent_at": "2026-09-17T06:45:31.596Z",
+        "message_id": "1a0ae1cf9950050a",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "email_initial_locks": [
@@ -12980,10 +13006,10 @@
         "recipient": "patrick.phengsy@bpce.fr",
         "lock_key": "BANK-233|gmail|initial_email|NEW_THREAD_PENDING|patrick.phengsy@bpce.fr",
         "idempotency_key": "BANK-233|gmail|initial_email|NEW_THREAD_PENDING|patrick.phengsy@bpce.fr",
-        "thread_id": "NEW_THREAD_PENDING",
-        "status": "RESERVED",
+        "thread_id": "1a0ae1cf9950050a",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-17T06:45:21.474Z",
-        "lease_expires_at": "2026-09-17T07:00:21.474Z",
+        "lease_expires_at": null,
         "template_source": "templates/message_motivation.md#Email",
         "template_version": "FINAL_VALIDATED_2026-09-16",
         "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
@@ -12991,7 +13017,12 @@
         "email_source": "email2_primary",
         "variable2": "Patrick",
         "variable3": "la donnée et le reporting de risque",
-        "variable6": "Groupe BPCE"
+        "variable6": "Groupe BPCE",
+        "sent_at": "2026-09-17T06:45:31.596Z",
+        "message_id": "1a0ae1cf9950050a",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "key_fields": [
@@ -16916,16 +16947,16 @@
   "timezone": "Europe/Paris",
   "today": {
     "automatic_absences_confirmed": 0,
-    "contacts_remaining_to_approach": 64,
+    "contacts_remaining_to_approach": 63,
     "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 15,
-    "email_initial_actions_gmail": 15,
+    "email_initial_actions_combined": 16,
+    "email_initial_actions_gmail": 16,
     "email_initial_actions_outlook": 0,
     "email_initial_email1": 2,
     "email_initial_email2_fallback_after_email1_hard_bounce": 0,
-    "email_initial_email2_primary_when_email1_blank": 13,
+    "email_initial_email2_primary_when_email1_blank": 14,
     "email_outbound_total_gmail": 110,
     "email_outbound_total_outlook": 185,
     "gmail_email1_hard_bounces_confirmed": 1,
@@ -16946,15 +16977,15 @@
     "outlook_hard_bounces_confirmed": 0,
     "outlook_indeterminate_delivery_failures": 3,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 15,
-    "provider_initial_copies_gmail": 15,
+    "provider_initial_copies_combined": 16,
+    "provider_initial_copies_gmail": 16,
     "provider_initial_copies_outlook": 0,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
-    "unique_contacts_approached": 436
+    "unique_contacts_approached": 437
   },
-  "updated_at": "2026-09-17T06:45:21.474Z",
+  "updated_at": "2026-09-17T06:45:31.596Z",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -16967,7 +16998,7 @@
       "outlook": 0,
       "combined": 0
     },
-    "session_new_initials_confirmed": 15,
+    "session_new_initials_confirmed": 16,
     "selected_contact_ids": [
       "BANK-011",
       "BANK-012",
@@ -17002,19 +17033,20 @@
       "BANK-226",
       "BANK-227",
       "BANK-229",
-      "BANK-232"
+      "BANK-232",
+      "BANK-233"
     ],
     "skipped_provider_duplicates": [],
     "started_at": "2026-09-17T06:39:08.513Z",
-    "current_action_key": "BANK-233|gmail|initial_email|NEW_THREAD_PENDING|patrick.phengsy@bpce.fr",
-    "current_action_lease_expires_at": "2026-09-17T07:00:21.474Z",
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "last_initial_action": {
-      "contact_id": "BANK-232",
-      "recipient": "norden.dafir@bpce.fr",
+      "contact_id": "BANK-233",
+      "recipient": "patrick.phengsy@bpce.fr",
       "channel": "gmail",
-      "message_id": "1a0ae1cc65aae5de",
-      "thread_id": "1a0ae1cc65aae5de",
-      "sent_at": "2026-09-17T06:45:18.085Z",
+      "message_id": "1a0ae1cf9950050a",
+      "thread_id": "1a0ae1cf9950050a",
+      "sent_at": "2026-09-17T06:45:31.596Z",
       "attachment_verified": true,
       "result": "SENT_CONFIRMED"
     }
