@@ -166,8 +166,8 @@
     "gmail_last_processed_history_id": "9124751",
     "gmail_last_processed_message_id": "1a0b0a28344aa03b",
     "linkedin_last_reconciled_at": "2026-09-17T21:23:31+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtDAAAA",
-    "outlook_last_processed_received_at": "2026-09-17T17:21:19Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtEAAAA",
+    "outlook_last_processed_received_at": "2026-09-17T19:08:26Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw5AAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-17T10:54:50Z"
   },
@@ -1462,11 +1462,11 @@
     "thread_id": "1a094d0c02faaa32"
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-17T17:59:01+02:00",
+    "checked_at": "2026-09-17T21:26:19+02:00",
     "due_followups": {
-      "gmail": 28,
+      "gmail": 0,
       "outlook": 0,
-      "total": 28
+      "total": 0
     },
     "external_messages_sent": 0,
     "pending_manual_request_followups": 0,
@@ -1475,18 +1475,19 @@
     "reconciliation": {
       "gmail_inbox_and_sent_checked": true,
       "outlook_inbox_and_sent_checked": true,
-      "new_provider_messages_after_cursors": 0,
-      "overdue_gmail_contacts_checked": 28,
-      "overdue_human_replies_found": 0
+      "new_provider_messages_after_cursors": 1,
+      "new_campaign_messages_after_cursors": 0,
+      "outlook_out_of_campaign_classified": 1,
+      "provider_pagination_complete": true
     },
-    "result": "OPEN_SEQUENCES_RECALCULATED_AND_DEFERRED_AFTER_DAILY_CUTOFF",
+    "result": "ONE_OUT_OF_CAMPAIGN_MESSAGE_CLASSIFIED_AND_ACTIONS_DEFERRED_AFTER_DAILY_CUTOFF",
     "sent": {
       "follow_up_1": 0,
       "follow_up_2": 0,
       "manual_request_followup": 0,
       "refusal_thank_you": 0
     },
-    "trace_id": "EMAIL_FOLLOWUP_20260917_1759"
+    "trace_id": "EMAIL_FOLLOWUP_20260917_212619"
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -25666,14 +25667,14 @@
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
     "automatic_absences": 0,
-    "checked_at": "2026-09-17T20:25:34+02:00",
+    "checked_at": "2026-09-17T21:26:19+02:00",
     "classified": 1,
     "classification_and_queue_only": true,
     "courtesy_replies_queued": 0,
     "courtesy_replies_sent": 0,
     "cursor_advanced": true,
-    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtDAAAA",
-    "cursor_received_at": "2026-09-17T17:21:19Z",
+    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtEAAAA",
+    "cursor_received_at": "2026-09-17T19:08:26Z",
     "external_messages_sent": 0,
     "human_replies": 0,
     "indeterminate_bounces": 0,
@@ -25689,7 +25690,7 @@
     "result": "ONE_OUT_OF_CAMPAIGN_MESSAGE_CLASSIFIED_CURSOR_ADVANCED",
     "review_required": 0,
     "temporary_bounces": 0,
-    "trace_id": "OUTLOOK_RECONCILIATION_20260917_202534"
+    "trace_id": "EMAIL_FOLLOWUP_20260917_212619"
   },
   "outlook_delivery_review_required": [
     {
@@ -25933,12 +25934,24 @@
       "sequence_effect": "NONE",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtDAAAA",
       "subject": "quick question"
+    },
+    {
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtEAAAA",
+      "received_at": "2026-09-17T19:08:26Z",
+      "sender": "Reddit <noreply@redditmail.com>",
+      "subject": "\"Hiring: Remote Appointment Setter-Home Service B2C\"",
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T21:26:19+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "reason": "Notification Reddit automatisée concernant une offre de télétravail sans lien avec un contact ni un fil de la campagne bancaire.",
+      "sequence_effect": "NONE"
     }
   ],
   "outlook_returns_last_poll": {
     "automatic_absences": 0,
-    "checked_at": "2026-09-17T20:25:34+02:00",
-    "cursor_received_at": "2026-09-17T17:21:19Z",
+    "checked_at": "2026-09-17T21:26:19+02:00",
+    "cursor_received_at": "2026-09-17T19:08:26Z",
     "indeterminate_bounces": 0,
     "messages_after_cursor": 1,
     "outside_campaign": 1,
@@ -26747,7 +26760,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-17T20:25:34+02:00",
+    "checked_at": "2026-09-17T21:26:19+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "excluded_initial_or_email2_messages": 40,
@@ -31676,7 +31689,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-17T21:23:31+02:00",
+  "updated_at": "2026-09-17T21:26:19+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
