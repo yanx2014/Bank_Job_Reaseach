@@ -26238,7 +26238,16 @@
     "refusal_thank_you_duplicates_found": 0,
     "result": "DISTINCT_SENT_CURSOR_INITIALIZED_NO_MANUAL_REQUEST_CANDIDATE",
     "scan_from": "2026-09-17T00:00:00Z",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260917_171836"
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260917_171836",
+    "cross_channel_checks": {
+      "gmail_sent_messages_examined": 52,
+      "gmail_sent_pages_complete": true,
+      "gmail_manual_request_candidates_observed": 0,
+      "gmail_refusal_thank_you_messages_observed": 2,
+      "gmail_scan_query": "in:sent after:2026/09/17 before:2026/09/18 -in:trash",
+      "linkedin_check_required": false,
+      "reason": "No new unfavorable Outlook return or courtesy queue item required cross-channel LinkedIn thread validation."
+    }
   },
   "pending_email2_fallbacks": [
     {
