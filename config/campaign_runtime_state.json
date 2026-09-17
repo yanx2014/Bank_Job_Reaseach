@@ -165,7 +165,7 @@
   "cursors": {
     "gmail_last_processed_history_id": "9124751",
     "gmail_last_processed_message_id": "1a0b0a28344aa03b",
-    "linkedin_last_reconciled_at": "2026-09-17T20:13:55+02:00",
+    "linkedin_last_reconciled_at": "2026-09-17T21:23:31+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtDAAAA",
     "outlook_last_processed_received_at": "2026-09-17T17:21:19Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw5AAAA",
@@ -23323,7 +23323,8 @@
         "status": "DEFERRED_TO_NEXT_DAY_0830",
         "thread_checked_at": "2026-09-17T20:13:55+02:00",
         "thread_empty": true,
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30"
+        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
+        "last_observed_at": "2026-09-17T21:23:31+02:00"
       },
       {
         "accepted_at": null,
@@ -23341,7 +23342,8 @@
         "status": "DEFERRED_TO_NEXT_DAY_0830",
         "thread_checked_at": "2026-09-17T20:13:55+02:00",
         "thread_empty": true,
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30"
+        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
+        "last_observed_at": "2026-09-17T21:23:31+02:00"
       },
       {
         "accepted_at": null,
@@ -23359,7 +23361,8 @@
         "status": "DEFERRED_TO_NEXT_DAY_0830",
         "thread_checked_at": "2026-09-17T20:13:55+02:00",
         "thread_empty": true,
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30"
+        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
+        "last_observed_at": "2026-09-17T21:23:31+02:00"
       },
       {
         "accepted_at": null,
@@ -23377,7 +23380,8 @@
         "status": "DEFERRED_TO_NEXT_DAY_0830",
         "thread_checked_at": "2026-09-17T20:13:55+02:00",
         "thread_empty": true,
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30"
+        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
+        "last_observed_at": "2026-09-17T21:23:31+02:00"
       }
     ],
     "action_time_authorization_2026_09_14": {
@@ -23426,7 +23430,7 @@
       "campaign_human_replies_confirmed": 0,
       "campaign_initial_messages_confirmed": 0,
       "captcha_or_platform_warning": false,
-      "checked_at": "2026-09-17T20:13:55+02:00",
+      "checked_at": "2026-09-17T21:23:31+02:00",
       "deferred_initial_messages": 4,
       "deferred_followups": 4,
       "external_actions_taken": 0,
@@ -23629,7 +23633,7 @@
     "interactive_preflight_last": {
       "authenticated": true,
       "blocker": "DAILY_HARD_STOP_AFTER_17_30",
-      "checked_at": "2026-09-17T20:13:55+02:00",
+      "checked_at": "2026-09-17T21:23:31+02:00",
       "confirmation_required": false,
       "deferred_initial_contact_ids": [
         "BANK-381",
@@ -23666,9 +23670,9 @@
       "new_non_campaign_connections": 0,
       "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
       "policy_version": "2.0",
-      "provider_evidence": "Relations LinkedIn triées par ajouts récents et fils exacts des quatre FU1 vérifiés dans la session authentifiée.",
+      "provider_evidence": "Relations LinkedIn triées par ajouts récents et boîte de réception récente vérifiées dans la session authentifiée.",
       "result": "NO_NEW_EVENT_AND_EIGHT_ACTIONS_RETAINED_AFTER_HARD_STOP",
-      "trace_id": "LINKEDIN_CONTROL_20260917_201355"
+      "trace_id": "LINKEDIN_CONTROL_20260917_212331"
     },
     "interactive_send_session": {
       "completed_at": "2026-09-16T10:15:35+02:00",
@@ -24915,11 +24919,11 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-17T20:13:55+02:00",
+    "last_preflight_at": "2026-09-17T21:23:31+02:00",
     "last_preflight_result": "EIGHT_ACTIONS_DEFERRED_AFTER_DAILY_HARD_STOP_NO_NEW_EVENT",
-    "last_reconciled_at": "2026-09-17T20:13:55+02:00",
+    "last_reconciled_at": "2026-09-17T21:23:31+02:00",
     "last_reconciliation": {
-      "checked_at": "2026-09-17T20:13:55+02:00",
+      "checked_at": "2026-09-17T21:23:31+02:00",
       "daily_cutoff_applied": true,
       "deferred_followups": 4,
       "external_actions_taken": 0,
@@ -24930,11 +24934,11 @@
       "new_human_refusals": 0,
       "new_human_replies": 0,
       "next_authorized_action_at": "2026-09-18T08:30:00+02:00",
-      "proof": "Session LinkedIn authentifiée : page Relations triée par ajouts récents inchangée (BANK-381, BANK-373, BANK-385 et BANK-399 toujours relations du 17 septembre) ; liste récente sans nouveau message de campagne ; fils exacts des quatre FU1 contenant uniquement le message initial ; aucun message envoyé après 17:30.",
+      "proof": "Session LinkedIn authentifiée : page Relations triée par ajouts récents inchangée (BANK-381, BANK-373, BANK-385 et BANK-399 restent les dernières acceptations de campagne) ; boîte de réception récente sans nouveau message de campagne ; aperçus des quatre FU1 toujours limités au message initial ; aucun message envoyé après 17:30.",
       "result": "NO_NEW_EVENT_FOUR_OPENINGS_AND_FOUR_FU1_RETAINED_FOR_NEXT_DAY_0830"
     },
     "last_scheduled_control": {
-      "checked_at": "2026-09-17T20:13:55+02:00",
+      "checked_at": "2026-09-17T21:23:31+02:00",
       "authenticated": true,
       "new_human_replies": 0,
       "new_acceptances": 0,
@@ -25011,7 +25015,8 @@
         "thread_id": "2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
         "variable2": "Anouar",
         "variable3": "la donnée et le reporting de risque",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30"
+        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
+        "last_reconciled_at": "2026-09-17T21:23:31+02:00"
       },
       {
         "channel": "linkedin",
@@ -25037,7 +25042,8 @@
         "thread_id": "2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
         "variable2": "Divyanshu",
         "variable3": "la transformation des processus bancaires",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30"
+        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
+        "last_reconciled_at": "2026-09-17T21:23:31+02:00"
       },
       {
         "channel": "linkedin",
@@ -25063,7 +25069,8 @@
         "thread_id": "2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
         "variable2": "Mohamed",
         "variable3": "la donnée et le reporting de risque",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30"
+        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
+        "last_reconciled_at": "2026-09-17T21:23:31+02:00"
       },
       {
         "channel": "linkedin",
@@ -25089,7 +25096,8 @@
         "thread_id": "2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
         "variable2": "Sonia",
         "variable3": "la donnée et le reporting de risque",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30"
+        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
+        "last_reconciled_at": "2026-09-17T21:23:31+02:00"
       }
     ],
     "pending_priority_initial_messages": [
@@ -25340,7 +25348,8 @@
           "no_initial_message": true
         },
         "deferred_to": "2026-09-18T08:30:00+02:00",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30"
+        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
+        "last_reconciled_at": "2026-09-17T21:23:31+02:00"
       },
       {
         "channel": "linkedin",
@@ -25377,7 +25386,8 @@
           "no_initial_message": true
         },
         "deferred_to": "2026-09-18T08:30:00+02:00",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30"
+        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
+        "last_reconciled_at": "2026-09-17T21:23:31+02:00"
       },
       {
         "channel": "linkedin",
@@ -25414,7 +25424,8 @@
           "no_initial_message": true
         },
         "deferred_to": "2026-09-18T08:30:00+02:00",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30"
+        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
+        "last_reconciled_at": "2026-09-17T21:23:31+02:00"
       },
       {
         "channel": "linkedin",
@@ -25451,7 +25462,8 @@
           "first_degree_relation": true,
           "no_human_reply": true,
           "no_initial_message": true
-        }
+        },
+        "last_reconciled_at": "2026-09-17T21:23:31+02:00"
       }
     ],
     "priority_automation": {
@@ -31664,7 +31676,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-17T20:31:00+02:00",
+  "updated_at": "2026-09-17T21:23:31+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
