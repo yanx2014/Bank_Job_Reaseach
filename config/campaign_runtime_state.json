@@ -165,7 +165,7 @@
   "cursors": {
     "gmail_last_processed_history_id": "9123222",
     "gmail_last_processed_message_id": "1a0afeb4fa34d143",
-    "linkedin_last_reconciled_at": "2026-09-17T16:46:52+02:00",
+    "linkedin_last_reconciled_at": "2026-09-17T17:23:05+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEDAAAA",
     "outlook_last_processed_received_at": "2026-09-17T12:57:48Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw5AAAA",
@@ -22849,15 +22849,15 @@
         "accepted_time_attested": false,
         "contact_id": "BANK-381",
         "eligible_at": "2026-09-17T16:56:52+02:00",
-        "evidence": "Page Relations triée par Ajouts récents : Omayma BEN ABOUBOU, connexion le 17 septembre 2026 ; relation de premier niveau ; fil/composeur vide ; aucune réponse humaine ni premier message.",
+        "evidence": "Page Relations triée par Ajouts récents : Omayma BEN ABOUBOU, connexion le 17 septembre 2026 ; relation de premier niveau ; fil/composeur vide ; aucune réponse humaine ni premier message. Recontrôle à 17:23 : relation de premier niveau et composeur toujours vide.",
         "first_eligible_hourly_check": "2026-09-17T17:20:00+02:00",
         "first_observed_at": "2026-09-17T16:46:52+02:00",
         "human_reply_present": false,
         "name": "Omayma BEN ABOUBOU",
         "profile_url": "https://www.linkedin.com/in/omayma-ben-aboubou-415a46267/",
         "relation_first_degree_confirmed": true,
-        "status": "WAITING_MINIMUM_DELAY",
-        "thread_checked_at": "2026-09-17T16:46:52+02:00",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "thread_checked_at": "2026-09-17T17:23:05+02:00",
         "thread_empty": true
       },
       {
@@ -22866,15 +22866,32 @@
         "accepted_time_attested": false,
         "contact_id": "BANK-373",
         "eligible_at": "2026-09-17T16:56:52+02:00",
-        "evidence": "Page Relations triée par Ajouts récents : Melika KHELIL, connexion le 17 septembre 2026 ; relation de premier niveau ; fil/composeur vide ; aucune réponse humaine ni premier message.",
+        "evidence": "Page Relations triée par Ajouts récents : Melika KHELIL, connexion le 17 septembre 2026 ; relation de premier niveau ; fil/composeur vide ; aucune réponse humaine ni premier message. Recontrôle à 17:23 : relation de premier niveau et composeur toujours vide.",
         "first_eligible_hourly_check": "2026-09-17T17:20:00+02:00",
         "first_observed_at": "2026-09-17T16:46:52+02:00",
         "human_reply_present": false,
         "name": "Melika KHELIL",
         "profile_url": "https://www.linkedin.com/in/melika-khelil/",
         "relation_first_degree_confirmed": true,
-        "status": "WAITING_MINIMUM_DELAY",
-        "thread_checked_at": "2026-09-17T16:46:52+02:00",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "thread_checked_at": "2026-09-17T17:23:05+02:00",
+        "thread_empty": true
+      },
+      {
+        "accepted_at": null,
+        "accepted_date_displayed": "2026-09-17",
+        "accepted_time_attested": false,
+        "contact_id": "BANK-385",
+        "eligible_at": "2026-09-17T17:26:25+02:00",
+        "evidence": "Page Relations triée par Ajouts récents : Raphael Samama, connexion affichée le 17 septembre 2026 ; profil exact et relation de premier niveau confirmés ; fil/composeur vide ; aucune réponse humaine ni premier message. Heure exacte d’acceptation non attestée.",
+        "first_eligible_hourly_check": "2026-09-18T08:30:00+02:00",
+        "first_observed_at": "2026-09-17T17:16:25+02:00",
+        "human_reply_present": false,
+        "name": "Raphael Samama",
+        "profile_url": "https://www.linkedin.com/in/raphael-samama-3676a968/",
+        "relation_first_degree_confirmed": true,
+        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "thread_checked_at": "2026-09-17T17:23:05+02:00",
         "thread_empty": true
       }
     ],
@@ -23134,13 +23151,24 @@
     "interactive_preflight_last": {
       "authenticated": true,
       "blocker": null,
-      "checked_at": "2026-09-17T16:46:52+02:00",
+      "checked_at": "2026-09-17T17:23:05+02:00",
       "confirmation_required": {
         "followups": 4,
-        "initial_messages": 0,
-        "reason": "Les communications LinkedIn exigent une confirmation au moment de l’action.",
-        "status": "FOLLOWUPS_AWAITING_USER_CONFIRMATION_INITIALS_WAITING_MINIMUM_DELAY"
+        "initial_messages": 2,
+        "contact_ids": [
+          "BANK-381",
+          "BANK-373",
+          "BANK-206",
+          "BANK-213",
+          "BANK-175",
+          "BANK-235"
+        ],
+        "reason": "LinkedIn impose une confirmation au moment de l’action pour ces communications représentatives.",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION"
       },
+      "deferred_initial_contact_ids": [
+        "BANK-385"
+      ],
       "due_followup_contact_ids": [
         "BANK-206",
         "BANK-213",
@@ -23148,39 +23176,36 @@
         "BANK-235"
       ],
       "due_followups_found": 4,
-      "due_followups_status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+      "due_followups_status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+      "due_initial_contact_ids": [
+        "BANK-381",
+        "BANK-373"
+      ],
+      "due_initial_messages_found": 2,
       "external_actions_taken_by_this_execution": 0,
-      "first_eligible_hourly_check": "2026-09-17T17:20:00+02:00",
       "followups_sent_by_this_execution": 0,
       "initial_messages_sent_by_this_execution": 0,
       "invitation_candidate_contact_ids": [],
       "invitation_candidates_retained": 0,
       "invitations_sent_by_this_execution": 0,
-      "minimum_delay_elapsed_at": "2026-09-17T16:56:52+02:00",
-      "mode": "READ_CLASSIFY_PREPARE",
+      "mode": "LIVE_READ_VERIFY_PREPARE",
       "new_acceptance_contact_ids": [
-        "BANK-381",
-        "BANK-373"
+        "BANK-385"
       ],
-      "new_acceptances": 2,
+      "new_acceptances": 1,
       "new_human_refusals": 0,
       "new_human_replies": 0,
-      "new_non_campaign_connections": 1,
+      "new_non_campaign_connections": 0,
       "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
       "policy_version": "2.0",
       "provider_evidence": {
-        "acceptance_threads": "Fils d’Omayma et Melika ouverts en lecture seule : relations de premier niveau, composeurs vides, aucun premier message ni réponse humaine.",
-        "due_threads": "Les quatre FU1 restent sans réponse humaine ni relance ; le fil exact d’Anouar contient uniquement le message initial.",
-        "inbox": "Messagerie authentifiée contrôlée : aucune nouvelle réponse humaine de campagne ; seul l’élément sponsorisé Clarisse Djomkam est non lu.",
-        "invitation_queue": "Les 12 invitations du lot précédent sont déjà réconciliées ; aucune nouvelle invitation due.",
-        "recent_connections": "Ajouts récents : deux nouvelles relations de campagne le 17 septembre 2026 — BANK-381 Omayma BEN ABOUBOU et BANK-373 Melika KHELIL — plus Mohamed Bellahcene hors campagne."
+        "acceptance_threads": "Omayma BEN ABOUBOU, Melika KHELIL et Raphael Samama : profils exacts, relations de premier niveau, composeurs vides, aucun message initial ni réponse humaine.",
+        "due_threads": "Les quatre fils exacts d’Anouar KOUROUT, Divyanshu Gupta, Mohamed YAKOUBOU et Sonia IMREK contiennent uniquement le message initial ; aucune réponse humaine ni FU1.",
+        "inbox": "Messagerie authentifiée contrôlée : aucune nouvelle réponse humaine de campagne ; seul un élément sponsorisé est non lu.",
+        "recent_connections": "Raphael Samama (BANK-385) est une nouvelle relation de campagne observée le 17 septembre ; heure exacte non attestée."
       },
-      "result": "TWO_NEW_CAMPAIGN_ACCEPTANCES_WAITING_MINIMUM_DELAY_FOUR_FU1_REMAIN_AWAITING_CONFIRMATION",
-      "trace_id": "LINKEDIN_CONTROL_20260917_164652",
-      "waiting_minimum_delay_contact_ids": [
-        "BANK-381",
-        "BANK-373"
-      ]
+      "result": "ONE_NEW_ACCEPTANCE_DEFERRED_TWO_OPENINGS_AND_FOUR_FU1_AWAIT_REQUIRED_TOOL_CONFIRMATION",
+      "trace_id": "LINKEDIN_CONTROL_20260917_172305"
     },
     "interactive_send_session": {
       "completed_at": "2026-09-16T10:15:35+02:00",
@@ -24427,9 +24452,9 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-17T16:46:52+02:00",
-    "last_preflight_result": "TWO_NEW_CAMPAIGN_ACCEPTANCES_WAITING_MINIMUM_DELAY_FOUR_FU1_REMAIN_AWAITING_CONFIRMATION",
-    "last_reconciled_at": "2026-09-17T16:46:52+02:00",
+    "last_preflight_at": "2026-09-17T17:23:05+02:00",
+    "last_preflight_result": "ONE_NEW_ACCEPTANCE_DEFERRED_TWO_OPENINGS_AND_FOUR_FU1_AWAIT_REQUIRED_TOOL_CONFIRMATION",
+    "last_reconciled_at": "2026-09-17T17:23:05+02:00",
     "last_reconciliation": {
       "checked_at": "2026-09-16T22:37:17+02:00",
       "daily_cutoff_applied": true,
@@ -24471,55 +24496,15 @@
       "result": "NO_NEW_ACTIVITY_AFTER_CUTOFF; DEFERRED_ACTIONS_UNCHANGED"
     },
     "last_scheduled_control": {
+      "checked_at": "2026-09-17T17:23:05+02:00",
       "authenticated": true,
-      "blocker": null,
-      "checked_at": "2026-09-17T16:46:52+02:00",
-      "confirmation_required": {
-        "followups": 4,
-        "initial_messages": 0,
-        "reason": "Les communications LinkedIn exigent une confirmation au moment de l’action.",
-        "status": "FOLLOWUPS_AWAITING_USER_CONFIRMATION_INITIALS_WAITING_MINIMUM_DELAY"
-      },
-      "due_followup_contact_ids": [
-        "BANK-206",
-        "BANK-213",
-        "BANK-175",
-        "BANK-235"
-      ],
-      "due_followups_found": 4,
-      "due_followups_status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
-      "external_actions_taken_by_this_execution": 0,
-      "first_eligible_hourly_check": "2026-09-17T17:20:00+02:00",
-      "followups_sent_by_this_execution": 0,
-      "initial_messages_sent_by_this_execution": 0,
-      "invitation_candidate_contact_ids": [],
-      "invitation_candidates_retained": 0,
-      "invitations_sent_by_this_execution": 0,
-      "minimum_delay_elapsed_at": "2026-09-17T16:56:52+02:00",
-      "mode": "READ_CLASSIFY_PREPARE",
-      "new_acceptance_contact_ids": [
-        "BANK-381",
-        "BANK-373"
-      ],
-      "new_acceptances": 2,
-      "new_human_refusals": 0,
       "new_human_replies": 0,
-      "new_non_campaign_connections": 1,
-      "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
-      "policy_version": "2.0",
-      "provider_evidence": {
-        "acceptance_threads": "Fils d’Omayma et Melika ouverts en lecture seule : relations de premier niveau, composeurs vides, aucun premier message ni réponse humaine.",
-        "due_threads": "Les quatre FU1 restent sans réponse humaine ni relance ; le fil exact d’Anouar contient uniquement le message initial.",
-        "inbox": "Messagerie authentifiée contrôlée : aucune nouvelle réponse humaine de campagne ; seul l’élément sponsorisé Clarisse Djomkam est non lu.",
-        "invitation_queue": "Les 12 invitations du lot précédent sont déjà réconciliées ; aucune nouvelle invitation due.",
-        "recent_connections": "Ajouts récents : deux nouvelles relations de campagne le 17 septembre 2026 — BANK-381 Omayma BEN ABOUBOU et BANK-373 Melika KHELIL — plus Mohamed Bellahcene hors campagne."
-      },
-      "result": "TWO_NEW_CAMPAIGN_ACCEPTANCES_WAITING_MINIMUM_DELAY_FOUR_FU1_REMAIN_AWAITING_CONFIRMATION",
-      "trace_id": "LINKEDIN_CONTROL_20260917_164652",
-      "waiting_minimum_delay_contact_ids": [
-        "BANK-381",
-        "BANK-373"
-      ]
+      "new_acceptances": 1,
+      "due_initial_messages": 2,
+      "due_followups": 4,
+      "deferred_initial_messages": 1,
+      "external_actions_taken": 0,
+      "result": "ONE_NEW_ACCEPTANCE_DEFERRED_TWO_OPENINGS_AND_FOUR_FU1_AWAIT_REQUIRED_TOOL_CONFIRMATION"
     },
     "non_campaign_connections_observed": [
       {
@@ -24574,15 +24559,15 @@
         "prepared_message": "Bonjour Anouar,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T16:46:52+02:00",
-          "evidence": "Fil exact ouvert depuis la relation : seul le message initial de Yann est visible.",
+          "checked_at": "2026-09-17T17:23:05+02:00",
+          "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial envoyé par Yann le 14 septembre à 14:32 est visible ; aucune réponse humaine et aucune FU1.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T16:32:00+02:00"
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T16:32:00+02:00",
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
         "variable2": "Anouar",
@@ -24599,15 +24584,15 @@
         "prepared_message": "Bonjour Divyanshu,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T16:46:52+02:00",
-          "evidence": "Aperçu de messagerie authentifiée : dernier message visible envoyé par Yann, sans réponse humaine ni FU1.",
+          "checked_at": "2026-09-17T17:23:05+02:00",
+          "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial envoyé par Yann le 14 septembre à 14:33 est visible ; aucune réponse humaine et aucune FU1.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T16:33:00+02:00"
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T16:33:00+02:00",
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
         "variable2": "Divyanshu",
@@ -24624,15 +24609,15 @@
         "prepared_message": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T16:46:52+02:00",
-          "evidence": "Aperçu de messagerie authentifiée : dernier message visible envoyé par Yann, sans réponse humaine ni FU1.",
+          "checked_at": "2026-09-17T17:23:05+02:00",
+          "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial envoyé par Yann le 14 septembre à 15:01 est visible ; aucune réponse humaine et aucune FU1.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T17:01:00+02:00"
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T17:01:00+02:00",
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
         "variable2": "Mohamed",
@@ -24649,15 +24634,15 @@
         "prepared_message": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-17T16:46:52+02:00",
-          "evidence": "Aperçu de messagerie authentifiée : dernier message visible envoyé par Yann, sans réponse humaine ni FU1.",
+          "checked_at": "2026-09-17T17:23:05+02:00",
+          "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial envoyé par Yann le 14 septembre à 15:02 est visible ; aucune réponse humaine et aucune FU1.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "last_provider_event": "Message initial confirmé le 2026-09-14T17:02:00+02:00"
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T17:02:00+02:00",
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
         "variable2": "Sonia",
@@ -24897,14 +24882,14 @@
         "profile_url": "https://www.linkedin.com/in/omayma-ben-aboubou-415a46267/",
         "ready_at": "2026-09-17T16:56:52+02:00",
         "sequence_step": "initial_linkedin_message",
-        "status": "WAITING_MINIMUM_DELAY",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_sha": "89e04e84dc9e94072ce0e8d27229e2b9c87dadab",
         "template_source": "templates/message_motivation.md#LinkedIn",
         "thread_id": "new:ACoAAEF41tEBnXf9bh1YeQ0FD96XlNWLzzGrfic",
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-17T16:46:52+02:00",
+          "checked_at": "2026-09-17T17:23:05+02:00",
           "empty_thread": true,
           "first_degree_relation": true,
           "no_human_reply": true,
@@ -24932,14 +24917,49 @@
         "profile_url": "https://www.linkedin.com/in/melika-khelil/",
         "ready_at": "2026-09-17T16:56:52+02:00",
         "sequence_step": "initial_linkedin_message",
-        "status": "WAITING_MINIMUM_DELAY",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_sha": "89e04e84dc9e94072ce0e8d27229e2b9c87dadab",
         "template_source": "templates/message_motivation.md#LinkedIn",
         "thread_id": "new:ACoAAA77d8sBib3grflQbl1HSsXU3sujwvegvBo",
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-17T16:46:52+02:00",
+          "checked_at": "2026-09-17T17:23:05+02:00",
+          "empty_thread": true,
+          "first_degree_relation": true,
+          "no_human_reply": true,
+          "no_initial_message": true
+        }
+      },
+      {
+        "channel": "linkedin",
+        "contact_id": "BANK-385",
+        "external_action_taken": false,
+        "first_eligible_hourly_check": "2026-09-18T08:30:00+02:00",
+        "first_observed_at": "2026-09-17T17:16:25+02:00",
+        "idempotency_candidate_key": "BANK-385|linkedin|initial_linkedin_message|new:ACoAAA5XML8BXQRdNuRfaQJM2YDWN7UFi5Cnduw",
+        "minimum_delay_elapsed_at": "2026-09-17T17:26:25+02:00",
+        "name": "Raphael Samama",
+        "prepared_at": "2026-09-17T17:23:05+02:00",
+        "prepared_message": "Bonjour Raphael,\n\nEn découvrant les sujets de la transformation des processus bancaires sur lesquels vous intervenez chez Crédit Agricole CIB, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36",
+        "priority": 3,
+        "profile_facts": {
+          "headline": "Business Analyst IT, Finance",
+          "variable2": "Raphael",
+          "variable3": "la transformation des processus bancaires",
+          "variable6": "Crédit Agricole CIB"
+        },
+        "profile_url": "https://www.linkedin.com/in/raphael-samama-3676a968/",
+        "ready_at": "2026-09-17T17:26:25+02:00",
+        "sequence_step": "initial_linkedin_message",
+        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "template_sha": "89e04e84dc9e94072ce0e8d27229e2b9c87dadab",
+        "template_source": "templates/message_motivation.md#LinkedIn",
+        "thread_id": "new:ACoAAA5XML8BXQRdNuRfaQJM2YDWN7UFi5Cnduw",
+        "verification": {
+          "bank_id": true,
+          "canonical_url": true,
+          "checked_at": "2026-09-17T17:23:05+02:00",
           "empty_thread": true,
           "first_degree_relation": true,
           "no_human_reply": true,
@@ -27877,14 +27897,14 @@
     "human_redirections_email": 1,
     "human_refusals_email": 0,
     "human_replies_email": 1,
-    "linkedin_acceptances_confirmed": 2,
+    "linkedin_acceptances_confirmed": 3,
     "linkedin_followups_due_unsent": 4,
     "linkedin_followups_fu1_sent": 0,
     "linkedin_followups_fu2_sent": 0,
     "linkedin_human_replies_confirmed": 0,
     "linkedin_initial_messages_sent": 0,
     "linkedin_invitations_sent": 12,
-    "linkedin_openings_waiting": 2,
+    "linkedin_openings_waiting": 1,
     "manual_or_personal_replies_sent_gmail": 0,
     "manual_or_personal_replies_sent_outlook": 1,
     "outlook_duplicate_recipient_groups": 87,
@@ -27900,8 +27920,9 @@
     "refusal_thank_you_sent_gmail": 2,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
-    "unique_contacts_approached": 499
+    "unique_contacts_approached": 499,
+    "linkedin_openings_awaiting_required_tool_confirmation": 2
   },
-  "updated_at": "2026-09-17T17:18:36+02:00",
+  "updated_at": "2026-09-17T17:23:05+02:00",
   "version": "2.0"
 }
