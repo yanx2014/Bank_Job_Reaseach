@@ -12434,6 +12434,27 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-213",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "divyanshu.gupta@bpce.fr",
+        "recipient": "divyanshu.gupta@bpce.fr",
+        "lock_key": "BANK-213|gmail|initial_email|NEW_THREAD_PENDING|divyanshu.gupta@bpce.fr",
+        "idempotency_key": "BANK-213|gmail|initial_email|NEW_THREAD_PENDING|divyanshu.gupta@bpce.fr",
+        "thread_id": "NEW_THREAD_PENDING",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T06:43:10.886Z",
+        "lease_expires_at": "2026-09-17T06:58:10.886Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Divyanshu",
+        "variable3": "la transformation des processus bancaires",
+        "variable6": "Groupe BPCE"
       }
     ],
     "key_fields": [
@@ -16317,7 +16338,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 427
   },
-  "updated_at": "2026-09-17T06:43:07.439Z",
+  "updated_at": "2026-09-17T06:43:10.886Z",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -16337,7 +16358,8 @@
       "BANK-112",
       "BANK-115",
       "BANK-206",
-      "BANK-210"
+      "BANK-210",
+      "BANK-213"
     ],
     "confirmed_contact_ids": [
       "BANK-011",
@@ -16349,8 +16371,8 @@
     ],
     "skipped_provider_duplicates": [],
     "started_at": "2026-09-17T06:39:08.513Z",
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-213|gmail|initial_email|NEW_THREAD_PENDING|divyanshu.gupta@bpce.fr",
+    "current_action_lease_expires_at": "2026-09-17T06:58:10.886Z",
     "last_initial_action": {
       "contact_id": "BANK-210",
       "recipient": "brahim.atmani@bpce.fr",
