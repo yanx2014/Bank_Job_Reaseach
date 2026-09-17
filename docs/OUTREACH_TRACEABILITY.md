@@ -4351,3 +4351,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Report conservé : 4 ouvertures et 4 FU1 au prochain contrôle autorisé, le 18 septembre 2026 à 08 h 30.
 - Invitations : aucune file prête ; aucune nouvelle invitation après la limite du 17 septembre à 17 h 30.
 - Persistance : état `151483dc0bea292c4b860657e3e407a2cd3ce9bf`, métriques `510c06ef3827726434a3996f7a5758de1d81745d`.
+
+
+## Événement Gmail 1a0b0a28344aa03b
+
+- Traité à : 2026-09-17T20:31:00+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0a28344aa03b:message_added`
+- Message / fil : `1a0b0a28344aa03b` / `1a0b0a28344aa03b`
+- Historique fournisseur : `9124751`
+- Expéditeur : Anna <suzijamal3ug@hotmail.com>
+- Objet : Des profils vous ont déjà liké
+- Classification : **HORS_CAMPAGNE**
+- Motif : courriel indésirable de type rencontre contenant des liens suspects vers `smartviewhub17`, sans lien avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b0a28344aa03b|1a0b0a28344aa03b`
+- Preuve fournisseur : message présent sous les libellés `SPAM`, `CATEGORY_PERSONAL` et `UNREAD` avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, `UNREAD` retiré ; le classement Spam est conservé. Aucun lien ouvert.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `0adafdb9d0ad6f67f12bd8bb0be72a00d1e7ec90`, métriques `01e44fe53d47debdaf09cd536c05ac28d58e7790`.
