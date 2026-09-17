@@ -17727,6 +17727,29 @@
         "attachment_verified": true,
         "provider": "outlook",
         "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN%2Ba3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwXAAAA&exvsurl=1&viewmodel=ReadMessageItem"
+      },
+      {
+        "contact_id": "BANK-380",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "email": "nesrine.nasri@credit-agricole-sa.fr",
+        "recipient": "nesrine.nasri@credit-agricole-sa.fr",
+        "thread_id": "NEW_THREAD_PENDING",
+        "lock_key": "BANK-380|outlook|initial_email|NEW_THREAD_PENDING|nesrine.nasri@credit-agricole-sa.fr",
+        "idempotency_key": "BANK-380|outlook|initial_email|NEW_THREAD_PENDING|nesrine.nasri@credit-agricole-sa.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T08:40:30Z",
+        "lease_expires_at": "2026-09-17T09:40:30Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Nesrine",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Crédit Agricole",
+        "identity_source": "https://www.linkedin.com/in/nesrine-nasri-88525759/",
+        "provider_inventory_proof": "OUTLOOK_312_AND_GMAIL_267_SENT_MESSAGES_RECONCILED"
       }
     ],
     "key_fields": [
@@ -22466,7 +22489,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 475
   },
-  "updated_at": "2026-09-17T08:39:58Z",
+  "updated_at": "2026-09-17T10:40:30+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -22705,7 +22728,8 @@
       "BANK-374",
       "BANK-377",
       "BANK-378",
-      "BANK-379"
+      "BANK-379",
+      "BANK-380"
     ],
     "confirmed_contact_ids": [
       "BANK-371",
@@ -22715,8 +22739,8 @@
       "BANK-378",
       "BANK-379"
     ],
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-380|outlook|initial_email|NEW_THREAD_PENDING|nesrine.nasri@credit-agricole-sa.fr",
+    "current_action_lease_expires_at": "2026-09-17T09:40:30Z",
     "duplicate_copy_contact_id": "BANK-265",
     "duplicate_copy_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwRAAAA",
     "new_unique_initials_confirmed": 6,
