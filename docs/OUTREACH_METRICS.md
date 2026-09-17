@@ -3456,3 +3456,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `d1bdcd7fe5482641c61ee0fcb9ee5a87d809c795`.
+
+## Contrôle Gmail — 17 septembre 2026 à 17 h 51
+
+- Message Liberty Webi « 🚨 2h avant le live final » classé **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `51fd58010b7a38de8098b7da41b6c0cb54ae3dcd`.
