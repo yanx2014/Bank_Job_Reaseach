@@ -3091,3 +3091,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Preuve : message Gmail réel et fil unique lus intégralement ; email promotionnel Liberty Webi classé Updates/Spam, sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
 - Persistance commune : état `fcc88a320ccdaeb4df3160411902d44d08d88ea8` ; métriques `00ab000929eae8ab0c22fe5794abf3a6b51f03d3`.
+
+
+<!-- LINKEDIN_CONTROL_20260917_021554 -->
+### 2026-09-17 02:15:54 Europe/Paris — contrôle LinkedIn
+
+- Session authentifiée : Yann-Emmanuel Brou.
+- Mode : `READ_CLASSIFY_ONLY_OUTSIDE_ACTION_WINDOW`.
+- Messagerie : aucun nouveau message humain de campagne ; les non-lus restent sponsorisés ou antérieurs à la campagne.
+- Relations : aucune acceptation de campagne datée du 16 ou du 17 septembre ; les connexions les plus récentes restent datées du 15 septembre et sont déjà classées.
+- FU1 : BANK‑206, BANK‑213, BANK‑175 et BANK‑235 restent dédupliquées et reportées au 17 septembre à 08 h 30.
+- Invitations : les douze candidats autorisés après double rebond restent en file, sans envoi et sans réintégration des trois invitations déjà en attente.
+- Action externe : aucune.
+- Persistance : état `2f504f9dfbe29011d9fc007a5e99fe00a1b49657` ; métriques `d7ba0c172d9b803ad25d1d6e1c6d749c80ec942f`.
