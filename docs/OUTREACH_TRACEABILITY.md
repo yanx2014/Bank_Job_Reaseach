@@ -4007,3 +4007,12 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucune réponse envoyée.
 - Clé d’idempotence : `gmail|outside_campaign|1a0afba8c48f0fad|1a0afba8c48f0fad`.
 - Effet séquence : `NONE` ; compteurs de campagne inchangés.
+## GMAIL_WEBHOOK_20260917_162926 — message hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afc5643d9e52b:message_added`.
+- Message / fil : `1a0afc5643d9e52b` ; historique fournisseur : `9122704` ; observation : 2026-09-17T14:29:13.300304Z.
+- Expéditeur : `Librairie Martelle <contact@communication.libraires-ensemble.com>` ; objet : `Un peu de réconfort...`.
+- Classification : `HORS_CAMPAGNE`. Motif : newsletter promotionnelle sans lien avec une réponse ou un rebond de la campagne bancaire.
+- Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucune réponse envoyée.
+- Clé d’idempotence : `gmail|outside_campaign|1a0afc5643d9e52b|1a0afc5643d9e52b`.
+- Effet séquence : `NONE` ; compteurs de campagne inchangés.
