@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9125455",
-    "gmail_last_processed_message_id": "1a0b148e1a4a90f2",
+    "gmail_last_processed_history_id": "9125642",
+    "gmail_last_processed_message_id": "1a0b172a769cb5f0",
     "linkedin_last_reconciled_at": "2026-09-17T23:21:55+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtEAAAA",
     "outlook_last_processed_received_at": "2026-09-17T19:08:26Z",
@@ -4916,12 +4916,12 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T23:32:36+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b148e1a4a90f2:message_added",
-    "message_id": "1a0b148e1a4a90f2",
-    "thread_id": "1a0b148e1a4a90f2",
+    "checked_at": "2026-09-18T00:18:15+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b172a769cb5f0:message_added",
+    "message_id": "1a0b172a769cb5f0",
+    "thread_id": "1a0b172a769cb5f0",
     "classification": "HORS_CAMPAGNE",
-    "provider_history_id": "9125455",
+    "provider_history_id": "9125642",
     "result": "PROCESSED_CONFIRMED"
   },
   "gmail_returns_last_event": {
@@ -10708,15 +10708,38 @@
         "INBOX",
         "CATEGORY_UPDATES"
       ]
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-18T00:18:15+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b172a769cb5f0:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b172a769cb5f0|1a0b172a769cb5f0",
+      "message_id": "1a0b172a769cb5f0",
+      "thread_id": "1a0b172a769cb5f0",
+      "observed_at": "2026-09-17T22:18:04.376080Z",
+      "source_history_id": "9125642",
+      "provider_history_id": "9125642",
+      "reason": "Email promotionnel automatique Call of Duty / Activision annonçant Modern Warfare 4, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sender": "Call of Duty <callofduty@comms.activision.com>",
+      "subject": "Everything Has Led Here. Prepare for Modern Warfare 4.",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "INBOX",
+        "CATEGORY_PROMOTIONS"
+      ]
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T23:32:36+02:00",
+    "checked_at": "2026-09-18T00:18:15+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b148e1a4a90f2:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b172a769cb5f0:message_added",
     "manual_action_required": false,
-    "message_id": "1a0b148e1a4a90f2",
-    "thread_id": "1a0b148e1a4a90f2",
+    "message_id": "1a0b172a769cb5f0",
+    "thread_id": "1a0b172a769cb5f0",
     "result": "CLASSIFIED_LABELED_AND_PERSISTED",
     "summary": {
       "events": 1,
@@ -31872,7 +31895,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-17T23:32:36+02:00",
+  "updated_at": "2026-09-18T00:18:15+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
