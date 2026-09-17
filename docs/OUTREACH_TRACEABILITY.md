@@ -3329,3 +3329,18 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
 - Commit état : `02d1c16f20bf3adbe54c1a15a158efa9737a1b46` ; blob : `e02253d24667d7c466198e93a9730fe5e415270c`.
 - Commit métriques : `9b13b1ccb3fb0e989ef29624f3774e88c20aaee6` ; blob : `f5063db40583ab731b651b75ef0f542fb305fbc6`.
+
+
+## 2026-09-17 08:39–08:48 — Premiers contacts Data Analyst
+
+- Politique : version 2.0 ; fenêtre de quota 08:20–08:20.
+- Modèle : `templates/message_motivation.md`, version finale validée le 16 septembre 2026.
+- Objet exact : « Candidature spontanée – Data Analyst – Yann-Emmanuel BROU ».
+- Résultat : 25 emails initiaux Gmail `SENT_CONFIRMED`, 0 Outlook, avec CV validé vérifié dans chaque message.
+- Répartition : 3 adresses Email 1 et 22 adresses Email 2 utilisées comme adresse primaire lorsque Email 1 était vide ; aucun fallback Email 2 déclenché en attente.
+- Contacts : BANK-011, BANK-012, BANK-112, BANK-115, BANK-206, BANK-210, BANK-213, BANK-218, BANK-220, BANK-223, BANK-225, BANK-226, BANK-227, BANK-229, BANK-230, BANK-232, BANK-233, BANK-235, BANK-240, BANK-243, BANK-173, BANK-175, BANK-189, BANK-248, BANK-250.
+- Déduplication : GitHub, Gmail et Outlook contrôlés avant chaque réservation ; aucun doublon dans le lot.
+- Espacement : minimum 12 secondes après confirmation et persistance du message précédent.
+- Réconciliation : BANK-230 avait régressé de `SENT_CONFIRMED` à `RESERVED` après une écriture concurrente ; preuve Gmail Envoyés `1a0ae1c93a6acf67` retrouvée et confirmation restaurée sans renvoi.
+- Registre : 500 lignes et 56 colonnes vérifiées directement dans le blob GitHub ; le diagnostic antérieur « registre vide » provenait de la troncature de lecture du connecteur.
+- Compteurs initiaux de la fenêtre après clôture : Gmail 25, Outlook 0, combiné 25.
