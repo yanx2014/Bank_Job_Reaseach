@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9114268",
-    "gmail_last_processed_message_id": "1a0ad86e9f2ecba2",
+    "gmail_last_processed_history_id": "9114288",
+    "gmail_last_processed_message_id": "1a0ad9b0b3e0245c",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD3AAAA",
     "outlook_last_processed_received_at": "2026-09-17T01:07:12Z"
@@ -3045,50 +3045,50 @@
     "already_processed": false,
     "batch_event_count": 1,
     "campaign_related_count": 0,
-    "checked_at": "2026-09-17T06:01:54+02:00",
+    "checked_at": "2026-09-17T06:23:55+02:00",
     "cursor_advanced_to": {
-      "history_id": "9114268",
-      "message_id": "1a0ad86e9f2ecba2"
+      "history_id": "9114288",
+      "message_id": "1a0ad9b0b3e0245c"
     },
     "decision": "IGNORED_NON_CAMPAIGN",
     "event_ids": [
-      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ad86e9f2ecba2:message_added"
+      "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ad9b0b3e0245c:message_added"
     ],
     "excluded_messages": [
       {
-        "history_id": "9114268",
-        "message_id": "1a0ad86e9f2ecba2",
-        "reason": "Email promotionnel frauduleux usurpant LIDL et promettant une friteuse, classé par Gmail dans Promotions/Spam, sans identité, fil ni retour lié à la campagne bancaire.",
-        "sender": "klPsQpeT@bwyzhxe.us",
-        "source_history_id": "9114268",
-        "subject": "Récupérez votre cadeau LIDL yannebrou !! Silvercrest Air Fryer",
-        "thread_id": "1a0ad86e9f2ecba2"
+        "history_id": "9114288",
+        "message_id": "1a0ad9b0b3e0245c",
+        "reason": "Email commercial automatique d’Apollo proposant un abonnement après 90 jours, classé Promotions, sans identité, fil ni retour lié à la campagne bancaire.",
+        "sender": "hello@mail.apollo.io",
+        "source_history_id": "9114288",
+        "subject": "90 days on Apollo—let's close this deal",
+        "thread_id": "1a0ad9b0b3e0245c"
       }
     ],
     "history_ids": [
-      "9114268"
+      "9114288"
     ],
     "message_ids": [
-      "1a0ad86e9f2ecba2"
+      "1a0ad9b0b3e0245c"
     ],
     "metrics_effect": "NONE",
     "note": "Le message a été récupéré intégralement dans Gmail et classé hors campagne. Aucun lien ouvert, aucune réponse envoyée et aucune séquence ou métrique de campagne modifiée.",
-    "observed_at": "2026-09-17T04:01:42.643747Z",
+    "observed_at": "2026-09-17T04:23:41.607024Z",
     "out_of_order_event": false,
     "out_of_order_message_ids": [],
     "outlook_checked": false,
     "sequence_effect": "NONE",
     "thread_ids": [
-      "1a0ad86e9f2ecba2"
+      "1a0ad9b0b3e0245c"
     ],
     "verification_links_clicked": false
   },
   "gmail_returns_last_event": {
     "classification": "HORS_CAMPAGNE",
-    "classified_at": "2026-09-17T06:01:54+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ad86e9f2ecba2:message_added",
-    "message_id": "1a0ad86e9f2ecba2",
-    "thread_id": "1a0ad86e9f2ecba2"
+    "classified_at": "2026-09-17T06:23:55+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ad9b0b3e0245c:message_added",
+    "message_id": "1a0ad9b0b3e0245c",
+    "thread_id": "1a0ad9b0b3e0245c"
   },
   "gmail_returns_processed": [
     {
@@ -5485,16 +5485,32 @@
       "source_history_id": "9114268",
       "subject": "Récupérez votre cadeau LIDL yannebrou !! Silvercrest Air Fryer",
       "thread_id": "1a0ad86e9f2ecba2"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T06:23:55+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ad9b0b3e0245c:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ad9b0b3e0245c|1a0ad9b0b3e0245c",
+      "message_id": "1a0ad9b0b3e0245c",
+      "observed_at": "2026-09-17T04:23:41.607024Z",
+      "provider_history_id": "9114288",
+      "reason": "Email commercial automatique d’Apollo proposant un abonnement après 90 jours, classé Promotions, sans identité, fil ni retour lié à la campagne bancaire.",
+      "sender": "Apollo <hello@mail.apollo.io>",
+      "sequence_effect": "NONE",
+      "source_history_id": "9114288",
+      "subject": "90 days on Apollo—let's close this deal",
+      "thread_id": "1a0ad9b0b3e0245c"
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T06:01:54+02:00",
+    "checked_at": "2026-09-17T06:23:55+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ad86e9f2ecba2:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ad9b0b3e0245c:message_added",
     "manual_action_required": false,
-    "message_id": "1a0ad86e9f2ecba2",
+    "message_id": "1a0ad9b0b3e0245c",
     "result": "IGNORED_NO_EXTERNAL_ACTION",
-    "thread_id": "1a0ad86e9f2ecba2"
+    "thread_id": "1a0ad9b0b3e0245c"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -15859,6 +15875,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 421
   },
-  "updated_at": "2026-09-17T06:18:41+02:00",
+  "updated_at": "2026-09-17T06:23:55+02:00",
   "version": "2.0"
 }
