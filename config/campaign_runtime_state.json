@@ -13179,6 +13179,27 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-173",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "mehdi.quarmochi@natixis.com",
+        "recipient": "mehdi.quarmochi@natixis.com",
+        "lock_key": "BANK-173|gmail|initial_email|NEW_THREAD_PENDING|mehdi.quarmochi@natixis.com",
+        "idempotency_key": "BANK-173|gmail|initial_email|NEW_THREAD_PENDING|mehdi.quarmochi@natixis.com",
+        "thread_id": "NEW_THREAD_PENDING",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T06:46:14.184Z",
+        "lease_expires_at": "2026-09-17T07:01:14.184Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Mehdi",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Groupe BPCE"
       }
     ],
     "key_fields": [
@@ -17141,7 +17162,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 440
   },
-  "updated_at": "2026-09-17T06:46:10.751Z",
+  "updated_at": "2026-09-17T06:46:14.184Z",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -17175,7 +17196,8 @@
       "BANK-233",
       "BANK-235",
       "BANK-240",
-      "BANK-243"
+      "BANK-243",
+      "BANK-173"
     ],
     "confirmed_contact_ids": [
       "BANK-011",
@@ -17200,8 +17222,8 @@
     ],
     "skipped_provider_duplicates": [],
     "started_at": "2026-09-17T06:39:08.513Z",
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-173|gmail|initial_email|NEW_THREAD_PENDING|mehdi.quarmochi@natixis.com",
+    "current_action_lease_expires_at": "2026-09-17T07:01:14.184Z",
     "last_initial_action": {
       "contact_id": "BANK-243",
       "recipient": "yamina.bruneau@bpce.fr",
