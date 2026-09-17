@@ -3710,3 +3710,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `817285821727558fa34a77973e26e8be8351d9ce`.
+
+
+## Contrôle LinkedIn — 18 septembre 2026 à 01 h 51
+
+- Capacité testée : session LinkedIn authentifiée, lecture des relations, de la messagerie, des quatre fils FU1 et des quatre composeurs d’ouverture.
+- Nouveaux événements de campagne : 0 acceptation, 0 réponse humaine, 0 entretien.
+- Actions conservées pour le 18 septembre à 08 h 30 : 4 ouvertures (BANK-381, BANK-373, BANK-385, BANK-399) et 4 FU1 (BANK-206, BANK-213, BANK-175, BANK-235).
+- Doublons évités : aucun message initial ou FU1 existant détecté dans ces huit fils ; aucun renvoi effectué.
+- Report : arrêt quotidien après 17 h 30 ; 8 actions restent `DEFERRED_TO_NEXT_DAY_0830`.
+- Envois confirmés : 0 message, 0 relance, 0 invitation.
+- État consolidé : commit `45fd293bd84780f280b63aac328d4c48dffed9b3`.
