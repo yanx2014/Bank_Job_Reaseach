@@ -3529,3 +3529,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `1c37deac7726a9ac7ef9fa2cf2c44398df4b213f`.
+
+
+## Contrôle LinkedIn — 17 septembre 2026 à 19 h 31
+
+- Capacité réellement testée : session LinkedIn authentifiée ; page Relations et fils exacts accessibles en lecture.
+- Nouvelle acceptation de campagne : **BANK-399 — Zakaria El Jedoui**. Première observation fiable à 19 h 31 ; heure exacte d’acceptation non attestée.
+- Aucun fil existant ni premier message pour Zakaria ; ouverture préparée avec le modèle final du 16 septembre et reportée au **18 septembre 2026 à 08 h 30**.
+- Ouvertures reportées au prochain créneau : **4** — Omayma BEN ABOUBOU, Melika KHELIL, Raphael Samama et Zakaria El Jedoui.
+- FU1 toujours dues, sans réponse humaine ni doublon dans les fils : **4** — Anouar KOUROUT, Divyanshu Gupta, Mohamed YAKOUBOU et Sonia IMREK.
+- Aucune nouvelle réponse humaine ou proposition d’entretien détectée dans les conversations récentes.
+- Aucun message ni invitation envoyé : arrêt quotidien appliqué après 17 h 30.
+- État persistant : commit `2594a2854954a7f26e24258088bd3c07260af08b`.
