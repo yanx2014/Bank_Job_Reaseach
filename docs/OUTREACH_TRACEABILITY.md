@@ -3918,3 +3918,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Réponse, rebond, redirection ou modification de séquence : aucune.
 - État persistant : commit `8f1906a0ea15d141b8ebcee8e8a61ea50b3c3185`.
 
+## GMAIL_WEBHOOK_1a0af7ad5ca7e2db
+
+- Événement observé le 17 septembre 2026 à 15:07:47 Europe/Paris ; classé à 15:08.
+- Compte : yannebrou@gmail.com.
+- Expéditeur : CBS Sports Staff <contact@email.cbssports.com>.
+- Objet : « Previewing high-octane Bills-Lions matchup | LSU QB Sam Leavitt doubtful vs. Ole Miss ».
+- Classification : `HORS_CAMPAGNE` (newsletter sportive automatique sur des actualités NFL et universitaires, sans lien avec la campagne bancaire).
+- Déduplication : clé `gmail|outside_campaign|1a0af7ad5ca7e2db|1a0af7ad5ca7e2db`, absente avant traitement.
+- Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
+- Réponse, rebond, redirection ou modification de séquence : aucune.
+- État persistant : commit `99fa53f935dba62d3bd64749691bdc8e396f9edb`.
+
