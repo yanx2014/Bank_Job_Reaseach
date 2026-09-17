@@ -3640,3 +3640,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `1c0bc01ce6925e9f177b789cb810cb471cf75b81`.
+
+## Contrôle Gmail — 17 septembre 2026 à 23 h 05
+
+- Email promotionnel Jean & Jody / Liberty Webi « re: ton appel avec Jean & Jody » classé **HORS_CAMPAGNE**.
+- Message dans Spam ; libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `f09833f49cbecaf18fb12bd827bac7ff14234146`.
