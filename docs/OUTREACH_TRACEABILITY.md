@@ -3315,3 +3315,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
 - Commit état : `2bdb7257aa23ba4e7d192e11aa56239587f5b821` ; blob : `ede545f75293a88d90396a944366a607bf4347c6`.
 - Commit métriques : `ab11e525d89c72f1411d680313ace60455c16387` ; blob : `1629756e2dee2416f876457ca19682f6d3627586`.
+
+<!-- GMAIL_WEBHOOK_20260917_081637 -->
+## 2026-09-17 08:16 Europe/Paris — webhook Gmail hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae021b87697b9:message_added`.
+- Message et fil : `1a0ae021b87697b9` ; historique fournisseur : `9114868`.
+- Expéditeur : `L'auto-école Ornikar <info@conduite.ornikar.com>`.
+- Objet : « Ce soir à minuit : fin de l'offre de rentrée⚡️ ».
+- Preuve fournisseur : newsletter promotionnelle automatique Ornikar, classée `CATEGORY_PROMOTIONS` par Gmail, sans lien avec un fil de prospection.
+- Classification : `HORS_CAMPAGNE`.
+- Déduplication : événement, message, fil et clé `gmail|outside_campaign|1a0ae021b87697b9|1a0ae021b87697b9` absents avant écriture.
+- Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
+- Commit état : `02d1c16f20bf3adbe54c1a15a158efa9737a1b46` ; blob : `e02253d24667d7c466198e93a9730fe5e415270c`.
+- Commit métriques : `9b13b1ccb3fb0e989ef29624f3774e88c20aaee6` ; blob : `f5063db40583ab731b651b75ef0f542fb305fbc6`.
