@@ -3709,3 +3709,9 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Run [35207718340](https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35207718340), commit `a288abf2e95e2935661a054b729d7149d714e6a6`.
 - Cause : `ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120`.
 - Gmail étiqueté hors campagne et marqué comme lu ; aucun effet sur les séquences, quotas ou LinkedIn.
+
+
+### 2026-09-17T09:57:55.258Z — BANK-446 — OUTLOOK PROVIDER_RESULT_UNKNOWN
+- Destinataire: `bakhti@societegenerale.fr`.
+- L’appel d’envoi s’est terminé, mais le message est absent d’Envoyés après les deux contrôles autorisés.
+- Verrou conservé; aucun renvoi; aucune confirmation SENT_CONFIRMED; quota inchangé; exécution arrêtée.
