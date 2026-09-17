@@ -3387,3 +3387,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Classification : `HORS_CAMPAGNE` — newsletter automatique sans identité ni fil lié à la campagne bancaire.
 - Déduplication : clé `gmail|outside_campaign|1a0ae469c3f451fa|1a0ae469c3f451fa` absente avant insertion.
 - Effet : aucun arrêt ou démarrage de séquence ; aucun email, message LinkedIn ou invitation envoyé.
+
+<!-- GMAIL_WEBHOOK_20260917_093320_EMAIL2_BOUNCES_BANK011_012 -->
+## 2026-09-17 09:32–09:33 — Rebonds permanents Email 2 BANK-011 et BANK-012
+
+| Contact | Adresse Email 2 | Message de rebond | Preuve | Effet |
+|---|---|---|---|---|
+| BANK-011 — Marie-Eve Lamartinière | marie-eve.lamartiniere@bnpparibas.com | `1a0ae47cbeb10f61` | `550 5.1.0 Address rejected` | Email 2 invalidé, séquence email fermée, ajout à la file LinkedIn avec vérification de profil requise |
+| BANK-012 — Filipe De Oliveira | filipe.de-oliveira@bnpparibas.com | `1a0ae4898c2bf007` | `550 5.1.0 Address rejected` | Email 2 invalidé, séquence email fermée, LinkedIn déjà engagé ; aucune invitation dupliquée |
+
+- Déduplication : messages, fils, contacts et clés d’idempotence contrôlés avant écriture.
+- Registre CSV actualisé : Email 1 et Email 2 marqués invalides pour les deux contacts.
+- Aucune réponse automatique ni autre action externe envoyée.
