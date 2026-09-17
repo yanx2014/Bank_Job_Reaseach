@@ -3273,3 +3273,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
 - Commit état : `0b2c1e909ade07531f4fd5a66cdb9bf837cb8ba1` ; blob : `be014b409e57658b0531c130a4d2600bf9b69d67`.
 - Commit métriques : `8664c80f8fbf664e08b5769e9a42e46c8a20c7ff` ; blob : `2d31596d62a4cc4f531b2e758f3513698c03982c`.
+
+<!-- GMAIL_WEBHOOK_20260917_074835 -->
+## 2026-09-17 07:48 Europe/Paris — webhook Gmail hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ade89a99ce240:message_added`.
+- Message et fil : `1a0ade89a99ce240` ; historique fournisseur : `9114631`.
+- Expéditeur : `Newsletter BNP Paribas <newsletter+14@tradingcentral.com>`.
+- Objet : « Morning Meeting | Soitec | Vallourec | Renault | Stellantis | Kering | Groupe ADP | LVMH | Eurazeo… jeudi 17 septembre 2026 ».
+- Preuve fournisseur : bulletin quotidien financier automatique de Trading Central sous marque BNP Paribas, classé `CATEGORY_UPDATES` par Gmail, sans lien avec un fil de prospection.
+- Classification : `HORS_CAMPAGNE`.
+- Déduplication : événement, message, fil et clé `gmail|outside_campaign|1a0ade89a99ce240|1a0ade89a99ce240` absents avant écriture.
+- Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
+- Commit état : `c48f76d7486bd581575f880f2bf8bb93dfc58578` ; blob : `a27da08ca83b5f2a5a81171acceccc63ade50e4f`.
+- Commit métriques : `e4b19fd9b3793ecb0bd2ea5a5c0c2b65f56757c7` ; blob : `6c3ed00bbdba40252275e1aef3997959f0c715fd`.
