@@ -4016,3 +4016,23 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucune réponse envoyée.
 - Clé d’idempotence : `gmail|outside_campaign|1a0afc5643d9e52b|1a0afc5643d9e52b`.
 - Effet séquence : `NONE` ; compteurs de campagne inchangés.
+
+
+<!-- DAILY_CLOSURE_20260917_1647 -->
+## DAILY_CLOSURE_20260917_1647 — clôture réconciliée
+
+- Sources lues avant action : politique v2.0, SHA `127e16946aff0418635e783941a376a7e9e8ede4` ; état d’exécution ; registre CSV ; dossiers Envoyés Gmail et Outlook ; dernières preuves LinkedIn.
+- Fenêtre : journée civile du 17 septembre 2026, Europe/Paris, contrôle final à 16 h 47.
+- Gmail Envoyés : 52 messages — 50 actions initiales avec pièce jointe et 2 réponses de courtoisie autorisées (BANK-207, BANK-209). Aucun doublon de destinataire constaté.
+- Outlook Envoyés : 47 messages — 40 copies initiales représentant 39 actions uniques, 6 copies de la réponse inéligible à BANK-249 et 1 remerciement manuel à BANK-258.
+- Répartition des 89 actions initiales uniques : 40 Email 1, 38 Email 2 principaux lorsque Email 1 était absent, 11 Email 2 de secours après rebond permanent d’Email 1.
+- Écarts fournisseur–GitHub corrigés : BANK-400, BANK-448, BANK-449, BANK-450 et BANK-451 étaient visibles dans Envoyés mais pas encore marqués `SENT_CONFIRMED` dans le CSV. Registre corrigé, commit `6667b25a69970ed679393e8b3d9d0b49c4fb1a78`.
+- Écart ouvert : BANK-446 demeure `PROVIDER_RESULT_UNKNOWN`. Aucun message n’est visible dans Outlook Envoyés après deux contrôles ; il n’est pas compté et ne doit jamais être renvoyé automatiquement.
+- Retours du jour : 31 rebonds permanents Gmail et 24 Outlook, soit 55 événements concernant 44 contacts uniques ; 4 échecs Outlook indéterminés ; 1 absence automatique ; aucun rebond temporaire.
+- Réponse humaine : BANK-258, classée `REDIRECTION_MANUAL_REQUIRED`, toutes relances fermées. Le remerciement manuel correspondant est confirmé dans Outlook Envoyés et ne crée aucune relance.
+- LinkedIn : 12 invitations confirmées. BANK-381 et BANK-373 sont deux nouvelles acceptations, sans message ni réponse ; délai minimal jusqu’à 16 h 56 et premier contrôle horaire à 17 h 20. Quatre FU1 (BANK-206, BANK-213, BANK-175, BANK-235) restent `READY_AWAITING_ACTION_TIME_CONFIRMATION`.
+- Doublons fournisseurs du jour : BANK-265, une copie initiale excédentaire ; BANK-249, cinq copies de réponse excédentaires et non conformes à la règle de redirection. Les deux incidents sont exclus des quotas uniques.
+- Contrôle d’idempotence : 0 verrou `RESERVED` actif ou orphelin ; 0 clé d’état dupliquée dans les registres d’idempotence. Le champ de session obsolète de BANK-446 a été vidé tout en conservant le verrou terminal `PROVIDER_RESULT_UNKNOWN`.
+- Population : 499 personnes uniques approchées ; 1 contact restant, BANK-446.
+- Aucune action externe exécutée par cette clôture. Après le 17 septembre : aucun nouvel email initial et aucune nouvelle invitation ; classifications, réponses autorisées et relances seulement jusqu’au 30 septembre.
+- État persisté : commit `d221693f6f8b25bdd908c411b8f1135210e61f7a`.
