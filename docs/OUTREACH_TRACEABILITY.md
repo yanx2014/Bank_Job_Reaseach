@@ -3941,4 +3941,13 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
 - Réponse, rebond, redirection ou modification de séquence : aucune.
 - État persistant : commit `759f41e3c477f509d040cdec596026f3ea437162`.
+## LINKEDIN_CONTROL_20260917_152537 — contrôle planifié en lecture seule
 
+- Horodatage : 2026-09-17T15:25:37+02:00.
+- Politique : v2.0, SHA `127e16946aff0418635e783941a376a7e9e8ede4` ; modèles LinkedIn et refus relus avant contrôle.
+- Session : LinkedIn authentifié au nom de Yann-Emmanuel Brou.
+- Réponses humaines nouvelles : 0. Refus humain nouveau : 0. Acceptations de campagne nouvelles : 0.
+- Messagerie : aucun nouveau retour humain de campagne ; l’unique non-lu visible est sponsorisé.
+- Invitations : le profil exact de BANK-386 — Ricardo H. affiche « En attente ». La file préparée du jour est donc entièrement réconciliée à 12 invitations confirmées, sans heure exacte inventée et sans action externe pendant ce contrôle.
+- FU1 dues inchangées : BANK-206, BANK-213, BANK-175 et BANK-235. Aucune FU1 envoyée ; validation au moment de l’action toujours requise.
+- Résultat : `NO_NEW_REPLY_OR_ACCEPTANCE_FINAL_INVITATION_PROVIDER_CONFIRMED_FOUR_FU1_REMAIN_AWAITING_CONFIRMATION`.
