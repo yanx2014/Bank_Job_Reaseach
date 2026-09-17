@@ -3906,3 +3906,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Réponse, rebond, redirection ou modification de séquence : aucune.
 - État persistant : commit `bb64595a0a3835477b4c519bb968e0747992f7a0`.
 
+## GMAIL_WEBHOOK_1a0af6c419885710
+
+- Événement observé le 17 septembre 2026 à 14:51:54 Europe/Paris ; classé à 14:52.
+- Compte : yannebrou@gmail.com.
+- Expéditeur : « 𝐋𝐈𝐃𝐋 » <ZfceXEKT@plllchr.us>.
+- Objet : « Récupérez votre cadeau LIDL yannebrou !! Silvercrest Air Fryer ».
+- Classification : `HORS_CAMPAGNE` (courriel indésirable promotionnel annonçant un faux cadeau Silvercrest, sans lien avec la campagne bancaire).
+- Déduplication : clé `gmail|outside_campaign|1a0af6c419885710|1a0af6c419885710`, absente avant traitement.
+- Action fournisseur confirmée : libellé `Campagne/Hors campagne` appliqué et statut non lu retiré.
+- Réponse, rebond, redirection ou modification de séquence : aucune.
+- État persistant : commit `8f1906a0ea15d141b8ebcee8e8a61ea50b3c3185`.
+
