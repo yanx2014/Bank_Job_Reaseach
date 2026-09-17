@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9123127",
-    "gmail_last_processed_message_id": "1a0afdc65cc71f81",
+    "gmail_last_processed_history_id": "9123222",
+    "gmail_last_processed_message_id": "1a0afeb4fa34d143",
     "linkedin_last_reconciled_at": "2026-09-17T16:46:52+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEDAAAA",
     "outlook_last_processed_received_at": "2026-09-17T12:57:48Z"
@@ -4470,6 +4470,7 @@
       "impact": "Les étapes de synchronisation CSV vers Excel, de validation et de génération ont été ignorées ; le classeur n’a pas été actualisé par ce run.",
       "incident_key": "github_actions|sync-csv-to-xlsx|run_35236624664",
       "manual_action_required": true,
+      "notification": "SUPPRESSED_DUPLICATE_ROOT_CAUSE",
       "repository": "yanx2014/Bank_Job_Reaseach",
       "root_cause": "ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120",
       "run_id": 35236624664,
@@ -4477,8 +4478,7 @@
       "source_channel": "gmail",
       "status": "OPEN",
       "workflow": "Synchroniser le CSV vers Excel",
-      "workflow_file": ".github/workflows/sync-csv-to-xlsx.yml",
-      "notification": "SUPPRESSED_DUPLICATE_ROOT_CAUSE"
+      "workflow_file": ".github/workflows/sync-csv-to-xlsx.yml"
     }
   ],
   "finish_initial_contacts_20260917_0930_current": {
@@ -4917,38 +4917,33 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T16:54:27+02:00",
+    "checked_at": "2026-09-17T17:10:48+02:00",
     "event_count": 1,
-    "latest_message_id": "1a0afdc65cc71f81",
-    "latest_thread_id": "1a0afdc65cc71f81",
-    "latest_source_history_id": "9123127",
+    "latest_message_id": "1a0afeb4fa34d143",
+    "latest_thread_id": "1a0afeb4fa34d143",
+    "latest_source_history_id": "9123222",
     "permanent_bounces": 0,
     "outside_campaign": 1,
     "human_replies": 0
   },
   "gmail_returns_last_event": {
     "classification": "HORS_CAMPAGNE",
-    "classified_at": "2026-09-17T16:54:27+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afdc65cc71f81:message_added",
+    "classified_at": "2026-09-17T17:10:48+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afeb4fa34d143:message_added",
     "external_action": "LABEL_APPLIED_AND_MARKED_READ",
-    "idempotency_key": "gmail|outside_campaign|1a0afdc65cc71f81|1a0afdc65cc71f81",
-    "message_id": "1a0afdc65cc71f81",
-    "thread_id": "1a0afdc65cc71f81",
-    "observed_at": "2026-09-17T14:54:19.033948Z",
-    "source_history_id": "9123127",
-    "provider_history_id": "9123127",
-    "reason": "Notification automatique GitHub Actions signalant un échec du workflow de synchronisation CSV vers Excel ; aucune réponse, absence ou notification de livraison d’un contact de campagne.",
-    "sender": "yanx2014 <notifications@github.com>",
-    "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (6667b25)",
+    "idempotency_key": "gmail|outside_campaign|1a0afeb4fa34d143|1a0afeb4fa34d143",
+    "message_id": "1a0afeb4fa34d143",
+    "thread_id": "1a0afeb4fa34d143",
+    "observed_at": "2026-09-17T15:10:36.633525Z",
+    "source_history_id": "9123222",
+    "provider_history_id": "9123222",
+    "reason": "Notification automatique Meetup annonçant un événement social WeRoad Afterwork, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.",
+    "sender": "\"WeMeet - 20/30/40 ans (Paris & Nord France)\" <info@email.meetup.com>",
+    "subject": "📅 Programmé à l'instant:  WeRoad Afterwork : La Rentrée en Ville - Quartier Latin",
     "sequence_effect": "NONE",
     "gmail_label": "Campagne/Hors campagne",
     "gmail_label_applied": true,
-    "marked_read": true,
-    "workflow_run_id": 35236624664,
-    "workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35236624664",
-    "workflow_conclusion": "failure",
-    "workflow_root_cause": "ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120",
-    "notification": "SUPPRESSED_DUPLICATE_ROOT_CAUSE"
+    "marked_read": true
   },
   "gmail_returns_processed": [
     {
@@ -7587,24 +7582,43 @@
       "classified_at": "2026-09-17T16:54:27+02:00",
       "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afdc65cc71f81:message_added",
       "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
       "idempotency_key": "gmail|outside_campaign|1a0afdc65cc71f81|1a0afdc65cc71f81",
+      "marked_read": true,
       "message_id": "1a0afdc65cc71f81",
-      "thread_id": "1a0afdc65cc71f81",
+      "notification": "SUPPRESSED_DUPLICATE_ROOT_CAUSE",
       "observed_at": "2026-09-17T14:54:19.033948Z",
-      "source_history_id": "9123127",
       "provider_history_id": "9123127",
       "reason": "Notification automatique GitHub Actions signalant un échec du workflow de synchronisation CSV vers Excel ; aucune réponse, absence ou notification de livraison d’un contact de campagne.",
       "sender": "yanx2014 <notifications@github.com>",
+      "sequence_effect": "NONE",
+      "source_history_id": "9123127",
       "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (6667b25)",
+      "thread_id": "1a0afdc65cc71f81",
+      "workflow_conclusion": "failure",
+      "workflow_root_cause": "ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120",
+      "workflow_run_id": 35236624664,
+      "workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35236624664"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T17:10:48+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afeb4fa34d143:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0afeb4fa34d143|1a0afeb4fa34d143",
+      "message_id": "1a0afeb4fa34d143",
+      "thread_id": "1a0afeb4fa34d143",
+      "observed_at": "2026-09-17T15:10:36.633525Z",
+      "source_history_id": "9123222",
+      "provider_history_id": "9123222",
+      "reason": "Notification automatique Meetup annonçant un événement social WeRoad Afterwork, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sender": "\"WeMeet - 20/30/40 ans (Paris & Nord France)\" <info@email.meetup.com>",
+      "subject": "📅 Programmé à l'instant:  WeRoad Afterwork : La Rentrée en Ville - Quartier Latin",
       "sequence_effect": "NONE",
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
-      "marked_read": true,
-      "workflow_run_id": 35236624664,
-      "workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35236624664",
-      "workflow_conclusion": "failure",
-      "workflow_root_cause": "ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120",
-      "notification": "SUPPRESSED_DUPLICATE_ROOT_CAUSE"
+      "marked_read": true
     }
   ],
   "gmail_webhook_events_processed": [
@@ -10007,34 +10021,53 @@
       "classified_at": "2026-09-17T16:54:27+02:00",
       "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afdc65cc71f81:message_added",
       "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
       "idempotency_key": "gmail|outside_campaign|1a0afdc65cc71f81|1a0afdc65cc71f81",
+      "marked_read": true,
       "message_id": "1a0afdc65cc71f81",
-      "thread_id": "1a0afdc65cc71f81",
+      "notification": "SUPPRESSED_DUPLICATE_ROOT_CAUSE",
       "observed_at": "2026-09-17T14:54:19.033948Z",
-      "source_history_id": "9123127",
       "provider_history_id": "9123127",
       "reason": "Notification automatique GitHub Actions signalant un échec du workflow de synchronisation CSV vers Excel ; aucune réponse, absence ou notification de livraison d’un contact de campagne.",
       "sender": "yanx2014 <notifications@github.com>",
+      "sequence_effect": "NONE",
+      "source_history_id": "9123127",
       "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (6667b25)",
+      "thread_id": "1a0afdc65cc71f81",
+      "workflow_conclusion": "failure",
+      "workflow_root_cause": "ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120",
+      "workflow_run_id": 35236624664,
+      "workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35236624664"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T17:10:48+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afeb4fa34d143:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0afeb4fa34d143|1a0afeb4fa34d143",
+      "message_id": "1a0afeb4fa34d143",
+      "thread_id": "1a0afeb4fa34d143",
+      "observed_at": "2026-09-17T15:10:36.633525Z",
+      "source_history_id": "9123222",
+      "provider_history_id": "9123222",
+      "reason": "Notification automatique Meetup annonçant un événement social WeRoad Afterwork, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sender": "\"WeMeet - 20/30/40 ans (Paris & Nord France)\" <info@email.meetup.com>",
+      "subject": "📅 Programmé à l'instant:  WeRoad Afterwork : La Rentrée en Ville - Quartier Latin",
       "sequence_effect": "NONE",
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
-      "marked_read": true,
-      "workflow_run_id": 35236624664,
-      "workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35236624664",
-      "workflow_conclusion": "failure",
-      "workflow_root_cause": "ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120",
-      "notification": "SUPPRESSED_DUPLICATE_ROOT_CAUSE"
+      "marked_read": true
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T16:54:27+02:00",
+    "checked_at": "2026-09-17T17:10:48+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afdc65cc71f81:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afeb4fa34d143:message_added",
     "manual_action_required": false,
-    "message_id": "1a0afdc65cc71f81",
+    "message_id": "1a0afeb4fa34d143",
     "result": "CLASSIFIED_LABELED_AND_PERSISTED",
-    "thread_id": "1a0afdc65cc71f81",
+    "thread_id": "1a0afeb4fa34d143",
     "summary": {
       "events": 1,
       "permanent_bounces": 0,
@@ -10043,7 +10076,7 @@
       "new_linkedin_queue_entries": 0,
       "linkedin_already_started_no_duplicate": 0,
       "outside_campaign": 1,
-      "workflow_failures": 1
+      "workflow_failures": 0
     }
   },
   "idempotency": {
@@ -27839,6 +27872,6 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 499
   },
-  "updated_at": "2026-09-17T16:54:27+02:00",
+  "updated_at": "2026-09-17T17:10:48+02:00",
   "version": "2.0"
 }
