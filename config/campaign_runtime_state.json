@@ -22055,7 +22055,7 @@
         "reconciled_at": "2026-09-16T10:15:35+02:00"
       },
       "2026-09-17": {
-        "invitations_sent_confirmed": 11,
+        "invitations_sent_confirmed": 12,
         "provider_reconciled_invitation_contact_ids": [
           "BANK-398",
           "BANK-397",
@@ -22067,9 +22067,10 @@
           "BANK-379",
           "BANK-373",
           "BANK-394",
-          "BANK-399"
+          "BANK-399",
+          "BANK-386"
         ],
-        "provider_reconciled_at": "2026-09-17T13:20:15+02:00",
+        "provider_reconciled_at": "2026-09-17T15:25:37+02:00",
         "exact_send_times_available": false
       }
     },
@@ -22223,9 +22224,9 @@
     "interactive_preflight_last": {
       "authenticated": true,
       "blocker": null,
-      "checked_at": "2026-09-17T13:20:15+02:00",
+      "checked_at": "2026-09-17T15:25:37+02:00",
       "mode": "READ_CLASSIFY_PREPARE",
-      "trace_id": "LINKEDIN_CONTROL_20260917_131452",
+      "trace_id": "LINKEDIN_CONTROL_20260917_152537",
       "policy_version": "2.0",
       "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
       "new_human_replies": 0,
@@ -22240,27 +22241,13 @@
         "BANK-235"
       ],
       "due_followups_status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
-      "provider_confirmed_invitations_since_last_control": 11,
+      "provider_confirmed_invitations_since_last_control": 1,
       "provider_confirmed_invitation_contact_ids": [
-        "BANK-398",
-        "BANK-397",
-        "BANK-392",
-        "BANK-387",
-        "BANK-385",
-        "BANK-382",
-        "BANK-381",
-        "BANK-379",
-        "BANK-373",
-        "BANK-394",
-        "BANK-399"
-      ],
-      "invitation_candidates_retained": 1,
-      "invitation_candidate_contact_ids": [
         "BANK-386"
       ],
-      "invitation_candidate_names": [
-        "Ricardo H."
-      ],
+      "invitation_candidates_retained": 0,
+      "invitation_candidate_contact_ids": [],
+      "invitation_candidate_names": [],
       "already_pending_invitation_contact_ids": [
         "BANK-398",
         "BANK-397",
@@ -22272,24 +22259,25 @@
         "BANK-379",
         "BANK-373",
         "BANK-394",
-        "BANK-399"
+        "BANK-399",
+        "BANK-386"
       ],
       "invitations_sent_by_this_execution": 0,
       "followups_sent_by_this_execution": 0,
       "external_actions_taken_by_this_execution": 0,
       "provider_evidence": {
         "inbox": "Authenticated LinkedIn messaging checked: no new banking-campaign human reply; the only unread item was sponsored.",
-        "recent_connections": "Recent connections checked: no new campaign acceptance after 15 September 2026.",
-        "due_threads": "BANK-206, BANK-213, BANK-175 and BANK-235 remain without a human reply or FU1.",
-        "invitation_queue": "LinkedIn showed Pending for 11 prepared profiles; the sent-invitations list displayed 10 of them with relative times of 1–5 minutes, and BANK-399 showed Pending on its exact profile. BANK-386 had no confirmed Pending evidence."
+        "recent_connections": "Notifications checked: no new campaign acceptance.",
+        "due_threads": "BANK-213, BANK-175 and BANK-235 remain without a human reply or FU1 in the inbox list; BANK-206 remains in the persisted due queue and no matching new conversation was found by inbox search.",
+        "invitation_queue": "Exact BANK-386 profile (Ricardo H.) displayed En attente, confirming the invitation is already pending. No invitation was sent by this execution."
       },
       "confirmation_required": {
-        "reason": "LinkedIn follow-up and remaining invitation actions require action-time confirmation.",
+        "reason": "LinkedIn follow-up actions require action-time confirmation.",
         "followups": 4,
-        "invitations": 1,
+        "invitations": 0,
         "status": "AWAITING_USER_CONFIRMATION"
       },
-      "result": "NO_NEW_REPLY_OR_ACCEPTANCE_ELEVEN_INVITATIONS_PROVIDER_CONFIRMED_ONE_INVITATION_AND_FOUR_FU1_REMAIN_AWAITING_CONFIRMATION"
+      "result": "NO_NEW_REPLY_OR_ACCEPTANCE_FINAL_INVITATION_PROVIDER_CONFIRMED_FOUR_FU1_REMAIN_AWAITING_CONFIRMATION"
     },
     "interactive_send_session": {
       "completed_at": "2026-09-16T10:15:35+02:00",
@@ -23104,16 +23092,21 @@
         "source": "outlook_email2_permanent_bounce",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjsyAAAA",
         "source_thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwdAAAA",
-        "status": "QUEUED_FOR_INVITATION_PROFILE_VERIFIED",
+        "status": "INVITATION_SENT_CONFIRMED",
         "live_preflight": {
-          "checked_at": "2026-09-17T12:14:44+02:00",
+          "checked_at": "2026-09-17T15:25:37+02:00",
           "exact_profile_match": true,
-          "connection_action_available": true,
-          "already_pending": false,
+          "connection_action_available": false,
+          "already_pending": true,
           "already_connected": false,
           "external_action_taken": false,
-          "confirmation_required": true
-        }
+          "confirmation_required": false
+        },
+        "invitation_confirmed_at": "2026-09-17T15:25:37+02:00",
+        "invitation_confirmation_source": "LINKEDIN_LIVE_PENDING_STATE",
+        "invitation_exact_send_time": null,
+        "invitation_exact_send_time_note": "LinkedIn exposed the Pending state; exact send time was not invented.",
+        "note_added": false
       },
       {
         "added_at": "2026-09-17T11:40:00+02:00",
@@ -23399,6 +23392,16 @@
         "proof": "Exact profile displayed the Pending state.",
         "source": "LIVE_PENDING_RECONCILIATION",
         "status": "PENDING_CONFIRMED"
+      },
+      {
+        "confirmed_at": "2026-09-17T15:25:37+02:00",
+        "contact_id": "BANK-386",
+        "name": "Ricardo H.",
+        "note_added": false,
+        "profile_url": "https://www.linkedin.com/in/ricardohenaomartinez/",
+        "proof": "Exact profile displayed the Pending state.",
+        "source": "LIVE_PENDING_RECONCILIATION",
+        "status": "PENDING_CONFIRMED"
       }
     ],
     "last_confirmed_sends": [
@@ -23521,8 +23524,8 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-17T13:20:15+02:00",
-    "last_preflight_result": "ELEVEN_INVITATIONS_RECONCILED_ONE_INVITATION_AND_FOUR_FU1_AWAITING_CONFIRMATION",
+    "last_preflight_at": "2026-09-17T15:25:37+02:00",
+    "last_preflight_result": "NO_NEW_REPLY_OR_ACCEPTANCE_FINAL_INVITATION_PROVIDER_CONFIRMED_FOUR_FU1_REMAIN_AWAITING_CONFIRMATION",
     "last_reconciled_at": "2026-09-17T13:20:15+02:00",
     "last_reconciliation": {
       "checked_at": "2026-09-16T22:37:17+02:00",
@@ -23567,9 +23570,9 @@
     "last_scheduled_control": {
       "authenticated": true,
       "blocker": null,
-      "checked_at": "2026-09-17T13:20:15+02:00",
+      "checked_at": "2026-09-17T15:25:37+02:00",
       "mode": "READ_CLASSIFY_PREPARE",
-      "trace_id": "LINKEDIN_CONTROL_20260917_131452",
+      "trace_id": "LINKEDIN_CONTROL_20260917_152537",
       "policy_version": "2.0",
       "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
       "new_human_replies": 0,
@@ -23584,27 +23587,13 @@
         "BANK-235"
       ],
       "due_followups_status": "READY_AWAITING_ACTION_TIME_CONFIRMATION",
-      "provider_confirmed_invitations_since_last_control": 11,
+      "provider_confirmed_invitations_since_last_control": 1,
       "provider_confirmed_invitation_contact_ids": [
-        "BANK-398",
-        "BANK-397",
-        "BANK-392",
-        "BANK-387",
-        "BANK-385",
-        "BANK-382",
-        "BANK-381",
-        "BANK-379",
-        "BANK-373",
-        "BANK-394",
-        "BANK-399"
-      ],
-      "invitation_candidates_retained": 1,
-      "invitation_candidate_contact_ids": [
         "BANK-386"
       ],
-      "invitation_candidate_names": [
-        "Ricardo H."
-      ],
+      "invitation_candidates_retained": 0,
+      "invitation_candidate_contact_ids": [],
+      "invitation_candidate_names": [],
       "already_pending_invitation_contact_ids": [
         "BANK-398",
         "BANK-397",
@@ -23616,24 +23605,25 @@
         "BANK-379",
         "BANK-373",
         "BANK-394",
-        "BANK-399"
+        "BANK-399",
+        "BANK-386"
       ],
       "invitations_sent_by_this_execution": 0,
       "followups_sent_by_this_execution": 0,
       "external_actions_taken_by_this_execution": 0,
       "provider_evidence": {
         "inbox": "Authenticated LinkedIn messaging checked: no new banking-campaign human reply; the only unread item was sponsored.",
-        "recent_connections": "Recent connections checked: no new campaign acceptance after 15 September 2026.",
-        "due_threads": "BANK-206, BANK-213, BANK-175 and BANK-235 remain without a human reply or FU1.",
-        "invitation_queue": "LinkedIn showed Pending for 11 prepared profiles; the sent-invitations list displayed 10 of them with relative times of 1–5 minutes, and BANK-399 showed Pending on its exact profile. BANK-386 had no confirmed Pending evidence."
+        "recent_connections": "Notifications checked: no new campaign acceptance.",
+        "due_threads": "BANK-213, BANK-175 and BANK-235 remain without a human reply or FU1 in the inbox list; BANK-206 remains in the persisted due queue and no matching new conversation was found by inbox search.",
+        "invitation_queue": "Exact BANK-386 profile (Ricardo H.) displayed En attente, confirming the invitation is already pending. No invitation was sent by this execution."
       },
       "confirmation_required": {
-        "reason": "LinkedIn follow-up and remaining invitation actions require action-time confirmation.",
+        "reason": "LinkedIn follow-up actions require action-time confirmation.",
         "followups": 4,
-        "invitations": 1,
+        "invitations": 0,
         "status": "AWAITING_USER_CONFIRMATION"
       },
-      "result": "NO_NEW_REPLY_OR_ACCEPTANCE_ELEVEN_INVITATIONS_PROVIDER_CONFIRMED_ONE_INVITATION_AND_FOUR_FU1_REMAIN_AWAITING_CONFIRMATION"
+      "result": "NO_NEW_REPLY_OR_ACCEPTANCE_FINAL_INVITATION_PROVIDER_CONFIRMED_FOUR_FU1_REMAIN_AWAITING_CONFIRMATION"
     },
     "non_campaign_connections_observed": [
       {
@@ -26840,7 +26830,7 @@
     "linkedin_followups_fu2_sent": 0,
     "linkedin_human_replies_confirmed": 2,
     "linkedin_initial_messages_sent": 3,
-    "linkedin_invitations_sent": 11,
+    "linkedin_invitations_sent": 12,
     "manual_or_personal_replies_sent_gmail": 4,
     "outlook_duplicate_recipient_groups": 86,
     "outlook_excess_duplicate_copies": 86,
@@ -26855,7 +26845,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 494
   },
-  "updated_at": "2026-09-17T15:21:09+02:00",
+  "updated_at": "2026-09-17T15:25:37+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
