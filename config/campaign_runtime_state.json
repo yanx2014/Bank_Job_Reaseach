@@ -23245,10 +23245,13 @@
       "classified_at": "2026-09-17T11:40:00+02:00",
       "email2": "melikakhelil@ca-cib.com",
       "idempotency_key": "BANK-373|outlook|email2_fallback|melikakhelil@ca-cib.com",
-      "status": "READY",
+      "status": "RESERVED",
       "review_reason": null,
       "linkedin_effect": "HOLD_LINKEDIN_UNTIL_EMAIL2_RESULT",
-      "linkedin_action_started": false
+      "linkedin_action_started": false,
+      "reserved_at": "2026-09-17T09:43:20.703Z",
+      "lease_expires_at": "2026-09-17T09:53:21.874Z",
+      "attempts": 1
     },
     {
       "contact_id": "BANK-374",
@@ -24422,7 +24425,7 @@
       "BANK-377",
       "BANK-391"
     ],
-    "current_action_key": null,
-    "current_action_lease_expires_at": null
+    "current_action_key": "BANK-373|outlook|email2_fallback|melikakhelil@ca-cib.com",
+    "current_action_lease_expires_at": "2026-09-17T09:53:21.874Z"
   }
 }
