@@ -3422,3 +3422,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun nouveau retour humain, aucune nouvelle invitation due et aucun envoi effectué.
 - Les **2 ouvertures et 4 FU1** sont `AWAITING_REQUIRED_TOOL_CONFIRMATION`, conformément à la confirmation imposée au moment de l’action.
 - État persistant : commit `23c51ee6f6f7dca8b89308595848db89f9cb8853`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 17 h 34
+
+- Message DeepLearning.AI/Coursera « Agentic AI is now on Coursera » classé `HORS_CAMPAGNE`.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Réponse humaine, rebond, redirection, file d’action ou effet sur les séquences : aucun.
+- Aucun email envoyé.
+- État persistant : commit `a49096ce84b2845e604ef9aebe02a73fa8d55e14`.
