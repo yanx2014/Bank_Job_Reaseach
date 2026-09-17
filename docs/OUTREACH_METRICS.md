@@ -3663,3 +3663,10 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `c5efc542c7d652dda403b6d7562e968c9c58095c`.
+
+## Contrôle Gmail — 18 septembre 2026 à 00 h 18
+
+- Email promotionnel Call of Duty « Everything Has Led Here. Prepare for Modern Warfare 4. » classé **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `e8fab2dc8443d9d2357c3ee56c8f01e1dc38eec8`.
