@@ -3130,3 +3130,16 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Preuve : message Gmail réel et fil unique lus intégralement ; newsletter automatique Andrew Tate / The Real World distribuée par Listmonk et classée Updates/Spam, sans identité, fil ni retour lié à la campagne bancaire.
 - Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
 - Persistance : état `26438b20e4d82de533fa5661974459aa168bc68f` ; métriques `760fc121aec7966afc3e990eb75ad6d1e9e9b962`.
+
+
+<!-- GMAIL_WEBHOOK_1A0ACF57C4BEE91E -->
+### 2026-09-17 03:26:05 Europe/Paris — Gmail `1a0acf57c4bee91e`
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0acf57c4bee91e:message_added`.
+- Fil : `1a0acf57c4bee91e` ; historique fournisseur : `9114200` ; observé à `2026-09-17T01:22:53.957446Z`.
+- Expéditeur : `groupecreditagricole@profils.org` ; objet : « Une nouvelle offre correspond à vos recherches ».
+- Décision : `HORS_CAMPAGNE` / `OUTSIDE_CAMPAIGN`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0acf57c4bee91e|1a0acf57c4bee91e`.
+- Preuve : message Gmail réel et fil unique lus intégralement ; alerte automatique Talentsoft listant des offres du Groupe Crédit Agricole, sans réponse, rebond ni fil lié à un contact de la campagne bancaire.
+- Action : aucune réponse, aucun lien ouvert, aucun effet multicanal.
+- Persistance : état `d142942b810bca7a53dcdcf9393ea9d9d8079130` ; métriques `6e7362b53450265874691cb0e1ede61f07e2bc06`.
