@@ -3882,6 +3882,26 @@
       "status": "OPEN",
       "workflow": "Synchroniser le CSV vers Excel",
       "workflow_file": ".github/workflows/sync-csv-to-xlsx.yml"
+    },
+    {
+      "classification": "CSV_XLSX_SYNC_WORKFLOW_FAILURE",
+      "containment": "NO_CAMPAIGN_ACTION_TRIGGERED_BY_ALERT; INCIDENT_REQUIRES_MANUAL_CORRECTION",
+      "detected_at": "2026-09-17T11:54:45+02:00",
+      "external_action_taken": false,
+      "failing_job_id": 105157118051,
+      "failing_step": "python scripts/migrate_message_template.py",
+      "head_sha": "484e73b2730d28b9aa767ff26410429fdf7d822e",
+      "impact": "Les étapes de synchronisation CSV vers Excel, de validation et de génération ont été ignorées ; le classeur n’a pas été actualisé par ce run.",
+      "incident_key": "github_actions|sync-csv-to-xlsx|run_35207612873",
+      "manual_action_required": true,
+      "repository": "yanx2014/Bank_Job_Reaseach",
+      "root_cause": "ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120",
+      "run_id": 35207612873,
+      "run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35207612873",
+      "source_channel": "gmail",
+      "status": "OPEN",
+      "workflow": "Synchroniser le CSV vers Excel",
+      "workflow_file": ".github/workflows/sync-csv-to-xlsx.yml"
     }
   ],
   "gmail_classifier_last_run": {
@@ -3942,11 +3962,11 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T11:52:27+02:00",
+    "checked_at": "2026-09-17T11:54:45+02:00",
     "event_count": 1,
-    "latest_message_id": "1a0aec7f1956e726",
-    "latest_thread_id": "1a0aec7f1956e726",
-    "latest_source_history_id": "9119310",
+    "latest_message_id": "1a0aeca09390bcc6",
+    "latest_thread_id": "1a0aeca09390bcc6",
+    "latest_source_history_id": "9119404",
     "permanent_bounces": 0,
     "outside_campaign": 1,
     "human_replies": 0
@@ -8168,16 +8188,35 @@
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
       "marked_read": true
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T11:54:45+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aeca09390bcc6:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0aeca09390bcc6|1a0aeca09390bcc6",
+      "message_id": "1a0aeca09390bcc6",
+      "thread_id": "1a0aeca09390bcc6",
+      "observed_at": "2026-09-17T09:54:37.657968Z",
+      "source_history_id": "9119404",
+      "provider_history_id": "9119404",
+      "reason": "Notification automatique GitHub Actions hors campagne signalant un nouvel échec du workflow CSV → Excel ; cause identique confirmée dans le run 35207612873.",
+      "sender": "yanx2014 <notifications@github.com>",
+      "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (484e73b)",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T11:52:27+02:00",
+    "checked_at": "2026-09-17T11:54:45+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aec7f1956e726:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aeca09390bcc6:message_added",
     "manual_action_required": true,
-    "message_id": "1a0aec7f1956e726",
+    "message_id": "1a0aeca09390bcc6",
     "result": "CLASSIFIED_LABELED_INCIDENT_VERIFIED_AND_PERSISTED",
-    "thread_id": "1a0aec7f1956e726",
+    "thread_id": "1a0aeca09390bcc6",
     "summary": {
       "events": 1,
       "permanent_bounces": 0,
@@ -24777,7 +24816,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 494
   },
-  "updated_at": "2026-09-17T11:52:27+02:00",
+  "updated_at": "2026-09-17T11:54:45+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
