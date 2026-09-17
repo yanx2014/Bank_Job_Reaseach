@@ -3551,3 +3551,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet séquence : aucun.
 - Clé d’idempotence : `gmail|outside_campaign|1a0ae99b5501d01c|1a0ae99b5501d01c`.
 
+### GMAIL_WEBHOOK_20260917_112622_UBEREATS_OUTSIDE
+- Horodatage : 2026-09-17T11:26:22+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0aeaff6f16ed84:message_added`
+- Message / fil / history : `1a0aeaff6f16ed84` / `1a0aeaff6f16ed84` / `9118489`
+- Expéditeur : Uber Eats <uber@uber.com>
+- Objet : Yann-emmanuel, you’ve got deals waiting
+- Classification : `HORS_CAMPAGNE` — message promotionnel Uber Eats sans lien avec la campagne bancaire.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet séquence : aucun ; aucune réponse, relance, invalidation d’adresse ou mise en file LinkedIn.
+- Clé d’idempotence : `gmail|outside_campaign|1a0aeaff6f16ed84|1a0aeaff6f16ed84`.
+
