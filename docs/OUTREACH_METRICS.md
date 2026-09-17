@@ -2712,3 +2712,19 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Actions externes : **0**, hors créneau d’action.
 - **4 FU1** restent dédupliquées pour 08 h 30 : BANK‑206, BANK‑213, BANK‑175 et BANK‑235.
 - **12 invitations** restent dans la file autorisée, sans envoi ni nouveau doublon.
+
+
+<!-- GMAIL_WEBHOOK_1A0ACAA1C23D0645 -->
+### Événement Gmail hors campagne — 17 septembre 2026 à 02 h 00
+
+- Annonce automatique Kaggle d’un concours de machine learning classée `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
+
+
+<!-- GMAIL_WEBHOOK_1A0ACAA69B0AAB4D -->
+### Événement Gmail hors campagne — 17 septembre 2026 à 02 h 02
+
+- Email promotionnel Liberty Webi classé `HORS_CAMPAGNE`.
+- Aucun effet sur une séquence, une file ou un compteur de campagne.
+- Aucune action externe.
