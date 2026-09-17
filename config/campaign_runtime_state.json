@@ -19230,6 +19230,25 @@
         "attachment_verified": true,
         "provider": "outlook",
         "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN%2Ba3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwuAAAA&exvsurl=1&viewmodel=ReadMessageItem"
+      },
+      {
+        "contact_id": "BANK-385",
+        "channel": "outlook",
+        "sequence_step": "email2_fallback",
+        "email": "raphaelsamama@ca-cib.com",
+        "recipient": "raphaelsamama@ca-cib.com",
+        "thread_id": "NEW_THREAD_PENDING",
+        "lock_key": "BANK-385|outlook|email2_fallback|raphaelsamama@ca-cib.com",
+        "idempotency_key": "BANK-385|outlook|email2_fallback|raphaelsamama@ca-cib.com",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T09:49:07.280Z",
+        "lease_expires_at": "2026-09-17T09:59:08.950Z",
+        "template_source": "ORIGINAL_EMAIL1_REUSED",
+        "template_version": "ORIGINAL_SENT_CONTENT",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
+        "email_source": "email2_fallback_after_email1_hard_bounce",
+        "email1_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwcAAAA"
       }
     ],
     "key_fields": [
@@ -24738,8 +24757,8 @@
       "BANK-377",
       "BANK-391"
     ],
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-385|outlook|email2_fallback|raphaelsamama@ca-cib.com",
+    "current_action_lease_expires_at": "2026-09-17T09:59:08.950Z",
     "email2_fallbacks_confirmed": [
       "BANK-373",
       "BANK-379",
