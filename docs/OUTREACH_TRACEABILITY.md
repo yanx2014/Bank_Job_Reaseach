@@ -3677,3 +3677,9 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Destinataire: `yannis.bideau@ca-cib.com`
 - Message Outlook: `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwyAAAA`; CV: `CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf` vérifié.
 - Aucun renvoi; verrou reconstruit depuis la preuve exacte Envoyés après écriture concurrente.
+
+
+### 2026-09-17T09:54:52Z — BANK-398 — EMAIL2_FALLBACK SENT_CONFIRMED
+- Destinataire: `youneschiboub@ca-cib.com`
+- Outlook: `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwzAAAA`; CV vérifié: `CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf`.
+- Contenu et CV repris à l'identique du premier contact Email 1.
