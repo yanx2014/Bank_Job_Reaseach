@@ -1420,15 +1420,15 @@
     "updated_at": "2026-09-14T17:55:00+02:00"
   },
   "email_initial_last_action": {
-    "contact_id": "BANK-421",
-    "email": "francis.w@socgen.com",
+    "contact_id": "BANK-424",
+    "email": "hugo.ferre@socgen.com",
     "address_slot": "Email 2",
     "email_source": "email2_primary",
     "channel": "gmail",
     "status": "SENT_CONFIRMED",
-    "sent_at": "2026-09-17T07:38:32.582Z",
-    "message_id": "1a0ae4d89a64f927",
-    "thread_id": "1a0ae4d89a64f927",
+    "sent_at": "2026-09-17T07:38:51.514Z",
+    "message_id": "1a0ae4dd3cccc168",
+    "thread_id": "1a0ae4dd3cccc168",
     "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
     "template_version": "FINAL_VALIDATED_2026-09-16"
   },
@@ -1481,18 +1481,18 @@
       "combined": 100,
       "source": "config/outreach_policy.json"
     },
-    "gmail_unique_initial_actions_confirmed": 31,
+    "gmail_unique_initial_actions_confirmed": 32,
     "outlook_unique_initial_actions_confirmed": 0,
-    "combined_unique_initial_actions_confirmed": 31,
+    "combined_unique_initial_actions_confirmed": 32,
     "email1_actions_confirmed": 3,
-    "email2_primary_actions_confirmed": 26,
+    "email2_primary_actions_confirmed": 27,
     "email2_fallback_actions_confirmed": 2,
     "provider_copies": {
-      "gmail": 31,
+      "gmail": 32,
       "outlook": 0,
-      "combined": 31
+      "combined": 32
     },
-    "reconciled_at": "2026-09-17T07:38:32.582Z",
+    "reconciled_at": "2026-09-17T07:38:51.514Z",
     "reconciliation_note": "25 Gmail initial actions confirmed individually in Sent with exact subject and attachment, then persisted before each next recipient. Personal/refusal replies excluded from the initial quota."
   },
   "email_invalid_addresses": [
@@ -11919,6 +11919,33 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-424",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "hugo.ferre@socgen.com",
+        "recipient": "hugo.ferre@socgen.com",
+        "thread_id": "1a0ae4dd3cccc168",
+        "lock_key": "BANK-424|gmail|initial_email|NEW_THREAD_PENDING|hugo.ferre@socgen.com",
+        "idempotency_key": "BANK-424|gmail|initial_email|NEW_THREAD_PENDING|hugo.ferre@socgen.com",
+        "status": "SENT_CONFIRMED",
+        "reserved_at": "2026-09-17T07:38:47.808Z",
+        "lease_expires_at": null,
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Hugo",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Société Générale",
+        "identity_source": "https://www.linkedin.com/in/hugo-ferr%C3%A9-06baa3238/",
+        "sent_at": "2026-09-17T07:38:51.514Z",
+        "message_id": "1a0ae4dd3cccc168",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "email_initial_locks": [
@@ -15617,12 +15644,12 @@
         "sequence_step": "initial_email",
         "email": "hugo.ferre@socgen.com",
         "recipient": "hugo.ferre@socgen.com",
-        "thread_id": "NEW_THREAD_PENDING",
+        "thread_id": "1a0ae4dd3cccc168",
         "lock_key": "BANK-424|gmail|initial_email|NEW_THREAD_PENDING|hugo.ferre@socgen.com",
         "idempotency_key": "BANK-424|gmail|initial_email|NEW_THREAD_PENDING|hugo.ferre@socgen.com",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-17T07:38:47.808Z",
-        "lease_expires_at": "2026-09-17T07:58:47.808Z",
+        "lease_expires_at": null,
         "template_source": "templates/message_motivation.md#Email",
         "template_version": "FINAL_VALIDATED_2026-09-16",
         "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
@@ -15631,7 +15658,12 @@
         "variable2": "Hugo",
         "variable3": "la donnée et le reporting de risque",
         "variable6": "Société Générale",
-        "identity_source": "https://www.linkedin.com/in/hugo-ferr%C3%A9-06baa3238/"
+        "identity_source": "https://www.linkedin.com/in/hugo-ferr%C3%A9-06baa3238/",
+        "sent_at": "2026-09-17T07:38:51.514Z",
+        "message_id": "1a0ae4dd3cccc168",
+        "sent_folder_confirmed": true,
+        "attachment_verified": true,
+        "provider": "gmail"
       }
     ],
     "key_fields": [
@@ -20124,17 +20156,17 @@
   "timezone": "Europe/Paris",
   "today": {
     "automatic_absences_confirmed": 0,
-    "contacts_remaining_to_approach": 50,
+    "contacts_remaining_to_approach": 49,
     "date": "2026-09-17",
     "email_followups_sent_gmail": 6,
     "email_followups_sent_outlook": 0,
-    "email_initial_actions_combined": 31,
-    "email_initial_actions_gmail": 31,
+    "email_initial_actions_combined": 32,
+    "email_initial_actions_gmail": 32,
     "email_initial_actions_outlook": 0,
     "email_initial_email1": 3,
     "email_initial_email2_fallback_after_email1_hard_bounce": 2,
-    "email_initial_email2_primary_when_email1_blank": 26,
-    "email_outbound_total_gmail": 116,
+    "email_initial_email2_primary_when_email1_blank": 27,
+    "email_outbound_total_gmail": 117,
     "email_outbound_total_outlook": 185,
     "gmail_email1_hard_bounces_confirmed": 1,
     "gmail_email2_hard_bounces_confirmed": 30,
@@ -20154,15 +20186,15 @@
     "outlook_hard_bounces_confirmed": 0,
     "outlook_indeterminate_delivery_failures": 3,
     "outlook_temporary_bounces_confirmed": 0,
-    "provider_initial_copies_combined": 31,
-    "provider_initial_copies_gmail": 31,
+    "provider_initial_copies_combined": 32,
+    "provider_initial_copies_gmail": 32,
     "provider_initial_copies_outlook": 0,
     "refusal_thank_you_sent_gmail": 1,
     "refusal_thank_you_sent_outlook": 0,
     "reserved_orphan_locks": 0,
-    "unique_contacts_approached": 450
+    "unique_contacts_approached": 451
   },
-  "updated_at": "2026-09-17T09:38:48.573+02:00",
+  "updated_at": "2026-09-17T09:38:52.140+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -20303,7 +20335,8 @@
       "BANK-302",
       "BANK-413",
       "BANK-415",
-      "BANK-421"
+      "BANK-421",
+      "BANK-424"
     ],
     "notes": [
       "Provider Sent folders reconciled before reservations.",
@@ -20320,15 +20353,15 @@
       "BANK-421",
       "BANK-424"
     ],
-    "current_action_key": "BANK-424|gmail|initial_email|NEW_THREAD_PENDING|hugo.ferre@socgen.com",
-    "current_action_lease_expires_at": "2026-09-17T07:58:47.808Z",
+    "current_action_key": null,
+    "current_action_lease_expires_at": null,
     "last_initial_action": {
-      "contact_id": "BANK-421",
-      "recipient": "francis.w@socgen.com",
+      "contact_id": "BANK-424",
+      "recipient": "hugo.ferre@socgen.com",
       "channel": "gmail",
-      "message_id": "1a0ae4d89a64f927",
-      "thread_id": "1a0ae4d89a64f927",
-      "sent_at": "2026-09-17T07:38:32.582Z",
+      "message_id": "1a0ae4dd3cccc168",
+      "thread_id": "1a0ae4dd3cccc168",
+      "sent_at": "2026-09-17T07:38:51.514Z",
       "attachment_verified": true,
       "result": "SENT_CONFIRMED"
     }
