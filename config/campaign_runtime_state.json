@@ -15502,6 +15502,28 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-415",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "djamel.s@socgen.com",
+        "recipient": "djamel.s@socgen.com",
+        "thread_id": "NEW_THREAD_PENDING",
+        "lock_key": "BANK-415|gmail|initial_email|NEW_THREAD_PENDING|djamel.s@socgen.com",
+        "idempotency_key": "BANK-415|gmail|initial_email|NEW_THREAD_PENDING|djamel.s@socgen.com",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T07:38:11.162Z",
+        "lease_expires_at": "2026-09-17T07:58:11.162Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Djamel",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Société Générale",
+        "identity_source": "https://www.linkedin.com/in/djamel-s-a30a5211/"
       }
     ],
     "key_fields": [
@@ -20032,7 +20054,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 448
   },
-  "updated_at": "2026-09-17T09:37:57.516+02:00",
+  "updated_at": "2026-09-17T09:38:11.700+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -20183,10 +20205,11 @@
     ],
     "selected_contact_ids": [
       "BANK-302",
-      "BANK-413"
+      "BANK-413",
+      "BANK-415"
     ],
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-415|gmail|initial_email|NEW_THREAD_PENDING|djamel.s@socgen.com",
+    "current_action_lease_expires_at": "2026-09-17T07:58:11.162Z",
     "last_initial_action": {
       "contact_id": "BANK-413",
       "recipient": "davina.von-buch@socgen.com",
