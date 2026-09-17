@@ -3245,3 +3245,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
 - Commit état : `d3d743ed9d8c237efa77b7db8e769a8fcc71b680` ; blob : `29e860dfa4efc76262ab421a7a464b7319fe2e27`.
 - Commit métriques : `3f4d2b74a29ed2f9585934e1b8a84b2be94460e0` ; blob : `1daeae0c312611804ee3ed528278a3752b60a1b7`.
+
+<!-- GMAIL_WEBHOOK_20260917_074027 -->
+## 2026-09-17 07:40 Europe/Paris — webhook Gmail hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ade10ef2f0d3b:message_added`.
+- Message et fil : `1a0ade10ef2f0d3b` ; historique fournisseur : `9114462`.
+- Expéditeur : `Medium Daily Digest <noreply@medium.com>`.
+- Objet : « The Best Developer Is No Longer the One Who Writes the Best Code | Jaroslaw Wasowski in Level Up Coding ».
+- Preuve fournisseur : newsletter quotidienne automatique Medium, classée `CATEGORY_UPDATES` par Gmail, sans rapport avec la campagne bancaire.
+- Classification : `HORS_CAMPAGNE`.
+- Déduplication : événement, message, fil et clé `gmail|outside_campaign|1a0ade10ef2f0d3b|1a0ade10ef2f0d3b` absents avant écriture.
+- Aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
+- Commit état : `fab986a8fbd66dd4f086835c04e7a935a7754626` ; blob : `2bb778fc39d602d3fad8f3c26927ec10ce12088b`.
+- Commit métriques : `03e25abe4913961b49b0944d16d5210c1bce7098` ; blob : `3db1756eb7641d38d6e1859aa77f22608437ee5b`.
