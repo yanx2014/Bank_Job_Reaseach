@@ -4480,3 +4480,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Report conservé : 4 ouvertures et 4 FU1 au prochain contrôle autorisé, le 18 septembre 2026 à 08 h 30.
 - Invitations : aucune nouvelle invitation autorisée après la limite du 17 septembre à 17 h 30.
 - Persistance : état `ec1eccecccb56d7f9416ec059a51ee87e5d5d5a4`, métriques `faf6ade97439fc84382fae9f8423bd491becdade`.
+
+## Événement Gmail 1a0b118915e90247
+
+- Traité à : 2026-09-17T22:40:14+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b118915e90247:message_added`
+- Message / fil : `1a0b118915e90247` / `1a0b118915e90247`
+- Historique fournisseur : `9125334`
+- Expéditeur : Marie sur Facebook <close_friend_updates@facebookmail.com>
+- Objet : par Marie Allouette Epse Assamoi : « J’essaie de retrouver la forme sans pression, ça s’intègre… »
+- Classification : **HORS_CAMPAGNE**
+- Motif : notification sociale automatique Facebook sur l’activité d’un contact, sans lien avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b118915e90247|1a0b118915e90247`
+- Preuve fournisseur : message présent sous les libellés `INBOX`, `CATEGORY_SOCIAL` et `UNREAD` avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `1c0bc01ce6925e9f177b789cb810cb471cf75b81`, métriques `a9af41b5dcff21b8d038a7f4f81f2e6cd4159348`.
