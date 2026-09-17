@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9118046",
-    "gmail_last_processed_message_id": "1a0ae55367fb6bf5",
+    "gmail_last_processed_history_id": "9118105",
+    "gmail_last_processed_message_id": "1a0ae580977d0b76",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
     "outlook_last_processed_received_at": "2026-09-17T07:15:52Z"
@@ -3788,11 +3788,11 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T09:47:09+02:00",
+    "checked_at": "2026-09-17T09:50:12+02:00",
     "event_count": 1,
-    "latest_message_id": "1a0ae55367fb6bf5",
-    "latest_thread_id": "1a0ae55367fb6bf5",
-    "latest_source_history_id": "9118046",
+    "latest_message_id": "1a0ae580977d0b76",
+    "latest_thread_id": "1a0ae580977d0b76",
+    "latest_source_history_id": "9118105",
     "permanent_bounces": 0,
     "outside_campaign": 1,
     "human_replies": 0
@@ -6077,6 +6077,22 @@
       "sender": "yanx2014 <notifications@github.com>",
       "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (eca0bda)",
       "sequence_effect": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T09:50:12+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae580977d0b76:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ae580977d0b76|1a0ae580977d0b76",
+      "message_id": "1a0ae580977d0b76",
+      "thread_id": "1a0ae580977d0b76",
+      "observed_at": "2026-09-17T07:50:06.772285Z",
+      "source_history_id": "9118105",
+      "provider_history_id": "9118105",
+      "reason": "Reçu Bolt personnel automatique, sans identité ni fil lié à la campagne bancaire.",
+      "sender": "Bolt France <receipts-france@bolt.eu>",
+      "subject": "Your Bolt ride on Thursday",
+      "sequence_effect": "NONE"
     }
   ],
   "gmail_webhook_events_processed": [
@@ -7697,16 +7713,32 @@
       "sender": "yanx2014 <notifications@github.com>",
       "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (eca0bda)",
       "sequence_effect": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T09:50:12+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae580977d0b76:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ae580977d0b76|1a0ae580977d0b76",
+      "message_id": "1a0ae580977d0b76",
+      "thread_id": "1a0ae580977d0b76",
+      "observed_at": "2026-09-17T07:50:06.772285Z",
+      "source_history_id": "9118105",
+      "provider_history_id": "9118105",
+      "reason": "Reçu Bolt personnel automatique, sans identité ni fil lié à la campagne bancaire.",
+      "sender": "Bolt France <receipts-france@bolt.eu>",
+      "subject": "Your Bolt ride on Thursday",
+      "sequence_effect": "NONE"
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T09:47:09+02:00",
+    "checked_at": "2026-09-17T09:50:12+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae55367fb6bf5:message_added",
-    "manual_action_required": true,
-    "message_id": "1a0ae55367fb6bf5",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae580977d0b76:message_added",
+    "manual_action_required": false,
+    "message_id": "1a0ae580977d0b76",
     "result": "CLASSIFIED_AND_PERSISTED",
-    "thread_id": "1a0ae55367fb6bf5",
+    "thread_id": "1a0ae580977d0b76",
     "summary": {
       "events": 1,
       "permanent_bounces": 0,
@@ -7714,8 +7746,7 @@
       "email2_bounces": 0,
       "new_linkedin_queue_entries": 0,
       "linkedin_already_started_no_duplicate": 0,
-      "outside_campaign": 1,
-      "significant_incidents": 1
+      "outside_campaign": 1
     }
   },
   "idempotency": {
@@ -22009,7 +22040,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 469
   },
-  "updated_at": "2026-09-17T09:47:09+02:00",
+  "updated_at": "2026-09-17T09:50:12+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
