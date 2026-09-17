@@ -3057,3 +3057,7 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 
 <!-- EMAIL2_FALLBACK_BANK-379_20260917 -->
 - BANK-379 : 1 repli Email 2 Outlook SENT_CONFIRMED ; compte dans les emails initiaux, pas comme nouveau contact unique.
+
+
+<!-- EMAIL2_FALLBACK_BANK-381_20260917 -->
+- BANK-381 : 1 repli Email 2 Outlook SENT_CONFIRMED ; compte dans les emails initiaux, pas comme nouveau contact unique.
