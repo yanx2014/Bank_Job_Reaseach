@@ -3284,3 +3284,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Réponse envoyée : non.
 
+## Gmail — 17 septembre 2026, 14:42 Europe/Paris
+
+- Message `1a0af638935454c6` classé `HORS_CAMPAGNE`.
+- Expéditeur : La Poste <laposte@info.laposte.fr>.
+- Objet : « Permis, études, budget : aidez votre enfant dans ses projets ».
+- Effet sur les séquences et quotas : aucun.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Réponse envoyée : non.
+
