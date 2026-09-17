@@ -3367,3 +3367,31 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Message `1a0afc5643d9e52b` classé **hors campagne** : newsletter promotionnelle de la Librairie Martelle.
 - Étiquette `Campagne/Hors campagne` appliquée et message marqué comme lu ; aucune réponse envoyée.
 - Effet campagne : aucun contact, rebond, réponse humaine, quota ou séquence modifié.
+
+
+<!-- DAILY_CLOSURE_20260917_1647 -->
+## Clôture quotidienne — 17 septembre 2026 à 16 h 47 (Europe/Paris)
+
+| Indicateur | Gmail | Outlook | Total |
+|---|---:|---:|---:|
+| Actions initiales uniques | 50 | 39 | 89 |
+| Copies initiales visibles chez le fournisseur | 50 | 40 | 90 |
+| Email 1 / Email 2 principal / Email 2 de secours | — | — | 40 / 38 / 11 |
+| Autres emails sortants visibles | 2 | 7 | 9 |
+| Relances email envoyées aujourd’hui | 0 | 0 | 0 |
+| Réponses de courtoisie autorisées | 2 | 0 | 2 |
+| Réponses humaines reçues | 0 | 1 | 1 |
+| Redirections | 0 | 1 | 1 |
+| Refus explicites | 0 | 0 | 0 |
+| Rebonds permanents (événements) | 31 | 24 | 55 |
+| Rebonds permanents (contacts uniques) | 29 | 15 | 44 |
+| Rebonds temporaires | 0 | 0 | 0 |
+| Échecs de livraison indéterminés | 0 | 4 | 4 |
+| Absences automatiques | 0 | 1 | 1 |
+
+- LinkedIn : **12 invitations** confirmées, **2 acceptations** nouvelles (BANK-381 et BANK-373), aucun message ni relance envoyé aujourd’hui, aucune nouvelle réponse humaine. Deux ouvertures attendent le délai minimal ; quatre FU1 restent prêtes mais non envoyées.
+- Population : **499 personnes uniques approchées sur 500** ; **BANK-446** reste non compté car le résultat fournisseur Outlook est inconnu et tout renvoi automatique est interdit.
+- Doublons du jour : BANK-265 a produit une copie initiale Outlook excédentaire ; BANK-249 a reçu six réponses Outlook au lieu d’une, soit cinq copies excédentaires. Les verrous empêchent tout nouvel envoi.
+- Idempotence : aucun verrou `RESERVED` orphelin et aucune clé d’état dupliquée.
+- Le registre a été corrigé pour cinq envois Outlook confirmés : BANK-400, BANK-448, BANK-449, BANK-450 et BANK-451.
+- À partir du 18 septembre, aucun nouvel email initial ni aucune nouvelle invitation LinkedIn ne doit être envoyé. Prochaines relances email prévues le **18 septembre à partir de 16 h 01**, sous réserve de l’absence de réponse ou de verrou terminal.
