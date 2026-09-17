@@ -3592,3 +3592,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Message dans Spam ; libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
 - État persisté : `fec06e281016623ad6ddaa721771fe3b127acff0`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 21 h 35
+
+- Email promotionnel Marni / Wing Girl Method « She likes you. That’s the problem. » classé **HORS_CAMPAGNE**.
+- Libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `ea1cd0304548b4078c6a2e19eaeaa8eba2fbd938`.
