@@ -3409,3 +3409,46 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet : Email 2 invalidé, séquence email fermée, file LinkedIn ouverte sans action externe.
 - Notification GitHub 1a0ae4cd460dce8e classée hors campagne; incident manuel enregistré pour le run 35195437388.
 - Déduplication : contact_id, message_id, thread_id et clé d’idempotence vérifiés avant écriture.
+
+
+<!-- FINISH_INITIAL_CONTACTS_20260917_0930 -->
+## 2026-09-17 09:30–09:45 — Session de finalisation des premiers contacts
+
+- Politique canonique 2.0, état, registre CSV, modèle final du 16 septembre et plafonds relus sur `main` avant toute action.
+- Réconciliation initiale : 25 Gmail, 0 Outlook dans la fenêtre 08:20–08:20.
+- Replis Email 2 prioritaires confirmés : BANK-011 et BANK-012, dans de nouveaux fils, avec reprise exacte du contenu et du CV du premier contact.
+- Nouveaux contacts confirmés : 23, avec l’objet exact `Candidature spontanée – Data Analyst – Yann-Emmanuel BROU`, le modèle final validé et le CV correspondant.
+- Chaque action a suivi : contrôle Gmail et Outlook, réservation individuelle persistée, envoi, lecture du message dans Envoyés, vérification du destinataire, de l’objet et de la pièce jointe, puis persistance GitHub avant le suivant.
+- Espacement minimal de 12 secondes respecté après confirmation et persistance.
+- Bilan fournisseur final : 50 Gmail, 0 Outlook, 50 combinés ; 50/50 messages Gmail possèdent une pièce jointe validée.
+- Composition de la fenêtre : 15 Email 1, 33 Email 2 primaires et 2 replis Email 2.
+- Contacts uniques approchés : 469 ; contacts restant à approcher : 31.
+- Arrêt : plafond Gmail de 50 atteint ; aucun dépassement du plafond combiné.
+
+| Contact | Destinataire | Source | Message Gmail |
+|---|---|---|---|
+| BANK-011 | marie-eve.lamartiniere@bnpparibas.com | Repli Email 2 | `1a0ae47bcfc305da` |
+| BANK-012 | filipe.de-oliveira@bnpparibas.com | Repli Email 2 | `1a0ae488de8a1ca1` |
+| BANK-302 | adja.sy-lam@credit-agricole-sa.fr | Email 2 primaire | `1a0ae4cb844cbb0b` |
+| BANK-413 | davina.von-buch@socgen.com | Email 2 primaire | `1a0ae4cfe9cae452` |
+| BANK-415 | djamel.s@socgen.com | Email 2 primaire | `1a0ae4d40e123d9f` |
+| BANK-421 | francis.w@socgen.com | Email 2 primaire | `1a0ae4d89a64f927` |
+| BANK-424 | hugo.ferre@socgen.com | Email 2 primaire | `1a0ae4dd3cccc168` |
+| BANK-436 | romain.hertzog@socgen.com | Email 2 primaire | `1a0ae4e1fce55f99` |
+| BANK-439 | typhen.ndoungou@socgen.com | Email 2 primaire | `1a0ae4e6469b00e5` |
+| BANK-444 | xavier.chen@socgen.com | Email 2 primaire | `1a0ae4eabf2b9be5` |
+| BANK-445 | xavier.lambillotte@socgen.com | Email 1 | `1a0ae4eef9eb0d88` |
+| BANK-251 | bakari.bidanessy@bpce.fr | Email 1 | `1a0ae4f59dcb4a29` |
+| BANK-252 | camille.coustal@bpce.fr | Email 1 | `1a0ae4f9f78b5720` |
+| BANK-253 | catherine.guedon@bpce.fr | Email 2 primaire | `1a0ae4fe7d861a33` |
+| BANK-254 | christian.noumsi@bpce.fr | Email 2 primaire | `1a0ae502db1d526c` |
+| BANK-255 | dimitri.ghattas@bpce.fr | Email 1 | `1a0ae5075a5cd69b` |
+| BANK-256 | emmanuel.hessemann@bpce.fr | Email 1 | `1a0ae50b996875df` |
+| BANK-257 | fabien.andre@bpce.fr | Email 1 | `1a0ae50fea288edf` |
+| BANK-258 | fabrice.remondelli@bpce.fr | Email 1 | `1a0ae5147c764fe5` |
+| BANK-259 | farid.diaf@bpce.fr | Email 2 primaire | `1a0ae518d70c6cfe` |
+| BANK-260 | faycel.cheurfa@bpce.fr | Email 1 | `1a0ae51d46d6359c` |
+| BANK-261 | frederic.debats@bpce.fr | Email 1 | `1a0ae521dabf0aa9` |
+| BANK-262 | frederic.virot@bpce.fr | Email 1 | `1a0ae52609701bb8` |
+| BANK-263 | guillaume.godart@bpce.fr | Email 1 | `1a0ae52a918e3094` |
+| BANK-264 | hajar.elkhalifi@bpce.fr | Email 1 | `1a0ae52f58cbc686` |
