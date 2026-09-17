@@ -3584,3 +3584,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Actions conservées pour le 18 septembre à 08 h 30 : **4 ouvertures** (BANK-381, BANK-373, BANK-385, BANK-399) et **4 FU1** (BANK-206, BANK-213, BANK-175, BANK-235).
 - Aucun message ni invitation envoyé après l’arrêt quotidien de 17 h 30 ; aucune nouvelle invitation n’est autorisée après cette clôture.
 - État persistant : `6e0215fe71b21e931e8bddd95a593f1d645aeff4`.
+
+
+## Contrôle Gmail — 17 septembre 2026 à 21 h 33
+
+- Newsletter Token Terminal « The tokenization platforms onboarding TradFi asset managers » classée **HORS_CAMPAGNE**.
+- Message dans Spam ; libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun effet sur une séquence, aucune file créée et aucun email envoyé.
+- État persisté : `fec06e281016623ad6ddaa721771fe3b127acff0`.
