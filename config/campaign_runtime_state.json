@@ -12278,6 +12278,27 @@
         "sent_folder_confirmed": true,
         "attachment_verified": true,
         "provider": "gmail"
+      },
+      {
+        "contact_id": "BANK-115",
+        "channel": "gmail",
+        "sequence_step": "initial_email",
+        "email": "essi.king@natixis.com",
+        "recipient": "essi.king@natixis.com",
+        "lock_key": "BANK-115|gmail|initial_email|NEW_THREAD_PENDING|essi.king@natixis.com",
+        "idempotency_key": "BANK-115|gmail|initial_email|NEW_THREAD_PENDING|essi.king@natixis.com",
+        "thread_id": "NEW_THREAD_PENDING",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T06:42:32.069Z",
+        "lease_expires_at": "2026-09-17T06:57:32.069Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf",
+        "email_source": "email2_primary",
+        "variable2": "Essi",
+        "variable3": "processus Finance et Risques",
+        "variable6": "Groupe BPCE"
       }
     ],
     "key_fields": [
@@ -16161,7 +16182,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 424
   },
-  "updated_at": "2026-09-17T06:42:28.079Z",
+  "updated_at": "2026-09-17T06:42:32.069Z",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -16178,7 +16199,8 @@
     "selected_contact_ids": [
       "BANK-011",
       "BANK-012",
-      "BANK-112"
+      "BANK-112",
+      "BANK-115"
     ],
     "confirmed_contact_ids": [
       "BANK-011",
@@ -16187,8 +16209,8 @@
     ],
     "skipped_provider_duplicates": [],
     "started_at": "2026-09-17T06:39:08.513Z",
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-115|gmail|initial_email|NEW_THREAD_PENDING|essi.king@natixis.com",
+    "current_action_lease_expires_at": "2026-09-17T06:57:32.069Z",
     "last_initial_action": {
       "contact_id": "BANK-112",
       "recipient": "david.digridi@natixis.com",
