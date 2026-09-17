@@ -4450,3 +4450,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré.
 - Effet séquence : aucun ; aucune mise en file ; aucun envoi.
 - Persistance : état `aac1e389eca68209e4fd46291730eeaa4d55aa29`, métriques `e698f862e8f60214df5ede1a49ce4c83838a600b`.
+
+
+## Événement Gmail 1a0b0f496c79be67
+
+- Traité à : 2026-09-17T22:00:31+02:00
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b0f496c79be67:message_added`
+- Message / fil : `1a0b0f496c79be67` / `1a0b0f496c79be67`
+- Historique fournisseur : `9125215`
+- Expéditeur : SeLoger <annonces@alertes.seloger.com>
+- Objet : 1 nouvelle annonce : Bezons
+- Classification : **HORS_CAMPAGNE**
+- Motif : alerte immobilière automatique, sans lien avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b0f496c79be67|1a0b0f496c79be67`
+- Preuve fournisseur : message présent sous les libellés `INBOX`, `CATEGORY_UPDATES` et `UNREAD` avant traitement.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et `UNREAD` retiré.
+- Effet séquence : aucun ; aucune mise en file ; aucun envoi.
+- Persistance : état `a0759f5f3694c3b578e4acd79773d44677a6533a`, métriques `eb39fc353465149caebb03eeb1aeec93d506f13f`.
