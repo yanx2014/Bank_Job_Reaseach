@@ -18171,6 +18171,29 @@
         "attachment_verified": true,
         "provider": "outlook",
         "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN%2Ba3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpweAAAA&exvsurl=1&viewmodel=ReadMessageItem"
+      },
+      {
+        "contact_id": "BANK-388",
+        "channel": "outlook",
+        "sequence_step": "initial_email",
+        "email": "romain.antoni@ca-assurances.fr",
+        "recipient": "romain.antoni@ca-assurances.fr",
+        "thread_id": "NEW_THREAD_PENDING",
+        "lock_key": "BANK-388|outlook|initial_email|NEW_THREAD_PENDING|romain.antoni@ca-assurances.fr",
+        "idempotency_key": "BANK-388|outlook|initial_email|NEW_THREAD_PENDING|romain.antoni@ca-assurances.fr",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-17T08:44:00Z",
+        "lease_expires_at": "2026-09-17T09:44:00Z",
+        "template_source": "templates/message_motivation.md#Email",
+        "template_version": "FINAL_VALIDATED_2026-09-16",
+        "subject": "Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
+        "cv_filename": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
+        "email_source": "email1",
+        "variable2": "Romain",
+        "variable3": "la donnée et le reporting de risque",
+        "variable6": "Crédit Agricole",
+        "identity_source": "https://www.linkedin.com/in/romain-antoni-58458913a/",
+        "provider_inventory_proof": "OUTLOOK_312_AND_GMAIL_267_SENT_MESSAGES_RECONCILED"
       }
     ],
     "key_fields": [
@@ -22910,7 +22933,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 482
   },
-  "updated_at": "2026-09-17T08:43:03Z",
+  "updated_at": "2026-09-17T10:44:00+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
@@ -23156,7 +23179,8 @@
       "BANK-383",
       "BANK-385",
       "BANK-386",
-      "BANK-387"
+      "BANK-387",
+      "BANK-388"
     ],
     "confirmed_contact_ids": [
       "BANK-371",
@@ -23173,8 +23197,8 @@
       "BANK-386",
       "BANK-387"
     ],
-    "current_action_key": null,
-    "current_action_lease_expires_at": null,
+    "current_action_key": "BANK-388|outlook|initial_email|NEW_THREAD_PENDING|romain.antoni@ca-assurances.fr",
+    "current_action_lease_expires_at": "2026-09-17T09:44:00Z",
     "duplicate_copy_contact_id": "BANK-265",
     "duplicate_copy_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpwRAAAA",
     "new_unique_initials_confirmed": 13,
