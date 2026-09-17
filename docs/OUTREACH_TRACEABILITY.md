@@ -3174,3 +3174,17 @@ Les cinq invitations du pilote sont le solde initial et ne doivent pas être rec
 - Résultat : `NO_CHANGE_FOUR_FU1_AND_TWELVE_INVITATIONS_RETAINED_FOR_0830`.
 - Commit état : `2d1933ae8fad5c92a0d4f3c8b4834b3243de6529` ; blob : `d6d6b5e70e39886f63c7d0eea870222e2a411bb6`.
 - Commit métriques : `866661a7b7118a9c2dd6d75ad10920b6a9a35cf3` ; blob : `9d09d820b354dcd8c33a56132b5b21c6d7ff6ead`.
+
+<!-- GMAIL_WEBHOOK_20260917_060154 -->
+## 2026-09-17 06:01 Europe/Paris — webhook Gmail hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ad86e9f2ecba2:message_added`.
+- Message et fil : `1a0ad86e9f2ecba2` ; historique fournisseur : `9114268`.
+- Expéditeur : `klPsQpeT@bwyzhxe.us`, affiché comme « LIDL ».
+- Objet : « Récupérez votre cadeau LIDL yannebrou !! Silvercrest Air Fryer ».
+- Preuve fournisseur : Gmail classe le message dans `CATEGORY_PROMOTIONS` et `SPAM` ; le contenu promet une fausse récompense et pointe vers un domaine sans rapport avec LIDL.
+- Classification : `HORS_CAMPAGNE`.
+- Déduplication : événement, message, fil et clé `gmail|outside_campaign|1a0ad86e9f2ecba2|1a0ad86e9f2ecba2` absents avant écriture.
+- Aucun lien ouvert, aucune réponse envoyée, aucune séquence arrêtée et aucun compteur de campagne modifié.
+- Commit état : `757340b32e4940fab2eb754df93b701ab63c8cbb` ; blob : `cedcb1aad919239085c295dd3667eb15999f6512`.
+- Commit métriques : `dfb05996c257a92f0cbd1154b55b8f9d5567d5db` ; blob : `375fb849880b8da732dae99c61a92d79f6d4c1ec`.
