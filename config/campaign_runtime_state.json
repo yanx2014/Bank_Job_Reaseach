@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9122480",
-    "gmail_last_processed_message_id": "1a0afae7869b3617",
+    "gmail_last_processed_history_id": "9122513",
+    "gmail_last_processed_message_id": "1a0afb9ffb1981bd",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEDAAAA",
     "outlook_last_processed_received_at": "2026-09-17T12:57:48Z"
@@ -4369,11 +4369,11 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T16:04:26+02:00",
+    "checked_at": "2026-09-17T16:16:56+02:00",
     "event_count": 1,
-    "latest_message_id": "1a0afae7869b3617",
-    "latest_thread_id": "1a0afae7869b3617",
-    "latest_source_history_id": "9122480",
+    "latest_message_id": "1a0afb9ffb1981bd",
+    "latest_thread_id": "1a0afb9ffb1981bd",
+    "latest_source_history_id": "9122513",
     "permanent_bounces": 0,
     "outside_campaign": 1,
     "human_replies": 0
@@ -6959,6 +6959,25 @@
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
       "marked_read": true
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T16:16:56+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afb9ffb1981bd:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0afb9ffb1981bd|1a0afb9ffb1981bd",
+      "message_id": "1a0afb9ffb1981bd",
+      "thread_id": "1a0afb9ffb1981bd",
+      "observed_at": "2026-09-17T14:16:45.278610Z",
+      "source_history_id": "9122513",
+      "provider_history_id": "9122513",
+      "reason": "Recommandation d’emploi automatique sponsorisée par Indeed pour un poste d’assistant chef de produit, sans lien avec une réponse ou un rebond de la campagne bancaire.",
+      "sender": "Indeed <donotreply@match.indeed.com>",
+      "subject": "Assistant chef de produit H/F – FRANCAP Distribution",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true
     }
   ],
   "gmail_webhook_events_processed": [
@@ -9298,16 +9317,35 @@
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
       "marked_read": true
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T16:16:56+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afb9ffb1981bd:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0afb9ffb1981bd|1a0afb9ffb1981bd",
+      "message_id": "1a0afb9ffb1981bd",
+      "thread_id": "1a0afb9ffb1981bd",
+      "observed_at": "2026-09-17T14:16:45.278610Z",
+      "source_history_id": "9122513",
+      "provider_history_id": "9122513",
+      "reason": "Recommandation d’emploi automatique sponsorisée par Indeed pour un poste d’assistant chef de produit, sans lien avec une réponse ou un rebond de la campagne bancaire.",
+      "sender": "Indeed <donotreply@match.indeed.com>",
+      "subject": "Assistant chef de produit H/F – FRANCAP Distribution",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T16:04:26+02:00",
+    "checked_at": "2026-09-17T16:16:56+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afae7869b3617:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afb9ffb1981bd:message_added",
     "manual_action_required": false,
-    "message_id": "1a0afae7869b3617",
+    "message_id": "1a0afb9ffb1981bd",
     "result": "CLASSIFIED_LABELED_AND_PERSISTED",
-    "thread_id": "1a0afae7869b3617",
+    "thread_id": "1a0afb9ffb1981bd",
     "summary": {
       "events": 1,
       "permanent_bounces": 0,
@@ -26982,7 +27020,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 494
   },
-  "updated_at": "2026-09-17T16:04:26+02:00",
+  "updated_at": "2026-09-17T16:16:56+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
