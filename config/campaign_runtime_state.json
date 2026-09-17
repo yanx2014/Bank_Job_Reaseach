@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9117798",
-    "gmail_last_processed_message_id": "1a0ae51c673d470e",
+    "gmail_last_processed_history_id": "9117987",
+    "gmail_last_processed_message_id": "1a0ae53d4a701783",
     "linkedin_last_reconciled_at": "2026-09-16T09:52:56+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfD6AAAA",
     "outlook_last_processed_received_at": "2026-09-17T07:15:52Z"
@@ -3688,6 +3688,26 @@
       "status": "OPEN",
       "workflow": "Synchroniser le CSV vers Excel",
       "workflow_file": ".github/workflows/sync-csv-to-xlsx.yml"
+    },
+    {
+      "classification": "CSV_XLSX_SYNC_WORKFLOW_FAILURE",
+      "containment": "NO_CAMPAIGN_ACTION_TRIGGERED_BY_ALERT; INCIDENT_REQUIRES_MANUAL_CORRECTION",
+      "detected_at": "2026-09-17T09:46:21+02:00",
+      "external_action_taken": false,
+      "failing_job_id": 105119493297,
+      "failing_step": "python scripts/migrate_message_template.py",
+      "head_sha": "3f2dc6a7be61f8dff547ca362a7b051cdaf36cb1",
+      "impact": "Les étapes de synchronisation CSV vers Excel, de validation et de génération ont été ignorées ; le classeur n’a pas été actualisé par ce run.",
+      "incident_key": "github_actions|sync-csv-to-xlsx|run_35196072747",
+      "manual_action_required": true,
+      "repository": "yanx2014/Bank_Job_Reaseach",
+      "root_cause": "ValueError: ID 1: corps de 10 mots, attendu entre 90 et 120",
+      "run_id": 35196072747,
+      "run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/35196072747",
+      "source_channel": "gmail",
+      "status": "OPEN",
+      "workflow": "Synchroniser le CSV vers Excel",
+      "workflow_file": ".github/workflows/sync-csv-to-xlsx.yml"
     }
   ],
   "gmail_classifier_last_run": {
@@ -3748,13 +3768,13 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-17T09:44:16+02:00",
-    "event_count": 2,
-    "latest_message_id": "1a0ae51c673d470e",
-    "latest_thread_id": "1a0ae4cb844cbb0b",
-    "latest_source_history_id": "9117798",
-    "permanent_bounces": 2,
-    "outside_campaign": 0,
+    "checked_at": "2026-09-17T09:46:21+02:00",
+    "event_count": 1,
+    "latest_message_id": "1a0ae53d4a701783",
+    "latest_thread_id": "1a0ae53d4a701783",
+    "latest_source_history_id": "9117987",
+    "permanent_bounces": 0,
+    "outside_campaign": 1,
     "human_replies": 0
   },
   "gmail_returns_last_event": {
@@ -6005,6 +6025,22 @@
       "external_action": "NONE",
       "sequence_effect": "STOP_EMAIL_SEQUENCE_QUEUE_LINKEDIN_WITHOUT_DUPLICATE",
       "idempotency_key": "BANK-302|gmail|permanent_bounce|1a0ae51c673d470e|adja.sy-lam@credit-agricole-sa.fr"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T09:46:21+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae53d4a701783:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ae53d4a701783|1a0ae53d4a701783",
+      "message_id": "1a0ae53d4a701783",
+      "thread_id": "1a0ae53d4a701783",
+      "observed_at": "2026-09-17T07:45:31.200058Z",
+      "source_history_id": "9117987",
+      "provider_history_id": "9117987",
+      "reason": "Notification automatique GitHub Actions relative au dépôt de campagne; ce n’est ni une réponse humaine ni un retour de livraison.",
+      "sender": "yanx2014 <notifications@github.com>",
+      "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (3f2dc6a)",
+      "sequence_effect": "NONE"
     }
   ],
   "gmail_webhook_events_processed": [
@@ -7593,24 +7629,41 @@
       "external_action": "NONE",
       "human": false,
       "sequence_effect": "STOP_EMAIL_SEQUENCE_AND_QUEUE_LINKEDIN"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-17T09:46:21+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae53d4a701783:message_added",
+      "external_action": "NONE",
+      "idempotency_key": "gmail|outside_campaign|1a0ae53d4a701783|1a0ae53d4a701783",
+      "message_id": "1a0ae53d4a701783",
+      "thread_id": "1a0ae53d4a701783",
+      "observed_at": "2026-09-17T07:45:31.200058Z",
+      "source_history_id": "9117987",
+      "provider_history_id": "9117987",
+      "reason": "Notification automatique GitHub Actions relative au dépôt de campagne; ce n’est ni une réponse humaine ni un retour de livraison.",
+      "sender": "yanx2014 <notifications@github.com>",
+      "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: Synchroniser le CSV vers Excel - main (3f2dc6a)",
+      "sequence_effect": "NONE"
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-17T09:44:16+02:00",
-    "classification": "REBOND_PERMANENT",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae51c673d470e:message_added",
-    "manual_action_required": false,
-    "message_id": "1a0ae51c673d470e",
-    "result": "BATCH_CLASSIFIED_AND_PERSISTED",
-    "thread_id": "1a0ae4cb844cbb0b",
+    "checked_at": "2026-09-17T09:46:21+02:00",
+    "classification": "HORS_CAMPAGNE",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0ae53d4a701783:message_added",
+    "manual_action_required": true,
+    "message_id": "1a0ae53d4a701783",
+    "result": "CLASSIFIED_AND_PERSISTED",
+    "thread_id": "1a0ae53d4a701783",
     "summary": {
-      "events": 2,
-      "permanent_bounces": 2,
+      "events": 1,
+      "permanent_bounces": 0,
       "email1_bounces": 0,
-      "email2_bounces": 2,
-      "new_linkedin_queue_entries": 2,
+      "email2_bounces": 0,
+      "new_linkedin_queue_entries": 0,
       "linkedin_already_started_no_duplicate": 0,
-      "outside_campaign": 0
+      "outside_campaign": 1,
+      "significant_incidents": 1
     }
   },
   "idempotency": {
@@ -21904,7 +21957,7 @@
     "reserved_orphan_locks": 0,
     "unique_contacts_approached": 469
   },
-  "updated_at": "2026-09-17T09:44:16+02:00",
+  "updated_at": "2026-09-17T09:46:21+02:00",
   "version": "2.0",
   "finish_initial_contacts_20260917_current": {
     "window_start": "2026-09-17T08:20:00+02:00",
