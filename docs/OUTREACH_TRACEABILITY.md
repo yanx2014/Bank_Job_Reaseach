@@ -3989,3 +3989,12 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucune réponse envoyée.
 - Clé d’idempotence : `gmail|outside_campaign|1a0afae7869b3617|1a0afae7869b3617`.
 - Effet séquence : `NONE` ; compteurs de campagne inchangés.
+## GMAIL_WEBHOOK_20260917_161656 — message hors campagne
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0afb9ffb1981bd:message_added`.
+- Message / fil : `1a0afb9ffb1981bd` ; historique fournisseur : `9122513` ; observation : 2026-09-17T14:16:45.278610Z.
+- Expéditeur : `Indeed <donotreply@match.indeed.com>` ; objet : `Assistant chef de produit H/F – FRANCAP Distribution`.
+- Classification : `HORS_CAMPAGNE`. Motif : recommandation d’emploi automatique sponsorisée par Indeed, sans lien avec une réponse ou un rebond de la campagne bancaire.
+- Action Gmail confirmée : étiquette `Campagne/Hors campagne` appliquée et état non lu retiré. Aucune réponse ou candidature envoyée.
+- Clé d’idempotence : `gmail|outside_campaign|1a0afb9ffb1981bd|1a0afb9ffb1981bd`.
+- Effet séquence : `NONE` ; compteurs de campagne inchangés.
