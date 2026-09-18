@@ -4389,3 +4389,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien de livraison ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `d9128bc2024b9a01571ed662619e76af203afd96`.
+
+## Contrôle Gmail — 18 septembre 2026 à 20 h 49
+
+- Message `1a0b5d98d5eb7da7` : alerte immobilière SeLoger concernant un appartement à Bezons.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien d’annonce, de gestion d’alerte ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `ea08b61464ee09b53144f8c3f948b9f5b6a4c796`.
