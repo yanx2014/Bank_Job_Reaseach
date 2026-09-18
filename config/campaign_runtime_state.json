@@ -27801,7 +27801,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-18T13:37:59+02:00",
+    "checked_at": "2026-09-18T13:58:29+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "policy_version": "2.0",
@@ -27817,10 +27817,10 @@
       "inbox": 1,
       "sent": 1
     },
-    "inbox_messages_after_cursor": 2,
-    "sent_messages_after_cursor": 6,
-    "classified": 2,
-    "outside_campaign": 2,
+    "inbox_messages_after_cursor": 0,
+    "sent_messages_after_cursor": 0,
+    "classified": 0,
+    "outside_campaign": 0,
     "human_replies": 0,
     "redirections_manual_required": 0,
     "automatic_absences": 0,
@@ -27832,14 +27832,14 @@
     "manual_request_followups_queued": 0,
     "courtesy_replies_sent": 0,
     "external_messages_sent": 0,
-    "inbox_cursor_advanced": true,
-    "sent_cursor_advanced": true,
+    "inbox_cursor_advanced": false,
+    "sent_cursor_advanced": false,
     "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfELAAAA",
     "inbox_cursor_received_at": "2026-09-18T11:35:55Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw-AAAA",
     "sent_cursor_sent_at": "2026-09-18T10:55:11Z",
-    "result": "TWO_OUTSIDE_CAMPAIGN_MESSAGES_CLASSIFIED_AND_SIX_AUTOMATED_FU1_SENT_ITEMS_RECONCILED",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260918_133759"
+    "result": "NO_NEW_OUTLOOK_INBOX_OR_SENT_MESSAGES_CURSORS_UNCHANGED",
+    "trace_id": "OUTLOOK_CLASSIFIER_20260918_135829"
   },
   "outlook_delivery_review_required": [
     {
@@ -29006,7 +29006,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-18T13:37:59+02:00",
+    "checked_at": "2026-09-18T13:58:29+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -29016,79 +29016,23 @@
     },
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
-    "messages_examined": 6,
-    "new_sent_messages_after_cursor": 6,
+    "messages_examined": 0,
+    "new_sent_messages_after_cursor": 0,
     "pending_manual_request_followups_after_scan": 0,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "policy_version": "2.0",
     "provider_pages_examined": 1,
     "refusal_thank_you_duplicates_found": 0,
-    "result": "SIX_AUTOMATED_FU1_SENT_ITEMS_RECONCILED_NO_MANUAL_REQUEST_QUEUE",
-    "scan_from": "2026-09-17T10:54:50Z",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260918_133759",
-    "reconciled_sent_items": [
-      {
-        "contact_id": "BANK-076",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw6AAAA",
-        "sent_at": "2026-09-18T10:43:29Z",
-        "recipient": "gilles.gelle@bnpparibas.com",
-        "state_confirmation_found": true,
-        "classification": "AUTOMATED_FU1_SENT_CONFIRMED",
-        "manual_request_followup_created": false
-      },
-      {
-        "contact_id": "BANK-127",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw7AAAA",
-        "sent_at": "2026-09-18T10:53:14Z",
-        "recipient": "maurice.muhieddine@natixis.com",
-        "state_confirmation_found": true,
-        "classification": "AUTOMATED_FU1_SENT_CONFIRMED",
-        "manual_request_followup_created": false
-      },
-      {
-        "contact_id": "BANK-169",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw8AAAA",
-        "sent_at": "2026-09-18T10:53:43Z",
-        "recipient": "laurent.nicoine@natixis.com",
-        "state_confirmation_found": true,
-        "classification": "AUTOMATED_FU1_SENT_CONFIRMED",
-        "manual_request_followup_created": false
-      },
-      {
-        "contact_id": "BANK-180",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw9AAAA",
-        "sent_at": "2026-09-18T10:54:11Z",
-        "recipient": "ridha.nouar@natixis.com",
-        "state_confirmation_found": true,
-        "classification": "AUTOMATED_FU1_SENT_CONFIRMED",
-        "manual_request_followup_created": false
-      },
-      {
-        "contact_id": "BANK-203",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw_AAAA",
-        "sent_at": "2026-09-18T10:54:39Z",
-        "recipient": "abirami.y@bpce.fr",
-        "state_confirmation_found": true,
-        "classification": "AUTOMATED_FU1_SENT_CONFIRMED",
-        "manual_request_followup_created": false
-      },
-      {
-        "contact_id": "BANK-204",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw-AAAA",
-        "sent_at": "2026-09-18T10:55:11Z",
-        "recipient": "achraf.boumghait-chergui@bpce.fr",
-        "state_confirmation_found": true,
-        "classification": "AUTOMATED_FU1_SENT_CONFIRMED",
-        "manual_request_followup_created": false
-      }
-    ],
+    "result": "NO_NEW_SENT_MESSAGES_CURSOR_UNCHANGED",
+    "scan_from": "2026-09-18T10:55:11Z",
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260918_135829",
     "cross_channel_checks": {
       "gmail_inbox_and_sent_checked": true,
       "gmail_pages_complete": true,
       "gmail_matching_messages": 0,
       "new_campaign_messages_requiring_outlook_action": 0,
       "linkedin_check_required": false,
-      "reason": "Les six nouveaux éléments envoyés sont des FU1 automatisées déjà SENT_CONFIRMED; aucune demande manuelle ni courtoisie à rapprocher."
+      "reason": "Aucun nouveau message Outlook reçu ou envoyé depuis les deux curseurs; aucune action ne requiert un contrôle LinkedIn."
     }
   },
   "pending_email2_fallbacks": [
@@ -37363,7 +37307,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T13:20:00+02:00",
+  "updated_at": "2026-09-18T13:58:29+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
