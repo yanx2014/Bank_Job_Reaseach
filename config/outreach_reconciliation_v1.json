@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "effective_at": "2026-09-18T12:50:00+02:00",
+  "effective_at": "2026-09-18T13:15:00+02:00",
   "authority": "User-requested exhaustive reconciliation",
   "source_hierarchy": [
     "provider Sent/Inbox or live LinkedIn thread evidence",
@@ -38,5 +38,28 @@
     "Unfavorable reply: at most one validated courtesy, then closed.",
     "Automatic absence: no follow-up during absence; resume at return date plus two business days, or suspend five business days and recheck when no return date exists.",
     "No outreach at or after 17:30 Europe/Paris; no reply at or after 18:00; defer to the next authorized batch."
-  ]
+  ],
+  "quota_saturation_rule": {
+    "effective_at": "2026-09-18T13:15:00+02:00",
+    "name": "MANDATORY_CAPACITY_SATURATION_AND_EXCEPTIONAL_FINAL_BATCH",
+    "principle": "Each regular batch must use its full configured batch capacity whenever at least that many eligible due actions exist. The 14:30 final batch is exceptional and is not capped by the normal per-batch capacity.",
+    "formulas": {
+      "email_final": "send_count = min(100 - confirmed_quota_counted_email_outreach_today, eligible_due_email_actions)",
+      "linkedin_messages_final": "send_count = min(40 - confirmed_linkedin_opening_fu1_fu2_today, eligible_due_linkedin_messages)",
+      "linkedin_invitations_final": "send_count = min(50 - confirmed_linkedin_invitations_today, eligible_linkedin_invitations)"
+    },
+    "counting": {
+      "email_daily_cap": 100,
+      "linkedin_message_daily_cap": 40,
+      "linkedin_invitation_daily_cap": 50,
+      "replies_excluded": true,
+      "invitations_separate_from_linkedin_messages": true
+    },
+    "mandatory_limits": [
+      "Never send before due_at.",
+      "Never fabricate recipients or send duplicates merely to fill a quota.",
+      "Human reply, post-reply outbound, refusal/closure, bounce, absence, ambiguity, provider restriction and campaign deadline remain hard exclusions.",
+      "If eligible stock is below the daily gap, send all eligible stock and persist the unmet gap as ELIGIBLE_STOCK_EXHAUSTED, not as a successful quota fill."
+    ]
+  }
 }
