@@ -4419,3 +4419,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien d’événement ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `d404ca927d80fd378cef8a83e2bb053bfbaa36b5`.
+
+## Contrôle Gmail — 18 septembre 2026 à 21 h 43
+
+- Message `1a0b60b67a2555c4` : newsletter promotionnelle de coaching relationnel Wing Girl Method.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien commercial, de prise de rendez-vous ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `57191cfbb00098e46305523bfa9ef06302dbee28`.
