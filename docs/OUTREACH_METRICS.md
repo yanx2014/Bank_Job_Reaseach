@@ -4449,3 +4449,23 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien sportif, commercial ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `6d30bbd8f9d79eebc7fb368f7f1d08c60966bf09`.
+
+## Contrôle Gmail — 18 septembre 2026 à 22 h 07
+
+- Message `1a0b62132bba25d1` : alerte Indeed regroupant dix offres en alternance, dont une offre Natixis en alternance.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst » et les contrats sont hors critère CDI.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien Indeed, de candidature ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `03b05ede491331baa0d39dabb9a6c9308e446ae3`.
+
+## Contrôle Gmail — 18 septembre 2026 à 22 h 11
+
+- Message `1a0b624bd2766ee3` : alerte immobilière SeLoger pour un appartement à Cergy.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien d’annonce, de gestion d’alerte ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `03b05ede491331baa0d39dabb9a6c9308e446ae3`.
