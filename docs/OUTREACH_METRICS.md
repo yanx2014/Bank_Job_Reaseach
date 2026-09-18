@@ -4319,3 +4319,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `a341e7410619aa3993a60fda3b64348f3393b988`.
+
+## Contrôle Gmail — 18 septembre 2026 à 19 h 23
+
+- Message `1a0b58641ebeb316` : alerte emploi Indeed pour un CDD de Coordinateur Master Data Junior chez Clarins.
+- L’expéditeur et le contenu ne correspondent pas à l’alerte emploi BPCE « Analyst » ; le contrat indiqué est en outre un CDD.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `f84a936e5c8bbea20424327e81345ca563d406aa`.
