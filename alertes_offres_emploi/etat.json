@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T22:06:31.000Z",
+      "checked_at": "2026-09-18T23:46:00.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -67,11 +67,11 @@
       "last_blocker": {
         "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-18T22:06:31.000Z",
-        "attempts": 1,
+        "last_seen_at": "2026-09-18T23:46:00.000Z",
+        "attempts": 2,
         "scope": "La première page data est vérifiable ; la suite ne permet pas de conclure à une couverture complète."
       },
-      "checked_at": "2026-09-18T22:06:31.000Z",
+      "checked_at": "2026-09-18T23:46:00.000Z",
       "query_counts": {
         "data": 11,
         "analyst": 0,
@@ -85,7 +85,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T22:06:31.000Z",
+      "checked_at": "2026-09-18T23:46:00.000Z",
       "query_counts": {
         "data": 8,
         "analyste": 7
@@ -99,7 +99,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T22:06:31.000Z",
+      "checked_at": "2026-09-18T23:46:00.000Z",
       "query_counts": {
         "data": 1,
         "analyste": 0
@@ -397,7 +397,7 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-18T22:06:31.000Z",
+      "last_seen_at": "2026-09-18T23:46:00.000Z",
       "last_changed_on": "2026-09-18",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
@@ -405,9 +405,9 @@
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-19-0006",
+    "id": "watch-2026-09-19-0146",
     "date": "2026-09-19",
-    "completed_at": "2026-09-18T22:06:31.000Z",
+    "completed_at": "2026-09-18T23:46:00.000Z",
     "coverage": "PARTIAL_SOCIETE_GENERALE_DATA_PAGINATION_INCONSISTENT",
     "new_offers": 0,
     "new_rejected_offers": 0,
