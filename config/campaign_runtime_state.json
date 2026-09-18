@@ -40,14 +40,22 @@
     ],
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS",
     "linkedin_minute": 20,
-    "linkedin_mode": "BATCHES_AT_0830_1230_FINAL_1430_ACTION_TIME_CONFIRMATION_ONLY_WHEN_EXTERNALLY_REQUIRED",
+    "linkedin_mode": "DAILY_INVITATIONS_AT_0830_0930_1230_1430_PLUS_MESSAGES_ACTION_TIME_CONFIRMATION_WHEN_REQUIRED",
     "monitoring_and_followups_end": "2026-09-30T17:30:00+02:00",
     "outlook_minute": 10,
     "outlook_mode": "HOURLY_POLL_AT_MINUTE_10",
     "rebuilt_at": "2026-09-16T13:54:00+02:00",
     "recurring_automations_self_disable": false,
     "scheduled_linkedin_mode": "READ_CLASSIFY_PREPARE",
-    "status": "ACTIVE_AND_VERIFIED_2026_09_16"
+    "status": "ACTIVE_AND_VERIFIED_2026_09_16",
+    "initial_contacts_end_scope": "INITIAL_EMAIL_ONLY",
+    "linkedin_invitation_end": null,
+    "linkedin_invitation_batches": [
+      "08:30",
+      "09:30",
+      "12:30",
+      "14:30"
+    ]
   },
   "automation_policy_file": {
     "0": "d",
@@ -27721,6 +27729,22 @@
       "messages_typed": false,
       "send_buttons_clicked": false,
       "last_notified_at": "2026-09-18T08:59:42+02:00"
+    },
+    "invitation_campaign": {
+      "status": "OPEN_UNTIL_ELIGIBLE_REGISTRY_STOCK_EXHAUSTED",
+      "fixed_end_date": null,
+      "daily_cap": 50,
+      "rolling_24h_cap": 50,
+      "batch_times": [
+        "08:30",
+        "09:30",
+        "12:30",
+        "14:30"
+      ],
+      "fill_formula": "MIN(50-CONFIRMED_INVITATIONS_TODAY, ELIGIBLE_NOT_PENDING_NOT_CONNECTED)",
+      "first_priority": "FILL_AT_EARLIEST_AVAILABLE_BATCH",
+      "scope": "500_CONTACT_REGISTRY_ONLY",
+      "updated_at": "2026-09-18T13:20:00+02:00"
     }
   },
   "manual_request_follow_up_policy": {
@@ -37167,6 +37191,12 @@
       "recorded_at": "2026-09-17T17:18:36+02:00",
       "source": "docs/FOLLOWUP_EXECUTION_AMENDMENT_2026-09-17.md",
       "change": "Les classificateurs Gmail/Outlook classent et alimentent les files sans envoyer; curseurs entrants et sortants distincts; l’orchestrateur email existant est le seul expéditeur."
+    },
+    {
+      "key": "REMOVE_LINKEDIN_INVITATION_DEADLINE_2026_09_18",
+      "recorded_at": "2026-09-18T13:20:00+02:00",
+      "source": "Instruction explicite de Yann-Emmanuel BROU",
+      "change": "Suppression de la date limite fixe des invitations LinkedIn. Continuer chaque jour tant qu'un prospect admissible du registre reste; plafond 50 invitations confirmées par jour et 24h glissantes; remplissage dès 08:30, récupération 09:30 puis 12:30 et 14:30."
     }
   ],
   "policy_version": "2.0",
@@ -37333,7 +37363,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T13:37:59+02:00",
+  "updated_at": "2026-09-18T13:20:00+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -38532,5 +38562,8 @@
     ],
     "external_initial_emails_sent": 0,
     "templates_modified": false
-  }
+  },
+  "campaign_deadline_scope": "INITIAL_EMAIL_ONLY",
+  "linkedin_invitation_deadline": null,
+  "linkedin_invitation_continuation": "DAILY_UNTIL_ELIGIBLE_REGISTRY_STOCK_EXHAUSTED"
 }
