@@ -350,3 +350,15 @@ Une exécution est complète uniquement si elle a :
 Clé : `LINKEDIN_STANDING_SEND_2026_09_18`.
 
 Pour les premiers messages après acceptation et les FU1/FU2 couverts par les modèles validés, Yann accorde une autorisation métier permanente. Quand l’identité, le BANK-ID, l’URL canonique, la relation de premier niveau, l’échéance, le fil, l’absence de réponse/opposition/doublon et la persistance concordent, l’automatisation exécute sans redemander une validation du texte, du destinataire ou du lot. Cette autorisation ne contourne aucune confirmation réellement imposée au moment de l’action par le navigateur, LinkedIn ou l’environnement, ni CAPTCHA, restriction, authentification expirée, ambiguïté ou état d’envoi incertain.
+
+## Lots de messages et rattrapage final — 18 septembre 2026
+
+Clé : `OUTREACH_BATCHES_0830_1230_1430_2026_09_18`. Cette section prévaut sur les anciennes fréquences horaires.
+
+- Lots normaux : **08:30** et **12:30 Europe/Paris**.
+- Email : maximum **50 actions sortantes par lot**, plafond journalier **100** pour l’orchestrateur de relances, Gmail et Outlook combinés.
+- LinkedIn : maximum **20 messages par lot**, plafond journalier **40** pour les ouvertures et FU1/FU2, hors invitations.
+- Lot final à **14:30** uniquement s’il reste des actions dues et si le plafond journalier du canal n’a pas été atteint.
+- Le lot final possède la même capacité technique, mais ne peut envoyer que le nombre nécessaire pour atteindre le plafond quotidien : il n’ajoute aucun quota supplémentaire.
+- Les reliquats restent dus, ordonnés et idempotents. Aucun envoi ne part avant son échéance.
+- L’autorisation métier permanente des ouvertures et relances LinkedIn reste active ; seules les protections externes réellement imposées demeurent applicables.
