@@ -3763,3 +3763,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `efef23fdc45fc515bfa430ed22ed4ed00310b3b5`.
+
+
+## Contrôle Gmail — 18 septembre 2026 à 05 h 44
+
+- Message `1a0b29d9f33097e9` : newsletter promotionnelle automatique d’Ai Everything Abu Dhabi annonçant un salon et sommet sur l’intelligence artificielle.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `5756010e3c614f168114db590f38572ff0c5d858`.
