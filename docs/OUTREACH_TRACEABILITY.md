@@ -5673,3 +5673,25 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `720ef6b48b68ea4461fda9fa361bc90f8ce21f95`.
 - Métriques consolidées : commit `be6d8161a037f58261d68a774e6969ebf64e93cd`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T18:35:29+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b55e7d0782e7a:message_added` — message et fil `1a0b55e7d0782e7a` — observation `2026-09-18T16:34:28.681310Z` — historique source `9133097`.
+- Expéditeur réel : `Bouygues Telecom <info@infos.bouyguestelecom.fr>` ; objet : `Offrez-vous l’iPhone 18 Pro dès aujourd’hui, Yann-Emmanuel`.
+- Classement : `HORS_CAMPAGNE` ; courriel promotionnel de téléphonie et de financement sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9133197`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b55e7d0782e7a|1a0b55e7d0782e7a`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `bbcfc0f264879c544de429dd07461633947b6ae4`.
+- Métriques consolidées : commit `3fd9e680d5f37fbadd6445b912637fef9d906778`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T18:36:25+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5601e73a1356:message_added` — message et fil `1a0b5601e73a1356` — observation `2026-09-18T16:36:18.258960Z` — historique source `9133229`.
+- Expéditeur réel : `Omio News <newsletter@news.omio.com>` ; objet : `Profitez de 10 % de réduction sur vos voyages de fin d’été`.
+- Classement : `HORS_CAMPAGNE` ; newsletter promotionnelle de voyage sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9133294`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5601e73a1356|1a0b5601e73a1356`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `7253b28eac06a2727576c3e4a068591266547f13`.
+- Métriques consolidées : commit `5dd9356d942c1e94bc5ebb022bade26a8adbde01`.
