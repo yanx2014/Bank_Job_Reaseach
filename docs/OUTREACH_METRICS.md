@@ -4123,3 +4123,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Invitations confirmées aujourd’hui : 0 ; stock admissible vérifié : 8 ; confirmées envoyées : 0.
 - Doublons évités : 5 invitations déjà en attente, 1 relation existante ; 4 profils ambigus exclus ; 1 blocage fournisseur conservé.
 - Résultat : `AWAITING_REQUIRED_TOOL_CONFIRMATION` ; aucune saisie ni aucun clic d’envoi.
+
+
+## Contrôle Gmail — 18 septembre 2026 à 15 h 44
+
+- Message `1a0b4c2e02467e0c` : newsletter promotionnelle GojiberryAI sur un cas d’usage de prospection LinkedIn.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `c40c83844c3ca2c087b57eb0f448076b099236bd`.
