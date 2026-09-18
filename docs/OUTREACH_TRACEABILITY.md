@@ -5794,3 +5794,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `d9128bc2024b9a01571ed662619e76af203afd96`.
 - Métriques consolidées : commit `f9cfe7d0b766fc3a60dc8aa3a79e6390aeb21d58`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T20:49:46+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5d98d5eb7da7:message_added` — message et fil `1a0b5d98d5eb7da7` — observation `2026-09-18T18:48:55.499944Z` — historique source `9134083`.
+- Expéditeur réel : `SeLoger <annonces@alertes.seloger.com>` ; objet : `1 nouvelle annonce : Bezons`.
+- Classement : `HORS_CAMPAGNE` ; alerte immobilière sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9134160`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5d98d5eb7da7|1a0b5d98d5eb7da7`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `ea08b61464ee09b53144f8c3f948b9f5b6a4c796`.
+- Métriques consolidées : commit `9304aea9a26011f9e2b23f1782af5c26a57ea88d`.
