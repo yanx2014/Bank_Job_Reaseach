@@ -4981,3 +4981,40 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `0eb911ae3d185bc6d9e471dafea650b0e5c9b9c0`
 - Persistance métriques : `e0d02f91e6b86e5bdcc59ae11a26f50c7e9011fc`
+
+## Événement Gmail 1a0b388813a32b79
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b388813a32b79:message_added`
+- Message / fil : `1a0b388813a32b79` / `1a0b388813a32b79`
+- Historique source : `9128184`
+- Historique après action Gmail : `9128246`
+- Expéditeur : `"Dr. Martens" <hello@e.fr.drmartens.com>`
+- Objet : `Dr. Martens x Rick Owens`
+- Classification : `HORS_CAMPAGNE`
+- Motif : newsletter promotionnelle automatique présentant la collaboration avec Rick Owens et de nouvelles silhouettes, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b388813a32b79|1a0b388813a32b79`
+- Libellés avant : `CATEGORY_PROMOTIONS`, `UNREAD`, `INBOX`
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `e08743de2fc5f978dd4e0964107d751e150453e4`
+- Persistance métriques : `396e3273338f641955ad2083a7f53600f7a75887`
+
+
+## Événement Gmail 1a0b38a6ef24c8e0
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b38a6ef24c8e0:message_added`
+- Message / fil : `1a0b38a6ef24c8e0` / `1a0b38a6ef24c8e0`
+- Historique source : `9128288`
+- Historique après action Gmail : `9128314`
+- Expéditeur : `Cash Converters <communication@siege.cashconverters.fr>`
+- Objet : `50 boosters offerts pour les 30 ans de Pokémon — sam 26/09`
+- Classification : `HORS_CAMPAGNE`
+- Motif : newsletter promotionnelle automatique annonçant une journée Pokémon et des boosters offerts, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b38a6ef24c8e0|1a0b38a6ef24c8e0`
+- Libellés avant : `CATEGORY_PROMOTIONS`, `UNREAD`, `SPAM`
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `SPAM`
+- Action confirmée : libellé appliqué et message marqué comme lu ; Spam conservé.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `983846e2d35d571529d1cfcf1872d8e2e74ec8b5`
+- Persistance métriques : `396e3273338f641955ad2083a7f53600f7a75887`
