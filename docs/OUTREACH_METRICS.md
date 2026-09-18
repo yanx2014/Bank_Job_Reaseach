@@ -3913,3 +3913,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu ; libellé Spam conservé.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `983846e2d35d571529d1cfcf1872d8e2e74ec8b5`.
+
+## Contrôle Gmail — 18 septembre 2026 à 10 h 08
+
+- Message `1a0b38f475d87372` : newsletter promotionnelle automatique H&M consacrée aux looks d’un défilé.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `5894d5fead7cfb3c802eb5bdad195c0f1630e9e0`.
