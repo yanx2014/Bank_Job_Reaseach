@@ -4012,3 +4012,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - États consolidés : commits `71112fdd74ad99afef381bfd8ba4fd8be0acb210` et `486a9a71df75a06853fd0ab946eac3201294225b`.
 
+## Contrôle Gmail — 18 septembre 2026 à 12 h 34
+
+- Message `1a0b414ec6de6ad6` : courriel indésirable usurpant Spotify et annonçant un faux gain JBL PartyBox.
+- Ce message ne provient pas de l’alerte emploi BPCE.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `287a6c67578caa18470440e672f45d57846cc041`.
+
