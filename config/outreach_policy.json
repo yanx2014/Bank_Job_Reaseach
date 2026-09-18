@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "effective_at": "2026-09-14T17:20:00+02:00",
   "timezone": "Europe/Paris",
@@ -63,6 +63,22 @@
       "invalid_skipped_without_external_action_counts": false,
       "sent_then_bounced_counts": true,
       "invalid_skipped_definition": "Email 1 or Email 2 already confirmed invalid and excluded before any provider send action"
+    },
+    "followup_batches": {
+      "times": [
+        "08:30",
+        "12:30"
+      ],
+      "timezone": "Europe/Paris",
+      "max_outbound_actions_per_batch": 50,
+      "scope": "gmail_and_outlook_combined",
+      "overflow": "NEXT_BATCH_IDEMPOTENT"
+    },
+    "automatic_absence": {
+      "explicit_return_date_rule": "ACTUAL_RETURN_DATE_PLUS_2_BUSINESS_DAYS",
+      "absent_until_inclusive_rule": "NEXT_BUSINESS_DAY_AFTER_STATED_DATE_PLUS_2_BUSINESS_DAYS",
+      "no_send_during_absence_or_on_return_day": true,
+      "no_date_rule": "SUSPEND_5_BUSINESS_DAYS_THEN_RECHECK_WITHOUT_SEND_UNTIL_RETURN_ESTABLISHED"
     }
   },
   "linkedin": {
@@ -109,7 +125,7 @@
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
   },
-  "updated_at": "2026-09-16T20:47:54+02:00",
+  "updated_at": "2026-09-18T11:45:38+02:00",
   "refusal_thank_you": {
     "status": "ACTIVE_EMAIL_AND_LINKEDIN",
     "validated_at": "2026-09-16",
