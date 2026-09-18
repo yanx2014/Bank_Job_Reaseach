@@ -5772,3 +5772,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `94e9c1530eb29216f00254ef32fb4509d75cb80d`.
 - Métriques consolidées : commit `3c98baa9672a3aad12172b547d2c2bb29239c4b3`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T20:35:15+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5ca05e7243c7:message_added` — message et fil `1a0b5ca05e7243c7` — observation `2026-09-18T18:31:57.509701Z` — historique source `9133963`.
+- Expéditeur réel : `Canva <no-reply@canva.com>` ; objet : `Votre abonnement Canva Pro+ a expiré`.
+- Classement : `HORS_CAMPAGNE` ; notification de facturation Canva sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9134026`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5ca05e7243c7|1a0b5ca05e7243c7`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `f6026b9da9744ca31f733be6a6bdc1090fce8dc2`.
+- Métriques consolidées : commit `e58edd5860fac126a124d3ff369755b0168fc7e2`.
