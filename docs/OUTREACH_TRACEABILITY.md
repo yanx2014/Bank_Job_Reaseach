@@ -5212,3 +5212,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - État : commit `55f76b6e73f5235111d06dc35a2c4402715b6bcd`.
 - Journal métrique : commit `8e77bf3d714e1c8c3ccd833fe35952dfee013c16`.
 
+## Événement Gmail Arnold’s Pump Club — 18 septembre 2026 à 12 h 04
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b3f8febee7983:message_added`.
+- Message / fil : `1a0b3f8febee7983`.
+- Historique source : `9129649` ; historique après action : `9129725`.
+- Expéditeur : `Arnold Schwarzenegger <updates@schwarzenegger.com>`.
+- Objet : `Weekly wisdom`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : newsletter automatique de santé et bien-être, sans lien avec une alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b3f8febee7983|1a0b3f8febee7983`.
+- Labels après : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `6df52c5246026de5a9536e293d16b058e4bb88fd`.
+- Journal métrique : commit `51fb319060fafe4e571551022d3b1284c339b771`.
+
