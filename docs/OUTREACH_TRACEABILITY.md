@@ -5547,3 +5547,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `bc5bfb82182fa4a42b4d477a65695e0673759d51`.
 - Journal métrique : commit `308bae43e9ee008409a47d70239c178a8be29008`.
+
+## Événement Gmail Fitness Park — 18 septembre 2026 à 17 h 19
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5196a13c2d59:message_added`.
+- Message / fil : `1a0b5196a13c2d59`.
+- Historique source : `9132278` ; historique après action : `9132342`.
+- Expéditeur : `Fitness Park <no-reply@news.fitnesspark.fr>`.
+- Objet : `Participe au challenge HelloFresh 💪`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : courriel promotionnel invitant à participer à un challenge HelloFresh, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5196a13c2d59|1a0b5196a13c2d59`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `6972f1330c39ec5286d9971a5d6b09a452777c2d`.
+- Journal métrique : commit `4eeb07e8d35f8d0eaa3860b8af6749577d7cd897`.
