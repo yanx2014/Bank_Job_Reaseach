@@ -4785,3 +4785,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Récupérations techniques : 1, après rendu incomplet du premier composeur ; les quatre composeurs ont ensuite été contrôlés et confirmés vides.
 - Résultat : `NO_NEW_EVENT_FOUR_OPENINGS_AND_FOUR_FU1_RETAINED_FOR_0830`.
 - Persistance : état `177242fac8e54d25f9a0e37ac8c14e80b101ff01` ; métriques `ab2409117cd64fb9209456f0a163d3c91f1b2d63`.
+
+## Événement Gmail 1a0b2e38a15f7062
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b2e38a15f7062:message_added`
+- Message / fil : `1a0b2e38a15f7062` / `1a0b2e38a15f7062`
+- Historique source : `9126490`
+- Historique après action Gmail : `9126592`
+- Expéditeur : `"L'Usine Digitale" <usine-digitale@b2b.infopro-digital.com>`
+- Objet : `Salesforce embrasse OpenAI et Anthropic, mais sans baisser sa garde`
+- Classification : `HORS_CAMPAGNE`
+- Motif : newsletter éditoriale automatique consacrée à Salesforce, OpenAI et Anthropic, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b2e38a15f7062|1a0b2e38a15f7062`
+- Libellés avant : `UNREAD`, `CATEGORY_UPDATES`, `INBOX`
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `d110f3ef3e61e0d037ab748e6de2c0a522c8ffe4`
+- Persistance métriques : `4784372303cf37f8dce18b65df1e21573d510d4c`
