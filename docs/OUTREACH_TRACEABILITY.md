@@ -5611,3 +5611,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `c65f6ff34e2f36613c738bd7a937756bc0f44bd8`.
 - Journal métrique : commit `9a6107d043597cce7efc3a3225c1c40d6c9b0484`.
+
+## Événement Gmail Liberty Webi — 18 septembre 2026 à 18 h 05
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b543d41c878bc:message_added`.
+- Message / fil : `1a0b543d41c878bc`.
+- Historique source : `9132627` ; historique après action : `9132693`.
+- Expéditeur : `Jean & Jody <momentum@libertywebi.com>`.
+- Objet : `ils ont changé de vie grâce à Liberty Webi`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : courriel promotionnel proposant un accompagnement pour lancer une activité en ligne, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b543d41c878bc|1a0b543d41c878bc`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert ; aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `7147bb9474abfcc21c01e91280fb824328efc17f`.
+- Journal métrique : commit `9ba4940b8c77ffe17c3cf659bdef218ca4ad41fe`.
