@@ -165,7 +165,7 @@
   "cursors": {
     "gmail_last_processed_history_id": "9126124",
     "gmail_last_processed_message_id": "1a0b1dc6adb47593",
-    "linkedin_last_reconciled_at": "2026-09-18T03:25:30+02:00",
+    "linkedin_last_reconciled_at": "2026-09-18T04:43:14+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtEAAAA",
     "outlook_last_processed_received_at": "2026-09-17T19:08:26Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw5AAAA",
@@ -23646,10 +23646,10 @@
         "profile_url": "https://www.linkedin.com/in/omayma-ben-aboubou-415a46267/",
         "relation_first_degree_confirmed": true,
         "status": "DEFERRED_TO_NEXT_DAY_0830",
-        "thread_checked_at": "2026-09-18T03:25:30+02:00",
+        "thread_checked_at": "2026-09-18T04:43:14+02:00",
         "thread_empty": true,
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_observed_at": "2026-09-18T03:25:30+02:00",
+        "last_observed_at": "2026-09-18T04:43:14+02:00",
         "deferred_to": "2026-09-18T08:30:00+02:00"
       },
       {
@@ -23666,10 +23666,10 @@
         "profile_url": "https://www.linkedin.com/in/melika-khelil/",
         "relation_first_degree_confirmed": true,
         "status": "DEFERRED_TO_NEXT_DAY_0830",
-        "thread_checked_at": "2026-09-18T03:25:30+02:00",
+        "thread_checked_at": "2026-09-18T04:43:14+02:00",
         "thread_empty": true,
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_observed_at": "2026-09-18T03:25:30+02:00",
+        "last_observed_at": "2026-09-18T04:43:14+02:00",
         "deferred_to": "2026-09-18T08:30:00+02:00"
       },
       {
@@ -23686,10 +23686,10 @@
         "profile_url": "https://www.linkedin.com/in/raphael-samama-3676a968/",
         "relation_first_degree_confirmed": true,
         "status": "DEFERRED_TO_NEXT_DAY_0830",
-        "thread_checked_at": "2026-09-18T03:25:30+02:00",
+        "thread_checked_at": "2026-09-18T04:43:14+02:00",
         "thread_empty": true,
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_observed_at": "2026-09-18T03:25:30+02:00",
+        "last_observed_at": "2026-09-18T04:43:14+02:00",
         "deferred_to": "2026-09-18T08:30:00+02:00"
       },
       {
@@ -23706,10 +23706,10 @@
         "profile_url": "https://www.linkedin.com/in/zakaria-el-jedoui-73829329/",
         "relation_first_degree_confirmed": true,
         "status": "DEFERRED_TO_NEXT_DAY_0830",
-        "thread_checked_at": "2026-09-18T03:25:30+02:00",
+        "thread_checked_at": "2026-09-18T04:43:14+02:00",
         "thread_empty": true,
         "deferral_reason": "ACCEPTANCE_FIRST_OBSERVED_AFTER_DAILY_HARD_STOP",
-        "last_observed_at": "2026-09-18T03:25:30+02:00",
+        "last_observed_at": "2026-09-18T04:43:14+02:00",
         "deferred_to": "2026-09-18T08:30:00+02:00"
       }
     ],
@@ -23759,7 +23759,7 @@
       "campaign_human_replies_confirmed": 0,
       "campaign_initial_messages_confirmed": 0,
       "captcha_or_platform_warning": false,
-      "checked_at": "2026-09-18T03:25:30+02:00",
+      "checked_at": "2026-09-18T04:43:14+02:00",
       "deferred_initial_messages": 4,
       "deferred_followups": 4,
       "external_actions_taken": 0,
@@ -23963,7 +23963,7 @@
     "interactive_preflight_last": {
       "authenticated": true,
       "blocker": "DAILY_HARD_STOP_AFTER_17_30",
-      "checked_at": "2026-09-18T03:25:30+02:00",
+      "checked_at": "2026-09-18T04:43:14+02:00",
       "confirmation_required": false,
       "deferred_initial_contact_ids": [
         "BANK-381",
@@ -24002,7 +24002,7 @@
       "policy_version": "2.0",
       "provider_evidence": "Relations LinkedIn, boîte de réception, quatre fils FU1 exacts et quatre composeurs d’ouverture vérifiés dans la session authentifiée.",
       "result": "NO_NEW_EVENT_AND_EIGHT_ACTIONS_RETAINED_UNTIL_0830",
-      "trace_id": "LINKEDIN_CONTROL_20260918_032530",
+      "trace_id": "LINKEDIN_CONTROL_20260918_044314",
       "technical_recoveries": 1
     },
     "interactive_send_session": {
@@ -25250,11 +25250,11 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-18T03:25:30+02:00",
+    "last_preflight_at": "2026-09-18T04:43:14+02:00",
     "last_preflight_result": "AUTHENTICATED_READ_ONLY_RECONCILIATION_AFTER_DAILY_HARD_STOP",
-    "last_reconciled_at": "2026-09-18T03:25:30+02:00",
+    "last_reconciled_at": "2026-09-18T04:43:14+02:00",
     "last_reconciliation": {
-      "checked_at": "2026-09-18T03:25:30+02:00",
+      "checked_at": "2026-09-18T04:43:14+02:00",
       "daily_cutoff_applied": true,
       "deferred_followups": 4,
       "external_actions_taken": 0,
@@ -25270,7 +25270,7 @@
       "technical_recoveries": 1
     },
     "last_scheduled_control": {
-      "checked_at": "2026-09-18T03:25:30+02:00",
+      "checked_at": "2026-09-18T04:43:14+02:00",
       "authenticated": true,
       "new_human_replies": 0,
       "new_acceptances": 0,
@@ -25335,7 +25335,7 @@
         "prepared_message": "Bonjour Anouar,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T03:25:30+02:00",
+          "checked_at": "2026-09-18T04:43:14+02:00",
           "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial envoyé par Yann le 14 septembre à 16:32 est visible ; aucune réponse humaine et aucune FU1.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
@@ -25349,7 +25349,7 @@
         "variable2": "Anouar",
         "variable3": "la donnée et le reporting de risque",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T03:25:30+02:00"
+        "last_reconciled_at": "2026-09-18T04:43:14+02:00"
       },
       {
         "channel": "linkedin",
@@ -25362,7 +25362,7 @@
         "prepared_message": "Bonjour Divyanshu,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T03:25:30+02:00",
+          "checked_at": "2026-09-18T04:43:14+02:00",
           "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial envoyé par Yann le 14 septembre à 16:33 est visible ; aucune réponse humaine et aucune FU1.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
@@ -25376,7 +25376,7 @@
         "variable2": "Divyanshu",
         "variable3": "la transformation des processus bancaires",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T03:25:30+02:00"
+        "last_reconciled_at": "2026-09-18T04:43:14+02:00"
       },
       {
         "channel": "linkedin",
@@ -25389,7 +25389,7 @@
         "prepared_message": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T03:25:30+02:00",
+          "checked_at": "2026-09-18T04:43:14+02:00",
           "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial envoyé par Yann le 14 septembre à 17:01 est visible ; aucune réponse humaine et aucune FU1.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
@@ -25403,7 +25403,7 @@
         "variable2": "Mohamed",
         "variable3": "la donnée et le reporting de risque",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T03:25:30+02:00"
+        "last_reconciled_at": "2026-09-18T04:43:14+02:00"
       },
       {
         "channel": "linkedin",
@@ -25416,7 +25416,7 @@
         "prepared_message": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T03:25:30+02:00",
+          "checked_at": "2026-09-18T04:43:14+02:00",
           "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial envoyé par Yann le 14 septembre à 17:02 est visible ; aucune réponse humaine et aucune FU1.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
@@ -25430,7 +25430,7 @@
         "variable2": "Sonia",
         "variable3": "la donnée et le reporting de risque",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T03:25:30+02:00"
+        "last_reconciled_at": "2026-09-18T04:43:14+02:00"
       }
     ],
     "pending_priority_initial_messages": [
@@ -25674,7 +25674,7 @@
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-18T03:25:30+02:00",
+          "checked_at": "2026-09-18T04:43:14+02:00",
           "empty_thread": true,
           "first_degree_relation": true,
           "no_human_reply": true,
@@ -25682,7 +25682,7 @@
         },
         "deferred_to": "2026-09-18T08:30:00+02:00",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T03:25:30+02:00"
+        "last_reconciled_at": "2026-09-18T04:43:14+02:00"
       },
       {
         "channel": "linkedin",
@@ -25712,7 +25712,7 @@
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-18T03:25:30+02:00",
+          "checked_at": "2026-09-18T04:43:14+02:00",
           "empty_thread": true,
           "first_degree_relation": true,
           "no_human_reply": true,
@@ -25720,7 +25720,7 @@
         },
         "deferred_to": "2026-09-18T08:30:00+02:00",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T03:25:30+02:00"
+        "last_reconciled_at": "2026-09-18T04:43:14+02:00"
       },
       {
         "channel": "linkedin",
@@ -25750,7 +25750,7 @@
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-18T03:25:30+02:00",
+          "checked_at": "2026-09-18T04:43:14+02:00",
           "empty_thread": true,
           "first_degree_relation": true,
           "no_human_reply": true,
@@ -25758,7 +25758,7 @@
         },
         "deferred_to": "2026-09-18T08:30:00+02:00",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T03:25:30+02:00"
+        "last_reconciled_at": "2026-09-18T04:43:14+02:00"
       },
       {
         "channel": "linkedin",
@@ -25790,13 +25790,13 @@
         "verification": {
           "bank_id": true,
           "canonical_url": true,
-          "checked_at": "2026-09-18T03:25:30+02:00",
+          "checked_at": "2026-09-18T04:43:14+02:00",
           "empty_thread": true,
           "first_degree_relation": true,
           "no_human_reply": true,
           "no_initial_message": true
         },
-        "last_reconciled_at": "2026-09-18T03:25:30+02:00"
+        "last_reconciled_at": "2026-09-18T04:43:14+02:00"
       }
     ],
     "priority_automation": {
@@ -32021,7 +32021,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T03:25:30+02:00",
+  "updated_at": "2026-09-18T04:43:14+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
