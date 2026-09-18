@@ -5406,3 +5406,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `6aad93a1efcd8100014545af54221a6ccc1a614c`.
 - Journal métrique : commit `bf5ff7a839cb4695dad7916ac1533612cd7e8d8b`.
+
+## Événement Gmail CBS Sports — 18 septembre 2026 à 14 h 45
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b48c4b527cdd6:message_added`.
+- Message / fil : `1a0b48c4b527cdd6`.
+- Historique source : `9131401` ; historique après action : `9131475`.
+- Expéditeur : `CBS Sports Staff <contact@email.cbssports.com>`.
+- Objet : `Bills trample Lions' hapless defense | College football Week 3 picks`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : newsletter d’actualité sportive consacrée au football américain, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b48c4b527cdd6|1a0b48c4b527cdd6`.
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `1d81e768331b9045fcc4acd24e62e5ea458c9c1b`.
+- Journal métrique : commit `e5d2dfa4f66af6c18a3023eb6a2e4b5b4e700f21`.
