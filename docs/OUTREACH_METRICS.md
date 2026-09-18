@@ -4145,3 +4145,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `052538e4335622d321b9ecfba4e2b08d61b8ba7f`.
+
+
+## Réponse humaine Gmail — 18 septembre 2026 à 16 h 07
+
+- Message `1a0b4d79eb06d629` / contact `BANK-078` — Guillaume Roche, BNP Paribas.
+- Classification : `REPONSE_HUMAINE_DEFAVORABLE`.
+- Motif : refus explicite ; aucun recrutement de prestataire en cours dans son service, sans redirection ni opposition générale.
+- Effet : FU2 email arrêté ; aucune séquence LinkedIn associée dans l’état ; message Gmail marqué comme lu.
+- Courtoisie : action unique préparée dans `pending_refusal_thank_you_replies` pour l’orchestrateur ; aucun email envoyé par le classificateur.
+- Vérifications : fil Gmail complet, aucun message postérieur de Yann ; aucune correspondance Outlook ; aucune courtoisie antérieure détectée.
+- État consolidé : commit `26ba609549facb8735a1a3875cc0dc133f8c9963`.
