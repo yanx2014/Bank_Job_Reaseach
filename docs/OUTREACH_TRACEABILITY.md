@@ -5263,3 +5263,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun rapprochement avec un contact, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - Journal métrique : commit `f4659e72fc912e29255074112aa761c2b11bde06`.
 
+## Événement Gmail indésirable — 18 septembre 2026 à 12 h 34
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b414ec6de6ad6:message_added`.
+- Message / fil : `1a0b414ec6de6ad6`.
+- Historique source : `9129895` ; historique après action : `9129916`.
+- Expéditeur déclaré : `"𝙎𝙥𝙤𝙩𝙞𝙛𝙮©" <Noreply-Uf7sZCw4@uf7szcw4uf7szcw4.ca>`.
+- Objet : `Re: [ yannebrou ] ⏰ Dernière chance pour votre JBL PartyBox .`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : faux gain promotionnel Spotify/JBL probable, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b414ec6de6ad6|1a0b414ec6de6ad6`.
+- Labels après : `CATEGORY_PERSONAL`, `Campagne/Hors campagne`, `SPAM`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `287a6c67578caa18470440e672f45d57846cc041`.
+- Journal métrique : commit `5acf69aab8d1ddda8b559023511755a5324633b5`.
+
