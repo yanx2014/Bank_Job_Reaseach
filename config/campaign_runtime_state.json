@@ -165,7 +165,7 @@
   "cursors": {
     "gmail_last_processed_history_id": "9127681",
     "gmail_last_processed_message_id": "1a0b3474bdc5a720",
-    "linkedin_last_reconciled_at": "2026-09-18T07:23:33+02:00",
+    "linkedin_last_reconciled_at": "2026-09-18T08:59:42+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BjtEAAAA",
     "outlook_last_processed_received_at": "2026-09-17T19:08:26Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw5AAAA",
@@ -25661,14 +25661,14 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-18T07:23:33+02:00",
-    "last_preflight_result": "READ_RECONCILED_DEFERRED_UNTIL_0830",
-    "last_reconciled_at": "2026-09-18T07:23:33+02:00",
+    "last_preflight_at": "2026-09-18T08:59:42+02:00",
+    "last_preflight_result": "EIGHT_ACTIONS_ELIGIBLE_BUT_TOOL_CONFIRMATION_REQUIRED",
+    "last_reconciled_at": "2026-09-18T08:59:42+02:00",
     "last_reconciliation": {
-      "checked_at": "2026-09-18T07:23:33+02:00",
+      "checked_at": "2026-09-18T08:59:42+02:00",
       "daily_cutoff_applied": false,
-      "prior_day_deferral_applied": true,
-      "deferred_followups": 4,
+      "prior_day_deferral_applied": false,
+      "deferred_followups": 0,
       "external_actions_taken": 0,
       "followups_sent": 0,
       "initial_messages_sent": 0,
@@ -25676,23 +25676,26 @@
       "new_acceptances": 0,
       "new_human_refusals": 0,
       "new_human_replies": 0,
-      "next_authorized_action_at": "2026-09-18T08:30:00+02:00",
-      "proof": "Session LinkedIn authentifiée : Relations triées par ajouts récents sans nouvelle acceptation de campagne ; Zakaria, Raphael, Omayma et Melika restent les quatre acceptations de campagne les plus récentes. Mohamed Bellahcene reste hors campagne. La boîte de réception ne contient aucun nouveau message humain de campagne ; seul un message sponsorisé reste non lu. Les quatre fils FU1 exacts ne contiennent que le message initial. Gmail ne contient aucune réponse humaine entrante de ces huit contacts ; Outlook ne contient aucun message reçu le 18 septembre. Les preuves de composeurs vides du contrôle de 06:19 sont conservées et devront être revalidées à 08:30 avant tout envoi.",
-      "result": "NO_NEW_EVENT_FOUR_OPENINGS_AND_FOUR_FU1_RETAINED_FOR_0830",
+      "actions_due": 8,
+      "actions_awaiting_required_tool_confirmation": 8,
+      "duplicates_avoided": 8,
+      "proof": "Session LinkedIn authentifiée. Relations triées par ajouts récents : aucune nouvelle acceptation de campagne au-delà de Zakaria, Raphael, Omayma et Melika ; Mohamed Bellahcene reste hors campagne. Boîte de réception : aucun nouveau message humain de campagne, seulement un message sponsorisé non lu. Composeurs exacts des quatre ouvertures vides. Les quatre fils FU1 exacts contiennent uniquement le message initial. Gmail : zéro message entrant correspondant ; Outlook : trois messages du 18 septembre, tous hors campagne et aucun des huit contacts.",
+      "result": "EIGHT_ACTIONS_READY_AWAITING_REQUIRED_TOOL_CONFIRMATION",
       "technical_recoveries": 1
     },
     "last_scheduled_control": {
-      "checked_at": "2026-09-18T07:23:33+02:00",
+      "checked_at": "2026-09-18T08:59:42+02:00",
       "authenticated": true,
       "new_human_replies": 0,
       "new_acceptances": 0,
       "due_initial_messages": 4,
       "due_followups": 4,
-      "deferred_initial_messages": 4,
-      "deferred_followups": 4,
+      "deferred_initial_messages": 0,
+      "deferred_followups": 0,
+      "awaiting_required_tool_confirmation": 8,
       "external_actions_taken": 0,
-      "next_authorized_action_at": "2026-09-18T08:30:00+02:00",
-      "result": "READ_RECONCILED_DEFERRED_UNTIL_0830"
+      "next_authorized_action_at": "2026-09-18T08:59:42+02:00",
+      "result": "AWAITING_REQUIRED_TOOL_CONFIRMATION_FOR_EIGHT_ACTIONS"
     },
     "non_campaign_connections_observed": [
       {
@@ -25747,23 +25750,32 @@
         "prepared_message": "Bonjour Anouar,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T07:23:33+02:00",
-          "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial du 14 septembre est visible pour BANK-206; aucune réponse humaine et aucune FU1. Gmail : aucune réponse humaine entrante associée ; Outlook : aucun message reçu le 18 septembre.",
+          "checked_at": "2026-09-18T08:59:42+02:00",
+          "evidence": "Fil exact : un seul événement, message initial de Yann-Emmanuel à 16:32 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail : aucune réponse entrante associée ; Outlook : aucun message entrant correspondant le 18 septembre.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "gmail_incoming_reply_found": false,
           "outlook_incoming_reply_found": false,
-          "last_provider_event": "Message initial confirmé le 2026-09-14 à 16:"
+          "linkedin_thread_event_count": 1,
+          "linkedin_only_user_authored_initial": true
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T16:32:00+02:00",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
         "variable2": "Anouar",
         "variable3": "la donnée et le reporting de risque",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T07:23:33+02:00"
+        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "required_confirmation": {
+          "required": true,
+          "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
+          "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "prepared_not_typed": true,
+          "send_not_clicked": true,
+          "recorded_at": "2026-09-18T08:59:42+02:00"
+        }
       },
       {
         "channel": "linkedin",
@@ -25776,23 +25788,32 @@
         "prepared_message": "Bonjour Divyanshu,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T07:23:33+02:00",
-          "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial du 14 septembre est visible pour BANK-213; aucune réponse humaine et aucune FU1. Gmail : aucune réponse humaine entrante associée ; Outlook : aucun message reçu le 18 septembre.",
+          "checked_at": "2026-09-18T08:59:42+02:00",
+          "evidence": "Fil exact : un seul événement, message initial de Yann-Emmanuel à 16:33 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail : aucune réponse entrante associée ; Outlook : aucun message entrant correspondant le 18 septembre.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "gmail_incoming_reply_found": false,
           "outlook_incoming_reply_found": false,
-          "last_provider_event": "Message initial confirmé le 2026-09-14 à 16:"
+          "linkedin_thread_event_count": 1,
+          "linkedin_only_user_authored_initial": true
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T16:33:00+02:00",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
         "variable2": "Divyanshu",
         "variable3": "la transformation des processus bancaires",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T07:23:33+02:00"
+        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "required_confirmation": {
+          "required": true,
+          "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
+          "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "prepared_not_typed": true,
+          "send_not_clicked": true,
+          "recorded_at": "2026-09-18T08:59:42+02:00"
+        }
       },
       {
         "channel": "linkedin",
@@ -25805,23 +25826,32 @@
         "prepared_message": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T07:23:33+02:00",
-          "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial du 14 septembre est visible pour BANK-175; aucune réponse humaine et aucune FU1. Gmail : aucune réponse humaine entrante associée ; Outlook : aucun message reçu le 18 septembre.",
+          "checked_at": "2026-09-18T08:59:42+02:00",
+          "evidence": "Fil exact : un seul événement, message initial de Yann-Emmanuel à 17:01 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail : aucune réponse entrante associée ; Outlook : aucun message entrant correspondant le 18 septembre.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "gmail_incoming_reply_found": false,
           "outlook_incoming_reply_found": false,
-          "last_provider_event": "Message initial confirmé le 2026-09-14 à 17:"
+          "linkedin_thread_event_count": 1,
+          "linkedin_only_user_authored_initial": true
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T17:01:00+02:00",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
         "variable2": "Mohamed",
         "variable3": "la donnée et le reporting de risque",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T07:23:33+02:00"
+        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "required_confirmation": {
+          "required": true,
+          "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
+          "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "prepared_not_typed": true,
+          "send_not_clicked": true,
+          "recorded_at": "2026-09-18T08:59:42+02:00"
+        }
       },
       {
         "channel": "linkedin",
@@ -25834,23 +25864,32 @@
         "prepared_message": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T07:23:33+02:00",
-          "evidence": "Fil LinkedIn exact ouvert dans la session authentifiée : seul le message initial du 14 septembre est visible pour BANK-235; aucune réponse humaine et aucune FU1. Gmail : aucune réponse humaine entrante associée ; Outlook : aucun message reçu le 18 septembre.",
+          "checked_at": "2026-09-18T08:59:42+02:00",
+          "evidence": "Fil exact : un seul événement, message initial de Yann-Emmanuel à 17:02 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail : aucune réponse entrante associée ; Outlook : aucun message entrant correspondant le 18 septembre.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "gmail_incoming_reply_found": false,
           "outlook_incoming_reply_found": false,
-          "last_provider_event": "Message initial confirmé le 2026-09-14 à 17:"
+          "linkedin_thread_event_count": 1,
+          "linkedin_only_user_authored_initial": true
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T17:02:00+02:00",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
         "variable2": "Sonia",
         "variable3": "la donnée et le reporting de risque",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T07:23:33+02:00"
+        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "required_confirmation": {
+          "required": true,
+          "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
+          "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "prepared_not_typed": true,
+          "send_not_clicked": true,
+          "recorded_at": "2026-09-18T08:59:42+02:00"
+        }
       }
     ],
     "pending_priority_initial_messages": [
@@ -26087,7 +26126,7 @@
         "profile_url": "https://www.linkedin.com/in/omayma-ben-aboubou-415a46267/",
         "ready_at": "2026-09-17T16:56:52+02:00",
         "sequence_step": "initial_linkedin_message",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_sha": "89e04e84dc9e94072ce0e8d27229e2b9c87dadab",
         "template_source": "templates/message_motivation.md#LinkedIn",
         "thread_id": "new:ACoAAEF41tEBnXf9bh1YeQ0FD96XlNWLzzGrfic",
@@ -26102,14 +26141,24 @@
         },
         "deferred_to": "2026-09-18T08:30:00+02:00",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T06:19:03+02:00",
+        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T06:19:03+02:00",
-          "evidence": "Relation de premier niveau confirmée dans les Relations LinkedIn ; composeur exact visible et vide ; bouton Envoyer désactivé ; aucune réponse humaine détectée dans Gmail, Outlook ou LinkedIn.",
+          "checked_at": "2026-09-18T08:59:42+02:00",
+          "evidence": "Relation de premier niveau confirmée dans Relations triées par ajouts récents ; composeur exact vide, aucun événement de fil, bouton Envoyer désactivé. Gmail : aucune réponse entrante depuis le 14 septembre ; Outlook : aucun message entrant correspondant le 18 septembre.",
           "existing_initial_message": false,
           "human_reply_present": false,
           "gmail_incoming_reply_found": false,
-          "outlook_incoming_reply_found": false
+          "outlook_incoming_reply_found": false,
+          "thread_event_count": 0,
+          "compose_empty": true
+        },
+        "required_confirmation": {
+          "required": true,
+          "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION_AND_PHONE_NUMBER_TRANSMISSION",
+          "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "prepared_not_typed": true,
+          "send_not_clicked": true,
+          "recorded_at": "2026-09-18T08:59:42+02:00"
         }
       },
       {
@@ -26133,7 +26182,7 @@
         "profile_url": "https://www.linkedin.com/in/melika-khelil/",
         "ready_at": "2026-09-17T16:56:52+02:00",
         "sequence_step": "initial_linkedin_message",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_sha": "89e04e84dc9e94072ce0e8d27229e2b9c87dadab",
         "template_source": "templates/message_motivation.md#LinkedIn",
         "thread_id": "new:ACoAAA77d8sBib3grflQbl1HSsXU3sujwvegvBo",
@@ -26148,14 +26197,24 @@
         },
         "deferred_to": "2026-09-18T08:30:00+02:00",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T06:19:03+02:00",
+        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T06:19:03+02:00",
-          "evidence": "Relation de premier niveau confirmée dans les Relations LinkedIn ; composeur exact visible et vide ; bouton Envoyer désactivé ; aucune réponse humaine détectée dans Gmail, Outlook ou LinkedIn.",
+          "checked_at": "2026-09-18T08:59:42+02:00",
+          "evidence": "Relation de premier niveau confirmée dans Relations triées par ajouts récents ; composeur exact vide, aucun événement de fil, bouton Envoyer désactivé. Gmail : aucune réponse entrante depuis le 14 septembre ; Outlook : aucun message entrant correspondant le 18 septembre.",
           "existing_initial_message": false,
           "human_reply_present": false,
           "gmail_incoming_reply_found": false,
-          "outlook_incoming_reply_found": false
+          "outlook_incoming_reply_found": false,
+          "thread_event_count": 0,
+          "compose_empty": true
+        },
+        "required_confirmation": {
+          "required": true,
+          "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION_AND_PHONE_NUMBER_TRANSMISSION",
+          "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "prepared_not_typed": true,
+          "send_not_clicked": true,
+          "recorded_at": "2026-09-18T08:59:42+02:00"
         }
       },
       {
@@ -26179,7 +26238,7 @@
         "profile_url": "https://www.linkedin.com/in/raphael-samama-3676a968/",
         "ready_at": "2026-09-17T17:26:25+02:00",
         "sequence_step": "initial_linkedin_message",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_sha": "89e04e84dc9e94072ce0e8d27229e2b9c87dadab",
         "template_source": "templates/message_motivation.md#LinkedIn",
         "thread_id": "new:ACoAAA5XML8BXQRdNuRfaQJM2YDWN7UFi5Cnduw",
@@ -26194,14 +26253,24 @@
         },
         "deferred_to": "2026-09-18T08:30:00+02:00",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T06:19:03+02:00",
+        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T06:19:03+02:00",
-          "evidence": "Relation de premier niveau confirmée dans les Relations LinkedIn ; composeur exact visible et vide ; bouton Envoyer désactivé ; aucune réponse humaine détectée dans Gmail, Outlook ou LinkedIn.",
+          "checked_at": "2026-09-18T08:59:42+02:00",
+          "evidence": "Relation de premier niveau confirmée dans Relations triées par ajouts récents ; composeur exact vide, aucun événement de fil, bouton Envoyer désactivé. Gmail : aucune réponse entrante depuis le 14 septembre ; Outlook : aucun message entrant correspondant le 18 septembre.",
           "existing_initial_message": false,
           "human_reply_present": false,
           "gmail_incoming_reply_found": false,
-          "outlook_incoming_reply_found": false
+          "outlook_incoming_reply_found": false,
+          "thread_event_count": 0,
+          "compose_empty": true
+        },
+        "required_confirmation": {
+          "required": true,
+          "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION_AND_PHONE_NUMBER_TRANSMISSION",
+          "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "prepared_not_typed": true,
+          "send_not_clicked": true,
+          "recorded_at": "2026-09-18T08:59:42+02:00"
         }
       },
       {
@@ -26227,7 +26296,7 @@
         "deferred_to": "2026-09-18T08:30:00+02:00",
         "deferral_reason": "ACCEPTANCE_FIRST_OBSERVED_AFTER_DAILY_HARD_STOP",
         "sequence_step": "initial_linkedin_message",
-        "status": "DEFERRED_TO_NEXT_DAY_0830",
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_sha": "89e04e84dc9e94072ce0e8d27229e2b9c87dadab",
         "template_source": "templates/message_motivation.md#LinkedIn",
         "thread_id": "new:ACoAAAXqGVwB0iaPRSxC1NBnezkVOX_Q1UZ3SRQ",
@@ -26240,14 +26309,24 @@
           "no_human_reply": true,
           "no_initial_message": true
         },
-        "last_reconciled_at": "2026-09-18T06:19:03+02:00",
+        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T06:19:03+02:00",
-          "evidence": "Relation de premier niveau confirmée dans les Relations LinkedIn ; composeur exact visible et vide ; bouton Envoyer désactivé ; aucune réponse humaine détectée dans Gmail, Outlook ou LinkedIn.",
+          "checked_at": "2026-09-18T08:59:42+02:00",
+          "evidence": "Relation de premier niveau confirmée dans Relations triées par ajouts récents ; composeur exact vide, aucun événement de fil, bouton Envoyer désactivé. Gmail : aucune réponse entrante depuis le 14 septembre ; Outlook : aucun message entrant correspondant le 18 septembre.",
           "existing_initial_message": false,
           "human_reply_present": false,
           "gmail_incoming_reply_found": false,
-          "outlook_incoming_reply_found": false
+          "outlook_incoming_reply_found": false,
+          "thread_event_count": 0,
+          "compose_empty": true
+        },
+        "required_confirmation": {
+          "required": true,
+          "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION_AND_PHONE_NUMBER_TRANSMISSION",
+          "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "prepared_not_typed": true,
+          "send_not_clicked": true,
+          "recorded_at": "2026-09-18T08:59:42+02:00"
         }
       }
     ],
@@ -26387,14 +26466,109 @@
         "échec de persistance GitHub"
       ]
     },
-    "status": "ACTIVE_RECONCILED",
+    "status": "ACTIVE_RECONCILED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
     "user_intervention_required_for": [
       "CAPTCHA_OR_PLATFORM_RESTRICTION",
       "HUMAN_REPLY_REQUIRING_JUDGMENT",
       "MAILBOX_DISCONNECTION",
       "LINKEDIN_SESSION_EXPIRY",
       "CLOUD_BROWSER_ACCESS_UNAVAILABLE"
-    ]
+    ],
+    "awaiting_required_tool_confirmation": {
+      "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+      "prepared_at": "2026-09-18T08:59:42+02:00",
+      "action_count": 8,
+      "initial_message_count": 4,
+      "follow_up_1_count": 4,
+      "confirmation_reason": "LinkedIn message sends are representational communications; the browser requires action-time confirmation. The four openings also contain the user's phone number.",
+      "batch": [
+        {
+          "contact_id": "BANK-381",
+          "name": "Omayma BEN ABOUBOU",
+          "action": "initial_linkedin_message",
+          "profile_url": "https://www.linkedin.com/in/omayma-ben-aboubou-415a46267/",
+          "idempotency_key": "BANK-381|linkedin|initial_linkedin_message|new:ACoAAEF41tEBnXf9bh1YeQ0FD96XlNWLzzGrfic",
+          "message": "Bonjour Omayma,\n\nEn découvrant les sujets de data, d’innovation et d’analyse appliquées à la finance sur lesquels vous intervenez chez Crédit Agricole SA, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36"
+        },
+        {
+          "contact_id": "BANK-373",
+          "name": "Melika KHELIL",
+          "action": "initial_linkedin_message",
+          "profile_url": "https://www.linkedin.com/in/melika-khelil/",
+          "idempotency_key": "BANK-373|linkedin|initial_linkedin_message|new:ACoAAA77d8sBib3grflQbl1HSsXU3sujwvegvBo",
+          "message": "Bonjour Melika,\n\nEn découvrant les sujets de risques de marché et de pricing sur lesquels vous intervenez chez Crédit Agricole CIB, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36"
+        },
+        {
+          "contact_id": "BANK-385",
+          "name": "Raphael Samama",
+          "action": "initial_linkedin_message",
+          "profile_url": "https://www.linkedin.com/in/raphael-samama-3676a968/",
+          "idempotency_key": "BANK-385|linkedin|initial_linkedin_message|new:ACoAAA5XML8BXQRdNuRfaQJM2YDWN7UFi5Cnduw",
+          "message": "Bonjour Raphael,\n\nEn découvrant les sujets de la transformation des processus bancaires sur lesquels vous intervenez chez Crédit Agricole CIB, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36"
+        },
+        {
+          "contact_id": "BANK-399",
+          "name": "Zakaria El Jedoui",
+          "action": "initial_linkedin_message",
+          "profile_url": "https://www.linkedin.com/in/zakaria-el-jedoui-73829329/",
+          "idempotency_key": "BANK-399|linkedin|initial_linkedin_message|new:ACoAAAXqGVwB0iaPRSxC1NBnezkVOX_Q1UZ3SRQ",
+          "message": "Bonjour Zakaria,\n\nEn découvrant les sujets des parcours et opérations de paiement sur lesquels vous intervenez chez Crédit Agricole CIB, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36"
+        },
+        {
+          "contact_id": "BANK-206",
+          "name": "Anouar KOUROUT",
+          "action": "follow_up_1",
+          "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
+          "thread_id": "2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
+          "idempotency_key": "BANK-206|linkedin|follow_up_1|2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
+          "message": "Bonjour Anouar,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+        },
+        {
+          "contact_id": "BANK-213",
+          "name": "Divyanshu Gupta",
+          "action": "follow_up_1",
+          "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
+          "thread_id": "2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
+          "idempotency_key": "BANK-213|linkedin|follow_up_1|2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
+          "message": "Bonjour Divyanshu,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+        },
+        {
+          "contact_id": "BANK-175",
+          "name": "Mohamed YAKOUBOU",
+          "action": "follow_up_1",
+          "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
+          "thread_id": "2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
+          "idempotency_key": "BANK-175|linkedin|follow_up_1|2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
+          "message": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+        },
+        {
+          "contact_id": "BANK-235",
+          "name": "Sonia IMREK",
+          "action": "follow_up_1",
+          "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
+          "thread_id": "2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
+          "idempotency_key": "BANK-235|linkedin|follow_up_1|2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
+          "message": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+        }
+      ],
+      "preflight": {
+        "authenticated_session": true,
+        "current_time_after_0830": true,
+        "new_acceptances": 0,
+        "new_human_replies": 0,
+        "linkedin_inbox_unread_campaign_messages": 0,
+        "sponsored_unread_ignored": 1,
+        "gmail_matching_inbound_messages": 0,
+        "outlook_matching_inbound_messages": 0,
+        "relations_rechecked": true,
+        "exact_threads_rechecked": true,
+        "duplicates_found": 0
+      },
+      "external_action_taken": false,
+      "messages_typed": false,
+      "send_buttons_clicked": false,
+      "last_notified_at": "2026-09-18T08:59:42+02:00"
+    }
   },
   "manual_request_follow_up_policy": {
     "attachment": false,
@@ -33993,7 +34167,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T08:54:34+02:00",
+  "updated_at": "2026-09-18T08:59:42+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
