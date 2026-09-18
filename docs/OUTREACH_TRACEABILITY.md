@@ -4651,3 +4651,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Fenêtre : contrôle effectué après l’arrêt quotidien de 17 h 30 ; aucun envoi autorisé. Les huit actions restent reportées au 18 septembre à 08 h 30.
 - Résultat : `NO_NEW_EVENT_FOUR_OPENINGS_AND_FOUR_FU1_RETAINED_FOR_0830`.
 - Persistance : état `45fd293bd84780f280b63aac328d4c48dffed9b3`.
+
+
+## Événement Gmail 1a0b1dc6adb47593
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b1dc6adb47593:message_added`
+- Message / fil : `1a0b1dc6adb47593` / `1a0b1dc6adb47593`
+- Historique source : `9126124`
+- Expéditeur : `Votre Assurance Maladie <assurance-maladie@info.ameli.fr>`
+- Objet : `Information de paiement`
+- Classification : `HORS_CAMPAGNE`
+- Motif : notification automatique personnelle de l’Assurance Maladie relative à un paiement ou remboursement, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b1dc6adb47593|1a0b1dc6adb47593`
+- Libellés avant : `UNREAD`, `IMPORTANT`, `CATEGORY_UPDATES`, `INBOX`
+- Libellés finaux : `IMPORTANT`, `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `14120e6c87e4e997f20896916aab2915a5cc72b1`
