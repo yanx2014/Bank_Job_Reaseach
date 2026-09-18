@@ -5123,3 +5123,43 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Récupérations techniques : 2 maximum atteint pour cette exécution.
 - Persistance d’état : `48f06d781a2358cd622dcf3c9568087d9df92a44`.
 - Persistance métriques : `7c132b1c8377e9e8d492792114c4bb11d4257f89`.
+
+## Événements Gmail eFinancialCareers — 18 septembre 2026 à 11 h 07
+
+### Message `1a0b3c33db213f73`
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b3c33db213f73:message_added`.
+- Message / fil : `1a0b3c33db213f73`.
+- Historique source : `9128895` ; historique après action : `9129033`.
+- Expéditeur : `eFinancialCareers <no-reply@efinancialcareers.com>`.
+- Objet : `Thank you for registering!`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : confirmation automatique de création de compte, sans lien avec une réponse, une absence ou un rebond de campagne.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b3c33db213f73|1a0b3c33db213f73`.
+- Labels avant : `UNREAD`, `CATEGORY_UPDATES`, `INBOX`.
+- Labels après : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- État : commit `779a7a6f9c5ac3b1f7b52dff044b732e103fd5a8`.
+
+### Message `1a0b3c33a47ba3bf`
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b3c33a47ba3bf:message_added`.
+- Message / fil : `1a0b3c33a47ba3bf`.
+- Historique source : `9128962` ; historique après action : `9129070`.
+- Expéditeur : `Google <noreply-accounts@google.com>`.
+- Objet : `Vous avez partagé certaines données de votre compte Google avec efinancialcareers.fr`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : notification automatique de sécurité Google liée à une connexion efinancialcareers.fr, sans lien avec une réponse, une absence ou un rebond de campagne.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b3c33a47ba3bf|1a0b3c33a47ba3bf`.
+- Labels avant : `UNREAD`, `CATEGORY_UPDATES`, `INBOX`.
+- Labels après : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- État : commit `d438dfd1ea106d84d8b24232867570c3a50ec288`.
+
+### Effet sur la campagne
+
+- Aucun contact rapproché, aucune séquence arrêtée ou suspendue.
+- Aucune file de courtoisie, de fallback ou de relance créée.
+- Aucun email ni message LinkedIn envoyé.
+- Journal métrique : commit `327b560f39f871a2d97bf9dc48f2fb59813743b9`.
+
