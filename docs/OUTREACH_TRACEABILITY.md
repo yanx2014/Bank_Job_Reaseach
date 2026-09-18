@@ -4770,3 +4770,18 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `a4025dbe9d41121891d9b82f66bef2f3619b8f11`
 - Persistance métriques : `54030c7740f096b3a41c8a3264f9e4244c5ce7be`
+
+## Contrôle LinkedIn 2026-09-18 06:19 Europe/Paris
+
+- Mode : lecture et rapprochement authentifiés avant le créneau d’action de 08:30 ; aucune action externe effectuée.
+- Capacité : accès réel aux relations et à la messagerie LinkedIn confirmé.
+- Relations récentes : aucune nouvelle acceptation de campagne après BANK-399 ; BANK-381, BANK-373, BANK-385 et BANK-399 restent les quatre ouvertures non envoyées. Mohamed Bellahcene est observé hors campagne.
+- Messagerie : aucune nouvelle réponse humaine ni proposition d’entretien de campagne ; le seul non-lu visible reste un message sponsorisé hors campagne.
+- Ouvertures : composeurs exacts visibles et vides pour BANK-381, BANK-373, BANK-385 et BANK-399 ; bouton Envoyer désactivé ; aucune ouverture LinkedIn déjà envoyée détectée.
+- FU1 : fils exacts BANK-206, BANK-213, BANK-175 et BANK-235 contrôlés ; seul le message initial du 14 septembre est visible, sans réponse ni FU1.
+- Deux boîtes : aucune réponse entrante associée à ces huit contacts dans Gmail ou Outlook ; les résultats Outlook visibles sont uniquement des messages sortants déjà confirmés pour certains contacts.
+- Actions dues : 4 ouvertures et 4 FU1 conservées avec échéance reportée au 18 septembre 2026 à 08:30 Europe/Paris.
+- Envois : 0 message, 0 relance, 0 invitation ; aucune réservation consommée.
+- Récupérations techniques : 1, après rendu incomplet du premier composeur ; les quatre composeurs ont ensuite été contrôlés et confirmés vides.
+- Résultat : `NO_NEW_EVENT_FOUR_OPENINGS_AND_FOUR_FU1_RETAINED_FOR_0830`.
+- Persistance : état `177242fac8e54d25f9a0e37ac8c14e80b101ff01` ; métriques `ab2409117cd64fb9209456f0a163d3c91f1b2d63`.
