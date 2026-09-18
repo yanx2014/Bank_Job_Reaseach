@@ -3780,3 +3780,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `4489157e0d65f01ebfed3fde1acc4453d1a2ba9f`.
+
+## Contrôle Gmail — 18 septembre 2026 à 06 h 15
+
+- Message `1a0b2b8bedd38b26` : message promotionnel indésirable usurpant l’identité de Doctolib pour proposer un prétendu kit Medicare depuis un domaine non officiel.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu ; le libellé Spam est conservé.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `a4025dbe9d41121891d9b82f66bef2f3619b8f11`.
