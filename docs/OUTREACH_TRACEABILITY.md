@@ -5072,3 +5072,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `d0cfa3b1e8fcbf9064dc689179f3312324809831`
 - Persistance métriques : `a5a2d958966a72732673d7c853d3bd09196756a9`
+
+## Événement Gmail 1a0b39b5dda2d75f
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b39b5dda2d75f:message_added`
+- Message / fil : `1a0b39b5dda2d75f` / `1a0b39b5dda2d75f`
+- Historique source : `9128661`
+- Historique après action Gmail : `9128736`
+- Expéditeur : `La Poste <laposte@info.laposte.fr>`
+- Objet : `Sécuriser la salle de bain, c'est protéger vos ainés`
+- Classification : `HORS_CAMPAGNE`
+- Motif : newsletter promotionnelle automatique consacrée aux services seniors et à l’installation d’une douche sécurisée, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b39b5dda2d75f|1a0b39b5dda2d75f`
+- Libellés avant : `CATEGORY_PROMOTIONS`, `UNREAD`, `INBOX`
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `3614c381788ca053ce487b65b1284483bdb57495`
+- Persistance métriques : `7bb987ba5f0519a2f4f7b0b4627d0b108306d1da`
