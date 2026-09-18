@@ -5358,3 +5358,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `cb5209e8e468155852cce390463785d746017179`.
 - Journal métrique : commit `cc54f0bcaf1c3198eca4659cfadc09ca6504e0f5`.
+
+## Événement Gmail HelloWork — 18 septembre 2026 à 13 h 32
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4485a67e338b:message_added`.
+- Message / fil : `1a0b4485a67e338b`.
+- Historique source : `9131048` ; historique après action : `9131156`.
+- Expéditeur : `Hellowork notifications <notification@emails.hellowork.com>`.
+- Objet : `Yann Emmanuel, Atexis recrute un Ingénieur IA H/F`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : alerte emploi HelloWork hors branche BPCE et sans relation avec un retour de campagne.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b4485a67e338b|1a0b4485a67e338b`.
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `87be410e52b0342728315327865d88a40c290443`.
+- Journal métrique : commit `e6bc175d2a93a56b5e3bc509eba2c372601df0a5`.
