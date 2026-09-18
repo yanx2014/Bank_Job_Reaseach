@@ -5422,3 +5422,11 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `1d81e768331b9045fcc4acd24e62e5ea458c9c1b`.
 - Journal métrique : commit `e5d2dfa4f66af6c18a3023eb6a2e4b5b4e700f21`.
+
+## LINKEDIN_FINAL_20260918_145522
+
+- Contrôle authentifié LinkedIn à 2026-09-18T14:55:22+02:00.
+- Projection complète : 7 FU1 dus (BANK-206, BANK-213, BANK-175, BANK-235, BANK-066, BANK-144, BANK-052) et 5 ouvertures (BANK-387, BANK-399, BANK-385, BANK-381, BANK-373).
+- Rihab BAKKALI KASMI observée comme nouvelle relation ; composeur exact vide. Aucune nouvelle réponse humaine de campagne visible.
+- Invitations : les profils BANK-295, BANK-314, BANK-331, BANK-337, BANK-343, BANK-352, BANK-358 et BANK-362 affichent l’action « Se connecter ». BANK-011, BANK-253, BANK-254, BANK-259 et BANK-302 sont déjà « En attente ». BANK-012 est déjà connecté. BANK-077, BANK-336, BANK-356 et BANK-372 restent ambigus et sont exclus. BANK-415 reste bloqué par l’exigence d’email LinkedIn sans adresse valide à utiliser.
+- Aucune communication externe exécutée : le navigateur impose une confirmation au moment de l’action pour messages et invitations. État et projection persistés dans les commits `0f3a2df405248ca83615535f10549f9ce47ad7ba` et `be727bf7a8c56e8dbde68b268bf9836060a02ef1`.
