@@ -4909,3 +4909,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `42e4d1dd6f274549dd5526b4f78d0942c532637f`
 - Persistance métriques : `2ba43578addd063ac4be919fa620612c371a0121`
+
+## Événement Gmail 1a0b33668d347c92
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b33668d347c92:message_added`
+- Message / fil : `1a0b33668d347c92` / `1a0b33668d347c92`
+- Historique source : `9127248`
+- Historique après action Gmail : `9127317`
+- Expéditeur : `"Jean & Jody" <momentum@libertywebi.com>`
+- Objet : `on s’appelle ?`
+- Classification : `HORS_CAMPAGNE`
+- Motif : email promotionnel automatique invitant à réserver un appel commercial Liberty Webi et consulter des replays, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b33668d347c92|1a0b33668d347c92`
+- Libellés avant : `UNREAD`, `CATEGORY_UPDATES`, `INBOX`
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `56a22f21468e50d768b90c96ade6b89dab2cfe50`
+- Persistance métriques : `4f18f852fb5477134bf9de4ce68889678ed4408b`
