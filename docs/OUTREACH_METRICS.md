@@ -3945,3 +3945,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `3614c381788ca053ce487b65b1284483bdb57495`.
+
+## Contrôle Gmail — 18 septembre 2026 à 10 h 27
+
+- Message `1a0b3a0b94a3aa65` : notification promotionnelle automatique Uber Eats recommandant des restaurants proches.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `5ac3650cb1fe68c496bb2c547ddd0b958c288f1c`.
