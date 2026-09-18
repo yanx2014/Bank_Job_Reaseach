@@ -1,5 +1,5 @@
 {
-  "version": "2.2",
+  "version": "2.3",
   "updated_on": "2026-09-18",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "execution_amendment_file": "docs/FOLLOWUP_EXECUTION_AMENDMENT_2026-09-17.md",
@@ -69,7 +69,9 @@
       "daily_cap": 40,
       "final_batch_additional_quota": false,
       "overflow": "NEXT_BATCH_IDEMPOTENT"
-    }
+    },
+    "manual_message_after_contact_reply_stops_followups": true,
+    "unfavorable_reply_behavior": "ONE_VALIDATED_COURTESY_THEN_NO_FOLLOWUP"
   },
   "priority": [
     "human_replies_and_interviews",
@@ -139,5 +141,16 @@
     "live_linkedin_browser_tested_in_this_correction": false,
     "autonomous_send_end_to_end_verified": false,
     "note": "No authenticated LinkedIn browser was available for an end-to-end send test during this interactive correction. The scheduled run must verify its actual tools, preserve real confirmation requirements and report any blocker. An enabled automation is not a proof of sending."
+  },
+  "daily_cutoffs": {
+    "timezone": "Europe/Paris",
+    "outreach_cutoff_inclusive": "17:30",
+    "reply_cutoff_inclusive": "18:00",
+    "no_outbound_at_or_after_reply_cutoff": true,
+    "deferred_queue_file": "config/campaign_runtime_state.json",
+    "deferred_queue_name": "pending_next_day_outbound",
+    "resume_batch": "08:30",
+    "preserve_original_due_at_and_priority": true,
+    "replies_excluded_from_daily_message_quota": true
   }
 }
