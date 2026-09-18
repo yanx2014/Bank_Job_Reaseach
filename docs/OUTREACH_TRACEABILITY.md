@@ -4946,3 +4946,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Réponse humaine : aucune. Courtoisie ou message envoyé : aucun. Action manuelle créée : aucune.
 - Persistance d’état : `6b5ec921aba8c4da02cffe50f6cc97a6a17802ac`
 - Persistance métriques : `28eb65f59c618525797120f9d2603e7fea3c0a0b`
+
+## Contrôle LinkedIn 2026-09-18T08:59:42+02:00
+
+- Capacité réelle : navigateur LinkedIn authentifié, lecture des relations et de la messagerie disponible ; envoi soumis à une confirmation obligatoire au moment de l’action.
+- Relations récentes : Zakaria El Jedoui, Raphael Samama, Omayma BEN ABOUBOU et Melika KHELIL restent les quatre acceptations de campagne les plus récentes ; aucune nouvelle acceptation de campagne. Mohamed Bellahcene est observé mais reste hors registre de campagne.
+- Boîte LinkedIn : aucune nouvelle réponse humaine ou proposition d’entretien ; un seul non-lu sponsorisé, exclu.
+- Gmail : recherche complète des adresses enregistrées des huit contacts, 0 message entrant.
+- Outlook : contrôle des messages reçus le 18 septembre après une reprise sur limitation transitoire ; 3 messages, tous hors campagne, 0 correspondant aux huit contacts.
+- Ouvertures dues, relations de premier niveau et composeurs vides confirmés : `BANK-381`, `BANK-373`, `BANK-385`, `BANK-399`.
+- FU1 dues, fils exacts avec un seul événement initial de Yann et aucune réponse/FU1 : `BANK-206`, `BANK-213`, `BANK-175`, `BANK-235`.
+- Clés d’idempotence d’ouverture : `BANK-381|linkedin|initial_linkedin_message|new:ACoAAEF41tEBnXf9bh1YeQ0FD96XlNWLzzGrfic`, `BANK-373|linkedin|initial_linkedin_message|new:ACoAAA77d8sBib3grflQbl1HSsXU3sujwvegvBo`, `BANK-385|linkedin|initial_linkedin_message|new:ACoAAA5XML8BXQRdNuRfaQJM2YDWN7UFi5Cnduw`, `BANK-399|linkedin|initial_linkedin_message|new:ACoAAAXqGVwB0iaPRSxC1NBnezkVOX_Q1UZ3SRQ`.
+- Clés d’idempotence FU1 : `BANK-206|linkedin|follow_up_1|2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==`, `BANK-213|linkedin|follow_up_1|2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==`, `BANK-175|linkedin|follow_up_1|2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==`, `BANK-235|linkedin|follow_up_1|2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==`.
+- Statut des 8 actions : `AWAITING_REQUIRED_TOOL_CONFIRMATION` ; messages exacts conservés dans l’état, aucun texte saisi, aucun envoi tenté, aucun bouton Envoyer activé.
+- Invitations : aucune, conformément à l’interdiction de nouvelle invitation après le 17 septembre à 17 h 30.
+- Envois confirmés : 0.
+- Persistance d’état : `ae342cc048f05eea506074f34904aed90c93cbef`.
+- Persistance métriques : `5a86088a5c066ec92a7314b05d53417cb458f3a9`.
