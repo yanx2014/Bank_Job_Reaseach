@@ -5783,3 +5783,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `f6026b9da9744ca31f733be6a6bdc1090fce8dc2`.
 - Métriques consolidées : commit `e58edd5860fac126a124d3ff369755b0168fc7e2`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T20:46:17+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5d4115875d2f:message_added` — message et fil `1a0b5d4115875d2f` — observation `2026-09-18T18:43:39.771774Z` — historique source `9134055`.
+- Expéditeur réel : `"🚚 UPS Livraison" <lebPZIII@rcrnw0iv.us>` ; objet : `📬 Votre colis est en attente depuis 48h`.
+- Classement : `HORS_CAMPAGNE` ; courriel indésirable usurpant UPS et pointant vers un domaine non officiel, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; classement `SPAM` conservé ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `SPAM` ; historique post-action `9134078`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5d4115875d2f|1a0b5d4115875d2f`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `d9128bc2024b9a01571ed662619e76af203afd96`.
+- Métriques consolidées : commit `f9cfe7d0b766fc3a60dc8aa3a79e6390aeb21d58`.
