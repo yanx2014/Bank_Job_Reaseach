@@ -4716,3 +4716,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `efef23fdc45fc515bfa430ed22ed4ed00310b3b5`
 - Persistance métriques : `c139f586573708bff918d2e1ebc3bbb72d58cc05`
+
+
+## Événement Gmail 1a0b29d9f33097e9
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b29d9f33097e9:message_added`
+- Message / fil : `1a0b29d9f33097e9` / `1a0b29d9f33097e9`
+- Historique source : `9126345`
+- Expéditeur : `Ai Everything Abu Dhabi <newsletter@event.aieverythingglobal.com>`
+- Objet : `World’s Largest AI-First Expo & Summit Puts Abu Dhabi at the Centre of AI`
+- Classification : `HORS_CAMPAGNE`
+- Motif : newsletter promotionnelle automatique consacrée à un événement sur l’intelligence artificielle à Abu Dhabi, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b29d9f33097e9|1a0b29d9f33097e9`
+- Libellés avant : `UNREAD`, `CATEGORY_PROMOTIONS`, `SPAM`
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `SPAM`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `5756010e3c614f168114db590f38572ff0c5d858`
+- Persistance métriques : `e7ae2eb086357692de2137a437a3bd6c790a0482`
