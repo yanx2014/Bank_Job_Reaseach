@@ -41674,7 +41674,7 @@
     "timezone": "Europe/Paris",
     "status": "COMPLETED_DAILY_CAP_REACHED",
     "daily_cap": 100,
-    "confirmed_this_batch": 36,
+    "confirmed_this_batch": 37,
     "confirmed_today_after_batch": 100,
     "results": [
       {
@@ -41682,6 +41682,12 @@
         "status": "SENT_CONFIRMED",
         "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxAAAAA",
         "fu2_due_at": "2026-09-22T14:48:30+02:00"
+      },
+      {
+        "id": "BANK-032",
+        "status": "SENT_CONFIRMED_AFTER_UNCERTAIN_RECONCILIATION",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxBAAAA",
+        "fu2_due_at": "2026-09-22T14:48:59+02:00"
       },
       {
         "id": "BANK-033",
