@@ -3867,3 +3867,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `56a22f21468e50d768b90c96ade6b89dab2cfe50`.
+
+## Contrôle Gmail — 18 septembre 2026 à 08 h 54
+
+- Message `1a0b3474bdc5a720` : réponse automatique d’absence d’Antoine Delestre (BANK-146), retour après le 22 septembre 2026.
+- Classification : `ABSENCE_AUTOMATIQUE` avec redirections opérationnelles automatiques.
+- Action Gmail confirmée : libellés `Campagne/Absence automatique` et `Campagne/Redirection` appliqués ; message marqué comme lu.
+- Effet campagne : FU2 suspendue jusqu’au 23 septembre 2026 à 08 h 49 ; aucune réponse humaine, aucun arrêt terminal et aucun nouveau contact des personnes citées.
+- Envoi effectué par cette routine : aucun.
+- État consolidé : commit `6b5ec921aba8c4da02cffe50f6cc97a6a17802ac`.
