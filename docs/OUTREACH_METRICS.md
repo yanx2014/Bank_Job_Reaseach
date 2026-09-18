@@ -3721,3 +3721,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Report : arrêt quotidien après 17 h 30 ; 8 actions restent `DEFERRED_TO_NEXT_DAY_0830`.
 - Envois confirmés : 0 message, 0 relance, 0 invitation.
 - État consolidé : commit `45fd293bd84780f280b63aac328d4c48dffed9b3`.
+
+
+## Contrôle Gmail — 18 septembre 2026 à 02 h 13
+
+- Message `1a0b1dc6adb47593` : notification automatique personnelle de l’Assurance Maladie concernant une information de paiement.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `14120e6c87e4e997f20896916aab2915a5cc72b1`.
