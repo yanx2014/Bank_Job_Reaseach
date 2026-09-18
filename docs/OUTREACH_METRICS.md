@@ -3929,3 +3929,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `798099bf33edf0dfc4c7a3ff9f22ea6c6e3f85aa`.
+
+## Contrôle Gmail — 18 septembre 2026 à 10 h 16
+
+- Message `1a0b39634e2052eb` : newsletter promotionnelle automatique FlixBus offrant 15 % sur un prochain voyage.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `d0cfa3b1e8fcbf9064dc689179f3312324809831`.
