@@ -4821,3 +4821,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `07d97caf452a4524f0c0db12959f60f6ab1889ab`
 - Persistance métriques : `95a9bf72e202c5576a5ca3edfc12dd92d4cf6f70`
+
+## Contrôle LinkedIn 2026-09-18 07:23 Europe/Paris
+
+- Mode : lecture et rapprochement authentifiés avant le créneau d’action de 08:30 ; aucune action externe effectuée.
+- Capacité : accès réel aux relations et à la messagerie LinkedIn confirmé.
+- Relations récentes : aucune nouvelle acceptation de campagne après BANK-399 ; BANK-381, BANK-373, BANK-385 et BANK-399 restent les quatre ouvertures non envoyées. Mohamed Bellahcene reste hors campagne.
+- Messagerie : aucune nouvelle réponse humaine ni proposition d’entretien de campagne ; le seul non-lu visible reste un message sponsorisé hors campagne.
+- FU1 : fils exacts BANK-206, BANK-213, BANK-175 et BANK-235 contrôlés ; seul le message initial du 14 septembre est visible, sans réponse ni FU1.
+- Ouvertures : relations de premier niveau reconfirmées. Les preuves de composeurs vides du contrôle de 06:19 sont conservées ; les routes de composition n’ont pas exposé le panneau cible durant ce passage, donc une revalidation exacte reste obligatoire à 08:30 avant tout envoi.
+- Deux boîtes : Gmail ne contient aucune réponse humaine entrante associée à ces huit contacts ; Outlook ne contient aucun message reçu le 18 septembre. Les résultats Gmail visibles sont des rebonds permanents déjà classés.
+- Actions dues : 4 ouvertures et 4 FU1 conservées avec échéance reportée au 18 septembre 2026 à 08:30 Europe/Paris.
+- Envois : 0 message, 0 relance, 0 invitation ; aucune réservation consommée.
+- Récupérations techniques : 1 attente bornée après limitation transitoire Outlook, puis recherche terminée sans nouveau message.
+- Résultat : `NO_NEW_EVENT_FOUR_OPENINGS_AND_FOUR_FU1_RETAINED_FOR_0830`.
+- Persistance : état `05cd76c6366205ceefba7ebed7d2fc3fac95b6e1` ; métriques `a7e3e57fd5ce099173c0815ad89679e0087c53a9`.
+
