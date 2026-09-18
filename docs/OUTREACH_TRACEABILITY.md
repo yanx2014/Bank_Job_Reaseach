@@ -5326,3 +5326,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `d4bd642d6f3c50580a5d767f6cfc4e20de2b38f9`.
 - Journal métrique : commit `96b0438fdfa50ce16cce06ee10c82859437fe1bd`.
+
+## Événement Gmail Deliveroo — 18 septembre 2026 à 13 h 15
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b43a16d693bcf:message_added`.
+- Message / fil : `1a0b43a16d693bcf`.
+- Historique source : `9130874` ; historique après action : `9130948`.
+- Expéditeur : `Deliveroo <hello@announcements.deliveroo.com>`.
+- Objet : `👀 Toujours pas profité de vos 7 x 7 € ?`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : newsletter promotionnelle proposant sept réductions de 7 €, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b43a16d693bcf|1a0b43a16d693bcf`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `5f68ba9d71286f1ec021688d77ac5a747cb976ae`.
+- Journal métrique : commit `1c63e948bf741d246b86d37e88196319dafa405a`.
