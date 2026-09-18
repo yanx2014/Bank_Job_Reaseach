@@ -4289,3 +4289,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `bbcfc0f264879c544de429dd07461633947b6ae4`.
+
+## Contrôle Gmail — 18 septembre 2026 à 18 h 36
+
+- Message `1a0b5601e73a1356` : newsletter promotionnelle Omio proposant 10 % de réduction sur des voyages de fin d’été.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `7253b28eac06a2727576c3e4a068591266547f13`.
