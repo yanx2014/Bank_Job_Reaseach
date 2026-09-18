@@ -5662,3 +5662,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun effet sur les séquences, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `02d8796c15a946258b2431f2dbe0de5c3a68db8b`.
 - Métriques consolidées : commit `e658cc12f2ff99c64b673c3e22512d6edb3ce5a5`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T18:33:37+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b55d5dcb3da50:message_added` — message et fil `1a0b55d5dcb3da50` — observation `2026-09-18T16:33:17.655200Z` — historique source `9132991`.
+- Expéditeur réel : `leboncoin <info@news.leboncoin.fr>` ; objet : `↘️ Les baisses de prix de la semaine en Décoration et Jeux & jouets`.
+- Classement : `HORS_CAMPAGNE` ; alerte automatique de baisses de prix sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9133064`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b55d5dcb3da50|1a0b55d5dcb3da50`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `720ef6b48b68ea4461fda9fa361bc90f8ce21f95`.
+- Métriques consolidées : commit `be6d8161a037f58261d68a774e6969ebf64e93cd`.
