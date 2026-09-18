@@ -4349,3 +4349,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `57d14f0fc67f3028b936c0f2016fa555c06e7bc5`.
+
+## Contrôle Gmail — 18 septembre 2026 à 20 h 14
+
+- Message `1a0b5b59cfd271e6` : courriel promotionnel Uber Eats recommandant des produits Franprix avec frais de livraison réduits.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `d6de1276ced80ab65a918513d202b156819f7e30`.
