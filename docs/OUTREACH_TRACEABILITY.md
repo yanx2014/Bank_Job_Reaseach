@@ -5480,3 +5480,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Courtoisie : `BANK-078|email|refusal_thanks|1a0a9893b2c280d9` mise en file `PENDING` avec le modèle actuel ; aucun envoi par cette routine.
 - État : commit `26ba609549facb8735a1a3875cc0dc133f8c9963`.
 - Journal métrique : commit `14a1f35fce1321da3731cac85a9e8473835ae6f1`.
+
+
+## Événement Gmail Semrush — 18 septembre 2026 à 16 h 18
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4e22a51a1751:message_added`.
+- Message / fil : `1a0b4e22a51a1751`.
+- Historique source : `9131831` ; historique après action : `9131896`.
+- Expéditeur : `Semrush <news@team.semrush.com>`.
+- Objet : `Webinar: Improve brand visibility across AI-powered search`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : invitation promotionnelle à un webinaire Adobe sur la visibilité des marques dans la recherche assistée par IA, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b4e22a51a1751|1a0b4e22a51a1751`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `530d37d1a2f1db738ebfaa2147ca00bffb4cabcd`.
+- Journal métrique : commit `c4585738b9fe87ea5364733b167a9bca672befad`.
