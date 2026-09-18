@@ -1443,23 +1443,14 @@
     "result": "DAILY_CAPS_FILLED_50_GMAIL_50_OUTLOOK"
   },
   "email_followup_last_action": {
-    "action": "SEND_FU1_BATCH_COMPLETE",
-    "checked_at": "2026-09-16T16:06:21+02:00",
-    "completed_contact_ids": [
-      "BANK-021",
-      "BANK-022",
-      "BANK-024",
-      "BANK-025",
-      "BANK-028",
-      "BANK-029"
-    ],
-    "contact_id": "BANK-029",
-    "external_messages_sent": 6,
-    "message_id": "1a0aa8a3c92ec3fa",
-    "recipient": "aurelie.burfin@bnpparibas.com",
-    "sent_folder_confirmed": true,
+    "action": "SEND_FU1",
+    "checked_at": "2026-09-18T08:44:40+02:00",
+    "contact_id": "BANK-056",
+    "recipient": "nicolas.oliveros@bnpparibas.com",
+    "message_id": "1a0b34288098fdd7",
+    "thread_id": "1a0a0469a1da760b",
     "status": "SENT_CONFIRMED",
-    "thread_id": "1a094d0c02faaa32"
+    "sent_folder_confirmed": true
   },
   "email_followups_last_check": {
     "checked_at": "2026-09-17T21:26:19+02:00",
@@ -28780,13 +28771,13 @@
       "contact_id": "BANK-056",
       "due_at": "2026-09-16T16:16:16+02:00",
       "email": "nicolas.oliveros@bnpparibas.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-056|gmail|follow_up_1|1a0a0469a1da760b|nicolas.oliveros@bnpparibas.com",
       "name": "Nicolas Oliveros",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a0469a1da760b",
       "source_sent_at": "2026-09-14T07:16:16-07:00",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a0469a1da760b",
       "variable2": "Nicolas",
@@ -28821,8 +28812,18 @@
       "defer_reason": "AFTER_DAILY_OUTBOUND_CUTOFF",
       "pre_reservation_status": "OVERDUE_DEFERRED_AFTER_DAILY_CUTOFF",
       "reserved_at": "2026-09-18T08:44:34+02:00",
-      "lease_expires_at": "2026-09-18T08:59:35+02:00",
-      "last_revalidated_at": "2026-09-18T08:44:34+02:00"
+      "lease_expires_at": null,
+      "last_revalidated_at": "2026-09-18T08:44:34+02:00",
+      "sent_at": "2026-09-18T08:44:37+02:00",
+      "sent_message_id": "1a0b34288098fdd7",
+      "sent_folder_confirmed": true,
+      "proof": {
+        "provider": "gmail",
+        "label": "SENT",
+        "message_id": "1a0b34288098fdd7",
+        "thread_id": "1a0a0469a1da760b",
+        "verified_at": "2026-09-18T08:44:40+02:00"
+      }
     },
     {
       "channel": "gmail",
@@ -32027,6 +32028,39 @@
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
       }
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-056",
+      "due_at": "2026-09-22T08:44:37+02:00",
+      "email": "nicolas.oliveros@bnpparibas.com",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-056|gmail|follow_up_2|1a0a0469a1da760b|nicolas.oliveros@bnpparibas.com",
+      "name": "Nicolas Oliveros",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0b34288098fdd7",
+      "source_sent_at": "2026-09-18T08:44:37+02:00",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a0a0469a1da760b",
+      "variable2": "Nicolas",
+      "variable3": "la donnée et le reporting de risque",
+      "requires_provider_reconciliation_before_send": true,
+      "requires_linkedin_recheck_before_send": true,
+      "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
+      "discovered_at": "2026-09-18T08:44:40+02:00",
+      "provider_reconciliation": {
+        "checked_at": null,
+        "human_reply_found": null,
+        "original_send_confirmed_in_state": true,
+        "sent_folder_recheck_required_before_send": true
+      },
+      "registry_validation": {
+        "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
+        "contact_present": true,
+        "path": "data/contacts_bancaires.csv",
+        "row_count": 500
+      }
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -32346,7 +32380,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T08:44:35+02:00",
+  "updated_at": "2026-09-18T08:44:40+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
@@ -32380,6 +32414,14 @@
       "contact_id": "BANK-056",
       "idempotency_key": "BANK-056|gmail|follow_up_1|1a0a0469a1da760b|nicolas.oliveros@bnpparibas.com",
       "event": "RESERVED"
+    },
+    {
+      "at": "2026-09-18T08:44:40+02:00",
+      "contact_id": "BANK-056",
+      "idempotency_key": "BANK-056|gmail|follow_up_1|1a0a0469a1da760b|nicolas.oliveros@bnpparibas.com",
+      "event": "SENT_CONFIRMED",
+      "message_id": "1a0b34288098fdd7",
+      "fu2_due_at": "2026-09-22T08:44:37+02:00"
     }
   ]
 }
