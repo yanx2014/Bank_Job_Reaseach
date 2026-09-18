@@ -165,7 +165,7 @@
   "cursors": {
     "gmail_last_processed_history_id": "9128782",
     "gmail_last_processed_message_id": "1a0b3a0b94a3aa65",
-    "linkedin_last_reconciled_at": "2026-09-18T08:59:42+02:00",
+    "linkedin_last_reconciled_at": "2026-09-18T10:40:15+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEIAAAA",
     "outlook_last_processed_received_at": "2026-09-18T07:46:49Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw5AAAA",
@@ -24355,9 +24355,9 @@
       "campaign_human_replies_confirmed": 0,
       "campaign_initial_messages_confirmed": 0,
       "captcha_or_platform_warning": false,
-      "checked_at": "2026-09-18T07:23:33+02:00",
-      "deferred_initial_messages": 4,
-      "deferred_followups": 4,
+      "checked_at": "2026-09-18T10:40:15+02:00",
+      "deferred_initial_messages": 0,
+      "deferred_followups": 0,
       "external_actions_taken": 0,
       "linkedin_invitations_confirmed_today": 0,
       "new_campaign_connections_today": 0,
@@ -24370,7 +24370,7 @@
       "pending_overdue_initial_messages": 4,
       "pending_ready_invitations": 0,
       "waiting_minimum_delay": 0,
-      "technical_recoveries": 1
+      "technical_recoveries": 2
     },
     "daily_send_totals": {
       "2026-09-16": {
@@ -24558,15 +24558,10 @@
     ],
     "interactive_preflight_last": {
       "authenticated": true,
-      "blocker": "BEFORE_NEXT_AUTHORIZED_ACTION_AT_0830",
-      "checked_at": "2026-09-18T06:19:03+02:00",
-      "confirmation_required": false,
-      "deferred_initial_contact_ids": [
-        "BANK-381",
-        "BANK-373",
-        "BANK-385",
-        "BANK-399"
-      ],
+      "blocker": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+      "checked_at": "2026-09-18T10:40:15+02:00",
+      "confirmation_required": true,
+      "deferred_initial_contact_ids": [],
       "due_followup_contact_ids": [
         "BANK-206",
         "BANK-213",
@@ -24574,7 +24569,7 @@
         "BANK-235"
       ],
       "due_followups_found": 4,
-      "due_followups_status": "DEFERRED_TO_NEXT_DAY_0830",
+      "due_followups_status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
       "due_initial_contact_ids": [
         "BANK-381",
         "BANK-373",
@@ -24588,18 +24583,19 @@
       "invitation_candidate_contact_ids": [],
       "invitation_candidates_retained": 0,
       "invitations_sent_by_this_execution": 0,
-      "mode": "AUTHENTICATED_READ_RECONCILE_BEFORE_ACTION_WINDOW",
+      "mode": "AUTHENTICATED_READ_RECONCILE_NO_SEND_WITHOUT_ACTION_TIME_CONFIRMATION",
       "new_acceptance_contact_ids": [],
       "new_acceptances": 0,
       "new_human_refusals": 0,
       "new_human_replies": 0,
       "new_non_campaign_connections": 0,
       "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
+      "amendment_sha": "276184686f7fb0f58692f8a4b4616ec92850a25d",
       "policy_version": "2.0",
-      "provider_evidence": "Relations LinkedIn, boîte de réception, quatre fils FU1 exacts, quatre composeurs d’ouverture et recherches Gmail/Outlook vérifiés ; aucune réponse entrante ni doublon d’envoi LinkedIn.",
-      "result": "NO_NEW_EVENT_AND_EIGHT_ACTIONS_RETAINED_UNTIL_0830",
-      "trace_id": "LINKEDIN_CONTROL_20260918_061903",
-      "technical_recoveries": 1
+      "provider_evidence": "Relations LinkedIn et boîte de réception contrôlées ; quatre fils FU1 exacts revalidés ; composeur Zakaria exact revalidé ; trois autres composeurs conservent leur contrôle exact de 08:59 après délai d’attente technique ; Gmail et Outlook sans entrant correspondant.",
+      "result": "NO_NEW_EVENT_AND_EIGHT_ACTIONS_RETAINED_AWAITING_CONFIRMATION",
+      "trace_id": "LINKEDIN_CONTROL_20260918_104015",
+      "technical_recoveries": 2
     },
     "interactive_send_session": {
       "completed_at": "2026-09-16T10:15:35+02:00",
@@ -25846,11 +25842,11 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-18T08:59:42+02:00",
-    "last_preflight_result": "EIGHT_ACTIONS_ELIGIBLE_BUT_TOOL_CONFIRMATION_REQUIRED",
-    "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+    "last_preflight_at": "2026-09-18T10:40:15+02:00",
+    "last_preflight_result": "NO_NEW_EVENT_AND_EIGHT_ACTIONS_RETAINED_AWAITING_CONFIRMATION",
+    "last_reconciled_at": "2026-09-18T10:40:15+02:00",
     "last_reconciliation": {
-      "checked_at": "2026-09-18T08:59:42+02:00",
+      "checked_at": "2026-09-18T10:40:15+02:00",
       "daily_cutoff_applied": false,
       "prior_day_deferral_applied": false,
       "deferred_followups": 0,
@@ -25864,12 +25860,12 @@
       "actions_due": 8,
       "actions_awaiting_required_tool_confirmation": 8,
       "duplicates_avoided": 8,
-      "proof": "Session LinkedIn authentifiée. Relations triées par ajouts récents : aucune nouvelle acceptation de campagne au-delà de Zakaria, Raphael, Omayma et Melika ; Mohamed Bellahcene reste hors campagne. Boîte de réception : aucun nouveau message humain de campagne, seulement un message sponsorisé non lu. Composeurs exacts des quatre ouvertures vides. Les quatre fils FU1 exacts contiennent uniquement le message initial. Gmail : zéro message entrant correspondant ; Outlook : trois messages du 18 septembre, tous hors campagne et aucun des huit contacts.",
-      "result": "EIGHT_ACTIONS_READY_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-      "technical_recoveries": 1
+      "proof": "Session LinkedIn authentifiée. Relations triées par ajouts récents : aucune nouvelle acceptation de campagne au-delà de Zakaria, Raphael, Omayma et Melika ; Mohamed Bellahcene reste hors campagne. Boîte de réception : aucun nouveau message humain de campagne, seulement un message sponsorisé non lu. Les quatre fils FU1 exacts contiennent uniquement le message initial. Composeur exact Zakaria vide ; pour Omayma, Melika et Raphael, le contrôle exact précédent de 08:59 est conservé après un délai d’attente technique lors de la relecture, sans saisie ni envoi. Gmail et Outlook : aucun entrant correspondant aux huit contacts.",
+      "result": "EIGHT_ACTIONS_RETAINED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+      "technical_recoveries": 2
     },
     "last_scheduled_control": {
-      "checked_at": "2026-09-18T08:59:42+02:00",
+      "checked_at": "2026-09-18T10:40:15+02:00",
       "authenticated": true,
       "new_human_replies": 0,
       "new_acceptances": 0,
@@ -25879,7 +25875,7 @@
       "deferred_followups": 0,
       "awaiting_required_tool_confirmation": 8,
       "external_actions_taken": 0,
-      "next_authorized_action_at": "2026-09-18T08:59:42+02:00",
+      "next_authorized_action_at": "2026-09-18T10:40:15+02:00",
       "result": "AWAITING_REQUIRED_TOOL_CONFIRMATION_FOR_EIGHT_ACTIONS"
     },
     "non_campaign_connections_observed": [
@@ -25935,8 +25931,8 @@
         "prepared_message": "Bonjour Anouar,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T08:59:42+02:00",
-          "evidence": "Fil exact : un seul événement, message initial de Yann-Emmanuel à 16:32 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail : aucune réponse entrante associée ; Outlook : aucun message entrant correspondant le 18 septembre.",
+          "checked_at": "2026-09-18T10:40:15+02:00",
+          "evidence": "Fil exact : un seul message initial de Yann-Emmanuel à 16:32 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail et Outlook : aucun entrant correspondant depuis le 14 septembre.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "gmail_incoming_reply_found": false,
@@ -25952,7 +25948,7 @@
         "variable2": "Anouar",
         "variable3": "la donnée et le reporting de risque",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "last_reconciled_at": "2026-09-18T10:40:15+02:00",
         "required_confirmation": {
           "required": true,
           "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
@@ -25973,8 +25969,8 @@
         "prepared_message": "Bonjour Divyanshu,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T08:59:42+02:00",
-          "evidence": "Fil exact : un seul événement, message initial de Yann-Emmanuel à 16:33 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail : aucune réponse entrante associée ; Outlook : aucun message entrant correspondant le 18 septembre.",
+          "checked_at": "2026-09-18T10:40:15+02:00",
+          "evidence": "Fil exact : un seul message initial de Yann-Emmanuel à 16:33 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail et Outlook : aucun entrant correspondant depuis le 14 septembre.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "gmail_incoming_reply_found": false,
@@ -25990,7 +25986,7 @@
         "variable2": "Divyanshu",
         "variable3": "la transformation des processus bancaires",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "last_reconciled_at": "2026-09-18T10:40:15+02:00",
         "required_confirmation": {
           "required": true,
           "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
@@ -26011,8 +26007,8 @@
         "prepared_message": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T08:59:42+02:00",
-          "evidence": "Fil exact : un seul événement, message initial de Yann-Emmanuel à 17:01 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail : aucune réponse entrante associée ; Outlook : aucun message entrant correspondant le 18 septembre.",
+          "checked_at": "2026-09-18T10:40:15+02:00",
+          "evidence": "Fil exact : un seul message initial de Yann-Emmanuel à 17:01 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail et Outlook : aucun entrant correspondant depuis le 14 septembre.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "gmail_incoming_reply_found": false,
@@ -26028,7 +26024,7 @@
         "variable2": "Mohamed",
         "variable3": "la donnée et le reporting de risque",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "last_reconciled_at": "2026-09-18T10:40:15+02:00",
         "required_confirmation": {
           "required": true,
           "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
@@ -26049,8 +26045,8 @@
         "prepared_message": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
         "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T08:59:42+02:00",
-          "evidence": "Fil exact : un seul événement, message initial de Yann-Emmanuel à 17:02 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail : aucune réponse entrante associée ; Outlook : aucun message entrant correspondant le 18 septembre.",
+          "checked_at": "2026-09-18T10:40:15+02:00",
+          "evidence": "Fil exact : un seul message initial de Yann-Emmanuel à 17:02 le 14 septembre ; aucune réponse humaine et aucune FU1. Gmail et Outlook : aucun entrant correspondant depuis le 14 septembre.",
           "existing_followup_after_source": false,
           "human_reply_after_source": false,
           "gmail_incoming_reply_found": false,
@@ -26066,7 +26062,7 @@
         "variable2": "Sonia",
         "variable3": "la donnée et le reporting de risque",
         "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "last_reconciled_at": "2026-09-18T10:40:15+02:00",
         "required_confirmation": {
           "required": true,
           "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
@@ -26344,6 +26340,16 @@
           "prepared_not_typed": true,
           "send_not_clicked": true,
           "recorded_at": "2026-09-18T08:59:42+02:00"
+        },
+        "current_run_recheck": {
+          "checked_at": "2026-09-18T10:40:15+02:00",
+          "relation_first_degree_confirmed": true,
+          "inbox_conversation_not_listed": true,
+          "gmail_incoming_reply_found": false,
+          "outlook_incoming_reply_found": false,
+          "exact_compose_recheck": "TECHNICAL_TIMEOUT_AFTER_PRIOR_CONFIRMED_EMPTY_CHECK",
+          "prior_exact_check_retained_at": "2026-09-18T08:59:42+02:00",
+          "external_action_taken": false
         }
       },
       {
@@ -26400,6 +26406,16 @@
           "prepared_not_typed": true,
           "send_not_clicked": true,
           "recorded_at": "2026-09-18T08:59:42+02:00"
+        },
+        "current_run_recheck": {
+          "checked_at": "2026-09-18T10:40:15+02:00",
+          "relation_first_degree_confirmed": true,
+          "inbox_conversation_not_listed": true,
+          "gmail_incoming_reply_found": false,
+          "outlook_incoming_reply_found": false,
+          "exact_compose_recheck": "TECHNICAL_TIMEOUT_AFTER_PRIOR_CONFIRMED_EMPTY_CHECK",
+          "prior_exact_check_retained_at": "2026-09-18T08:59:42+02:00",
+          "external_action_taken": false
         }
       },
       {
@@ -26456,6 +26472,16 @@
           "prepared_not_typed": true,
           "send_not_clicked": true,
           "recorded_at": "2026-09-18T08:59:42+02:00"
+        },
+        "current_run_recheck": {
+          "checked_at": "2026-09-18T10:40:15+02:00",
+          "relation_first_degree_confirmed": true,
+          "inbox_conversation_not_listed": true,
+          "gmail_incoming_reply_found": false,
+          "outlook_incoming_reply_found": false,
+          "exact_compose_recheck": "TECHNICAL_TIMEOUT_AFTER_PRIOR_CONFIRMED_EMPTY_CHECK",
+          "prior_exact_check_retained_at": "2026-09-18T08:59:42+02:00",
+          "external_action_taken": false
         }
       },
       {
@@ -26494,10 +26520,10 @@
           "no_human_reply": true,
           "no_initial_message": true
         },
-        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "last_reconciled_at": "2026-09-18T10:40:15+02:00",
         "provider_reconciliation": {
-          "checked_at": "2026-09-18T08:59:42+02:00",
-          "evidence": "Relation de premier niveau confirmée dans Relations triées par ajouts récents ; composeur exact vide, aucun événement de fil, bouton Envoyer désactivé. Gmail : aucune réponse entrante depuis le 14 septembre ; Outlook : aucun message entrant correspondant le 18 septembre.",
+          "checked_at": "2026-09-18T10:40:15+02:00",
+          "evidence": "Relation de premier niveau confirmée dans Relations triées par ajouts récents ; composeur exact Zakaria vide, aucun événement de fil et bouton Envoyer désactivé. Gmail et Outlook : aucun entrant correspondant depuis le 14 septembre.",
           "existing_initial_message": false,
           "human_reply_present": false,
           "gmail_incoming_reply_found": false,
@@ -26747,7 +26773,10 @@
         "outlook_matching_inbound_messages": 0,
         "relations_rechecked": true,
         "exact_threads_rechecked": true,
-        "duplicates_found": 0
+        "duplicates_found": 0,
+        "current_rechecked_at": "2026-09-18T10:40:15+02:00",
+        "technical_recoveries": 2,
+        "partial_compose_recheck_preserved_prior_proof": true
       },
       "external_action_taken": false,
       "messages_typed": false,
@@ -34410,7 +34439,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T10:46:24+02:00",
+  "updated_at": "2026-09-18T10:40:15+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
