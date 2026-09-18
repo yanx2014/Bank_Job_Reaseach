@@ -4219,3 +4219,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `2942b90a7689e0a33eb8ce3ebe721512731c4e85`.
+
+## Contrôle Gmail — 18 septembre 2026 à 17 h 43
+
+- Message `1a0b52f867860053` : courriel frauduleux usurpant Lidl et promettant un coffret d’outils Makita, déjà classé comme spam par Gmail.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu ; le statut spam a été conservé.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `c14ad48f297efd38f5ec476b108220c91de914ce`.
