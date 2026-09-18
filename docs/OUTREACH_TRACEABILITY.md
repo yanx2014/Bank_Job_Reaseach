@@ -5390,3 +5390,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `b4a965680f13d4012ec071e3d8eaa2a40906a514`.
 - Journal métrique : commit `423bc4cdf5090c74262c9dae8317a1c2f72e4666`.
+
+## Événement Gmail SeLoger — 18 septembre 2026 à 14 h 42
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b489c0c55ab57:message_added`.
+- Message / fil : `1a0b489c0c55ab57`.
+- Historique source : `9131297` ; historique après action : `9131369`.
+- Expéditeur : `SeLoger <annonces@alertes.seloger.com>`.
+- Objet : `1 nouvelle annonce : Hauts-de-Seine`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : alerte immobilière automatique, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b489c0c55ab57|1a0b489c0c55ab57`.
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `6aad93a1efcd8100014545af54221a6ccc1a614c`.
+- Journal métrique : commit `bf5ff7a839cb4695dad7916ac1533612cd7e8d8b`.
