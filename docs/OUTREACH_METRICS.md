@@ -4093,3 +4093,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `b4a965680f13d4012ec071e3d8eaa2a40906a514`.
+
+## Contrôle Gmail — 18 septembre 2026 à 14 h 42
+
+- Message `1a0b489c0c55ab57` : alerte immobilière automatique SeLoger pour une location dans les Hauts-de-Seine.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `6aad93a1efcd8100014545af54221a6ccc1a614c`.
