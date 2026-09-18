@@ -4053,3 +4053,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `d4bd642d6f3c50580a5d767f6cfc4e20de2b38f9`.
+
+## Contrôle Gmail — 18 septembre 2026 à 13 h 15
+
+- Message `1a0b43a16d693bcf` : newsletter promotionnelle Deliveroo proposant sept réductions de 7 €.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `5f68ba9d71286f1ec021688d77ac5a747cb976ae`.
