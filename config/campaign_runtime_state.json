@@ -26751,16 +26751,16 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-18T09:56:34+02:00",
-    "classification_and_queue_only": false,
+    "checked_at": "2026-09-18T10:17:04+02:00",
+    "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "policy_version": "2.0",
     "provider_pages_examined": 1,
-    "provider_rows_returned": 3,
+    "provider_rows_returned": 1,
     "provider_rows_equal_to_cursor": 1,
-    "messages_after_cursor": 2,
-    "classified": 2,
-    "outside_campaign": 2,
+    "messages_after_cursor": 0,
+    "classified": 0,
+    "outside_campaign": 0,
     "human_replies": 0,
     "redirections_manual_required": 0,
     "automatic_absences": 0,
@@ -26771,11 +26771,11 @@
     "courtesy_replies_queued": 0,
     "courtesy_replies_sent": 0,
     "external_messages_sent": 0,
-    "cursor_advanced": true,
+    "cursor_advanced": false,
     "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEIAAAA",
     "cursor_received_at": "2026-09-18T07:46:49Z",
-    "result": "TWO_OUT_OF_CAMPAIGN_MESSAGES_CLASSIFIED_CURSOR_ADVANCED",
-    "trace_id": "EMAIL_FOLLOWUP_RECONCILIATION_20260918_095634"
+    "result": "NO_NEW_OUTLOOK_MESSAGES_CURSOR_UNCHANGED",
+    "trace_id": "OUTLOOK_CLASSIFIER_20260918_101704"
   },
   "outlook_delivery_review_required": [
     {
@@ -27094,15 +27094,15 @@
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-18T09:56:34+02:00",
+    "checked_at": "2026-09-18T10:17:04+02:00",
     "cursor_received_at": "2026-09-18T07:46:49Z",
-    "messages_after_cursor": 2,
-    "outside_campaign": 2,
+    "messages_after_cursor": 0,
+    "outside_campaign": 0,
     "automatic_absences": 0,
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "result": "TWO_OUT_OF_CAMPAIGN_MESSAGES_CLASSIFIED_CURSOR_ADVANCED"
+    "result": "NO_NEW_OUTLOOK_MESSAGES_CURSOR_UNCHANGED"
   },
   "outlook_returns_processed": [
     {
@@ -27906,8 +27906,8 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-18T09:56:34+02:00",
-    "classification_and_queue_only": false,
+    "checked_at": "2026-09-18T10:17:04+02:00",
+    "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
     "latest_sent_cursor": {
@@ -27916,6 +27916,7 @@
     },
     "manual_request_candidates_created": 0,
     "manual_request_review_required": 0,
+    "messages_examined": 0,
     "new_sent_messages_after_cursor": 0,
     "pending_manual_request_followups_after_scan": 0,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
@@ -27924,13 +27925,15 @@
     "refusal_thank_you_duplicates_found": 0,
     "result": "NO_NEW_SENT_MESSAGES_CURSOR_UNCHANGED",
     "scan_from": "2026-09-17T10:54:50Z",
-    "trace_id": "EMAIL_FOLLOWUP_RECONCILIATION_20260918_095634",
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260918_101704",
     "cross_channel_checks": {
       "gmail_inbox_and_sent_checked": true,
       "gmail_pages_complete": true,
+      "gmail_inbox_rows_examined": 12,
+      "gmail_sent_rows_examined": 16,
       "new_campaign_messages_requiring_outlook_action": 0,
       "linkedin_check_required": false,
-      "reason": "No due action and no new human reply, unfavorable return, courtesy queue item, or manual request requiring LinkedIn-thread validation."
+      "reason": "No new Outlook message or sent item, so no courtesy, manual follow-up, or sequence action required LinkedIn-thread validation."
     }
   },
   "pending_email2_fallbacks": [
@@ -34349,7 +34352,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T10:16:46+02:00",
+  "updated_at": "2026-09-18T10:17:04+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
