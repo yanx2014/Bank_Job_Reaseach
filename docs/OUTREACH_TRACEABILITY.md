@@ -5926,3 +5926,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `a2939114d386513b345341045ccd75c73f89f961`.
 - Métriques consolidées : commit `d2f973dd4bf6d7d12cf6c4ee6cc1b035ff7b470d`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T01:05:28+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b6c43339bcea4:message_added` — message et fil `1a0b6c43339bcea4` — observation `2026-09-18T23:05:14.117694Z` — historique source `9135363`.
+- Expéditeur réel : `Call of Duty <callofduty@comms.activision.com>` ; objet : `Modern Warfare 4 is changing how you play.`.
+- Classement : `HORS_CAMPAGNE` ; message promotionnel Activision consacré au jeu Call of Duty: Modern Warfare 4, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9135453`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b6c43339bcea4|1a0b6c43339bcea4`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `162d00db8067e4d193cc1cf786fff7ff433988d1`.
+- Métriques consolidées : commit `5da29bcf4bba3b5babb792d75343fb1830e08e45`.
