@@ -5497,3 +5497,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `530d37d1a2f1db738ebfaa2147ca00bffb4cabcd`.
 - Journal métrique : commit `c4585738b9fe87ea5364733b167a9bca672befad`.
+
+
+## Événement Gmail How To Beast — 18 septembre 2026 à 16 h 31
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4ed8051e4923:message_added`.
+- Message / fil : `1a0b4ed8051e4923`.
+- Historique source : `9131945` ; historique après action : `9132007`.
+- Expéditeur : `David at How To Beast <david@howtobeast.com>`.
+- Objet : `It's live`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : courriel promotionnel annonçant une collection de vêtements EDGE, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b4ed8051e4923|1a0b4ed8051e4923`.
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `60334dc1285e04901957441e7e8acb98af3bdb25`.
+- Journal métrique : commit `ee12c58f77232552d18c8b1828d2f5c7560af699`.
