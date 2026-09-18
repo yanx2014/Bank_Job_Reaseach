@@ -3921,3 +3921,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `5894d5fead7cfb3c802eb5bdad195c0f1630e9e0`.
+
+## Contrôle Gmail — 18 septembre 2026 à 10 h 14
+
+- Message `1a0b394bf3a6f79a` : newsletter promotionnelle automatique Stuart offrant 10 € sur une prochaine livraison.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `798099bf33edf0dfc4c7a3ff9f22ea6c6e3f85aa`.
