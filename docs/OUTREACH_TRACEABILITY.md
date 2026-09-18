@@ -5531,3 +5531,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `74c3cf6d0abf7f684ff17d16dff78360993ae68e`.
 - Journal métrique : commit `10b53bb9e125fe6c32e55cfee991af6df2d1df78`.
+
+## Événement Gmail Urban Sports Bar — 18 septembre 2026 à 17 h 16
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5171c38e78d3:message_added`.
+- Message / fil : `1a0b5171c38e78d3`.
+- Historique source : `9132162` ; historique après action : `9132232`.
+- Expéditeur : `Urban Sports Bar <urbansportsbar@info.urbansoccer.fr>`.
+- Objet : `OM x PSG : le Classico se vit au Sports Bar ! 🔥`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : courriel promotionnel invitant à regarder le Classico OM–PSG et à réserver une table, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5171c38e78d3|1a0b5171c38e78d3`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `bc5bfb82182fa4a42b4d477a65695e0673759d51`.
+- Journal métrique : commit `308bae43e9ee008409a47d70239c178a8be29008`.
