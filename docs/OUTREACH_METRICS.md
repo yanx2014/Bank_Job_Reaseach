@@ -4259,3 +4259,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `abaab1454e6a81357ba6e206ef49c5ad583e9e86`.
+
+## Réconciliation Gmail — 18 septembre 2026 à 18 h 17
+
+- Message `1a0b54c373770122` : courriel frauduleux usurpant VINCI et promettant une glacière automobile, déjà classé comme spam par Gmail.
+- Message `1a0b54cc0e5a3bf0` : alerte d’offres Hellowork générique ; elle ne provient pas du domaine officiel de recrutement BPCE.
+- Classification des deux messages : `HORS_CAMPAGNE`.
+- Actions Gmail confirmées : libellé `Campagne/Hors campagne` appliqué et messages marqués comme lus ; le statut spam du premier message a été conservé.
+- Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `02d8796c15a946258b2431f2dbe0de5c3a68db8b`.
