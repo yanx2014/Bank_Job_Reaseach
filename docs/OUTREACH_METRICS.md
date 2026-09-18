@@ -3772,3 +3772,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `5756010e3c614f168114db590f38572ff0c5d858`.
+
+## Contrôle Gmail — 18 septembre 2026 à 06 h 09
+
+- Message `1a0b2b486fb91bea` : newsletter promotionnelle automatique de Microsoft sur Coursera annonçant une certification QA et test logiciel.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `4489157e0d65f01ebfed3fde1acc4453d1a2ba9f`.
