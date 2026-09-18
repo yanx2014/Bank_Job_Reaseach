@@ -4209,3 +4209,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `6972f1330c39ec5286d9971a5d6b09a452777c2d`.
+
+## Contrôle Gmail — 18 septembre 2026 à 17 h 36
+
+- Message `1a0b52948d853c4f` : newsletter Dataiku sur la préparation des agents d’IA pour l’entreprise.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `2942b90a7689e0a33eb8ce3ebe721512731c4e85`.
