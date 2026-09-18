@@ -5915,3 +5915,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `ab832372a2ef1773e25367134ac53262edc248fb`.
 - Métriques consolidées : commit `a6e7cf98c52f6d68913c6fd403c82bf5f7ab8f9d`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T00:55:19+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b6baf2afe8f7b:message_added` — message et fil `1a0b6baf2afe8f7b` — observation `2026-09-18T22:55:07.451475Z` — historique source `9135332`.
+- Expéditeur réel : `Santiment team <news@santiment.net>` ; objet : `📌 Santiment Weekly: Senate Blocks Clarity, Fed Hikes, Crypto Rallies`.
+- Classement : `HORS_CAMPAGNE` ; newsletter hebdomadaire Santiment consacrée aux marchés des cryptoactifs, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; classement `SPAM` conservé ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `SPAM` ; historique post-action `9135354`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b6baf2afe8f7b|1a0b6baf2afe8f7b`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `a2939114d386513b345341045ccd75c73f89f961`.
+- Métriques consolidées : commit `d2f973dd4bf6d7d12cf6c4ee6cc1b035ff7b470d`.
