@@ -43,32 +43,32 @@
       "last_blocker": null
     },
     "credit_agricole": {
-      "status": "PUBLIC_INDEX_PILOT_PARTIAL",
+      "status": "PUBLIC_INDEX_PILOT_PARTIAL_NO_NEW_MATCH",
       "checked_on": "2026-09-18",
       "filtered_run_complete": false,
       "cursor": null,
-      "last_blocker": "Recherches logiques « data » et « analyste » testées séparément via l’index public et fiches officielles ; les filtres interactifs CDD+CDI, Île-de-France et 0–2 ans n’ont pas été reproduits de bout en bout. Les candidats examinés n’ont pas produit de nouvelle offre retenue."
+      "last_blocker": "Deux recherches logiques séparées « data » et « analyste » contrôlées via l’index public et des fiches officielles. Les filtres interactifs CDD+CDI, Île-de-France et 0–2 ans ne sont pas reproductibles de bout en bout avec l’outil disponible ; les candidats récents examinés étaient hors niveau 0–2 ans, hors contrat ou déjà connus."
     },
     "societe_generale": {
-      "status": "PUBLIC_INDEX_PILOT_PARTIAL_NEW_MATCH",
+      "status": "PUBLIC_INDEX_PILOT_PARTIAL_EXISTING_MATCH_CONFIRMED",
       "checked_on": "2026-09-18",
       "filtered_run_complete": false,
       "cursor": null,
-      "last_blocker": "Le moteur interactif n’a pas été reproduit de bout en bout ; les recherches publiques séparées « data » et « analyst/analyste » ont toutefois permis de vérifier une fiche officielle pertinente."
+      "last_blocker": "Le moteur interactif n’a pas été reproduit de bout en bout. Les recherches publiques séparées « data » et « analyst/analyste » ont confirmé que la fiche 25000NB2 reste accessible et pertinente, mais elle est déjà connue et présente dans la file historique, donc elle n’est pas une nouvelle alerte."
     },
     "bnp_paribas": {
       "status": "PUBLIC_INDEX_PILOT_PARTIAL_NO_NEW_MATCH",
       "checked_on": "2026-09-18",
       "filtered_run_complete": false,
       "cursor": null,
-      "last_blocker": "Recherches logiques « data » et « analyste » testées séparément via l’index public et fiches officielles. Plusieurs résultats récents étaient des stages, déjà pourvus ou classés expérimentés. Les valeurs cachées métier/expérience des captures restent non confirmées."
+      "last_blocker": "Deux recherches logiques séparées « data » et « analyste » contrôlées via l’index public et les fiches officielles. Les résultats récents pertinents examinés étaient des stages, déjà pourvus, hors cible ou demandaient une expérience supérieure. Les valeurs cachées métier/expérience des captures restent non confirmées."
     },
     "arkea": {
       "status": "PUBLIC_INDEX_PILOT_PARTIAL_NO_NEW_MATCH",
       "checked_on": "2026-09-18",
       "filtered_run_complete": false,
       "cursor": null,
-      "last_blocker": "Recherches logiques « data » et « analyste » testées séparément via l’index public et le portail officiel. Les offres data/risques pertinentes trouvées étaient hors Île-de-France ou hors niveau compatible ; la reproduction exacte des filtres interactifs reste partielle."
+      "last_blocker": "Deux recherches logiques séparées « data » et « analyste » contrôlées via l’index public et le portail officiel. Les offres risques/data récentes examinées étaient hors Île-de-France, en CDD alors que la source est limitée au CDI, ou hors niveau compatible. La reproduction exacte des filtres interactifs reste partielle."
     }
   },
   "offers": {
@@ -113,12 +113,28 @@
       "reason": "Analyste risques de marché avec forte composante données, mais niveau minimum 6–10 ans, spécialisation finance de marché et expérience de risque de marché ; incompatible avec le niveau cible.",
       "config_version": "2026-09-18.1"
     },
+    "credit_agricole:2026-114772": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-10",
+      "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170477-3-analyste-data-et-pilotage-de-la-performance-hf-reference--2026-114772--/",
+      "reason": "Missions Data Analyst/BI/KPI très alignées et poste en Île-de-France, mais le portail indique 3–5 ans minimum et exige une expérience de Data Analyst Marketing ; incompatible avec le filtre Crédit Agricole 0–2 ans.",
+      "config_version": "2026-09-18.1"
+    },
+    "credit_agricole:2026-114669": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-08",
+      "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170464-4-analyste-financier-pilotage-de-la-liquidite-hf-reference--2026-114669--/",
+      "reason": "Missions d’analyse, Power BI et qualité des données intéressantes, mais niveau minimum 3–5 ans et connaissances obligatoires en liquidité, produits de financement/marché, IFRS et anglais courant ; hors filtre 0–2 ans.",
+      "config_version": "2026-09-18.1"
+    },
     "societe_generale:25000NB2": {
       "decision": "A_VERIFIER",
       "checked_on": "2026-09-18",
       "source_date": "2026-09-07",
       "url": "https://careers.societegenerale.com/offres-d-emploi/data-analyst-advanced-data-scientist-business-25000NB2-fr",
-      "reason": "Correspondance forte sur missions et stack ; réserve sur l’intitulé advanced et l’expérience idéale de 3 ans.",
+      "reason": "Correspondance forte sur missions et stack ; fiche officielle toujours accessible avec bouton Postuler. Réserve sur l’intitulé advanced et l’expérience idéale de 3 ans. Déjà présente dans la file historique, donc non nouvelle.",
       "config_version": "2026-09-18.1"
     },
     "bnp_paribas:!I_PACE_0097": {
@@ -129,12 +145,44 @@
       "reason": "Offre CDI data/analytics à Paris mais indiquée déjà pourvue et niveau expérimenté.",
       "config_version": "2026-09-18.1"
     },
+    "bnp_paribas:!I_WM_FIN_1021": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-16",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/controleur-global-synthesis-management-wealth-management-h-f-1",
+      "reason": "CDI à Nanterre avec analyses et KPI, mais rôle de contrôle de gestion et minimum 5 ans d’expérience en contrôle de gestion ; hors cible Data Analyst junior.",
+      "config_version": "2026-09-18.1"
+    },
     "arkea:9020": {
       "decision": "ECARTEE",
       "checked_on": "2026-09-18",
       "source_date": "2026-09-08",
       "url": "https://recrutement.arkea.com/offre-de-emploi/emploi-charge-d-etudes-risques-h-f_9020.aspx",
       "reason": "Missions risques/data pertinentes mais poste au Relecq-Kerhuon près de Brest, hors Île-de-France, et expérience financière significative idéalement supérieure à 5 ans.",
+      "config_version": "2026-09-18.1"
+    },
+    "arkea:9111": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-14",
+      "url": "https://recrutement.arkea.com/offre-de-emploi/emploi-charge-d-etudes-risques-h-f-_9111.aspx",
+      "reason": "Missions risque de crédit, statistiques, analyse de données et reporting intéressantes avec première expérience seulement idéale, mais poste à Strasbourg, hors Île-de-France.",
+      "config_version": "2026-09-18.1"
+    },
+    "arkea:9097": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-13",
+      "url": "https://recrutement.arkea.com/offre-de-emploi/emploi-statisticien-h-f-x_9097.aspx",
+      "reason": "Missions statistiques/risque et niveau première expérience compatibles, mais contrat CDD alors que la source Arkéa est limitée au CDI et localisation au Relecq-Kerhuon, hors Île-de-France.",
+      "config_version": "2026-09-18.1"
+    },
+    "arkea:9105": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-08",
+      "url": "https://recrutement.arkea.com/offre-de-emploi/imprimer-fiche-emploi-analyste-risques-de-credits-professionnels-h-f-cdi_9105.aspx",
+      "reason": "Missions risques/processus/reporting pertinentes, mais poste à Brest et 3–5 ans d’expérience en crédit professionnels idéalement, avec compétences crédit/finance spécialisées ; hors localisation cible.",
       "config_version": "2026-09-18.1"
     }
   },
@@ -150,6 +198,30 @@
       "status": "A_PREPARER",
       "do_not_notify_as_new": true,
       "note": "Hors périmètre des portails de cette veille ; historique conservé."
+    },
+    "societe_generale:25000NB2": {
+      "source": "data/job_search_records/offres_a_postuler.csv",
+      "status": "A_PREPARER_STRETCH",
+      "do_not_notify_as_new": true,
+      "note": "Fusionné depuis l’ancien registre ; déjà connu avant ce passage."
+    },
+    "societe_generale:26000J8Q": {
+      "source": "data/job_search_records/offres_a_postuler.csv",
+      "status": "A_PREPARER",
+      "do_not_notify_as_new": true,
+      "note": "Fusionné depuis l’ancien registre ; ne pas présenter comme nouvelle alerte."
+    },
+    "credit_agricole:2026-115064": {
+      "source": "data/job_search_records/offres_a_postuler.csv",
+      "status": "DOCUMENTS_PRETS",
+      "do_not_notify_as_new": true,
+      "note": "Fusionné depuis l’ancien registre ; documents existants."
+    },
+    "credit_agricole:2026-115066": {
+      "source": "data/job_search_records/offres_a_postuler.csv",
+      "status": "DOCUMENTS_PRETS",
+      "do_not_notify_as_new": true,
+      "note": "Fusionné depuis l’ancien registre ; documents existants."
     }
   },
   "notification_batches": {
@@ -176,10 +248,12 @@
     }
   },
   "last_completed_run": {
-    "id": "pilot-2026-09-18-01",
+    "id": "pilot-2026-09-18-02",
     "date": "2026-09-18",
     "coverage": "PARTIAL_PUBLIC_INDEX",
-    "new_offers": 1
+    "new_offers": 0,
+    "existing_matches_reconfirmed": 1,
+    "bpce_polled": false
   },
-  "note": "Pilote exécuté le 18 septembre 2026 avec recherches logiques séparées Data et Analyst/Analyste via les capacités publiques disponibles. Couverture partielle : les filtres interactifs n’ont pas été reproduits de bout en bout sur tous les portails. BPCE reste exclusivement événementiel."
+  "note": "Deuxième passage pilote exécuté le 18 septembre 2026 avec recherches logiques séparées Data et Analyst/Analyste via les capacités publiques disponibles. Aucune nouvelle offre RETENUE/A_VERIFIER n’a été ajoutée ; la fiche SG 25000NB2 déjà connue a été reconfirmée accessible. Couverture partielle : les filtres interactifs n’ont pas été reproduits de bout en bout sur tous les portails. BPCE reste exclusivement événementiel."
 }
