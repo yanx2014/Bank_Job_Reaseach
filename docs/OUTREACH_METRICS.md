@@ -4489,3 +4489,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien produit, documentation ou désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `3f018383f2a174630a50a891480f4d14d0fa4917`.
+
+## Contrôle Gmail — 19 septembre 2026 à 00 h 41
+
+- Message `1a0b6ae0d1455b57` : annonce événementielle promotionnelle Fatsoma pour London Toxic Party, déjà classée comme indésirable.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, message marqué comme lu et classement `SPAM` conservé.
+- Sécurité : aucun lien d’événement, de paramétrage ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `ab832372a2ef1773e25367134ac53262edc248fb`.
