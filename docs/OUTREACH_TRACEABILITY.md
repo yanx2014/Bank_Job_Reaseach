@@ -5374,3 +5374,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `87be410e52b0342728315327865d88a40c290443`.
 - Journal métrique : commit `e6bc175d2a93a56b5e3bc509eba2c372601df0a5`.
+
+## Événement Gmail UgenticAI — 18 septembre 2026 à 14 h 17
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4735f88e9258:message_added`.
+- Message / fil : `1a0b4735f88e9258`.
+- Historique source : `9131196` ; historique après action : `9131261`.
+- Expéditeur : `Anik Singal - UgenticAI <support@ugenticai.com>`.
+- Objet : `Clone In A Day is coming to GMT+8 🌏`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : newsletter promotionnelle pour un événement en ligne sur un clone IA, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b4735f88e9258|1a0b4735f88e9258`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `b4a965680f13d4012ec071e3d8eaa2a40906a514`.
+- Journal métrique : commit `423bc4cdf5090c74262c9dae8317a1c2f72e4666`.
