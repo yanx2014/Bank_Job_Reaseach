@@ -171,8 +171,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9133420",
-    "gmail_last_processed_message_id": "1a0b56b114506b1c",
+    "gmail_last_processed_history_id": "9133533",
+    "gmail_last_processed_message_id": "1a0b58641ebeb316",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_nL3VAAAA",
     "outlook_last_processed_received_at": "2026-09-18T15:42:35Z",
@@ -4583,14 +4583,14 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b56b114506b1c:message_added",
-    "message_id": "1a0b56b114506b1c",
-    "thread_id": "1a0b56b114506b1c",
-    "observed_at": "2026-09-18T16:48:17.259744Z",
-    "processed_at": "2026-09-18T18:48:35+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b58641ebeb316:message_added",
+    "message_id": "1a0b58641ebeb316",
+    "thread_id": "1a0b58641ebeb316",
+    "observed_at": "2026-09-18T17:19:50.850273Z",
+    "processed_at": "2026-09-18T19:23:11+02:00",
     "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9133420",
-    "post_action_history_id": "9133496"
+    "source_history_id": "9133533",
+    "post_action_history_id": "9133608"
   },
   "gmail_returns_last_event": {
     "at": "2026-09-18T16:07:24+02:00",
@@ -7923,6 +7923,32 @@
       "reason": "Notification Meetup annonçant un événement d’échange linguistique ChitChat, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.",
       "sender": "ChitChat Language Exchange <info@email.meetup.com>",
       "subject": "📅 Programmé à l'instant:  ChitChat International Night: Meet people, Make friends, Speak languages",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-18T19:23:11+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b58641ebeb316:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b58641ebeb316|1a0b58641ebeb316",
+      "message_id": "1a0b58641ebeb316",
+      "thread_id": "1a0b58641ebeb316",
+      "observed_at": "2026-09-18T17:19:50.850273Z",
+      "source_history_id": "9133533",
+      "provider_history_id": "9133533",
+      "post_action_history_id": "9133608",
+      "reason": "Alerte emploi Indeed pour un CDD de Coordinateur Master Data Junior chez Clarins, ne provenant pas du domaine officiel de recrutement BPCE et sans lien avec la campagne bancaire.",
+      "sender": "Indeed <donotreply@match.indeed.com>",
+      "subject": "CDD – Coordinateur Master Data Junior H/F/X – Clarins",
       "sequence_effect": "NONE",
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
@@ -12550,18 +12576,44 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-18T19:23:11+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b58641ebeb316:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b58641ebeb316|1a0b58641ebeb316",
+      "message_id": "1a0b58641ebeb316",
+      "thread_id": "1a0b58641ebeb316",
+      "observed_at": "2026-09-18T17:19:50.850273Z",
+      "source_history_id": "9133533",
+      "provider_history_id": "9133533",
+      "post_action_history_id": "9133608",
+      "reason": "Alerte emploi Indeed pour un CDD de Coordinateur Master Data Junior chez Clarins, ne provenant pas du domaine officiel de recrutement BPCE et sans lien avec la campagne bancaire.",
+      "sender": "Indeed <donotreply@match.indeed.com>",
+      "subject": "CDD – Coordinateur Master Data Junior H/F/X – Clarins",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
     "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b56b114506b1c:message_added",
-    "message_id": "1a0b56b114506b1c",
-    "thread_id": "1a0b56b114506b1c",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b58641ebeb316:message_added",
+    "message_id": "1a0b58641ebeb316",
+    "thread_id": "1a0b58641ebeb316",
     "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-18T18:48:35+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b56b114506b1c|1a0b56b114506b1c",
-    "source_history_id": "9133420",
-    "post_action_history_id": "9133496"
+    "at": "2026-09-18T19:23:11+02:00",
+    "idempotency_key": "gmail|outside_campaign|1a0b58641ebeb316|1a0b58641ebeb316",
+    "source_history_id": "9133533",
+    "post_action_history_id": "9133608"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -41232,7 +41284,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T18:48:35+02:00",
+  "updated_at": "2026-09-18T19:23:11+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
