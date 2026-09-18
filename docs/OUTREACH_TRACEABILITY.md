@@ -5816,3 +5816,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `0ea79b47583810291f783896a6491449fc5767b9`.
 - Métriques consolidées : commit `191d32c0998ea5cba967b317b6c70b65db93aebf`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T21:28:17+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5fd58b30bd6c:message_added` — message `1a0b5fd58b30bd6c` — fil `1a0b5a172bcf4aed` — observation `2026-09-18T19:28:01.692867Z` — historique source `9134360`.
+- Expéditeur réel : `London Toxic Party <no-reply@fatsomamail.com>` ; objet : `London Toxic Party just announced an event`.
+- Classement : `HORS_CAMPAGNE` ; annonce promotionnelle Fatsoma pour une soirée à Londres, déjà classée comme indésirable, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; classement `SPAM` conservé ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `SPAM` ; historique post-action `9134383`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5fd58b30bd6c|1a0b5a172bcf4aed`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `d404ca927d80fd378cef8a83e2bb053bfbaa36b5`.
+- Métriques consolidées : commit `68ea249d596a39342cdb9f1ac930e94278fe9d3f`.
