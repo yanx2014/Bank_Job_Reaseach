@@ -4891,3 +4891,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `563b39486f19f69ffcfc8742f00089da488736e7`
 - Persistance métriques : `ade1d38550ca8e1d83029c7f813f664168294aad`
+
+## Événement Gmail 1a0b31b503ae97c4
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b31b503ae97c4:message_added`
+- Message / fil : `1a0b31b503ae97c4` / `1a0b31b503ae97c4`
+- Historique source : `9127065`
+- Historique après action Gmail : `9127132`
+- Expéditeur : `Incubateur HEC Paris <contact@incubateur.hec.fr>`
+- Objet : `[Webinar] your budget was built once. Then forgotten. 📉`
+- Classification : `HORS_CAMPAGNE`
+- Motif : invitation promotionnelle automatique à un webinaire budgétaire, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b31b503ae97c4|1a0b31b503ae97c4`
+- Libellés avant : `CATEGORY_PROMOTIONS`, `UNREAD`, `INBOX`
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `42e4d1dd6f274549dd5526b4f78d0942c532637f`
+- Persistance métriques : `2ba43578addd063ac4be919fa620612c371a0121`
