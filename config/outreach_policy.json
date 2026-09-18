@@ -1,5 +1,5 @@
 {
-  "version": "2.2",
+  "version": "2.3",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "effective_at": "2026-09-14T17:20:00+02:00",
   "timezone": "Europe/Paris",
@@ -8,7 +8,13 @@
   "execution_window": {
     "hard_stop": "17:30",
     "linkedin_acceptance_same_day_cutoff": "17:20",
-    "deferred_resume": "08:30"
+    "deferred_resume": "08:30",
+    "timezone": "Europe/Paris",
+    "outreach_cutoff_inclusive": "17:30",
+    "reply_cutoff_inclusive": "18:00",
+    "after_outreach_cutoff": "CLASSIFY_AND_PERSIST_NO_OUTREACH",
+    "after_reply_cutoff": "CLASSIFY_AND_PERSIST_NO_OUTBOUND",
+    "next_day_resume_batch": "08:30"
   },
   "population": {
     "total_contacts": 500
@@ -62,7 +68,8 @@
       "sent_confirmed_outbound_counts": true,
       "invalid_skipped_without_external_action_counts": false,
       "sent_then_bounced_counts": true,
-      "invalid_skipped_definition": "Email 1 or Email 2 already confirmed invalid and excluded before any provider send action"
+      "invalid_skipped_definition": "Email 1 or Email 2 already confirmed invalid and excluded before any provider send action",
+      "reply_messages_count_toward_daily_quota": false
     },
     "followup_batches": {
       "times": [
@@ -125,11 +132,14 @@
       "invitations_excluded": true,
       "final_batch_condition": "PENDING_DUE_MESSAGES_AND_DAILY_CONFIRMED_BELOW_40",
       "final_batch_additional_quota": false,
-      "standing_send_authorization": true
+      "standing_send_authorization": true,
+      "reply_messages_count_toward_daily_quota": false
     }
   },
   "cross_channel": {
-    "any_human_reply_stops_all_automated_followups_for_contact": true
+    "any_human_reply_stops_all_automated_followups_for_contact": true,
+    "manual_message_after_contact_reply_stops_all_automated_followups": true,
+    "unfavorable_reply_maximum_response": "ONE_VALIDATED_COURTESY_THEN_CLOSED"
   },
   "hard_bounce": {
     "global_pause": false,
@@ -158,7 +168,7 @@
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
   },
-  "updated_at": "2026-09-18T11:57:27+02:00",
+  "updated_at": "2026-09-18T12:15:00+02:00",
   "refusal_thank_you": {
     "status": "ACTIVE_EMAIL_AND_LINKEDIN",
     "validated_at": "2026-09-16",
@@ -230,5 +240,38 @@
       "linkedin_invitation_cap_daily_and_rolling_24h": 100,
       "instruction": "Continue confirmed sends until doubled provider caps are full; classify permanent bounces; try Email 2 before new LinkedIn; queue LinkedIn only after Email 1 and Email 2 permanent failures; no routine confirmation."
     }
-  ]
+  ],
+  "deferred_queue": {
+    "state_file": "config/campaign_runtime_state.json",
+    "queue_name": "pending_next_day_outbound",
+    "persistence": "IMMEDIATE_GITHUB_WITH_CONCURRENCY_CHECK",
+    "ordering": [
+      "original_priority",
+      "due_at",
+      "deferred_at"
+    ],
+    "required_fields": [
+      "contact_id",
+      "channel",
+      "sequence_step",
+      "thread_id",
+      "due_at",
+      "deferred_at",
+      "cutoff_reason",
+      "original_priority",
+      "idempotency_key"
+    ],
+    "resume": "FIRST_AUTHORIZED_BATCH_NEXT_DAY_NORMALLY_08_30",
+    "revalidate_before_send": [
+      "thread",
+      "human_reply",
+      "manual_post_reply_message",
+      "absence",
+      "quota",
+      "identity",
+      "duplicate",
+      "provider_sent_proof"
+    ],
+    "reset_due_at": false
+  }
 }
