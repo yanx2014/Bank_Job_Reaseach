@@ -1444,11 +1444,11 @@
   },
   "email_followup_last_action": {
     "action": "SEND_FU1",
-    "checked_at": "2026-09-18T08:50:01+02:00",
-    "contact_id": "BANK-149",
-    "recipient": "etienne.bonnefon@natixis.com",
-    "message_id": "1a0b34771de3a3e9",
-    "thread_id": "1a0a046eb9412a87",
+    "checked_at": "2026-09-18T08:50:22+02:00",
+    "contact_id": "BANK-150",
+    "recipient": "florence.bourjij@natixis.com",
+    "message_id": "1a0b347c28c7a0e3",
+    "thread_id": "1a0a046ee334bc6e",
     "status": "SENT_CONFIRMED",
     "sent_folder_confirmed": true
   },
@@ -29715,13 +29715,13 @@
       "contact_id": "BANK-150",
       "due_at": "2026-09-16T16:16:38+02:00",
       "email": "florence.bourjij@natixis.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-150|gmail|follow_up_1|1a0a046ee334bc6e|florence.bourjij@natixis.com",
       "name": "Florence Bourjij",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a046ee334bc6e",
       "source_sent_at": "2026-09-14T07:16:38-07:00",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a046ee334bc6e",
       "variable2": "Florence",
@@ -29756,8 +29756,18 @@
       "defer_reason": "AFTER_DAILY_OUTBOUND_CUTOFF",
       "pre_reservation_status": "OVERDUE_DEFERRED_AFTER_DAILY_CUTOFF",
       "reserved_at": "2026-09-18T08:50:16+02:00",
-      "lease_expires_at": "2026-09-18T09:05:17+02:00",
-      "last_revalidated_at": "2026-09-18T08:50:16+02:00"
+      "lease_expires_at": null,
+      "last_revalidated_at": "2026-09-18T08:50:16+02:00",
+      "sent_at": "2026-09-18T08:50:19+02:00",
+      "sent_message_id": "1a0b347c28c7a0e3",
+      "sent_folder_confirmed": true,
+      "proof": {
+        "provider": "gmail",
+        "label": "SENT",
+        "message_id": "1a0b347c28c7a0e3",
+        "thread_id": "1a0a046ee334bc6e",
+        "verified_at": "2026-09-18T08:50:22+02:00"
+      }
     },
     {
       "channel": "gmail",
@@ -32882,6 +32892,39 @@
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
       }
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-150",
+      "due_at": "2026-09-22T08:50:19+02:00",
+      "email": "florence.bourjij@natixis.com",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-150|gmail|follow_up_2|1a0a046ee334bc6e|florence.bourjij@natixis.com",
+      "name": "Florence Bourjij",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0b347c28c7a0e3",
+      "source_sent_at": "2026-09-18T08:50:19+02:00",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a0a046ee334bc6e",
+      "variable2": "Florence",
+      "variable3": "les incidents, contrôles et plans d'action",
+      "requires_provider_reconciliation_before_send": true,
+      "requires_linkedin_recheck_before_send": true,
+      "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
+      "discovered_at": "2026-09-18T08:50:22+02:00",
+      "provider_reconciliation": {
+        "checked_at": null,
+        "human_reply_found": null,
+        "original_send_confirmed_in_state": true,
+        "sent_folder_recheck_required_before_send": true
+      },
+      "registry_validation": {
+        "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
+        "contact_present": true,
+        "path": "data/contacts_bancaires.csv",
+        "row_count": 500
+      }
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -33201,7 +33244,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T08:50:17+02:00",
+  "updated_at": "2026-09-18T08:50:22+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
@@ -33459,6 +33502,14 @@
       "contact_id": "BANK-150",
       "idempotency_key": "BANK-150|gmail|follow_up_1|1a0a046ee334bc6e|florence.bourjij@natixis.com",
       "event": "RESERVED"
+    },
+    {
+      "at": "2026-09-18T08:50:22+02:00",
+      "contact_id": "BANK-150",
+      "idempotency_key": "BANK-150|gmail|follow_up_1|1a0a046ee334bc6e|florence.bourjij@natixis.com",
+      "event": "SENT_CONFIRMED",
+      "message_id": "1a0b347c28c7a0e3",
+      "fu2_due_at": "2026-09-22T08:50:19+02:00"
     }
   ]
 }
