@@ -5893,3 +5893,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `d5363237d623da11cb475a2e05b90d875d82f93e`.
 - Métriques consolidées : commit `afdd30ecbc5b47d2557b93beb8ee753e058a7be8`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T00:35:12+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b6a879e63cdf6:message_added` — message et fil `1a0b6a879e63cdf6` — observation `2026-09-18T22:34:56.393064Z` — historique source `9135195`.
+- Expéditeur réel : `OpenAI <noreply@email.openai.com>` ; objet : `GPT-6 Astra is now in the API`.
+- Classement : `HORS_CAMPAGNE` ; newsletter produit OpenAI annonçant GPT-6 Astra dans l’API, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9135263`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b6a879e63cdf6|1a0b6a879e63cdf6`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `3f018383f2a174630a50a891480f4d14d0fa4917`.
+- Métriques consolidées : commit `293140c90bccc214bf39029b78a60328edd33dc6`.
