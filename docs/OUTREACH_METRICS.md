@@ -4022,3 +4022,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `287a6c67578caa18470440e672f45d57846cc041`.
 
+## Contrôle Gmail — 18 septembre 2026 à 12 h 44
+
+- Contact : `BANK-071` — Caroline Merlet.
+- Message `1a0b41d0ba430e89` : réponse automatique d’absence avec accès limité jusqu’au 1er octobre 2026.
+- Classification : `ABSENCE_AUTOMATIQUE`.
+- FU1 Gmail confirmé juste avant l’absence : message `1a0b41cd305d5e5d`, envoyé le 18 septembre 2026 à 12 h 43.
+- FU2 conservé avec son échéance initiale puis suspendu jusqu’au 5 octobre 2026 ; la reprise tomberait après la fin de la campagne.
+- Action Gmail confirmée : libellé `Campagne/Absence automatique` appliqué et message marqué comme lu.
+- Aucun message sortant envoyé par le classificateur et aucun contact automatique du groupe indiqué dans l’absence.
+- État consolidé : commit `7dc60a0a8e2ddc388146fee9e157c8a41cf51fa4`.
+
