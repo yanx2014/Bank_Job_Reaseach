@@ -5739,3 +5739,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `2c9efeca975bec933f7c5e581b3b32afe36e9f7f`.
 - Métriques consolidées : commit `5c0603315c165142a76f5e1b4d3c0b3158534802`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T20:06:25+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5ae39c9dec51:message_added` — message et fil `1a0b5ae39c9dec51` — observation `2026-09-18T18:01:39.397602Z` — historique source `9133665`.
+- Expéditeur réel : `Canva <no-reply@canva.com>` ; objet : `Action requise : votre paiement pour Équipe de Yann e Brou n’a pas pu être traité`.
+- Classement : `HORS_CAMPAGNE` ; notification automatique de facturation sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9133731`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5ae39c9dec51|1a0b5ae39c9dec51`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `57d14f0fc67f3028b936c0f2016fa555c06e7bc5`.
+- Métriques consolidées : commit `7add4318f96559927a88590b16d1350dbd1a4f0d`.
