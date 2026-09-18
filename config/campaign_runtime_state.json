@@ -37150,7 +37150,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T12:56:58+02:00",
+  "updated_at": "2026-09-18T12:57:16+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -38130,5 +38130,224 @@
       "fu2_due_at": "2026-09-22T12:56:55+02:00",
       "batch_id": "EMAIL_FOLLOWUPS_20260918_1230"
     }
-  ]
+  ],
+  "email_followup_batch_last_run": {
+    "batch_id": "EMAIL_FOLLOWUPS_20260918_1230",
+    "started_at": "2026-09-18T12:38:53+02:00",
+    "completed_at": "2026-09-18T12:57:16+02:00",
+    "slot": "12:30",
+    "timezone": "Europe/Paris",
+    "batch_cap": 50,
+    "daily_cap": 100,
+    "confirmed_this_batch": 34,
+    "confirmed_today_after_batch": 63,
+    "results": [
+      {
+        "id": "BANK-068",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b41ba3604e913"
+      },
+      {
+        "id": "BANK-069",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b41c07f36c4ee"
+      },
+      {
+        "id": "BANK-070",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b41c6f350e9e5"
+      },
+      {
+        "id": "BANK-071",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b41cd305d5e5d"
+      },
+      {
+        "id": "BANK-076",
+        "status": "SENT_CONFIRMED",
+        "channel": "outlook",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw6AAAA"
+      },
+      {
+        "id": "BANK-078",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b41e2c2d264cf"
+      },
+      {
+        "id": "BANK-079",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b41e98e827980"
+      },
+      {
+        "id": "BANK-080",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b41efe61dd5b1"
+      },
+      {
+        "id": "BANK-081",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b41f653b6fa37"
+      },
+      {
+        "id": "BANK-082",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b41fcbf53bbe0"
+      },
+      {
+        "id": "BANK-083",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b4202eac04cb6"
+      },
+      {
+        "id": "BANK-084",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b4208f1f7e1b8"
+      },
+      {
+        "id": "BANK-087",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b420fca874181"
+      },
+      {
+        "id": "BANK-088",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b421622c1285c"
+      },
+      {
+        "id": "BANK-091",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b421c4091dd5a"
+      },
+      {
+        "id": "BANK-093",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b4222986c5623"
+      },
+      {
+        "id": "BANK-094",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b42296c96ed87"
+      },
+      {
+        "id": "BANK-096",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b422fb2841513"
+      },
+      {
+        "id": "BANK-097",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b423633b566b9"
+      },
+      {
+        "id": "BANK-098",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b423c53435344"
+      },
+      {
+        "id": "BANK-099",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b4243bb5ff291"
+      },
+      {
+        "id": "BANK-138",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b4249e959c85d"
+      },
+      {
+        "id": "BANK-139",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b42501eeb7359"
+      },
+      {
+        "id": "BANK-140",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b425612aec26e"
+      },
+      {
+        "id": "BANK-141",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b425c51da0a29"
+      },
+      {
+        "id": "BANK-127",
+        "status": "SENT_CONFIRMED",
+        "channel": "outlook",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw7AAAA"
+      },
+      {
+        "id": "BANK-169",
+        "status": "SENT_CONFIRMED",
+        "channel": "outlook",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw8AAAA"
+      },
+      {
+        "id": "BANK-180",
+        "status": "SENT_CONFIRMED",
+        "channel": "outlook",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw9AAAA"
+      },
+      {
+        "id": "BANK-203",
+        "status": "SENT_CONFIRMED",
+        "channel": "outlook",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw_AAAA"
+      },
+      {
+        "id": "BANK-204",
+        "status": "SENT_CONFIRMED",
+        "channel": "outlook",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpw-AAAA"
+      },
+      {
+        "id": "BANK-303",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b4285b342e121"
+      },
+      {
+        "id": "BANK-330",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b428c413bb3d0"
+      },
+      {
+        "id": "BANK-335",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b4292846137fb"
+      },
+      {
+        "id": "BANK-355",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "message_id": "1a0b42989583972e"
+      }
+    ],
+    "external_initial_emails_sent": 0,
+    "templates_modified": false
+  }
 }
