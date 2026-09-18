@@ -5090,3 +5090,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `3614c381788ca053ce487b65b1284483bdb57495`
 - Persistance métriques : `7bb987ba5f0519a2f4f7b0b4627d0b108306d1da`
+
+## Événement Gmail 1a0b3a0b94a3aa65
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b3a0b94a3aa65:message_added`
+- Message / fil : `1a0b3a0b94a3aa65` / `1a0b3a0b94a3aa65`
+- Historique source : `9128782`
+- Historique après action Gmail : `9128857`
+- Expéditeur : `Uber Eats <uber@uber.com>`
+- Objet : `Satisfy your cravings`
+- Classification : `HORS_CAMPAGNE`
+- Motif : notification promotionnelle automatique Uber Eats recommandant des restaurants proches, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b3a0b94a3aa65|1a0b3a0b94a3aa65`
+- Libellés avant : `UNREAD`, `CATEGORY_UPDATES`, `INBOX`
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `5ac3650cb1fe68c496bb2c547ddd0b958c288f1c`
+- Persistance métriques : `cebafbb667107fa4c0aed2fc9c0c7991689b8892`
