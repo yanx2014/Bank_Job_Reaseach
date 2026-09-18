@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T14:37:22.634Z",
+      "checked_at": "2026-09-18T15:52:01.393Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -61,7 +61,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T14:37:22.634Z",
+      "checked_at": "2026-09-18T15:52:01.393Z",
       "query_counts": {
         "data": 12,
         "analyst": 0,
@@ -75,7 +75,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T14:37:22.634Z",
+      "checked_at": "2026-09-18T15:52:01.393Z",
       "query_counts": {
         "data": 6,
         "analyste": 6
@@ -89,7 +89,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T14:37:22.634Z",
+      "checked_at": "2026-09-18T15:52:01.393Z",
       "query_counts": {
         "data": 1,
         "analyste": 0
@@ -352,9 +352,9 @@
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-18-1631",
+    "id": "watch-2026-09-18-1748",
     "date": "2026-09-18",
-    "completed_at": "2026-09-18T14:37:22.634Z",
+    "completed_at": "2026-09-18T15:52:01.393Z",
     "coverage": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE",
     "new_offers": 0,
     "existing_matches_reconfirmed": 0,
@@ -363,5 +363,5 @@
     "resolved_blockers": [],
     "bpce_polled": false
   },
-  "note": "Contrôle complet du 18 septembre 2026 : recherches séparées data/analyste inchangées chez Crédit Agricole, BNP Paribas et Arkéa. Chez Société Générale, la nouvelle référence 26000FLH a été écartée car elle exige au moins 10 ans d’expérience en monétique. Aucune nouvelle offre RETENUE ou A_VERIFIER ; BPCE n’a pas été interrogé."
+  "note": "Contrôle complet du 18 septembre 2026 : résultats et références inchangés pour les recherches séparées data/analyste chez Crédit Agricole, Société Générale, BNP Paribas et Arkéa. Aucune nouvelle offre RETENUE ou A_VERIFIER ; BPCE n’a pas été interrogé."
 }
