@@ -171,8 +171,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9134391",
-    "gmail_last_processed_message_id": "1a0b60b67a2555c4",
+    "gmail_last_processed_history_id": "9134489",
+    "gmail_last_processed_message_id": "1a0b60cfb21c04b6",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_nL3VAAAA",
     "outlook_last_processed_received_at": "2026-09-18T15:42:35Z",
@@ -4583,14 +4583,14 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b60b67a2555c4:message_added",
-    "message_id": "1a0b60b67a2555c4",
-    "thread_id": "1a0b60b67a2555c4",
-    "observed_at": "2026-09-18T19:43:22.533506Z",
-    "processed_at": "2026-09-18T21:43:34+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b60cfb21c04b6:message_added",
+    "message_id": "1a0b60cfb21c04b6",
+    "thread_id": "1a0b60cfb21c04b6",
+    "observed_at": "2026-09-18T19:45:06.110186Z",
+    "processed_at": "2026-09-18T21:45:33+02:00",
     "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9134391",
-    "post_action_history_id": "9134459"
+    "source_history_id": "9134489",
+    "post_action_history_id": "9134563"
   },
   "gmail_returns_last_event": {
     "at": "2026-09-18T16:07:24+02:00",
@@ -8215,6 +8215,32 @@
       "marked_read": true,
       "provider_labels": [
         "CATEGORY_PROMOTIONS",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-18T21:45:33+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b60cfb21c04b6:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b60cfb21c04b6|1a0b60cfb21c04b6",
+      "message_id": "1a0b60cfb21c04b6",
+      "thread_id": "1a0b60cfb21c04b6",
+      "observed_at": "2026-09-18T19:45:06.110186Z",
+      "source_history_id": "9134489",
+      "provider_history_id": "9134489",
+      "post_action_history_id": "9134563",
+      "reason": "Notification automatique LinkedIn sur des publications du réseau, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.",
+      "sender": "LinkedIn <updates-noreply@linkedin.com>",
+      "subject": "Unsolicited Advisory Founder & Forecaster recently posted",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
         "Campagne/Hors campagne",
         "INBOX"
       ],
@@ -13122,18 +13148,44 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-18T21:45:33+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b60cfb21c04b6:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b60cfb21c04b6|1a0b60cfb21c04b6",
+      "message_id": "1a0b60cfb21c04b6",
+      "thread_id": "1a0b60cfb21c04b6",
+      "observed_at": "2026-09-18T19:45:06.110186Z",
+      "source_history_id": "9134489",
+      "provider_history_id": "9134489",
+      "post_action_history_id": "9134563",
+      "reason": "Notification automatique LinkedIn sur des publications du réseau, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.",
+      "sender": "LinkedIn <updates-noreply@linkedin.com>",
+      "subject": "Unsolicited Advisory Founder & Forecaster recently posted",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
     "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b60b67a2555c4:message_added",
-    "message_id": "1a0b60b67a2555c4",
-    "thread_id": "1a0b60b67a2555c4",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b60cfb21c04b6:message_added",
+    "message_id": "1a0b60cfb21c04b6",
+    "thread_id": "1a0b60cfb21c04b6",
     "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-18T21:43:34+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b60b67a2555c4|1a0b60b67a2555c4",
-    "source_history_id": "9134391",
-    "post_action_history_id": "9134459"
+    "at": "2026-09-18T21:45:33+02:00",
+    "idempotency_key": "gmail|outside_campaign|1a0b60cfb21c04b6|1a0b60cfb21c04b6",
+    "source_history_id": "9134489",
+    "post_action_history_id": "9134563"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -41804,7 +41856,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T21:43:34+02:00",
+  "updated_at": "2026-09-18T21:45:33+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
