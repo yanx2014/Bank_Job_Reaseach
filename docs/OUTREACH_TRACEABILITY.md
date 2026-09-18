@@ -5627,3 +5627,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `7147bb9474abfcc21c01e91280fb824328efc17f`.
 - Journal métrique : commit `9ba4940b8c77ffe17c3cf659bdef218ca4ad41fe`.
+
+## Événement Gmail Les Investisseurs — 18 septembre 2026 à 18 h 07
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5456d7491244:message_added`.
+- Message / fil : `1a0b5456d7491244`.
+- Historique source : `9132736` ; historique après action : `9132808`.
+- Expéditeur : `Les investisseurs <newsletter@mail1.les-investisseurs.com>`.
+- Objet : `Le secret pour gagner +3’220 € quand tout s’effondre`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : newsletter promotionnelle financière promettant des gains en période de baisse, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5456d7491244|1a0b5456d7491244`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert ; aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `abaab1454e6a81357ba6e206ef49c5ad583e9e86`.
+- Journal métrique : commit `de0e0f1251cf775f13df2ab08bf948fd49ef92b8`.
