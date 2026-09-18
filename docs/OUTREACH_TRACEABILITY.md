@@ -5827,3 +5827,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `d404ca927d80fd378cef8a83e2bb053bfbaa36b5`.
 - Métriques consolidées : commit `68ea249d596a39342cdb9f1ac930e94278fe9d3f`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T21:43:34+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b60b67a2555c4:message_added` — message et fil `1a0b60b67a2555c4` — observation `2026-09-18T19:43:22.533506Z` — historique source `9134391`.
+- Expéditeur réel : `"Marni (Your Wing Girl)" <winggirl@winggirlmethod.com>` ; objet : `Before you even open your mouth…`.
+- Classement : `HORS_CAMPAGNE` ; newsletter promotionnelle de coaching relationnel, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9134459`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b60b67a2555c4|1a0b60b67a2555c4`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `57191cfbb00098e46305523bfa9ef06302dbee28`.
+- Métriques consolidées : commit `ac515305851793bac63ee41aa3bd5251e336218e`.
