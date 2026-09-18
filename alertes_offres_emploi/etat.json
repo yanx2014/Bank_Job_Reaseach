@@ -3,7 +3,7 @@
   "created_on": "2026-09-18",
   "timezone": "Europe/Paris",
   "config_version": "2026-09-18.1",
-  "baseline_complete": false,
+  "baseline_complete": true,
   "automation_configuration": {
     "bpce_event_task_id": "6aaa8300458481918589d232e38b7991",
     "sites_task_id": "6aa3adcb255481918ceb9ffc239e3fbd",
@@ -43,32 +43,58 @@
       "last_blocker": null
     },
     "credit_agricole": {
-      "status": "PUBLIC_INDEX_PILOT_PARTIAL_NO_NEW_MATCH",
+      "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
       "checked_on": "2026-09-18",
-      "filtered_run_complete": false,
+      "filtered_run_complete": true,
       "cursor": null,
-      "last_blocker": "Deux recherches logiques séparées « data » et « analyste » contrôlées via l’index public et des fiches officielles. Les filtres interactifs CDD+CDI, Île-de-France et 0–2 ans ne sont pas reproductibles de bout en bout avec l’outil disponible ; les candidats récents examinés étaient hors niveau 0–2 ans, hors contrat ou déjà connus."
+      "last_blocker": null,
+      "checked_at": "2026-09-18T10:47:30Z",
+      "query_counts": {
+        "data": 3,
+        "analyste": 4
+      },
+      "filter_evidence": "CDD et CDI, Île-de-France, 0–2 ans vérifiés dans l’interface officielle ; deux recherches séparées ; 7 résultats uniques parcourus."
     },
     "societe_generale": {
-      "status": "PUBLIC_INDEX_PILOT_PARTIAL_EXISTING_MATCH_CONFIRMED",
+      "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
       "checked_on": "2026-09-18",
-      "filtered_run_complete": false,
+      "filtered_run_complete": true,
       "cursor": null,
-      "last_blocker": "Le moteur interactif n’a pas été reproduit de bout en bout. Les recherches publiques séparées « data » et « analyst/analyste » ont confirmé que la fiche 25000NB2 reste accessible et pertinente, mais elle est déjà connue et présente dans la file historique, donc elle n’est pas une nouvelle alerte."
+      "last_blocker": null,
+      "checked_at": "2026-09-18T10:47:30Z",
+      "query_counts": {
+        "data": 13,
+        "analyst": 0,
+        "analyste": 4
+      },
+      "filter_evidence": "CDI et France vérifiés dans le moteur officiel ; qualification finale Île-de-France ; variantes Analyst puis analyste testées séparément."
     },
     "bnp_paribas": {
-      "status": "PUBLIC_INDEX_PILOT_PARTIAL_NO_NEW_MATCH",
+      "status": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE_NO_NEW_MATCH",
       "checked_on": "2026-09-18",
-      "filtered_run_complete": false,
+      "filtered_run_complete": true,
       "cursor": null,
-      "last_blocker": "Deux recherches logiques séparées « data » et « analyste » contrôlées via l’index public et les fiches officielles. Les résultats récents pertinents examinés étaient des stages, déjà pourvus, hors cible ou demandaient une expérience supérieure. Les valeurs cachées métier/expérience des captures restent non confirmées."
+      "last_blocker": null,
+      "checked_at": "2026-09-18T10:47:30Z",
+      "query_counts": {
+        "data": 6,
+        "analyste": 6
+      },
+      "filter_evidence": "CDI et Île-de-France vérifiés comme filtres actifs ; aucune case métier ou expérience masquée n’a été prétendue ni appliquée.",
+      "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "PUBLIC_INDEX_PILOT_PARTIAL_NO_NEW_MATCH",
+      "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
       "checked_on": "2026-09-18",
-      "filtered_run_complete": false,
+      "filtered_run_complete": true,
       "cursor": null,
-      "last_blocker": "Deux recherches logiques séparées « data » et « analyste » contrôlées via l’index public et le portail officiel. Les offres risques/data récentes examinées étaient hors Île-de-France, en CDD alors que la source est limitée au CDI, ou hors niveau compatible. La reproduction exacte des filtres interactifs reste partielle."
+      "last_blocker": null,
+      "checked_at": "2026-09-18T10:47:30Z",
+      "query_counts": {
+        "data": 1,
+        "analyste": 0
+      },
+      "filter_evidence": "CDI et Île-de-France vérifiés dans le moteur officiel ; deux recherches séparées ; l’unique résultat data était ancien et hors activité cible."
     }
   },
   "offers": {
@@ -184,6 +210,62 @@
       "url": "https://recrutement.arkea.com/offre-de-emploi/imprimer-fiche-emploi-analyste-risques-de-credits-professionnels-h-f-cdi_9105.aspx",
       "reason": "Missions risques/processus/reporting pertinentes, mais poste à Brest et 3–5 ans d’expérience en crédit professionnels idéalement, avec compétences crédit/finance spécialisées ; hors localisation cible.",
       "config_version": "2026-09-18.1"
+    },
+    "credit_agricole:2026-114327": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-15",
+      "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/578-170470-4-analyste-risque-de-credit-et-de-portefeuille---secteur-transport-hf-reference--2026-114327--/",
+      "reason": "Analyse de crédit Corporate/financements structurés, opinions de crédit, comités et notations internes ; missions non majoritairement Data Analyst malgré quelques travaux de backtesting et de portefeuille.",
+      "config_version": "2026-09-18.1"
+    },
+    "societe_generale:26000H5R": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-08-06",
+      "url": "https://careers.societegenerale.com/offres-d-emploi/coordinateur-systemes-de-notation-26000H5R-fr",
+      "reason": "Missions data/monitoring/KRI pertinentes, mais minimum obligatoire de 8 ans d’expérience et expertise RWA/notation ; incompatible avec le niveau junior.",
+      "config_version": "2026-09-18.1"
+    },
+    "societe_generale:26000CP9": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-08-03",
+      "url": "https://careers.societegenerale.com/offres-d-emploi/chef-de-projet-irb-model-change-26000CP9-fr",
+      "reason": "Pilotage de projet IRB et remédiation data/process, mais 10 ans d’expérience significative exigés ; hors niveau cible et publication au-delà de 14 jours.",
+      "config_version": "2026-09-18.1"
+    },
+    "societe_generale:26000JIH": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-17",
+      "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-quantitatif-risques-de-marche-perimetre-equity-26000JIH-fr",
+      "reason": "Rôle de validation de modèles/pricing et développement quantitatif, non Data Analyst ; minimum 3 ans en quant/recherche/trading, C# et mathématiques financières requis.",
+      "config_version": "2026-09-18.1"
+    },
+    "bnp_paribas:!I_CIB_GM_2201": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-07-21",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/analyste-quantitatif-ressources-financing-f-h",
+      "reason": "Offre quantitative/développement de plateforme, pas Data Analyst ; mise à jour ancienne, au moins 3 ans d’expérience et langage objet C++/C# demandés.",
+      "config_version": "2026-09-18.1"
+    },
+    "bnp_paribas:!I_ESTREEM26_80": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-05-26",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/estreem-business-analyst-reglementaire-scheme-h-f",
+      "reason": "Business Analyst fonctionnel/réglementaire paiements, niveau expérimenté avec au moins 5 ans ; hors activité Data Analyst, hors niveau et hors fraîcheur.",
+      "config_version": "2026-09-18.1"
+    },
+    "arkea:9008": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-06-30",
+      "url": "https://www.recrutement.arkea.com/offre-de-emploi/emploi-chef-de-projet-fidelisation-segment-des-independants-h-f_9008.aspx",
+      "reason": "Seul résultat du mot-clé data avec CDI et Île-de-France ; offre ancienne et rôle de chef de projet fidélisation, non Data Analyst.",
+      "config_version": "2026-09-18.1"
     }
   },
   "known_manual_shortlist": {
@@ -239,7 +321,9 @@
     "societe_generale:BLOCKED_DYNAMIC_SEARCH_RESULTS": {
       "reported_on": "2026-09-18",
       "channel": "setup_chat_commentary",
-      "repeat_only_if_changed": true
+      "repeat_only_if_changed": true,
+      "resolved_on": "2026-09-18",
+      "resolution_note": "Le moteur officiel dynamique a été contrôlé de bout en bout avec CDI, France et les recherches séparées data, Analyst et analyste."
     },
     "bnp_paribas:FILTER_VALUES_HIDDEN": {
       "reported_on": "2026-09-18",
@@ -248,12 +332,17 @@
     }
   },
   "last_completed_run": {
-    "id": "pilot-2026-09-18-02",
+    "id": "watch-2026-09-18-1247",
     "date": "2026-09-18",
-    "coverage": "PARTIAL_PUBLIC_INDEX",
+    "completed_at": "2026-09-18T10:47:30Z",
+    "coverage": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE",
     "new_offers": 0,
-    "existing_matches_reconfirmed": 1,
+    "existing_matches_reconfirmed": 0,
+    "new_blockers": 0,
+    "resolved_blockers": [
+      "societe_generale:BLOCKED_DYNAMIC_SEARCH_RESULTS"
+    ],
     "bpce_polled": false
   },
-  "note": "Deuxième passage pilote exécuté le 18 septembre 2026 avec recherches logiques séparées Data et Analyst/Analyste via les capacités publiques disponibles. Aucune nouvelle offre RETENUE/A_VERIFIER n’a été ajoutée ; la fiche SG 25000NB2 déjà connue a été reconfirmée accessible. Couverture partielle : les filtres interactifs n’ont pas été reproduits de bout en bout sur tous les portails. BPCE reste exclusivement événementiel."
+  "note": "Contrôle officiel du 18 septembre 2026 : filtres confirmés et recherches séparées data/analyste parcourus sur Crédit Agricole, Société Générale, BNP Paribas et Arkéa. Aucune nouvelle offre RETENUE ou A_VERIFIER. Le blocage du moteur SG est résolu. BPCE n’a pas été interrogé."
 }
