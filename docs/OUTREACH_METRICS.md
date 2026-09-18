@@ -4113,3 +4113,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `1d81e768331b9045fcc4acd24e62e5ea458c9c1b`.
+
+## 2026-09-18 14:55 Europe/Paris — lot LinkedIn final
+
+- Trace : `LINKEDIN_FINAL_20260918_145522`
+- Couverture : 500 BANK-ID lus ; 37 dossiers email épuisés ; 22 reliquats LinkedIn rapprochés.
+- Nouvelle acceptation : BANK-387 (Rihab BAKKALI KASMI), relation de premier niveau, composeur vide.
+- Messages dus : 12 (5 ouvertures, 7 FU1) ; confirmés envoyés : 0.
+- Invitations confirmées aujourd’hui : 0 ; stock admissible vérifié : 8 ; confirmées envoyées : 0.
+- Doublons évités : 5 invitations déjà en attente, 1 relation existante ; 4 profils ambigus exclus ; 1 blocage fournisseur conservé.
+- Résultat : `AWAITING_REQUIRED_TOOL_CONFIRMATION` ; aucune saisie ni aucun clic d’envoi.
