@@ -1,5 +1,5 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "effective_at": "2026-09-14T17:20:00+02:00",
   "timezone": "Europe/Paris",
@@ -62,7 +62,7 @@
       "same_thread": true,
       "third_followup_forbidden": true
     },
-    "growth_rule": "increase only until 100; then hold at 100; never force volume",
+    "growth_rule": "TARGET_FULL_DAILY_CAP_WHEN_ELIGIBLE_DUE_STOCK_EXISTS",
     "minimum_inter_email_delay_seconds": 12,
     "counter_rules": {
       "sent_confirmed_outbound_counts": true,
@@ -88,7 +88,11 @@
       "scope": "gmail_and_outlook_combined",
       "final_batch_condition": "PENDING_DUE_ACTIONS_AND_DAILY_CONFIRMED_BELOW_100",
       "final_batch_additional_quota": false,
-      "overflow": "NEXT_BATCH_IDEMPOTENT"
+      "overflow": "NEXT_BATCH_IDEMPOTENT",
+      "regular_batch_fill_rule": "SEND_EXACTLY_MIN(50, ELIGIBLE_DUE_ACTIONS, DAILY_REMAINING_CAPACITY)",
+      "final_batch_exceptional": true,
+      "final_batch_normal_batch_cap_applies": false,
+      "final_batch_send_formula": "send_count = min(100 - confirmed_quota_counted_email_outreach_today, eligible_due_email_actions)"
     },
     "automatic_absence": {
       "explicit_return_date_rule": "ACTUAL_RETURN_DATE_PLUS_2_BUSINESS_DAYS",
@@ -133,7 +137,25 @@
       "final_batch_condition": "PENDING_DUE_MESSAGES_AND_DAILY_CONFIRMED_BELOW_40",
       "final_batch_additional_quota": false,
       "standing_send_authorization": true,
-      "reply_messages_count_toward_daily_quota": false
+      "reply_messages_count_toward_daily_quota": false,
+      "regular_batch_fill_rule": "SEND_EXACTLY_MIN(20, ELIGIBLE_DUE_MESSAGES, DAILY_REMAINING_CAPACITY)",
+      "final_batch_exceptional": true,
+      "final_batch_normal_batch_cap_applies": false,
+      "final_batch_send_formula": "send_count = min(40 - confirmed_linkedin_opening_fu1_fu2_today, eligible_due_linkedin_messages)"
+    },
+    "invitation_batches": {
+      "times": [
+        "08:30",
+        "12:30",
+        "14:30"
+      ],
+      "final_catchup_time": "14:30",
+      "daily_cap": 50,
+      "quota_separate_from_linkedin_messages": true,
+      "regular_batch_fill_rule": "SEND_ALL_ELIGIBLE_INVITATIONS_UP_TO_DAILY_REMAINING_CAPACITY",
+      "final_batch_exceptional": true,
+      "final_batch_send_formula": "send_count = min(50 - confirmed_linkedin_invitations_today, eligible_linkedin_invitations)",
+      "current_campaign_deadline_rule": "NO_NEW_INVITATIONS_AFTER_INITIAL_CONTACT_DEADLINE"
     }
   },
   "cross_channel": {
@@ -168,7 +190,7 @@
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
   },
-  "updated_at": "2026-09-18T12:15:00+02:00",
+  "updated_at": "2026-09-18T13:15:00+02:00",
   "refusal_thank_you": {
     "status": "ACTIVE_EMAIL_AND_LINKEDIN",
     "validated_at": "2026-09-16",
@@ -273,5 +295,28 @@
       "provider_sent_proof"
     ],
     "reset_due_at": false
+  },
+  "quota_saturation_rule": {
+    "effective_at": "2026-09-18T13:15:00+02:00",
+    "name": "MANDATORY_CAPACITY_SATURATION_AND_EXCEPTIONAL_FINAL_BATCH",
+    "principle": "Each regular batch must use its full configured batch capacity whenever at least that many eligible due actions exist. The 14:30 final batch is exceptional and is not capped by the normal per-batch capacity.",
+    "formulas": {
+      "email_final": "send_count = min(100 - confirmed_quota_counted_email_outreach_today, eligible_due_email_actions)",
+      "linkedin_messages_final": "send_count = min(40 - confirmed_linkedin_opening_fu1_fu2_today, eligible_due_linkedin_messages)",
+      "linkedin_invitations_final": "send_count = min(50 - confirmed_linkedin_invitations_today, eligible_linkedin_invitations)"
+    },
+    "counting": {
+      "email_daily_cap": 100,
+      "linkedin_message_daily_cap": 40,
+      "linkedin_invitation_daily_cap": 50,
+      "replies_excluded": true,
+      "invitations_separate_from_linkedin_messages": true
+    },
+    "mandatory_limits": [
+      "Never send before due_at.",
+      "Never fabricate recipients or send duplicates merely to fill a quota.",
+      "Human reply, post-reply outbound, refusal/closure, bounce, absence, ambiguity, provider restriction and campaign deadline remain hard exclusions.",
+      "If eligible stock is below the daily gap, send all eligible stock and persist the unmet gap as ELIGIBLE_STOCK_EXHAUSTED, not as a successful quota fill."
+    ]
   }
 }
