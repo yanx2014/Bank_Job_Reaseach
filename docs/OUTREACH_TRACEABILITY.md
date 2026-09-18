@@ -5464,3 +5464,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `052538e4335622d321b9ecfba4e2b08d61b8ba7f`.
 - Journal métrique : commit `18672649ebed45527b9b90d4034a5a7a62878292`.
+
+
+## Réponse défavorable de Guillaume Roche — 18 septembre 2026 à 16 h 07
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4d79eb06d629:message_added`.
+- Contact : `BANK-078` — Guillaume Roche — `guillaume.roche@bnpparibas.com`.
+- Message : `1a0b4d79eb06d629` ; fil Gmail : `1a0a9893b2c280d9`.
+- Historique source : `9131726` ; historique après lecture : `9131796`.
+- Objet : `RE: [EXTERNAL] Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU`.
+- Classification : `REPONSE_HUMAINE_DEFAVORABLE`.
+- Motif : Guillaume indique ne pouvoir donner une suite favorable et précise qu’aucun recrutement de prestataire n’est en cours dans son service ; aucune redirection ni demande de non-contact.
+- Effet multicanal : FU2 email `BANK-078|gmail|follow_up_2|1a0a9893b2c280d9|guillaume.roche@bnpparibas.com` arrêté ; aucune action LinkedIn associée retrouvée dans l’état.
+- Réconciliation : trois messages dans le fil Gmail, aucun message de Yann après le refus ; zéro correspondance Outlook ; aucune courtoisie antérieure.
+- Courtoisie : `BANK-078|email|refusal_thanks|1a0a9893b2c280d9` mise en file `PENDING` avec le modèle actuel ; aucun envoi par cette routine.
+- État : commit `26ba609549facb8735a1a3875cc0dc133f8c9963`.
+- Journal métrique : commit `14a1f35fce1321da3731cac85a9e8473835ae6f1`.
