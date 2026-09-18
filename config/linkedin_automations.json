@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "updated_on": "2026-09-18",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "execution_amendment_file": "docs/FOLLOWUP_EXECUTION_AMENDMENT_2026-09-17.md",
@@ -10,14 +10,18 @@
     "id": "6aaa837153108191a214f345a13aba6a",
     "title": "Contrôler LinkedIn campagne",
     "enabled": true,
-    "minute": 20,
     "active_from": "2026-09-16T14:20:00+02:00",
     "active_through": "2026-09-30T17:20:00+02:00",
-    "scheduled_mode": "EXECUTE_VALIDATED_ACTIONS_WHEN_TOOL_PERMITS",
+    "scheduled_mode": "EXECUTE_VALIDATED_ACTIONS_IN_BATCHES_WHEN_TOOL_PERMITS",
     "interactive_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS",
     "service_update_confirmed_at": "2026-09-17T14:47:29.589351Z",
     "service_update_status": "SUCCESS",
-    "schedule_changed": false
+    "schedule_changed": false,
+    "schedule_times": [
+      "08:30",
+      "12:30",
+      "14:30"
+    ]
   },
   "invitation_rules": {
     "no_note": true,
@@ -54,7 +58,18 @@
       "follow_up_2"
     ],
     "external_action_time_confirmation_still_applies": true,
-    "authorization_amendment": "LINKEDIN_STANDING_SEND_2026_09_18"
+    "authorization_amendment": "LINKEDIN_STANDING_SEND_2026_09_18",
+    "message_batches": {
+      "normal_times": [
+        "08:30",
+        "12:30"
+      ],
+      "final_catchup_time": "14:30",
+      "max_messages_per_batch": 20,
+      "daily_cap": 40,
+      "final_batch_additional_quota": false,
+      "overflow": "NEXT_BATCH_IDEMPOTENT"
+    }
   },
   "priority": [
     "human_replies_and_interviews",
