@@ -3799,3 +3799,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Envois confirmés : 0 message, 0 relance, 0 invitation.
 - Récupération technique : 1 reprise après un rendu incomplet du premier composeur, puis vérification des quatre composeurs confirmée.
 - État consolidé : commit `177242fac8e54d25f9a0e37ac8c14e80b101ff01`.
+
+## Contrôle Gmail — 18 septembre 2026 à 07 h 01
+
+- Message `1a0b2e38a15f7062` : newsletter éditoriale automatique de L’Usine Digitale consacrée à Salesforce, OpenAI et Anthropic.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `d110f3ef3e61e0d037ab748e6de2c0a522c8ffe4`.
