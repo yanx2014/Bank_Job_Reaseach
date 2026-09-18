@@ -3965,3 +3965,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Contrôles croisés : aucun entrant correspondant dans Gmail ou Outlook.
 - Incident borné : 1 temporisation Outlook résolue et 1 délai d’attente navigateur ; les preuves antérieures non ambiguës sont conservées.
 - État consolidé : commit `48f06d781a2358cd622dcf3c9568087d9df92a44`.
+
+## Contrôle Gmail — 18 septembre 2026 à 11 h 07
+
+- Message `1a0b3c33db213f73` : confirmation automatique d’inscription eFinancialCareers depuis une adresse `no-reply`.
+- Message `1a0b3c33a47ba3bf` : notification automatique Google relative à l’utilisation de « Se connecter avec Google » sur efinancialcareers.fr.
+- Classification des deux messages : `HORS_CAMPAGNE`.
+- Actions Gmail confirmées : libellé `Campagne/Hors campagne` appliqué et messages marqués comme lus.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- États consolidés : commits `779a7a6f9c5ac3b1f7b52dff044b732e103fd5a8` et `d438dfd1ea106d84d8b24232867570c3a50ec288`.
+
