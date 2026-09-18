@@ -5937,3 +5937,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `162d00db8067e4d193cc1cf786fff7ff433988d1`.
 - Métriques consolidées : commit `5da29bcf4bba3b5babb792d75343fb1830e08e45`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T01:49:05+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b6ec23dde650b:message_added` — message et fil `1a0b6ec23dde650b` — observation `2026-09-18T23:48:50.830585Z` — historique source `9135502`.
+- Expéditeur réel : `"Marni (Your Wing Girl)" <winggirl@winggirlmethod.com>` ; objet : `Put me in your pocket`.
+- Classement : `HORS_CAMPAGNE` ; newsletter promotionnelle Wing Girl Academy consacrée au coaching relationnel, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9135570`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b6ec23dde650b|1a0b6ec23dde650b`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `ca38794e4bda4b1f47b6659add53f51a90733d71`.
+- Métriques consolidées : commit `9eba427126facb52db184fb1438fe0ff121b808e`.
