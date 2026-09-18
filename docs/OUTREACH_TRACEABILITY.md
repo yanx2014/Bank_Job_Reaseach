@@ -5750,3 +5750,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `57d14f0fc67f3028b936c0f2016fa555c06e7bc5`.
 - Métriques consolidées : commit `7add4318f96559927a88590b16d1350dbd1a4f0d`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T20:14:01+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5b59cfd271e6:message_added` — message et fil `1a0b5b59cfd271e6` — observation `2026-09-18T18:07:49.637980Z` — historique source `9133759`.
+- Expéditeur réel : `Uber Eats <uber@uber.com>` ; objet : `Order new and old favorites from Franprix`.
+- Classement : `HORS_CAMPAGNE` ; courriel promotionnel de restauration et livraison sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9133894`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5b59cfd271e6|1a0b5b59cfd271e6`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `d6de1276ced80ab65a918513d202b156819f7e30`.
+- Métriques consolidées : commit `0e8f5f78731fc91f0baadb5976c3c05fdf09e96f`.
