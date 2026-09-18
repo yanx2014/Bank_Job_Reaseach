@@ -4189,3 +4189,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `74c3cf6d0abf7f684ff17d16dff78360993ae68e`.
+
+## Contrôle Gmail — 18 septembre 2026 à 17 h 16
+
+- Message `1a0b5171c38e78d3` : courriel promotionnel Urban Sports Bar invitant à regarder le Classico OM–PSG et à réserver une table.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `bc5bfb82182fa4a42b4d477a65695e0673759d51`.
