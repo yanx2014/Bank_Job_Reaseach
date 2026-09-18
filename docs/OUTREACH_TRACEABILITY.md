@@ -5036,3 +5036,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `5894d5fead7cfb3c802eb5bdad195c0f1630e9e0`
 - Persistance métriques : `7db1f97bf46029efa747de499883278054eaa132`
+
+## Événement Gmail 1a0b394bf3a6f79a
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b394bf3a6f79a:message_added`
+- Message / fil : `1a0b394bf3a6f79a` / `1a0b394bf3a6f79a`
+- Historique source : `9128416`
+- Historique après action Gmail : `9128489`
+- Expéditeur : `Stuart <newsletter@stuart.com>`
+- Objet : `10 € offerts sur votre prochaine livraison`
+- Classification : `HORS_CAMPAGNE`
+- Motif : newsletter promotionnelle automatique proposant une réduction sur une prochaine livraison, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b394bf3a6f79a|1a0b394bf3a6f79a`
+- Libellés avant : `CATEGORY_PROMOTIONS`, `UNREAD`, `INBOX`
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `798099bf33edf0dfc4c7a3ff9f22ea6c6e3f85aa`
+- Persistance métriques : `812107886181d17db8aa4cd84d7b57895b29e275`
