@@ -1452,11 +1452,11 @@
   },
   "email_followup_last_action": {
     "action": "SEND_FU1",
-    "checked_at": "2026-09-18T15:04:18+02:00",
-    "contact_id": "BANK-297",
-    "recipient": "youssef.ait-tahar@bpce.fr",
-    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxYAAAA",
-    "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr_AAAA",
+    "checked_at": "2026-09-18T15:04:52+02:00",
+    "contact_id": "BANK-300",
+    "recipient": "yousra.badji@quanteam.fr",
+    "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxZAAAA",
+    "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr-AAAA",
     "status": "SENT_CONFIRMED",
     "sent_folder_confirmed": true
   },
@@ -13946,9 +13946,12 @@
         "sequence_step": "follow_up_1",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr-AAAA",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr-AAAA",
-        "status": "RESERVED",
+        "status": "SENT_CONFIRMED",
         "reserved_at": "2026-09-18T15:04:36+02:00",
-        "lease_expires_at": "2026-09-18T13:16:37.519Z"
+        "lease_expires_at": null,
+        "sent_at": "2026-09-18T15:04:50+02:00",
+        "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxZAAAA",
+        "sent_folder_confirmed": true
       }
     ],
     "email_initial_confirmed": [
@@ -39018,10 +39021,10 @@
       "requires_provider_reconciliation_before_send": true,
       "requires_linkedin_recheck_before_send": true,
       "schedule_basis": "FULL_LEDGER_RECONCILIATION_2026_09_18_PROVIDER_VERIFIED",
-      "status": "RESERVED",
-      "external_action_taken": false,
+      "status": "SENT_CONFIRMED",
+      "external_action_taken": true,
       "reserved_at": "2026-09-18T15:04:36+02:00",
-      "lease_expires_at": "2026-09-18T13:16:37.519Z",
+      "lease_expires_at": null,
       "last_revalidated_at": "2026-09-18T15:04:36+02:00",
       "provider_reconciliation": {
         "checked_at": "2026-09-18T15:04:36+02:00",
@@ -39031,7 +39034,37 @@
         "existing_followup_after_source": false,
         "original_in_sent": true,
         "linkedIn_sequence_absent_in_state": true
+      },
+      "sent_at": "2026-09-18T15:04:50+02:00",
+      "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxZAAAA",
+      "sent_folder_confirmed": true,
+      "proof": {
+        "provider": "outlook",
+        "folder": "Éléments envoyés",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxZAAAA",
+        "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr-AAAA",
+        "verified_at": "2026-09-18T15:04:52+02:00"
       }
+    },
+    {
+      "channel": "outlook",
+      "contact_id": "BANK-300",
+      "due_at": "2026-09-22T15:04:42+02:00",
+      "email": "yousra.badji@quanteam.fr",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-300|outlook|follow_up_2|outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr-AAAA|yousra.badji@quanteam.fr",
+      "name": "Yousra BADJI",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxZAAAA",
+      "source_sent_at": "2026-09-18T15:04:50+02:00",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr-AAAA",
+      "variable2": "Yousra",
+      "variable3": "la donnée et le reporting de risque",
+      "requires_provider_reconciliation_before_send": true,
+      "requires_linkedin_recheck_before_send": true,
+      "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME"
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -39357,7 +39390,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T15:04:37+02:00",
+  "updated_at": "2026-09-18T15:04:52+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -40749,6 +40782,15 @@
       "contact_id": "BANK-300",
       "idempotency_key": "BANK-300|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr-AAAA|yousra.badji@quanteam.fr",
       "event": "RESERVED",
+      "batch_id": "EMAIL_FOLLOWUPS_20260918_1430_FINAL"
+    },
+    {
+      "at": "2026-09-18T15:04:52+02:00",
+      "contact_id": "BANK-300",
+      "idempotency_key": "BANK-300|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr-AAAA|yousra.badji@quanteam.fr",
+      "event": "SENT_CONFIRMED",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxZAAAA",
+      "fu2_due_at": "2026-09-22T15:04:42+02:00",
       "batch_id": "EMAIL_FOLLOWUPS_20260918_1430_FINAL"
     }
   ],
