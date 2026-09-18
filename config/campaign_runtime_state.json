@@ -3222,11 +3222,16 @@
       "channel": "outlook",
       "contact_id": "BANK-034",
       "explicit_return_date": "2026-09-28",
-      "followups_resume_on": "2026-09-29",
+      "followups_resume_on": "2026-10-01",
       "human_reply": false,
       "reason": "AUTOMATIC_ABSENCE",
       "received_at": "2026-09-14T11:36:56Z",
-      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDNAAAA"
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfDNAAAA",
+      "stated_absent_until_inclusive": "2026-09-28",
+      "actual_return_date": "2026-09-29",
+      "absence_recalculation_rule": "ABSENT_UNTIL_INCLUSIVE_NEXT_BUSINESS_DAY_PLUS_2_BUSINESS_DAYS",
+      "recalculated_at": "2026-09-18T11:45:38+02:00",
+      "campaign_effect": "AFTER_SEQUENCE_MONITORING_END_NO_AUTOMATED_FOLLOWUP"
     },
     {
       "channel": "gmail",
@@ -3260,11 +3265,14 @@
       "channel": "gmail",
       "contact_id": "BANK-113",
       "explicit_return_date": "2026-09-21",
-      "followups_resume_on": "2026-09-22",
+      "followups_resume_on": "2026-09-23",
       "human_reply": false,
       "reason": "AUTOMATIC_ABSENCE",
       "received_at": "2026-09-15T08:38:45Z",
-      "source_message_id": "1a0a438056bcb393"
+      "source_message_id": "1a0a438056bcb393",
+      "actual_return_date": "2026-09-21",
+      "absence_recalculation_rule": "ACTUAL_RETURN_DATE_PLUS_2_BUSINESS_DAYS",
+      "recalculated_at": "2026-09-18T11:45:38+02:00"
     },
     {
       "channel": "gmail",
@@ -3747,7 +3755,7 @@
       "contact_id": "BANK-146",
       "email": "antoine.delestre@natixis.com",
       "explicit_return_date": "2026-09-22",
-      "followups_resume_on": "2026-09-23",
+      "followups_resume_on": "2026-09-25",
       "gmail_labels": [
         "Campagne/Absence automatique",
         "Campagne/Redirection"
@@ -3763,7 +3771,11 @@
         "Mylène Haziza",
         "François Deliez"
       ],
-      "source_message_id": "1a0b3474bdc5a720"
+      "source_message_id": "1a0b3474bdc5a720",
+      "stated_absent_until_inclusive": "2026-09-22",
+      "actual_return_date": "2026-09-23",
+      "absence_recalculation_rule": "ABSENT_UNTIL_INCLUSIVE_NEXT_BUSINESS_DAY_PLUS_2_BUSINESS_DAYS",
+      "recalculated_at": "2026-09-18T11:45:38+02:00"
     }
   ],
   "email_session_0830_current": {
@@ -33848,12 +33860,13 @@
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
       },
-      "deferred_until": "2026-09-23T08:49:37+02:00",
-      "defer_reason": "AUTOMATIC_ABSENCE_WITH_EXPLICIT_RETURN_DATE",
-      "followups_resume_on": "2026-09-23",
+      "deferred_until": "2026-09-25T08:49:37+02:00",
+      "defer_reason": "AUTOMATIC_ABSENCE_UNTIL_2026_09_22_INCLUSIVE_RETURN_2026_09_23_PLUS_2_BUSINESS_DAYS",
+      "followups_resume_on": "2026-09-25",
       "suspension_source_message_id": "1a0b3474bdc5a720",
       "suspension_recorded_at": "2026-09-18T08:54:34+02:00",
-      "last_revalidated_at": "2026-09-18T08:54:34+02:00"
+      "last_revalidated_at": "2026-09-18T11:45:38+02:00",
+      "next_eligible_batch_at": "2026-09-25T12:30:00+02:00"
     },
     {
       "channel": "gmail",
@@ -34634,7 +34647,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T11:38:11+02:00",
+  "updated_at": "2026-09-18T11:45:38+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
