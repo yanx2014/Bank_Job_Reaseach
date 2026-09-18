@@ -5054,3 +5054,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `798099bf33edf0dfc4c7a3ff9f22ea6c6e3f85aa`
 - Persistance métriques : `812107886181d17db8aa4cd84d7b57895b29e275`
+
+## Événement Gmail 1a0b39634e2052eb
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b39634e2052eb:message_added`
+- Message / fil : `1a0b39634e2052eb` / `1a0b39634e2052eb`
+- Historique source : `9128523`
+- Historique après action Gmail : `9128594`
+- Expéditeur : `FlixBus <noreply@travel.mail.flixbus.com>`
+- Objet : `Profitez de -15 % sur votre prochain voyage`
+- Classification : `HORS_CAMPAGNE`
+- Motif : newsletter promotionnelle automatique proposant une réduction sur un prochain voyage, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b39634e2052eb|1a0b39634e2052eb`
+- Libellés avant : `CATEGORY_PROMOTIONS`, `UNREAD`, `INBOX`
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `d0cfa3b1e8fcbf9064dc689179f3312324809831`
+- Persistance métriques : `a5a2d958966a72732673d7c853d3bd09196756a9`
