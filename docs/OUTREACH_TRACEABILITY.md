@@ -5849,3 +5849,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `49c3110714d042d775e509dc241feec4631afbad`.
 - Métriques consolidées : commit `1940d7190c1c464b14696070d7881d79d1bd62d8`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T21:52:38+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b613b3794e7d0:message_added` — message et fil `1a0b613b3794e7d0` — observation `2026-09-18T19:52:26.968222Z` — historique source `9134595`.
+- Expéditeur réel : `CBS Sports Staff <contact@email.cbssports.com>` ; objet : `What to watch Friday: Houston vs. Texas Tech in ranked Big 12 CFB clash, MLB + more best bets`.
+- Classement : `HORS_CAMPAGNE` ; newsletter sportive CBS Sports consacrée aux pronostics et programmes de football américain et de baseball, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9134669`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b613b3794e7d0|1a0b613b3794e7d0`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `6d30bbd8f9d79eebc7fb368f7f1d08c60966bf09`.
+- Métriques consolidées : commit `1635850087366dcdffcba30c9b7eb66d0d0f667b`.
