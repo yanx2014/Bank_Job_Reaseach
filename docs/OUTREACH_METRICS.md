@@ -4329,3 +4329,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `f84a936e5c8bbea20424327e81345ca563d406aa`.
+
+## Contrôle Gmail — 18 septembre 2026 à 19 h 52
+
+- Message `1a0b5a172bcf4aed` : notification promotionnelle annonçant une soirée London Toxic Party au Ministry of Sound, déjà classée comme spam par Gmail.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu ; le statut spam a été conservé.
+- Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `2c9efeca975bec933f7c5e581b3b32afe36e9f7f`.
