@@ -4803,3 +4803,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `d110f3ef3e61e0d037ab748e6de2c0a522c8ffe4`
 - Persistance métriques : `4784372303cf37f8dce18b65df1e21573d510d4c`
+
+## Événement Gmail 1a0b2e8f76d1e094
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b2e8f76d1e094:message_added`
+- Message / fil : `1a0b2e8f76d1e094` / `1a0b2e8f76d1e094`
+- Historique source : `9126626`
+- Historique après action Gmail : `9126705`
+- Expéditeur : `Lumosity <info@notifications.lumosity.com>`
+- Objet : `Your Daily Training Reminder`
+- Classification : `HORS_CAMPAGNE`
+- Motif : rappel automatique invitant à effectuer l’entraînement quotidien Lumosity, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b2e8f76d1e094|1a0b2e8f76d1e094`
+- Libellés avant : `UNREAD`, `CATEGORY_UPDATES`, `INBOX`
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `07d97caf452a4524f0c0db12959f60f6ab1889ab`
+- Persistance métriques : `95a9bf72e202c5576a5ca3edfc12dd92d4cf6f70`
