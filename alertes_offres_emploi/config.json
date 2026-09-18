@@ -1,0 +1,115 @@
+{
+  "version": "2026-09-18.1",
+  "timezone": "Europe/Paris",
+  "purpose": "Alertes Data Analyst dans ChatGPT et suivi léger dans ce dossier, sans candidature automatique.",
+  "independent_of_outreach_campaign": true,
+  "end_date": null,
+  "automations": {
+    "bpce_existing_gmail_event_id": "6aaa8300458481918589d232e38b7991",
+    "career_sites_watch_id": "6aa3adcb255481918ceb9ffc239e3fbd",
+    "career_sites_frequency": "HOURLY",
+    "bpce_email_polling": false
+  },
+  "searches": {
+    "logical_queries": ["data", "analyste"],
+    "analyste_language_variant": "analyst",
+    "mode": "Recherches séparées puis union dédupliquée. Jamais data ET analyste comme condition cumulée.",
+    "reset_keywords_between_searches": true,
+    "language_rule": "Utiliser Analyst sur le portail SG anglophone comme dans la capture. Si le moteur ne rapproche pas analyst et analyste, tester séparément la variante linguistique, dans la même famille logique.",
+    "pagination": "Parcourir tous les résultats nécessaires et conserver un curseur si le contrôle est incomplet. Ne pas annoncer un contrôle complet sans avoir couvert les deux recherches."
+  },
+  "sources": {
+    "bpce": {
+      "mode": "existing_gmail_event",
+      "mailbox": "yannebrou@gmail.com",
+      "verified_sender": "nepasrepondre@m.recrutement.bpce.fr",
+      "alert_name": "Analyst",
+      "confirmation_message_id": "1a0ab8f10247ed84",
+      "official_sender_domain": "recrutement.bpce.fr",
+      "selection": "Offres réellement contenues dans l'alerte enregistrée par Yann. Ne pas modifier son abonnement ni supposer qu'il couvre toutes les entités, notamment Natixis.",
+      "saved_site_filter_details_verified": false,
+      "qualification_contracts": ["CDI"],
+      "qualification_region": "Île-de-France",
+      "qualification_experience": "Junior ou expérience compatible, généralement 0 à 3 ans",
+      "missing_information": "Une offre présélectionnée par BPCE sans incompatibilité certaine peut être transmise À VÉRIFIER, avec les réserves exactes."
+    },
+    "credit_agricole": {
+      "mode": "career_site",
+      "url": "https://groupecreditagricole.jobs/fr/nos-offres/",
+      "contracts": ["CDD", "CDI"],
+      "contracts_evidence": "Cases CDD et CDI cochées dans IMG_6338.png ; exception propre à cette source.",
+      "experience_ui": "0 - 2 ans",
+      "experience_evidence": "Case 0 - 2 ans cochée dans IMG_6340.png.",
+      "region": "Île-de-France",
+      "region_evidence": "Critère utilisateur antérieur. Une localisation est sélectionnée dans la capture, mais sa valeur est masquée.",
+      "metier_ui": null,
+      "education_ui": null
+    },
+    "societe_generale": {
+      "mode": "career_site",
+      "url": "https://careers.societegenerale.com/rechercher",
+      "observed_data_query_url": "https://careers.societegenerale.com/rechercher?query=data",
+      "contracts": ["CDI"],
+      "contract_ui": "Permanent contract",
+      "country_ui": "France",
+      "filters_evidence": "Permanent contract et France visibles dans IMG_6341.png et IMG_6342.png ; mot-clé Analyst.",
+      "qualification_region": "Île-de-France",
+      "qualification_experience": "Junior ou expérience compatible, généralement 0 à 3 ans",
+      "inherited_criteria_note": "Île-de-France et junior viennent des critères antérieurs, pas de cases visibles dans ces captures.",
+      "speciality_ui": null
+    },
+    "bnp_paribas": {
+      "mode": "career_site",
+      "url": "https://group.bnpparibas/emploi-carriere/toutes-offres-emploi",
+      "contracts": ["CDI"],
+      "region": "Île-de-France",
+      "filters_evidence": "CDI et Île-de-France cochés dans IMG_6343.png et IMG_6344.png.",
+      "metier_ui_confirmed": null,
+      "metier_suggested_in_screenshot": "Transformation numérique & data",
+      "experience_ui_confirmed": null,
+      "pending_confirmation": "Le métier et le niveau d'expérience sélectionnés sont repliés. La suggestion Transformation numérique & data n'est pas une preuve de sélection.",
+      "provisional_rule": "Conserver CDI et Île-de-France ; qualifier junior/première expérience compatible dans la fiche. Ne pas inventer ni imposer une case métier ou expérience cachée. Signaler que la reproduction exacte de ces deux filtres reste à confirmer.",
+      "qualification_experience": "Junior ou expérience compatible, généralement 0 à 3 ans"
+    },
+    "arkea": {
+      "mode": "career_site",
+      "url": "https://www.recrutement.arkea.com/accueil.aspx?LCID=1036",
+      "scope_evidence": "Maintien de l'ajout Arkéa demandé précédemment ; aucune capture Arkéa dans cette demande.",
+      "contracts": ["CDI"],
+      "region": "Île-de-France",
+      "qualification_experience": "Junior ou expérience compatible, généralement 0 à 3 ans",
+      "metier_ui": null
+    }
+  },
+  "qualification": {
+    "target": "Data Analyst ou poste dont les missions effectives sont majoritairement analyse de données, indicateurs, reporting/BI, qualité des données ou automatisation analytique au service du métier.",
+    "risk_is_preference_not_requirement": true,
+    "other_domains_allowed": true,
+    "not_sufficient": "Le seul mot analyste, analyst ou data dans le titre ne suffit pas. Un Business Analyst purement fonctionnel, un rôle commercial, de développement pur, d'architecture ou d'encadrement n'est pas automatiquement pertinent.",
+    "freshness_days": 14,
+    "freshness_rule": "Vérifier l'activité et la publication/republication. La date d'indexation, de découverte ou de réception d'un email ne remplace pas une date de publication. Date absente : À VÉRIFIER, pas une date inventée.",
+    "profile": "Ingénieur ECE en informatique ; 2 ans Data Analyst en alternance chez Safran ; Python, SQL, Excel, Power BI et automatisation ; 1 an de projet entrepreneurial. Ni expérience bancaire ni 3 ans de Data Analyst à inventer.",
+    "mandatory_requirements": "Distinguer indispensable de souhaité/atout. Écarter un prérequis obligatoire certainement absent. Une compétence inconnue du profil n'est pas automatiquement absente : signaler la réserve.",
+    "ranking": "Adéquation réelle aux missions et niveau, puis exposition aux problèmes métiers ; risque en préférence, jamais en exclusion des autres domaines.",
+    "statuses": ["RETENUE", "A_VERIFIER", "ECARTEE"]
+  },
+  "storage": {
+    "readable_offers": "alertes_offres_emploi/offres.md",
+    "runtime_state": "alertes_offres_emploi/etat.json",
+    "legacy_bpce_state": "config/bpce_job_alert_state.json",
+    "legacy_shortlist_read_only": "data/job_search_records/offres_a_postuler.csv",
+    "deduplication": "Groupe + référence officielle, sinon URL canonique conservant les paramètres identifiants ; dédupliquer entre mots-clés, sources, emails et exécutions.",
+    "minimal_state": "Clés, empreintes, décisions courtes, curseurs, lots et dernier incident. Pas de descriptions intégrales, CV, copies d'emails ni base de contacts.",
+    "concurrency": "Relire chaque SHA avant écriture, fusionner en cas de conflit, ne jamais écraser une modification humaine ou une autre exécution."
+  },
+  "notifications": {
+    "destination": "ChatGPT",
+    "language": "fr",
+    "only_new_relevant_offers_or_changed_blockers": true,
+    "one_grouped_message_per_run_or_source_email": true,
+    "fields": ["intitulé", "banque/entité", "ville", "contrat", "expérience", "date de publication si connue", "lien officiel", "correspondance en une phrase", "réserves"],
+    "no_recruiter_email_send": true,
+    "no_automatic_application": true,
+    "no_new_career_email_subscription": true
+  }
+}
