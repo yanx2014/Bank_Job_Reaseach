@@ -1,6 +1,6 @@
 {
   "version": "2.1",
-  "updated_on": "2026-09-17",
+  "updated_on": "2026-09-18",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "execution_amendment_file": "docs/FOLLOWUP_EXECUTION_AMENDMENT_2026-09-17.md",
   "execution_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
@@ -45,7 +45,16 @@
     "third_follow_up": false,
     "stop_on_human_reply_across_channels": true,
     "continue_existing_sequences_after_initial_contact_deadline": true,
-    "messages_excluded_from_invitation_quota": true
+    "messages_excluded_from_invitation_quota": true,
+    "standing_send_authorization": true,
+    "routine_user_confirmation_required": false,
+    "authorization_scope": [
+      "initial_linkedin_message_after_acceptance",
+      "follow_up_1",
+      "follow_up_2"
+    ],
+    "external_action_time_confirmation_still_applies": true,
+    "authorization_amendment": "LINKEDIN_STANDING_SEND_2026_09_18"
   },
   "priority": [
     "human_replies_and_interviews",
