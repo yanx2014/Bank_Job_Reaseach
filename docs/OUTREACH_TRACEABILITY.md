@@ -5279,3 +5279,34 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - État : commit `287a6c67578caa18470440e672f45d57846cc041`.
 - Journal métrique : commit `5acf69aab8d1ddda8b559023511755a5324633b5`.
 
+
+## Événement Gmail Caroline Merlet — 18 septembre 2026 à 12 h 44
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b41d0ba430e89:message_added`.
+- Message / fil : `1a0b41d0ba430e89`.
+- Historique source : `9130011` ; historique après action : `9130131`.
+- Contact : `BANK-071` — Caroline Merlet.
+- Expéditeur : `MERLET Caroline <caroline.merlet@bnpparibas.com>`.
+- Objet : `Réponse automatique : [EXTERNAL] Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU`.
+- Classification : `ABSENCE_AUTOMATIQUE`.
+- Clé d’idempotence : `BANK-071|gmail|automatic_absence|1a0b41d0ba430e89`.
+- Libellés finaux : `Campagne/Absence automatique`, `CATEGORY_PERSONAL`, `INBOX`.
+- Effet campagne : FU2 suspendu jusqu’au 5 octobre 2026 après le retour déclaré ; aucun message sortant par le classificateur.
+- État : commit `7dc60a0a8e2ddc388146fee9e157c8a41cf51fa4`.
+- Journal métrique : commit `bae79fdceb3401abe7978bc84572fa9f80aa16c9`.
+
+## Événement Gmail Fnac Spectacles — 18 septembre 2026 à 12 h 46
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b41ff094fee3e:message_added`.
+- Message / fil : `1a0b41ff094fee3e`.
+- Historique source : `9130204` ; historique après action : `9130377`.
+- Expéditeur : `Fnac Spectacles <newsletter@newsletter.fnacspectacles.com>`.
+- Objet : `Ne passez pas à côté de ces concerts et de ces promos !`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : newsletter promotionnelle consacrée à des concerts et promotions, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b41ff094fee3e|1a0b41ff094fee3e`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `f2c2152331ffb98b34ecececbe40cf217e701218`.
+- Journal métrique : commit `0ba8c99b39577ffe887c213feb0806a1afd16768`.
