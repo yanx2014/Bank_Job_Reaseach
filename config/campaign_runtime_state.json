@@ -1453,32 +1453,60 @@
     "sent_folder_confirmed": true
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-17T21:26:19+02:00",
-    "due_followups": {
-      "gmail": 0,
-      "outlook": 0,
-      "total": 0
-    },
-    "external_messages_sent": 0,
-    "pending_manual_request_followups": 0,
-    "pending_refusal_thank_you": 0,
+    "checked_at": "2026-09-18T08:54:24+02:00",
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "reconciliation": {
       "gmail_inbox_and_sent_checked": true,
       "outlook_inbox_and_sent_checked": true,
-      "new_provider_messages_after_cursors": 1,
-      "new_campaign_messages_after_cursors": 0,
-      "outlook_out_of_campaign_classified": 1,
-      "provider_pagination_complete": true
+      "provider_pagination_complete": true,
+      "associated_linkedin_sequences_checked": true
     },
-    "result": "ONE_OUT_OF_CAMPAIGN_MESSAGE_CLASSIFIED_AND_ACTIONS_DEFERRED_AFTER_DAILY_CUTOFF",
+    "due_followups": {
+      "gmail": 28,
+      "outlook": 0,
+      "total": 28
+    },
+    "pending_refusal_thank_you": 0,
+    "pending_manual_request_followups": 0,
     "sent": {
-      "follow_up_1": 0,
-      "follow_up_2": 0,
+      "refusal_thank_you": 0,
       "manual_request_followup": 0,
-      "refusal_thank_you": 0
+      "follow_up_1": 28,
+      "follow_up_2": 0
     },
-    "trace_id": "EMAIL_FOLLOWUP_20260917_212619"
+    "external_messages_sent": 28,
+    "result": "DUE_FU1_BATCH_SENT_CONFIRMED",
+    "completed_contact_ids": [
+      "BANK-056",
+      "BANK-057",
+      "BANK-075",
+      "BANK-086",
+      "BANK-092",
+      "BANK-095",
+      "BANK-100",
+      "BANK-101",
+      "BANK-105",
+      "BANK-111",
+      "BANK-117",
+      "BANK-124",
+      "BANK-125",
+      "BANK-136",
+      "BANK-146",
+      "BANK-149",
+      "BANK-150",
+      "BANK-155",
+      "BANK-160",
+      "BANK-166",
+      "BANK-170",
+      "BANK-172",
+      "BANK-178",
+      "BANK-182",
+      "BANK-185",
+      "BANK-191",
+      "BANK-194",
+      "BANK-195"
+    ],
+    "blockers": []
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -33838,7 +33866,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T08:54:21+02:00",
+  "updated_at": "2026-09-18T08:54:24+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
