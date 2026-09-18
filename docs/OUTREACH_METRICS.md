@@ -4178,3 +4178,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `60334dc1285e04901957441e7e8acb98af3bdb25`.
+
+
+## Contrôle Gmail — 18 septembre 2026 à 16 h 43
+
+- Message `1a0b4f8565913823` : courriel relationnel Digiposte sur les avantages salariés et les justificatifs associés.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `74c3cf6d0abf7f684ff17d16dff78360993ae68e`.
