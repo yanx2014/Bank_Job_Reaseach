@@ -4752,3 +4752,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `4489157e0d65f01ebfed3fde1acc4453d1a2ba9f`
 - Persistance métriques : `d1fa7f84842e1b3a2a561cb65dcbf9eff0e513eb`
+
+## Événement Gmail 1a0b2b8bedd38b26
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b2b8bedd38b26:message_added`
+- Message / fil : `1a0b2b8bedd38b26` / `1a0b2b8bedd38b26`
+- Historique source : `9126453`
+- Historique après action Gmail : `9126481`
+- Expéditeur : `Doctolib <cNNrsiHz@gzsnodmlr.us>`
+- Objet : `yannebrou,   Votre Medicare Kit Doctolib vous attend`
+- Classification : `HORS_CAMPAGNE`
+- Motif : message promotionnel indésirable usurpant l’identité de Doctolib, provenant d’un domaine non officiel et sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b2b8bedd38b26|1a0b2b8bedd38b26`
+- Libellés avant : `UNREAD`, `CATEGORY_PROMOTIONS`, `SPAM`
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `SPAM`
+- Action confirmée : libellé appliqué et message marqué comme lu ; Spam conservé.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `a4025dbe9d41121891d9b82f66bef2f3619b8f11`
+- Persistance métriques : `54030c7740f096b3a41c8a3264f9e4244c5ce7be`
