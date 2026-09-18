@@ -3827,3 +3827,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Récupération technique : limitation transitoire Outlook résolue après une attente bornée ; contrôle des messages reçus du 18 septembre terminé sans résultat.
 - État consolidé : commit `05cd76c6366205ceefba7ebed7d2fc3fac95b6e1`.
 
+## Contrôle Gmail — 18 septembre 2026 à 07 h 32
+
+- Message `1a0b30052fbf8406` : notification automatique LinkedIn recommandant du contenu et des personnalités populaires dans le réseau.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `a553275ee7fb0344b647fd7c2a7dcbb843aabb9d`.
+
