@@ -5717,3 +5717,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `a341e7410619aa3993a60fda3b64348f3393b988`.
 - Métriques consolidées : commit `0e64286807dcbd7bbc961ba27c0ee50b0c2ee4ca`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T19:23:11+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b58641ebeb316:message_added` — message et fil `1a0b58641ebeb316` — observation `2026-09-18T17:19:50.850273Z` — historique source `9133533`.
+- Expéditeur réel : `Indeed <donotreply@match.indeed.com>` ; objet : `CDD – Coordinateur Master Data Junior H/F/X – Clarins`.
+- Classement : `HORS_CAMPAGNE` ; alerte emploi Indeed ne provenant pas du domaine officiel de recrutement BPCE, avec contrat CDD hors critère CDI.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9133608`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b58641ebeb316|1a0b58641ebeb316`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `f84a936e5c8bbea20424327e81345ca563d406aa`.
+- Métriques consolidées : commit `67ef1ee0e09d90275492380e96e1b5b35722493a`.
