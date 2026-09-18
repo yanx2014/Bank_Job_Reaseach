@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T10:47:30Z",
+      "checked_at": "2026-09-18T11:50:17.478Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -61,7 +61,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T10:47:30Z",
+      "checked_at": "2026-09-18T11:50:17.478Z",
       "query_counts": {
         "data": 13,
         "analyst": 0,
@@ -75,7 +75,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T10:47:30Z",
+      "checked_at": "2026-09-18T11:50:17.478Z",
       "query_counts": {
         "data": 6,
         "analyste": 6
@@ -84,12 +84,18 @@
       "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
+      "status": "PARTIAL_COVERAGE_FILTER_REAPPLICATION_TECHNICAL_FAILURE",
       "checked_on": "2026-09-18",
-      "filtered_run_complete": true,
-      "cursor": null,
-      "last_blocker": null,
-      "checked_at": "2026-09-18T10:47:30Z",
+      "filtered_run_complete": false,
+      "cursor": "RETRY_EXACT_DATA_THEN_ANALYSTE_FILTERED_SEARCH",
+      "last_blocker": {
+        "code": "FILTER_REAPPLICATION_TECHNICAL_FAILURE",
+        "first_seen_at": "2026-09-18T11:50:17.478Z",
+        "attempts": 2,
+        "detail": "Le flux officiel a été bloqué côté navigateur puis la case CDI visible n'a pas pu être cochée avant expiration. Le secours par index public n'a retourné aucune fiche Arkéa exploitable ; il ne constitue pas une couverture complète.",
+        "last_successful_exact_run": "2026-09-18T10:47:30Z"
+      },
+      "checked_at": "2026-09-18T11:50:17.478Z",
       "query_counts": {
         "data": 1,
         "analyste": 0
@@ -329,20 +335,25 @@
       "reported_on": "2026-09-18",
       "channel": "setup_chat_commentary",
       "repeat_only_if_changed": true
+    },
+    "arkea:FILTER_REAPPLICATION_TECHNICAL_FAILURE": {
+      "reported_on": "2026-09-18",
+      "channel": "automation_chat",
+      "repeat_only_if_changed": true,
+      "notification_produced": true,
+      "chat_receipt_confirmed": false
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-18-1247",
+    "id": "watch-2026-09-18-1344",
     "date": "2026-09-18",
-    "completed_at": "2026-09-18T10:47:30Z",
-    "coverage": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE",
+    "completed_at": "2026-09-18T11:50:17.478Z",
+    "coverage": "OFFICIAL_ENGINE_CONFIRMED_3_OF_4_ARKEA_PARTIAL",
     "new_offers": 0,
     "existing_matches_reconfirmed": 0,
-    "new_blockers": 0,
-    "resolved_blockers": [
-      "societe_generale:BLOCKED_DYNAMIC_SEARCH_RESULTS"
-    ],
+    "new_blockers": 1,
+    "resolved_blockers": [],
     "bpce_polled": false
   },
-  "note": "Contrôle officiel du 18 septembre 2026 : filtres confirmés et recherches séparées data/analyste parcourus sur Crédit Agricole, Société Générale, BNP Paribas et Arkéa. Aucune nouvelle offre RETENUE ou A_VERIFIER. Le blocage du moteur SG est résolu. BPCE n’a pas été interrogé."
+  "note": "Contrôle du 18 septembre 2026 : recherches séparées data/analyste inchangées et sans nouvelle offre RETENUE ou A_VERIFIER chez Crédit Agricole, Société Générale et BNP Paribas. La réapplication des filtres Arkéa a échoué après deux récupérations ; couverture partielle et reprise ciblée planifiée. BPCE n’a pas été interrogé."
 }
