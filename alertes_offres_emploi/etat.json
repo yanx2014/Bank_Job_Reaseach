@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T13:18:30.933Z",
+      "checked_at": "2026-09-18T14:37:22.634Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -61,13 +61,13 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T13:18:30.933Z",
+      "checked_at": "2026-09-18T14:37:22.634Z",
       "query_counts": {
-        "data": 13,
+        "data": 12,
         "analyst": 0,
         "analyste": 4
       },
-      "filter_evidence": "CDI et France vérifiés dans le moteur officiel ; qualification finale Île-de-France ; variantes Analyst puis analyste testées séparément."
+      "filter_evidence": "CDI et France vérifiés dans le moteur officiel ; qualification finale Île-de-France ; variantes data, Analyst puis analyste testées séparément. Douze résultats pour data, zéro pour Analyst et quatre pour analyste."
     },
     "bnp_paribas": {
       "status": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE_NO_NEW_MATCH",
@@ -75,7 +75,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T13:18:30.933Z",
+      "checked_at": "2026-09-18T14:37:22.634Z",
       "query_counts": {
         "data": 6,
         "analyste": 6
@@ -89,7 +89,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T13:18:30.933Z",
+      "checked_at": "2026-09-18T14:37:22.634Z",
       "query_counts": {
         "data": 1,
         "analyste": 0
@@ -266,6 +266,14 @@
       "url": "https://www.recrutement.arkea.com/offre-de-emploi/emploi-chef-de-projet-fidelisation-segment-des-independants-h-f_9008.aspx",
       "reason": "Seul résultat du mot-clé data avec CDI et Île-de-France ; offre ancienne et rôle de chef de projet fidélisation, non Data Analyst.",
       "config_version": "2026-09-18.1"
+    },
+    "societe_generale:26000FLH": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-14",
+      "url": "https://careers.societegenerale.com/offres-d-emploi/expert-lutte-contre-la-fraude-monetique-26000FLH-fr",
+      "reason": "Missions d’analyse de transactions, scoring fraude, règles, données et reporting intéressantes, mais minimum impératif de 10 ans d’expérience en monétique et connaissance avancée des réseaux cartes ; incompatible avec le niveau junior.",
+      "config_version": "2026-09-18.1"
     }
   },
   "known_manual_shortlist": {
@@ -344,18 +352,16 @@
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-18-1515",
+    "id": "watch-2026-09-18-1631",
     "date": "2026-09-18",
-    "completed_at": "2026-09-18T13:18:30.933Z",
+    "completed_at": "2026-09-18T14:37:22.634Z",
     "coverage": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE",
     "new_offers": 0,
     "existing_matches_reconfirmed": 0,
     "new_blockers": 0,
     "changed_blockers": [],
-    "resolved_blockers": [
-      "arkea:FILTER_REAPPLICATION_TECHNICAL_FAILURE"
-    ],
+    "resolved_blockers": [],
     "bpce_polled": false
   },
-  "note": "Contrôle complet du 18 septembre 2026 : recherches séparées data/analyste inchangées et sans nouvelle offre RETENUE ou A_VERIFIER chez Crédit Agricole, Société Générale, BNP Paribas et Arkéa. Le blocage de réapplication Arkéa est résolu. BPCE n’a pas été interrogé."
+  "note": "Contrôle complet du 18 septembre 2026 : recherches séparées data/analyste inchangées chez Crédit Agricole, BNP Paribas et Arkéa. Chez Société Générale, la nouvelle référence 26000FLH a été écartée car elle exige au moins 10 ans d’expérience en monétique. Aucune nouvelle offre RETENUE ou A_VERIFIER ; BPCE n’a pas été interrogé."
 }
