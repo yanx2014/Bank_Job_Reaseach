@@ -7,8 +7,14 @@
   "automation_configuration": {
     "bpce_event_task_id": "6aaa8300458481918589d232e38b7991",
     "sites_task_id": "6aa3adcb255481918ceb9ffc239e3fbd",
-    "canonical_folder_routing_confirmed": false,
-    "hourly_watch_update_confirmed": false
+    "canonical_folder_routing_confirmed": true,
+    "hourly_watch_update_confirmed": true,
+    "bpce_update_confirmed_at": "2026-09-18T09:26:43.437016Z",
+    "bpce_existing_unscheduled_event_preserved": true,
+    "hourly_update_confirmed_at": "2026-09-18T09:27:33.008764Z",
+    "hourly_schedule_returned": "BEGIN:VEVENT\nDTSTART:20260918T092832Z\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+    "both_tasks_enabled": true,
+    "legacy_redirect_commit": "46e5433c7b3483ed0605bc7d888a8c9386faa5cd"
   },
   "sources": {
     "bpce": {
@@ -91,7 +97,18 @@
     }
   },
   "notification_batches": {},
-  "incident_notifications": {},
+  "incident_notifications": {
+    "societe_generale:BLOCKED_DYNAMIC_SEARCH_RESULTS": {
+      "reported_on": "2026-09-18",
+      "channel": "setup_chat_commentary",
+      "repeat_only_if_changed": true
+    },
+    "bnp_paribas:FILTER_VALUES_HIDDEN": {
+      "reported_on": "2026-09-18",
+      "channel": "setup_chat_commentary",
+      "repeat_only_if_changed": true
+    }
+  },
   "last_completed_run": null,
-  "note": "Initialisation du suivi, pas inventaire exhaustif des offres actuelles. Une configuration active ne prouve ni l'application effective des filtres ni une livraison ChatGPT de bout en bout."
+  "note": "Configuration et activation confirmées ; recherches filtrées complètes et acheminement d'une vraie offre BPCE encore non validés. Ce n'est pas un inventaire exhaustif des offres actuelles."
 }
