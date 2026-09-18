@@ -5342,3 +5342,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `5f68ba9d71286f1ec021688d77ac5a747cb976ae`.
 - Journal métrique : commit `1c63e948bf741d246b86d37e88196319dafa405a`.
+
+## Événement Gmail easyJet — 18 septembre 2026 à 13 h 30
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b447e4a76d8b5:message_added`.
+- Message / fil : `1a0b447e4a76d8b5`.
+- Historique source : `9130983` ; historique après action : `9131122`.
+- Expéditeur : `easyJet <donotreply@marketing.easyjet.com>`.
+- Objet : `Just landed: price drops on beach holidays ⬇️`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : newsletter promotionnelle sur des vacances et vols, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b447e4a76d8b5|1a0b447e4a76d8b5`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `cb5209e8e468155852cce390463785d746017179`.
+- Journal métrique : commit `cc54f0bcaf1c3198eca4659cfadc09ca6504e0f5`.
