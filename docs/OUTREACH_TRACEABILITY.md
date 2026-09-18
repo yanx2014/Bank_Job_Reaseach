@@ -5643,3 +5643,22 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `abaab1454e6a81357ba6e206ef49c5ad583e9e86`.
 - Journal métrique : commit `de0e0f1251cf775f13df2ab08bf948fd49ef92b8`.
+
+## Réconciliation de deux événements Gmail hors ordre — 2026-09-18T18:17:18+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b54c373770122:message_added` — message et fil `1a0b54c373770122` — observation `2026-09-18T16:14:34.239632Z` — historique source `9132851`.
+- Expéditeur réel : `ᴠɪɴᴄɪ <vincifidelite-1100123321@mpjsw2r.mpjsw2r.mpjsw2r.fr>` ; objet : `Rᴇᴄᴜᴘᴇʀᴇʀ ᴠᴏᴛʀᴇ ɢʟᴀᴄɪᴇʀᴇ ᴠɪɴᴄɪ  yannebrou   !!`.
+- Classement : `HORS_CAMPAGNE` ; courriel frauduleux usurpant VINCI, déjà classé comme spam par Gmail. Aucun lien ouvert.
+- Action vérifiée : ajout de `Campagne/Hors campagne`, retrait de `UNREAD`, conservation de `SPAM` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `SPAM` ; historique post-action `9132980`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b54c373770122|1a0b54c373770122`.
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b54cc0e5a3bf0:message_added` — message et fil `1a0b54cc0e5a3bf0` — observation `2026-09-18T16:15:09.570858Z` — historique source `9132872`.
+- Expéditeur réel : `Hellowork notifications <notification@emails.hellowork.com>` ; objet : `Yann Emmanuel, L2C recrute un Consultant Servicenow - IA - Data Junior - Paris & Télétravail - 45 - 55 K€ H/F`.
+- Classement : `HORS_CAMPAGNE` ; alerte d’offres générique ne provenant pas du domaine officiel de recrutement BPCE. Aucun lien ouvert.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9132947`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b54cc0e5a3bf0|1a0b54cc0e5a3bf0`.
+
+- Réconciliation : les deux événements ont été inscrits sans doublon ; le curseur reste monotone sur le plus récent, historique source `9132872`, message `1a0b54cc0e5a3bf0`.
+- Aucun effet sur les séquences, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `02d8796c15a946258b2431f2dbe0de5c3a68db8b`.
+- Métriques consolidées : commit `e658cc12f2ff99c64b673c3e22512d6edb3ce5a5`.
