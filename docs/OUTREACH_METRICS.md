@@ -3843,3 +3843,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `cc9c11f968983fd2ce2dacce3b29e25e44c7691f`.
+
+## Contrôle Gmail — 18 septembre 2026 à 07 h 44
+
+- Message `1a0b30b2cc45af1d` : newsletter financière automatique BNP Paribas / Trading Central présentant des perspectives de marché quotidiennes.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `563b39486f19f69ffcfc8742f00089da488736e7`.
