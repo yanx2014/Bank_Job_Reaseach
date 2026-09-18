@@ -345,3 +345,8 @@ Une exécution est complète uniquement si elle a :
 6. laissé une cause précise pour tout reliquat.
 
 « Aucun envoi » n’est pas un succès si des actions sûres étaient dues et réalisables.
+## Autorisation permanente d’envoi LinkedIn — 18 septembre 2026
+
+Clé : `LINKEDIN_STANDING_SEND_2026_09_18`.
+
+Pour les premiers messages après acceptation et les FU1/FU2 couverts par les modèles validés, Yann accorde une autorisation métier permanente. Quand l’identité, le BANK-ID, l’URL canonique, la relation de premier niveau, l’échéance, le fil, l’absence de réponse/opposition/doublon et la persistance concordent, l’automatisation exécute sans redemander une validation du texte, du destinataire ou du lot. Cette autorisation ne contourne aucune confirmation réellement imposée au moment de l’action par le navigateur, LinkedIn ou l’environnement, ni CAPTCHA, restriction, authentification expirée, ambiguïté ou état d’envoi incertain.
