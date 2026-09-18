@@ -4339,3 +4339,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `2c9efeca975bec933f7c5e581b3b32afe36e9f7f`.
+
+## Contrôle Gmail — 18 septembre 2026 à 20 h 06
+
+- Message `1a0b5ae39c9dec51` : notification automatique Canva signalant l’échec d’un paiement d’abonnement.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst » et ne concerne pas la campagne bancaire.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `57d14f0fc67f3028b936c0f2016fa555c06e7bc5`.
