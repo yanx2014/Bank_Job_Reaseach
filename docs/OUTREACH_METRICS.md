@@ -4083,3 +4083,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `87be410e52b0342728315327865d88a40c290443`.
+
+## Contrôle Gmail — 18 septembre 2026 à 14 h 17
+
+- Message `1a0b4735f88e9258` : newsletter promotionnelle UgenticAI pour un événement en ligne consacré à la création d’un clone IA.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `b4a965680f13d4012ec071e3d8eaa2a40906a514`.
