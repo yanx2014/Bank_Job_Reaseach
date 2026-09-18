@@ -5108,3 +5108,18 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `5ac3650cb1fe68c496bb2c547ddd0b958c288f1c`
 - Persistance métriques : `cebafbb667107fa4c0aed2fc9c0c7991689b8892`
+
+## Contrôle LinkedIn LINKEDIN_CONTROL_20260918_104015
+
+- Heure : `2026-09-18T10:40:15+02:00`.
+- Sources : politique v2.0, amendement `FOLLOWUP_EXECUTION_2026_09_17`, état, registre, modèles actuels, LinkedIn authentifié, Gmail et Outlook.
+- Relations : Zakaria, Raphael, Omayma et Melika restent les quatre acceptations de campagne les plus récentes sans ouverture confirmée ; aucune nouvelle acceptation de campagne.
+- Messagerie : aucun nouveau message humain de campagne ; un non-lu sponsorisé ignoré.
+- FU1 exactes : BANK-206, BANK-213, BANK-175 et BANK-235 contiennent seulement le message initial, sans réponse humaine ni FU1.
+- Ouvertures : composeur exact BANK-399 vide et relation de premier niveau confirmée. BANK-381, BANK-373 et BANK-385 restent inchangés sur la preuve exacte de 08:59 ; leur relecture exacte a rencontré un délai d’attente technique, donc aucune saisie ni action n’a été tentée.
+- Boîtes : aucun entrant correspondant aux huit contacts dans Gmail ou Outlook ; la limitation transitoire Outlook a été résolue après le délai fournisseur.
+- Actions dues : 4 ouvertures et 4 FU1, toutes conservées `AWAITING_REQUIRED_TOOL_CONFIRMATION` avec leurs clés d’idempotence historiques.
+- Actions externes : 0 ; aucun message saisi, aucun bouton Envoyer cliqué, aucune invitation.
+- Récupérations techniques : 2 maximum atteint pour cette exécution.
+- Persistance d’état : `48f06d781a2358cd622dcf3c9568087d9df92a44`.
+- Persistance métriques : `7c132b1c8377e9e8d492792114c4bb11d4257f89`.
