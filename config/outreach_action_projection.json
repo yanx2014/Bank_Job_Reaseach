@@ -1,0 +1,1485 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-09-18T12:50:00+02:00",
+  "reconciliation_status": "CORRECTION_PROJECTION_REQUIRES_ATOMIC_MERGE_WITH_RUNNING_12_30_BATCH",
+  "linkedin": {
+    "due_fu1": [
+      {
+        "contact_id": "BANK-206",
+        "name": "Anouar KOUROUT",
+        "action": "linkedin_fu1",
+        "due_at": "2026-09-16T16:32:00+02:00",
+        "status": "DUE_REVALIDATE_THREAD"
+      },
+      {
+        "contact_id": "BANK-213",
+        "name": "Divyanshu Gupta",
+        "action": "linkedin_fu1",
+        "due_at": "2026-09-16T16:33:00+02:00",
+        "status": "DUE_REVALIDATE_THREAD"
+      },
+      {
+        "contact_id": "BANK-175",
+        "name": "Mohamed YAKOUBOU",
+        "action": "linkedin_fu1",
+        "due_at": "2026-09-16T17:01:00+02:00",
+        "status": "DUE_REVALIDATE_THREAD"
+      },
+      {
+        "contact_id": "BANK-235",
+        "name": "Sonia IMREK",
+        "action": "linkedin_fu1",
+        "due_at": "2026-09-16T17:02:00+02:00",
+        "status": "DUE_REVALIDATE_THREAD"
+      },
+      {
+        "contact_id": "BANK-066",
+        "name": "Yacine Seini",
+        "action": "linkedin_fu1",
+        "due_at": "2026-09-18T10:10:23+02:00",
+        "status": "DUE_REVALIDATE_THREAD"
+      },
+      {
+        "contact_id": "BANK-144",
+        "name": "Amos .J. IDO",
+        "action": "linkedin_fu1",
+        "due_at": "2026-09-18T10:11:25+02:00",
+        "status": "DUE_REVALIDATE_THREAD"
+      },
+      {
+        "contact_id": "BANK-052",
+        "name": "Mouhamadou Gueye",
+        "action": "linkedin_fu1",
+        "due_at": "2026-09-18T10:12:13+02:00",
+        "status": "DUE_REVALIDATE_THREAD"
+      }
+    ],
+    "due_openings": [
+      {
+        "contact_id": "BANK-387",
+        "name": "Rihab BAKKALI KASMI",
+        "action": "linkedin_opening",
+        "status": "DUE_OR_OBSERVATION_DELAY_REVALIDATE_THREAD"
+      },
+      {
+        "contact_id": "BANK-399",
+        "name": "Zakaria El Jedoui",
+        "action": "linkedin_opening",
+        "status": "DUE_OR_OBSERVATION_DELAY_REVALIDATE_THREAD"
+      },
+      {
+        "contact_id": "BANK-385",
+        "name": "Raphael Samama",
+        "action": "linkedin_opening",
+        "status": "DUE_OR_OBSERVATION_DELAY_REVALIDATE_THREAD"
+      },
+      {
+        "contact_id": "BANK-381",
+        "name": "Omayma BEN ABOUBOU",
+        "action": "linkedin_opening",
+        "status": "DUE_OR_OBSERVATION_DELAY_REVALIDATE_THREAD"
+      },
+      {
+        "contact_id": "BANK-373",
+        "name": "Melika KHELIL",
+        "action": "linkedin_opening",
+        "status": "DUE_OR_OBSERVATION_DELAY_REVALIDATE_THREAD"
+      }
+    ],
+    "invitations_eligible_to_send": [],
+    "invitation_reason": "New invitations closed after 2026-09-17 17:30.",
+    "invitations_pending": [
+      {
+        "contact_id": "BANK-386",
+        "name": "Ricardo H.",
+        "status": "INVITATION_PENDING_LIVE"
+      },
+      {
+        "contact_id": "BANK-229",
+        "name": "Marine Langlois",
+        "status": "INVITATION_PENDING_LIVE"
+      },
+      {
+        "contact_id": "BANK-421",
+        "name": "Francis W. Alemdjrodo",
+        "status": "INVITATION_PENDING_LIVE"
+      },
+      {
+        "contact_id": "BANK-413",
+        "name": "Davina Von Buch",
+        "status": "INVITATION_PENDING_LIVE"
+      },
+      {
+        "contact_id": "BANK-439",
+        "name": "Typhen NDOUNGOU",
+        "status": "INVITATION_PENDING_LIVE"
+      },
+      {
+        "contact_id": "BANK-394",
+        "name": "Vanessa FONSECA",
+        "status": "INVITATION_PENDING_LIVE"
+      },
+      {
+        "contact_id": "BANK-382",
+        "name": "Paulin Kamhoua",
+        "status": "INVITATION_PENDING_LIVE"
+      },
+      {
+        "contact_id": "BANK-379",
+        "name": "Nakani CAMARA",
+        "status": "INVITATION_PENDING_LIVE"
+      },
+      {
+        "contact_id": "BANK-392",
+        "name": "Stéphanie SALVIN",
+        "status": "INVITATION_PENDING_LIVE"
+      },
+      {
+        "contact_id": "BANK-397",
+        "name": "Yannis BIDEAU",
+        "status": "INVITATION_PENDING_LIVE"
+      },
+      {
+        "contact_id": "BANK-398",
+        "name": "Younes CHIBOUB",
+        "status": "INVITATION_PENDING_LIVE"
+      }
+    ],
+    "accepted_recent_count": 5,
+    "blocked": [
+      {
+        "contact_id": "BANK-415",
+        "name": "Djamel S.",
+        "reason": "LinkedIn requires email; known email invalid; do not guess."
+      }
+    ]
+  },
+  "email": {
+    "missing_from_persisted_queue_but_provider_verified_due_fu1_count": 132,
+    "gmail_count": 53,
+    "outlook_count": 79,
+    "actions": [
+      {
+        "contact_id": "BANK-031",
+        "name": "Boutkhil Alla",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T10:31:35.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprkAAAA",
+        "recipient": "boutkhil.alla@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-032",
+        "name": "Bruno Charpentier",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T11:34:13.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprlAAAA",
+        "recipient": "bruno.charpentier@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-033",
+        "name": "Cécile Wang",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T11:34:52.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprmAAAA",
+        "recipient": "cecile.wang@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-035",
+        "name": "Corinne Millet",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T11:35:28.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BproAAAA",
+        "recipient": "corinne_millet@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-036",
+        "name": "David Andujar",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T11:35:32.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprpAAAA",
+        "recipient": "david.andujar@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-037",
+        "name": "Emilie Gotlib",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T11:35:36.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprqAAAA",
+        "recipient": "emilie.gotlib@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-038",
+        "name": "Eric TROUSLARD",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T11:35:39.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprrAAAA",
+        "recipient": "eric.trouslard@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-039",
+        "name": "Franck BAUDIER",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T11:35:43.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprsAAAA",
+        "recipient": "franck.baudier@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-040",
+        "name": "François Tourrou",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T11:35:47.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BprtAAAA",
+        "recipient": "francois.tourrou@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-196",
+        "name": "Mickael Cohana",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "mickael.cohana@natixis.com"
+      },
+      {
+        "contact_id": "BANK-200",
+        "name": "Thomas Le Moal",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "mthomas@natixis.com"
+      },
+      {
+        "contact_id": "BANK-207",
+        "name": "Archana GOVINDASSAMY",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "archana.govindassamy@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-214",
+        "name": "Donatien Guillon",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "donatien.guillon@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-222",
+        "name": "Jimmy DIDON",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "jimmy.didon@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-228",
+        "name": "Majed BOURASSINE",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "mb@groupebpce.com"
+      },
+      {
+        "contact_id": "BANK-231",
+        "name": "Nolann TEURNIER",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "nolann.teurnier@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-239",
+        "name": "Timothée Arby",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "tarby@kyc-consulting.com"
+      },
+      {
+        "contact_id": "BANK-246",
+        "name": "Alexandre FERNANDES",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "alexandre.fernandes@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-247",
+        "name": "Ameni BEN LETAIFA",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "ameni.benletaifa@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-272",
+        "name": "Khalid Laksiouar",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "khalid.laksiouar@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-279",
+        "name": "Mathieu Tartarin",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "mathieu.tartarin@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-286",
+        "name": "Ouidad ER-RAY (FRM®)",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "ro@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-290",
+        "name": "Sébastien Salliot",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "sebastien.salliot@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-294",
+        "name": "Vincent L.",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "vincent.lascaud@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-297",
+        "name": "Youssef AIT TAHAR",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "youssef.ait-tahar@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-300",
+        "name": "Yousra BADJI",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "yousra.badji@quanteam.fr"
+      },
+      {
+        "contact_id": "BANK-305",
+        "name": "Anass MARAH",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "amarah@ca-pfm.com"
+      },
+      {
+        "contact_id": "BANK-308",
+        "name": "Arnaud GNAOULE",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "arnaud.gnaoule@credit-agricole-sa.fr"
+      },
+      {
+        "contact_id": "BANK-309",
+        "name": "Arnaud Nujurally",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "arnaud.nujurally@ca-assurances.fr"
+      },
+      {
+        "contact_id": "BANK-310",
+        "name": "Aurélie Toquet",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "atoquet@ca-pfm.com"
+      },
+      {
+        "contact_id": "BANK-311",
+        "name": "Aurore Coursière",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "acoursiere@ca-pfm.com"
+      },
+      {
+        "contact_id": "BANK-324",
+        "name": "Jacqueline TRANG",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "jacqueline.trang@credit-agricole-sa.fr"
+      },
+      {
+        "contact_id": "BANK-328",
+        "name": "Karine Capocci Marino",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "kcapocci@ca-pfm.com"
+      },
+      {
+        "contact_id": "BANK-338",
+        "name": "Alexis Z.",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "alexis.kohler@socgen.com"
+      },
+      {
+        "contact_id": "BANK-347",
+        "name": "Davys Tarer",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "dtarer@ca-pfm.com"
+      },
+      {
+        "contact_id": "BANK-365",
+        "name": "Kenza Ouazzani chahdi",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "kenza.ouazzani-chahdi@talan.com"
+      },
+      {
+        "contact_id": "BANK-366",
+        "name": "Laetitia AIT IGHIL",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "laetitia.ait-ighil@ca-ts.fr"
+      },
+      {
+        "contact_id": "BANK-369",
+        "name": "Lopez S.",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "slopez@pacificahost.com"
+      },
+      {
+        "contact_id": "BANK-375",
+        "name": "Mohamed Lamine SOUMAH",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "mohamed.soumah@ca-lf.com"
+      },
+      {
+        "contact_id": "BANK-376",
+        "name": "Mohamed wajdi Boutiti",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "mohamedwajdi.boutiti@ca-cib.com"
+      },
+      {
+        "contact_id": "BANK-384",
+        "name": "Rafik Hocine",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "rhocine@ca-pfm.com"
+      },
+      {
+        "contact_id": "BANK-406",
+        "name": "Bunsary Lay",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "bunsary.lay@socgen.com"
+      },
+      {
+        "contact_id": "BANK-418",
+        "name": "Emmanuelle Porret",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "emmanuelle.porret@socgen.com"
+      },
+      {
+        "contact_id": "BANK-463",
+        "name": "Emilie Bea",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "emilie.bea@socgen.com"
+      },
+      {
+        "contact_id": "BANK-468",
+        "name": "Isabelle Brouaux",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "isabelle.brouaux@socgen.com"
+      },
+      {
+        "contact_id": "BANK-478",
+        "name": "Ndeye Awa Gueye",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T14:52:00.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": null,
+        "recipient": "ndeye.gueye@socgen.com"
+      },
+      {
+        "contact_id": "BANK-493",
+        "name": "Thierry Assuied",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:03:08.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a4175756c9c01",
+        "recipient": "thierry.assuied@socgen.com"
+      },
+      {
+        "contact_id": "BANK-496",
+        "name": "Yasmine H.",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:06:24.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a41a59ec7340d",
+        "recipient": "yasmine.hemdane@socgen.com"
+      },
+      {
+        "contact_id": "BANK-042",
+        "name": "Giovanni Cariello",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-16T10:07:35.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a09f62edca8fabf",
+        "recipient": "giovanni.cariello@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-102",
+        "name": "Adrien Maurel",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:33:47.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a433686431465",
+        "recipient": "adrien.maurel@natixis.com"
+      },
+      {
+        "contact_id": "BANK-104",
+        "name": "Benoît Guillot-Le Goff",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:35:08.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a434a43c1648b",
+        "recipient": "benoit.guillot-legoff@natixis.com"
+      },
+      {
+        "contact_id": "BANK-107",
+        "name": "Cairon Fabrice",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:36:28.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a435dc2e5abf0",
+        "recipient": "fabrice.cairon@natixis.com"
+      },
+      {
+        "contact_id": "BANK-108",
+        "name": "Cedric Kalvelage",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:37:09.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a4367d55282e7",
+        "recipient": "cedric.kalvelage@natixis.com"
+      },
+      {
+        "contact_id": "BANK-110",
+        "name": "Charlotte PAVIS",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:37:49.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a4371868924e7",
+        "recipient": "charlotte.pavis@natixis.com"
+      },
+      {
+        "contact_id": "BANK-118",
+        "name": "Florence Katz",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:39:49.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a438f00a03e36",
+        "recipient": "florence.katz@natixis.com"
+      },
+      {
+        "contact_id": "BANK-119",
+        "name": "Florent Buiret",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:41:45.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a43ab222e8bf8",
+        "recipient": "florent.buiret@natixis.com"
+      },
+      {
+        "contact_id": "BANK-121",
+        "name": "Guillaume Leménager",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:42:25.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a43b5084c458a",
+        "recipient": "guillaume.lemenager@natixis.com"
+      },
+      {
+        "contact_id": "BANK-122",
+        "name": "Julien Nguyen",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:43:05.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a43bebcf3762a",
+        "recipient": "julien.nguyen@natixis.com"
+      },
+      {
+        "contact_id": "BANK-123",
+        "name": "Kévin Boissel",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:43:45.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a43c88a02aaec",
+        "recipient": "kevin.boissel@natixis.com"
+      },
+      {
+        "contact_id": "BANK-126",
+        "name": "Mathieu KNIEST",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:46:31.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a43f0fdfb4d6d",
+        "recipient": "mathieu.kniest@natixis.com"
+      },
+      {
+        "contact_id": "BANK-128",
+        "name": "Narjess Cheikh",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:47:11.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a43fadeabbdb7",
+        "recipient": "narjess.cheikh@natixis.com"
+      },
+      {
+        "contact_id": "BANK-129",
+        "name": "Nelly Carlin",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:47:54.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a44053c75b396",
+        "recipient": "nelly.carlin@natixis.com"
+      },
+      {
+        "contact_id": "BANK-130",
+        "name": "Olivier Guieu",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:48:35.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a440f5fa93e0c",
+        "recipient": "olivier.guieu@natixis.com"
+      },
+      {
+        "contact_id": "BANK-131",
+        "name": "Romain Thiebaut",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:49:14.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a4418e0d96c5e",
+        "recipient": "romain.thiebaut@natixis.com"
+      },
+      {
+        "contact_id": "BANK-132",
+        "name": "Sabrina Chobert",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:49:53.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a442266cc83f2",
+        "recipient": "sabrina.chobert@natixis.com"
+      },
+      {
+        "contact_id": "BANK-134",
+        "name": "Sonia AZIZA",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:51:13.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a4435c46529f3",
+        "recipient": "sonia.aziza@natixis.com"
+      },
+      {
+        "contact_id": "BANK-135",
+        "name": "Stéphanie Courtin",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:51:52.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a443f761d6154",
+        "recipient": "stephanie.courtin@natixis.com"
+      },
+      {
+        "contact_id": "BANK-137",
+        "name": "Yassine HAMDI, CFA",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:53:36.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a4458c05846ea",
+        "recipient": "yassine.hamdi@natixis.com"
+      },
+      {
+        "contact_id": "BANK-201",
+        "name": "Abdelkrim DIAB",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:54:16.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a446297c84a43",
+        "recipient": "abdelkrim.diab@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-202",
+        "name": "Abdelnacer Bessaih",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:54:55.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a446c31302d3d",
+        "recipient": "abdelnacer.bessaih@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-205",
+        "name": "Alexis THIERY",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:55:36.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a447636e6365d",
+        "recipient": "alexis.thiery@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-208",
+        "name": "Aristide Buirette",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:56:17.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a44802644380c",
+        "recipient": "aristide.buirette@protiviti.com"
+      },
+      {
+        "contact_id": "BANK-209",
+        "name": "Aurélie SAR",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:56:57.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a4489d088a01c",
+        "recipient": "aurelie.sar@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-211",
+        "name": "Christophe Couchi",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T08:57:37.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a4493ba671d3a",
+        "recipient": "christophe.couchi@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-212",
+        "name": "David SOULAT",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:11:15.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a455b6032c26e",
+        "recipient": "david.soulat@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-216",
+        "name": "Gautier Bariéty",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:11:58.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a4565fccc8109",
+        "recipient": "gautier.bariety@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-217",
+        "name": "Hadya Ndieguene",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:12:43.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a4570b511176d",
+        "recipient": "hadya.ndieguene@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-219",
+        "name": "Iris Dahan",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:13:25.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a457afdac8a49",
+        "recipient": "iris.dahan@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-221",
+        "name": "Jean-Paul Bey",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:14:07.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a45855efbe08e",
+        "recipient": "jeanpaul.bey@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-224",
+        "name": "Jonathan Mattheuws",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:14:49.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a458f82deb730",
+        "recipient": "jonathan.mattheuws@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-237",
+        "name": "Stéphanie TARDIEUX",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:16:14.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a45a479610c5a",
+        "recipient": "stephanie.tardieux@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-238",
+        "name": "Tetiana Bila",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:16:57.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a45aecfe7fabd",
+        "recipient": "tetiana.bila@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-241",
+        "name": "Vincent Dai",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:17:41.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a45b98d6e083e",
+        "recipient": "vincent.dai@meritis.fr"
+      },
+      {
+        "contact_id": "BANK-242",
+        "name": "Vincent Maze",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:18:22.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a45c3b4e42c6a",
+        "recipient": "vincent.maze@metrane.com"
+      },
+      {
+        "contact_id": "BANK-244",
+        "name": "Yannick BRUNEAU",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:19:04.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a45cdfbf6b168",
+        "recipient": "yannick.bruneau@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-245",
+        "name": "Yves-Marie Cosquer",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:19:46.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a45d83e764e3a",
+        "recipient": "yvesmarie.cosquer@bpce.fr"
+      },
+      {
+        "contact_id": "BANK-301",
+        "name": "Aboubacar TOURE, MBA - PMP®",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:20:28.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a45e27e0c471b",
+        "recipient": "aboubacar.toure@ca-cib.com"
+      },
+      {
+        "contact_id": "BANK-306",
+        "name": "Anne Perrault",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:21:11.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a45ecd5545f96",
+        "recipient": "anneperrault@credit-agricole.net"
+      },
+      {
+        "contact_id": "BANK-307",
+        "name": "Anthony Simpson",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:21:54.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a45f74ddf98cc",
+        "recipient": "anthony.simpson@ca-cib.com"
+      },
+      {
+        "contact_id": "BANK-312",
+        "name": "Ayad Ouabbou",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:22:36.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a460184c67de1",
+        "recipient": "ayad.ouabbou@ca-cib.com"
+      },
+      {
+        "contact_id": "BANK-313",
+        "name": "Bertrand AYOUL",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:23:18.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a460bd104e189",
+        "recipient": "bertrandayoul@credit-agricole.net"
+      },
+      {
+        "contact_id": "BANK-315",
+        "name": "Caroline POULIN",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:25:22.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
+        "recipient": "caroline.poulin@ca-cib.com"
+      },
+      {
+        "contact_id": "BANK-318",
+        "name": "Christophe Roques",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:41:42.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
+        "recipient": "christophe.roques@ca-assurances.fr"
+      },
+      {
+        "contact_id": "BANK-322",
+        "name": "hervé hoarau",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:44:23.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
+        "recipient": "herve.hoarau@ca-cib.com"
+      },
+      {
+        "contact_id": "BANK-333",
+        "name": "Stephane COULOMB",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:50:35.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA",
+        "recipient": "stephane.coulomb@ca-cib.com"
+      },
+      {
+        "contact_id": "BANK-334",
+        "name": "Timothée Lejeune",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:51:31.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsuAAAA",
+        "recipient": "timothee.lejeune@ca-paris.fr"
+      },
+      {
+        "contact_id": "BANK-401",
+        "name": "Abass Atarigbe",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:52:25.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsvAAAA",
+        "recipient": "abass.atarigbe@socgen.com"
+      },
+      {
+        "contact_id": "BANK-404",
+        "name": "Alexandre SEGOUIN",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T09:55:06.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsyAAAA",
+        "recipient": "alexandre.segouin@socgen.com"
+      },
+      {
+        "contact_id": "BANK-405",
+        "name": "Angélique Lesourd",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T12:24:30.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpszAAAA",
+        "recipient": "angelique.lesourd@socgen.com"
+      },
+      {
+        "contact_id": "BANK-407",
+        "name": "Celine Alwardini",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T12:25:17.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps0AAAA",
+        "recipient": "celine.alwardini@socgen.com"
+      },
+      {
+        "contact_id": "BANK-408",
+        "name": "Christine BALAN",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T12:26:06.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps1AAAA",
+        "recipient": "christine.balan@socgen.com"
+      },
+      {
+        "contact_id": "BANK-409",
+        "name": "Christine Lecart",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T12:26:55.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps2AAAA",
+        "recipient": "christine.lecart@socgen.com"
+      },
+      {
+        "contact_id": "BANK-411",
+        "name": "COCHET Sandra",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T12:28:35.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
+        "recipient": "sandra.cochet@socgen.com"
+      },
+      {
+        "contact_id": "BANK-412",
+        "name": "Dalia Khachab",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:09:39.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps5AAAA",
+        "recipient": "dalia.khachab@socgen.com"
+      },
+      {
+        "contact_id": "BANK-414",
+        "name": "Dekie Pelding Liu",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:10:30.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps6AAAA",
+        "recipient": "dekie.liu@socgen.com"
+      },
+      {
+        "contact_id": "BANK-416",
+        "name": "Elitza Munera",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:11:16.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps7AAAA",
+        "recipient": "elitza.munera@socgen.com"
+      },
+      {
+        "contact_id": "BANK-417",
+        "name": "Emmanuel LE BACON",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:12:03.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA",
+        "recipient": "emmanuel.lebacon@socgen.com"
+      },
+      {
+        "contact_id": "BANK-422",
+        "name": "Frédéric LAURENT",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:14:32.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps-AAAA",
+        "recipient": "frederic.laurent@socgen.com"
+      },
+      {
+        "contact_id": "BANK-425",
+        "name": "Karine Hazard",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:16:14.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptBAAAA",
+        "recipient": "karine.hazard@socgen.com"
+      },
+      {
+        "contact_id": "BANK-426",
+        "name": "Laurence Voinier",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:17:02.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptCAAAA",
+        "recipient": "laurence.voinier@socgen.com"
+      },
+      {
+        "contact_id": "BANK-427",
+        "name": "Lilia Charrada",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:17:51.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptDAAAA",
+        "recipient": "lilia.charrada@socgen.com"
+      },
+      {
+        "contact_id": "BANK-428",
+        "name": "Marie Lafleuriere",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:18:43.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA",
+        "recipient": "marie.lafleuriere@socgen.com"
+      },
+      {
+        "contact_id": "BANK-433",
+        "name": "Nicolas Contamine",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:22:51.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptJAAAA",
+        "recipient": "nicolas.contamine@socgen.com"
+      },
+      {
+        "contact_id": "BANK-435",
+        "name": "Pierre Boisseau",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:24:33.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptLAAAA",
+        "recipient": "pierre.boisseau@socgen.com"
+      },
+      {
+        "contact_id": "BANK-438",
+        "name": "Sylvain Torchin",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:26:11.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
+        "recipient": "sylvain.torchin@socgen.com"
+      },
+      {
+        "contact_id": "BANK-440",
+        "name": "Valérie ANDRIES",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:27:01.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptOAAAA",
+        "recipient": "valerie.andries@socgen.com"
+      },
+      {
+        "contact_id": "BANK-441",
+        "name": "Valérie VERCOUTRE",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:48:31.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptPAAAA",
+        "recipient": "valerie.vercoutre@socgen.com"
+      },
+      {
+        "contact_id": "BANK-442",
+        "name": "Wannes Hubloux",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:50:18.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptQAAAA",
+        "recipient": "wannes.hubloux@socgen.com"
+      },
+      {
+        "contact_id": "BANK-443",
+        "name": "Wiss Audrey",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-17T14:51:03.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA",
+        "recipient": "audrey.wiss@socgen.com"
+      },
+      {
+        "contact_id": "BANK-051",
+        "name": "Lilia FAGNON",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:01:44.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a9735b4a61cf8",
+        "recipient": "lilia.fagnon@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-053",
+        "name": "Nassim Berkane",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:03:18.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a974c2411f900",
+        "recipient": "nassim.berkane@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-055",
+        "name": "Nicolas Gautier",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:03:31.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a974f4c0d0632",
+        "recipient": "nicolas.gautier@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-058",
+        "name": "Rachid Arab",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:03:44.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a97529c027fc4",
+        "recipient": "rachid.arab@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-060",
+        "name": "Regis Morin",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:03:57.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a9755b6911215",
+        "recipient": "regis_morin@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-061",
+        "name": "Renaud Guillot",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:04:09.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a9758c5691452",
+        "recipient": "renaud_guillot@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-062",
+        "name": "Sebastien NEYRINCK",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:04:22.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a975becbfeb94",
+        "recipient": "sebastien.neyrinck@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-063",
+        "name": "Stéphane AUBIN",
+        "channel": "gmail",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:04:35.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "1a0a975f08a18740",
+        "recipient": "stephane_aubin@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-064",
+        "name": "Thomas Pavie",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:18:14.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
+        "recipient": "thomas_pavie@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-065",
+        "name": "Xavier L.",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:18:40.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA",
+        "recipient": "xavier.lefort@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-072",
+        "name": "Céline Khamly",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:19:09.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptYAAAA",
+        "recipient": "celine.khamly@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-073",
+        "name": "Corentin Herbinet",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:19:39.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
+        "recipient": "corentin.herbinet@bnpparibas.com"
+      },
+      {
+        "contact_id": "BANK-074",
+        "name": "Fadoua EL HORFI",
+        "channel": "outlook",
+        "action": "email_fu1",
+        "due_at": "2026-09-18T09:20:09.000Z",
+        "status": "DUE_PROVIDER_VERIFIED_NO_REPLY_NO_FU",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
+        "recipient": "fadoua.elhorfi@bnpparibas.com"
+      }
+    ],
+    "merge_rule": "Before enqueue/send, subtract anything confirmed by the current 12:30 batch or newly stopped/suspended; then persist idempotently."
+  }
+}
