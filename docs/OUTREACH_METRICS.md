@@ -4429,3 +4429,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien commercial, de prise de rendez-vous ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `57191cfbb00098e46305523bfa9ef06302dbee28`.
+
+## Contrôle Gmail — 18 septembre 2026 à 21 h 45
+
+- Message `1a0b60cfb21c04b6` : notification automatique LinkedIn sur des publications du réseau.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien LinkedIn, de paramétrage ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `49c3110714d042d775e509dc241feec4631afbad`.
