@@ -5706,3 +5706,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `f91543bc902494f61fbd01c0c6cccf46ec4aacb6`.
 - Métriques consolidées : commit `0bf72d50387ff1e39dadfba29853b6e740f12e66`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T18:48:35+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b56b114506b1c:message_added` — message et fil `1a0b56b114506b1c` — observation `2026-09-18T16:48:17.259744Z` — historique source `9133420`.
+- Expéditeur réel : `ChitChat Language Exchange <info@email.meetup.com>` ; objet : `📅 Programmé à l'instant:  ChitChat International Night: Meet people, Make friends, Speak languages`.
+- Classement : `HORS_CAMPAGNE` ; notification d’événement Meetup sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9133496`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b56b114506b1c|1a0b56b114506b1c`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `a341e7410619aa3993a60fda3b64348f3393b988`.
+- Métriques consolidées : commit `0e64286807dcbd7bbc961ba27c0ee50b0c2ee4ca`.
