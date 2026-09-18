@@ -1,3 +1,16 @@
+# PRIORITY AMENDMENT — LINKEDIN INVITATIONS WITHOUT FIXED END DATE (2026-09-18)
+
+This amendment supersedes every statement below that stops new LinkedIn invitations on 17 September 2026 or any other fixed campaign date.
+
+- New LinkedIn invitations continue every day while eligible prospects remain in the 500-contact registry.
+- Daily and rolling-24-hour cap: 50 confirmed invitations.
+- Invitation batches: 08:30, 09:30, 12:30 and 14:30 Europe/Paris.
+- At every batch, send exactly min(50 minus confirmed invitations today, currently eligible prospects not already invited and not connected).
+- The 08:30 batch must fill the daily invitation capacity immediately when enough eligible stock exists; 09:30 is the first recovery batch if it did not.
+- Invitations remain separate from the 40-message daily quota for openings/FU1/FU2.
+- Never send a duplicate, to an existing connection, pending invitation, ambiguous identity, terminal exclusion or outside the daily 17:30 cutoff. Platform restrictions and required action-time confirmations remain hard stops.
+- The fixed 17 September deadline remains applicable only to new initial emails unless a later amendment changes it.
+
 # Politique finale d’automatisation — campagne bancaire
 
 **Statut : AUTORITAIRE**  
