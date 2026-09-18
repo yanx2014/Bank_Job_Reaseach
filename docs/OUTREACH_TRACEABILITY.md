@@ -5882,3 +5882,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `03b05ede491331baa0d39dabb9a6c9308e446ae3`.
 - Métriques consolidées : commit `e250d046a63f469e1d9d06d30647d820a20deb47`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T22:29:43+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b6359c3fab166:message_added` — message et fil `1a0b6359c3fab166` — observation `2026-09-18T20:29:29.089556Z` — historique source `9134968`.
+- Expéditeur réel : `Pierre-Axel sur Facebook <friendupdates@facebookmail.com>` ; objet : `Pour vous : votre ami(e) Pierre-Axel Lavisse a partagé la publication de Albert Ancre Immo`.
+- Classement : `HORS_CAMPAGNE` ; notification sociale automatique Facebook concernant une publication partagée, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_SOCIAL`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9135031`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b6359c3fab166|1a0b6359c3fab166`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `d5363237d623da11cb475a2e05b90d875d82f93e`.
+- Métriques consolidées : commit `afdd30ecbc5b47d2557b93beb8ee753e058a7be8`.
