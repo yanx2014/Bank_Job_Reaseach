@@ -27,7 +27,7 @@
       "6aa3b0916ed4819185e7d575d189e5a4"
     ],
     "email_followup_minute": 40,
-    "email_followup_mode": "HOURLY_AT_MINUTE_40",
+    "email_followup_mode": "BATCHES_AT_0830_1230_FINAL_1430",
     "gmail_minute": 0,
     "gmail_mode": "WEBHOOK_MESSAGE_EVENT",
     "hard_stop": "17:30",
@@ -40,7 +40,7 @@
     ],
     "interactive_linkedin_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS",
     "linkedin_minute": 20,
-    "linkedin_mode": "HOURLY_AT_MINUTE_20_ACTION_TIME_CONFIRMATION_WHEN_REQUIRED",
+    "linkedin_mode": "BATCHES_AT_0830_1230_FINAL_1430_ACTION_TIME_CONFIRMATION_ONLY_WHEN_EXTERNALLY_REQUIRED",
     "monitoring_and_followups_end": "2026-09-30T17:30:00+02:00",
     "outlook_minute": 10,
     "outlook_mode": "HOURLY_POLL_AT_MINUTE_10",
@@ -34637,7 +34637,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T11:52:10+02:00",
+  "updated_at": "2026-09-18T11:57:27+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
