@@ -5018,3 +5018,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `983846e2d35d571529d1cfcf1872d8e2e74ec8b5`
 - Persistance métriques : `396e3273338f641955ad2083a7f53600f7a75887`
+
+## Événement Gmail 1a0b38f475d87372
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b38f475d87372:message_added`
+- Message / fil : `1a0b38f475d87372` / `1a0b38f475d87372`
+- Historique source : `9128319`
+- Historique après action Gmail : `9128385`
+- Expéditeur : `"H&M" <newsletter@email.hm.com>`
+- Objet : `Shoppez les looks du défilé`
+- Classification : `HORS_CAMPAGNE`
+- Motif : newsletter promotionnelle automatique présentant les looks d’un défilé, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b38f475d87372|1a0b38f475d87372`
+- Libellés avant : `CATEGORY_PROMOTIONS`, `UNREAD`, `INBOX`
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `5894d5fead7cfb3c802eb5bdad195c0f1630e9e0`
+- Persistance métriques : `7db1f97bf46029efa747de499883278054eaa132`
