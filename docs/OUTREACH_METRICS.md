@@ -3937,3 +3937,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `d0cfa3b1e8fcbf9064dc689179f3312324809831`.
+
+## Contrôle Gmail — 18 septembre 2026 à 10 h 21
+
+- Message `1a0b39b5dda2d75f` : newsletter promotionnelle automatique La Poste consacrée aux services seniors.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `3614c381788ca053ce487b65b1284483bdb57495`.
