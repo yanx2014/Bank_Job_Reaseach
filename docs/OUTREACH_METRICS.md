@@ -4002,3 +4002,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `6df52c5246026de5a9536e293d16b058e4bb88fd`.
 
+## Contrôle Gmail — 18 septembre 2026 à 12 h 32
+
+- Message `1a0b41130764d344` : newsletter promotionnelle Tiege Hanley sur des produits de soin.
+- Message `1a0b4119ab3a4ce0` : alerte automatique CV-Library pour des postes de Cyber Security Trainee autour de Croydon.
+- Aucun des deux messages ne provient de l’alerte emploi BPCE « Analyst ».
+- Classification des deux messages : `HORS_CAMPAGNE`.
+- Actions Gmail confirmées : libellé `Campagne/Hors campagne` appliqué et messages marqués comme lus.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- États consolidés : commits `71112fdd74ad99afef381bfd8ba4fd8be0acb210` et `486a9a71df75a06853fd0ab946eac3201294225b`.
+
