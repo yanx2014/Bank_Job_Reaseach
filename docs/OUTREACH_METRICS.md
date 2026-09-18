@@ -4033,3 +4033,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Aucun message sortant envoyé par le classificateur et aucun contact automatique du groupe indiqué dans l’absence.
 - État consolidé : commit `7dc60a0a8e2ddc388146fee9e157c8a41cf51fa4`.
 
+
+## Contrôle Gmail — 18 septembre 2026 à 12 h 46
+
+- Message `1a0b41ff094fee3e` : newsletter promotionnelle Fnac Spectacles consacrée à des concerts et promotions.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `f2c2152331ffb98b34ecececbe40cf217e701218`.
