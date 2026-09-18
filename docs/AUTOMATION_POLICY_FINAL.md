@@ -10,6 +10,19 @@
 **Clés d’amendement : `EMAIL2_FALLBACK_2026_09_15`, `PACING_12S_AND_NO_FIXED_RECOVERY_WAIT_2026_09_16`, `UNFAVORABLE_REPLY_2026_09_16`**
 
 Cette politique gouverne les automatisations Gmail, Outlook, LinkedIn, les relances, la classification des retours, la veille d’offres et la persistance GitHub du projet `yanx2014/Bank_Job_Reaseach`.
+## Amendement prioritaire — coupe-circuits et report quotidien (18 septembre 2026)
+
+Clé : `DAILY_CUTOFFS_AND_CARRYOVER_2026_09_18`. Cette section prévaut sur toute ancienne règle d’arrêt quotidien contradictoire.
+
+- Fuseau obligatoire : **Europe/Paris**.
+- À partir de **17:30 inclus**, aucun outreach email ou LinkedIn : email initial, Email 2, invitation, premier message après acceptation, FU1, FU2 ou relance de demande manuelle.
+- Les réponses et courtoisies consécutives à une réponse humaine restent autorisées uniquement **avant 18:00**. Elles ne comptent dans aucun quota journalier d’email ou de messages LinkedIn.
+- À partir de **18:00 inclus**, aucun message sortant email ou LinkedIn, y compris réponse ou courtoisie.
+- Toute action due ou détectée après sa limite est classifiée puis persistée, sans envoi, dans la file de report de `config/campaign_runtime_state.json`.
+- Chaque entrée reportée conserve au minimum : `contact_id`, `channel`, `sequence_step`, `thread_id`, `due_at`, `deferred_at`, `cutoff_reason`, `original_priority` et la clé d’idempotence.
+- Les reports sont repris au **premier lot autorisé du lendemain, normalement 08:30**, dans l’ordre de priorité initial, après revalidation du fil, des réponses, de l’absence, du quota, de l’identité et des doublons. Le report ne réinitialise jamais l’échéance.
+- Une réponse humaine ferme les follow-ups automatiques sur les deux canaux. Si Yann a déjà envoyé un message après cette réponse, aucun follow-up automatique supplémentaire n’est autorisé. Après une réponse défavorable, une seule courtoisie validée peut être envoyée, puis la séquence reste fermée.
+
 ## Amendement prioritaire — lots de relances et absences (18 septembre 2026)
 
 Clé : `RELANCES_BATCH_2026_09_18`. Cette section prévaut sur toute fréquence horaire ou règle d'absence contradictoire.
