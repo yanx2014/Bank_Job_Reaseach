@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "effective_at": "2026-09-14T17:20:00+02:00",
   "timezone": "Europe/Paris",
@@ -67,11 +67,20 @@
     "followup_batches": {
       "times": [
         "08:30",
+        "12:30",
+        "14:30"
+      ],
+      "normal_batch_times": [
+        "08:30",
         "12:30"
       ],
+      "final_catchup_time": "14:30",
       "timezone": "Europe/Paris",
       "max_outbound_actions_per_batch": 50,
+      "daily_cap": 100,
       "scope": "gmail_and_outlook_combined",
+      "final_batch_condition": "PENDING_DUE_ACTIONS_AND_DAILY_CONFIRMED_BELOW_100",
+      "final_batch_additional_quota": false,
       "overflow": "NEXT_BATCH_IDEMPOTENT"
     },
     "automatic_absence": {
@@ -93,7 +102,31 @@
       "delay_business_days": 2
     },
     "scheduled_mode": "READ_CLASSIFY_PREPARE",
-    "interactive_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS"
+    "interactive_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS",
+    "message_batches": {
+      "times": [
+        "08:30",
+        "12:30",
+        "14:30"
+      ],
+      "normal_batch_times": [
+        "08:30",
+        "12:30"
+      ],
+      "final_catchup_time": "14:30",
+      "timezone": "Europe/Paris",
+      "max_messages_per_batch": 20,
+      "daily_cap": 40,
+      "scope": [
+        "initial_linkedin_message_after_acceptance",
+        "follow_up_1",
+        "follow_up_2"
+      ],
+      "invitations_excluded": true,
+      "final_batch_condition": "PENDING_DUE_MESSAGES_AND_DAILY_CONFIRMED_BELOW_40",
+      "final_batch_additional_quota": false,
+      "standing_send_authorization": true
+    }
   },
   "cross_channel": {
     "any_human_reply_stops_all_automated_followups_for_contact": true
@@ -125,7 +158,7 @@
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
   },
-  "updated_at": "2026-09-18T11:45:38+02:00",
+  "updated_at": "2026-09-18T11:57:27+02:00",
   "refusal_thank_you": {
     "status": "ACTIVE_EMAIL_AND_LINKEDIN",
     "validated_at": "2026-09-16",
