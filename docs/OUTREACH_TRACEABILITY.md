@@ -4927,3 +4927,22 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `56a22f21468e50d768b90c96ade6b89dab2cfe50`
 - Persistance métriques : `4f18f852fb5477134bf9de4ce68889678ed4408b`
+
+## Événement Gmail 1a0b3474bdc5a720
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b3474bdc5a720:message_added`
+- Message / fil : `1a0b3474bdc5a720` / `1a0b3474bdc5a720`
+- Historique source : `9127681`
+- Historique après action Gmail : `9128037`
+- Contact : `BANK-146` — Antoine Delestre — `antoine.delestre@natixis.com`
+- Objet : `Réponse automatique : Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU`
+- Classification : `ABSENCE_AUTOMATIQUE`
+- Motif : en-tête `Auto-Submitted: auto-generated` et texte « Out of office until September 22nd » ; les six personnes citées sont des contacts de continuité et ne doivent pas être contactées automatiquement.
+- Clé d’idempotence : `BANK-146|gmail|automatic_absence|1a0b3474bdc5a720`
+- Libellés avant : `UNREAD`, `CATEGORY_PERSONAL`, `INBOX`
+- Libellés finaux : `Campagne/Absence automatique`, `Campagne/Redirection`, `CATEGORY_PERSONAL`, `INBOX`
+- Action confirmée : deux libellés appliqués et message marqué comme lu.
+- Effet séquence : FU1 reste `SENT_CONFIRMED` ; FU2 passe à `SUSPENDED_AUTOMATIC_ABSENCE`, reportée au 23 septembre 2026 à 08 h 49 (prochain jour ouvré après le retour annoncé).
+- Réponse humaine : aucune. Courtoisie ou message envoyé : aucun. Action manuelle créée : aucune.
+- Persistance d’état : `6b5ec921aba8c4da02cffe50f6cc97a6a17802ac`
+- Persistance métriques : `28eb65f59c618525797120f9d2603e7fea3c0a0b`
