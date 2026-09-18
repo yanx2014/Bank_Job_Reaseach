@@ -4167,3 +4167,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `530d37d1a2f1db738ebfaa2147ca00bffb4cabcd`.
+
+
+## Contrôle Gmail — 18 septembre 2026 à 16 h 31
+
+- Message `1a0b4ed8051e4923` : courriel promotionnel How To Beast annonçant une collection de vêtements EDGE.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `60334dc1285e04901957441e7e8acb98af3bdb25`.
