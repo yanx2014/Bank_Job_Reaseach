@@ -4369,3 +4369,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `94e9c1530eb29216f00254ef32fb4509d75cb80d`.
+
+## Contrôle Gmail — 18 septembre 2026 à 20 h 35
+
+- Message `1a0b5ca05e7243c7` : notification Canva indiquant l’expiration de l’abonnement Canva Pro+.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien de paiement ou d’assistance ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `f6026b9da9744ca31f733be6a6bdc1090fce8dc2`.
