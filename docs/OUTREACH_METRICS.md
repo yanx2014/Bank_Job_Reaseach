@@ -3851,3 +3851,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `563b39486f19f69ffcfc8742f00089da488736e7`.
+
+## Contrôle Gmail — 18 septembre 2026 à 08 h 02
+
+- Message `1a0b31b503ae97c4` : invitation promotionnelle automatique de l’Incubateur HEC Paris à un webinaire budgétaire.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `42e4d1dd6f274549dd5526b4f78d0942c532637f`.
