@@ -3876,3 +3876,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet campagne : FU2 suspendue jusqu’au 23 septembre 2026 à 08 h 49 ; aucune réponse humaine, aucun arrêt terminal et aucun nouveau contact des personnes citées.
 - Envoi effectué par cette routine : aucun.
 - État consolidé : commit `6b5ec921aba8c4da02cffe50f6cc97a6a17802ac`.
+
+## Contrôle LinkedIn — 18 septembre 2026 à 08 h 59
+
+- Capacité testée : session LinkedIn authentifiée ; relations récentes, boîte de réception, quatre composeurs d’ouverture et quatre fils FU1 exacts contrôlés.
+- Nouveaux événements : 0 acceptation de campagne, 0 réponse humaine, 0 entretien, 0 courtoisie éligible.
+- Contrôles croisés : Gmail ne contient aucun message entrant des huit contacts ; Outlook contient trois messages du 18 septembre, tous hors campagne.
+- Lot devenu prêt : 4 ouvertures (BANK-381 Omayma, BANK-373 Melika, BANK-385 Raphael, BANK-399 Zakaria) et 4 FU1 (BANK-206 Anouar, BANK-213 Divyanshu, BANK-175 Mohamed, BANK-235 Sonia).
+- Doublons évités : 4 composeurs vides et 4 fils contenant uniquement le message initial ; aucun premier message, FU1 ou réponse humaine détecté.
+- Blocage d’exécution : `AWAITING_REQUIRED_TOOL_CONFIRMATION`. La session de navigateur exige une confirmation au moment exact de toute communication représentative ; les ouvertures contiennent aussi le numéro de téléphone de Yann. Aucun texte saisi et aucun bouton Envoyer activé.
+- Envois confirmés : 0 message, 0 relance, 0 invitation.
+- Récupération technique : 1 attente bornée après limitation transitoire Outlook, puis contrôle terminé.
+- État consolidé : commit `ae342cc048f05eea506074f34904aed90c93cbef`.
