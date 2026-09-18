@@ -3983,3 +3983,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `0f7525a30aeec29d83df571915fa99bf966476b4`.
 
+## Contrôle Gmail — 18 septembre 2026 à 11 h 38
+
+- Message `1a0b3d5cff44a9e4` : suggestion automatique Meetup pour un groupe et ses événements.
+- Message `1a0b3e13d009dec1` : newsletter automatique « Les investisseurs » sur l’IA et les placements.
+- Aucun des deux messages ne provient de l’alerte emploi BPCE.
+- Classification des deux messages : `HORS_CAMPAGNE`.
+- Actions Gmail confirmées : libellé `Campagne/Hors campagne` appliqué et messages marqués comme lus.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `55f76b6e73f5235111d06dc35a2c4402715b6bcd`.
+
