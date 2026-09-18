@@ -3754,3 +3754,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Envois confirmés : 0 message, 0 relance, 0 invitation.
 - Récupération technique : 1 attente supplémentaire pour le composeur de BANK-381, puis contrôle confirmé.
 - État consolidé : commit `a57278ad36b26868614181665f087889dac630aa`.
+
+
+## Contrôle Gmail — 18 septembre 2026 à 05 h 14
+
+- Message `1a0b281c96600d8d` : newsletter promotionnelle automatique de Petit Bateau sur les sous-vêtements et le programme de fidélité.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `efef23fdc45fc515bfa430ed22ed4ed00310b3b5`.
