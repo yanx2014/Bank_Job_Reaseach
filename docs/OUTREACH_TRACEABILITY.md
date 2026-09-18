@@ -4668,3 +4668,18 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action confirmée : libellé appliqué et message marqué comme lu.
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `14120e6c87e4e997f20896916aab2915a5cc72b1`
+
+
+## Contrôle LinkedIn 2026-09-18 03:25 Europe/Paris
+
+- Mode : lecture et rapprochement authentifiés après l’arrêt quotidien ; aucune action externe autorisée à cette heure.
+- Capacité : accès réel aux relations et à la messagerie LinkedIn confirmé.
+- Relations récentes : aucune nouvelle acceptation de campagne après BANK-399 ; BANK-381, BANK-373, BANK-385 et BANK-399 restent les quatre ouvertures non envoyées.
+- Messagerie : aucune nouvelle réponse humaine ni proposition d’entretien de campagne ; le seul non-lu visible reste un message sponsorisé hors campagne.
+- Ouvertures : composeurs vides pour BANK-381, BANK-373, BANK-385 et BANK-399 ; bouton Envoyer désactivé ; aucune ouverture déjà envoyée détectée.
+- FU1 : fils exacts BANK-206, BANK-213, BANK-175 et BANK-235 contrôlés ; seul le message initial du 14 septembre est visible, sans réponse ni FU1.
+- Actions dues : 4 ouvertures et 4 FU1 conservées avec échéance reportée au 18 septembre 2026 à 08:30 Europe/Paris.
+- Envois : 0 message, 0 relance, 0 invitation ; aucune réservation consommée.
+- Récupérations techniques : 1, après chargement incomplet d’un composeur ; contrôle confirmé au second affichage.
+- Résultat : `NO_NEW_EVENT_FOUR_OPENINGS_AND_FOUR_FU1_RETAINED_FOR_0830`.
+- Persistance : état `968d60084aa2256a51f6c922fca2439d7e5b30ba` ; métriques `adad4b633202bdb62475ba1f66779e5049dbec02`.
