@@ -4359,3 +4359,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `d6de1276ced80ab65a918513d202b156819f7e30`.
+
+## Contrôle Gmail — 18 septembre 2026 à 20 h 17
+
+- Message `1a0b5b9f37977d11` : newsletter hebdomadaire freeCodeCamp proposant des ressources de formation technique.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `94e9c1530eb29216f00254ef32fb4509d75cb80d`.
