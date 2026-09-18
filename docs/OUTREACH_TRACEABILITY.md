@@ -5838,3 +5838,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `57191cfbb00098e46305523bfa9ef06302dbee28`.
 - Métriques consolidées : commit `ac515305851793bac63ee41aa3bd5251e336218e`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T21:45:33+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b60cfb21c04b6:message_added` — message et fil `1a0b60cfb21c04b6` — observation `2026-09-18T19:45:06.110186Z` — historique source `9134489`.
+- Expéditeur réel : `LinkedIn <updates-noreply@linkedin.com>` ; objet : `Unsolicited Advisory Founder & Forecaster recently posted`.
+- Classement : `HORS_CAMPAGNE` ; notification automatique LinkedIn sur des publications du réseau, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9134563`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b60cfb21c04b6|1a0b60cfb21c04b6`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `49c3110714d042d775e509dc241feec4631afbad`.
+- Métriques consolidées : commit `1940d7190c1c464b14696070d7881d79d1bd62d8`.
