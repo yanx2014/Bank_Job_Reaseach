@@ -3953,3 +3953,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `5ac3650cb1fe68c496bb2c547ddd0b958c288f1c`.
+
+## Contrôle LinkedIn — 18 septembre 2026 à 10 h 40
+
+- Trace : `LINKEDIN_CONTROL_20260918_104015`.
+- Capacité : session LinkedIn authentifiée, lecture des relations, de la messagerie et des fils exacts disponible.
+- Nouveaux événements : 0 réponse humaine, 0 nouvelle acceptation de campagne.
+- Actions dues conservées : 4 ouvertures et 4 FU1.
+- Statut : `AWAITING_REQUIRED_TOOL_CONFIRMATION` inchangé ; aucune saisie ni aucun envoi.
+- Déduplication : 8 actions retenues avec leurs clés historiques, 0 doublon créé.
+- Contrôles croisés : aucun entrant correspondant dans Gmail ou Outlook.
+- Incident borné : 1 temporisation Outlook résolue et 1 délai d’attente navigateur ; les preuves antérieures non ambiguës sont conservées.
+- État consolidé : commit `48f06d781a2358cd622dcf3c9568087d9df92a44`.
