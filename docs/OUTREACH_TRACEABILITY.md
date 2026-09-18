@@ -5695,3 +5695,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `7253b28eac06a2727576c3e4a068591266547f13`.
 - Métriques consolidées : commit `5dd9356d942c1e94bc5ebb022bade26a8adbde01`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T18:44:24+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5674fec1fe53:message_added` — message et fil `1a0b5674fec1fe53` — observation `2026-09-18T16:44:08.819998Z` — historique source `9133325`.
+- Expéditeur réel : `Emma from Bolt <france@rides-marketing.bolt.eu>` ; objet : `Last chance: Bolt Vineyards`.
+- Classement : `HORS_CAMPAGNE` ; newsletter promotionnelle de transport et de tourisme sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9133389`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5674fec1fe53|1a0b5674fec1fe53`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `f91543bc902494f61fbd01c0c6cccf46ec4aacb6`.
+- Métriques consolidées : commit `0bf72d50387ff1e39dadfba29853b6e740f12e66`.
