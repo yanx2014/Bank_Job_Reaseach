@@ -4409,3 +4409,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien Meetup, de paramétrage ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `0ea79b47583810291f783896a6491449fc5767b9`.
+
+## Contrôle Gmail — 18 septembre 2026 à 21 h 28
+
+- Message `1a0b5fd58b30bd6c` : annonce promotionnelle Fatsoma pour une soirée à Londres, déjà classée comme indésirable.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, message marqué comme lu et classement `SPAM` conservé.
+- Sécurité : aucun lien d’événement ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `d404ca927d80fd378cef8a83e2bb053bfbaa36b5`.
