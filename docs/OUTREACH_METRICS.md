@@ -4229,3 +4229,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `c14ad48f297efd38f5ec476b108220c91de914ce`.
+
+## Contrôle Gmail — 18 septembre 2026 à 17 h 54
+
+- Message `1a0b539708dcdce7` : courriel promotionnel Codecademy proposant une remise de 50 % sur l’abonnement Pro.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `c65f6ff34e2f36613c738bd7a937756bc0f44bd8`.
