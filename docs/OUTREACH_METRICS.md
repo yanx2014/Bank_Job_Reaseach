@@ -4469,3 +4469,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien d’annonce, de gestion d’alerte ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `03b05ede491331baa0d39dabb9a6c9308e446ae3`.
+
+## Contrôle Gmail — 18 septembre 2026 à 22 h 29
+
+- Message `1a0b6359c3fab166` : notification Facebook concernant une publication partagée par un ami.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien Facebook ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `d5363237d623da11cb475a2e05b90d875d82f93e`.
