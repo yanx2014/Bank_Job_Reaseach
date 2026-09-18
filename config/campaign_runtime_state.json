@@ -1453,12 +1453,18 @@
     "sent_folder_confirmed": true
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-18T09:56:34+02:00",
+    "checked_at": "2026-09-18T10:31:55+02:00",
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "reconciliation": {
       "gmail_inbox_and_sent_checked": true,
       "outlook_inbox_and_sent_checked": true,
       "provider_pagination_complete": true,
+      "gmail_inbox_rows_examined": 19,
+      "gmail_sent_rows_examined": 28,
+      "outlook_inbox_rows_examined": 1,
+      "outlook_sent_rows_examined": 0,
+      "new_inbox_messages_after_cursors": 0,
+      "new_sent_messages_after_cursors": 0,
       "associated_linkedin_sequences_checked": false,
       "linkedin_check_reason": "No action was due; LinkedIn revalidation remains mandatory immediately before any later send."
     },
@@ -34404,33 +34410,40 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T10:27:49+02:00",
+  "updated_at": "2026-09-18T10:31:55+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
-    "checked_at": "2026-09-17T17:59:01+02:00",
+    "checked_at": "2026-09-18T10:31:55+02:00",
     "amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "provider_scope": {
       "gmail_inbox_checked": true,
       "gmail_sent_checked": true,
-      "gmail_overdue_contact_queries": 28,
-      "gmail_overdue_query_pagination_complete": true,
+      "gmail_provider_rows_examined": 47,
+      "gmail_pagination_complete": true,
       "outlook_inbox_checked": true,
       "outlook_sent_checked": true,
-      "new_messages_after_cursors": 0
+      "outlook_provider_rows_examined": 1,
+      "outlook_pagination_complete": true,
+      "new_messages_after_cursors": 0,
+      "new_confirmed_initial_or_email2_sends": 0,
+      "new_manual_request_candidates": 0
     },
-    "confirmed_initial_actions_examined": 168,
-    "latest_active_email_sequences_examined": 160,
-    "excluded_closed_suspended_invalid_or_already_tracked": 66,
-    "newly_queued": {
-      "overdue_deferred": 28,
-      "due_2026_09_18": 35,
-      "due_2026_09_21": 31,
-      "total_added": 94
+    "open_followup_actions_recalculated": 134,
+    "schedule_consistency": {
+      "semantic_mismatches": 0,
+      "formatting_only_millisecond_differences": 6
     },
+    "status_counts": {
+      "SENT_CONFIRMED": 34,
+      "SCHEDULED_NOT_DUE": 99,
+      "SUSPENDED_AUTOMATIC_ABSENCE": 1
+    },
+    "due_now": 0,
+    "next_due_at": "2026-09-18T11:16:28+02:00",
+    "next_due_contact_id": "BANK-067",
     "external_messages_sent": 0,
     "cutoff_applied": "17:30 Europe/Paris",
-    "next_eligible_processing_at": "2026-09-18T08:30:00+02:00",
-    "note": "All queued actions require fresh mailbox and associated LinkedIn-thread revalidation before any send."
+    "note": "All later actions require fresh mailbox and associated LinkedIn-thread revalidation immediately before send."
   },
   "email_followup_execution_log": [
     {
