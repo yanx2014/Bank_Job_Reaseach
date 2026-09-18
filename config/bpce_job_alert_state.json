@@ -1,68 +1,30 @@
 {
-  "schema_version": 1,
-  "created_on": "2026-09-18",
-  "timezone": "Europe/Paris",
-  "purpose": "Notifier Yann dans ChatGPT des nouvelles offres de son alerte BPCE, sans candidature ni contact sortant.",
+  "schema_version": 2,
+  "status": "MIGRATED_TO_ALERTES_OFFRES_EMPLOI",
+  "migrated_on": "2026-09-18",
   "enabled": true,
-  "source": {
-    "channel": "gmail",
-    "mailbox": "yannebrou@gmail.com",
-    "alert_name": "Analyst",
-    "verified_sender": "nepasrepondre@m.recrutement.bpce.fr",
-    "confirmation_message_id": "1a0ab8f10247ed84",
-    "confirmation_received_at": "2026-09-16T18:51:14Z",
-    "saved_site_filter_details_verified": false,
-    "discovery_query": "in:anywhere (from:recrutement.bpce.fr OR from:m.recrutement.bpce.fr)"
+  "timezone": "Europe/Paris",
+  "canonical_policy": "alertes_offres_emploi/README.md",
+  "canonical_config": "alertes_offres_emploi/config.json",
+  "canonical_state": "alertes_offres_emploi/etat.json",
+  "canonical_offers": "alertes_offres_emploi/offres.md",
+  "state_location": "sources.bpce dans le fichier canonique ; offres et lots dans les index communs",
+  "existing_automation_id": "6aaa8300458481918589d232e38b7991",
+  "legacy_snapshot_blob_sha": "907e2e50a2213551dd1fca535d30f4a5d60c4295",
+  "migration_check": {
+    "processed_messages_preserved": 1,
+    "offers_to_preserve": 0,
+    "notification_batches_to_preserve": 0,
+    "legacy_state_reread_before_replacement": true
   },
-  "routing": {
+  "instruction": "Suivre les fichiers canoniques avant tout traitement. Ce fichier est uniquement un pointeur de compatibilité, pas une seconde base. Ne pas recréer processed_messages, offers ou notification_batches ici.",
+  "event_routing": {
     "mode": "existing_gmail_event_handler",
-    "automation_id": "6aaa8300458481918589d232e38b7991",
-    "branch": "BPCE_JOB_ALERT_2026_09_18",
-    "process_before_campaign_policy": true,
-    "independent_of_campaign": true,
-    "end_date": null,
-    "periodic_polling_created": false,
     "new_provider_webhook_created": false,
+    "polling_substituted": false,
     "provider_subscription_inspected": false,
-    "live_bpce_offer_end_to_end_tested": false
-  },
-  "qualification": {
-    "primary_selection": "Offres effectivement contenues dans l'alerte BPCE créée par Yann. Ne pas modifier les filtres du site.",
-    "contract": "CDI",
-    "location": "Île-de-France",
-    "experience": "Junior ou expérience compatible, généralement 0 à 3 ans",
-    "roles": "Data Analyst et fonctions d'analyse liées aux données, opérations, risques, paiements ou transformation ; ne pas restreindre aux risques seuls.",
-    "freshness": "Offre active et publication ou republication de moins de 15 jours lorsque la date est vérifiable. Ne pas confondre date de l'email et date de publication.",
-    "mandatory_skills": "Ne pas déclarer une adéquation complète si une compétence explicitement indispensable manque au profil vérifié.",
-    "missing_information": "Transmettre une offre présélectionnée par BPCE avec les informations manquantes clairement signalées, sans prétendre que l'adéquation est vérifiée.",
-    "explicit_mismatch": "Écarter les stages, alternances, CDD, postes hors Île-de-France, niveaux clairement incompatibles, offres expirées ou autre incompatibilité certaine. Conserver le motif.",
-    "no_extra_unapproved_filters": true
-  },
-  "notification": {
-    "destination": "ChatGPT",
-    "language": "fr",
-    "fields": ["intitulé", "entité BPCE", "localisation", "contrat", "expérience demandée", "date si connue", "lien officiel", "raison de correspondance", "réserves éventuelles"],
-    "one_summary_per_source_message": true,
-    "suppress_empty_confirmation_and_duplicate_messages": true,
-    "deduplication_priority": ["référence BPCE", "URL canonique de l'offre"],
-    "external_email_or_linkedin_send": false,
-    "automatic_application": false
-  },
-  "processed_messages": {
-    "1a0ab8f10247ed84": {
-      "classification": "ALERT_CREATION_CONFIRMATION",
-      "processed_on": "2026-09-18",
-      "contains_job_offers": false,
-      "notification_required": false
-    }
-  },
-  "offers": {},
-  "notification_batches": {},
-  "last_blocker": null,
-  "verification": {
-    "initial_mailbox_search_completed_on": "2026-09-18",
-    "messages_from_recruitment_domain_found": 1,
-    "job_offer_emails_found": 0,
-    "note": "Seule la confirmation de création était présente lors de la recherche initiale ; aucune livraison future n'a été testée."
+    "live_bpce_offer_end_to_end_tested": false,
+    "independent_of_campaign": true,
+    "end_date": null
   }
 }
