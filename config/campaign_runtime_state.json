@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9130983",
-    "gmail_last_processed_message_id": "1a0b447e4a76d8b5",
+    "gmail_last_processed_history_id": "9131048",
+    "gmail_last_processed_message_id": "1a0b4485a67e338b",
     "linkedin_last_reconciled_at": "2026-09-18T10:40:15+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEJAAAA",
     "outlook_last_processed_received_at": "2026-09-18T10:21:26Z",
@@ -4949,14 +4949,14 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b447e4a76d8b5:message_added",
-    "message_id": "1a0b447e4a76d8b5",
-    "thread_id": "1a0b447e4a76d8b5",
-    "observed_at": "2026-09-18T11:30:13.727298Z",
-    "processed_at": "2026-09-18T13:30:24+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4485a67e338b:message_added",
+    "message_id": "1a0b4485a67e338b",
+    "thread_id": "1a0b4485a67e338b",
+    "observed_at": "2026-09-18T11:30:43.663340Z",
+    "processed_at": "2026-09-18T13:32:25+02:00",
     "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9130983",
-    "post_action_history_id": "9131122"
+    "source_history_id": "9131048",
+    "post_action_history_id": "9131156"
   },
   "gmail_returns_last_event": {
     "classification": "ABSENCE_AUTOMATIQUE",
@@ -11851,18 +11851,44 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-18T13:32:25+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4485a67e338b:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b4485a67e338b|1a0b4485a67e338b",
+      "message_id": "1a0b4485a67e338b",
+      "thread_id": "1a0b4485a67e338b",
+      "observed_at": "2026-09-18T11:30:43.663340Z",
+      "source_history_id": "9131048",
+      "provider_history_id": "9131048",
+      "post_action_history_id": "9131156",
+      "reason": "Alerte emploi automatique HelloWork contenant sept offres, dont un poste d’Ingénieur IA chez Atexis ; l’expéditeur et le contenu ne correspondent pas à l’alerte officielle BPCE « Analyst » et ne constituent pas un retour de campagne.",
+      "sender": "Hellowork notifications <notification@emails.hellowork.com>",
+      "subject": "Yann Emmanuel, Atexis recrute un Ingénieur IA H/F",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
     "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b447e4a76d8b5:message_added",
-    "message_id": "1a0b447e4a76d8b5",
-    "thread_id": "1a0b447e4a76d8b5",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4485a67e338b:message_added",
+    "message_id": "1a0b4485a67e338b",
+    "thread_id": "1a0b4485a67e338b",
     "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-18T13:30:24+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b447e4a76d8b5|1a0b447e4a76d8b5",
-    "source_history_id": "9130983",
-    "post_action_history_id": "9131122"
+    "at": "2026-09-18T13:32:25+02:00",
+    "idempotency_key": "gmail|outside_campaign|1a0b4485a67e338b|1a0b4485a67e338b",
+    "source_history_id": "9131048",
+    "post_action_history_id": "9131156"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -37228,7 +37254,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T13:30:24+02:00",
+  "updated_at": "2026-09-18T13:32:25+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
