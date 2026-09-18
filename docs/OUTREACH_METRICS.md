@@ -3975,3 +3975,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - États consolidés : commits `779a7a6f9c5ac3b1f7b52dff044b732e103fd5a8` et `d438dfd1ea106d84d8b24232867570c3a50ec288`.
 
+## Contrôle Gmail — 18 septembre 2026 à 11 h 10
+
+- Message `1a0b3c80c7b65973` : alerte automatique JobLookup proposant des offres de Software Engineer à Londres.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `0f7525a30aeec29d83df571915fa99bf966476b4`.
+
