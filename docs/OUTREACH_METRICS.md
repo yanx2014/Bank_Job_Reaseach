@@ -4479,3 +4479,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien Facebook ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `d5363237d623da11cb475a2e05b90d875d82f93e`.
+
+## Contrôle Gmail — 19 septembre 2026 à 00 h 35
+
+- Message `1a0b6a879e63cdf6` : newsletter produit OpenAI annonçant GPT-6 Astra dans l’API.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien produit, documentation ou désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `3f018383f2a174630a50a891480f4d14d0fa4917`.
