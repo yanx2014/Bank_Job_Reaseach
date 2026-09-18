@@ -3859,3 +3859,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `42e4d1dd6f274549dd5526b4f78d0942c532637f`.
+
+## Contrôle Gmail — 18 septembre 2026 à 08 h 31
+
+- Message `1a0b33668d347c92` : email promotionnel automatique de Jean & Jody / Liberty Webi invitant à réserver un appel commercial et consulter des replays.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `56a22f21468e50d768b90c96ade6b89dab2cfe50`.
