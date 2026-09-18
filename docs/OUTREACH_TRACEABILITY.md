@@ -5180,3 +5180,35 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - État : commit `0f7525a30aeec29d83df571915fa99bf966476b4`.
 - Journal métrique : commit `cb4c333139c422d049571a48d037f16cc6b460ce`.
 
+## Événements Gmail hors campagne — 18 septembre 2026 à 11 h 38
+
+### Meetup
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b3d5cff44a9e4:message_added`.
+- Message / fil : `1a0b3d5cff44a9e4`.
+- Historique source : `9129264` ; historique après action : `9129602`.
+- Expéditeur : `Meetup <info@email.meetup.com>`.
+- Objet : `📣 Nouvelle suggestion de groupe :  British ex-pat Group`.
+- Classification : `HORS_CAMPAGNE`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b3d5cff44a9e4|1a0b3d5cff44a9e4`.
+- Labels après : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`.
+
+### Les investisseurs
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b3e13d009dec1:message_added`.
+- Message / fil : `1a0b3e13d009dec1`.
+- Historique source : `9129529` ; historique après action : `9129605`.
+- Expéditeur : `Les investisseurs <newsletter@mail1.les-investisseurs.com>`.
+- Objet : `Le ralentissement de l'IA pourrait redistribuer les investissements`.
+- Classification : `HORS_CAMPAGNE`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b3e13d009dec1|1a0b3e13d009dec1`.
+- Labels après : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`.
+
+### Contrôles communs
+
+- Les expéditeurs et contenus ne correspondent pas à une alerte emploi BPCE officielle.
+- Messages marqués comme lus ; aucun lien ouvert.
+- Aucun rapprochement avec un contact, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `55f76b6e73f5235111d06dc35a2c4402715b6bcd`.
+- Journal métrique : commit `8e77bf3d714e1c8c3ccd833fe35952dfee013c16`.
+
