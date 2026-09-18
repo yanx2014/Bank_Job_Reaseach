@@ -4379,3 +4379,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien de paiement ou d’assistance ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `f6026b9da9744ca31f733be6a6bdc1090fce8dc2`.
+
+## Contrôle Gmail — 18 septembre 2026 à 20 h 46
+
+- Message `1a0b5d4115875d2f` : courriel indésirable usurpant UPS et demandant une confirmation de livraison via un domaine non officiel.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, message marqué comme lu et classement `SPAM` conservé.
+- Sécurité : aucun lien de livraison ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `d9128bc2024b9a01571ed662619e76af203afd96`.
