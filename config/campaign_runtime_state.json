@@ -171,8 +171,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9133832",
-    "gmail_last_processed_message_id": "1a0b5b9f37977d11",
+    "gmail_last_processed_history_id": "9133963",
+    "gmail_last_processed_message_id": "1a0b5ca05e7243c7",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_nL3VAAAA",
     "outlook_last_processed_received_at": "2026-09-18T15:42:35Z",
@@ -4583,14 +4583,14 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5b9f37977d11:message_added",
-    "message_id": "1a0b5b9f37977d11",
-    "thread_id": "1a0b5b9f37977d11",
-    "observed_at": "2026-09-18T18:15:05.756945Z",
-    "processed_at": "2026-09-18T20:17:53+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5ca05e7243c7:message_added",
+    "message_id": "1a0b5ca05e7243c7",
+    "thread_id": "1a0b5ca05e7243c7",
+    "observed_at": "2026-09-18T18:31:57.509701Z",
+    "processed_at": "2026-09-18T20:35:15+02:00",
     "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9133832",
-    "post_action_history_id": "9133928"
+    "source_history_id": "9133963",
+    "post_action_history_id": "9134026"
   },
   "gmail_returns_last_event": {
     "at": "2026-09-18T16:07:24+02:00",
@@ -8053,6 +8053,32 @@
       "reason": "Newsletter hebdomadaire freeCodeCamp proposant des ressources de formation technique, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.",
       "sender": "Quincy Larson <quincy@freecodecamp.org>",
       "subject": "Learn how to deploy your own full-stack app [Free 11-hour course on DevOps and cybersecurity]",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-18T20:35:15+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5ca05e7243c7:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b5ca05e7243c7|1a0b5ca05e7243c7",
+      "message_id": "1a0b5ca05e7243c7",
+      "thread_id": "1a0b5ca05e7243c7",
+      "observed_at": "2026-09-18T18:31:57.509701Z",
+      "source_history_id": "9133963",
+      "provider_history_id": "9133963",
+      "post_action_history_id": "9134026",
+      "reason": "Notification automatique Canva indiquant l’expiration de l’abonnement Canva Pro+, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.",
+      "sender": "Canva <no-reply@canva.com>",
+      "subject": "Votre abonnement Canva Pro+ a expiré",
       "sequence_effect": "NONE",
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
@@ -12810,18 +12836,44 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-18T20:35:15+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5ca05e7243c7:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b5ca05e7243c7|1a0b5ca05e7243c7",
+      "message_id": "1a0b5ca05e7243c7",
+      "thread_id": "1a0b5ca05e7243c7",
+      "observed_at": "2026-09-18T18:31:57.509701Z",
+      "source_history_id": "9133963",
+      "provider_history_id": "9133963",
+      "post_action_history_id": "9134026",
+      "reason": "Notification automatique Canva indiquant l’expiration de l’abonnement Canva Pro+, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.",
+      "sender": "Canva <no-reply@canva.com>",
+      "subject": "Votre abonnement Canva Pro+ a expiré",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
     "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5b9f37977d11:message_added",
-    "message_id": "1a0b5b9f37977d11",
-    "thread_id": "1a0b5b9f37977d11",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5ca05e7243c7:message_added",
+    "message_id": "1a0b5ca05e7243c7",
+    "thread_id": "1a0b5ca05e7243c7",
     "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-18T20:17:53+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b5b9f37977d11|1a0b5b9f37977d11",
-    "source_history_id": "9133832",
-    "post_action_history_id": "9133928"
+    "at": "2026-09-18T20:35:15+02:00",
+    "idempotency_key": "gmail|outside_campaign|1a0b5ca05e7243c7|1a0b5ca05e7243c7",
+    "source_history_id": "9133963",
+    "post_action_history_id": "9134026"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -41492,7 +41544,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T20:17:53+02:00",
+  "updated_at": "2026-09-18T20:35:15+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
