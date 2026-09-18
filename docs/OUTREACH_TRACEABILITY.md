@@ -4963,3 +4963,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Envois confirmés : 0.
 - Persistance d’état : `ae342cc048f05eea506074f34904aed90c93cbef`.
 - Persistance métriques : `5a86088a5c066ec92a7314b05d53417cb458f3a9`.
+
+## Événement Gmail 1a0b371bc52be41f
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b371bc52be41f:message_added`
+- Message / fil : `1a0b371bc52be41f` / `1a0b371bc52be41f`
+- Historique source : `9128073`
+- Historique après action Gmail : `9128147`
+- Expéditeur : `TikTok <notification@service.tiktok.com>`
+- Objet : `Restaurant le Manguier posted: crabe poilu tchiaaa 🤤🤤@Keane Donatienne...`
+- Classification : `HORS_CAMPAGNE`
+- Motif : notification automatique de réseau social signalant une nouvelle publication d’un compte suivi, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b371bc52be41f|1a0b371bc52be41f`
+- Libellés avant : `UNREAD`, `CATEGORY_UPDATES`, `INBOX`
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `0eb911ae3d185bc6d9e471dafea650b0e5c9b9c0`
+- Persistance métriques : `e0d02f91e6b86e5bdcc59ae11a26f50c7e9011fc`
