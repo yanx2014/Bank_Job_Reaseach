@@ -4399,3 +4399,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien d’annonce, de gestion d’alerte ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `ea08b61464ee09b53144f8c3f948b9f5b6a4c796`.
+
+## Contrôle Gmail — 18 septembre 2026 à 21 h 23
+
+- Message `1a0b5f8aeda4fed1` : annonce Meetup pour un cours de théâtre d’improvisation.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien Meetup, de paramétrage ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `0ea79b47583810291f783896a6491449fc5767b9`.
