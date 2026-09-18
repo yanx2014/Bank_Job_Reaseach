@@ -5447,3 +5447,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `c40c83844c3ca2c087b57eb0f448076b099236bd`.
 - Journal métrique : commit `40311c67dfe0757767632475369b1fa30807c1f3`.
+
+
+## Événement Gmail Wing Girl Method — 18 septembre 2026 à 15 h 57
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4cefc68490b6:message_added`.
+- Message / fil : `1a0b4cefc68490b6`.
+- Historique source : `9131617` ; historique après action : `9131685`.
+- Expéditeur : `Marni (Your Wing Girl) <winggirl@winggirlmethod.com>`.
+- Objet : `She probably gave you the polite answer…`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : newsletter promotionnelle de coaching relationnel, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b4cefc68490b6|1a0b4cefc68490b6`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `052538e4335622d321b9ecfba4e2b08d61b8ba7f`.
+- Journal métrique : commit `18672649ebed45527b9b90d4034a5a7a62878292`.
