@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T15:52:01.393Z",
+      "checked_at": "2026-09-18T16:30:03.983Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -61,7 +61,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T15:52:01.393Z",
+      "checked_at": "2026-09-18T16:30:03.983Z",
       "query_counts": {
         "data": 12,
         "analyst": 0,
@@ -75,26 +75,31 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T15:52:01.393Z",
+      "checked_at": "2026-09-18T16:30:03.983Z",
       "query_counts": {
         "data": 6,
-        "analyste": 6
+        "analyste": 7
       },
       "filter_evidence": "CDI et Île-de-France vérifiés comme filtres actifs ; aucune case métier ou expérience masquée n’a été prétendue ni appliquée.",
       "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
+      "status": "OFFICIAL_ENGINE_PARTIAL_ANALYSTE_FILTER_TECHNICAL_FAILURE",
       "checked_on": "2026-09-18",
-      "filtered_run_complete": true,
-      "cursor": null,
-      "last_blocker": null,
-      "checked_at": "2026-09-18T15:52:01.393Z",
+      "filtered_run_complete": false,
+      "cursor": "analyste:reapply_cdi_idf",
+      "last_blocker": {
+        "code": "FILTER_REAPPLICATION_TECHNICAL_FAILURE",
+        "first_observed_in_run": "watch-2026-09-18-1826",
+        "attempts": 2,
+        "detail": "Le filtre CDI a pu être coché, mais la case Île-de-France a expiré lors des deux tentatives de la recherche analyste. La recherche data est complète (1 résultat ancien, réf. 9008)."
+      },
+      "checked_at": "2026-09-18T16:30:03.983Z",
       "query_counts": {
         "data": 1,
-        "analyste": 0
+        "analyste": null
       },
-      "filter_evidence": "CDI et Île-de-France vérifiés dans le moteur officiel ; recherches séparées data (1 résultat ancien, réf. 9008, déjà écarté) et analyste (0 résultat)."
+      "filter_evidence": "Recherche data complète avec CDI et Île-de-France : 1 résultat ancien, réf. 9008. Recherche analyste incomplète après deux échecs techniques lors de la réapplication d’Île-de-France."
     }
   },
   "offers": {
@@ -274,6 +279,14 @@
       "url": "https://careers.societegenerale.com/offres-d-emploi/expert-lutte-contre-la-fraude-monetique-26000FLH-fr",
       "reason": "Missions d’analyse de transactions, scoring fraude, règles, données et reporting intéressantes, mais minimum impératif de 10 ans d’expérience en monétique et connaissance avancée des réseaux cartes ; incompatible avec le niveau junior.",
       "config_version": "2026-09-18.1"
+    },
+    "bnp_paribas:!I_P&P_0436": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-18",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/analyste-performance-achats-h-f",
+      "reason": "Missions d’analyse de performance achats, qualité des données, KPI et reporting bien alignées, mais deux ans minimum en contrôle de gestion et/ou achats sont exigés ; cette expérience indispensable n’est pas attestée dans le profil.",
+      "config_version": "2026-09-18.1"
     }
   },
   "known_manual_shortlist": {
@@ -345,23 +358,28 @@
       "notification_produced": true,
       "chat_receipt_confirmed": false,
       "last_changed_on": "2026-09-18",
-      "status": "RESOLVED",
+      "status": "ACTIVE",
       "resolved_on": "2026-09-18",
       "resolution_note": "Les deux recherches officielles ont été achevées avec CDI et Île-de-France : data = 1 résultat ancien déjà écarté ; analyste = 0.",
-      "resolution_notification_produced": true
+      "resolution_notification_produced": true,
+      "reopened_at": "2026-09-18T16:30:03.983Z",
+      "recurrence_count": 2,
+      "recurrence_note": "La recherche data est complète ; la recherche analyste n’a pas permis de réappliquer Île-de-France après deux tentatives."
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-18-1748",
+    "id": "watch-2026-09-18-1826",
     "date": "2026-09-18",
-    "completed_at": "2026-09-18T15:52:01.393Z",
-    "coverage": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE",
+    "completed_at": "2026-09-18T16:30:03.983Z",
+    "coverage": "PARTIAL_ARKEA_ANALYSTE",
     "new_offers": 0,
     "existing_matches_reconfirmed": 0,
-    "new_blockers": 0,
-    "changed_blockers": [],
+    "new_blockers": 1,
+    "changed_blockers": [
+      "arkea:FILTER_REAPPLICATION_TECHNICAL_FAILURE"
+    ],
     "resolved_blockers": [],
     "bpce_polled": false
   },
-  "note": "Contrôle complet du 18 septembre 2026 : résultats et références inchangés pour les recherches séparées data/analyste chez Crédit Agricole, Société Générale, BNP Paribas et Arkéa. Aucune nouvelle offre RETENUE ou A_VERIFIER ; BPCE n’a pas été interrogé."
+  "note": "Contrôle du 18 septembre 2026 : Crédit Agricole et Société Générale inchangés ; BNP compte une nouvelle référence, !I_P&P_0436, écartée pour prérequis obligatoire non attesté. Arkéa data est complet, mais analyste reste à reprendre après deux échecs techniques de réapplication d’Île-de-France. Aucune nouvelle offre RETENUE ou A_VERIFIER ; BPCE n’a pas été interrogé."
 }
