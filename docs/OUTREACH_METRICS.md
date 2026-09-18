@@ -4519,3 +4519,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien commercial, de précommande, de paramétrage ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `162d00db8067e4d193cc1cf786fff7ff433988d1`.
+
+## Contrôle Gmail — 19 septembre 2026 à 01 h 49
+
+- Message `1a0b6ec23dde650b` : newsletter promotionnelle Wing Girl Academy consacrée au coaching relationnel.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien commercial, de prise de rendez-vous ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `ca38794e4bda4b1f47b6659add53f51a90733d71`.
