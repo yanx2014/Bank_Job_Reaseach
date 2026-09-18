@@ -4439,3 +4439,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien LinkedIn, de paramétrage ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `49c3110714d042d775e509dc241feec4631afbad`.
+
+## Contrôle Gmail — 18 septembre 2026 à 21 h 52
+
+- Message `1a0b613b3794e7d0` : newsletter sportive CBS Sports sur des rencontres et pronostics.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien sportif, commercial ou de désabonnement ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `6d30bbd8f9d79eebc7fb368f7f1d08c60966bf09`.
