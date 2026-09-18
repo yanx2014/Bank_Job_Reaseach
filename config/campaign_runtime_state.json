@@ -171,8 +171,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9131617",
-    "gmail_last_processed_message_id": "1a0b4cefc68490b6",
+    "gmail_last_processed_history_id": "9131726",
+    "gmail_last_processed_message_id": "1a0b4d79eb06d629",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA",
     "outlook_last_processed_received_at": "2026-09-18T13:45:23Z",
@@ -2239,19 +2239,17 @@
     }
   ],
   "email_reply_reconciliation_last": {
-    "checked_at": "2026-09-18T15:54:24+02:00",
-    "contact_id": "BANK-037",
-    "mailbox": "outlook",
-    "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA",
-    "gmail_matching_messages": 0,
-    "outlook_thread_messages_examined": 3,
-    "manual_post_reply_message_found": false,
-    "courtesy_already_sent": false,
+    "checked_at": "2026-09-18T16:07:24+02:00",
+    "contact_id": "BANK-078",
+    "channel": "gmail",
+    "thread_id": "1a0a9893b2c280d9",
+    "source_message_id": "1a0b4d79eb06d629",
+    "human_reply_found": true,
+    "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+    "outlook_cross_box_matches": 0,
     "linkedin_sequence_absent_in_state": true,
-    "email_followups_cancelled": 1,
-    "linkedin_followups_cancelled": 0,
-    "courtesy_queued": true,
-    "result": "HUMAN_UNFAVORABLE_REPLY_STOPPED_FOLLOWUPS_AND_QUEUED_COURTESY"
+    "followups_stopped": 1,
+    "refusal_thank_you_queued": true
   },
   "email_returns_reconciliation_last": {
     "candidate_followups": {
@@ -4538,41 +4536,18 @@
     "window_start": "2026-09-17T08:20:00+02:00"
   },
   "gmail_classifier_last_run": {
-    "checked_at": "2026-09-16T13:00:09+02:00",
-    "cursor_advanced_to_message_id": "1a0a9dfd1b2fa591",
-    "email2_fallbacks_created": 0,
-    "external_messages_sent": 0,
-    "gmail_labels_applied": [
-      "Campagne/Rebond permanent"
-    ],
-    "manual_request_candidates_created": 0,
-    "manual_request_review_required": 0,
-    "new_auto_replies": 0,
-    "new_campaign_related": 12,
-    "new_email1_hard_bounces": 0,
-    "new_email2_hard_bounces": 12,
-    "new_hard_bounces": 12,
-    "new_human_refusals": 0,
-    "new_human_replies": 0,
-    "new_indeterminate": 0,
-    "new_messages_examined": 34,
-    "new_redirections_manual_required": 0,
-    "new_temporary_bounces": 0,
-    "non_campaign_message_ids": [
-      "1a0a9ac1c0e2f447",
-      "1a0a9ac8490f8094",
-      "1a0a9c88b5942449",
-      "1a0a9d884b79cb75",
-      "1a0a9dfd1b2fa591"
-    ],
-    "non_campaign_messages_ignored": 5,
-    "policy_sha": "9647b0d5f407e85864773380d5972d1b54b699a5",
-    "policy_version": "2.0",
-    "previous_cursor_message_id": "1a0a9a191841133c",
-    "refusal_thank_you_queued": 0,
-    "refusal_thank_you_sent": 0,
-    "result": "TWELVE_EMAIL2_HARD_BOUNCES_CLASSIFIED_AND_LINKEDIN_QUEUED",
-    "self_sent_messages_examined": 17
+    "at": "2026-09-18T16:07:24+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4d79eb06d629:message_added",
+    "message_id": "1a0b4d79eb06d629",
+    "thread_id": "1a0a9893b2c280d9",
+    "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+    "contact_id": "BANK-078",
+    "actions": {
+      "marked_read": true,
+      "followups_stopped": 1,
+      "refusal_thank_you_queued": true,
+      "email_sent": false
+    }
   },
   "gmail_daily_reconciliation_scan": {
     "already_processed_campaign_returns": 0,
@@ -4595,46 +4570,24 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4cefc68490b6:message_added",
-    "message_id": "1a0b4cefc68490b6",
-    "thread_id": "1a0b4cefc68490b6",
-    "observed_at": "2026-09-18T13:57:46.874848Z",
-    "processed_at": "2026-09-18T15:57:57+02:00",
-    "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9131617",
-    "post_action_history_id": "9131685"
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4d79eb06d629:message_added",
+    "message_id": "1a0b4d79eb06d629",
+    "thread_id": "1a0a9893b2c280d9",
+    "observed_at": "2026-09-18T14:07:14.145302Z",
+    "processed_at": "2026-09-18T16:07:24+02:00",
+    "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+    "source_history_id": "9131726",
+    "post_action_history_id": "9131796"
   },
   "gmail_returns_last_event": {
-    "classification": "ABSENCE_AUTOMATIQUE",
-    "classified_at": "2026-09-18T12:44:01+02:00",
-    "contact_id": "BANK-071",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b41d0ba430e89:message_added",
-    "external_action": "GMAIL_LABEL_APPLIED_AND_MARKED_READ",
-    "idempotency_key": "BANK-071|gmail|automatic_absence|1a0b41d0ba430e89",
-    "message_id": "1a0b41d0ba430e89",
-    "thread_id": "1a0b41d0ba430e89",
-    "observed_at": "2026-09-18T10:43:24.627268Z",
-    "source_history_id": "9130011",
-    "provider_history_id": "9130011",
-    "post_action_history_id": "9130131",
-    "reason": "Réponse automatique d’absence avec accès limité jusqu’au 1er octobre 2026 ; aucune réponse humaine.",
-    "sender": "MERLET Caroline <caroline.merlet@bnpparibas.com>",
-    "subject": "Réponse automatique : [EXTERNAL] Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
-    "sequence_effect": "SUSPEND_FU2_UNTIL_2026-10-05_AFTER_DECLARED_RETURN",
-    "gmail_labels_applied": [
-      "Campagne/Absence automatique"
-    ],
-    "marked_read": true,
-    "provider_label_ids": [
-      "Label_2",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "manual_action_required": false,
-    "automatic_reply": true,
-    "referred_contact": "LIST -- GROUP -- DATA OFFICE RF - Norms",
-    "referred_contacts_action": "NONE_AUTOMATIC_REPLY_EXCLUDED",
-    "verification_links_clicked": false
+    "at": "2026-09-18T16:07:24+02:00",
+    "contact_id": "BANK-078",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4d79eb06d629:message_added",
+    "message_id": "1a0b4d79eb06d629",
+    "thread_id": "1a0a9893b2c280d9",
+    "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+    "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+    "refusal_thank_you_status": "PENDING"
   },
   "gmail_returns_processed": [
     {
@@ -7505,6 +7458,26 @@
       "thread_id": "1a0b41d0ba430e89",
       "followups_resume_on": "2026-10-05",
       "verification_links_clicked": false
+    },
+    {
+      "automatic_reply_sent": false,
+      "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+      "classified_at": "2026-09-18T16:07:24+02:00",
+      "contact_id": "BANK-078",
+      "email": "guillaume.roche@bnpparibas.com",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4d79eb06d629:message_added",
+      "human": true,
+      "idempotency_key": "BANK-078|gmail|human_unfavorable_reply|1a0a9893b2c280d9|1a0b4d79eb06d629",
+      "message_id": "1a0b4d79eb06d629",
+      "name": "Guillaume Roche",
+      "observed_at": "2026-09-18T14:07:14.145302Z",
+      "received_at": "2026-09-18T14:06:32Z",
+      "sender": "guillaume.roche@bnpparibas.com",
+      "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "taxonomy_label": "refus humain explicite sans redirection",
+      "thread_id": "1a0a9893b2c280d9",
+      "refusal_thank_you_queued": true,
+      "refusal_thank_you_idempotency_key": "BANK-078|email|refusal_thanks|1a0a9893b2c280d9"
     }
   ],
   "gmail_webhook_events_processed": [
@@ -11653,18 +11626,45 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+      "classified_at": "2026-09-18T16:07:24+02:00",
+      "contact_id": "BANK-078",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4d79eb06d629:message_added",
+      "external_action": "MARKED_READ_AND_REFUSAL_THANKS_QUEUED",
+      "idempotency_key": "BANK-078|gmail|human_unfavorable_reply|1a0a9893b2c280d9|1a0b4d79eb06d629",
+      "message_id": "1a0b4d79eb06d629",
+      "thread_id": "1a0a9893b2c280d9",
+      "observed_at": "2026-09-18T14:07:14.145302Z",
+      "source_history_id": "9131726",
+      "provider_history_id": "9131726",
+      "post_action_history_id": "9131796",
+      "sender": "guillaume.roche@bnpparibas.com",
+      "subject": "RE: [EXTERNAL] Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU",
+      "reason": "Refus humain explicite : aucune suite favorable et aucun recrutement de prestataire en cours dans son service ; aucune redirection ni opposition générale.",
+      "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "marked_read": true,
+      "provider_labels": [
+        "IMPORTANT",
+        "CATEGORY_PERSONAL",
+        "INBOX"
+      ],
+      "refusal_thank_you_idempotency_key": "BANK-078|email|refusal_thanks|1a0a9893b2c280d9",
+      "refusal_thank_you_status": "PENDING_CLASSIFIER_ONLY",
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
-    "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4cefc68490b6:message_added",
-    "message_id": "1a0b4cefc68490b6",
-    "thread_id": "1a0b4cefc68490b6",
-    "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-18T15:57:57+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b4cefc68490b6|1a0b4cefc68490b6",
-    "source_history_id": "9131617",
-    "post_action_history_id": "9131685"
+    "action": "MARKED_READ_AND_REFUSAL_THANKS_QUEUED",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4d79eb06d629:message_added",
+    "message_id": "1a0b4d79eb06d629",
+    "thread_id": "1a0a9893b2c280d9",
+    "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+    "at": "2026-09-18T16:07:24+02:00",
+    "idempotency_key": "BANK-078|gmail|human_unfavorable_reply|1a0a9893b2c280d9|1a0b4d79eb06d629",
+    "source_history_id": "9131726",
+    "post_action_history_id": "9131796"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -36633,7 +36633,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b41e2c2d264cf",
       "source_sent_at": "2026-09-18T12:44:30+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "STOPPED_HUMAN_REPLY",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a9893b2c280d9",
       "variable2": "Guillaume",
@@ -36653,7 +36653,10 @@
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "stopped_at": "2026-09-18T16:07:24+02:00",
+      "stop_reason": "HUMAN_UNFAVORABLE_REPLY",
+      "stop_source_message_id": "1a0b4d79eb06d629"
     },
     {
       "channel": "gmail",
@@ -40005,6 +40008,38 @@
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Emilie,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
       "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA"
+    },
+    {
+      "channel": "email",
+      "contact_id": "BANK-078",
+      "email": "guillaume.roche@bnpparibas.com",
+      "eligible_at": "2026-09-18T16:07:24+02:00",
+      "external_action_taken": false,
+      "first_name": "Guillaume",
+      "idempotency_key": "BANK-078|email|refusal_thanks|1a0a9893b2c280d9",
+      "mailbox": "gmail",
+      "name": "Guillaume Roche",
+      "policy_eligibility": "ELIGIBLE_EXPLICIT_HUMAN_REFUSAL_NO_REDIRECTION",
+      "proof": {
+        "checked_at": "2026-09-18T16:07:24+02:00",
+        "gmail_inbound_message_id": "1a0b4d79eb06d629",
+        "gmail_received_at": "2026-09-18T14:06:32Z",
+        "gmail_thread_messages": 3,
+        "gmail_sent_messages_after_reply": 0,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "duplicate_courtesy_found": false,
+        "manual_post_reply_message_found": false
+      },
+      "queued_at": "2026-09-18T16:07:24+02:00",
+      "requires_full_thread_revalidation_before_send": true,
+      "sequence_step": "refusal_thanks",
+      "source_message_id": "1a0b4d79eb06d629",
+      "status": "PENDING",
+      "subject": "RE: [EXTERNAL] Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU",
+      "template_source": "templates/refusal_thank_you.md",
+      "text_content": "Bonjour Guillaume,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
+      "thread_id": "1a0a9893b2c280d9"
     }
   ],
   "policy_amendments": [
@@ -40133,13 +40168,13 @@
     "updated_at": "2026-09-15T12:17:50+02:00"
   },
   "refusal_thank_you_last_action": {
-    "checked_at": "2026-09-18T15:54:24+02:00",
-    "contact_id": "BANK-037",
-    "idempotency_key": "BANK-037|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA",
+    "checked_at": "2026-09-18T16:07:24+02:00",
+    "contact_id": "BANK-078",
+    "idempotency_key": "BANK-078|email|refusal_thanks|1a0a9893b2c280d9",
     "result": "QUEUED_NOT_SENT_CLASSIFIER_ONLY",
-    "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA",
+    "source_message_id": "1a0b4d79eb06d629",
     "status": "PENDING",
-    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA"
+    "thread_id": "1a0a9893b2c280d9"
   },
   "refusal_thank_you_policy": {
     "channels": [
@@ -40225,7 +40260,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T15:57:57+02:00",
+  "updated_at": "2026-09-18T16:07:24+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -41811,6 +41846,13 @@
       "event": "CANCELLED_HUMAN_REPLY",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA",
       "reason": "HUMAN_REPLY_UNFAVORABLE"
+    },
+    {
+      "at": "2026-09-18T16:07:24+02:00",
+      "contact_id": "BANK-078",
+      "idempotency_key": "BANK-078|gmail|follow_up_2|1a0a9893b2c280d9|guillaume.roche@bnpparibas.com",
+      "event": "STOPPED_HUMAN_REPLY",
+      "source_message_id": "1a0b4d79eb06d629"
     }
   ],
   "email_followup_batch_last_run": {
