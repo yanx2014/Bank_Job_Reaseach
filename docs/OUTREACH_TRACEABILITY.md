@@ -4855,3 +4855,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Persistance d’état : `a553275ee7fb0344b647fd7c2a7dcbb843aabb9d`
 - Persistance métriques : `ca7bd165e65a8bf463b34d5de90ac181fc0d73f6`
 
+
+## Événement Gmail 1a0b30760d172560
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b30760d172560:message_added`
+- Message / fil : `1a0b30760d172560` / `1a0b30760d172560`
+- Historique source : `9126847`
+- Historique après action Gmail : `9126922`
+- Expéditeur : `Medium Daily Digest <noreply@medium.com>`
+- Objet : `Stop Wasting Cash on These 10 Overpriced Modern Lifestyle Habits Today | Rahul K. in Activated Thinker`
+- Classification : `HORS_CAMPAGNE`
+- Motif : digest éditorial automatique de Medium proposant des articles recommandés, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b30760d172560|1a0b30760d172560`
+- Libellés avant : `UNREAD`, `CATEGORY_UPDATES`, `INBOX`
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `cc9c11f968983fd2ce2dacce3b29e25e44c7691f`
+- Persistance métriques : `d4fe86467c89adaf54c50e2840951f801ff7b907`
