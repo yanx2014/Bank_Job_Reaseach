@@ -1,5 +1,5 @@
 {
-  "version": "2.4",
+  "version": "2.5",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "effective_at": "2026-09-14T17:20:00+02:00",
   "timezone": "Europe/Paris",
@@ -146,17 +146,23 @@
     "invitation_batches": {
       "times": [
         "08:30",
+        "09:30",
         "12:30",
         "14:30"
       ],
-      "final_catchup_time": "14:30",
+      "timezone": "Europe/Paris",
       "daily_cap": 50,
-      "quota_separate_from_linkedin_messages": true,
-      "regular_batch_fill_rule": "SEND_ALL_ELIGIBLE_INVITATIONS_UP_TO_DAILY_REMAINING_CAPACITY",
-      "final_batch_exceptional": true,
-      "final_batch_send_formula": "send_count = min(50 - confirmed_linkedin_invitations_today, eligible_linkedin_invitations)",
-      "current_campaign_deadline_rule": "NO_NEW_INVITATIONS_AFTER_INITIAL_CONTACT_DEADLINE"
-    }
+      "rolling_24h_cap": 50,
+      "daily_remaining_formula": "50 - CONFIRMED_INVITATIONS_TODAY",
+      "fill_rule": "AT_EACH_BATCH_SEND_MIN(DAILY_REMAINING, ELIGIBLE_NOT_INVITED_NOT_CONNECTED)",
+      "first_batch_target": "FILL_DAILY_CAP_AT_08:30_WHEN_ELIGIBLE_STOCK_EXISTS",
+      "recovery_batch": "09:30",
+      "final_catchup_time": "14:30",
+      "invitations_separate_from_message_quota": true,
+      "no_fixed_campaign_end": true
+    },
+    "invitation_deadline": null,
+    "invitation_continuation": "DAILY_UNTIL_ALL_ELIGIBLE_REGISTRY_PROSPECTS_HAVE_PENDING_OR_ACCEPTED_INVITATION_OR_TERMINAL_EXCLUSION"
   },
   "cross_channel": {
     "any_human_reply_stops_all_automated_followups_for_contact": true,
@@ -190,7 +196,7 @@
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
   },
-  "updated_at": "2026-09-18T13:15:00+02:00",
+  "updated_at": "2026-09-18T13:20:00+02:00",
   "refusal_thank_you": {
     "status": "ACTIVE_EMAIL_AND_LINKEDIN",
     "validated_at": "2026-09-16",
@@ -303,7 +309,7 @@
     "formulas": {
       "email_final": "send_count = min(100 - confirmed_quota_counted_email_outreach_today, eligible_due_email_actions)",
       "linkedin_messages_final": "send_count = min(40 - confirmed_linkedin_opening_fu1_fu2_today, eligible_due_linkedin_messages)",
-      "linkedin_invitations_final": "send_count = min(50 - confirmed_linkedin_invitations_today, eligible_linkedin_invitations)"
+      "linkedin_invitations_final": "send_count = min(50 - confirmed_linkedin_invitations_today, eligible_not_invited_not_connected_registry_prospects)"
     },
     "counting": {
       "email_daily_cap": 100,
@@ -315,8 +321,8 @@
     "mandatory_limits": [
       "Never send before due_at.",
       "Never fabricate recipients or send duplicates merely to fill a quota.",
-      "Human reply, post-reply outbound, refusal/closure, bounce, absence, ambiguity, provider restriction and campaign deadline remain hard exclusions.",
       "If eligible stock is below the daily gap, send all eligible stock and persist the unmet gap as ELIGIBLE_STOCK_EXHAUSTED, not as a successful quota fill."
     ]
-  }
+  },
+  "initial_contact_deadline_scope": "EMAIL_INITIAL_ONLY"
 }
