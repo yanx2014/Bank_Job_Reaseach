@@ -4509,3 +4509,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien d’analyse, commercial, de paramétrage ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `a2939114d386513b345341045ccd75c73f89f961`.
+
+## Contrôle Gmail — 19 septembre 2026 à 01 h 05
+
+- Message `1a0b6c43339bcea4` : message promotionnel Activision sur le jeu Call of Duty: Modern Warfare 4.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien commercial, de précommande, de paramétrage ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `162d00db8067e4d193cc1cf786fff7ff433988d1`.
