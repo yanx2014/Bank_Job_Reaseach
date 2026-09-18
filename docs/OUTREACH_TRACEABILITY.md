@@ -5595,3 +5595,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `c14ad48f297efd38f5ec476b108220c91de914ce`.
 - Journal métrique : commit `d56caac166bdf0b161cc2e0b393fa5230d697bfe`.
+
+## Événement Gmail Codecademy — 18 septembre 2026 à 17 h 54
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b539708dcdce7:message_added`.
+- Message / fil : `1a0b539708dcdce7`.
+- Historique source : `9132525` ; historique après action : `9132590`.
+- Expéditeur : `Codecademy <learn@itr.mail.codecademy.com>`.
+- Objet : `Get back to growth with 50% off`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : courriel promotionnel proposant une remise sur l’abonnement Pro, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b539708dcdce7|1a0b539708dcdce7`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `c65f6ff34e2f36613c738bd7a937756bc0f44bd8`.
+- Journal métrique : commit `9a6107d043597cce7efc3a3225c1c40d6c9b0484`.
