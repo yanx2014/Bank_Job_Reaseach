@@ -10,6 +10,18 @@
 **Clés d’amendement : `EMAIL2_FALLBACK_2026_09_15`, `PACING_12S_AND_NO_FIXED_RECOVERY_WAIT_2026_09_16`, `UNFAVORABLE_REPLY_2026_09_16`**
 
 Cette politique gouverne les automatisations Gmail, Outlook, LinkedIn, les relances, la classification des retours, la veille d’offres et la persistance GitHub du projet `yanx2014/Bank_Job_Reaseach`.
+## Amendement prioritaire — lots de relances et absences (18 septembre 2026)
+
+Clé : `RELANCES_BATCH_2026_09_18`. Cette section prévaut sur toute fréquence horaire ou règle d'absence contradictoire.
+
+- Les relances email sont exécutées en deux lots quotidiens : **08:30** et **12:30 Europe/Paris**.
+- Capacité maximale : **50 actions email sortantes par lot**, Gmail et Outlook combinés, tous types traités par l'orchestrateur de relances confondus. Le reliquat reste dû pour le lot suivant, sans envoi anticipé ni doublon.
+- L'intervalle minimal de 12 secondes, l'envoi séquentiel, les vérifications multicanales et les limites techniques des fournisseurs restent obligatoires.
+- Une réponse automatique d'absence suspend toutes les relances pendant l'absence et le jour du retour.
+- Si le retour réel est attesté à la date R, la prochaine relance devient éligible à **R + 2 jours ouvrés**. Elle part au premier lot de 08:30 ou 12:30 postérieur à cette échéance.
+- Si le message indique « absent jusqu'au D inclus », R est le premier jour ouvré suivant D ; ajouter ensuite deux jours ouvrés.
+- Une nouvelle absence recalcule l'échéance. Une réponse humaine ferme la séquence. Sans date de retour, suspendre cinq jours ouvrés puis recontrôler, sans envoyer tant que le retour effectif n'est pas raisonnablement établi.
+
 
 ## 1. Hiérarchie des règles
 
