@@ -84,7 +84,7 @@
       "reason": "Missions directement centrées sur l’analyse quantitative, les insights, les dashboards, Python, SQL, Power BI et l’IA générative ; forte proximité avec l’expérience Data Analyst et automatisation de Yann.",
       "reserve": "Intitulé « advanced » et 3 ans d’expérience seulement indiqués comme idéaux ; Yann a 2 ans d’alternance Data Analyst. À vérifier avant candidature.",
       "batch_id": "pilot-2026-09-18-01",
-      "storage_status": "RESERVED",
+      "storage_status": "PERSISTED",
       "config_version": "2026-09-18.1"
     }
   },
@@ -155,11 +155,11 @@
   "notification_batches": {
     "pilot-2026-09-18-01": {
       "created_on": "2026-09-18",
-      "status": "RESERVED",
+      "status": "READY_TO_NOTIFY",
       "offer_keys": [
         "societe_generale:25000NB2"
       ],
-      "notification_produced": false,
+      "notification_produced": true,
       "chat_receipt_confirmed": false
     }
   },
@@ -175,6 +175,11 @@
       "repeat_only_if_changed": true
     }
   },
-  "last_completed_run": null,
+  "last_completed_run": {
+    "id": "pilot-2026-09-18-01",
+    "date": "2026-09-18",
+    "coverage": "PARTIAL_PUBLIC_INDEX",
+    "new_offers": 1
+  },
   "note": "Pilote exécuté le 18 septembre 2026 avec recherches logiques séparées Data et Analyst/Analyste via les capacités publiques disponibles. Couverture partielle : les filtres interactifs n’ont pas été reproduits de bout en bout sur tous les portails. BPCE reste exclusivement événementiel."
 }
