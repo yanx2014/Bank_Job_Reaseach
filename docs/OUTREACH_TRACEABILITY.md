@@ -5860,3 +5860,25 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `6d30bbd8f9d79eebc7fb368f7f1d08c60966bf09`.
 - Métriques consolidées : commit `1635850087366dcdffcba30c9b7eb66d0d0f667b`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T22:07:25+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b62132bba25d1:message_added` — message et fil `1a0b62132bba25d1` — observation `2026-09-18T20:07:12.338498Z` — historique source `9134760`.
+- Expéditeur réel : `Indeed <donotreply@jobalert.indeed.com>` ; objet : `Alternant Support Applicatif POS - H/F à Zucchetti France. 9 offres d'emploi supplémentaires réseau (Île-de-France)`.
+- Classement : `HORS_CAMPAGNE` ; alerte Indeed de dix offres en alternance, dont une offre Natixis, ne provenant pas du domaine officiel de recrutement BPCE et hors critère CDI.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9134830`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b62132bba25d1|1a0b62132bba25d1`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `03b05ede491331baa0d39dabb9a6c9308e446ae3`.
+- Métriques consolidées : commit `e250d046a63f469e1d9d06d30647d820a20deb47`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T22:11:11+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b624bd2766ee3:message_added` — message `1a0b624bd2766ee3` — fil `1a0b489c0c55ab57` — observation `2026-09-18T20:11:02.785855Z` — historique source `9134862`.
+- Expéditeur réel : `SeLoger <annonces@alertes.seloger.com>` ; objet : `1 nouvelle annonce : Hauts-de-Seine`.
+- Classement : `HORS_CAMPAGNE` ; alerte immobilière SeLoger sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9134931`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b624bd2766ee3|1a0b489c0c55ab57`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `03b05ede491331baa0d39dabb9a6c9308e446ae3`.
+- Métriques consolidées : commit `e250d046a63f469e1d9d06d30647d820a20deb47`.
