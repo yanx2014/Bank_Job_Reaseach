@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9130874",
-    "gmail_last_processed_message_id": "1a0b43a16d693bcf",
+    "gmail_last_processed_history_id": "9130983",
+    "gmail_last_processed_message_id": "1a0b447e4a76d8b5",
     "linkedin_last_reconciled_at": "2026-09-18T10:40:15+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEJAAAA",
     "outlook_last_processed_received_at": "2026-09-18T10:21:26Z",
@@ -4949,14 +4949,14 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b43a16d693bcf:message_added",
-    "message_id": "1a0b43a16d693bcf",
-    "thread_id": "1a0b43a16d693bcf",
-    "observed_at": "2026-09-18T11:15:08.419906Z",
-    "processed_at": "2026-09-18T13:15:16+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b447e4a76d8b5:message_added",
+    "message_id": "1a0b447e4a76d8b5",
+    "thread_id": "1a0b447e4a76d8b5",
+    "observed_at": "2026-09-18T11:30:13.727298Z",
+    "processed_at": "2026-09-18T13:30:24+02:00",
     "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9130874",
-    "post_action_history_id": "9130948"
+    "source_history_id": "9130983",
+    "post_action_history_id": "9131122"
   },
   "gmail_returns_last_event": {
     "classification": "ABSENCE_AUTOMATIQUE",
@@ -11825,18 +11825,44 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-18T13:30:24+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b447e4a76d8b5:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b447e4a76d8b5|1a0b447e4a76d8b5",
+      "message_id": "1a0b447e4a76d8b5",
+      "thread_id": "1a0b447e4a76d8b5",
+      "observed_at": "2026-09-18T11:30:13.727298Z",
+      "source_history_id": "9130983",
+      "provider_history_id": "9130983",
+      "post_action_history_id": "9131122",
+      "reason": "Newsletter promotionnelle easyJet annonçant des baisses de prix sur des vacances et vols, sans lien avec l’alerte officielle BPCE « Analyst » ni avec une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sender": "easyJet <donotreply@marketing.easyjet.com>",
+      "subject": "Just landed: price drops on beach holidays ⬇️",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
     "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b43a16d693bcf:message_added",
-    "message_id": "1a0b43a16d693bcf",
-    "thread_id": "1a0b43a16d693bcf",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b447e4a76d8b5:message_added",
+    "message_id": "1a0b447e4a76d8b5",
+    "thread_id": "1a0b447e4a76d8b5",
     "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-18T13:15:16+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b43a16d693bcf|1a0b43a16d693bcf",
-    "source_history_id": "9130874",
-    "post_action_history_id": "9130948"
+    "at": "2026-09-18T13:30:24+02:00",
+    "idempotency_key": "gmail|outside_campaign|1a0b447e4a76d8b5|1a0b447e4a76d8b5",
+    "source_history_id": "9130983",
+    "post_action_history_id": "9131122"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -37202,7 +37228,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T13:15:16+02:00",
+  "updated_at": "2026-09-18T13:30:24+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
