@@ -5163,3 +5163,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun email ni message LinkedIn envoyé.
 - Journal métrique : commit `327b560f39f871a2d97bf9dc48f2fb59813743b9`.
 
+## Événement Gmail JobLookup — 18 septembre 2026 à 11 h 10
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b3c80c7b65973:message_added`.
+- Message / fil : `1a0b3c80c7b65973`.
+- Historique source : `9129105` ; historique après action : `9129179`.
+- Expéditeur : `Job Alert <noreply@joblookup.com>`.
+- Objet : `✉️ Apply today for Software Engineer jobs or check out over 500 related opportunities`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : alerte automatique contenant des offres de Software Engineer à Londres, sans lien avec une réponse, une absence ou un rebond de campagne.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b3c80c7b65973|1a0b3c80c7b65973`.
+- Labels avant : `UNREAD`, `CATEGORY_UPDATES`, `INBOX`.
+- Labels après : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `0f7525a30aeec29d83df571915fa99bf966476b4`.
+- Journal métrique : commit `cb4c333139c422d049571a48d037f16cc6b460ce`.
+
