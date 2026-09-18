@@ -5805,3 +5805,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
 - État consolidé : commit `ea08b61464ee09b53144f8c3f948b9f5b6a4c796`.
 - Métriques consolidées : commit `9304aea9a26011f9e2b23f1782af5c26a57ea88d`.
+
+## Contrôle Gmail hors campagne — 2026-09-18T21:23:06+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b5f8aeda4fed1:message_added` — message et fil `1a0b5f8aeda4fed1` — observation `2026-09-18T19:22:56.044266Z` — historique source `9134260`.
+- Expéditeur réel : `"Sylvain (Meetup)" <meetup-group-crhpbopj-announce@email.meetup.com>` ; objet : `Théâtre d'impro par Improvibes: Dernier créneau 🔥`.
+- Classement : `HORS_CAMPAGNE` ; annonce Meetup pour un cours de théâtre d’improvisation, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9134328`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b5f8aeda4fed1|1a0b5f8aeda4fed1`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant après 18 h 00.
+- État consolidé : commit `0ea79b47583810291f783896a6491449fc5767b9`.
+- Métriques consolidées : commit `191d32c0998ea5cba967b317b6c70b65db93aebf`.
