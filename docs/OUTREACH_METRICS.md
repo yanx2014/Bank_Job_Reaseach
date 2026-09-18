@@ -4156,3 +4156,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Courtoisie : action unique préparée dans `pending_refusal_thank_you_replies` pour l’orchestrateur ; aucun email envoyé par le classificateur.
 - Vérifications : fil Gmail complet, aucun message postérieur de Yann ; aucune correspondance Outlook ; aucune courtoisie antérieure détectée.
 - État consolidé : commit `26ba609549facb8735a1a3875cc0dc133f8c9963`.
+
+
+## Contrôle Gmail — 18 septembre 2026 à 16 h 18
+
+- Message `1a0b4e22a51a1751` : invitation promotionnelle Semrush à un webinaire Adobe sur la visibilité dans la recherche assistée par IA.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `530d37d1a2f1db738ebfaa2147ca00bffb4cabcd`.
