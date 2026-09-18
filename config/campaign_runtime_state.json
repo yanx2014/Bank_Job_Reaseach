@@ -26815,24 +26815,14 @@
     ],
     "standing_send_authorization": {
       "authorized": true,
-      "conditions": [
-        "BANK-ID et URL concordants",
-        "relation de premier niveau confirmée",
-        "fil sans message initial identique ni réponse humaine",
-        "délai minimal écoulé",
-        "modèle et variables validés"
+      "recorded_at": "2026-09-18T11:52:10+02:00",
+      "routine_reconfirmation": false,
+      "scope": [
+        "initial_linkedin_message_after_acceptance",
+        "follow_up_1",
+        "follow_up_2"
       ],
-      "no_routine_reconfirmation": true,
-      "recorded_at": "2026-09-11T15:06:24+02:00",
-      "stop_conditions": [
-        "CAPTCHA",
-        "avertissement ou restriction LinkedIn",
-        "perte d'authentification",
-        "destinataire ambigu",
-        "état d'envoi incertain",
-        "réponse humaine ou refus",
-        "échec de persistance GitHub"
-      ]
+      "external_confirmation_note": "Only when actually imposed by browser, LinkedIn or environment."
     },
     "status": "ACTIVE_RECONCILED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
     "user_intervention_required_for": [
@@ -34647,7 +34637,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T11:45:38+02:00",
+  "updated_at": "2026-09-18T11:52:10+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
