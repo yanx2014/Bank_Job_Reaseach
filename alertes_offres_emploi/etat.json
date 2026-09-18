@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T17:59:04.741Z",
+      "checked_at": "2026-09-18T18:30:07.146Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -56,26 +56,35 @@
       "filter_evidence": "CDD et CDI, Île-de-France, 0–2 ans vérifiés dans l’interface officielle ; deux recherches séparées ; 7 résultats uniques parcourus."
     },
     "societe_generale": {
+      "status": "OFFICIAL_ENGINE_PARTIAL_TECHNICAL_FAILURE",
+      "checked_on": "2026-09-18",
+      "filtered_run_complete": false,
+      "cursor": {
+        "resume_query": "analyste",
+        "reason": "Les résultats n’ont pas été rendus après soumission par bouton puis par Entrée."
+      },
+      "last_blocker": {
+        "code": "ANALYSTE_RESULTS_NOT_RENDERED",
+        "first_seen_at": "2026-09-18T18:30:07.146Z",
+        "last_seen_at": "2026-09-18T18:30:07.146Z",
+        "attempts": 2,
+        "scope": "Variante française analyste uniquement ; data et Analyst ont été exécutés avec CDI et France."
+      },
+      "checked_at": "2026-09-18T18:30:07.146Z",
+      "query_counts": {
+        "data": 11,
+        "analyst": 0,
+        "analyste": null
+      },
+      "filter_evidence": "CDI et France vérifiés dans le moteur officiel. data = 11 résultats ; Analyst = 0. La variante analyste reste incomplète après deux tentatives techniques."
+    },
+    "bnp_paribas": {
       "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
       "checked_on": "2026-09-18",
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T17:59:04.741Z",
-      "query_counts": {
-        "data": 11,
-        "analyst": 0,
-        "analyste": 3
-      },
-      "filter_evidence": "CDI et France vérifiés dans le moteur officiel ; qualification finale Île-de-France ; variantes data, Analyst puis analyste testées séparément. Onze résultats pour data, zéro pour Analyst et trois pour analyste ; la référence 26000J8Q retrouvée via data est déjà connue dans la liste manuelle."
-    },
-    "bnp_paribas": {
-      "status": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE_NO_NEW_MATCH",
-      "checked_on": "2026-09-18",
-      "filtered_run_complete": true,
-      "cursor": null,
-      "last_blocker": null,
-      "checked_at": "2026-09-18T17:59:04.741Z",
+      "checked_at": "2026-09-18T18:30:07.146Z",
       "query_counts": {
         "data": 6,
         "analyste": 7
@@ -89,12 +98,12 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T17:59:04.741Z",
+      "checked_at": "2026-09-18T18:30:07.146Z",
       "query_counts": {
         "data": 1,
         "analyste": 0
       },
-      "filter_evidence": "CDI et Île-de-France vérifiés dans le moteur officiel ; recherches séparées data (1 résultat ancien, réf. 9008, déjà écarté) et analyste (0 résultat)."
+      "filter_evidence": "CDI et Île-de-France vérifiés sur le moteur officiel ; data = 1 résultat ancien déjà écarté, analyste = 0."
     }
   },
   "offers": {
@@ -362,21 +371,30 @@
       "recurrence_note": "La recherche data est complète ; la recherche analyste n’a pas permis de réappliquer Île-de-France après deux tentatives.",
       "last_resolution_at": "2026-09-18T17:59:04.741Z",
       "resolution_count": 2
+    },
+    "societe_generale:ANALYSTE_RESULTS_NOT_RENDERED": {
+      "reported_on": "2026-09-18",
+      "channel": "automation_chat",
+      "repeat_only_if_changed": true,
+      "status": "ACTIVE",
+      "first_seen_at": "2026-09-18T18:30:07.146Z",
+      "last_changed_on": "2026-09-18",
+      "notification_produced": true,
+      "chat_receipt_confirmed": false,
+      "note": "Le moteur officiel n’a pas rendu la liste de résultats pour la variante française analyste après deux tentatives ; reprise au prochain passage."
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-18-1955",
+    "id": "watch-2026-09-18-2026",
     "date": "2026-09-18",
-    "completed_at": "2026-09-18T17:59:04.741Z",
-    "coverage": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE",
+    "completed_at": "2026-09-18T18:30:07.146Z",
+    "coverage": "PARTIAL_ONE_QUERY_BLOCKED",
     "new_offers": 0,
     "existing_matches_reconfirmed": 1,
-    "new_blockers": 0,
+    "new_blockers": 1,
     "changed_blockers": [],
-    "resolved_blockers": [
-      "arkea:FILTER_REAPPLICATION_TECHNICAL_FAILURE"
-    ],
+    "resolved_blockers": [],
     "bpce_polled": false
   },
-  "note": "Contrôle complet du 18 septembre 2026 : couverture Arkéa rétablie pour data et analyste avec CDI et Île-de-France. Crédit Agricole et BNP inchangés. Les comptes Société Générale ont diminué (data 11, analyste 3) ; la référence 26000J8Q retrouvée est déjà connue et les autres variations ne sont pas admissibles. Aucune nouvelle offre RETENUE ou A_VERIFIER ; BPCE n’a pas été interrogé."
+  "note": "Contrôle du 18 septembre 2026 : Crédit Agricole, BNP Paribas et Arkéa complets sans nouvelle offre pertinente. Société Générale : data = 11, Analyst = 0 ; la variante française analyste n’a pas rendu ses résultats après deux tentatives et reste au point de reprise. BPCE n’a pas été interrogé."
 }
