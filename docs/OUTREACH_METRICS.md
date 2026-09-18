@@ -3807,3 +3807,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `d110f3ef3e61e0d037ab748e6de2c0a522c8ffe4`.
+
+## Contrôle Gmail — 18 septembre 2026 à 07 h 07
+
+- Message `1a0b2e8f76d1e094` : rappel automatique de Lumosity invitant à effectuer l’entraînement quotidien.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `07d97caf452a4524f0c0db12959f60f6ab1889ab`.
