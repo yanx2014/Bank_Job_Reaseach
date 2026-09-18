@@ -5514,3 +5514,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `60334dc1285e04901957441e7e8acb98af3bdb25`.
 - Journal métrique : commit `ee12c58f77232552d18c8b1828d2f5c7560af699`.
+
+
+## Événement Gmail Digiposte — 18 septembre 2026 à 16 h 43
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4f8565913823:message_added`.
+- Message / fil : `1a0b4f8565913823`.
+- Historique source : `9132039` ; historique après action : `9132111`.
+- Expéditeur : `Digiposte <digiposte@mail.digiposte.fr>`.
+- Objet : `Pour la rentrée, faites le point sur vos avantages salariés`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : courriel relationnel sur les avantages salariés et la conservation de justificatifs, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b4f8565913823|1a0b4f8565913823`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `74c3cf6d0abf7f684ff17d16dff78360993ae68e`.
+- Journal métrique : commit `10b53bb9e125fe6c32e55cfee991af6df2d1df78`.
