@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T12:47:27.559Z",
+      "checked_at": "2026-09-18T13:18:30.933Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -61,7 +61,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T12:47:27.559Z",
+      "checked_at": "2026-09-18T13:18:30.933Z",
       "query_counts": {
         "data": 13,
         "analyst": 0,
@@ -75,7 +75,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T12:47:27.559Z",
+      "checked_at": "2026-09-18T13:18:30.933Z",
       "query_counts": {
         "data": 6,
         "analyste": 6
@@ -84,25 +84,17 @@
       "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "PARTIAL_COVERAGE_DATA_COMPLETE_ANALYSTE_RETRY_REQUIRED",
+      "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
       "checked_on": "2026-09-18",
-      "filtered_run_complete": false,
-      "cursor": "RETRY_EXACT_ANALYSTE_FILTERED_SEARCH",
-      "last_blocker": {
-        "code": "ANALYSTE_FILTER_REAPPLICATION_TIMEOUT",
-        "first_seen_at": "2026-09-18T11:50:17.478Z",
-        "last_changed_at": "2026-09-18T12:47:27.559Z",
-        "attempts_this_run": 2,
-        "detail": "La recherche data a été récupérée avec les filtres CDI et Île-de-France. La seconde réinitialisation a expiré lors de la sélection CDI ; seule la recherche analyste reste à reprendre.",
-        "last_successful_data_run": "2026-09-18T12:47:27.559Z",
-        "last_successful_full_run": "2026-09-18T10:47:30Z"
-      },
-      "checked_at": "2026-09-18T12:47:27.559Z",
+      "filtered_run_complete": true,
+      "cursor": null,
+      "last_blocker": null,
+      "checked_at": "2026-09-18T13:18:30.933Z",
       "query_counts": {
         "data": 1,
-        "analyste": null
+        "analyste": 0
       },
-      "filter_evidence": "Recherche data vérifiée dans le moteur officiel avec CDI et Île-de-France : 1 résultat ancien (réf. 9008), déjà écarté. Recherche analyste non achevée lors de ce passage."
+      "filter_evidence": "CDI et Île-de-France vérifiés dans le moteur officiel ; recherches séparées data (1 résultat ancien, réf. 9008, déjà écarté) et analyste (0 résultat)."
     }
   },
   "offers": {
@@ -345,22 +337,25 @@
       "notification_produced": true,
       "chat_receipt_confirmed": false,
       "last_changed_on": "2026-09-18",
-      "status": "PARTIALLY_RESOLVED_DATA_ONLY"
+      "status": "RESOLVED",
+      "resolved_on": "2026-09-18",
+      "resolution_note": "Les deux recherches officielles ont été achevées avec CDI et Île-de-France : data = 1 résultat ancien déjà écarté ; analyste = 0.",
+      "resolution_notification_produced": true
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-18-1444",
+    "id": "watch-2026-09-18-1515",
     "date": "2026-09-18",
-    "completed_at": "2026-09-18T12:47:27.559Z",
-    "coverage": "OFFICIAL_ENGINE_CONFIRMED_3_OF_4_ARKEA_DATA_ONLY",
+    "completed_at": "2026-09-18T13:18:30.933Z",
+    "coverage": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE",
     "new_offers": 0,
     "existing_matches_reconfirmed": 0,
     "new_blockers": 0,
-    "changed_blockers": [
+    "changed_blockers": [],
+    "resolved_blockers": [
       "arkea:FILTER_REAPPLICATION_TECHNICAL_FAILURE"
     ],
-    "resolved_blockers": [],
     "bpce_polled": false
   },
-  "note": "Contrôle du 18 septembre 2026 : aucun nouveau résultat RETENUE ou A_VERIFIER chez Crédit Agricole, Société Générale ou BNP Paribas. Arkéa data a été vérifié (1 résultat ancien déjà écarté) ; Arkéa analyste reste à reprendre après expiration de la réapplication des filtres. BPCE n’a pas été interrogé."
+  "note": "Contrôle complet du 18 septembre 2026 : recherches séparées data/analyste inchangées et sans nouvelle offre RETENUE ou A_VERIFIER chez Crédit Agricole, Société Générale, BNP Paribas et Arkéa. Le blocage de réapplication Arkéa est résolu. BPCE n’a pas été interrogé."
 }
