@@ -4873,3 +4873,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `cc9c11f968983fd2ce2dacce3b29e25e44c7691f`
 - Persistance métriques : `d4fe86467c89adaf54c50e2840951f801ff7b907`
+
+## Événement Gmail 1a0b30b2cc45af1d
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b30b2cc45af1d:message_added`
+- Message / fil : `1a0b30b2cc45af1d` / `1a0b30b2cc45af1d`
+- Historique source : `9126954`
+- Historique après action Gmail : `9127028`
+- Expéditeur : `Newsletter BNP Paribas <newsletter+14@tradingcentral.com>`
+- Objet : `Morning Meeting | Exosens | Sodexo | JCDecaux | Vinci | Bolloré vendredi 18 septembre 2026`
+- Classification : `HORS_CAMPAGNE`
+- Motif : newsletter financière automatique BNP Paribas / Trading Central présentant des perspectives de marché quotidiennes, sans lien avec une réponse, une absence ou un rebond de la campagne de candidature.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b30b2cc45af1d|1a0b30b2cc45af1d`
+- Libellés avant : `UNREAD`, `CATEGORY_UPDATES`, `INBOX`
+- Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `563b39486f19f69ffcfc8742f00089da488736e7`
+- Persistance métriques : `ade1d38550ca8e1d83029c7f813f664168294aad`
