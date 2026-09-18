@@ -3888,3 +3888,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Envois confirmés : 0 message, 0 relance, 0 invitation.
 - Récupération technique : 1 attente bornée après limitation transitoire Outlook, puis contrôle terminé.
 - État consolidé : commit `ae342cc048f05eea506074f34904aed90c93cbef`.
+
+## Contrôle Gmail — 18 septembre 2026 à 09 h 36
+
+- Message `1a0b371bc52be41f` : notification automatique TikTok annonçant une publication du compte Restaurant le Manguier.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `0eb911ae3d185bc6d9e471dafea650b0e5c9b9c0`.
