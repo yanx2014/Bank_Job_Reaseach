@@ -4073,3 +4073,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `cb5209e8e468155852cce390463785d746017179`.
+
+## Contrôle Gmail — 18 septembre 2026 à 13 h 32
+
+- Message `1a0b4485a67e338b` : alerte emploi automatique HelloWork contenant sept offres, dont un poste d’Ingénieur IA chez Atexis.
+- L’expéditeur et le contenu ne correspondent pas à l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `87be410e52b0342728315327865d88a40c290443`.
