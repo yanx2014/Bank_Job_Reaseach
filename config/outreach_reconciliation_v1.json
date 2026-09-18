@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "effective_at": "2026-09-18T12:50:00+02:00",
+  "authority": "User-requested exhaustive reconciliation",
+  "source_hierarchy": [
+    "provider Sent/Inbox or live LinkedIn thread evidence",
+    "immutable confirmed-action ledgers and terminal/suspension ledgers",
+    "500-row contact registry",
+    "derived action projection",
+    "mutable pending queues (cache only; never authoritative)"
+  ],
+  "mandatory_algorithm": [
+    "Enumerate every confirmed initial/opening/FU1 source action, keyed by contact_id+channel+thread/source_message_id.",
+    "Derive the next step for every source action: FU1 at +2 business days, FU2 at +2 business days after confirmed FU1; never a third follow-up.",
+    "Subtract confirmed later sends, human replies on either channel, manual message after reply, refusals/closures, bounces, automatic absences and uncertain sends.",
+    "For LinkedIn, also reconcile live accepted connections, sent invitations and message threads; accepted-without-opening enters the opening queue after the observation delay.",
+    "Compare the derived projection with persisted pending queues; insert missing actions, close stale actions and retain evidence IDs.",
+    "Before each send, revalidate the exact provider thread and cross-channel stop conditions."
+  ],
+  "coverage_gate": {
+    "registry_expected_unique_contacts": 500,
+    "rules": [
+      "Every campaign contact must be classified terminal, suspended, blocked, future, due or no-sequence.",
+      "Every confirmed source action must have exactly one next-state outcome.",
+      "All provider pages since the last durable cursor must be fully paginated.",
+      "If coverage or pagination is incomplete, emit PARTIAL_RECONCILIATION and never claim that nothing is due."
+    ]
+  },
+  "token_strategy": {
+    "full_rebuild": "08:30 first batch and whenever an invariant fails",
+    "incremental": "12:30 and 14:30 from durable Gmail/Outlook/LinkedIn cursors",
+    "compact_projection": "Persist only contact_id, exact name, action, due_at, status and evidence identifiers; do not persist message bodies.",
+    "invariant": "Every newly confirmed send derives and persists its next action immediately."
+  },
+  "stop_rules": [
+    "Any human reply on email or LinkedIn stops candidature follow-ups on both channels.",
+    "Any outbound message by Yann after a human reply also stops all later follow-ups.",
+    "Unfavorable reply: at most one validated courtesy, then closed.",
+    "Automatic absence: no follow-up during absence; resume at return date plus two business days, or suspend five business days and recheck when no return date exists.",
+    "No outreach at or after 17:30 Europe/Paris; no reply at or after 18:00; defer to the next authorized batch."
+  ]
+}
