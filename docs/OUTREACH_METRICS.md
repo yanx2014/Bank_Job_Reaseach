@@ -4299,3 +4299,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `7253b28eac06a2727576c3e4a068591266547f13`.
+
+## Contrôle Gmail — 18 septembre 2026 à 18 h 44
+
+- Message `1a0b5674fec1fe53` : newsletter promotionnelle Bolt invitant à réserver un trajet vers des vignobles.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert et aucun message sortant après le coupe-circuit de 18 h 00.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `f91543bc902494f61fbd01c0c6cccf46ec4aacb6`.
