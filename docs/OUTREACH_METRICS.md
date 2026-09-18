@@ -3835,3 +3835,11 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `a553275ee7fb0344b647fd7c2a7dcbb843aabb9d`.
 
+
+## Contrôle Gmail — 18 septembre 2026 à 07 h 40
+
+- Message `1a0b30760d172560` : digest éditorial automatique de Medium proposant des articles recommandés.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `cc9c11f968983fd2ce2dacce3b29e25e44c7691f`.
