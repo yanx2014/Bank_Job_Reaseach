@@ -43,35 +43,51 @@
       "last_blocker": null
     },
     "credit_agricole": {
-      "status": "PUBLIC_LISTING_READABLE_FILTERED_RUN_NOT_VALIDATED",
+      "status": "PUBLIC_INDEX_PILOT_PARTIAL",
       "checked_on": "2026-09-18",
       "filtered_run_complete": false,
       "cursor": null,
-      "last_blocker": "Les deux recherches avec tous les filtres n'ont pas encore été exécutées et vérifiées de bout en bout."
+      "last_blocker": "Recherches logiques « data » et « analyste » testées séparément via l’index public et fiches officielles ; les filtres interactifs CDD+CDI, Île-de-France et 0–2 ans n’ont pas été reproduits de bout en bout. Les candidats examinés n’ont pas produit de nouvelle offre retenue."
     },
     "societe_generale": {
-      "status": "BLOCKED_DYNAMIC_SEARCH_RESULTS",
+      "status": "PUBLIC_INDEX_PILOT_PARTIAL_NEW_MATCH",
       "checked_on": "2026-09-18",
       "filtered_run_complete": false,
       "cursor": null,
-      "last_blocker": "Le lecteur public renvoie la structure du moteur, sans résultats d'offres. Ce n'est pas une preuve de zéro offre. Un navigateur interactif connecté ou une interface officielle lisible est nécessaire pour valider les filtres."
+      "last_blocker": "Le moteur interactif n’a pas été reproduit de bout en bout ; les recherches publiques séparées « data » et « analyst/analyste » ont toutefois permis de vérifier une fiche officielle pertinente."
     },
     "bnp_paribas": {
-      "status": "PUBLIC_LISTING_READABLE_FILTERS_PARTLY_UNCONFIRMED",
+      "status": "PUBLIC_INDEX_PILOT_PARTIAL_NO_NEW_MATCH",
       "checked_on": "2026-09-18",
       "filtered_run_complete": false,
       "cursor": null,
-      "last_blocker": "Métier et expérience sélectionnés masqués dans les captures ; combinaison exacte des filtres et des deux recherches non vérifiée."
+      "last_blocker": "Recherches logiques « data » et « analyste » testées séparément via l’index public et fiches officielles. Plusieurs résultats récents étaient des stages, déjà pourvus ou classés expérimentés. Les valeurs cachées métier/expérience des captures restent non confirmées."
     },
     "arkea": {
-      "status": "PUBLIC_LISTING_READABLE_FILTERED_RUN_NOT_VALIDATED",
+      "status": "PUBLIC_INDEX_PILOT_PARTIAL_NO_NEW_MATCH",
       "checked_on": "2026-09-18",
       "filtered_run_complete": false,
       "cursor": null,
-      "last_blocker": "Portail public accessible ; recherches filtrées encore à valider. Source maintenue du périmètre antérieur."
+      "last_blocker": "Recherches logiques « data » et « analyste » testées séparément via l’index public et le portail officiel. Les offres data/risques pertinentes trouvées étaient hors Île-de-France ou hors niveau compatible ; la reproduction exacte des filtres interactifs reste partielle."
     }
   },
-  "offers": {},
+  "offers": {
+    "societe_generale:25000NB2": {
+      "status": "A_VERIFIER",
+      "title": "Data Analyst advanced / Data scientist business",
+      "entity": "Société Générale - Banque de détail France",
+      "location": "La Défense, Île-de-France, France",
+      "contract": "CDI",
+      "experience": "Idéalement au moins 3 ans en Data Analyst statisticien ou Data Scientist orienté business",
+      "source_date": "2026-09-07",
+      "url": "https://careers.societegenerale.com/offres-d-emploi/data-analyst-advanced-data-scientist-business-25000NB2-fr",
+      "reason": "Missions directement centrées sur l’analyse quantitative, les insights, les dashboards, Python, SQL, Power BI et l’IA générative ; forte proximité avec l’expérience Data Analyst et automatisation de Yann.",
+      "reserve": "Intitulé « advanced » et 3 ans d’expérience seulement indiqués comme idéaux ; Yann a 2 ans d’alternance Data Analyst. À vérifier avant candidature.",
+      "batch_id": "pilot-2026-09-18-01",
+      "storage_status": "RESERVED",
+      "config_version": "2026-09-18.1"
+    }
+  },
   "reviewed_keys": {
     "credit_agricole:2026-111023": {
       "decision": "ECARTEE",
@@ -79,6 +95,46 @@
       "source_date": "2026-09-16",
       "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/578-170470-5-analyste-risques-operationnels-hf-reference--2026-111023--/",
       "reason": "BforBank, Analyste Risques Opérationnels : catégorie 3–5 ans et au moins 3 ans en risques/contrôle/audit bancaire ; incompatible avec le filtre CA 0–2 ans et le profil attesté.",
+      "config_version": "2026-09-18.1"
+    },
+    "credit_agricole:2026-115419": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-09",
+      "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170464-138-analyste-alm-liquidite-hf-hf-reference--2026-115419--/",
+      "reason": "Niveau 0–2 ans et missions d’indicateurs/risque intéressantes, mais une première expérience ALM, trésorerie, audit, risques, MOA Finance ou comptabilité/consolidation est explicitement demandée et n’est pas attestée dans le profil.",
+      "config_version": "2026-09-18.1"
+    },
+    "credit_agricole:2026-112825": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-18",
+      "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170470-4-analyste-ipv-equity-hf-reference--2026-112825--/",
+      "reason": "Analyste risques de marché avec forte composante données, mais niveau minimum 6–10 ans, spécialisation finance de marché et expérience de risque de marché ; incompatible avec le niveau cible.",
+      "config_version": "2026-09-18.1"
+    },
+    "societe_generale:25000NB2": {
+      "decision": "A_VERIFIER",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-07",
+      "url": "https://careers.societegenerale.com/offres-d-emploi/data-analyst-advanced-data-scientist-business-25000NB2-fr",
+      "reason": "Correspondance forte sur missions et stack ; réserve sur l’intitulé advanced et l’expérience idéale de 3 ans.",
+      "config_version": "2026-09-18.1"
+    },
+    "bnp_paribas:!I_PACE_0097": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-09",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/business-strategy-analyst-h-f-1",
+      "reason": "Offre CDI data/analytics à Paris mais indiquée déjà pourvue et niveau expérimenté.",
+      "config_version": "2026-09-18.1"
+    },
+    "arkea:9020": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-18",
+      "source_date": "2026-09-08",
+      "url": "https://recrutement.arkea.com/offre-de-emploi/emploi-charge-d-etudes-risques-h-f_9020.aspx",
+      "reason": "Missions risques/data pertinentes mais poste au Relecq-Kerhuon près de Brest, hors Île-de-France, et expérience financière significative idéalement supérieure à 5 ans.",
       "config_version": "2026-09-18.1"
     }
   },
@@ -96,7 +152,17 @@
       "note": "Hors périmètre des portails de cette veille ; historique conservé."
     }
   },
-  "notification_batches": {},
+  "notification_batches": {
+    "pilot-2026-09-18-01": {
+      "created_on": "2026-09-18",
+      "status": "RESERVED",
+      "offer_keys": [
+        "societe_generale:25000NB2"
+      ],
+      "notification_produced": false,
+      "chat_receipt_confirmed": false
+    }
+  },
   "incident_notifications": {
     "societe_generale:BLOCKED_DYNAMIC_SEARCH_RESULTS": {
       "reported_on": "2026-09-18",
@@ -110,5 +176,5 @@
     }
   },
   "last_completed_run": null,
-  "note": "Configuration et activation confirmées ; recherches filtrées complètes et acheminement d'une vraie offre BPCE encore non validés. Ce n'est pas un inventaire exhaustif des offres actuelles."
+  "note": "Pilote exécuté le 18 septembre 2026 avec recherches logiques séparées Data et Analyst/Analyste via les capacités publiques disponibles. Couverture partielle : les filtres interactifs n’ont pas été reproduits de bout en bout sur tous les portails. BPCE reste exclusivement événementiel."
 }
