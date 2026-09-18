@@ -4199,3 +4199,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien ouvert.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `bc5bfb82182fa4a42b4d477a65695e0673759d51`.
+
+## Contrôle Gmail — 18 septembre 2026 à 17 h 19
+
+- Message `1a0b5196a13c2d59` : courriel promotionnel Fitness Park invitant à participer à un challenge HelloFresh.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien ouvert.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `6972f1330c39ec5286d9971a5d6b09a452777c2d`.
