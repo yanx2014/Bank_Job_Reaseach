@@ -13862,6 +13862,18 @@
         "sent_at": "2026-09-18T15:01:44+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxTAAAA",
         "sent_folder_confirmed": true
+      },
+      {
+        "channel": "outlook",
+        "contact_id": "BANK-279",
+        "email": "mathieu.tartarin@bpce.fr",
+        "lock_key": "BANK-279|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr6AAAA|mathieu.tartarin@bpce.fr",
+        "sequence_step": "follow_up_1",
+        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr6AAAA",
+        "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr6AAAA",
+        "status": "RESERVED",
+        "reserved_at": "2026-09-18T15:02:03+02:00",
+        "lease_expires_at": "2026-09-18T13:14:04.491Z"
       }
     ],
     "email_initial_confirmed": [
@@ -38603,6 +38615,38 @@
       "requires_provider_reconciliation_before_send": true,
       "requires_linkedin_recheck_before_send": true,
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME"
+    },
+    {
+      "channel": "outlook",
+      "contact_id": "BANK-279",
+      "due_at": "2026-09-16T14:52:00.000Z",
+      "email": "mathieu.tartarin@bpce.fr",
+      "idempotency_key": "BANK-279|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr6AAAA|mathieu.tartarin@bpce.fr",
+      "name": "Mathieu Tartarin",
+      "sequence_step": "follow_up_1",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr6AAAA",
+      "source_sent_at": "2026-09-14T14:49:42Z",
+      "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr6AAAA",
+      "variable2": "Mathieu",
+      "variable3": "la transformation des processus bancaires",
+      "template_source": "templates/follow_up_messages.md#Email — relance 1",
+      "requires_provider_reconciliation_before_send": true,
+      "requires_linkedin_recheck_before_send": true,
+      "schedule_basis": "FULL_LEDGER_RECONCILIATION_2026_09_18_PROVIDER_VERIFIED",
+      "status": "RESERVED",
+      "external_action_taken": false,
+      "reserved_at": "2026-09-18T15:02:03+02:00",
+      "lease_expires_at": "2026-09-18T13:14:04.491Z",
+      "last_revalidated_at": "2026-09-18T15:02:03+02:00",
+      "provider_reconciliation": {
+        "checked_at": "2026-09-18T15:02:03+02:00",
+        "human_reply_found": false,
+        "gmail_matching_messages": 0,
+        "outlook_inbox_matching_messages": 0,
+        "existing_followup_after_source": false,
+        "original_in_sent": true,
+        "linkedIn_sequence_absent_in_state": true
+      }
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -38928,7 +38972,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T15:01:46+02:00",
+  "updated_at": "2026-09-18T15:02:04+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -40233,6 +40277,13 @@
       "event": "SENT_CONFIRMED",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxTAAAA",
       "fu2_due_at": "2026-09-22T15:01:38+02:00",
+      "batch_id": "EMAIL_FOLLOWUPS_20260918_1430_FINAL"
+    },
+    {
+      "at": "2026-09-18T15:02:03+02:00",
+      "contact_id": "BANK-279",
+      "idempotency_key": "BANK-279|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bpr6AAAA|mathieu.tartarin@bpce.fr",
+      "event": "RESERVED",
       "batch_id": "EMAIL_FOLLOWUPS_20260918_1430_FINAL"
     }
   ],
