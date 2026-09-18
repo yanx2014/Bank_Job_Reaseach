@@ -5430,3 +5430,20 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Rihab BAKKALI KASMI observée comme nouvelle relation ; composeur exact vide. Aucune nouvelle réponse humaine de campagne visible.
 - Invitations : les profils BANK-295, BANK-314, BANK-331, BANK-337, BANK-343, BANK-352, BANK-358 et BANK-362 affichent l’action « Se connecter ». BANK-011, BANK-253, BANK-254, BANK-259 et BANK-302 sont déjà « En attente ». BANK-012 est déjà connecté. BANK-077, BANK-336, BANK-356 et BANK-372 restent ambigus et sont exclus. BANK-415 reste bloqué par l’exigence d’email LinkedIn sans adresse valide à utiliser.
 - Aucune communication externe exécutée : le navigateur impose une confirmation au moment de l’action pour messages et invitations. État et projection persistés dans les commits `0f3a2df405248ca83615535f10549f9ce47ad7ba` et `be727bf7a8c56e8dbde68b268bf9836060a02ef1`.
+
+
+## Événement Gmail GojiberryAI — 18 septembre 2026 à 15 h 44
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4c2e02467e0c:message_added`.
+- Message / fil : `1a0b4c2e02467e0c`.
+- Historique source : `9131512` ; historique après action : `9131583`.
+- Expéditeur : `Romàn @Gojiberry <hello@gojiberry-news.com>`.
+- Objet : `How This AI Agent Got a 48% Reply Rate on LinkedIn`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : newsletter promotionnelle GojiberryAI consacrée à un cas d’usage de prospection LinkedIn, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b4c2e02467e0c|1a0b4c2e02467e0c`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `c40c83844c3ca2c087b57eb0f448076b099236bd`.
+- Journal métrique : commit `40311c67dfe0757767632475369b1fa30807c1f3`.
