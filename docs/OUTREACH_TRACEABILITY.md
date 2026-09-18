@@ -4837,3 +4837,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Résultat : `NO_NEW_EVENT_FOUR_OPENINGS_AND_FOUR_FU1_RETAINED_FOR_0830`.
 - Persistance : état `05cd76c6366205ceefba7ebed7d2fc3fac95b6e1` ; métriques `a7e3e57fd5ce099173c0815ad89679e0087c53a9`.
 
+## Événement Gmail 1a0b30052fbf8406
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b30052fbf8406:message_added`
+- Message / fil : `1a0b30052fbf8406` / `1a0b30052fbf8406`
+- Historique source : `9126750`
+- Historique après action Gmail : `9126817`
+- Expéditeur : `LinkedIn <messages-noreply@linkedin.com>`
+- Objet : `Giorgia Meloni, Presidente del Consiglio dei Ministri della Repubblica Italiana, is popular in your network`
+- Classification : `HORS_CAMPAGNE`
+- Motif : notification automatique LinkedIn de recommandation de contenu et de personnalités populaires dans le réseau, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b30052fbf8406|1a0b30052fbf8406`
+- Libellés avant : `UNREAD`, `CATEGORY_SOCIAL`, `INBOX`
+- Libellés finaux : `CATEGORY_SOCIAL`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `a553275ee7fb0344b647fd7c2a7dcbb843aabb9d`
+- Persistance métriques : `ca7bd165e65a8bf463b34d5de90ac181fc0d73f6`
+
