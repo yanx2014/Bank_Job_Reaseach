@@ -4698,3 +4698,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Récupérations techniques : 1, après chargement incomplet du composeur BANK-381 ; contrôle confirmé au second affichage.
 - Résultat : `NO_NEW_EVENT_FOUR_OPENINGS_AND_FOUR_FU1_RETAINED_FOR_0830`.
 - Persistance : état `a57278ad36b26868614181665f087889dac630aa` ; métriques `e8af49150d34b413f3bce97ba3d896c7fb55659b`.
+
+
+## Événement Gmail 1a0b281c96600d8d
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b281c96600d8d:message_added`
+- Message / fil : `1a0b281c96600d8d` / `1a0b281c96600d8d`
+- Historique source : `9126243`
+- Expéditeur : `PETIT BATEAU <no-reply@newsletters.crm-petitbateau.com>`
+- Objet : `Des sous-vêtements tout doux pour tous les jours`
+- Classification : `HORS_CAMPAGNE`
+- Motif : newsletter promotionnelle automatique consacrée aux produits et au programme de fidélité Petit Bateau, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b281c96600d8d|1a0b281c96600d8d`
+- Libellés avant : `UNREAD`, `CATEGORY_PROMOTIONS`, `INBOX`
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `efef23fdc45fc515bfa430ed22ed4ed00310b3b5`
+- Persistance métriques : `c139f586573708bff918d2e1ebc3bbb72d58cc05`
