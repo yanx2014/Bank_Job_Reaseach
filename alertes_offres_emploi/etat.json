@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T20:22:55.000Z",
+      "checked_at": "2026-09-18T21:22:36.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -56,27 +56,28 @@
       "filter_evidence": "CDD et CDI, Île-de-France, 0–2 ans vérifiés dans l’interface officielle ; deux recherches séparées ; 7 résultats uniques parcourus, sans nouvelle référence."
     },
     "societe_generale": {
-      "status": "OFFICIAL_ENGINE_PARTIAL_RESULTS_RENDERING_FAILURE",
+      "status": "OFFICIAL_ENGINE_PARTIAL_DATA_PAGINATION_INCONSISTENT",
       "checked_on": "2026-09-18",
       "filtered_run_complete": false,
       "cursor": {
-        "resume_query": "analyste",
-        "reason": "La variante française analyste n’a pas rendu sa liste après deux tentatives. La recherche data affiche 11 résultats mais la navigation vers la page 2 renvoie une liste incohérente avec le filtre ; la pagination doit être reprise."
+        "resume_query": "data",
+        "resume_page": 2,
+        "reason": "La variante analyste est rétablie avec 3 références connues et Analyst = 0. La recherche data affiche 11 résultats, mais la navigation au-delà de la première page renvoie une liste incohérente avec le filtre."
       },
       "last_blocker": {
-        "code": "ANALYSTE_RESULTS_NOT_RENDERED",
+        "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-18T20:22:55.000Z",
-        "attempts": 2,
-        "scope": "Variante analyste non rendue et pagination data non fiable ; aucune conclusion complète d’absence de nouveauté pour Société Générale."
+        "last_seen_at": "2026-09-18T21:22:36.000Z",
+        "attempts": 1,
+        "scope": "La première page data est vérifiable ; la suite ne permet pas de conclure à une couverture complète."
       },
-      "checked_at": "2026-09-18T20:22:55.000Z",
+      "checked_at": "2026-09-18T21:22:36.000Z",
       "query_counts": {
         "data": 11,
         "analyst": 0,
-        "analyste": null
+        "analyste": 3
       },
-      "filter_evidence": "CDI et France vérifiés dans le moteur officiel. data affiche 11 résultats, mais la pagination perd la cohérence des résultats ; Analyst = 0 sur le portail anglophone ; analyste n’a pas rendu sa liste après deux tentatives."
+      "filter_evidence": "CDI et France vérifiés dans le moteur officiel. data = 11 affiché avec première page vérifiée mais pagination incohérente ; Analyst = 0 sur le portail anglophone ; analyste = 3 références connues sur le portail français."
     },
     "bnp_paribas": {
       "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
@@ -84,7 +85,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T20:22:55.000Z",
+      "checked_at": "2026-09-18T21:22:36.000Z",
       "query_counts": {
         "data": 8,
         "analyste": 7
@@ -98,7 +99,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T20:22:55.000Z",
+      "checked_at": "2026-09-18T21:22:36.000Z",
       "query_counts": {
         "data": 1,
         "analyste": 0
@@ -376,35 +377,48 @@
       "reported_on": "2026-09-18",
       "channel": "automation_chat",
       "repeat_only_if_changed": true,
-      "status": "ACTIVE",
+      "status": "RESOLVED",
       "first_seen_at": "2026-09-18T18:30:07.146Z",
       "last_changed_on": "2026-09-18",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
       "note": "La variante française analyste n’a pas rendu sa liste après deux tentatives. La pagination data affiche 11 résultats mais renvoie une liste incohérente avec le filtre ; reprise au prochain passage.",
       "resolved_on": "2026-09-18",
-      "last_resolution_at": "2026-09-18T19:39:56.024Z",
-      "resolution_count": 1,
-      "resolution_note": "La variante analyste a rendu 3 résultats avec CDI et France ; data = 11 et Analyst = 0 ont aussi été contrôlés.",
+      "last_resolution_at": "2026-09-18T21:22:36.000Z",
+      "resolution_count": 2,
+      "resolution_note": "La variante française analyste a rendu 3 références connues avec CDI et France ; Analyst = 0 reste confirmé.",
       "resolution_notification_produced": true,
       "reopened_at": "2026-09-18T20:22:55.000Z",
       "recurrence_count": 1
+    },
+    "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT": {
+      "reported_on": "2026-09-18",
+      "channel": "automation_chat",
+      "repeat_only_if_changed": true,
+      "status": "ACTIVE",
+      "first_seen_at": "2026-09-18T20:22:55.000Z",
+      "last_seen_at": "2026-09-18T21:22:36.000Z",
+      "last_changed_on": "2026-09-18",
+      "notification_produced": true,
+      "chat_receipt_confirmed": false,
+      "note": "La recherche data affiche 11 résultats, mais la navigation au-delà de la première page renvoie une liste incohérente avec le filtre ; reprise au prochain passage."
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-18-2222",
+    "id": "watch-2026-09-18-2322",
     "date": "2026-09-18",
-    "completed_at": "2026-09-18T20:22:55.000Z",
-    "coverage": "PARTIAL_SOCIETE_GENERALE_RESULTS_RENDERING_FAILURE",
+    "completed_at": "2026-09-18T21:22:36.000Z",
+    "coverage": "PARTIAL_SOCIETE_GENERALE_DATA_PAGINATION_INCONSISTENT",
     "new_offers": 0,
     "new_rejected_offers": 0,
     "existing_matches_reconfirmed": 1,
     "new_blockers": 0,
-    "changed_blockers": [
+    "changed_blockers": [],
+    "resolved_blockers": [
       "societe_generale:ANALYSTE_RESULTS_NOT_RENDERED"
     ],
-    "resolved_blockers": [
-      "arkea:FILTER_REAPPLICATION_TECHNICAL_FAILURE"
+    "persistent_blockers": [
+      "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT"
     ],
     "bpce_polled": false
   },
