@@ -5228,3 +5228,38 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - État : commit `6df52c5246026de5a9536e293d16b058e4bb88fd`.
 - Journal métrique : commit `51fb319060fafe4e571551022d3b1284c339b771`.
 
+## Événements Gmail hors campagne — 18 septembre 2026 à 12 h 32
+
+### Tiege Hanley
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b41130764d344:message_added`.
+- Message / fil : `1a0b41130764d344`.
+- Historique source : `9129763` ; historique après action : `9129854`.
+- Expéditeur : `"🟩 TIEGE HANLEY" <info@tiege.com>`.
+- Objet : `Winter Is Coming, Is Your Routine Ready?`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : newsletter promotionnelle consacrée à des produits de soin, sans lien avec une alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b41130764d344|1a0b41130764d344`.
+- Labels après : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX`.
+- État : commit `71112fdd74ad99afef381bfd8ba4fd8be0acb210`.
+
+### CV-Library
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4119ab3a4ce0:message_added`.
+- Message / fil : `1a0b4119ab3a4ce0`.
+- Historique source : `9129831` ; historique après action : `9129888`.
+- Expéditeur : `CV-Library <Admin@careers.cv-library.co.uk>`.
+- Objet : `20 new Cyber Security Trainee jobs in Croydon`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : alerte emploi CV-Library hors BPCE, hors Île-de-France et sans relation avec un retour de campagne.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b4119ab3a4ce0|1a0b4119ab3a4ce0`.
+- Labels après : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `SPAM`.
+- État : commit `486a9a71df75a06853fd0ab946eac3201294225b`.
+
+### Contrôles communs
+
+- Les expéditeurs réels et les contenus ne correspondent pas à l’alerte officielle BPCE « Analyst ».
+- Messages marqués comme lus ; aucun lien ouvert.
+- Aucun rapprochement avec un contact, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- Journal métrique : commit `f4659e72fc912e29255074112aa761c2b11bde06`.
+
