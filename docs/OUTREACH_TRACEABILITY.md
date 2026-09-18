@@ -4734,3 +4734,21 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
 - Persistance d’état : `5756010e3c614f168114db590f38572ff0c5d858`
 - Persistance métriques : `e7ae2eb086357692de2137a437a3bd6c790a0482`
+
+## Événement Gmail 1a0b2b486fb91bea
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b2b486fb91bea:message_added`
+- Message / fil : `1a0b2b486fb91bea` / `1a0b2b486fb91bea`
+- Historique source : `9126374`
+- Historique après action Gmail : `9126426`
+- Expéditeur : `Microsoft <no-reply@m.learn.coursera.org>`
+- Objet : `New: Microsoft Junior QA and Software Tester Certificate on Coursera`
+- Classification : `HORS_CAMPAGNE`
+- Motif : newsletter promotionnelle automatique annonçant une certification QA et test logiciel sur Coursera, sans lien avec une réponse, une absence ou un rebond de la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b2b486fb91bea|1a0b2b486fb91bea`
+- Libellés avant : `UNREAD`, `CATEGORY_PROMOTIONS`, `INBOX`
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX`
+- Action confirmée : libellé appliqué et message marqué comme lu.
+- Effet campagne : aucun ; aucune file ou séquence modifiée, aucun envoi.
+- Persistance d’état : `4489157e0d65f01ebfed3fde1acc4453d1a2ba9f`
+- Persistance métriques : `d1fa7f84842e1b3a2a561cb65dcbf9eff0e513eb`
