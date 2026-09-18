@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "effective_at": "2026-09-18T13:15:00+02:00",
+  "effective_at": "2026-09-18T13:20:00+02:00",
   "authority": "User-requested exhaustive reconciliation",
   "source_hierarchy": [
     "provider Sent/Inbox or live LinkedIn thread evidence",
@@ -60,6 +60,26 @@
       "Never fabricate recipients or send duplicates merely to fill a quota.",
       "Human reply, post-reply outbound, refusal/closure, bounce, absence, ambiguity, provider restriction and campaign deadline remain hard exclusions.",
       "If eligible stock is below the daily gap, send all eligible stock and persist the unmet gap as ELIGIBLE_STOCK_EXHAUSTED, not as a successful quota fill."
+    ]
+  },
+  "linkedin_invitation_continuation": {
+    "fixed_end_date": null,
+    "rule": "Continue daily while at least one eligible prospect in the 500-contact registry has neither a pending invitation nor a first-degree connection nor a terminal exclusion.",
+    "batch_times": [
+      "08:30",
+      "09:30",
+      "12:30",
+      "14:30"
+    ],
+    "daily_cap": 50,
+    "at_each_batch": "send min(50-confirmed_today, eligible_current_stock)",
+    "stop_conditions": [
+      "daily cap reached",
+      "eligible stock exhausted",
+      "LinkedIn restriction/CAPTCHA/authentication",
+      "ambiguous identity",
+      "duplicate/pending invitation/existing connection",
+      "human opposition or terminal exclusion"
     ]
   }
 }
