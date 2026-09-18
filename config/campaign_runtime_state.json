@@ -163,8 +163,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9129763",
-    "gmail_last_processed_message_id": "1a0b41130764d344",
+    "gmail_last_processed_history_id": "9129831",
+    "gmail_last_processed_message_id": "1a0b4119ab3a4ce0",
     "linkedin_last_reconciled_at": "2026-09-18T10:40:15+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEIAAAA",
     "outlook_last_processed_received_at": "2026-09-18T07:46:49Z",
@@ -4949,12 +4949,12 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "checked_at": "2026-09-18T12:30:43+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b41130764d344:message_added",
-    "message_id": "1a0b41130764d344",
-    "thread_id": "1a0b41130764d344",
+    "checked_at": "2026-09-18T12:32:38+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4119ab3a4ce0:message_added",
+    "message_id": "1a0b4119ab3a4ce0",
+    "thread_id": "1a0b4119ab3a4ce0",
     "classification": "HORS_CAMPAGNE",
-    "provider_history_id": "9129763",
+    "provider_history_id": "9129831",
     "result": "PROCESSED_CONFIRMED"
   },
   "gmail_returns_last_event": {
@@ -11639,15 +11639,41 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-18T12:32:38+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4119ab3a4ce0:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b4119ab3a4ce0|1a0b4119ab3a4ce0",
+      "message_id": "1a0b4119ab3a4ce0",
+      "thread_id": "1a0b4119ab3a4ce0",
+      "observed_at": "2026-09-18T10:30:56.555193Z",
+      "source_history_id": "9129831",
+      "provider_history_id": "9129831",
+      "post_action_history_id": "9129888",
+      "reason": "Alerte emploi automatique CV-Library pour des postes de Cyber Security Trainee autour de Croydon, sans lien avec l’alerte officielle BPCE « Analyst » ni avec une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sender": "CV-Library <Admin@careers.cv-library.co.uk>",
+      "subject": "20 new Cyber Security Trainee jobs in Croydon",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "SPAM"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
-    "checked_at": "2026-09-18T12:30:43+02:00",
+    "checked_at": "2026-09-18T12:32:38+02:00",
     "classification": "HORS_CAMPAGNE",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b41130764d344:message_added",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4119ab3a4ce0:message_added",
     "manual_action_required": false,
-    "message_id": "1a0b41130764d344",
-    "thread_id": "1a0b41130764d344",
+    "message_id": "1a0b4119ab3a4ce0",
+    "thread_id": "1a0b4119ab3a4ce0",
     "result": "CLASSIFIED_LABELED_AND_PERSISTED",
     "summary": {
       "events": 1,
@@ -34689,7 +34715,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T12:30:43+02:00",
+  "updated_at": "2026-09-18T12:32:38+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
