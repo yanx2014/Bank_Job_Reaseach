@@ -5579,3 +5579,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
 - État : commit `2942b90a7689e0a33eb8ce3ebe721512731c4e85`.
 - Journal métrique : commit `6432d8087799b19f4f465834406da41e971703a3`.
+
+## Événement Gmail faux Lidl — 18 septembre 2026 à 17 h 43
+
+- Event ID : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b52f867860053:message_added`.
+- Message / fil : `1a0b52f867860053`.
+- Historique source : `9132493` ; historique après action : `9132516`.
+- Expéditeur : `LIDL <TQPcZfhe@psznoklkq.us>`.
+- Objet : `yannebrou, Lidl vous offre un coffret d’outils Makita`.
+- Classification : `HORS_CAMPAGNE`.
+- Motif : courriel frauduleux usurpant Lidl et promettant un coffret d’outils Makita, déjà classé comme spam par Gmail, sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b52f867860053|1a0b52f867860053`.
+- Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `SPAM`.
+- Action confirmée : libellé appliqué et message marqué comme lu ; statut spam conservé ; aucun lien ouvert.
+- Effet campagne : aucun contact rapproché, aucune séquence arrêtée ou suspendue, aucune file créée et aucun envoi.
+- État : commit `c14ad48f297efd38f5ec476b108220c91de914ce`.
+- Journal métrique : commit `d56caac166bdf0b161cc2e0b393fa5230d697bfe`.
