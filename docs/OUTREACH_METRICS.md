@@ -3896,3 +3896,20 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `0eb911ae3d185bc6d9e471dafea650b0e5c9b9c0`.
+
+## Contrôle Gmail — 18 septembre 2026 à 10 h 01
+
+- Message `1a0b388813a32b79` : newsletter promotionnelle automatique Dr. Martens consacrée à la collaboration Rick Owens.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `e08743de2fc5f978dd4e0964107d751e150453e4`.
+
+
+## Contrôle Gmail — 18 septembre 2026 à 10 h 03
+
+- Message `1a0b38a6ef24c8e0` : newsletter promotionnelle automatique Cash Converters annonçant une journée Pokémon.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu ; libellé Spam conservé.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `983846e2d35d571529d1cfcf1872d8e2e74ec8b5`.
