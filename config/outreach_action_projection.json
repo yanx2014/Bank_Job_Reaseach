@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-18T12:50:00+02:00",
-  "reconciliation_status": "CORRECTION_PROJECTION_REQUIRES_ATOMIC_MERGE_WITH_RUNNING_12_30_BATCH",
+  "as_of": "2026-09-18T13:20:00+02:00",
+  "reconciliation_status": "RECOMPUTE_INVITATION_ELIGIBILITY_FROM_FULL_REGISTRY_AT_NEXT_BATCH",
   "linkedin": {
     "due_fu1": [
       {
@@ -87,7 +87,7 @@
       }
     ],
     "invitations_eligible_to_send": [],
-    "invitation_reason": "New invitations closed after 2026-09-17 17:30.",
+    "invitation_reason": "No fixed end date. Recompute from all eligible registry prospects at every batch; empty here means not yet re-reconciled, not campaign closure.",
     "invitations_pending": [
       {
         "contact_id": "BANK-386",
@@ -152,6 +152,14 @@
         "name": "Djamel S.",
         "reason": "LinkedIn requires email; known email invalid; do not guess."
       }
+    ],
+    "invitation_deadline": null,
+    "invitation_daily_cap": 50,
+    "invitation_batch_times": [
+      "08:30",
+      "09:30",
+      "12:30",
+      "14:30"
     ]
   },
   "email": {
