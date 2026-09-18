@@ -28836,7 +28836,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a0469dfb2dda4",
       "source_sent_at": "2026-09-14T07:16:17-07:00",
-      "status": "OVERDUE_DEFERRED_AFTER_DAILY_CUTOFF",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a0469dfb2dda4",
       "variable2": "Olivier",
@@ -28852,16 +28852,27 @@
         "row_count": 500
       },
       "provider_reconciliation": {
-        "checked_at": "2026-09-17T17:59:01+02:00",
+        "checked_at": "2026-09-18T08:44:55+02:00",
         "gmail_inbox_query": "from:olivier.toche@bnpparibas.com after:2026/09/13 -in:sent -in:trash",
         "gmail_matching_messages": 0,
         "gmail_pagination_complete": true,
         "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_message_count": 1,
+        "gmail_inbox_matching_messages": 0,
+        "outlook_inbox_matching_messages": 0,
+        "existing_followup_after_source": false,
+        "human_reply_after_source": false,
+        "linkedin_sequence_associated": false,
+        "original_in_sent": true
       },
       "deferred_until": "2026-09-18T08:30:00+02:00",
-      "defer_reason": "AFTER_DAILY_OUTBOUND_CUTOFF"
+      "defer_reason": "AFTER_DAILY_OUTBOUND_CUTOFF",
+      "pre_reservation_status": "OVERDUE_DEFERRED_AFTER_DAILY_CUTOFF",
+      "reserved_at": "2026-09-18T08:44:55+02:00",
+      "lease_expires_at": "2026-09-18T08:59:56+02:00",
+      "last_revalidated_at": "2026-09-18T08:44:55+02:00"
     },
     {
       "channel": "gmail",
@@ -32380,7 +32391,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-18T08:44:40+02:00",
+  "updated_at": "2026-09-18T08:44:56+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-17T17:59:01+02:00",
@@ -32422,6 +32433,12 @@
       "event": "SENT_CONFIRMED",
       "message_id": "1a0b34288098fdd7",
       "fu2_due_at": "2026-09-22T08:44:37+02:00"
+    },
+    {
+      "at": "2026-09-18T08:44:55+02:00",
+      "contact_id": "BANK-057",
+      "idempotency_key": "BANK-057|gmail|follow_up_1|1a0a0469dfb2dda4|olivier.toche@bnpparibas.com",
+      "event": "RESERVED"
     }
   ]
 }
