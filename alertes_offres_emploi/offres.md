@@ -4,7 +4,16 @@ Les nouvelles offres pertinentes issues des emails BPCE et des sites carrière s
 
 ## Nouvelles offres
 
-Aucune nouvelle offre qualifiée n'a été enregistrée lors de l'initialisation du 18 septembre 2026. **Cela ne signifie pas qu'aucune offre compatible n'existe** : les recherches filtrées ne sont pas encore validées de bout en bout. Le message BPCE disponible est une confirmation de création d'alerte, pas une offre.
+### À VÉRIFIER — Data Analyst advanced / Data scientist business — Société Générale
+
+- **Lieu · contrat · expérience** : La Défense, Île-de-France · CDI · idéalement au moins 3 ans en Data Analyst statisticien ou Data Scientist orienté business
+- **Date de publication** : 07/09/2026
+- **Lien officiel** : https://careers.societegenerale.com/offres-d-emploi/data-analyst-advanced-data-scientist-business-25000NB2-fr
+- **Correspondance** : missions directement centrées sur l’analyse quantitative, les insights clients, les dashboards, Python, SQL, Power BI et l’IA générative ; forte proximité avec l’expérience Data Analyst et automatisation de Yann.
+- **Réserve** : l’intitulé comporte « advanced » et l’offre indique idéalement au moins 3 ans d’expérience ; Yann a 2 ans d’alternance Data Analyst. L’exigence est formulée comme idéale, pas comme un minimum strict, donc l’offre reste à vérifier avant candidature.
+- `réf. 25000NB2 · lot pilot-2026-09-18-01`
+
+**Couverture du pilote** : les recherches logiques « data » et « analyste/analyst » ont été testées séparément sur Crédit Agricole, Société Générale, BNP Paribas et Crédit Mutuel Arkéa avec les capacités publiques disponibles. Le moteur interactif et tous ses filtres n’ont pas pu être reproduits de bout en bout sur chaque portail ; ce passage reste donc une couverture partielle et non un inventaire exhaustif.
 
 ## Format des prochaines fiches
 
