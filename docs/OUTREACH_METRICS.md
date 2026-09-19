@@ -4723,3 +4723,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `4f334ca6c92067c1957b309166744576b2f1f1eb`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 10 h 56
+
+- Message `1a0b8e132f2dd8e7` : message frauduleux usurpant Lidl et promettant un coffret Makita.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu ; le classement Gmail `SPAM` est conservé.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `509d3eb55be3564c0f0cbc63d512ca32906ba1ac`.
