@@ -4616,14 +4616,14 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8eb471c0ce8b:message_added",
-    "message_id": "1a0b8eb471c0ce8b",
-    "thread_id": "1a0b8eb471c0ce8b",
-    "observed_at": "2026-09-19T09:07:09.531784Z",
-    "processed_at": "2026-09-19T11:07:25+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8fc61c9b68f2:message_added",
+    "message_id": "1a0b8fc61c9b68f2",
+    "thread_id": "1a0b8fc61c9b68f2",
+    "observed_at": "2026-09-19T09:25:49.975039Z",
+    "processed_at": "2026-09-19T11:26:00+02:00",
     "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9137351",
-    "post_action_history_id": "9137423"
+    "source_history_id": "9137471",
+    "post_action_history_id": "9137533"
   },
   "gmail_returns_last_event": {
     "at": "2026-09-18T16:07:24+02:00",
@@ -14533,18 +14533,44 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-19T11:26:00+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8fc61c9b68f2:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b8fc61c9b68f2|1a0b8fc61c9b68f2",
+      "message_id": "1a0b8fc61c9b68f2",
+      "thread_id": "1a0b8fc61c9b68f2",
+      "observed_at": "2026-09-19T09:25:49.975039Z",
+      "source_history_id": "9137471",
+      "provider_history_id": "9137471",
+      "post_action_history_id": "9137533",
+      "reason": "Newsletter promotionnelle Supercell annonçant une collaboration Brawl Stars x Duolingo, sans lien avec l’alerte emploi BPCE « Analyst » ni avec la campagne bancaire.",
+      "sender": "Brawl Stars <no-reply@email.supercell.com>",
+      "subject": "La collab Brawl Stars x Duolingo est dispo !",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
     "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8eb471c0ce8b:message_added",
-    "message_id": "1a0b8eb471c0ce8b",
-    "thread_id": "1a0b8eb471c0ce8b",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8fc61c9b68f2:message_added",
+    "message_id": "1a0b8fc61c9b68f2",
+    "thread_id": "1a0b8fc61c9b68f2",
     "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-19T11:07:25+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b8eb471c0ce8b|1a0b8eb471c0ce8b",
-    "source_history_id": "9137351",
-    "post_action_history_id": "9137423"
+    "at": "2026-09-19T11:26:00+02:00",
+    "idempotency_key": "gmail|outside_campaign|1a0b8fc61c9b68f2|1a0b8fc61c9b68f2",
+    "source_history_id": "9137471",
+    "post_action_history_id": "9137533"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -46978,7 +47004,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-19T11:07:25+02:00",
+  "updated_at": "2026-09-19T11:26:00+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
