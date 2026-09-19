@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9135645",
     "gmail_last_processed_message_id": "1a0b75cdb894d2a2",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_tTaaAAAA",
-    "outlook_last_processed_received_at": "2026-09-18T19:08:20Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wbAAAA",
+    "outlook_last_processed_received_at": "2026-09-19T01:08:43Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-18T13:10:20Z"
   },
@@ -30477,7 +30477,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-18T21:46:16+02:00",
+    "checked_at": "2026-09-19T03:53:20+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "policy_version": "2.0",
@@ -30511,12 +30511,12 @@
     "external_messages_sent": 0,
     "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_tTaaAAAA",
-    "inbox_cursor_received_at": "2026-09-18T19:08:20Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wbAAAA",
+    "inbox_cursor_received_at": "2026-09-19T01:08:43Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "sent_cursor_sent_at": "2026-09-18T13:10:20Z",
-    "result": "ONE_OUTSIDE_CAMPAIGN_AUTOMATIC_NOTIFICATION_CLASSIFIED",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260918_214616"
+    "result": "ONE_OUTSIDE_CAMPAIGN_JOB_ALERT_CLASSIFIED",
+    "trace_id": "OUTLOOK_CLASSIFIER_20260919_035320"
   },
   "outlook_delivery_review_required": [
     {
@@ -30883,8 +30883,8 @@
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-18T21:46:16+02:00",
-    "cursor_received_at": "2026-09-18T19:08:20Z",
+    "checked_at": "2026-09-19T03:53:20+02:00",
+    "cursor_received_at": "2026-09-19T01:08:43Z",
     "messages_after_cursor": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
@@ -31748,10 +31748,21 @@
       "sequence_effect": "NONE",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_tTaaAAAA",
       "subject": "\"[HIRING] Remote Work Opportunity\""
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-19T03:53:20+02:00",
+      "proof": "Alerte emploi automatique du site de recrutement Crédit Agricole; notification de recherche d’emploi sans lien avec une réponse de contact de la campagne.",
+      "received_at": "2026-09-19T01:08:43Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wbAAAA",
+      "sender": "groupecreditagricole@profils.org",
+      "sequence_effect": "NONE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wbAAAA",
+      "subject": "A new job matches your search criteria."
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-18T21:46:16+02:00",
+    "checked_at": "2026-09-19T03:53:20+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -31766,7 +31777,7 @@
     "provider_rows_returned": 100,
     "provider_page_crossed_previous_cursor": true,
     "result": "NO_NEW_SENT_MESSAGES_AFTER_DISTINCT_CURSOR",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260918_214616"
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260919_035320"
   },
   "pending_email2_fallbacks": [
     {
@@ -42439,7 +42450,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-19T03:52:16+02:00",
+  "updated_at": "2026-09-19T03:53:20+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
