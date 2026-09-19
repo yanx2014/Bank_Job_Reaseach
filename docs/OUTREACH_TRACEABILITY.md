@@ -6086,3 +6086,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Sécurité : aucun lien d’enquête, de préférences ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
 - État consolidé : commit `4deb4dfff75cfb01ec01566010d15617c81e1853`.
 - Métriques consolidées : commit `1938b6a77cdca2fe6c88493804024e307928caef`.
+
+
+## Contrôle Gmail hors campagne — 2026-09-19T08:50:04+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b86d83c88a914:message_added` — message et fil `1a0b86d83c88a914` — observation `2026-09-19T06:49:46.739139Z` — historique source `9136657`.
+- Expéditeur réel : `Emergent <team@ship.emergent.sh>` ; objet : `Il te reste 10 crédits gratuits`.
+- Classement : `HORS_CAMPAGNE` ; promotion de crédits gratuits et d’un pass d’essai pour créer un logiciel, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : libellé `Campagne/Hors campagne` ajouté et `UNREAD` retiré. Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique après action `9136726`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b86d83c88a914|1a0b86d83c88a914`.
+- Sécurité : aucun lien commercial, communautaire, de préférences ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
+- État consolidé : commit `924f1d43593f056cd5f4225f5deea43ee917d24e`.
+- Métriques consolidées : commit `7eab904a3f8a65d4b4ddcb4311395995a0a6ea3e`.
