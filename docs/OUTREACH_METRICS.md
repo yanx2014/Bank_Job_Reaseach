@@ -4665,3 +4665,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien commercial, communautaire, de préférences ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `924f1d43593f056cd5f4225f5deea43ee917d24e`.
+
+## Contrôle Gmail — 19 septembre 2026 à 09 h 10
+
+- Message `1a0b87fd66860924` : newsletter éditoriale du Guardian consacrée à l’actualité de l’intelligence artificielle.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst » et ne concerne pas la campagne bancaire.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien éditorial, commercial, de préférences ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `ebe51410751be8372de2f5371926462e7fb39b56`.
