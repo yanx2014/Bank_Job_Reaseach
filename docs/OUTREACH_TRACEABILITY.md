@@ -5948,3 +5948,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `ca38794e4bda4b1f47b6659add53f51a90733d71`.
 - Métriques consolidées : commit `9eba427126facb52db184fb1438fe0ff121b808e`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T02:34:42+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b715df7ed8ae6:message_added` — message et fil `1a0b715df7ed8ae6` — observation `2026-09-19T00:34:27.128827Z` — historique source `9135616`.
+- Expéditeur réel : `Andrew Tate <topg@therealworldjoin.co>` ; objet : `Modern Life`.
+- Classement : `HORS_CAMPAGNE` ; newsletter de citation attribuée à Andrew Tate, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; classement `SPAM` conservé ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `SPAM` ; historique post-action `9135636`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b715df7ed8ae6|1a0b715df7ed8ae6`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `beec03a502b4cb3493caf9ccd7c5af4e9ef30dd6`.
+- Métriques consolidées : commit `f7db19859547d95d1c7fb673baaaed957232f06f`.
