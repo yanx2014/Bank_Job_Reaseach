@@ -44,11 +44,11 @@
     },
     "credit_agricole": {
       "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
-      "checked_on": "2026-09-19",
+      "checked_on": "2026-09-20",
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T19:53:42.000Z",
+      "checked_at": "2026-09-19T23:18:36.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -57,24 +57,25 @@
     },
     "societe_generale": {
       "status": "OFFICIAL_ENGINE_PARTIAL_DATA_PAGINATION_INCONSISTENT",
-      "checked_on": "2026-09-19",
+      "checked_on": "2026-09-20",
       "filtered_run_complete": false,
       "cursor": {
         "resume_query": "data",
         "resume_stage": "render_missing_results_or_pagination",
-        "reason": "Le moteur annonce 11 offres pour data mais n'en rend que 9 références uniques ; analyste = 3 et Analyst = 0 sont complets."
+        "reason": "data annonce 11 offres ; la première page rend 9 références connues et la page 2 n'en rend aucune. analyste = 3, Analyst = 0."
       },
       "last_blocker": {
         "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-19T19:53:42.000Z",
+        "last_seen_at": "2026-09-19T23:18:36.000Z",
         "attempts": 2,
-        "scope": "data annonce 11 offres mais seulement 9 références uniques sont rendues après deux tentatives de chargement ; ne pas conclure à une couverture complète."
+        "scope": "data annonce 11 offres ; 9 références connues sur la première page et aucune sur la page 2. Couverture non complète."
       },
-      "checked_at": "2026-09-19T19:53:42.000Z",
+      "checked_at": "2026-09-19T23:18:36.000Z",
       "query_counts": {
         "data_announced": 11,
         "data_rendered_unique": 9,
+        "data_page_2_rendered_unique": 0,
         "analyste": 3,
         "Analyst": 0
       },
@@ -82,11 +83,11 @@
     },
     "bnp_paribas": {
       "status": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE_NO_NEW_MATCH",
-      "checked_on": "2026-09-19",
+      "checked_on": "2026-09-20",
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T19:53:42.000Z",
+      "checked_at": "2026-09-19T23:18:36.000Z",
       "query_counts": {
         "data": 8,
         "analyste": 7
@@ -95,27 +96,27 @@
       "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "OFFICIAL_ENGINE_PARTIAL_ANALYSTE_LOCATION_SELECTION_FAILED",
-      "checked_on": "2026-09-19",
+      "status": "OFFICIAL_ENGINE_BLOCKED_CONTRACT_SELECTION_PUBLIC_INDEX_PARTIAL",
+      "checked_on": "2026-09-20",
       "filtered_run_complete": false,
       "cursor": {
-        "resume_query": "analyste",
-        "resume_stage": "select_ile_de_france",
-        "reason": "data a abouti avec CDI et Île-de-France (1 référence ancienne 9008) ; le sélecteur régional refuse Île-de-France pour analyste après deux essais."
+        "resume_query": "data",
+        "resume_stage": "select_cdi",
+        "reason": "Sur une session neuve, le menu Contrat s'ouvre mais CDI ne reste pas sélectionné après deux essais ; les recherches data et analyste n'ont pas pu être relancées."
       },
       "last_blocker": {
-        "code": "ANALYSTE_LOCATION_SELECTION_FAILED",
-        "first_seen_at": "2026-09-19T19:53:42.000Z",
-        "last_seen_at": "2026-09-19T19:53:42.000Z",
+        "code": "CONTRACT_SELECTION_NOT_PERSISTED",
+        "first_seen_at": "2026-09-19T23:18:36.000Z",
+        "last_seen_at": "2026-09-19T23:18:36.000Z",
         "attempts": 2,
-        "scope": "Recherche analyste : CDI sélectionné, mais Île-de-France ne reste pas cochée ; l'index public n'a révélé aucune nouvelle fiche officielle exploitable."
+        "scope": "Les deux recherches Arkéa ne peuvent pas être validées avec CDI et Île-de-France tant que le filtre Contrat ne reste pas sélectionné."
       },
-      "checked_at": "2026-09-19T19:53:42.000Z",
+      "checked_at": "2026-09-19T23:18:36.000Z",
       "query_counts": {
-        "data": 1,
+        "data": null,
         "analyste": null
       },
-      "filter_evidence": "data vérifié avec CDI et Île-de-France : 1 résultat ancien 9008. analyste incomplet ; aucun zéro résultat n'est déduit."
+      "filter_evidence": "Moteur officiel accessible, mais sélection CDI non persistante. Index public séparé data/analyste sans nouvelle fiche officielle pertinente ; couverture partielle."
     }
   },
   "offers": {
@@ -409,11 +410,11 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-19T19:53:42.000Z",
+      "last_seen_at": "2026-09-19T23:18:36.000Z",
       "last_changed_on": "2026-09-18",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
-      "note": "data annonce 11 offres mais n'en rend que 9 références uniques ; l'incident de pagination/chargement reste actif."
+      "note": "data annonce 11 offres ; 9 références connues sont rendues en première page et la page 2 n'en rend aucune."
     },
     "societe_generale:SEARCH_SUBMISSION_ACTION_TIMEOUT": {
       "reported_on": "2026-09-19",
@@ -451,38 +452,48 @@
       "reported_on": "2026-09-19",
       "channel": "automation_chat",
       "repeat_only_if_changed": true,
-      "status": "ACTIVE",
+      "status": "SUPERSEDED",
       "first_seen_at": "2026-09-19T19:53:42.000Z",
-      "last_seen_at": "2026-09-19T19:53:42.000Z",
+      "last_seen_at": "2026-09-19T23:18:36.000Z",
       "last_changed_on": "2026-09-19",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
-      "note": "Recherche analyste : CDI sélectionné, mais le contrôle Île-de-France ne reste pas coché après deux essais. Reprise requise ; index public sans nouvelle fiche officielle exploitable."
+      "note": "L'incident spécifique à analyste est masqué par un blocage plus large : CDI ne reste plus sélectionné pour aucune des deux recherches.",
+      "superseded_at": "2026-09-19T23:18:36.000Z",
+      "superseded_by": "arkea:CONTRACT_SELECTION_NOT_PERSISTED"
+    },
+    "arkea:CONTRACT_SELECTION_NOT_PERSISTED": {
+      "reported_on": "2026-09-20",
+      "channel": "automation_chat",
+      "repeat_only_if_changed": true,
+      "status": "ACTIVE",
+      "first_seen_at": "2026-09-19T23:18:36.000Z",
+      "last_seen_at": "2026-09-19T23:18:36.000Z",
+      "last_changed_on": "2026-09-20",
+      "notification_produced": true,
+      "chat_receipt_confirmed": false,
+      "note": "Sur une session officielle neuve, le menu Contrat s'ouvre mais CDI ne reste pas sélectionné après deux essais. Recherches data et analyste à reprendre ; index public sans nouveauté pertinente."
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-19-2153",
-    "date": "2026-09-19",
-    "completed_at": "2026-09-19T19:53:42.000Z",
-    "coverage": "PARTIAL_SOCIETE_GENERALE_DATA_PAGINATION_AND_ARKEA_ANALYSTE_LOCATION",
+    "id": "watch-2026-09-20-0118",
+    "date": "2026-09-20",
+    "completed_at": "2026-09-19T23:18:36.000Z",
+    "coverage": "PARTIAL_SOCIETE_GENERALE_DATA_PAGINATION_AND_ARKEA_CONTRACT_SELECTION",
     "new_offers": 0,
     "new_rejected_offers": 0,
     "existing_matches_reconfirmed": 0,
     "new_blockers": 1,
     "changed_blockers": [
-      "societe_generale:SEARCH_SUBMISSION_ACTION_TIMEOUT:RESOLVED",
-      "arkea:HOME_NAVIGATION_TIMEOUT_SERVER_500:RESOLVED"
+      "arkea:ANALYSTE_LOCATION_SELECTION_FAILED:SUPERSEDED_BY_CONTRACT_SELECTION"
     ],
-    "resolved_blockers": [
-      "societe_generale:SEARCH_SUBMISSION_ACTION_TIMEOUT",
-      "arkea:HOME_NAVIGATION_TIMEOUT_SERVER_500"
-    ],
+    "resolved_blockers": [],
     "persistent_blockers": [
       "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT"
     ],
     "bpce_polled": false
   },
-  "note": "Contrôle du 19 septembre 2026 : Crédit Agricole et BNP Paribas complets sans nouveauté. Société Générale soumet de nouveau les trois mots-clés, mais data reste partiel (11 annoncées, 9 rendues). Arkéa data est complet (9008 déjà écartée) ; analyste reste partiel car Île-de-France ne se sélectionne pas. BPCE n'a pas été interrogé.",
+  "note": "Contrôle du 20 septembre 2026 : Crédit Agricole et BNP Paribas complets sans nouveauté. Société Générale reste partielle sur data (11 annoncées, 9 rendues en page 1, page 2 vide), analyste = 3 et Analyst = 0. Arkéa est partielle : CDI ne reste pas sélectionné ; index public sans nouveauté pertinente. BPCE n'a pas été interrogé.",
   "seen_offers": {
     "bnp_paribas:!I_CT_CONSULT_1000": {
       "decision": "ECARTEE",
