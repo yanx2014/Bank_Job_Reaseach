@@ -4632,3 +4632,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Horaire : contrôle intervenu avant l’ouverture du lot de 08 h 30 ; aucune action ne pouvait être anticipée.
 - Projection consolidée : commit `b328be181dbb14f2cada36e2f560a4728e9e79b0`.
 - Incident et état consolidés : commit `e157b18ac2773920eb127eb062f440cdecaf6cc6`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 08 h 30
+
+- Message `1a0b85bed2abf81e` : newsletter commerciale de Comptoir des Huiles consacrée aux huiles végétales et aux produits cosmétiques.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien commercial, de diagnostic, de fidélité ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `a91991cadd543bae947bbaf756c67ea1cd011147`.
