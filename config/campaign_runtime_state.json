@@ -4616,14 +4616,14 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8ae83c732569:message_added",
-    "message_id": "1a0b8ae83c732569",
-    "thread_id": "1a0b8ae83c732569",
-    "observed_at": "2026-09-19T08:00:46.256037Z",
-    "processed_at": "2026-09-19T10:01:01+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8b13d482979f:message_added",
+    "message_id": "1a0b8b13d482979f",
+    "thread_id": "1a0b8b13d482979f",
+    "observed_at": "2026-09-19T08:03:46.154588Z",
+    "processed_at": "2026-09-19T10:04:00+02:00",
     "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9137025",
-    "post_action_history_id": "9137099"
+    "source_history_id": "9137131",
+    "post_action_history_id": "9137156"
   },
   "gmail_returns_last_event": {
     "at": "2026-09-18T16:07:24+02:00",
@@ -14429,18 +14429,44 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-19T10:04:00+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8b13d482979f:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b8b13d482979f|1a0b8b13d482979f",
+      "message_id": "1a0b8b13d482979f",
+      "thread_id": "1a0b8b13d482979f",
+      "observed_at": "2026-09-19T08:03:46.154588Z",
+      "source_history_id": "9137131",
+      "provider_history_id": "9137131",
+      "post_action_history_id": "9137156",
+      "reason": "Alerte automatique CV-Library pour des postes de Cyber Security Trainee à Croydon, ne provenant pas de l’alerte emploi BPCE « Analyst » et sans lien avec la campagne bancaire.",
+      "sender": "CV-Library <Admin@careers.cv-library.co.uk>",
+      "subject": "20 new Cyber Security Trainee jobs in Croydon",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "SPAM"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
     "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8ae83c732569:message_added",
-    "message_id": "1a0b8ae83c732569",
-    "thread_id": "1a0b8ae83c732569",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8b13d482979f:message_added",
+    "message_id": "1a0b8b13d482979f",
+    "thread_id": "1a0b8b13d482979f",
     "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-19T10:01:01+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b8ae83c732569|1a0b8ae83c732569",
-    "source_history_id": "9137025",
-    "post_action_history_id": "9137099"
+    "at": "2026-09-19T10:04:00+02:00",
+    "idempotency_key": "gmail|outside_campaign|1a0b8b13d482979f|1a0b8b13d482979f",
+    "source_history_id": "9137131",
+    "post_action_history_id": "9137156"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -46862,7 +46888,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-19T10:01:01+02:00",
+  "updated_at": "2026-09-19T10:04:00+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
