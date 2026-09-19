@@ -4695,3 +4695,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, message marqué comme lu et classement `SPAM` conservé.
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `1f184edaed45b49fe99f7f47add09f42abfdda0f`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 09 h 57
+
+- Message `1a0b8ab39499ed17` : newsletter promotionnelle Auchan annonçant les prochaines promotions.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `bb6e7c272b98404dced88eaefa0d8900ffa4d6bc`.
