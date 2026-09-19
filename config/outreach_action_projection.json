@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-19T08:21:27+02:00",
-  "reconciliation_status": "PARTIAL_RECONCILIATION_BLOCKED_LINKEDIN_CAPABILITY",
+  "as_of": "2026-09-19T09:26:57+02:00",
+  "reconciliation_status": "LIVE_RECONCILIATION_PARTIAL_ROLLING_QUOTA_AWAITING_REQUIRED_TOOL_CONFIRMATION",
   "linkedin": {
     "due_fu1": [
       {
@@ -37,21 +37,21 @@
         "name": "Yacine Seini",
         "action": "linkedin_fu1",
         "due_at": "2026-09-18T10:10:23+02:00",
-        "status": "DUE_THREAD_REVALIDATION_AND_TOOL_CONFIRMATION"
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION"
       },
       {
         "contact_id": "BANK-144",
         "name": "Amos .J. IDO",
         "action": "linkedin_fu1",
         "due_at": "2026-09-18T10:11:25+02:00",
-        "status": "DUE_THREAD_REVALIDATION_AND_TOOL_CONFIRMATION"
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION"
       },
       {
         "contact_id": "BANK-052",
         "name": "Mouhamadou Gueye",
         "action": "linkedin_fu1",
         "due_at": "2026-09-18T10:12:13+02:00",
-        "status": "DUE_THREAD_REVALIDATION_AND_TOOL_CONFIRMATION"
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION"
       }
     ],
     "due_openings": [
@@ -95,7 +95,9 @@
         "profile_url": "https://www.linkedin.com/in/yassine-e-26306a22/",
         "action": "linkedin_invitation_without_note",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-        "priority": 1
+        "priority": 1,
+        "live_profile_revalidated_at": "2026-09-19T09:26:57+02:00",
+        "live_relation_signal": "SE_CONNECTER"
       },
       {
         "contact_id": "BANK-314",
@@ -103,7 +105,9 @@
         "profile_url": "https://www.linkedin.com/in/caroline-l-916688134/",
         "action": "linkedin_invitation_without_note",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-        "priority": 2
+        "priority": 2,
+        "live_profile_revalidated_at": "2026-09-19T09:26:57+02:00",
+        "live_relation_signal": "SE_CONNECTER"
       },
       {
         "contact_id": "BANK-331",
@@ -111,7 +115,9 @@
         "profile_url": "https://www.linkedin.com/in/pierre-de-witte-39338376/",
         "action": "linkedin_invitation_without_note",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-        "priority": 3
+        "priority": 3,
+        "live_profile_revalidated_at": "2026-09-19T09:26:57+02:00",
+        "live_relation_signal": "SE_CONNECTER"
       },
       {
         "contact_id": "BANK-337",
@@ -119,7 +125,9 @@
         "profile_url": "https://www.linkedin.com/in/alexandre-stoll-1a787445/",
         "action": "linkedin_invitation_without_note",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-        "priority": 4
+        "priority": 4,
+        "live_profile_revalidated_at": "2026-09-19T09:26:57+02:00",
+        "live_relation_signal": "SE_CONNECTER"
       },
       {
         "contact_id": "BANK-343",
@@ -127,7 +135,9 @@
         "profile_url": "https://www.linkedin.com/in/cindy-klaiany-b6821a9a/",
         "action": "linkedin_invitation_without_note",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-        "priority": 5
+        "priority": 5,
+        "live_profile_revalidated_at": "2026-09-19T09:26:57+02:00",
+        "live_relation_signal": "SE_CONNECTER"
       },
       {
         "contact_id": "BANK-352",
@@ -135,7 +145,9 @@
         "profile_url": "https://www.linkedin.com/in/farida-t-85517a219/",
         "action": "linkedin_invitation_without_note",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-        "priority": 6
+        "priority": 6,
+        "live_profile_revalidated_at": "2026-09-19T09:26:57+02:00",
+        "live_relation_signal": "SE_CONNECTER"
       },
       {
         "contact_id": "BANK-358",
@@ -143,7 +155,9 @@
         "profile_url": "https://www.linkedin.com/in/gregory-boniface-428882106/",
         "action": "linkedin_invitation_without_note",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-        "priority": 7
+        "priority": 7,
+        "live_profile_revalidated_at": "2026-09-19T09:26:57+02:00",
+        "live_relation_signal": "SE_CONNECTER"
       },
       {
         "contact_id": "BANK-362",
@@ -151,10 +165,12 @@
         "profile_url": "https://www.linkedin.com/in/ibrahima-dieye-b0933224b/",
         "action": "linkedin_invitation_without_note",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-        "priority": 8
+        "priority": 8,
+        "live_profile_revalidated_at": "2026-09-19T09:26:57+02:00",
+        "live_relation_signal": "SE_CONNECTER"
       }
     ],
-    "invitation_reason": "Full 500-row registry reconciled. Eight exact profiles display Se connecter; sends are blocked only by the browser action-time confirmation.",
+    "invitation_reason": "Authenticated live control: all eight exact registry profiles still display Se connecter and are neither connected nor pending. No invitation was sent; the provider requires action-time confirmation. The exact rolling-24h count is not exposed by the sent-invitations view and must be revalidated at send time.",
     "invitations_pending": [
       {
         "contact_id": "BANK-386",
@@ -279,8 +295,8 @@
       "already_connected": 1,
       "provider_blocked": 1,
       "ambiguous_excluded": 4,
-      "status": "PASSED_FOR_CURRENT_INVITATION_STOCK",
-      "checked_at": "2026-09-18T14:55:22+02:00"
+      "status": "PASSED_FOR_CURRENT_INVITATION_STOCK_ROLLING_QUOTA_REQUIRES_SEND_TIME_RECHECK",
+      "checked_at": "2026-09-19T09:26:57+02:00"
     },
     "final_batch": {
       "slot": "14:30_FINAL",
@@ -296,25 +312,32 @@
       "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION"
     },
     "current_control": {
-      "checked_at": "2026-09-19T08:11:17+02:00",
-      "slot": "08:30_PREFLIGHT",
+      "checked_at": "2026-09-19T09:26:57+02:00",
+      "slot": "09:30_PREFLIGHT",
       "batch_window_started": false,
-      "provider_read_performed": false,
-      "live_thread_revalidation_performed": false,
+      "authenticated": true,
+      "provider_read_performed": true,
+      "live_thread_revalidation_performed": true,
       "registry_coverage_from_last_full_reconciliation": 500,
-      "projected_openings_pending_revalidation": 5,
-      "projected_fu1_pending_revalidation": 7,
-      "projected_invitations_pending_revalidation": 8,
-      "daily_message_count_confirmed": null,
-      "daily_invitation_count_confirmed": null,
+      "projected_openings_revalidated": 5,
+      "projected_fu1_revalidated": 7,
+      "projected_invitations_revalidated": 8,
+      "new_campaign_acceptances": 0,
+      "new_human_replies": 0,
+      "daily_message_count_confirmed": 0,
+      "daily_invitation_count_confirmed": 0,
       "rolling_24h_invitation_count_confirmed": null,
-      "status": "BLOCKED_LINKEDIN_CAPABILITY",
-      "blocker_reason": "Aucun moyen de contrôle LinkedIn authentifié adapté n’est accessible dans cette exécution.",
+      "rolling_24h_visible_recent_lower_bound": 1,
+      "sent_invitations_visible_page_count": 10,
+      "exact_invitation_formula_result": null,
+      "candidate_stock_if_quota_allows": 8,
+      "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION_AND_EXACT_ROLLING_QUOTA_RECHECK",
+      "blocker_reason": "LinkedIn is authenticated, but any invitation or message requires confirmation at action time; the 09:30 window had not yet started and the exact rolling-24h invitation count is not exposed by the provider view.",
       "external_actions_taken": 0,
       "messages_typed": false,
       "send_buttons_clicked": false,
-      "technical_recovery_attempts": 1,
-      "evidence_scope": "GitHub state and compact projection only; no provider claim."
+      "technical_recovery_attempts": 0,
+      "evidence_scope": "Authenticated LinkedIn relations, messaging threads, five opening composers, eight exact candidate profiles, and sent-invitations view."
     }
   },
   "email": {
