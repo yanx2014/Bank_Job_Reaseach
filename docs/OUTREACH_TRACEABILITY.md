@@ -6224,3 +6224,17 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Clé d’idempotence : `gmail|outside_campaign|1a0b9197155b3c44|1a0b9197155b3c44`.
 - Sécurité : aucun lien éditorial, publicitaire, de compte ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
 - État consolidé : commit `03b681b1b98c4d7b073e6a65aaaff5d1aa01dee3`.
+
+
+## Contrôle LinkedIn — 2026-09-19T12:30:55+02:00
+
+- Créneau : `12:30_REPLY_CHECK_AND_OUTREACH_BATCH` ; contrôle périodique et lot d’envoi autorisé, sans création d’un lot supplémentaire.
+- Couverture fournisseur : session authentifiée ; boîte non lue vérifiée. Aucun message humain de campagne nouveau. Les non-lus visibles sont sponsorisés ou antérieurs et hors campagne.
+- FU1 revalidés dans les fils exacts, sans réponse ni message ultérieur : `BANK-206`, `BANK-213`, `BANK-175`, `BANK-235`, `BANK-066`, `BANK-144`, `BANK-052`.
+- Ouvertures revalidées sur les profils exacts comme relations de premier niveau avec action « Message » : `BANK-387`, `BANK-399`, `BANK-385`, `BANK-381`, `BANK-373`.
+- Invitations revalidées sur les profils exacts avec action « Se connecter » : `BANK-295`, `BANK-314`, `BANK-331`, `BANK-337`, `BANK-343`, `BANK-352`, `BANK-358`, `BANK-362`.
+- Formule messages : `min(20, 12 dus, 40 restants) = 12`. Formule invitations non finalisable : 8 candidates, 0 confirmée aujourd’hui, total exact glissant sur 24 h non exposé.
+- Blocage : `AWAITING_REQUIRED_TOOL_CONFIRMATION_AND_EXACT_ROLLING_QUOTA_RECHECK`; même cause que le contrôle précédent, sans nouvelle notification.
+- Résultat externe : 0. Aucun message saisi, aucun bouton d’envoi ou de connexion actionné, aucune invitation ni message envoyé.
+- Récupération technique : 1 expiration de lecture en série ; session rétablie et contrôle des huit profils achevé au premier nouvel essai.
+- Projection : commit `da8027da36cf06928fda41f79430e58da00038ee`.
