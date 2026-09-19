@@ -5959,3 +5959,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `beec03a502b4cb3493caf9ccd7c5af4e9ef30dd6`.
 - Métriques consolidées : commit `f7db19859547d95d1c7fb673baaaed957232f06f`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T03:52:16+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b75cdb894d2a2:message_added` — message et fil `1a0b75cdb894d2a2` — observation `2026-09-19T01:52:02.818308Z` — historique source `9135645`.
+- Expéditeur réel : `Indie Hackers <channing@indiehackers.com>` ; objet : `🗞️ What's New: 5 days to a $5k app, get paid before usage, your single most important task`.
+- Classement : `HORS_CAMPAGNE` ; newsletter Indie Hackers sur l’entrepreneuriat et des outils de développement, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9135717`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b75cdb894d2a2|1a0b75cdb894d2a2`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `def65b568a608166781c2c90246098b9039f5e04`.
+- Métriques consolidées : commit `c9d4a44180c6efc10f9459dc59ecb9257a7ad2ae`.
