@@ -4539,3 +4539,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `beec03a502b4cb3493caf9ccd7c5af4e9ef30dd6`.
+
+## Contrôle Gmail — 19 septembre 2026 à 03 h 52
+
+- Message `1a0b75cdb894d2a2` : newsletter Indie Hackers sur l’entrepreneuriat et des outils de développement.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien d’article, commercial ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `def65b568a608166781c2c90246098b9039f5e04`.
