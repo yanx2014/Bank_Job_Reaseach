@@ -4759,3 +4759,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `d73d0dfffeb06e463dc687e6f588bf0bcb818abc`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 11 h 57
+
+- Message `1a0b9197155b3c44` : newsletter éditoriale L’Usine Digitale sur l’IA et la cybersécurité.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `03b681b1b98c4d7b073e6a65aaaff5d1aa01dee3`.
