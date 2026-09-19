@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-19T16:31:41+02:00",
+  "as_of": "2026-09-19T20:31:46+02:00",
   "reconciliation_status": "LIVE_RECONCILED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
   "linkedin": {
     "due_fu1": [
@@ -328,31 +328,33 @@
       "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION_AND_EXACT_ROLLING_QUOTA_RECHECK"
     },
     "current_control": {
-      "checked_at": "2026-09-19T16:31:41+02:00",
-      "scheduled_slot": "16:30",
-      "slot": "16:30_REPLY_CHECK_ONLY",
-      "mode": "PERIODIC_REPLY_CHECK_NO_OUTREACH",
+      "checked_at": "2026-09-19T20:31:46+02:00",
+      "scheduled_slot": "20:30",
+      "slot": "20:30_REPLY_CHECK_ONLY",
+      "mode": "PERIODIC_REPLY_CHECK_STRICT_NO_SEND",
       "batch_window_started": false,
       "authenticated": true,
       "provider_read_performed": true,
       "periodic_reply_check_performed": true,
       "outreach_authorized_in_this_slot": false,
+      "courtesy_authorized_in_this_slot": false,
       "live_thread_revalidation_performed": false,
       "registry_coverage_from_last_full_reconciliation": 500,
       "new_campaign_acceptances": 0,
       "new_human_replies": 0,
       "unread_campaign_messages": 0,
-      "unread_non_campaign_or_sponsored_visible": 10,
-      "sponsored_or_old_unread_excluded": true,
+      "unread_messages_visible": 0,
       "due_message_stock_carried_forward": 12,
       "invitation_candidate_stock_carried_forward": 8,
+      "cutoff_state": "OUTREACH_CLOSED_AFTER_17_30_MESSAGES_CLOSED_AFTER_18_00",
+      "next_allowed_outreach_slot": "2026-09-20T08:30:00+02:00",
       "status": "REPLY_CHECK_COMPLETE_NO_NEW_CAMPAIGN_REPLY",
       "blocker_reason": null,
       "external_actions_taken": 0,
       "messages_typed": false,
       "send_buttons_clicked": false,
       "technical_recovery_attempts": 0,
-      "evidence_scope": "Authenticated LinkedIn inbox read at 16:31 Europe/Paris. The latest conversation was a sponsored Studi message received at 12:33; the next visible conversations were dated 16 September or earlier and their latest campaign messages were authored by Yann. The unread filter contained only sponsored/LinkedIn system items and one old non-campaign conversation dated 22 August; no unread campaign conversation was present. No outreach was authorized or attempted in this reply-check-only slot."
+      "evidence_scope": "Authenticated LinkedIn unread view showed no unread messages. The regular inbox timeline showed only a sponsored Studi conversation at 12:33 on 19 September, followed by campaign conversations dated 16 September or earlier whose latest visible messages were authored by Yann. No campaign reply arrived after the 16:30 control. This 20:30 slot was strictly read-only."
     }
   },
   "email": {
