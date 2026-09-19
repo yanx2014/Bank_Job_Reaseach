@@ -6169,3 +6169,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Clé d’idempotence : `gmail|outside_campaign|1a0b8b13d482979f|1a0b8b13d482979f`.
 - Sécurité : aucun lien d’offre, de compte ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
 - État consolidé : commit `4f334ca6c92067c1957b309166744576b2f1f1eb`.
+
+
+## Événement Gmail — 19 septembre 2026 à 10 h 56
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8e132f2dd8e7:message_added` ; message/fil `1a0b8e132f2dd8e7` ; historique source `9137193`.
+- Expéditeur réel vérifié : `LIDL <cLAeqOYk@inmviocro.us>` ; objet : « yannebrou, Lidl vous offre un coffret d’outils Makita ».
+- Décision : `HORS_CAMPAGNE` — usurpation Lidl probable : domaine expéditeur étranger à Lidl, chemin de retour opaque et liens Google Storage promettant une récompense ; aucun rapport avec BPCE ou la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `SPAM` ; historique post-action `9137238`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b8e132f2dd8e7|1a0b8e132f2dd8e7`.
+- Sécurité : aucun lien de récompense ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
+- État consolidé : commit `509d3eb55be3564c0f0cbc63d512ca32906ba1ac`.
