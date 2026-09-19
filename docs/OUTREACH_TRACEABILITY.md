@@ -6098,3 +6098,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Sécurité : aucun lien commercial, communautaire, de préférences ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
 - État consolidé : commit `924f1d43593f056cd5f4225f5deea43ee917d24e`.
 - Métriques consolidées : commit `7eab904a3f8a65d4b4ddcb4311395995a0a6ea3e`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T09:10:03+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b87fd66860924:message_added` — message et fil `1a0b87fd66860924` — observation `2026-09-19T07:09:48.501899Z` — historique source `9136765`.
+- Expéditeur réel : `Katharine Viner <info@editorial.theguardian.com>` ; objet : `Just how bad is it? | Saturday Edition from the Guardian`.
+- Classement : `HORS_CAMPAGNE` ; newsletter éditoriale sur l’actualité de l’intelligence artificielle, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : libellé `Campagne/Hors campagne` ajouté et `UNREAD` retiré. Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique après action `9136826`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b87fd66860924|1a0b87fd66860924`.
+- Sécurité : aucun lien éditorial, commercial, de préférences ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
+- État consolidé : commit `ebe51410751be8372de2f5371926462e7fb39b56`.
+- Métriques consolidées : commit `f80ae9596a237acf9461c031f24b0980e650028f`.
