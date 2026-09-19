@@ -6109,3 +6109,19 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Sécurité : aucun lien éditorial, commercial, de préférences ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
 - État consolidé : commit `ebe51410751be8372de2f5371926462e7fb39b56`.
 - Métriques consolidées : commit `f80ae9596a237acf9461c031f24b0980e650028f`.
+
+
+## Contrôle LinkedIn authentifié — 2026-09-19T09:26:57+02:00
+
+- Sources canoniques relues sur `main` : politique, configuration LinkedIn v2.4, politique outreach v2.5, réconciliation, projection, registre des 500 BANK-ID, état et modèles validés.
+- Accès fournisseur : session LinkedIn authentifiée opérationnelle ; l’incident `linkedin|capability_unavailable|2026-09-19` est classé `RESOLVED`.
+- Relations et messagerie contrôlées en direct : aucune nouvelle acceptation de campagne ni réponse humaine.
+- Cinq ouvertures revalidées sans conversation existante : BANK-387, BANK-399, BANK-385, BANK-381 et BANK-373.
+- Sept FU1 revalidés sans réponse humaine ultérieure : BANK-206, BANK-213, BANK-175, BANK-235, BANK-066, BANK-144 et BANK-052.
+- Huit invitations sans note revalidées sur les profils exacts, tous avec le signal `Se connecter` : BANK-295, BANK-314, BANK-331, BANK-337, BANK-343, BANK-352, BANK-358 et BANK-362.
+- Vue des invitations envoyées : aucun envoi aujourd’hui ; un élément horodaté à 19 h et neuf éléments libellés « hier ». LinkedIn n’expose pas le total horodaté complet de la fenêtre glissante de 24 heures ; quota exact à recontrôler juste avant action.
+- Horaire : précontrôle avant 09 h 30 ; aucune action anticipée.
+- Blocage résiduel : `AWAITING_REQUIRED_TOOL_CONFIRMATION` au moment de toute communication représentative. Vingt actions conservées idempotemment.
+- Résultat externe : 0 action ; aucun message saisi, aucun bouton d’envoi actionné, aucune invitation envoyée.
+- Projection : commit `84f6f11807f2e97f1bd6a690960ca51b86f3c150`.
+- État : commit `4cfd48d1a976a868b05fae73ddcbb5ecd8198d03`.
