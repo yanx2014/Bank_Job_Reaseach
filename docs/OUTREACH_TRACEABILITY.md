@@ -6062,3 +6062,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Projection : commit `b328be181dbb14f2cada36e2f560a4728e9e79b0`.
 - État et incident : commit `e157b18ac2773920eb127eb062f440cdecaf6cc6`.
 - Métriques : commit `713dbbb09970dba25a09f0d4cf3249a233fb9bf8`.
+
+
+## Contrôle Gmail hors campagne — 2026-09-19T08:30:46+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b85bed2abf81e:message_added` — message et fil `1a0b85bed2abf81e` — observation `2026-09-19T06:30:34.643847Z` — historique source `9136432`.
+- Expéditeur réel : `Comptoir des Huiles <info@comptoirdeshuiles.com>` ; objet : `3 gouttes pas plus ?`.
+- Classement : `HORS_CAMPAGNE` ; newsletter commerciale sur l’utilisation d’huiles végétales et des produits cosmétiques, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : libellé `Campagne/Hors campagne` ajouté et `UNREAD` retiré. Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique après action `9136573`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b85bed2abf81e|1a0b85bed2abf81e`.
+- Sécurité : aucun lien commercial, de diagnostic, de fidélité ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
+- État consolidé : commit `a91991cadd543bae947bbaf756c67ea1cd011147`.
+- Métriques consolidées : commit `8d60cba5caa3406723aa2ac247d821123951bb79`.
