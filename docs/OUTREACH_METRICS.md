@@ -4675,3 +4675,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien éditorial, commercial, de préférences ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `ebe51410751be8372de2f5371926462e7fb39b56`.
+
+
+## Contrôle LinkedIn — 19 septembre 2026 à 09 h 26
+
+- Accès LinkedIn authentifié rétabli ; l’incident `BLOCKED_LINKEDIN_CAPABILITY` est résolu.
+- Contrôle fournisseur en direct : 5 ouvertures et 7 FU1 restent dus ; aucune réponse humaine nouvelle détectée dans les fils revalidés.
+- Invitations : les 8 profils exacts du registre affichent toujours `Se connecter` ; aucun n’est connecté ni en attente.
+- Quotas : 0 invitation confirmée aujourd’hui ; la vue fournisseur montre un envoi exact à 19 h mais ne fournit pas le total horodaté complet sur 24 heures. Le calcul exact doit donc être refait au moment de l’action.
+- Protection active : `AWAITING_REQUIRED_TOOL_CONFIRMATION`. Le contrôle a précédé 09 h 30 ; aucun message saisi, aucun bouton d’envoi actionné et aucune invitation envoyée.
+- Projection consolidée : commit `84f6f11807f2e97f1bd6a690960ca51b86f3c150`.
+- État consolidé : commit `4cfd48d1a976a868b05fae73ddcbb5ecd8198d03`.
