@@ -4616,14 +4616,14 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8a01ef98aab3:message_added",
-    "message_id": "1a0b8a01ef98aab3",
-    "thread_id": "1a0b8a01ef98aab3",
-    "observed_at": "2026-09-19T07:45:03.851180Z",
-    "processed_at": "2026-09-19T09:45:17+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8ab39499ed17:message_added",
+    "message_id": "1a0b8ab39499ed17",
+    "thread_id": "1a0b8ab39499ed17",
+    "observed_at": "2026-09-19T07:57:11.416534Z",
+    "processed_at": "2026-09-19T09:57:22+02:00",
     "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9136898",
-    "post_action_history_id": "9136918"
+    "source_history_id": "9136927",
+    "post_action_history_id": "9136993"
   },
   "gmail_returns_last_event": {
     "at": "2026-09-18T16:07:24+02:00",
@@ -14377,18 +14377,44 @@
         "SPAM"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-19T09:57:22+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8ab39499ed17:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b8ab39499ed17|1a0b8ab39499ed17",
+      "message_id": "1a0b8ab39499ed17",
+      "thread_id": "1a0b8ab39499ed17",
+      "observed_at": "2026-09-19T07:57:11.416534Z",
+      "source_history_id": "9136927",
+      "provider_history_id": "9136927",
+      "post_action_history_id": "9136993",
+      "reason": "Newsletter promotionnelle Auchan annonçant les promotions de la semaine suivante, sans lien avec l’alerte emploi BPCE « Analyst » ni avec la campagne bancaire.",
+      "sender": "Auchan <newsauchan@newsletters.auchan.fr>",
+      "subject": "Vos promos de semaine pro approchent…",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
     "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8a01ef98aab3:message_added",
-    "message_id": "1a0b8a01ef98aab3",
-    "thread_id": "1a0b8a01ef98aab3",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8ab39499ed17:message_added",
+    "message_id": "1a0b8ab39499ed17",
+    "thread_id": "1a0b8ab39499ed17",
     "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-19T09:45:17+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b8a01ef98aab3|1a0b8a01ef98aab3",
-    "source_history_id": "9136898",
-    "post_action_history_id": "9136918"
+    "at": "2026-09-19T09:57:22+02:00",
+    "idempotency_key": "gmail|outside_campaign|1a0b8ab39499ed17|1a0b8ab39499ed17",
+    "source_history_id": "9136927",
+    "post_action_history_id": "9136993"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -46810,7 +46836,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-19T09:45:17+02:00",
+  "updated_at": "2026-09-19T09:57:22+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
