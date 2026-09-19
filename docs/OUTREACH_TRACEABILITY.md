@@ -6180,3 +6180,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Clé d’idempotence : `gmail|outside_campaign|1a0b8e132f2dd8e7|1a0b8e132f2dd8e7`.
 - Sécurité : aucun lien de récompense ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
 - État consolidé : commit `509d3eb55be3564c0f0cbc63d512ca32906ba1ac`.
+
+
+## Événement Gmail — 19 septembre 2026 à 11 h 01
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8e5991391db7:message_added` ; message/fil `1a0b8e5991391db7` ; historique source `9137243`.
+- Expéditeur vérifié : `"Loïc, Olga" <contact@invest-malin.com>` ; objet : « info utile Yann ».
+- Décision : `HORS_CAMPAGNE` — newsletter Invest Malin consacrée aux upsells d’une conciergerie immobilière, étrangère à l’alerte BPCE « Analyst » et à la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9137314`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b8e5991391db7|1a0b8e5991391db7`.
+- Sécurité : aucun lien éditorial ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
+- État consolidé : commit `4dade70878c0f0d982a890487272b8f0caf7ae43`.
