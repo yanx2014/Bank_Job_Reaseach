@@ -171,8 +171,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9136432",
-    "gmail_last_processed_message_id": "1a0b85bed2abf81e",
+    "gmail_last_processed_history_id": "9136499",
+    "gmail_last_processed_message_id": "1a0b85c3cee7b643",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wcAAAA",
     "outlook_last_processed_received_at": "2026-09-19T06:22:34Z",
@@ -4601,14 +4601,14 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b85bed2abf81e:message_added",
-    "message_id": "1a0b85bed2abf81e",
-    "thread_id": "1a0b85bed2abf81e",
-    "observed_at": "2026-09-19T06:30:34.643847Z",
-    "processed_at": "2026-09-19T08:30:46+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b85c3cee7b643:message_added",
+    "message_id": "1a0b85c3cee7b643",
+    "thread_id": "1a0b85c3cee7b643",
+    "observed_at": "2026-09-19T06:30:54.799773Z",
+    "processed_at": "2026-09-19T08:32:49+02:00",
     "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9136432",
-    "post_action_history_id": "9136573"
+    "source_history_id": "9136499",
+    "post_action_history_id": "9136618"
   },
   "gmail_returns_last_event": {
     "at": "2026-09-18T16:07:24+02:00",
@@ -8747,6 +8747,32 @@
       "reason": "Newsletter commerciale de Comptoir des Huiles consacrée à l’utilisation d’huiles végétales et à des produits cosmétiques, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.",
       "sender": "Comptoir des Huiles <info@comptoirdeshuiles.com>",
       "subject": "3 gouttes pas plus ?",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-19T08:32:49+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b85c3cee7b643:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b85c3cee7b643|1a0b85c3cee7b643",
+      "message_id": "1a0b85c3cee7b643",
+      "thread_id": "1a0b85c3cee7b643",
+      "observed_at": "2026-09-19T06:30:54.799773Z",
+      "source_history_id": "9136499",
+      "provider_history_id": "9136499",
+      "post_action_history_id": "9136618",
+      "reason": "Invitation promotionnelle eFinancialCareers à participer à une enquête sur l’employeur idéal avec tirage au sort, sans offre d’emploi précise et sans lien avec l’alerte BPCE ni avec la campagne bancaire.",
+      "sender": "no_reply@efinancialcareers.com",
+      "subject": "Vote for your Ideal Employer and enter to win £1,250 / €1,450/ $1,650",
       "sequence_effect": "NONE",
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
@@ -14180,18 +14206,44 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-19T08:32:49+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b85c3cee7b643:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b85c3cee7b643|1a0b85c3cee7b643",
+      "message_id": "1a0b85c3cee7b643",
+      "thread_id": "1a0b85c3cee7b643",
+      "observed_at": "2026-09-19T06:30:54.799773Z",
+      "source_history_id": "9136499",
+      "provider_history_id": "9136499",
+      "post_action_history_id": "9136618",
+      "reason": "Invitation promotionnelle eFinancialCareers à participer à une enquête sur l’employeur idéal avec tirage au sort, sans offre d’emploi précise et sans lien avec l’alerte BPCE ni avec la campagne bancaire.",
+      "sender": "no_reply@efinancialcareers.com",
+      "subject": "Vote for your Ideal Employer and enter to win £1,250 / €1,450/ $1,650",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
     "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b85bed2abf81e:message_added",
-    "message_id": "1a0b85bed2abf81e",
-    "thread_id": "1a0b85bed2abf81e",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b85c3cee7b643:message_added",
+    "message_id": "1a0b85c3cee7b643",
+    "thread_id": "1a0b85c3cee7b643",
     "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-19T08:30:46+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b85bed2abf81e|1a0b85bed2abf81e",
-    "source_history_id": "9136432",
-    "post_action_history_id": "9136573"
+    "at": "2026-09-19T08:32:49+02:00",
+    "idempotency_key": "gmail|outside_campaign|1a0b85c3cee7b643|1a0b85c3cee7b643",
+    "source_history_id": "9136499",
+    "post_action_history_id": "9136618"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -46574,7 +46626,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-19T08:30:46+02:00",
+  "updated_at": "2026-09-19T08:32:49+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
