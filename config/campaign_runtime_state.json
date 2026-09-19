@@ -4586,14 +4586,14 @@
     "window_start": "2026-09-17T08:20:00+02:00"
   },
   "gmail_classifier_last_run": {
-    "at": "2026-09-18T16:07:24+02:00",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4d79eb06d629:message_added",
-    "message_id": "1a0b4d79eb06d629",
-    "thread_id": "1a0a9893b2c280d9",
+    "at": "2026-09-19T16:34:11+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b9d96e323101f:message_added",
+    "message_id": "1a0b9d96e323101f",
+    "thread_id": "1a0a063db49f63a6",
     "classification": "REPONSE_HUMAINE_DEFAVORABLE",
-    "contact_id": "BANK-078",
+    "contact_id": "BANK-195",
     "actions": {
-      "marked_read": true,
+      "marked_read": false,
       "followups_stopped": 1,
       "refusal_thank_you_queued": true,
       "email_sent": false
@@ -4631,11 +4631,11 @@
     "post_action_history_id": "9137825"
   },
   "gmail_returns_last_event": {
-    "at": "2026-09-18T16:07:24+02:00",
-    "contact_id": "BANK-078",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b4d79eb06d629:message_added",
-    "message_id": "1a0b4d79eb06d629",
-    "thread_id": "1a0a9893b2c280d9",
+    "at": "2026-09-19T16:34:11+02:00",
+    "contact_id": "BANK-195",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b9d96e323101f:message_added",
+    "message_id": "1a0b9d96e323101f",
+    "thread_id": "1a0a063db49f63a6",
     "classification": "REPONSE_HUMAINE_DEFAVORABLE",
     "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
     "refusal_thank_you_status": "PENDING"
@@ -8855,6 +8855,26 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "automatic_reply_sent": false,
+      "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+      "classified_at": "2026-09-19T16:34:11+02:00",
+      "contact_id": "BANK-195",
+      "email": "mathieu.postel@natixis.com",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b9d96e323101f:message_added",
+      "human": true,
+      "idempotency_key": "BANK-195|gmail|human_unfavorable_reply|1a0a063db49f63a6|1a0b9d96e323101f",
+      "message_id": "1a0b9d96e323101f",
+      "name": "Mathieu Postel",
+      "observed_at": "2026-09-19T16:34:11+02:00",
+      "received_at": "2026-09-19T13:27:00Z",
+      "sender": "mathieu.postel@natixis.com",
+      "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "taxonomy_label": "retour humain clairement défavorable sans redirection",
+      "thread_id": "1a0a063db49f63a6",
+      "refusal_thank_you_queued": true,
+      "refusal_thank_you_idempotency_key": "BANK-195|email|refusal_thanks|1a0a063db49f63a6"
     }
   ],
   "gmail_webhook_events_processed": [
@@ -14655,6 +14675,32 @@
       "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
       "metrics_commit": "f80992ff28a4520bedeb5e84c8c7ae1d76b10d8d",
       "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1"
+    },
+    {
+      "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+      "classified_at": "2026-09-19T16:34:11+02:00",
+      "contact_id": "BANK-195",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b9d96e323101f:message_added",
+      "external_action": "REFUSAL_THANKS_QUEUED_NO_EMAIL_SENT",
+      "idempotency_key": "BANK-195|gmail|human_unfavorable_reply|1a0a063db49f63a6|1a0b9d96e323101f",
+      "message_id": "1a0b9d96e323101f",
+      "thread_id": "1a0a063db49f63a6",
+      "observed_at": "2026-09-19T16:34:11+02:00",
+      "source_history_id": "9138427",
+      "provider_history_id": "9138427",
+      "sender": "mathieu.postel@natixis.com",
+      "subject": "RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
+      "reason": "Réponse humaine clairement défavorable indiquant une erreur de ciblage et l'absence d'activité dans le domaine recherché ; aucune redirection ni opposition générale.",
+      "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "marked_read": false,
+      "provider_labels": [
+        "IMPORTANT",
+        "CATEGORY_PERSONAL",
+        "INBOX"
+      ],
+      "refusal_thank_you_idempotency_key": "BANK-195|email|refusal_thanks|1a0a063db49f63a6",
+      "refusal_thank_you_status": "PENDING_CLASSIFIER_ONLY",
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
@@ -39588,7 +39634,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b34b670d109ff",
       "source_sent_at": "2026-09-18T08:54:18+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "CANCELLED_HUMAN_REPLY",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a063db49f63a6",
       "variable2": "Mathieu",
@@ -39598,17 +39644,21 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:54:21+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
-        "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "checked_at": "2026-09-19T16:34:11+02:00",
+        "human_reply_found": true,
+        "reply_message_id": "1a0b9d96e323101f",
+        "thread_id": "1a0a063db49f63a6"
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "cancelled_at": "2026-09-19T16:34:11+02:00",
+      "cancel_reason": "HUMAN_REPLY_STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "reply_message_id": "1a0b9d96e323101f",
+      "reply_received_at": "2026-09-19T15:27:00+02:00"
     },
     {
       "channel": "gmail",
@@ -46894,6 +46944,43 @@
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Arnaud,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
       "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_nL3VAAAA"
+    },
+    {
+      "channel": "email",
+      "contact_id": "BANK-195",
+      "email": "mathieu.postel@natixis.com",
+      "eligible_at": "2026-09-19T15:27:00+02:00",
+      "due_at": "2026-09-19T15:27:00+02:00",
+      "deferred_at": "2026-09-19T16:34:11+02:00",
+      "deferred_to": "2026-09-21T08:30:00+02:00",
+      "cutoff_reason": "NON_BUSINESS_DAY_SATURDAY",
+      "original_priority": "refusal_thanks",
+      "external_action_taken": false,
+      "first_name": "Mathieu",
+      "idempotency_key": "BANK-195|email|refusal_thanks|1a0a063db49f63a6",
+      "mailbox": "gmail",
+      "name": "Mathieu Postel",
+      "policy_eligibility": "ELIGIBLE_HUMAN_UNFAVORABLE_TARGETING_MISMATCH_NO_REDIRECTION",
+      "proof": {
+        "checked_at": "2026-09-19T16:34:11+02:00",
+        "gmail_inbound_message_id": "1a0b9d96e323101f",
+        "gmail_received_at": "2026-09-19T13:27:00Z",
+        "gmail_thread_messages": 3,
+        "gmail_sent_messages_after_reply": 0,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "duplicate_courtesy_found": false,
+        "manual_post_reply_message_found": false
+      },
+      "queued_at": "2026-09-19T16:34:11+02:00",
+      "requires_full_thread_revalidation_before_send": true,
+      "sequence_step": "refusal_thanks",
+      "source_message_id": "1a0b9d96e323101f",
+      "status": "PENDING",
+      "subject": "RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
+      "template_source": "templates/refusal_thank_you.md",
+      "text_content": "Bonjour Mathieu,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
+      "thread_id": "1a0a063db49f63a6"
     }
   ],
   "policy_amendments": [
@@ -48717,6 +48804,14 @@
       "event": "CANCELLED_HUMAN_REPLY",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_nL3VAAAA",
       "reason": "HUMAN_REPLY_UNFAVORABLE"
+    },
+    {
+      "at": "2026-09-19T16:34:11+02:00",
+      "contact_id": "BANK-195",
+      "idempotency_key": "BANK-195|gmail|follow_up_2|1a0a063db49f63a6|mathieu.postel@natixis.com",
+      "event": "CANCELLED_HUMAN_REPLY",
+      "reply_message_id": "1a0b9d96e323101f",
+      "thread_id": "1a0a063db49f63a6"
     }
   ],
   "email_followup_batch_last_run": {
