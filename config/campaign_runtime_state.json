@@ -180,261 +180,138 @@
     "outlook_sent_last_processed_sent_at": "2026-09-18T13:10:20Z"
   },
   "daily_closure_last": {
+    "checked_at": "2026-09-19T16:44:49+02:00",
+    "window": {
+      "date": "2026-09-19",
+      "timezone": "Europe/Paris",
+      "start": "2026-09-19T00:00:00+02:00",
+      "end": "2026-09-19T16:44:49+02:00"
+    },
+    "result": "PARTIAL_LINKEDIN_RECONCILIATION_EMAIL_CHANNELS_FULLY_RECONCILED_NO_OUTBOUND",
+    "policy_version": "2.0",
+    "policy_sha": "a6378419d758829ea4463b7c6cebe3396f4d6d0b",
+    "registry": {
+      "path": "data/contacts_bancaires.csv",
+      "row_count": 500,
+      "unique_bank_ids": 500,
+      "coverage_status": "PASSED"
+    },
     "campaign_population": {
+      "total": 500,
+      "unique_people_approached": 499,
+      "remaining_to_approach": 1,
       "remaining_contact_ids": [
         "BANK-446"
       ],
-      "remaining_to_approach": 1,
-      "total": 500,
-      "unique_people_approached": 499
+      "remaining_status": "PROVIDER_RESULT_UNKNOWN_DO_NOT_RESEND"
     },
-    "checked_at": "2026-09-17T16:47:30+02:00",
-    "idempotency": {
-      "active_reserved_locks": 0,
-      "cumulative_outlook_duplicate_groups_known": 87,
-      "cumulative_outlook_excess_duplicate_copies_known": 91,
-      "duplicate_provider_excess_copies_today": 6,
-      "duplicate_provider_groups_today": 2,
-      "duplicate_state_keys": 0,
-      "reserved_orphan_locks": 0
-    },
-    "initial_email": {
-      "breakdown": {
-        "email1": 40,
-        "email2_fallback": 11,
-        "email2_primary": 38
+    "provider_github_reconciliation": {
+      "gmail": {
+        "inbox_messages_today": 28,
+        "sent_messages_today": 0,
+        "campaign_human_replies_today": 1,
+        "outside_campaign_today": 27,
+        "latest_campaign_message_id": "1a0b9d96e323101f",
+        "state_proof_present": true,
+        "status": "MATCHED"
       },
-      "duplicates_today": {
-        "details": [
-          {
-            "channel": "outlook",
-            "contact_id": "BANK-265",
-            "excess_copies": 1,
-            "provider_copies": 2,
-            "sequence_step": "initial_email"
-          }
-        ],
-        "excess_copies": 1,
-        "groups": 1
+      "outlook": {
+        "inbox_messages_today": 2,
+        "sent_messages_today": 0,
+        "campaign_messages_today": 0,
+        "outside_campaign_today": 2,
+        "latest_inbox_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wcAAAA",
+        "status": "MATCHED"
       },
-      "new_unique_contacts": {
-        "gmail": 48,
-        "outlook": 30,
-        "total": 78
+      "linkedin": {
+        "last_live_provider_reconciliation_at": "2026-09-19T12:30:55+02:00",
+        "closure_live_reconciliation_performed": false,
+        "last_confirmed_daily_messages": 0,
+        "last_confirmed_daily_invitations": 0,
+        "actions_due_at_last_live_check": 20,
+        "status": "PARTIAL_RECONCILIATION",
+        "reason": "No authenticated LinkedIn provider connector was available to this closure execution; latest live proof remains the 12:30 check."
       },
-      "provider_copies": {
-        "gmail": 50,
-        "outlook": 40,
-        "total": 90
-      },
-      "provider_result_unknown": [
+      "discrepancies": [
         {
-          "automatic_resend_prohibited": true,
-          "channel": "outlook",
-          "contact_id": "BANK-446",
-          "recipient": "bakhti@societegenerale.fr",
-          "status": "PROVIDER_RESULT_UNKNOWN"
+          "type": "PARTIAL_RECONCILIATION",
+          "channel": "linkedin",
+          "detail": "No live provider delta after 12:30:55; email channels and GitHub state match.",
+          "effect": "No external action; retain all LinkedIn actions and require fresh live revalidation before any send."
         }
-      ],
-      "unique_actions": {
-        "gmail": 50,
-        "outlook": 39,
-        "total": 89
-      }
+      ]
     },
-    "linkedin": {
-      "acceptance_contact_ids": [
-        "BANK-381",
-        "BANK-373"
-      ],
-      "acceptances_confirmed": 2,
-      "due_unsent_followups": {
-        "contact_ids": [
-          "BANK-206",
-          "BANK-213",
-          "BANK-175",
-          "BANK-235"
-        ],
-        "count": 4,
-        "status": "READY_AWAITING_ACTION_TIME_CONFIRMATION"
+    "outbound_today": {
+      "initial_email": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
       },
-      "exact_invitation_send_times_available": false,
-      "followups_fu1_sent": 0,
-      "followups_fu2_sent": 0,
-      "human_replies_confirmed": 0,
-      "initial_messages_sent": 0,
-      "invitation_contact_ids": [
-        "BANK-398",
-        "BANK-397",
-        "BANK-392",
-        "BANK-387",
-        "BANK-385",
-        "BANK-382",
-        "BANK-381",
-        "BANK-379",
-        "BANK-373",
-        "BANK-394",
-        "BANK-399",
-        "BANK-386"
-      ],
-      "invitations_sent_confirmed": 12,
-      "latest_provider_reconciliation_at": "2026-09-17T16:46:52+02:00",
-      "openings_waiting_minimum_delay": {
-        "contact_ids": [
-          "BANK-381",
-          "BANK-373"
-        ],
-        "count": 2,
-        "eligible_at": "2026-09-17T16:56:52+02:00",
-        "first_hourly_check": "2026-09-17T17:20:00+02:00"
-      }
-    },
-    "next_actions": {
-      "allowed": [
-        "classifications",
-        "authorized_refusal_thank_you",
-        "manual_request_followup",
-        "email_followups",
-        "linkedin_openings_for_existing_acceptances",
-        "linkedin_followups"
-      ],
-      "bank446": "DO_NOT_RESEND_AUTOMATICALLY",
-      "continue_through": "2026-09-30",
-      "new_initial_email_after_2026_09_17": "PROHIBITED",
-      "new_linkedin_invitation_after_2026_09_17": "PROHIBITED",
-      "next_email_followup_due_at": "2026-09-18T16:01:02+02:00"
-    },
-    "other_email_outbound": {
       "followups": {
         "gmail": 0,
         "outlook": 0,
         "total": 0
       },
-      "manual_personal_replies": {
-        "contact_ids": [
-          "BANK-258"
-        ],
+      "refusal_thank_you": {
         "gmail": 0,
-        "outlook": 1,
-        "total": 1
-      },
-      "policy_breach_duplicates": {
-        "channel": "outlook",
-        "contact_id": "BANK-249",
-        "excess_copies": 5,
-        "provider_copies": 6,
-        "status": "LOCKED_NO_FURTHER_SEND"
-      },
-      "provider_messages": {
-        "gmail": 2,
-        "outlook": 7,
-        "total": 9
-      },
-      "refusal_thank_you_authorized": {
-        "contact_ids": [
-          "BANK-207",
-          "BANK-209"
-        ],
-        "gmail": 2,
         "outlook": 0,
-        "total": 2
-      }
-    },
-    "policy_sha": "127e16946aff0418635e783941a376a7e9e8ede4",
-    "policy_version": "2.0",
-    "provider_github_reconciliation": {
-      "gmail_sent_folder_messages": 52,
-      "latest_gmail_cursor": {
-        "history_id": "9122704",
-        "message_id": "1a0afc5643d9e52b"
+        "total": 0
       },
-      "latest_linkedin_check_at": "2026-09-17T16:46:52+02:00",
-      "latest_outlook_cursor": {
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfEDAAAA",
-        "received_at": "2026-09-17T12:57:48Z"
-      },
-      "open_discrepancies": [
-        {
-          "contact_id": "BANK-446",
-          "detail": "Outlook send call completed but no message was found in Sent after two checks.",
-          "effect": "Not counted; terminal no-resend protection retained.",
-          "type": "PROVIDER_RESULT_UNKNOWN"
-        }
-      ],
-      "outlook_sent_folder_messages": 47,
-      "registry_discrepancies_resolved": 5,
-      "state_initial_count_corrected_from": 84,
-      "state_initial_count_corrected_to": 89,
-      "total_provider_outbound_messages": 99
-    },
-    "registry": {
-      "corrected_confirmed_outlook_contacts": [
-        "BANK-400",
-        "BANK-448",
-        "BANK-449",
-        "BANK-450",
-        "BANK-451"
-      ],
-      "duplicate_contact_ids": 0,
-      "path": "data/contacts_bancaires.csv",
-      "row_count": 500,
-      "sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5"
-    },
-    "result": "RECONCILED_WITH_ONE_PROVIDER_RESULT_UNKNOWN_AND_RECORDED_DUPLICATE_INCIDENTS",
-    "returns": {
-      "automatic_absences": {
-        "contact_ids": [
-          "BANK-378"
-        ],
+      "manual_request_followups": {
         "gmail": 0,
-        "outlook": 1,
-        "total": 1
+        "outlook": 0,
+        "total": 0
       },
-      "by_address_slot": {
-        "gmail": {
-          "email1": 2,
-          "email2": 29
-        },
-        "outlook": {
-          "email1": 12,
-          "email2": 12
-        }
+      "linkedin_as_of_last_live_check": {
+        "initial_messages": 0,
+        "followups_fu1": 0,
+        "followups_fu2": 0,
+        "invitations": 0
       },
+      "external_actions_taken_by_closure": 0
+    },
+    "cumulative_email_state": {
+      "unique_initial_actions_confirmed": 332,
+      "unique_initial_contacts": 324,
+      "initial_actions_by_channel": {
+        "gmail": 189,
+        "outlook": 143
+      },
+      "initial_actions_by_step": {
+        "initial_email": 300,
+        "email2_primary": 24,
+        "email2_fallback": 8
+      },
+      "followups_confirmed": 94,
+      "followups_by_channel": {
+        "gmail": 43,
+        "outlook": 51
+      },
+      "refusal_thank_you_confirmed": 4
+    },
+    "returns_today": {
       "human_replies": {
-        "gmail": 0,
-        "outlook": 1,
-        "total": 1
-      },
-      "indeterminate_delivery_failures": {
+        "gmail": 1,
+        "outlook": 0,
+        "total": 1,
         "contact_ids": [
-          "BANK-380",
-          "BANK-448",
-          "BANK-449",
-          "BANK-450"
-        ],
-        "gmail": 0,
-        "outlook": 4,
-        "total": 4
+          "BANK-195"
+        ]
       },
-      "permanent_bounce_events": {
-        "gmail": 31,
-        "outlook": 24,
-        "total": 55
-      },
-      "permanent_bounce_unique_contacts": {
-        "gmail": 29,
-        "outlook": 15,
-        "total": 44
+      "unfavorable_replies": {
+        "gmail": 1,
+        "outlook": 0,
+        "total": 1,
+        "contact_ids": [
+          "BANK-195"
+        ]
       },
       "redirections": {
-        "contact_ids": [
-          "BANK-258"
-        ],
         "gmail": 0,
-        "outlook": 1,
-        "total": 1
+        "outlook": 0,
+        "total": 0
       },
-      "refusals": {
+      "permanent_bounces": {
         "gmail": 0,
         "outlook": 0,
         "total": 0
@@ -443,13 +320,68 @@
         "gmail": 0,
         "outlook": 0,
         "total": 0
+      },
+      "automatic_absences": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
+      },
+      "outside_campaign": {
+        "gmail": 27,
+        "outlook": 2,
+        "total": 29
       }
     },
-    "window": {
-      "date": "2026-09-17",
-      "end": "2026-09-17T16:47:30+02:00",
-      "start": "2026-09-17T00:00:00+02:00",
-      "timezone": "Europe/Paris"
+    "queues": {
+      "email_followups": {
+        "overdue_deferred_to_next_business_batch": 101,
+        "scheduled_not_due": 125,
+        "suspended_automatic_absence": 2,
+        "cancelled_or_stopped_human_reply": 4,
+        "next_authorized_batch": "2026-09-21T08:30:00+02:00"
+      },
+      "refusal_thank_you_pending": 4,
+      "manual_request_followups_pending": 0,
+      "linkedin_due_at_last_live_check": {
+        "openings": 5,
+        "fu1": 7,
+        "invitations": 8,
+        "total": 20,
+        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION"
+      }
+    },
+    "idempotency": {
+      "active_reserved_locks": 0,
+      "reserved_orphan_locks": 0,
+      "duplicate_state_keys": 0,
+      "duplicate_pending_keys": 0,
+      "provider_duplicate_copies_today": 0
+    },
+    "notable_events": [
+      {
+        "contact_id": "BANK-195",
+        "channel": "gmail",
+        "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+        "received_at": "2026-09-19T15:27:00+02:00",
+        "followups_closed": true,
+        "refusal_thank_you_queued": true,
+        "external_action_taken": false
+      },
+      {
+        "channel": "outlook",
+        "classification": "HORS_CAMPAGNE",
+        "count": 2,
+        "subjects": [
+          "A new job matches your search criteria.",
+          "Vos nouvelles offres BPCE"
+        ],
+        "external_action_taken": false
+      }
+    ],
+    "next_actions": {
+      "email": "Revalidate 101 overdue FU1/FU2 and 4 pending refusal thank-you actions at the next authorized business batch; no early send.",
+      "linkedin": "Perform a fresh authenticated provider delta and exact action-time confirmation before any of the 20 retained actions.",
+      "bank446": "DO_NOT_RESEND_AUTOMATICALLY"
     }
   },
   "daily_reconciliation_last": {
@@ -4205,6 +4137,18 @@
       "projection_commit": "da8027da36cf06928fda41f79430e58da00038ee",
       "metrics_commit": "47dcc6115913ca02c28d4695472329263c86cdea",
       "traceability_commit": "c99351c97dff80ad2932fc7dce544641fcace2e2"
+    },
+    {
+      "classification": "PARTIAL_RECONCILIATION",
+      "incident_key": "daily_closure|2026-09-19",
+      "detected_at": "2026-09-19T16:44:49+02:00",
+      "status": "OPEN",
+      "source_channel": "linkedin",
+      "impact": "LinkedIn deltas after the last live check at 12:30:55 could not be provider-reconciled during daily closure.",
+      "containment": "NO_EXTERNAL_ACTION; ALL_LINKEDIN_ACTIONS_RETAINED; FRESH_PROVIDER_REVALIDATION_REQUIRED_BEFORE_SEND",
+      "external_action_taken": false,
+      "technical_recovery_attempts": 0,
+      "manual_action_required": false
     }
   ],
   "finish_initial_contacts_20260917_0930_current": {
@@ -49126,5 +49070,6 @@
     "metrics_commit": "f80992ff28a4520bedeb5e84c8c7ae1d76b10d8d",
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
-  }
+  },
+  "last_updated_at": "2026-09-19T16:44:49+02:00"
 }
