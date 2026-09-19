@@ -5970,3 +5970,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `def65b568a608166781c2c90246098b9039f5e04`.
 - Métriques consolidées : commit `c9d4a44180c6efc10f9459dc59ecb9257a7ad2ae`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T04:28:29+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b77e076a99279:message_added` — message et fil `1a0b77e076a99279` — observation `2026-09-19T02:28:14.290246Z` — historique source `9135768`.
+- Expéditeur réel : `Groupe Crédit Agricole <groupecreditagricole@profils.org>` ; objet : `Une nouvelle offre correspond à vos recherches`.
+- Classement : `HORS_CAMPAGNE` ; alerte emploi automatique Crédit Agricole S.A., distincte de l’alerte BPCE « Analyst » et sans lien avec la campagne de prospection bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9135832`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b77e076a99279|1a0b77e076a99279`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `562006bb2e2463c6507b14499b84f1d64b7b8a04`.
+- Métriques consolidées : commit `98678458fc0b8fae2b46ffd0b9444c976613bbac`.
