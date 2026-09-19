@@ -48,12 +48,12 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T01:00:14.000Z",
+      "checked_at": "2026-09-19T02:35:14.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
       },
-      "filter_evidence": "CDD et CDI, Île-de-France, 0–2 ans vérifiés dans l’interface officielle ; recherches séparées data = 3 et analyste = 4, mêmes 7 références connues."
+      "filter_evidence": "CDD et CDI, Île-de-France, 0–2 ans vérifiés ; data = 3 et analyste = 4, mêmes 7 références connues."
     },
     "societe_generale": {
       "status": "OFFICIAL_ENGINE_PARTIAL_DATA_PAGINATION_INCONSISTENT",
@@ -62,22 +62,22 @@
       "cursor": {
         "resume_query": "data",
         "resume_page": 2,
-        "reason": "analyste rend 3 références connues et Analyst = 0. data affiche 11 résultats, mais la page 2 reste incohérente avec le filtre."
+        "reason": "analyste = 3 références connues et Analyst = 0. data = 11, mais la page 2 reste incohérente avec le filtre."
       },
       "last_blocker": {
         "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-19T01:00:14.000Z",
+        "last_seen_at": "2026-09-19T02:35:14.000Z",
         "attempts": 1,
         "scope": "Première page data vérifiable ; page 2 non fiable, donc couverture non complète."
       },
-      "checked_at": "2026-09-19T01:00:14.000Z",
+      "checked_at": "2026-09-19T02:35:14.000Z",
       "query_counts": {
         "data": 11,
         "analyst": 0,
         "analyste": 3
       },
-      "filter_evidence": "CDI et France vérifiés dans le moteur officiel. data = 11 avec première page vérifiable mais page 2 incohérente ; Analyst = 0 ; analyste = 3 références connues."
+      "filter_evidence": "CDI et France vérifiés. data = 11 avec première page connue mais page 2 incohérente ; Analyst = 0 ; analyste = 3 références connues."
     },
     "bnp_paribas": {
       "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
@@ -85,35 +85,35 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T01:00:14.000Z",
+      "checked_at": "2026-09-19T02:35:14.000Z",
       "query_counts": {
         "data": 8,
         "analyste": 7
       },
-      "filter_evidence": "CDI et Île-de-France vérifiés ; recherches séparées data = 8 et analyste = 7, mêmes références connues. Métier et niveau d’expérience cachés toujours non confirmés.",
+      "filter_evidence": "CDI et Île-de-France vérifiés ; data = 8 et analyste = 7, mêmes références connues. Métier et niveau d’expérience cachés toujours non confirmés.",
       "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "OFFICIAL_ENGINE_PARTIAL_FILTERED_SEARCH_SERVER_ERROR",
+      "status": "OFFICIAL_ENGINE_PARTIAL_FILTER_TECHNICAL_FAILURE",
       "checked_on": "2026-09-19",
       "filtered_run_complete": false,
       "cursor": {
         "resume_query": "data",
-        "reason": "Le menu Contrat a exposé CDI et la localisation Ile de France a pu être cochée, mais le lancement de la recherche data a renvoyé une erreur serveur 500. Le second essai analyste n’a pas permis de réexposer le choix CDI."
+        "reason": "Deux tentatives : le menu Contrat n’a pas exposé CDI sur la page data ; l’autre onglet est resté sur la page d’erreur serveur sans formulaire de recherche."
       },
       "last_blocker": {
         "code": "FILTER_REAPPLICATION_TECHNICAL_FAILURE",
         "first_seen_at": "2026-09-19T00:20:14.000Z",
-        "last_seen_at": "2026-09-19T01:00:14.000Z",
+        "last_seen_at": "2026-09-19T02:35:14.000Z",
         "attempts": 2,
         "scope": "data et analyste à reprendre ; aucune conclusion d’absence d’offre Arkéa."
       },
-      "checked_at": "2026-09-19T01:00:14.000Z",
+      "checked_at": "2026-09-19T02:35:14.000Z",
       "query_counts": {
         "data": null,
         "analyste": null
       },
-      "filter_evidence": "CDI et Ile de France ont pu être sélectionnés pour data, mais le moteur a renvoyé une erreur serveur 500 au lancement ; second essai analyste sans résultat filtré."
+      "filter_evidence": "Page officielle accessible, mais le menu Contrat n’a pas exposé CDI pour data ; second onglet encore bloqué sur l’erreur serveur. Incident technique global inchangé."
     }
   },
   "offers": {
@@ -378,10 +378,10 @@
       "resolution_notification_produced": true,
       "reopened_at": "2026-09-19T00:20:14.000Z",
       "recurrence_count": 5,
-      "recurrence_note": "Le filtre CDI et la région Ile de France ont pu être sélectionnés pour data, mais le moteur officiel a renvoyé une erreur serveur 500 au lancement. Le second essai analyste n’a pas exposé le choix CDI.",
+      "recurrence_note": "Le moteur reste instable : le menu Contrat n’a pas exposé CDI sur la recherche data et l’autre onglet est resté sur la page d’erreur serveur. Incident global inchangé.",
       "last_resolution_at": "2026-09-18T20:22:55.000Z",
       "resolution_count": 3,
-      "last_seen_at": "2026-09-19T01:00:14.000Z"
+      "last_seen_at": "2026-09-19T02:35:14.000Z"
     },
     "societe_generale:ANALYSTE_RESULTS_NOT_RENDERED": {
       "reported_on": "2026-09-18",
@@ -407,7 +407,7 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-19T01:00:14.000Z",
+      "last_seen_at": "2026-09-19T02:35:14.000Z",
       "last_changed_on": "2026-09-18",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
@@ -415,24 +415,23 @@
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-19-0300",
+    "id": "watch-2026-09-19-0435",
     "date": "2026-09-19",
-    "completed_at": "2026-09-19T01:00:14.000Z",
+    "completed_at": "2026-09-19T02:35:14.000Z",
     "coverage": "PARTIAL_SOCIETE_GENERALE_PAGINATION_AND_ARKEA_FILTER_FAILURE",
     "new_offers": 0,
     "new_rejected_offers": 0,
     "existing_matches_reconfirmed": 1,
     "new_blockers": 0,
-    "changed_blockers": [
-      "arkea:FILTER_REAPPLICATION_TECHNICAL_FAILURE"
-    ],
+    "changed_blockers": [],
     "resolved_blockers": [],
     "persistent_blockers": [
-      "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT"
+      "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT",
+      "arkea:FILTER_REAPPLICATION_TECHNICAL_FAILURE"
     ],
     "bpce_polled": false
   },
-  "note": "Contrôle du 19 septembre 2026 : Crédit Agricole et BNP Paribas complets, sans nouvelle offre RETENUE ou A_VERIFIER. Société Générale reste partielle à cause de la pagination data incohérente. Arkéa a permis de choisir CDI et Ile de France, mais la recherche data a renvoyé une erreur serveur 500 ; le second essai analyste n’a pas abouti. BPCE n’a pas été interrogé.",
+  "note": "Contrôle du 19 septembre 2026 : Crédit Agricole et BNP Paribas complets, sans nouvelle offre RETENUE ou A_VERIFIER. Société Générale reste partielle sur la pagination data. Arkéa reste partiel après deux tentatives techniques ; incident déjà signalé et inchangé. BPCE n’a pas été interrogé.",
   "seen_offers": {
     "bnp_paribas:!I_CT_CONSULT_1000": {
       "decision": "ECARTEE",
