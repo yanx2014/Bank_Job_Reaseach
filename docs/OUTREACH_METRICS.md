@@ -4620,3 +4620,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien commercial, de prise de rendez-vous ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `4928af5597739247840a9f168a8531df6747a5b5`.
+
+
+## Contrôle LinkedIn — 19 septembre 2026 à 08 h 11
+
+- Couverture du registre conservée : 500 BANK-ID issus de la dernière réconciliation complète.
+- Projection à revalider en direct : 5 ouvertures, 7 FU1 et 8 invitations sans note.
+- Statut : `PARTIAL_RECONCILIATION` — aucun moyen de contrôle LinkedIn authentifié adapté n’était accessible pour lire les fils, les acceptations, les réponses ou les compteurs fournisseur.
+- Capacité effectivement testée : lecture et rapprochement GitHub uniquement ; compteurs journaliers et glissants LinkedIn non attestés.
+- Actions externes : 0 ; aucun message saisi, aucun bouton d’envoi actionné et aucune invitation envoyée.
+- Horaire : contrôle intervenu avant l’ouverture du lot de 08 h 30 ; aucune action ne pouvait être anticipée.
+- Projection consolidée : commit `b328be181dbb14f2cada36e2f560a4728e9e79b0`.
+- Incident et état consolidés : commit `e157b18ac2773920eb127eb062f440cdecaf6cc6`.
