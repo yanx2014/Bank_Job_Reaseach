@@ -4569,3 +4569,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien de suivi, de confirmation ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `b34c92aa284b7fe5ad6e123ac52924a271e5a5d8`.
+
+## Contrôle Gmail — 19 septembre 2026 à 07 h 01
+
+- Message `1a0b80a29250706f` : alerte personnalisée d’offres eFinancialCareers.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien d’offre, de candidature, de gestion des préférences ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `3fd0b8b16a66a760cb1b46af1f32ff15a88f7c26`.
