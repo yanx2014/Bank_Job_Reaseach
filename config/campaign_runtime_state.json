@@ -4180,7 +4180,8 @@
       "containment": "PARTIAL_RECONCILIATION_NO_EXTERNAL_ACTION",
       "technical_recovery_attempts": 1,
       "external_action_taken": false,
-      "notification_status": "PENDING_USER_NOTIFICATION"
+      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+      "notification_prepared_at": "2026-09-19T08:11:17+02:00"
     }
   ],
   "finish_initial_contacts_20260917_0930_current": {
@@ -30829,7 +30830,10 @@
         "invitations_confirmed_rolling_24h": null,
         "reason": "Compteurs fournisseur non vérifiables sans accès LinkedIn authentifié."
       },
-      "notification_status": "PENDING_USER_NOTIFICATION"
+      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+      "notification_prepared_at": "2026-09-19T08:11:17+02:00",
+      "metrics_commit": "713dbbb09970dba25a09f0d4cf3249a233fb9bf8",
+      "traceability_commit": "f921e6f6579f632b2c22e262affa9a2a1d5afb1f"
     }
   },
   "manual_request_follow_up_policy": {
