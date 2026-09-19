@@ -6125,3 +6125,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Résultat externe : 0 action ; aucun message saisi, aucun bouton d’envoi actionné, aucune invitation envoyée.
 - Projection : commit `84f6f11807f2e97f1bd6a690960ca51b86f3c150`.
 - État : commit `4cfd48d1a976a868b05fae73ddcbb5ecd8198d03`.
+
+
+## Contrôle Gmail hors campagne — 2026-09-19T09:45:17+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8a01ef98aab3:message_added` — message et fil `1a0b8a01ef98aab3` — observation `2026-09-19T07:45:03.851180Z` — historique source `9136898`.
+- Expéditeur réel : `"'Lidl'" <UiPY0AB8xt136577698@1225uipy0ab8.us>` ; objet : `Félicitations, vous êtes le gagnant d'un Silvercrest airfryer, réclamez le maintenant`.
+- Classement : `HORS_CAMPAGNE` ; courriel frauduleux usurpant Lidl, envoyé depuis un domaine non officiel et pointant vers un lien Google Cloud, sans lien avec l’alerte BPCE « Analyst » ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; classement `SPAM` conservé ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `SPAM` ; historique post-action `9136918`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b8a01ef98aab3|1a0b8a01ef98aab3`.
+- Sécurité : aucun lien de gain, de désabonnement ou autre lien externe ouvert ; aucune action sortante et aucun envoi.
+- État consolidé : commit `1f184edaed45b49fe99f7f47add09f42abfdda0f`.
