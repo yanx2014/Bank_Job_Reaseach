@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-18T14:55:22+02:00",
-  "reconciliation_status": "FULL_LEDGER_RECONCILED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+  "as_of": "2026-09-19T08:11:17+02:00",
+  "reconciliation_status": "PARTIAL_RECONCILIATION_BLOCKED_LINKEDIN_CAPABILITY",
   "linkedin": {
     "due_fu1": [
       {
@@ -294,6 +294,27 @@
       "invitation_formula_result": 8,
       "external_actions_taken": 0,
       "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION"
+    },
+    "current_control": {
+      "checked_at": "2026-09-19T08:11:17+02:00",
+      "slot": "08:30_PREFLIGHT",
+      "batch_window_started": false,
+      "provider_read_performed": false,
+      "live_thread_revalidation_performed": false,
+      "registry_coverage_from_last_full_reconciliation": 500,
+      "projected_openings_pending_revalidation": 5,
+      "projected_fu1_pending_revalidation": 7,
+      "projected_invitations_pending_revalidation": 8,
+      "daily_message_count_confirmed": null,
+      "daily_invitation_count_confirmed": null,
+      "rolling_24h_invitation_count_confirmed": null,
+      "status": "BLOCKED_LINKEDIN_CAPABILITY",
+      "blocker_reason": "Aucun moyen de contrôle LinkedIn authentifié adapté n’est accessible dans cette exécution.",
+      "external_actions_taken": 0,
+      "messages_typed": false,
+      "send_buttons_clicked": false,
+      "technical_recovery_attempts": 1,
+      "evidence_scope": "GitHub state and compact projection only; no provider claim."
     }
   },
   "email": {
