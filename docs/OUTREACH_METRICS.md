@@ -4549,3 +4549,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien d’article, commercial ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `def65b568a608166781c2c90246098b9039f5e04`.
+
+## Contrôle Gmail — 19 septembre 2026 à 04 h 28
+
+- Message `1a0b77e076a99279` : alerte emploi automatique Crédit Agricole S.A.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien d’offre, de candidature, de gestion d’alerte ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `562006bb2e2463c6507b14499b84f1d64b7b8a04`.
