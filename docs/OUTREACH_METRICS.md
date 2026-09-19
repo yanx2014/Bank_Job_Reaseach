@@ -4654,3 +4654,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien d’enquête, de préférences ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `4deb4dfff75cfb01ec01566010d15617c81e1853`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 08 h 50
+
+- Message `1a0b86d83c88a914` : email promotionnel Emergent rappelant des crédits gratuits et proposant un pass d’essai.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst » et ne concerne pas la campagne bancaire.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien commercial, communautaire, de préférences ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `924f1d43593f056cd5f4225f5deea43ee917d24e`.
