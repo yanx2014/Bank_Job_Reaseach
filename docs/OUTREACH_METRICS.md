@@ -4750,3 +4750,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `a55618bed4303b72b548fd36bff9cf98a13825b5`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 11 h 26
+
+- Message `1a0b8fc61c9b68f2` : newsletter promotionnelle Supercell sur la collaboration Brawl Stars x Duolingo.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `d73d0dfffeb06e463dc687e6f588bf0bcb818abc`.
