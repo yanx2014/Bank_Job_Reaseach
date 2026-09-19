@@ -171,8 +171,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9135958",
-    "gmail_last_processed_message_id": "1a0b80a29250706f",
+    "gmail_last_processed_history_id": "9136061",
+    "gmail_last_processed_message_id": "1a0b80d57d2fd577",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wbAAAA",
     "outlook_last_processed_received_at": "2026-09-19T01:08:43Z",
@@ -4583,14 +4583,14 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b80a29250706f:message_added",
-    "message_id": "1a0b80a29250706f",
-    "thread_id": "1a0b80a29250706f",
-    "observed_at": "2026-09-19T05:01:17.044386Z",
-    "processed_at": "2026-09-19T07:01:29+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b80d57d2fd577:message_added",
+    "message_id": "1a0b80d57d2fd577",
+    "thread_id": "1a0b80d57d2fd577",
+    "observed_at": "2026-09-19T05:04:44.314198Z",
+    "processed_at": "2026-09-19T07:04:51+02:00",
     "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9135958",
-    "post_action_history_id": "9136027"
+    "source_history_id": "9136061",
+    "post_action_history_id": "9136140"
   },
   "gmail_returns_last_event": {
     "at": "2026-09-18T16:07:24+02:00",
@@ -8599,6 +8599,32 @@
       "reason": "Alerte d’offres personnalisée eFinancialCareers, ne provenant pas du domaine officiel de recrutement BPCE et sans lien avec la campagne de prospection bancaire.",
       "sender": "eFinancialCareers <emails@efinancialcareers.com>",
       "subject": "The latest jobs picked for you!",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-19T07:04:51+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b80d57d2fd577:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b80d57d2fd577|1a0b80d57d2fd577",
+      "message_id": "1a0b80d57d2fd577",
+      "thread_id": "1a0b80d57d2fd577",
+      "observed_at": "2026-09-19T05:04:44.314198Z",
+      "source_history_id": "9136061",
+      "provider_history_id": "9136061",
+      "post_action_history_id": "9136140",
+      "reason": "Rappel automatique d’entraînement Lumosity, sans lien avec l’alerte emploi BPCE ni avec la campagne de prospection bancaire.",
+      "sender": "Lumosity <info@notifications.lumosity.com>",
+      "subject": "Your Daily Training Reminder",
       "sequence_effect": "NONE",
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
@@ -13902,18 +13928,44 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-19T07:04:51+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b80d57d2fd577:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b80d57d2fd577|1a0b80d57d2fd577",
+      "message_id": "1a0b80d57d2fd577",
+      "thread_id": "1a0b80d57d2fd577",
+      "observed_at": "2026-09-19T05:04:44.314198Z",
+      "source_history_id": "9136061",
+      "provider_history_id": "9136061",
+      "post_action_history_id": "9136140",
+      "reason": "Rappel automatique d’entraînement Lumosity, sans lien avec l’alerte emploi BPCE ni avec la campagne de prospection bancaire.",
+      "sender": "Lumosity <info@notifications.lumosity.com>",
+      "subject": "Your Daily Training Reminder",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
     "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b80a29250706f:message_added",
-    "message_id": "1a0b80a29250706f",
-    "thread_id": "1a0b80a29250706f",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b80d57d2fd577:message_added",
+    "message_id": "1a0b80d57d2fd577",
+    "thread_id": "1a0b80d57d2fd577",
     "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-19T07:01:29+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b80a29250706f|1a0b80a29250706f",
-    "source_history_id": "9135958",
-    "post_action_history_id": "9136027"
+    "at": "2026-09-19T07:04:51+02:00",
+    "idempotency_key": "gmail|outside_campaign|1a0b80d57d2fd577|1a0b80d57d2fd577",
+    "source_history_id": "9136061",
+    "post_action_history_id": "9136140"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -42606,7 +42658,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-19T07:01:29+02:00",
+  "updated_at": "2026-09-19T07:04:51+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
