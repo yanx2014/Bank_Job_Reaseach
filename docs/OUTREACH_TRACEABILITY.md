@@ -6213,3 +6213,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Clé d’idempotence : `gmail|outside_campaign|1a0b8fc61c9b68f2|1a0b8fc61c9b68f2`.
 - Sécurité : aucun lien promotionnel, de compte ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
 - État consolidé : commit `d73d0dfffeb06e463dc687e6f588bf0bcb818abc`.
+
+
+## Événement Gmail — 19 septembre 2026 à 11 h 57
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b9197155b3c44:message_added` ; message/fil `1a0b9197155b3c44` ; historique source `9137568`.
+- Expéditeur vérifié : `"L'Usine Digitale - Le Récap'" <usine-digitale@b2b.infopro-digital.com>` ; objet : « Le meilleur de la semaine : Agents autonomes, responsabilité introuvable ».
+- Décision : `HORS_CAMPAGNE` — newsletter éditoriale sur l’IA et la cybersécurité, étrangère à l’alerte BPCE « Analyst » et à la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9137641`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b9197155b3c44|1a0b9197155b3c44`.
+- Sécurité : aucun lien éditorial, publicitaire, de compte ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
+- État consolidé : commit `03b681b1b98c4d7b073e6a65aaaff5d1aa01dee3`.
