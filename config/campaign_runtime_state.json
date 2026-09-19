@@ -4194,13 +4194,17 @@
       "incident_key": "linkedin|action_time_confirmation|2026-09-19",
       "detected_at": "2026-09-19T09:26:57+02:00",
       "source_channel": "linkedin",
-      "last_seen_at": "2026-09-19T09:26:57+02:00",
+      "last_seen_at": "2026-09-19T12:30:55+02:00",
       "status": "OPEN",
       "impact": "Vingt actions revalidées ne peuvent pas être exécutées sans confirmation technique au moment de l’action; le total exact des invitations sur 24 heures doit être recontrôlé avant invitation.",
       "containment": "NO_EXTERNAL_ACTION_ACTIONS_RETAINED_IDEMPOTENTLY",
       "external_action_taken": false,
-      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
-      "notification_prepared_at": "2026-09-19T09:26:57+02:00"
+      "notification_status": "NOT_REPEATED_UNCHANGED_BLOCKER",
+      "notification_prepared_at": "2026-09-19T09:26:57+02:00",
+      "technical_recovery_attempts": 1,
+      "projection_commit": "da8027da36cf06928fda41f79430e58da00038ee",
+      "metrics_commit": "47dcc6115913ca02c28d4695472329263c86cdea",
+      "traceability_commit": "c99351c97dff80ad2932fc7dce544641fcace2e2"
     }
   ],
   "finish_initial_contacts_20260917_0930_current": {
@@ -28665,6 +28669,14 @@
           "BANK-399",
           "BANK-386"
         ]
+      },
+      "2026-09-19": {
+        "external_actions_confirmed": 0,
+        "initial_messages_sent_confirmed": 0,
+        "followups_fu1_sent_confirmed": 0,
+        "followups_fu2_sent_confirmed": 0,
+        "invitations_sent_confirmed": 0,
+        "reconciled_at": "2026-09-19T12:30:55+02:00"
       }
     },
     "email2_hold_queue": [
@@ -28817,9 +28829,9 @@
     "interactive_preflight_last": {
       "authenticated": true,
       "blocker": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-      "checked_at": "2026-09-19T09:26:57+02:00",
+      "checked_at": "2026-09-19T12:30:55+02:00",
       "confirmation_required": true,
-      "batch_window_started": false,
+      "batch_window_started": true,
       "due_followups_found": 7,
       "due_followup_contact_ids": [
         "BANK-206",
@@ -28857,10 +28869,10 @@
       "followups_sent_by_this_execution": 0,
       "invitations_sent_by_this_execution": 0,
       "mode": "AUTHENTICATED_READ_RECONCILE_NO_SEND_WITHOUT_ACTION_TIME_CONFIRMATION",
-      "provider_evidence": "Relations, messagerie, cinq composeurs d’ouverture, sept fils FU1, huit profils exacts et liste des invitations envoyées contrôlés en direct.",
+      "provider_evidence": "Unread messaging inbox, seven exact FU1 threads, five exact first-degree opening profiles, and eight exact invitation profiles checked live.",
       "result": "TWENTY_ACTIONS_RETAINED_AWAITING_CONFIRMATION_AND_SEND_TIME_QUOTA_RECHECK",
-      "trace_id": "LINKEDIN_CONTROL_20260919_092657",
-      "technical_recoveries": 0
+      "trace_id": "LINKEDIN_CONTROL_20260919_123055",
+      "technical_recoveries": 1
     },
     "interactive_send_session": {
       "completed_at": "2026-09-16T10:15:35+02:00",
@@ -30107,22 +30119,25 @@
       "proof": "Relance visible dans le fil LinkedIn exact de Souhaib MARZOUKI, après le message initial et sans réponse humaine; éditeur vidé et bouton Envoyer désactivé.",
       "status": "SENT_CONFIRMED"
     },
-    "last_preflight_at": "2026-09-19T09:26:57+02:00",
-    "last_preflight_result": "LIVE_REVALIDATED_NO_SEND",
-    "last_reconciled_at": "2026-09-19T09:26:57+02:00",
+    "last_preflight_at": "2026-09-19T12:30:55+02:00",
+    "last_preflight_result": "TWENTY_ACTIONS_LIVE_REVALIDATED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+    "last_reconciled_at": "2026-09-19T12:30:55+02:00",
     "last_reconciliation": {
-      "checked_at": "2026-09-19T09:26:57+02:00",
+      "checked_at": "2026-09-19T12:30:55+02:00",
       "daily_cutoff_applied": false,
       "provider_read_performed": true,
+      "periodic_reply_check_performed": true,
       "live_thread_revalidation_performed": true,
       "authenticated": true,
       "new_acceptances": 0,
       "new_human_replies": 0,
+      "unread_campaign_messages": 0,
       "actions_due": 20,
       "openings_due": 5,
       "followups_fu1_due": 7,
       "invitation_candidates_revalidated": 8,
       "actions_awaiting_required_tool_confirmation": 20,
+      "daily_messages_confirmed": 0,
       "daily_invitations_confirmed": 0,
       "rolling_24h_invitations_confirmed": null,
       "rolling_24h_visible_recent_lower_bound": 1,
@@ -30133,23 +30148,25 @@
       "invitations_sent": 0,
       "messages_typed": false,
       "send_buttons_clicked": false,
-      "proof": "Authenticated LinkedIn control: relations and messaging checked; five opening composers and seven FU1 threads contain no human reply; eight exact registry profiles still display Se connecter; sent-invitations view shows no invitation today and one exact 19-hour item but does not expose an exact 24-hour total.",
+      "proof": "Authenticated LinkedIn control: unread inbox contained no campaign reply; seven exact FU1 threads contain only the confirmed opening; five exact opening profiles are first-degree relations; eight exact invitation profiles display Se connecter.",
       "result": "AWAITING_REQUIRED_TOOL_CONFIRMATION_AND_EXACT_ROLLING_QUOTA_RECHECK",
       "reconciliation_status": "LIVE_RECONCILIATION_FOR_CURRENT_CANDIDATES",
-      "technical_recoveries": 0
+      "technical_recoveries": 1
     },
     "last_scheduled_control": {
-      "checked_at": "2026-09-19T09:26:57+02:00",
-      "slot": "09:30_PREFLIGHT",
-      "batch_window_started": false,
+      "checked_at": "2026-09-19T12:30:55+02:00",
+      "slot": "12:30_REPLY_CHECK_AND_OUTREACH_BATCH",
+      "batch_window_started": true,
       "authenticated": true,
       "provider_read_performed": true,
+      "periodic_reply_check_performed": true,
       "live_thread_revalidation_performed": true,
       "new_human_replies": 0,
       "new_acceptances": 0,
       "due_initial_messages_revalidated": 5,
       "due_followups_revalidated": 7,
       "eligible_invitations_revalidated": 8,
+      "daily_messages_confirmed": 0,
       "daily_invitations_confirmed": 0,
       "rolling_24h_invitations_confirmed": null,
       "exact_rolling_quota_requires_send_time_recheck": true,
@@ -30980,13 +30997,13 @@
     ],
     "awaiting_required_tool_confirmation": {
       "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-      "prepared_at": "2026-09-19T09:26:57+02:00",
+      "prepared_at": "2026-09-19T12:30:55+02:00",
       "action_count": 20,
       "message_count": 12,
       "initial_message_count": 5,
       "follow_up_1_count": 7,
       "invitation_count": 8,
-      "confirmation_reason": "L’accès LinkedIn authentifié est opérationnel, mais le navigateur impose une confirmation au moment de toute communication représentative. Le total exact d’invitations sur 24 heures doit aussi être revalidé au moment de l’action.",
+      "confirmation_reason": "The authenticated 12:30 batch was revalidated live, but the browser requires action-time confirmation for each representative communication; the exact rolling 24-hour invitation total must also be checked at action time.",
       "batch": [
         {
           "contact_id": "BANK-387",
@@ -31223,7 +31240,8 @@
       "external_action_taken": false,
       "messages_typed": false,
       "send_buttons_clicked": false,
-      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED"
+      "notification_status": "NOT_REPEATED_UNCHANGED_BLOCKER",
+      "last_live_revalidation_at": "2026-09-19T12:30:55+02:00"
     },
     "invitation_campaign": {
       "status": "OPEN_UNTIL_ELIGIBLE_REGISTRY_STOCK_EXHAUSTED",
@@ -31242,10 +31260,10 @@
       "updated_at": "2026-09-18T13:20:00+02:00"
     },
     "invitation_batch_last_run": {
-      "batch_id": "LINKEDIN_20260919_0930_PREFLIGHT",
-      "checked_at": "2026-09-19T09:26:57+02:00",
-      "slot": "09:30_PREFLIGHT",
-      "batch_window_started": false,
+      "batch_id": "LINKEDIN_20260919_1230",
+      "checked_at": "2026-09-19T12:30:55+02:00",
+      "slot": "12:30_BATCH",
+      "batch_window_started": true,
       "daily_cap": 50,
       "rolling_24h_cap": 50,
       "confirmed_today": 0,
@@ -31301,7 +31319,8 @@
       "external_action_taken": false,
       "messages_typed": false,
       "send_buttons_clicked": false,
-      "templates_modified": false
+      "templates_modified": false,
+      "technical_recoveries": 1
     },
     "capability_blocker": {
       "classification": "BLOCKED_LINKEDIN_CAPABILITY",
@@ -47030,7 +47049,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-19T11:57:49+02:00",
+  "updated_at": "2026-09-19T12:30:55+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
