@@ -4741,3 +4741,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `4dade70878c0f0d982a890487272b8f0caf7ae43`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 11 h 07
+
+- Message `1a0b8eb471c0ce8b` : newsletter commerciale Cleor sur une sélection de bijoux d’automne.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `a55618bed4303b72b548fd36bff9cf98a13825b5`.
