@@ -6048,3 +6048,17 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Sécurité : aucun lien commercial, de prise de rendez-vous ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
 - État consolidé : commit `4928af5597739247840a9f168a8531df6747a5b5`.
 - Métriques consolidées : commit `201a2c8eab4e8c94a208246e551baa554e4b0201`.
+
+
+## Contrôle LinkedIn bloqué — 2026-09-19T08:11:17+02:00
+
+- Sources canoniques relues sur `main` : politiques et amendement d’exécution, réconciliation exhaustive, projection compacte, registre des 500 contacts, état et modèles validés.
+- La projection précédente contient 5 ouvertures, 7 FU1 et 8 invitations, soit 20 actions candidates. Ces actions ne sont pas déclarées actuellement admissibles : elles nécessitent une nouvelle lecture fournisseur, la revalidation de chaque fil, des arrêts cross-canal et des quotas.
+- Porte de couverture : `PARTIAL_RECONCILIATION`. Les 500 BANK-ID sont couverts par la dernière réconciliation complète, mais aucun delta LinkedIn ni état de fil n’a pu être lu pendant ce contrôle.
+- Blocage : `BLOCKED_LINKEDIN_CAPABILITY` ; aucun moyen authentifié adapté n’était accessible dans cette exécution.
+- Compteurs fournisseur du jour et sur 24 heures : inconnus, donc aucun calcul d’envoi n’a été présenté comme confirmé.
+- Horaire : contrôle effectué avant 08 h 30 ; aucune ouverture, relance ou invitation anticipée.
+- Résultat externe : 0 action ; aucun message saisi, aucun bouton d’envoi actionné, aucune invitation envoyée.
+- Projection : commit `b328be181dbb14f2cada36e2f560a4728e9e79b0`.
+- État et incident : commit `e157b18ac2773920eb127eb062f440cdecaf6cc6`.
+- Métriques : commit `713dbbb09970dba25a09f0d4cf3249a233fb9bf8`.
