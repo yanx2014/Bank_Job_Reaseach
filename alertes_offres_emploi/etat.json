@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T23:46:00.000Z",
+      "checked_at": "2026-09-19T00:20:14.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -67,11 +67,11 @@
       "last_blocker": {
         "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-18T23:46:00.000Z",
-        "attempts": 2,
+        "last_seen_at": "2026-09-19T00:20:14.000Z",
+        "attempts": 1,
         "scope": "La première page data est vérifiable ; la suite ne permet pas de conclure à une couverture complète."
       },
-      "checked_at": "2026-09-18T23:46:00.000Z",
+      "checked_at": "2026-09-19T00:20:14.000Z",
       "query_counts": {
         "data": 11,
         "analyst": 0,
@@ -85,7 +85,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-18T23:46:00.000Z",
+      "checked_at": "2026-09-19T00:20:14.000Z",
       "query_counts": {
         "data": 8,
         "analyste": 7
@@ -94,17 +94,26 @@
       "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
+      "status": "OFFICIAL_ENGINE_PARTIAL_FILTER_TECHNICAL_FAILURE",
       "checked_on": "2026-09-19",
-      "filtered_run_complete": true,
-      "cursor": null,
-      "last_blocker": null,
-      "checked_at": "2026-09-18T23:46:00.000Z",
-      "query_counts": {
-        "data": 1,
-        "analyste": 0
+      "filtered_run_complete": false,
+      "cursor": {
+        "resume_query": "data",
+        "reason": "Le menu Contrat n’a pas exposé ses options après deux tentatives ; les filtres CDI et Île-de-France n’ont pas pu être réappliqués. Le flux officiel de secours a été bloqué par le navigateur."
       },
-      "filter_evidence": "CDI et Île-de-France réappliqués dans l’interface officielle pour deux recherches séparées : data = 1 résultat ancien déjà écarté ; analyste = 0."
+      "last_blocker": {
+        "code": "FILTER_REAPPLICATION_TECHNICAL_FAILURE",
+        "first_seen_at": "2026-09-19T00:20:14.000Z",
+        "last_seen_at": "2026-09-19T00:20:14.000Z",
+        "attempts": 2,
+        "scope": "Les recherches data et analyste sont à reprendre ; aucune conclusion d’absence d’offre Arkéa."
+      },
+      "checked_at": "2026-09-19T00:20:14.000Z",
+      "query_counts": {
+        "data": null,
+        "analyste": null
+      },
+      "filter_evidence": "Page officielle accessible et mot-clé data saisi, mais le menu Contrat n’a pas affiché les choix après deux tentatives ; flux RSS officiel de secours non accessible dans ce navigateur."
     }
   },
   "offers": {
@@ -362,14 +371,14 @@
       "repeat_only_if_changed": true,
       "notification_produced": true,
       "chat_receipt_confirmed": false,
-      "last_changed_on": "2026-09-18",
-      "status": "RESOLVED",
+      "last_changed_on": "2026-09-19",
+      "status": "ACTIVE",
       "resolved_on": "2026-09-18",
       "resolution_note": "Les recherches officielles data et analyste ont été achevées avec CDI et Île-de-France : data = 1 résultat ancien déjà écarté ; analyste = 0.",
       "resolution_notification_produced": true,
-      "reopened_at": "2026-09-18T19:39:56.024Z",
-      "recurrence_count": 3,
-      "recurrence_note": "La réapplication de CDI puis Île-de-France a échoué après deux tentatives pendant data ; data et analyste restent à reprendre.",
+      "reopened_at": "2026-09-19T00:20:14.000Z",
+      "recurrence_count": 4,
+      "recurrence_note": "Le menu Contrat n’a pas exposé ses options après deux tentatives ; CDI et Île-de-France n’ont pas pu être réappliqués. Le flux RSS officiel de secours a été bloqué par ce navigateur.",
       "last_resolution_at": "2026-09-18T20:22:55.000Z",
       "resolution_count": 3
     },
@@ -397,7 +406,7 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-18T23:46:00.000Z",
+      "last_seen_at": "2026-09-19T00:20:14.000Z",
       "last_changed_on": "2026-09-18",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
@@ -405,15 +414,17 @@
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-19-0146",
+    "id": "watch-2026-09-19-0220",
     "date": "2026-09-19",
-    "completed_at": "2026-09-18T23:46:00.000Z",
-    "coverage": "PARTIAL_SOCIETE_GENERALE_DATA_PAGINATION_INCONSISTENT",
+    "completed_at": "2026-09-19T00:20:14.000Z",
+    "coverage": "PARTIAL_SOCIETE_GENERALE_PAGINATION_AND_ARKEA_FILTER_FAILURE",
     "new_offers": 0,
     "new_rejected_offers": 0,
     "existing_matches_reconfirmed": 1,
     "new_blockers": 0,
-    "changed_blockers": [],
+    "changed_blockers": [
+      "arkea:FILTER_REAPPLICATION_TECHNICAL_FAILURE"
+    ],
     "resolved_blockers": [],
     "persistent_blockers": [
       "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT"
