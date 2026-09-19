@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T11:52:12.000Z",
+      "checked_at": "2026-09-19T15:48:23.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -56,28 +56,28 @@
       "filter_evidence": "CDD et CDI, Île-de-France, 0–2 ans vérifiés ; data = 3 et analyste = 4, mêmes 7 références connues."
     },
     "societe_generale": {
-      "status": "OFFICIAL_ENGINE_PARTIAL_DATA_PAGINATION_INCONSISTENT",
+      "status": "OFFICIAL_ENGINE_BLOCKED_SEARCH_SUBMISSION_PUBLIC_INDEX_PARTIAL",
       "checked_on": "2026-09-19",
       "filtered_run_complete": false,
       "cursor": {
         "resume_query": "data",
-        "resume_page": 2,
-        "reason": "La première page data affiche les références connues mais la page 2 conserve le mot-clé stale (« analyste ») et ne restitue pas une liste data fiable."
+        "resume_stage": "submit_keyword_with_filters",
+        "reason": "Deux reprises techniques ont expiré lors de la soumission du mot-clé ; ne pas conclure à zéro résultat."
       },
       "last_blocker": {
-        "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
-        "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-19T11:52:12.000Z",
-        "attempts": 1,
-        "scope": "data affiche 11 résultats ; première page vérifiable, page 2 non fiable. analyste = 3 références connues ; Analyst = 0."
+        "code": "SEARCH_SUBMISSION_ACTION_TIMEOUT",
+        "first_seen_at": "2026-09-19T15:48:23.000Z",
+        "last_seen_at": "2026-09-19T15:48:23.000Z",
+        "attempts": 2,
+        "scope": "Les recherches filtrées data, analyste et Analyst ne peuvent pas être validées ; index public seulement."
       },
-      "checked_at": "2026-09-19T11:52:12.000Z",
+      "checked_at": "2026-09-19T15:48:23.000Z",
       "query_counts": {
-        "data": 11,
-        "analyste": 3,
-        "analyst": 0
+        "data": null,
+        "analyste": null,
+        "analyst": null
       },
-      "filter_evidence": "CDI et France vérifiés. data = 11 avec première page connue mais page 2 incohérente ; Analyst = 0 ; analyste = 3 références connues."
+      "filter_evidence": "La soumission du mot-clé a expiré lors de deux reprises techniques. Secours par index public avec recherches distinctes data, analyste et Analyst : aucune nouvelle fiche officielle française pertinente trouvée, couverture partielle."
     },
     "bnp_paribas": {
       "status": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE_NO_NEW_MATCH_EXACT_HIDDEN_FILTERS_UNCONFIRMED",
@@ -85,7 +85,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T11:52:12.000Z",
+      "checked_at": "2026-09-19T15:48:23.000Z",
       "query_counts": {
         "data": 8,
         "analyste": 7
@@ -94,17 +94,27 @@
       "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
+      "status": "OFFICIAL_ENGINE_BLOCKED_HOME_NAVIGATION_TIMEOUT_SERVER_500",
       "checked_on": "2026-09-19",
-      "filtered_run_complete": true,
-      "cursor": null,
-      "last_blocker": null,
-      "checked_at": "2026-09-19T11:52:12.000Z",
-      "query_counts": {
-        "data": 1,
-        "analyste": 0
+      "filtered_run_complete": false,
+      "cursor": {
+        "resume_query": "data",
+        "resume_stage": "return_home_then_reapply_contract_and_region",
+        "reason": "Navigation vers le formulaire bloquée ; second accès en erreur 500."
       },
-      "filter_evidence": "CDI et Île-de-France vérifiés séparément pour chaque mot-clé ; data = 1 ancienne référence déjà écartée (9008), analyste = 0. La variante analyste a nécessité une seconde reprise technique."
+      "last_blocker": {
+        "code": "HOME_NAVIGATION_TIMEOUT_SERVER_500",
+        "first_seen_at": "2026-09-19T15:48:23.000Z",
+        "last_seen_at": "2026-09-19T15:48:23.000Z",
+        "attempts": 2,
+        "scope": "data et analyste non rejoués avec filtres dans ce passage ; résultats antérieurs non utilisés comme preuve actuelle."
+      },
+      "checked_at": "2026-09-19T15:48:23.000Z",
+      "query_counts": {
+        "data": null,
+        "analyste": null
+      },
+      "filter_evidence": "Deux reprises data ont expiré lors du retour au formulaire. Pour analyste, le retour au formulaire a expiré puis la seconde reprise a affiché une erreur serveur 500."
     }
   },
   "offers": {
@@ -398,22 +408,46 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-19T11:52:12.000Z",
+      "last_seen_at": "2026-09-19T15:48:23.000Z",
       "last_changed_on": "2026-09-18",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
-      "note": "data affiche toujours 11 résultats, mais la page 2 conserve un mot-clé stale et reste non fiable ; incident inchangé."
+      "note": "Incident de pagination toujours non résolu, désormais masqué par un blocage plus large de soumission des mots-clés."
+    },
+    "societe_generale:SEARCH_SUBMISSION_ACTION_TIMEOUT": {
+      "reported_on": "2026-09-19",
+      "channel": "automation_chat",
+      "repeat_only_if_changed": true,
+      "status": "ACTIVE",
+      "first_seen_at": "2026-09-19T15:48:23.000Z",
+      "last_seen_at": "2026-09-19T15:48:23.000Z",
+      "last_changed_on": "2026-09-19",
+      "notification_produced": true,
+      "chat_receipt_confirmed": false,
+      "note": "Deux reprises techniques ont expiré lors de la soumission du mot-clé. Les recherches publiques distinctes n'ont révélé aucune nouvelle fiche française pertinente mais restent une couverture partielle."
+    },
+    "arkea:HOME_NAVIGATION_TIMEOUT_SERVER_500": {
+      "reported_on": "2026-09-19",
+      "channel": "automation_chat",
+      "repeat_only_if_changed": true,
+      "status": "ACTIVE",
+      "first_seen_at": "2026-09-19T15:48:23.000Z",
+      "last_seen_at": "2026-09-19T15:48:23.000Z",
+      "last_changed_on": "2026-09-19",
+      "notification_produced": true,
+      "chat_receipt_confirmed": false,
+      "note": "Deux reprises data ont expiré au retour vers le formulaire ; analyste a connu le même délai puis une erreur serveur 500. Les deux recherches filtrées restent à reprendre."
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-19-1352",
+    "id": "watch-2026-09-19-1748",
     "date": "2026-09-19",
-    "completed_at": "2026-09-19T11:52:12.000Z",
-    "coverage": "PARTIAL_SOCIETE_GENERALE_PAGINATION",
+    "completed_at": "2026-09-19T15:48:23.000Z",
+    "coverage": "PARTIAL_SOCIETE_GENERALE_SEARCH_SUBMISSION_AND_ARKEA_HOME_SERVER_FAILURE",
     "new_offers": 0,
     "new_rejected_offers": 0,
-    "existing_matches_reconfirmed": 1,
-    "new_blockers": 0,
+    "existing_matches_reconfirmed": 0,
+    "new_blockers": 2,
     "changed_blockers": [],
     "resolved_blockers": [],
     "persistent_blockers": [
@@ -421,7 +455,7 @@
     ],
     "bpce_polled": false
   },
-  "note": "Contrôle du 19 septembre 2026 : Crédit Agricole, BNP Paribas et Arkéa complets sans nouveauté pertinente. Arkéa : data = 1 ancienne référence écartée, analyste = 0. Société Générale reste partielle sur la pagination data, incident inchangé. BPCE n’a pas été interrogé.",
+  "note": "Contrôle du 19 septembre 2026 : Crédit Agricole et BNP Paribas complets sans nouveauté pertinente. Société Générale est partielle : soumission des mots-clés en échec, index public de secours sans nouveauté pertinente. Arkéa est partielle : retour au formulaire bloqué puis erreur 500. BPCE n’a pas été interrogé.",
   "seen_offers": {
     "bnp_paribas:!I_CT_CONSULT_1000": {
       "decision": "ECARTEE",
