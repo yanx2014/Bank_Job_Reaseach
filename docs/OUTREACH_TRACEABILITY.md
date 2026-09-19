@@ -6074,3 +6074,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Sécurité : aucun lien commercial, de diagnostic, de fidélité ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
 - État consolidé : commit `a91991cadd543bae947bbaf756c67ea1cd011147`.
 - Métriques consolidées : commit `8d60cba5caa3406723aa2ac247d821123951bb79`.
+
+
+## Contrôle Gmail hors campagne — 2026-09-19T08:32:49+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b85c3cee7b643:message_added` — message et fil `1a0b85c3cee7b643` — observation `2026-09-19T06:30:54.799773Z` — historique source `9136499`.
+- Expéditeur réel : `no_reply@efinancialcareers.com` ; objet : `Vote for your Ideal Employer and enter to win £1,250 / €1,450/ $1,650`.
+- Classement : `HORS_CAMPAGNE` ; invitation promotionnelle à une enquête sur l’employeur idéal avec tirage au sort, sans offre d’emploi précise et sans lien avec l’alerte BPCE ni avec la campagne bancaire.
+- Action vérifiée : libellé `Campagne/Hors campagne` ajouté et `UNREAD` retiré. Libellés finaux : `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique après action `9136618`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b85c3cee7b643|1a0b85c3cee7b643`.
+- Sécurité : aucun lien d’enquête, de préférences ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
+- État consolidé : commit `4deb4dfff75cfb01ec01566010d15617c81e1853`.
+- Métriques consolidées : commit `1938b6a77cdca2fe6c88493804024e307928caef`.
