@@ -5992,3 +5992,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `b34c92aa284b7fe5ad6e123ac52924a271e5a5d8`.
 - Métriques consolidées : commit `971f5d58ff1fb37eca5684e1866f53a77d897a0d`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T07:01:29+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b80a29250706f:message_added` — message et fil `1a0b80a29250706f` — observation `2026-09-19T05:01:17.044386Z` — historique source `9135958`.
+- Expéditeur réel : `eFinancialCareers <emails@efinancialcareers.com>` ; objet : `The latest jobs picked for you!`.
+- Classement : `HORS_CAMPAGNE` ; alerte d’offres personnalisée eFinancialCareers, ne provenant pas du domaine officiel de recrutement BPCE et sans lien avec la campagne de prospection bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9136027`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b80a29250706f|1a0b80a29250706f`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `3fd0b8b16a66a760cb1b46af1f32ff15a88f7c26`.
+- Métriques consolidées : commit `4eaddc90316a0acde330d5558e7388aa352ee999`.
