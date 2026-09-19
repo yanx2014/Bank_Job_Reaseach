@@ -6238,3 +6238,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Résultat externe : 0. Aucun message saisi, aucun bouton d’envoi ou de connexion actionné, aucune invitation ni message envoyé.
 - Récupération technique : 1 expiration de lecture en série ; session rétablie et contrôle des huit profils achevé au premier nouvel essai.
 - Projection : commit `da8027da36cf06928fda41f79430e58da00038ee`.
+
+
+## Événement Gmail — 2026-09-19T12:51:33+02:00
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b94ab3484c8ed:message_added` ; message/fil `1a0b94ab3484c8ed` ; observation `2026-09-19T10:51:22.712644Z` ; historique source `9137680`.
+- Expéditeur réel vérifié : `YOOX PROMOTIONS <myoox@emails.yoox.com>` ; Reply-To `reply@emails.yoox.com` ; objet : « 🍁Vous avez bien lu : c’est le dernier jour ! Ne passez pas à côté de cette promo ».
+- Authentification : DKIM, SPF et DMARC valides pour `emails.yoox.com`.
+- Décision : `HORS_CAMPAGNE` — newsletter commerciale YOOX consacrée à une promotion, étrangère à l’alerte BPCE « Analyst » et à la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9137790`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b94ab3484c8ed|1a0b94ab3484c8ed`.
+- Sécurité : aucun lien promotionnel, de compte, de préférences ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
