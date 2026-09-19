@@ -4579,3 +4579,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien d’offre, de candidature, de gestion des préférences ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `3fd0b8b16a66a760cb1b46af1f32ff15a88f7c26`.
+
+## Contrôle Gmail — 19 septembre 2026 à 07 h 04
+
+- Message `1a0b80d57d2fd577` : rappel automatique d’entraînement Lumosity.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien d’entraînement, de préférences ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `b3270097a570cfecd9dc6ba45efab829c6ff6ccb`.
