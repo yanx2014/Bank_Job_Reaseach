@@ -6014,3 +6014,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `b3270097a570cfecd9dc6ba45efab829c6ff6ccb`.
 - Métriques consolidées : commit `3ef9453af33c44b9b1ea3fda49a659f38a28f3a9`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T07:08:53+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b810f696c444d:message_added` — message et fil `1a0b810f696c444d` — observation `2026-09-19T05:08:41.967670Z` — historique source `9136176`.
+- Expéditeur réel : `Les investisseurs <newsletter@mail1.les-investisseurs.com>` ; objet : `🚨 Urgent : plus que quelques heures pour rejoindre Lucas Marchand`.
+- Classement : `HORS_CAMPAGNE` ; newsletter promotionnelle d’investissement et de stratégie crypto, sans lien avec l’alerte emploi BPCE ni avec la campagne de prospection bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9136248`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b810f696c444d|1a0b810f696c444d`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `9b0070ff243edbfd58fb054f7daf16a2141f45ca`.
+- Métriques consolidées : commit `894d6d1be00c7aae133a87ec64e9fa927ecd0468`.
