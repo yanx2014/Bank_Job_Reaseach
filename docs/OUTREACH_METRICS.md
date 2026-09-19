@@ -4559,3 +4559,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien d’offre, de candidature, de gestion d’alerte ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `562006bb2e2463c6507b14499b84f1d64b7b8a04`.
+
+## Contrôle Gmail — 19 septembre 2026 à 06 h 35
+
+- Message `1a0b7f2468653025` : courriel frauduleux usurpant UPS, déjà classé comme indésirable.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, message marqué comme lu et classement `SPAM` conservé.
+- Sécurité : aucun lien de suivi, de confirmation ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `b34c92aa284b7fe5ad6e123ac52924a271e5a5d8`.
