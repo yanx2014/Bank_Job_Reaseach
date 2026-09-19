@@ -6136,3 +6136,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Clé d’idempotence : `gmail|outside_campaign|1a0b8a01ef98aab3|1a0b8a01ef98aab3`.
 - Sécurité : aucun lien de gain, de désabonnement ou autre lien externe ouvert ; aucune action sortante et aucun envoi.
 - État consolidé : commit `1f184edaed45b49fe99f7f47add09f42abfdda0f`.
+
+
+## Contrôle Gmail hors campagne — 2026-09-19T09:57:22+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8ab39499ed17:message_added` — message et fil `1a0b8ab39499ed17` — observation `2026-09-19T07:57:11.416534Z` — historique source `9136927`.
+- Expéditeur réel : `Auchan <newsauchan@newsletters.auchan.fr>` ; objet : `Vos promos de semaine pro approchent…`.
+- Classement : `HORS_CAMPAGNE` ; newsletter promotionnelle Auchan annonçant les promotions de la semaine suivante, sans lien avec l’alerte BPCE « Analyst » ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9136993`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b8ab39499ed17|1a0b8ab39499ed17`.
+- Sécurité : aucun lien promotionnel, de compte, de préférences ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
+- État consolidé : commit `bb6e7c272b98404dced88eaefa0d8900ffa4d6bc`.
