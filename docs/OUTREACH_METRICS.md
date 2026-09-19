@@ -4609,3 +4609,14 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien d’article, d’abonnement, de réglage ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `efdaf04f6df3a3d3879fa86ed1f157315bdf70b8`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 08 h 06
+
+- Message `1a0b8454628f4624` : message promotionnel Momentum proposant un accompagnement commercial pour lancer un business en ligne.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, message marqué comme lu et classement `SPAM` conservé.
+- Sécurité : aucun lien commercial, de prise de rendez-vous ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `4928af5597739247840a9f168a8531df6747a5b5`.
