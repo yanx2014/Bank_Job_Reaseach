@@ -4529,3 +4529,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien commercial, de prise de rendez-vous ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `ca38794e4bda4b1f47b6659add53f51a90733d71`.
+
+## Contrôle Gmail — 19 septembre 2026 à 02 h 34
+
+- Message `1a0b715df7ed8ae6` : newsletter de citation attribuée à Andrew Tate, déjà classée comme indésirable.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, message marqué comme lu et classement `SPAM` conservé.
+- Sécurité : aucun lien de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `beec03a502b4cb3493caf9ccd7c5af4e9ef30dd6`.
