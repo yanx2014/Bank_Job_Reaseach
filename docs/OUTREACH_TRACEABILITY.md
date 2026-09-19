@@ -5981,3 +5981,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `562006bb2e2463c6507b14499b84f1d64b7b8a04`.
 - Métriques consolidées : commit `98678458fc0b8fae2b46ffd0b9444c976613bbac`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T06:35:28+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b7f2468653025:message_added` — message et fil `1a0b7f2468653025` — observation `2026-09-19T04:35:10.735409Z` — historique source `9135930`.
+- Expéditeur réel : `Livraison UPS 🇫🇷 <CKFWRmsu@apcbx0km.us>` ; objet : `🔔 Avis de passage UPS – colis en attente`.
+- Classement : `HORS_CAMPAGNE` ; courriel frauduleux usurpant UPS, envoyé depuis un domaine non officiel et pointant vers un lien Google Cloud non UPS, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; classement `SPAM` conservé ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `SPAM` ; historique post-action `9135950`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b7f2468653025|1a0b7f2468653025`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `b34c92aa284b7fe5ad6e123ac52924a271e5a5d8`.
+- Métriques consolidées : commit `971f5d58ff1fb37eca5684e1866f53a77d897a0d`.
