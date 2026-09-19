@@ -4780,3 +4780,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Protection active inchangée : `AWAITING_REQUIRED_TOOL_CONFIRMATION`. Aucun texte saisi, aucun bouton d’envoi ou de connexion actionné, aucun message ni invitation envoyé.
 - Une expiration technique pendant la lecture en série des profils a été récupérée en une tentative, puis les huit profils ont été contrôlés.
 - Projection consolidée : commit `da8027da36cf06928fda41f79430e58da00038ee`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 12 h 51
+
+- Message `1a0b94ab3484c8ed` : newsletter promotionnelle YOOX annonçant le dernier jour d’une promotion.
+- Expéditeur vérifié : `YOOX PROMOTIONS <myoox@emails.yoox.com>` ; authentifications DKIM, SPF et DMARC valides pour `emails.yoox.com`.
+- Classification : `HORS_CAMPAGNE` ; aucun lien avec l’alerte BPCE « Analyst » ni avec la campagne bancaire.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun lien promotionnel, de compte ou de désabonnement ouvert ; aucune séquence modifiée, aucune file créée et aucun message sortant.
