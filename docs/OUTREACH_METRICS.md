@@ -4589,3 +4589,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Sécurité : aucun lien d’entraînement, de préférences ou de désabonnement ouvert et aucun message sortant.
 - Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
 - État consolidé : commit `b3270097a570cfecd9dc6ba45efab829c6ff6ccb`.
+
+## Contrôle Gmail — 19 septembre 2026 à 07 h 08
+
+- Message `1a0b810f696c444d` : newsletter promotionnelle d’investissement et de stratégie crypto.
+- Ce message ne provient pas de l’alerte emploi BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Sécurité : aucun lien commercial ou de désabonnement ouvert et aucun message sortant.
+- Effet campagne : aucun arrêt, aucune suspension, aucune file créée et aucun envoi.
+- État consolidé : commit `9b0070ff243edbfd58fb054f7daf16a2141f45ca`.
