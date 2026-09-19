@@ -4704,3 +4704,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `bb6e7c272b98404dced88eaefa0d8900ffa4d6bc`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 10 h 01
+
+- Message `1a0b8ae83c732569` : newsletter commerciale Tiege Hanley sur des produits de soin de la peau.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `7d76acd8ef71a824aab0a9b7d41736a8d0b18dcf`.
