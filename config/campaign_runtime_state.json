@@ -171,8 +171,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9135645",
-    "gmail_last_processed_message_id": "1a0b75cdb894d2a2",
+    "gmail_last_processed_history_id": "9135768",
+    "gmail_last_processed_message_id": "1a0b77e076a99279",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wbAAAA",
     "outlook_last_processed_received_at": "2026-09-19T01:08:43Z",
@@ -4583,14 +4583,14 @@
     "window_start_exclusive": "2026-09-15T20:26:00+02:00"
   },
   "gmail_last_webhook_scan": {
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b75cdb894d2a2:message_added",
-    "message_id": "1a0b75cdb894d2a2",
-    "thread_id": "1a0b75cdb894d2a2",
-    "observed_at": "2026-09-19T01:52:02.818308Z",
-    "processed_at": "2026-09-19T03:52:16+02:00",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b77e076a99279:message_added",
+    "message_id": "1a0b77e076a99279",
+    "thread_id": "1a0b77e076a99279",
+    "observed_at": "2026-09-19T02:28:14.290246Z",
+    "processed_at": "2026-09-19T04:28:29+02:00",
     "classification": "HORS_CAMPAGNE",
-    "source_history_id": "9135645",
-    "post_action_history_id": "9135717"
+    "source_history_id": "9135768",
+    "post_action_history_id": "9135832"
   },
   "gmail_returns_last_event": {
     "at": "2026-09-18T16:07:24+02:00",
@@ -8521,6 +8521,32 @@
       "reason": "Newsletter Indie Hackers sur l’entrepreneuriat et des outils de développement, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.",
       "sender": "Indie Hackers <channing@indiehackers.com>",
       "subject": "🗞️ What's New: 5 days to a $5k app, get paid before usage, your single most important task",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-19T04:28:29+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b77e076a99279:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b77e076a99279|1a0b77e076a99279",
+      "message_id": "1a0b77e076a99279",
+      "thread_id": "1a0b77e076a99279",
+      "observed_at": "2026-09-19T02:28:14.290246Z",
+      "source_history_id": "9135768",
+      "provider_history_id": "9135768",
+      "post_action_history_id": "9135832",
+      "reason": "Alerte emploi automatique Crédit Agricole S.A., distincte de l’alerte BPCE « Analyst » et sans lien avec la campagne de prospection bancaire.",
+      "sender": "Groupe Crédit Agricole <groupecreditagricole@profils.org>",
+      "subject": "Une nouvelle offre correspond à vos recherches",
       "sequence_effect": "NONE",
       "gmail_label": "Campagne/Hors campagne",
       "gmail_label_applied": true,
@@ -13746,18 +13772,44 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-19T04:28:29+02:00",
+      "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b77e076a99279:message_added",
+      "external_action": "LABEL_APPLIED_AND_MARKED_READ",
+      "idempotency_key": "gmail|outside_campaign|1a0b77e076a99279|1a0b77e076a99279",
+      "message_id": "1a0b77e076a99279",
+      "thread_id": "1a0b77e076a99279",
+      "observed_at": "2026-09-19T02:28:14.290246Z",
+      "source_history_id": "9135768",
+      "provider_history_id": "9135768",
+      "post_action_history_id": "9135832",
+      "reason": "Alerte emploi automatique Crédit Agricole S.A., distincte de l’alerte BPCE « Analyst » et sans lien avec la campagne de prospection bancaire.",
+      "sender": "Groupe Crédit Agricole <groupecreditagricole@profils.org>",
+      "subject": "Une nouvelle offre correspond à vos recherches",
+      "sequence_effect": "NONE",
+      "gmail_label": "Campagne/Hors campagne",
+      "gmail_label_applied": true,
+      "marked_read": true,
+      "provider_labels": [
+        "CATEGORY_UPDATES",
+        "Campagne/Hors campagne",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
     "action": "LABEL_APPLIED_AND_MARKED_READ",
-    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b75cdb894d2a2:message_added",
-    "message_id": "1a0b75cdb894d2a2",
-    "thread_id": "1a0b75cdb894d2a2",
+    "event_id": "gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b77e076a99279:message_added",
+    "message_id": "1a0b77e076a99279",
+    "thread_id": "1a0b77e076a99279",
     "classification": "HORS_CAMPAGNE",
-    "at": "2026-09-19T03:52:16+02:00",
-    "idempotency_key": "gmail|outside_campaign|1a0b75cdb894d2a2|1a0b75cdb894d2a2",
-    "source_history_id": "9135645",
-    "post_action_history_id": "9135717"
+    "at": "2026-09-19T04:28:29+02:00",
+    "idempotency_key": "gmail|outside_campaign|1a0b77e076a99279|1a0b77e076a99279",
+    "source_history_id": "9135768",
+    "post_action_history_id": "9135832"
   },
   "idempotency": {
     "email2_fallbacks": [
@@ -42450,7 +42502,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-19T03:53:20+02:00",
+  "updated_at": "2026-09-19T04:28:29+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
