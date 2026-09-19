@@ -4168,6 +4168,19 @@
       "status": "OPEN",
       "workflow": "Synchroniser le CSV vers Excel",
       "workflow_file": ".github/workflows/sync-csv-to-xlsx.yml"
+    },
+    {
+      "classification": "BLOCKED_LINKEDIN_CAPABILITY",
+      "incident_key": "linkedin|capability_unavailable|2026-09-19",
+      "detected_at": "2026-09-19T08:11:17+02:00",
+      "last_seen_at": "2026-09-19T08:11:17+02:00",
+      "status": "OPEN",
+      "source_channel": "linkedin",
+      "impact": "Impossible de lire les acceptations et fils, de revalider les arrêts cross-canal, de confirmer les quotas fournisseur ou d’exécuter le lot.",
+      "containment": "PARTIAL_RECONCILIATION_NO_EXTERNAL_ACTION",
+      "technical_recovery_attempts": 1,
+      "external_action_taken": false,
+      "notification_status": "PENDING_USER_NOTIFICATION"
     }
   ],
   "finish_initial_contacts_20260917_0930_current": {
@@ -29629,7 +29642,7 @@
     "last_preflight_result": "NO_NEW_EVENT_AND_EIGHT_ACTIONS_RETAINED_AWAITING_CONFIRMATION",
     "last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "last_reconciliation": {
-      "checked_at": "2026-09-18T14:55:22+02:00",
+      "checked_at": "2026-09-19T08:11:17+02:00",
       "daily_cutoff_applied": false,
       "external_actions_taken": 0,
       "followups_sent": 0,
@@ -29642,21 +29655,26 @@
       "duplicates_avoided": 11,
       "pending_invitations_confirmed_live": 5,
       "ambiguous_invitations_excluded": 4,
-      "proof": "Session authentifiée. Rihab est une nouvelle relation de premier niveau avec composeur vide. Les cinq ouvertures et sept FU1 sont dus. Parmi 22 reliquats d’invitation après rapprochement des 500 BANK-ID, cinq sont déjà en attente, BANK-012 est connecté, BANK-415 bloqué, quatre profils ambigus et huit affichent Se connecter.",
-      "result": "TWELVE_MESSAGES_AND_EIGHT_INVITATIONS_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-      "technical_recoveries": 2
+      "proof": "Projection GitHub relue; aucune lecture fournisseur ni action LinkedIn possible dans cette exécution.",
+      "result": "BLOCKED_LINKEDIN_CAPABILITY",
+      "technical_recoveries": 2,
+      "reconciliation_status": "PARTIAL_RECONCILIATION",
+      "provider_read_performed": false,
+      "live_thread_revalidation_performed": false
     },
     "last_scheduled_control": {
-      "checked_at": "2026-09-18T14:55:22+02:00",
-      "authenticated": true,
-      "new_human_replies": 0,
-      "new_acceptances": 1,
-      "due_initial_messages": 5,
-      "due_followups": 7,
-      "eligible_invitations": 8,
-      "awaiting_required_tool_confirmation": 20,
+      "checked_at": "2026-09-19T08:11:17+02:00",
+      "slot": "08:30_PREFLIGHT",
+      "batch_window_started": false,
+      "authenticated": null,
+      "provider_read_performed": false,
+      "new_human_replies": null,
+      "new_acceptances": null,
+      "due_initial_messages_unverified": 5,
+      "due_followups_unverified": 7,
+      "eligible_invitations_unverified": 8,
       "external_actions_taken": 0,
-      "result": "AWAITING_REQUIRED_TOOL_CONFIRMATION_FOR_20_ACTIONS"
+      "result": "BLOCKED_LINKEDIN_CAPABILITY_PARTIAL_RECONCILIATION"
     },
     "non_campaign_connections_observed": [
       {
@@ -30785,6 +30803,33 @@
       ],
       "registry_rows_read": 500,
       "templates_modified": false
+    },
+    "capability_blocker": {
+      "classification": "BLOCKED_LINKEDIN_CAPABILITY",
+      "first_detected_at": "2026-09-19T08:11:17+02:00",
+      "last_seen_at": "2026-09-19T08:11:17+02:00",
+      "status": "OPEN",
+      "reason": "Aucun moyen de contrôle LinkedIn authentifié adapté n’est accessible dans cette exécution.",
+      "provider_read_performed": false,
+      "live_thread_revalidation_performed": false,
+      "technical_recovery_attempts": 1,
+      "external_action_taken": false,
+      "affected_projection": {
+        "openings": 5,
+        "fu1": 7,
+        "invitations": 8,
+        "total": 20,
+        "authority": "config/outreach_action_projection.json",
+        "projection_commit": "b328be181dbb14f2cada36e2f560a4728e9e79b0",
+        "requires_live_revalidation": true
+      },
+      "quota_evidence": {
+        "messages_confirmed_today": null,
+        "invitations_confirmed_today": null,
+        "invitations_confirmed_rolling_24h": null,
+        "reason": "Compteurs fournisseur non vérifiables sans accès LinkedIn authentifié."
+      },
+      "notification_status": "PENDING_USER_NOTIFICATION"
     }
   },
   "manual_request_follow_up_policy": {
@@ -42814,7 +42859,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-19T08:06:06+02:00",
+  "updated_at": "2026-09-19T08:11:17+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
