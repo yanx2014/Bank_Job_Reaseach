@@ -4789,3 +4789,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Classification : `HORS_CAMPAGNE` ; aucun lien avec l’alerte BPCE « Analyst » ni avec la campagne bancaire.
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun lien promotionnel, de compte ou de désabonnement ouvert ; aucune séquence modifiée, aucune file créée et aucun message sortant.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 12 h 53
+
+- Message `1a0b94bd2fb35544` : avis de recouvrement PAIR Finance pour le compte de Klarna, montant réclamé 78,09 €, dossier `101001220587584`.
+- Expéditeur vérifié : `PAIR Finance <service-client@pair-finance.fr>` ; DKIM, SPF et DMARC valides pour `pair-finance.fr`.
+- Classification campagne : `HORS_CAMPAGNE` ; ce message ne concerne ni l’alerte BPCE « Analyst » ni la prospection bancaire.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué. Le message reste volontairement `UNREAD` et dans `SPAM` car une vérification manuelle est nécessaire.
+- Aucun lien de paiement ou de confidentialité ouvert, aucun paiement initié, aucun message sortant et aucun effet sur les séquences.
+- Attention : l’authentification technique de l’expéditeur ne valide pas à elle seule l’existence de la dette ; vérifier séparément dans le compte Klarna officiel ou via un canal officiel saisi manuellement.
