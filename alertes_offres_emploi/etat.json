@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T03:41:24.000Z",
+      "checked_at": "2026-09-19T04:14:36.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -62,16 +62,16 @@
       "cursor": {
         "resume_query": "data",
         "resume_page": 2,
-        "reason": "analyste = 3 références connues et Analyst = 0. data = 11, mais la page 2 reste incohérente avec le filtre."
+        "reason": "Les mêmes références sont visibles pour data, analyste et Analyst ; la page 2 data reste incohérente avec le filtre."
       },
       "last_blocker": {
         "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-19T03:41:24.000Z",
+        "last_seen_at": "2026-09-19T04:14:36.000Z",
         "attempts": 1,
         "scope": "Première page data vérifiable ; page 2 non fiable, donc couverture non complète."
       },
-      "checked_at": "2026-09-19T03:41:24.000Z",
+      "checked_at": "2026-09-19T04:14:36.000Z",
       "query_counts": {
         "data": 11,
         "analyst": 0,
@@ -85,7 +85,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T03:41:24.000Z",
+      "checked_at": "2026-09-19T04:14:36.000Z",
       "query_counts": {
         "data": 8,
         "analyste": 7
@@ -94,17 +94,26 @@
       "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
+      "status": "OFFICIAL_ENGINE_PARTIAL_FILTER_TECHNICAL_FAILURE",
       "checked_on": "2026-09-19",
-      "filtered_run_complete": true,
-      "cursor": null,
-      "last_blocker": null,
-      "checked_at": "2026-09-19T03:41:24.000Z",
-      "query_counts": {
-        "data": 1,
-        "analyste": 0
+      "filtered_run_complete": false,
+      "cursor": {
+        "resume_query": "data",
+        "reason": "Deux essais distincts : l’option CDI a été détectée puis a disparu au moment de la sélection ; les filtres CDI et Ile de France n’ont pas pu être appliqués de bout en bout."
       },
-      "filter_evidence": "Moteur officiel vérifié avec deux recherches séparées et filtres réappliqués : data + CDI + Ile de France = 1 offre ancienne déjà écartée (réf. 9008) ; analyste + CDI + Ile de France = 0."
+      "last_blocker": {
+        "code": "FILTER_REAPPLICATION_TECHNICAL_FAILURE",
+        "first_seen_at": "2026-09-19T00:20:14.000Z",
+        "last_seen_at": "2026-09-19T04:14:36.000Z",
+        "attempts": 2,
+        "scope": "data et analyste à reprendre ; aucune conclusion d’absence d’offre Arkéa."
+      },
+      "checked_at": "2026-09-19T04:14:36.000Z",
+      "query_counts": {
+        "data": null,
+        "analyste": null
+      },
+      "filter_evidence": "Page officielle accessible, mais le choix CDI disparaît lors de la sélection sur deux essais ; aucune recherche filtrée complète."
     }
   },
   "offers": {
@@ -363,16 +372,16 @@
       "notification_produced": true,
       "chat_receipt_confirmed": false,
       "last_changed_on": "2026-09-19",
-      "status": "RESOLVED",
+      "status": "ACTIVE",
       "resolved_on": "2026-09-19",
       "resolution_note": "Les recherches officielles data et analyste ont abouti avec CDI et Ile de France : data = 1 offre ancienne déjà écartée ; analyste = 0.",
       "resolution_notification_produced": true,
-      "reopened_at": "2026-09-19T00:20:14.000Z",
-      "recurrence_count": 5,
-      "recurrence_note": "Le moteur reste instable : le menu Contrat n’a pas exposé CDI sur la recherche data et l’autre onglet est resté sur la page d’erreur serveur. Incident global inchangé.",
+      "reopened_at": "2026-09-19T04:14:36.000Z",
+      "recurrence_count": 6,
+      "recurrence_note": "Après la résolution précédente, le choix CDI a de nouveau disparu au moment de la sélection sur deux essais distincts ; couverture Arkéa redevenue partielle.",
       "last_resolution_at": "2026-09-19T03:41:24.000Z",
       "resolution_count": 4,
-      "last_seen_at": "2026-09-19T02:35:14.000Z"
+      "last_seen_at": "2026-09-19T04:14:36.000Z"
     },
     "societe_generale:ANALYSTE_RESULTS_NOT_RENDERED": {
       "reported_on": "2026-09-18",
@@ -398,7 +407,7 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-19T03:41:24.000Z",
+      "last_seen_at": "2026-09-19T04:14:36.000Z",
       "last_changed_on": "2026-09-18",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
@@ -406,24 +415,24 @@
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-19-0541",
+    "id": "watch-2026-09-19-0614",
     "date": "2026-09-19",
-    "completed_at": "2026-09-19T03:41:24.000Z",
-    "coverage": "PARTIAL_SOCIETE_GENERALE_PAGINATION_ONLY",
+    "completed_at": "2026-09-19T04:14:36.000Z",
+    "coverage": "PARTIAL_SOCIETE_GENERALE_PAGINATION_AND_ARKEA_FILTER_FAILURE",
     "new_offers": 0,
     "new_rejected_offers": 0,
     "existing_matches_reconfirmed": 1,
     "new_blockers": 0,
-    "changed_blockers": [],
-    "resolved_blockers": [
+    "changed_blockers": [
       "arkea:FILTER_REAPPLICATION_TECHNICAL_FAILURE"
     ],
+    "resolved_blockers": [],
     "persistent_blockers": [
       "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT"
     ],
     "bpce_polled": false
   },
-  "note": "Contrôle du 19 septembre 2026 : Crédit Agricole, BNP Paribas et Arkéa complets, sans nouvelle offre RETENUE ou A_VERIFIER. Arkéa est rétabli : data = une offre ancienne déjà écartée, analyste = 0. Société Générale reste partielle sur la pagination data. BPCE n’a pas été interrogé.",
+  "note": "Contrôle du 19 septembre 2026 : Crédit Agricole et BNP Paribas complets, sans nouvelle offre RETENUE ou A_VERIFIER. Société Générale reste partielle sur la pagination data. Arkéa redevient partiel : le choix CDI disparaît lors de la sélection sur deux essais. BPCE n’a pas été interrogé.",
   "seen_offers": {
     "bnp_paribas:!I_CT_CONSULT_1000": {
       "decision": "ECARTEE",
