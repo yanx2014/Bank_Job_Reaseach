@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T07:14:05.000Z",
+      "checked_at": "2026-09-19T11:52:12.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -62,16 +62,16 @@
       "cursor": {
         "resume_query": "data",
         "resume_page": 2,
-        "reason": "La première page data affiche les références connues mais le passage à la page 2 conserve le mot-clé stale (« analyste ») et ne restitue pas une liste data fiable."
+        "reason": "La première page data affiche les références connues mais la page 2 conserve le mot-clé stale (« analyste ») et ne restitue pas une liste data fiable."
       },
       "last_blocker": {
         "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-19T07:14:05.000Z",
+        "last_seen_at": "2026-09-19T11:52:12.000Z",
         "attempts": 1,
         "scope": "data affiche 11 résultats ; première page vérifiable, page 2 non fiable. analyste = 3 références connues ; Analyst = 0."
       },
-      "checked_at": "2026-09-19T07:14:05.000Z",
+      "checked_at": "2026-09-19T11:52:12.000Z",
       "query_counts": {
         "data": 11,
         "analyste": 3,
@@ -85,7 +85,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T07:14:05.000Z",
+      "checked_at": "2026-09-19T11:52:12.000Z",
       "query_counts": {
         "data": 8,
         "analyste": 7
@@ -99,12 +99,12 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T07:14:05.000Z",
+      "checked_at": "2026-09-19T11:52:12.000Z",
       "query_counts": {
         "data": 1,
         "analyste": 0
       },
-      "filter_evidence": "CDI et Île-de-France vérifiés séparément pour chaque mot-clé ; data = 1 ancienne référence déjà écartée (9008), analyste = 0."
+      "filter_evidence": "CDI et Île-de-France vérifiés séparément pour chaque mot-clé ; data = 1 ancienne référence déjà écartée (9008), analyste = 0. La variante analyste a nécessité une seconde reprise technique."
     }
   },
   "offers": {
@@ -398,7 +398,7 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-19T07:14:05.000Z",
+      "last_seen_at": "2026-09-19T11:52:12.000Z",
       "last_changed_on": "2026-09-18",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
@@ -406,24 +406,22 @@
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-19-0914",
+    "id": "watch-2026-09-19-1352",
     "date": "2026-09-19",
-    "completed_at": "2026-09-19T07:14:05.000Z",
+    "completed_at": "2026-09-19T11:52:12.000Z",
     "coverage": "PARTIAL_SOCIETE_GENERALE_PAGINATION",
     "new_offers": 0,
     "new_rejected_offers": 0,
     "existing_matches_reconfirmed": 1,
     "new_blockers": 0,
     "changed_blockers": [],
-    "resolved_blockers": [
-      "arkea:FILTER_REAPPLICATION_TECHNICAL_FAILURE"
-    ],
+    "resolved_blockers": [],
     "persistent_blockers": [
       "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT"
     ],
     "bpce_polled": false
   },
-  "note": "Contrôle du 19 septembre 2026 : Crédit Agricole, BNP Paribas et Arkéa complets sans nouveauté pertinente. Arkéa : data = 1 ancienne référence écartée, analyste = 0. Société Générale reste partielle sur la pagination data. BPCE n’a pas été interrogé.",
+  "note": "Contrôle du 19 septembre 2026 : Crédit Agricole, BNP Paribas et Arkéa complets sans nouveauté pertinente. Arkéa : data = 1 ancienne référence écartée, analyste = 0. Société Générale reste partielle sur la pagination data, incident inchangé. BPCE n’a pas été interrogé.",
   "seen_offers": {
     "bnp_paribas:!I_CT_CONSULT_1000": {
       "decision": "ECARTEE",
