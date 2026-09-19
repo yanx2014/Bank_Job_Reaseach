@@ -4768,3 +4768,15 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `03b681b1b98c4d7b073e6a65aaaff5d1aa01dee3`.
+
+
+## Contrôle LinkedIn — 19 septembre 2026 à 12 h 30
+
+- Mode : contrôle périodique des réponses et lot d’outreach autorisé de 12 h 30.
+- Accès fournisseur : session LinkedIn authentifiée lue en direct ; la boîte « Non lus » ne contient aucune réponse de campagne nouvelle, seulement des messages sponsorisés ou anciens hors campagne.
+- Revalidation ciblée : 7 fils FU1 exacts ne contiennent toujours que l’ouverture envoyée, sans réponse humaine ultérieure ; les 5 profils d’ouverture sont des relations de premier niveau avec l’action « Message » disponible.
+- Invitations : les 8 profils exacts admissibles affichent toujours « Se connecter » ; aucun état « En attente » ni relation existante n’a été observé.
+- Capacité : 12 messages dus pour une capacité de lot de 20 ; 8 invitations restent candidates, sous réserve du calcul exact de la fenêtre glissante de 24 heures.
+- Protection active inchangée : `AWAITING_REQUIRED_TOOL_CONFIRMATION`. Aucun texte saisi, aucun bouton d’envoi ou de connexion actionné, aucun message ni invitation envoyé.
+- Une expiration technique pendant la lecture en série des profils a été récupérée en une tentative, puis les huit profils ont été contrôlés.
+- Projection consolidée : commit `da8027da36cf06928fda41f79430e58da00038ee`.
