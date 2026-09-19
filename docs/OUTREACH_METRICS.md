@@ -4713,3 +4713,13 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `7d76acd8ef71a824aab0a9b7d41736a8d0b18dcf`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 10 h 04
+
+- Message `1a0b8b13d482979f` : alerte automatique CV-Library pour des postes de Cyber Security Trainee à Croydon.
+- Le message ne provient pas de l’alerte BPCE « Analyst ».
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `4f334ca6c92067c1957b309166744576b2f1f1eb`.
