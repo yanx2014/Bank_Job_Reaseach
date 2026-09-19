@@ -6191,3 +6191,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Clé d’idempotence : `gmail|outside_campaign|1a0b8e5991391db7|1a0b8e5991391db7`.
 - Sécurité : aucun lien éditorial ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
 - État consolidé : commit `4dade70878c0f0d982a890487272b8f0caf7ae43`.
+
+
+## Événement Gmail — 19 septembre 2026 à 11 h 07
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8eb471c0ce8b:message_added` ; message/fil `1a0b8eb471c0ce8b` ; historique source `9137351`.
+- Expéditeur vérifié : `Cleor <info@mkt.cleor.com>` ; objet : « Faites rayonner votre automne 🍂 ».
+- Décision : `HORS_CAMPAGNE` — newsletter commerciale de bijoux, étrangère à l’alerte BPCE « Analyst » et à la campagne bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9137423`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b8eb471c0ce8b|1a0b8eb471c0ce8b`.
+- Sécurité : aucun lien commercial, de compte ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
+- État consolidé : commit `a55618bed4303b72b548fd36bff9cf98a13825b5`.
