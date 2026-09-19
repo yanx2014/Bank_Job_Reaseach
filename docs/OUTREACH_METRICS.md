@@ -4686,3 +4686,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Protection active : `AWAITING_REQUIRED_TOOL_CONFIRMATION`. Le contrôle a précédé 09 h 30 ; aucun message saisi, aucun bouton d’envoi actionné et aucune invitation envoyée.
 - Projection consolidée : commit `84f6f11807f2e97f1bd6a690960ca51b86f3c150`.
 - État consolidé : commit `4cfd48d1a976a868b05fae73ddcbb5ecd8198d03`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 09 h 45
+
+- Message `1a0b8a01ef98aab3` : faux gain promotionnel usurpant Lidl pour un airfryer Silvercrest.
+- Expéditeur et lien non officiels ; classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué, message marqué comme lu et classement `SPAM` conservé.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `1f184edaed45b49fe99f7f47add09f42abfdda0f`.
