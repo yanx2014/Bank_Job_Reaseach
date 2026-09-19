@@ -6025,3 +6025,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `9b0070ff243edbfd58fb054f7daf16a2141f45ca`.
 - Métriques consolidées : commit `894d6d1be00c7aae133a87ec64e9fa927ecd0468`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T07:40:23+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b82dc126be5f6:message_added` — message et fil `1a0b82dc126be5f6` — observation `2026-09-19T05:40:08.733701Z` — historique source `9136296`.
+- Expéditeur réel : `Medium Daily Digest <noreply@medium.com>` ; objet : `The Boyfriend I Never Officially Had, and the Memories I Can’t Remove | Eki in Prism & Pen`.
+- Classement : `HORS_CAMPAGNE` ; digest éditorial automatique Medium, sans lien avec l’alerte emploi BPCE ni avec la campagne de prospection bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9136367`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b82dc126be5f6|1a0b82dc126be5f6`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `efdaf04f6df3a3d3879fa86ed1f157315bdf70b8`.
+- Métriques consolidées : commit `fc966d3da95c47665f27059da6fe2c3fd8b3dd4a`.
