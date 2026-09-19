@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9137748",
     "gmail_last_processed_message_id": "1a0b94bd2fb35544",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_2-9JAAAA",
-    "outlook_last_processed_received_at": "2026-09-19T08:52:50Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_2-9KAAAA",
+    "outlook_last_processed_received_at": "2026-09-19T19:04:35Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-18T13:10:20Z"
   },
@@ -31466,20 +31466,23 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-19T11:16:41+02:00",
+    "checked_at": "2026-09-19T22:31:22+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "policy_version": "2.0",
     "provider_pages_examined": {
       "inbox": 1,
+      "junk": 1,
       "sent": 1
     },
     "provider_rows_returned": {
-      "inbox": 100,
-      "sent": 100
+      "inbox": 15,
+      "junk": 15,
+      "sent": 15
     },
     "provider_page_crossed_previous_cursor": {
       "inbox": true,
+      "junk": true,
       "sent": true
     },
     "inbox_messages_after_cursor": 1,
@@ -31500,12 +31503,14 @@
     "external_messages_sent": 0,
     "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_2-9JAAAA",
-    "inbox_cursor_received_at": "2026-09-19T08:52:50Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_2-9KAAAA",
+    "inbox_cursor_received_at": "2026-09-19T19:04:35Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "sent_cursor_sent_at": "2026-09-18T13:10:20Z",
-    "result": "ONE_OUTSIDE_CAMPAIGN_INSEAD_AUTOMATED_APPLICATION_REMINDER_CLASSIFIED",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260919_111641"
+    "gmail_cross_channel_checked": true,
+    "gmail_new_human_campaign_replies": 0,
+    "result": "ONE_OUTSIDE_CAMPAIGN_REDDIT_DIGEST_CLASSIFIED",
+    "trace_id": "OUTLOOK_CLASSIFIER_20260919_223122"
   },
   "outlook_delivery_review_required": [
     {
@@ -31881,11 +31886,24 @@
       "outlook_category_applied": false,
       "reason": "Message automatisé de relance concernant une candidature à un programme INSEAD, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
       "sequence_effect": "NONE"
+    },
+    {
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_2-9KAAAA",
+      "received_at": "2026-09-19T19:04:35Z",
+      "sender": "Reddit <noreply@redditmail.com>",
+      "subject": "\"[Hiring] Remote Appointment Setters / Outreachers for Web Dev Agency (Pre-...)\"",
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-19T22:31:22+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Courrier indésirable",
+      "reason": "Notification Reddit automatisée présentant des offres génériques d’appointment setter et d’outreach, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sequence_effect": "NONE"
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-19T11:16:41+02:00",
-    "cursor_received_at": "2026-09-19T08:52:50Z",
+    "checked_at": "2026-09-19T22:31:22+02:00",
+    "cursor_received_at": "2026-09-19T19:04:35Z",
     "messages_after_cursor": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
@@ -31894,7 +31912,7 @@
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "result": "ONE_OUTSIDE_CAMPAIGN_INSEAD_AUTOMATED_APPLICATION_REMINDER_CLASSIFIED"
+    "result": "ONE_OUTSIDE_CAMPAIGN_REDDIT_DIGEST_CLASSIFIED"
   },
   "outlook_returns_processed": [
     {
@@ -47147,7 +47165,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-19T12:53:35+02:00",
+  "updated_at": "2026-09-19T22:31:22+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -49071,5 +49089,5 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-19T16:44:49+02:00"
+  "last_updated_at": "2026-09-19T22:31:22+02:00"
 }
