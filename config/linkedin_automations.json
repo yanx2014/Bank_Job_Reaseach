@@ -1,6 +1,6 @@
 {
-  "version": "2.4",
-  "updated_on": "2026-09-18",
+  "version": "2.5",
+  "updated_on": "2026-09-19",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "execution_amendment_file": "docs/FOLLOWUP_EXECUTION_AMENDMENT_2026-09-17.md",
   "execution_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
@@ -14,15 +14,70 @@
     "active_through": null,
     "scheduled_mode": "EXECUTE_VALIDATED_ACTIONS_IN_BATCHES_WHEN_TOOL_PERMITS",
     "interactive_mode": "SEND_CONFIRMED_BATCH_AFTER_LIVE_CHECKS",
-    "service_update_confirmed_at": "2026-09-17T14:47:29.589351Z",
+    "service_update_confirmed_at": "2026-09-19T07:45:29.948802Z",
     "service_update_status": "SUCCESS",
     "schedule_changed": true,
     "schedule_times": [
+      "00:30",
+      "04:30",
       "08:30",
       "09:30",
       "12:30",
+      "14:30",
+      "16:30",
+      "20:30"
+    ],
+    "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Europe/Paris:20260919T123000\nRRULE:FREQ=DAILY;BYHOUR=0,4,8,9,12,14,16,20;BYMINUTE=30;BYSECOND=0\nEND:VEVENT",
+    "timing_mode": "condition_watch",
+    "dispatch": "RESPONSE_CHECKS_AT_4_HOUR_SLOTS_PLUS_UNCHANGED_OUTREACH_BATCHES"
+  },
+  "response_monitoring": {
+    "amendment": "LINKEDIN_RESPONSES_EVERY_4_HOURS_2026_09_19",
+    "effective_on": "2026-09-19",
+    "channel": "linkedin",
+    "scope": "CAMPAIGN_REGISTRY_LINKEDIN_RESPONSES_ONLY",
+    "interval_hours": 4,
+    "timezone": "Europe/Paris",
+    "check_times": [
+      "00:30",
+      "04:30",
+      "08:30",
+      "12:30",
+      "16:30",
+      "20:30"
+    ],
+    "batch_only_times_without_general_inbox_scan": [
+      "09:30",
       "14:30"
-    ]
+    ],
+    "shared_response_and_outreach_times": [
+      "08:30",
+      "12:30"
+    ],
+    "night_read_classify_persist_only_times": [
+      "20:30",
+      "00:30",
+      "04:30"
+    ],
+    "outreach_batches_added": false,
+    "targeted_live_thread_check_before_each_send_still_required": true,
+    "gmail_outlook_schedules_unchanged": true,
+    "job_alerts_unchanged": true,
+    "existing_outreach_and_response_criteria_unchanged": true,
+    "existing_automation_reused": true,
+    "new_automation_created": false,
+    "durable_separate_linkedin_cursor_required": true,
+    "advance_cursor_only_after_complete_read_and_successful_persistence": true,
+    "deduplicate_by": [
+      "contact_id",
+      "channel",
+      "thread_id",
+      "message_id"
+    ],
+    "human_reply_stops_all_campaign_followups": true,
+    "already_handled_reply_must_not_trigger_another_reply": true,
+    "notifications": "SIGNIFICANT_NEW_REPLY_OR_ACTION_OR_NEW_CHANGED_BLOCKER_ONLY",
+    "priority_scope": "Overrides obsolete general LinkedIn reply-check cadence only. Existing outreach batches, quotas, templates, eligibility, cutoffs, cross-channel stops and mandatory pre-send checks remain applicable."
   },
   "invitation_rules": {
     "no_note": true,
@@ -152,7 +207,7 @@
     "configuration_update_confirmed": true,
     "live_linkedin_browser_tested_in_this_correction": false,
     "autonomous_send_end_to_end_verified": false,
-    "note": "Fixed invitation deadline removed by Yann on 2026-09-18. Live sends still require exact identity, duplicate, pending/connection and platform safety checks."
+    "note": "2026-09-19: general LinkedIn response monitoring changed to four-hour slots using the existing automation; service update confirmed. Existing outreach batches, criteria and cutoffs preserved. No live LinkedIn inbox or send test performed in this scheduling change."
   },
   "daily_cutoffs": {
     "timezone": "Europe/Paris",
