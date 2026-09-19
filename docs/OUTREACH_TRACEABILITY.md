@@ -6249,3 +6249,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_PROMOTIONS`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9137790`.
 - Clé d’idempotence : `gmail|outside_campaign|1a0b94ab3484c8ed|1a0b94ab3484c8ed`.
 - Sécurité : aucun lien promotionnel, de compte, de préférences ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
+
+
+## Événement Gmail — 2026-09-19T12:53:35+02:00
+
+- Événement : `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b94bd2fb35544:message_added` ; message/fil `1a0b94bd2fb35544` ; observation `2026-09-19T10:52:36.754930Z` ; historique source `9137748`.
+- Expéditeur réel vérifié : `PAIR Finance <service-client@pair-finance.fr>` ; Return-Path sur `ses.pair-finance.fr` ; objet : « Procédure de recouvrement en cours pour le compte de Klarna ».
+- Authentification : DKIM, SPF et DMARC valides pour `pair-finance.fr` ; acheminement Amazon SES cohérent. Cela authentifie le domaine, pas la validité de la créance.
+- Contenu : demande de règlement de 78,09 € au titre d’une facture Klarna de 2023, dossier `101001220587584`, avec lien de paiement et coordonnées bancaires.
+- Décision campagne : `HORS_CAMPAGNE` avec `MANUAL_ATTENTION_REQUIRED`.
+- Action vérifiée : ajout de `Campagne/Hors campagne` ; libellés finaux `UNREAD`, `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `SPAM` ; historique post-action `9137825`. Le statut non lu et le classement Spam sont conservés pour éviter de masquer ou de légitimer automatiquement la demande.
+- Clé d’idempotence : `gmail|outside_campaign_manual_attention|1a0b94bd2fb35544|1a0b94bd2fb35544`.
+- Sécurité : aucun lien ouvert, aucun paiement, aucune réponse, aucun transfert et aucun effet sur les séquences de campagne.
