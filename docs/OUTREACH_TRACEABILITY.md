@@ -6003,3 +6003,14 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `3fd0b8b16a66a760cb1b46af1f32ff15a88f7c26`.
 - Métriques consolidées : commit `4eaddc90316a0acde330d5558e7388aa352ee999`.
+
+## Contrôle Gmail hors campagne — 2026-09-19T07:04:51+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b80d57d2fd577:message_added` — message et fil `1a0b80d57d2fd577` — observation `2026-09-19T05:04:44.314198Z` — historique source `9136061`.
+- Expéditeur réel : `Lumosity <info@notifications.lumosity.com>` ; objet : `Your Daily Training Reminder`.
+- Classement : `HORS_CAMPAGNE` ; rappel automatique d’entraînement Lumosity, sans lien avec l’alerte emploi BPCE ni avec la campagne de prospection bancaire.
+- Action vérifiée : ajout de `Campagne/Hors campagne` et retrait de `UNREAD` ; libellés finaux `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `INBOX` ; historique post-action `9136140`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b80d57d2fd577|1a0b80d57d2fd577`.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `b3270097a570cfecd9dc6ba45efab829c6ff6ccb`.
+- Métriques consolidées : commit `3ef9453af33c44b9b1ea3fda49a659f38a28f3a9`.
