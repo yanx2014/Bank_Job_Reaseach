@@ -4732,3 +4732,12 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu ; le classement Gmail `SPAM` est conservé.
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `509d3eb55be3564c0f0cbc63d512ca32906ba1ac`.
+
+
+## Contrôle Gmail — 19 septembre 2026 à 11 h 01
+
+- Message `1a0b8e5991391db7` : newsletter Invest Malin sur les revenus additionnels d’une conciergerie immobilière.
+- Classification : `HORS_CAMPAGNE`.
+- Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué et message marqué comme lu.
+- Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
+- État consolidé : commit `4dade70878c0f0d982a890487272b8f0caf7ae43`.
