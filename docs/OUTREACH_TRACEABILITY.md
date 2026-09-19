@@ -6036,3 +6036,15 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Aucun lien ouvert, aucune séquence modifiée, aucune file créée et aucun message sortant.
 - État consolidé : commit `efdaf04f6df3a3d3879fa86ed1f157315bdf70b8`.
 - Métriques consolidées : commit `fc966d3da95c47665f27059da6fe2c3fd8b3dd4a`.
+
+
+## Contrôle Gmail hors campagne — 2026-09-19T08:06:06+02:00
+
+- Événement `gmail:link_6a86ae1c16c481918a0c22b018cbab07:1a0b8454628f4624:message_added` — message et fil `1a0b8454628f4624` — observation `2026-09-19T06:05:50.001962Z` — historique source `9136403`.
+- Expéditeur réel : `Jean & Jody <momentum@libertywebi.com>` ; objet : `on recherche encore 10 motivés`.
+- Classement : `HORS_CAMPAGNE` ; message promotionnel Momentum proposant un accompagnement commercial pour lancer un business en ligne, sans lien avec l’alerte emploi BPCE ni avec la campagne bancaire.
+- Action vérifiée : libellé `Campagne/Hors campagne` ajouté et `UNREAD` retiré ; classement `SPAM` conservé. Libellés finaux : `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `SPAM` ; historique après action `9136424`.
+- Clé d’idempotence : `gmail|outside_campaign|1a0b8454628f4624|1a0b8454628f4624`.
+- Sécurité : aucun lien commercial, de prise de rendez-vous ou de désabonnement ouvert ; aucune action sortante et aucun envoi.
+- État consolidé : commit `4928af5597739247840a9f168a8531df6747a5b5`.
+- Métriques consolidées : commit `201a2c8eab4e8c94a208246e551baa554e4b0201`.
