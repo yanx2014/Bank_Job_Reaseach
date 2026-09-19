@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T05:28:45.000Z",
+      "checked_at": "2026-09-19T06:38:17.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -62,16 +62,16 @@
       "cursor": {
         "resume_query": "data",
         "resume_page": 2,
-        "reason": "La première page data affiche les références connues mais la page 2 perd le mot-clé et ne restitue pas une liste filtrée fiable."
+        "reason": "La première page data affiche les références connues mais le passage à la page 2 conserve un mot-clé stale (« analyste ») et ne restitue pas une liste data fiable."
       },
       "last_blocker": {
         "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-19T05:28:45.000Z",
+        "last_seen_at": "2026-09-19T06:38:17.000Z",
         "attempts": 1,
         "scope": "data affiche 11 résultats ; première page vérifiable, page 2 non fiable. analyste = 3 références connues ; Analyst = 0."
       },
-      "checked_at": "2026-09-19T05:28:45.000Z",
+      "checked_at": "2026-09-19T06:38:17.000Z",
       "query_counts": {
         "data": 11,
         "analyste": 3,
@@ -85,7 +85,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-19T05:28:45.000Z",
+      "checked_at": "2026-09-19T06:38:17.000Z",
       "query_counts": {
         "data": 8,
         "analyste": 7
@@ -94,27 +94,27 @@
       "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "OFFICIAL_ENGINE_PARTIAL_ANALYSTE_FILTER_FAILURE",
+      "status": "OFFICIAL_ENGINE_PARTIAL_DATA_FILTER_FAILURE",
       "checked_on": "2026-09-19",
       "filtered_run_complete": false,
       "cursor": {
-        "resume_query": "analyste",
+        "resume_query": "data",
         "resume_stage": "reapply_contract_and_region",
-        "reason": "Le filtre requis disparaît pendant la sélection ; deux essais techniques effectués."
+        "reason": "Deux essais techniques effectués : disparition de l'option régionale, puis erreur 500."
       },
       "last_blocker": {
         "code": "FILTER_REAPPLICATION_TECHNICAL_FAILURE",
         "first_seen_at": "2026-09-19T00:20:14.000Z",
-        "last_seen_at": "2026-09-19T05:28:45.000Z",
+        "last_seen_at": "2026-09-19T06:38:17.000Z",
         "attempts": 2,
-        "scope": "data complet (1 référence connue) ; analyste incomplet car CDI puis Ile de France disparaissent pendant la sélection."
+        "scope": "analyste complet (0 offre) ; data incomplet après disparition du filtre régional puis erreur 500."
       },
-      "checked_at": "2026-09-19T05:28:45.000Z",
+      "checked_at": "2026-09-19T06:38:17.000Z",
       "query_counts": {
-        "data": 1,
-        "analyste": null
+        "data": null,
+        "analyste": 0
       },
-      "filter_evidence": "Recherche data achevée avec CDI et Île-de-France : une offre ancienne déjà écartée (9008). Recherche analyste non validée : l'option CDI puis l'option Ile de France ont disparu au moment de la sélection lors de deux reprises techniques."
+      "filter_evidence": "analyste achevé avec CDI et Île-de-France : 0 offre. data non validé : l'option Ile de France a disparu à la sélection au premier essai ; le second essai a renvoyé une erreur serveur 500."
     }
   },
   "offers": {
@@ -379,10 +379,10 @@
       "resolution_notification_produced": true,
       "reopened_at": "2026-09-19T04:14:36.000Z",
       "recurrence_count": 6,
-      "recurrence_note": "La portée a changé : data a abouti avec CDI et Ile de France (1 offre ancienne déjà écartée), mais analyste reste incomplet ; CDI puis Ile de France ont disparu pendant la sélection sur deux reprises techniques.",
+      "recurrence_note": "La portée a changé : analyste a abouti avec CDI et Ile de France (0 offre), mais data reste incomplet ; l'option régionale a disparu au premier essai et le second a renvoyé une erreur serveur 500.",
       "last_resolution_at": "2026-09-19T03:41:24.000Z",
       "resolution_count": 4,
-      "last_seen_at": "2026-09-19T05:28:45.000Z"
+      "last_seen_at": "2026-09-19T06:38:17.000Z"
     },
     "societe_generale:ANALYSTE_RESULTS_NOT_RENDERED": {
       "reported_on": "2026-09-18",
@@ -408,18 +408,18 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-19T05:28:45.000Z",
+      "last_seen_at": "2026-09-19T06:38:17.000Z",
       "last_changed_on": "2026-09-18",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
-      "note": "data affiche toujours 11 résultats, mais la page 2 perd le mot-clé et reste non fiable ; incident inchangé."
+      "note": "data affiche toujours 11 résultats, mais la page 2 conserve un mot-clé stale et reste non fiable ; incident inchangé."
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-19-0728",
+    "id": "watch-2026-09-19-0838",
     "date": "2026-09-19",
-    "completed_at": "2026-09-19T05:28:45.000Z",
-    "coverage": "PARTIAL_SOCIETE_GENERALE_PAGINATION_AND_ARKEA_ANALYSTE_FILTER_FAILURE",
+    "completed_at": "2026-09-19T06:38:17.000Z",
+    "coverage": "PARTIAL_SOCIETE_GENERALE_PAGINATION_AND_ARKEA_DATA_FILTER_FAILURE",
     "new_offers": 0,
     "new_rejected_offers": 0,
     "existing_matches_reconfirmed": 1,
@@ -433,7 +433,7 @@
     ],
     "bpce_polled": false
   },
-  "note": "Contrôle du 19 septembre 2026 : Crédit Agricole et BNP Paribas complets sans nouveauté pertinente. Société Générale reste partielle sur la pagination data. Chez Arkéa, data est complet (1 ancienne référence écartée), mais analyste reste partiel après disparition des filtres requis sur deux reprises. BPCE n’a pas été interrogé.",
+  "note": "Contrôle du 19 septembre 2026 : Crédit Agricole et BNP Paribas complets sans nouveauté pertinente. Société Générale reste partielle sur la pagination data. Chez Arkéa, analyste est complet (0 offre), mais data reste partiel après disparition du filtre régional puis erreur 500. BPCE n’a pas été interrogé.",
   "seen_offers": {
     "bnp_paribas:!I_CT_CONSULT_1000": {
       "decision": "ECARTEE",
