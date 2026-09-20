@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9137748",
     "gmail_last_processed_message_id": "1a0b94bd2fb35544",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wdAAAA",
-    "outlook_last_processed_received_at": "2026-09-20T01:06:31Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29weAAAA",
+    "outlook_last_processed_received_at": "2026-09-20T06:17:09Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-18T13:10:20Z"
   },
@@ -31466,7 +31466,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-20T03:49:12+02:00",
+    "checked_at": "2026-09-20T08:18:00+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "policy_version": "2.0",
@@ -31491,8 +31491,8 @@
     "external_messages_sent": 0,
     "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wdAAAA",
-    "inbox_cursor_received_at": "2026-09-20T01:06:31Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29weAAAA",
+    "inbox_cursor_received_at": "2026-09-20T06:17:09Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "sent_cursor_sent_at": "2026-09-18T13:10:20Z",
     "gmail_cross_channel_checked": true
@@ -31897,11 +31897,24 @@
       "source_folder": "Boîte de réception",
       "reason": "Facture automatique IONOS relative à des contrats d’hébergement, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
       "sequence_effect": "NONE"
+    },
+    {
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29weAAAA",
+      "received_at": "2026-09-20T06:17:09Z",
+      "sender": "BPCE Mobilité <nepasrepondre@m.recrutement.bpce.fr>",
+      "subject": "Vos nouvelles offres BPCE",
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-20T08:18:00+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Alerte emploi automatique BPCE Mobilité, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sequence_effect": "NONE"
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-20T03:49:12+02:00",
-    "cursor_received_at": "2026-09-20T01:06:31Z",
+    "checked_at": "2026-09-20T08:18:00+02:00",
+    "cursor_received_at": "2026-09-20T06:17:09Z",
     "messages_after_cursor": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
@@ -32798,10 +32811,21 @@
       "sequence_effect": "NONE",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wdAAAA",
       "subject": "Votre facture 312100640776 datée du 20/09/2026"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-20T08:18:00+02:00",
+      "proof": "Alerte emploi automatique BPCE Mobilité; notification de recherche d’emploi sans lien avec une réponse d’un contact de la campagne.",
+      "received_at": "2026-09-20T06:17:09Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29weAAAA",
+      "sender": "BPCE Mobilité <nepasrepondre@m.recrutement.bpce.fr>",
+      "sequence_effect": "NONE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29weAAAA",
+      "subject": "Vos nouvelles offres BPCE"
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-20T03:49:12+02:00",
+    "checked_at": "2026-09-20T08:18:00+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -47174,7 +47198,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-20T03:49:12+02:00",
+  "updated_at": "2026-09-20T08:18:00+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -49098,5 +49122,5 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-20T03:49:12+02:00"
+  "last_updated_at": "2026-09-20T08:18:00+02:00"
 }
