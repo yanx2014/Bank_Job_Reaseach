@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9137748",
     "gmail_last_processed_message_id": "1a0b94bd2fb35544",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_2-9KAAAA",
-    "outlook_last_processed_received_at": "2026-09-19T19:04:35Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wdAAAA",
+    "outlook_last_processed_received_at": "2026-09-20T01:06:31Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-18T13:10:20Z"
   },
@@ -31466,25 +31466,13 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-19T22:31:22+02:00",
+    "checked_at": "2026-09-20T03:49:12+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "policy_version": "2.0",
-    "provider_pages_examined": {
-      "inbox": 1,
-      "junk": 1,
-      "sent": 1
-    },
-    "provider_rows_returned": {
-      "inbox": 15,
-      "junk": 15,
-      "sent": 15
-    },
-    "provider_page_crossed_previous_cursor": {
-      "inbox": true,
-      "junk": true,
-      "sent": true
-    },
+    "provider_pages_examined": 3,
+    "provider_rows_returned": 9,
+    "provider_page_crossed_previous_cursor": true,
     "inbox_messages_after_cursor": 1,
     "sent_messages_after_cursor": 0,
     "classified": 1,
@@ -31503,14 +31491,11 @@
     "external_messages_sent": 0,
     "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_2-9KAAAA",
-    "inbox_cursor_received_at": "2026-09-19T19:04:35Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wdAAAA",
+    "inbox_cursor_received_at": "2026-09-20T01:06:31Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "sent_cursor_sent_at": "2026-09-18T13:10:20Z",
-    "gmail_cross_channel_checked": true,
-    "gmail_new_human_campaign_replies": 0,
-    "result": "ONE_OUTSIDE_CAMPAIGN_REDDIT_DIGEST_CLASSIFIED",
-    "trace_id": "OUTLOOK_CLASSIFIER_20260919_223122"
+    "gmail_cross_channel_checked": true
   },
   "outlook_delivery_review_required": [
     {
@@ -31899,11 +31884,24 @@
       "source_folder": "Courrier indésirable",
       "reason": "Notification Reddit automatisée présentant des offres génériques d’appointment setter et d’outreach, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
       "sequence_effect": "NONE"
+    },
+    {
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wdAAAA",
+      "received_at": "2026-09-20T01:06:31Z",
+      "sender": "IONOS <noreply@ionos.fr>",
+      "subject": "Votre facture 312100640776 datée du 20/09/2026",
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-20T03:49:12+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Facture automatique IONOS relative à des contrats d’hébergement, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sequence_effect": "NONE"
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-19T22:31:22+02:00",
-    "cursor_received_at": "2026-09-19T19:04:35Z",
+    "checked_at": "2026-09-20T03:49:12+02:00",
+    "cursor_received_at": "2026-09-20T01:06:31Z",
     "messages_after_cursor": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
@@ -31912,7 +31910,7 @@
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "result": "ONE_OUTSIDE_CAMPAIGN_REDDIT_DIGEST_CLASSIFIED"
+    "result": "CLASSIFIED_OUTSIDE_CAMPAIGN_CURSOR_ADVANCED"
   },
   "outlook_returns_processed": [
     {
@@ -32789,10 +32787,21 @@
       "sequence_effect": "NONE",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wcAAAA",
       "subject": "Vos nouvelles offres BPCE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-20T03:49:12+02:00",
+      "proof": "Facture automatique IONOS relative à des contrats d’hébergement, sans lien avec une réponse de contact de la campagne.",
+      "received_at": "2026-09-20T01:06:31Z",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wdAAAA",
+      "sender": "IONOS <noreply@ionos.fr>",
+      "sequence_effect": "NONE",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_29wdAAAA",
+      "subject": "Votre facture 312100640776 datée du 20/09/2026"
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-19T11:16:41+02:00",
+    "checked_at": "2026-09-20T03:49:12+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -32804,9 +32813,9 @@
     "messages_examined": 0,
     "new_sent_messages_after_cursor": 0,
     "provider_pages_examined": 1,
-    "provider_rows_returned": 100,
+    "provider_rows_returned": 3,
     "provider_page_crossed_previous_cursor": true,
-    "result": "NO_NEW_SENT_MESSAGES_AFTER_DISTINCT_CURSOR",
+    "result": "NO_NEW_SENT_MESSAGES_AFTER_CURSOR",
     "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260919_111641"
   },
   "pending_email2_fallbacks": [
@@ -47165,7 +47174,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-19T22:31:22+02:00",
+  "updated_at": "2026-09-20T03:49:12+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -49089,5 +49098,5 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-19T22:31:22+02:00"
+  "last_updated_at": "2026-09-20T03:49:12+02:00"
 }
