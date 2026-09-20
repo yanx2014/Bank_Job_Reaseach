@@ -44,11 +44,11 @@
     },
     "credit_agricole": {
       "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
-      "checked_on": "2026-09-20",
+      "checked_on": "2026-09-21",
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-20T19:11:46.000Z",
+      "checked_at": "2026-09-20T23:23:01.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -57,7 +57,7 @@
     },
     "societe_generale": {
       "status": "OFFICIAL_ENGINE_PARTIAL_DATA_COUNT_MISMATCH",
-      "checked_on": "2026-09-20",
+      "checked_on": "2026-09-21",
       "filtered_run_complete": false,
       "cursor": {
         "resume_query": "data",
@@ -67,11 +67,11 @@
       "last_blocker": {
         "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-20T19:11:46.000Z",
+        "last_seen_at": "2026-09-20T23:23:01.000Z",
         "attempts": 2,
         "scope": "data annonce 11 offres ; 10 références uniques sont rendues sur les pages 1 et 2. Une référence annoncée reste non rendue."
       },
-      "checked_at": "2026-09-20T19:11:46.000Z",
+      "checked_at": "2026-09-20T23:23:01.000Z",
       "query_counts": {
         "data_announced": 11,
         "data_rendered_unique": 10,
@@ -82,31 +82,54 @@
       "filter_evidence": "CDI/Permanent contract et France vérifiés. data, analyste et Analyst soumis séparément ; aucune nouvelle référence rendue."
     },
     "bnp_paribas": {
-      "status": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE_NO_NEW_MATCH",
-      "checked_on": "2026-09-20",
-      "filtered_run_complete": true,
-      "cursor": null,
-      "last_blocker": null,
-      "checked_at": "2026-09-20T19:11:46.000Z",
+      "status": "OFFICIAL_ENGINE_PARTIAL_REGION_POSTQUALIFIED_NO_NEW_MATCH",
+      "checked_on": "2026-09-21",
+      "filtered_run_complete": false,
+      "cursor": {
+        "resume_query": "data_then_analyste",
+        "resume_stage": "reapply_ile_de_france_filter",
+        "reason": "Le filtre CDI a été vérifié, mais le sélecteur régional n’a pas permis de conserver Île-de-France. Recherche de secours CDI + France, puis qualification des villes : data = 7 en France dont 6 en Île-de-France ; analyste = 8 en France dont 7 en Île-de-France."
+      },
+      "last_blocker": {
+        "code": "REGION_FILTER_REAPPLICATION_FAILED",
+        "first_seen_at": "2026-09-20T23:23:01.000Z",
+        "last_seen_at": "2026-09-20T23:23:01.000Z",
+        "attempts": 2,
+        "scope": "Le filtre Île-de-France n’a pas pu être réappliqué. Les résultats CDI France ont été post-qualifiés par localisation ; aucune nouvelle référence francilienne, mais la reproduction exacte reste partielle."
+      },
+      "checked_at": "2026-09-20T23:23:01.000Z",
       "query_counts": {
         "data": 6,
-        "analyste": 7
+        "analyste": 7,
+        "data_france": 7,
+        "analyste_france": 8
       },
-      "filter_evidence": "CDI, France et Île-de-France vérifiés dans l’interface ; data = 6 et analyste = 7. Aucune nouvelle référence ; les cases métier et expérience restent non confirmées.",
+      "filter_evidence": "CDI et France vérifiés dans l’interface. Île-de-France qualifiée sur chaque carte (data = 6, analyste = 7) après échec du filtre régional ; aucune nouvelle référence francilienne. Les cases métier et expérience restent non confirmées.",
       "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
-      "checked_on": "2026-09-20",
-      "filtered_run_complete": true,
-      "cursor": null,
-      "last_blocker": null,
-      "checked_at": "2026-09-20T19:11:46.000Z",
+      "status": "OFFICIAL_ENGINE_PARTIAL_ANALYSTE_CONTRACT_FILTER_FAILURE",
+      "checked_on": "2026-09-21",
+      "filtered_run_complete": false,
+      "cursor": {
+        "resume_query": "analyste",
+        "resume_stage": "reapply_cdi_and_ile_de_france",
+        "reason": "data a abouti avec CDI et Île-de-France (ancienne référence 9008). Pour analyste, le filtre CDI n’a pas conservé son état après deux essais."
+      },
+      "last_blocker": {
+        "code": "ANALYSTE_CONTRACT_SELECTION_NOT_PERSISTED",
+        "first_seen_at": "2026-09-20T23:23:01.000Z",
+        "last_seen_at": "2026-09-20T23:23:01.000Z",
+        "attempts": 2,
+        "scope": "La recherche data est complète ; la recherche analyste reste à reprendre avec CDI et Île-de-France."
+      },
+      "checked_at": "2026-09-20T23:23:01.000Z",
       "query_counts": {
         "data": 1,
-        "analyste": 0
+        "analyste": null,
+        "analyste_last_complete": 0
       },
-      "filter_evidence": "Moteur officiel : data = 1 offre ancienne déjà écartée (9008) avec CDI et Île-de-France ; analyste = 0 résultat avec CDI et Île-de-France."
+      "filter_evidence": "Moteur officiel : data = 1 offre ancienne déjà écartée (9008) avec CDI et Île-de-France. analyste incomplet : CDI n’a pas conservé son état après deux essais."
     }
   },
   "offers": {
@@ -416,7 +439,7 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-20T19:11:46.000Z",
+      "last_seen_at": "2026-09-20T23:23:01.000Z",
       "last_changed_on": "2026-09-20",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
@@ -478,18 +501,18 @@
       "reported_on": "2026-09-20",
       "channel": "automation_chat",
       "repeat_only_if_changed": true,
-      "status": "RESOLVED",
+      "status": "ACTIVE",
       "first_seen_at": "2026-09-19T23:18:36.000Z",
-      "last_seen_at": "2026-09-20T07:15:19.000Z",
-      "last_changed_on": "2026-09-20",
-      "notification_produced": true,
+      "last_seen_at": "2026-09-20T23:23:01.000Z",
+      "last_changed_on": "2026-09-21",
+      "notification_produced": false,
       "chat_receipt_confirmed": false,
-      "note": "Portée réduite : data a abouti avec CDI et Île-de-France (ancienne référence 9008). analyste reste à reprendre : CDI a disparu avant la soumission puis l'option n'a pas été restituée au second essai.",
-      "recurrence_count": 1,
-      "resolved_on": "2026-09-20",
-      "last_resolution_at": "2026-09-20T07:15:19.000Z",
-      "resolution_note": "La recherche analyste a abouti avec CDI et Île-de-France et ne renvoie aucun résultat ; le blocage de contrat est résolu.",
-      "resolution_notification_produced": true
+      "note": "La recherche data a abouti avec CDI et Île-de-France (ancienne référence 9008). La recherche analyste reste à reprendre : le filtre CDI n’a pas conservé son état après deux essais.",
+      "recurrence_count": 2,
+      "resolution_notification_produced": true,
+      "reactivated_at": "2026-09-20T23:23:01.000Z",
+      "current_notification_status": "PREPARED",
+      "current_notification_prepared_at": "2026-09-20T23:23:01.000Z"
     },
     "arkea:DATA_LOCATION_SELECTION_NOT_PERSISTED": {
       "reported_on": "2026-09-20",
@@ -506,25 +529,44 @@
       "last_resolution_at": "2026-09-20T11:37:57.000Z",
       "resolution_note": "La recherche data a abouti avec CDI et Île-de-France et retrouve uniquement l’ancienne référence 9008.",
       "resolution_notification_produced": true
+    },
+    "bnp_paribas:REGION_FILTER_REAPPLICATION_FAILED": {
+      "reported_on": "2026-09-21",
+      "channel": "automation_chat",
+      "repeat_only_if_changed": true,
+      "status": "ACTIVE",
+      "first_seen_at": "2026-09-20T23:23:01.000Z",
+      "last_seen_at": "2026-09-20T23:23:01.000Z",
+      "last_changed_on": "2026-09-21",
+      "notification_prepared": true,
+      "notification_prepared_at": "2026-09-20T23:23:01.000Z",
+      "notification_produced": false,
+      "chat_receipt_confirmed": false,
+      "note": "Le filtre CDI est confirmé, mais Île-de-France n’a pas pu être conservé après deux essais. Contrôle de secours sur CDI + France, puis qualification des localisations : 6 résultats data et 7 analyste en Île-de-France, sans nouvelle référence."
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-20-2111",
-    "date": "2026-09-20",
-    "completed_at": "2026-09-20T19:11:46.000Z",
-    "coverage": "PARTIAL_SOCIETE_GENERALE_DATA_COUNT_MISMATCH",
+    "id": "watch-2026-09-21-0123",
+    "date": "2026-09-21",
+    "completed_at": "2026-09-20T23:23:01.000Z",
+    "coverage": "PARTIAL_SG_DATA_COUNT_MISMATCH_BNP_REGION_FILTER_ARKEA_ANALYSTE_FILTER",
     "new_offers": 0,
     "new_rejected_offers": 0,
     "existing_matches_reconfirmed": 0,
-    "new_blockers": 0,
-    "changed_blockers": [],
+    "new_blockers": 2,
+    "changed_blockers": [
+      "bnp_paribas:REGION_FILTER_REAPPLICATION_FAILED:NEW",
+      "arkea:CONTRACT_SELECTION_NOT_PERSISTED:REOPENED"
+    ],
     "resolved_blockers": [],
     "persistent_blockers": [
-      "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT"
+      "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT",
+      "bnp_paribas:REGION_FILTER_REAPPLICATION_FAILED",
+      "arkea:CONTRACT_SELECTION_NOT_PERSISTED"
     ],
     "bpce_polled": false
   },
-  "note": "Contrôle du 20/09/2026 à 21:11 (Europe/Paris) : aucune nouvelle offre pertinente. CA, BNP et Arkéa complets ; décalage SG data inchangé (11 annoncées, 10 rendues). BPCE non interrogé.",
+  "note": "Contrôle du 21/09/2026 à 01:23 (Europe/Paris) : aucune nouvelle offre pertinente. CA complet ; SG conserve son décalage data (11 annoncées, 10 rendues). BNP est post-qualifié Île-de-France après échec du filtre régional ; Arkéa data est complet et analyste reste à reprendre après échec du filtre CDI. BPCE non interrogé.",
   "seen_offers": {
     "bnp_paribas:!I_CT_CONSULT_1000": {
       "decision": "ECARTEE",
