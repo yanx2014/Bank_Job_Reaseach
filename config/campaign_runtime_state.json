@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9137748",
     "gmail_last_processed_message_id": "1a0b94bd2fb35544",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiEAAAA",
-    "outlook_last_processed_received_at": "2026-09-20T14:19:54Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiFAAAA",
+    "outlook_last_processed_received_at": "2026-09-20T16:11:03Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-18T13:10:20Z"
   },
@@ -31469,12 +31469,12 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-20T16:43:07+02:00",
+    "checked_at": "2026-09-20T19:14:55+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "policy_version": "2.0",
     "provider_pages_examined": 3,
-    "provider_rows_returned": 3,
+    "provider_rows_returned": 7,
     "provider_page_crossed_previous_cursor": true,
     "inbox_messages_after_cursor": 1,
     "sent_messages_after_cursor": 0,
@@ -31494,11 +31494,12 @@
     "external_messages_sent": 0,
     "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiEAAAA",
-    "inbox_cursor_received_at": "2026-09-20T14:19:54Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiFAAAA",
+    "inbox_cursor_received_at": "2026-09-20T16:11:03Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "sent_cursor_sent_at": "2026-09-18T13:10:20Z",
-    "gmail_cross_channel_checked": true
+    "gmail_cross_channel_checked": true,
+    "after_absolute_outbound_cutoff": true
   },
   "outlook_delivery_review_required": [
     {
@@ -31925,6 +31926,19 @@
       "outlook_category_applied": false,
       "source_folder": "Boîte de réception",
       "reason": "Newsletter éditoriale Tekkit automatisée, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sequence_effect": "NONE"
+    },
+    {
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiFAAAA",
+      "received_at": "2026-09-20T16:11:03Z",
+      "sender": "edX Team <news@sfmc.edx.org>",
+      "subject": "Build the skills to lead your industry",
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-20T19:14:55+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Newsletter promotionnelle automatisée edX sur des formations, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
       "sequence_effect": "NONE"
     }
   ],
@@ -32841,7 +32855,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-20T16:43:07+02:00",
+    "checked_at": "2026-09-20T19:14:55+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -32855,7 +32869,7 @@
     "provider_pages_examined": 1,
     "provider_rows_returned": 0,
     "provider_page_crossed_previous_cursor": false,
-    "result": "NO_SENT_MESSAGES_TODAY_CURSOR_UNCHANGED",
+    "result": "NO_NEW_SENT_MESSAGES_AFTER_CURSOR",
     "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260919_111641"
   },
   "pending_email2_fallbacks": [
@@ -49138,5 +49152,5 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-20T16:43:07+02:00"
+  "last_updated_at": "2026-09-20T19:14:55+02:00"
 }
