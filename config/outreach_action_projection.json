@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-20T00:32:21+02:00",
+  "as_of": "2026-09-20T04:29:59+02:00",
   "reconciliation_status": "LIVE_RECONCILED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
   "linkedin": {
     "due_fu1": [
@@ -328,9 +328,9 @@
       "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION_AND_EXACT_ROLLING_QUOTA_RECHECK"
     },
     "current_control": {
-      "checked_at": "2026-09-20T00:32:21+02:00",
-      "scheduled_slot": "00:30",
-      "slot": "00:30_REPLY_CHECK_ONLY",
+      "checked_at": "2026-09-20T04:29:59+02:00",
+      "scheduled_slot": "04:30",
+      "slot": "04:30_REPLY_CHECK_ONLY",
       "mode": "PERIODIC_REPLY_CHECK_STRICT_NO_SEND",
       "batch_window_started": false,
       "authenticated": true,
@@ -343,7 +343,9 @@
       "new_campaign_acceptances": 0,
       "new_human_replies": 0,
       "unread_campaign_messages": 0,
-      "unread_messages_visible": 0,
+      "unread_messages_visible": 10,
+      "unread_non_campaign_or_sponsored_visible": 10,
+      "sponsored_or_old_unread_excluded": true,
       "due_message_stock_carried_forward": 12,
       "invitation_candidate_stock_carried_forward": 8,
       "cutoff_state": "STRICT_NO_SEND_NIGHT_CONTROL",
@@ -354,7 +356,7 @@
       "messages_typed": false,
       "send_buttons_clicked": false,
       "technical_recovery_attempts": 0,
-      "evidence_scope": "Authenticated LinkedIn unread view showed no unread messages. The regular inbox timeline showed only a sponsored Studi conversation dated 19 September, followed by campaign conversations dated 16 September or earlier whose latest visible messages were authored by Yann. No campaign reply arrived after the 20:30 control. This 00:30 slot was strictly read-only."
+      "evidence_scope": "Authenticated LinkedIn unread view contained only sponsored/LinkedIn system items and one old non-campaign conversation, all dated 16 September or earlier. The regular inbox timeline showed only a sponsored Studi conversation dated 19 September, followed by campaign conversations dated 16 September or earlier whose latest visible messages were authored by Yann. No campaign reply arrived after the 00:30 control. This 04:30 slot was strictly read-only."
     }
   },
   "email": {
