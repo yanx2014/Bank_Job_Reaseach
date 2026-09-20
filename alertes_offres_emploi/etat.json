@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-20T11:37:57.000Z",
+      "checked_at": "2026-09-20T15:54:16.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -67,11 +67,11 @@
       "last_blocker": {
         "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-20T11:37:57.000Z",
+        "last_seen_at": "2026-09-20T15:54:16.000Z",
         "attempts": 2,
         "scope": "data annonce 11 offres ; 10 références uniques sont rendues sur les pages 1 et 2. Une référence annoncée reste non rendue."
       },
-      "checked_at": "2026-09-20T11:37:57.000Z",
+      "checked_at": "2026-09-20T15:54:16.000Z",
       "query_counts": {
         "data_announced": 11,
         "data_rendered_unique": 10,
@@ -87,7 +87,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-20T11:37:57.000Z",
+      "checked_at": "2026-09-20T15:54:16.000Z",
       "query_counts": {
         "data": 6,
         "analyste": 7
@@ -96,27 +96,17 @@
       "exact_hidden_filters_status": "NON_CONFIRMEE"
     },
     "arkea": {
-      "status": "OFFICIAL_ENGINE_PARTIAL_ANALYSTE_LOCATION_SELECTION",
+      "status": "OFFICIAL_ENGINE_FILTERS_COMPLETE_NO_NEW_MATCH",
       "checked_on": "2026-09-20",
-      "filtered_run_complete": false,
-      "cursor": {
-        "resume_query": "analyste",
-        "resume_stage": "select_ile_de_france",
-        "reason": "data a abouti avec CDI et Île-de-France (1 ancienne référence 9008). Pour analyste, CDI a été sélectionné mais le menu de localisation n’a pas restitué Île-de-France lors du second essai."
-      },
-      "last_blocker": {
-        "code": "ANALYSTE_LOCATION_SELECTION_FAILED",
-        "first_seen_at": "2026-09-19T19:53:42.000Z",
-        "last_seen_at": "2026-09-20T11:37:57.000Z",
-        "attempts": 2,
-        "scope": "La recherche data est complète (ancienne référence 9008) ; analyste reste à reprendre au filtre Île-de-France."
-      },
-      "checked_at": "2026-09-20T11:37:57.000Z",
+      "filtered_run_complete": true,
+      "cursor": null,
+      "last_blocker": null,
+      "checked_at": "2026-09-20T15:54:16.000Z",
       "query_counts": {
         "data": 1,
-        "analyste": null
+        "analyste": 0
       },
-      "filter_evidence": "Moteur officiel : data = 1 offre ancienne déjà écartée (9008) avec CDI et Île-de-France. analyste reste partielle car le menu régional n’a pas restitué Île-de-France au second essai."
+      "filter_evidence": "Moteur officiel : data = 1 offre ancienne déjà écartée (9008) avec CDI et Île-de-France ; analyste = 0 résultat avec CDI et Île-de-France."
     }
   },
   "offers": {
@@ -426,7 +416,7 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-20T11:37:57.000Z",
+      "last_seen_at": "2026-09-20T15:54:16.000Z",
       "last_changed_on": "2026-09-20",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
@@ -469,16 +459,20 @@
       "reported_on": "2026-09-19",
       "channel": "automation_chat",
       "repeat_only_if_changed": true,
-      "status": "ACTIVE",
+      "status": "RESOLVED",
       "first_seen_at": "2026-09-19T19:53:42.000Z",
-      "last_seen_at": "2026-09-20T11:37:57.000Z",
+      "last_seen_at": "2026-09-20T15:54:16.000Z",
       "last_changed_on": "2026-09-20",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
       "note": "La recherche data est rétablie avec CDI et Île-de-France (ancienne référence 9008). La recherche analyste reste à reprendre : le menu régional n’a pas restitué Île-de-France au second essai.",
       "reactivated_at": "2026-09-20T11:37:57.000Z",
       "recurrence_count": 1,
-      "prior_superseded_at": "2026-09-19T23:18:36.000Z"
+      "prior_superseded_at": "2026-09-19T23:18:36.000Z",
+      "resolved_on": "2026-09-20",
+      "last_resolution_at": "2026-09-20T15:54:16.000Z",
+      "resolution_note": "La recherche analyste a abouti avec CDI et Île-de-France et ne renvoie aucun résultat.",
+      "resolution_notification_produced": true
     },
     "arkea:CONTRACT_SELECTION_NOT_PERSISTED": {
       "reported_on": "2026-09-20",
@@ -515,28 +509,26 @@
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-20-1337",
+    "id": "watch-2026-09-20-1754",
     "date": "2026-09-20",
-    "completed_at": "2026-09-20T11:37:57.000Z",
-    "coverage": "PARTIAL_SOCIETE_GENERALE_DATA_COUNT_MISMATCH_AND_ARKEA_ANALYSTE_LOCATION_SELECTION",
+    "completed_at": "2026-09-20T15:54:16.000Z",
+    "coverage": "PARTIAL_SOCIETE_GENERALE_DATA_COUNT_MISMATCH",
     "new_offers": 0,
     "new_rejected_offers": 0,
     "existing_matches_reconfirmed": 0,
     "new_blockers": 0,
     "changed_blockers": [
-      "arkea:DATA_LOCATION_SELECTION_NOT_PERSISTED:RESOLVED",
-      "arkea:ANALYSTE_LOCATION_SELECTION_FAILED:REACTIVATED"
+      "arkea:ANALYSTE_LOCATION_SELECTION_FAILED:RESOLVED"
     ],
     "resolved_blockers": [
-      "arkea:DATA_LOCATION_SELECTION_NOT_PERSISTED"
+      "arkea:ANALYSTE_LOCATION_SELECTION_FAILED"
     ],
     "persistent_blockers": [
-      "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT",
-      "arkea:ANALYSTE_LOCATION_SELECTION_FAILED"
+      "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT"
     ],
     "bpce_polled": false
   },
-  "note": "Contrôle du 20/09/2026 à 13:37 (Europe/Paris) : aucune nouvelle offre pertinente. CA et BNP sont complets ; le décalage SG data (11 annoncées, 10 rendues) persiste. Arkéa data est rétabli (ancienne référence 9008), tandis qu’analyste reste à reprendre au filtre Île-de-France. BPCE non interrogé.",
+  "note": "Contrôle du 20/09/2026 à 17:54 (Europe/Paris) : aucune nouvelle offre pertinente. CA, BNP et Arkéa sont complets ; le décalage SG data (11 annoncées, 10 rendues) persiste. BPCE non interrogé.",
   "seen_offers": {
     "bnp_paribas:!I_CT_CONSULT_1000": {
       "decision": "ECARTEE",
