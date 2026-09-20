@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-20T15:54:16.000Z",
+      "checked_at": "2026-09-20T19:11:46.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -67,11 +67,11 @@
       "last_blocker": {
         "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-20T15:54:16.000Z",
+        "last_seen_at": "2026-09-20T19:11:46.000Z",
         "attempts": 2,
         "scope": "data annonce 11 offres ; 10 références uniques sont rendues sur les pages 1 et 2. Une référence annoncée reste non rendue."
       },
-      "checked_at": "2026-09-20T15:54:16.000Z",
+      "checked_at": "2026-09-20T19:11:46.000Z",
       "query_counts": {
         "data_announced": 11,
         "data_rendered_unique": 10,
@@ -87,7 +87,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-20T15:54:16.000Z",
+      "checked_at": "2026-09-20T19:11:46.000Z",
       "query_counts": {
         "data": 6,
         "analyste": 7
@@ -101,7 +101,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-20T15:54:16.000Z",
+      "checked_at": "2026-09-20T19:11:46.000Z",
       "query_counts": {
         "data": 1,
         "analyste": 0
@@ -416,7 +416,7 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-20T15:54:16.000Z",
+      "last_seen_at": "2026-09-20T19:11:46.000Z",
       "last_changed_on": "2026-09-20",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
@@ -509,26 +509,22 @@
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-20-1754",
+    "id": "watch-2026-09-20-2111",
     "date": "2026-09-20",
-    "completed_at": "2026-09-20T15:54:16.000Z",
+    "completed_at": "2026-09-20T19:11:46.000Z",
     "coverage": "PARTIAL_SOCIETE_GENERALE_DATA_COUNT_MISMATCH",
     "new_offers": 0,
     "new_rejected_offers": 0,
     "existing_matches_reconfirmed": 0,
     "new_blockers": 0,
-    "changed_blockers": [
-      "arkea:ANALYSTE_LOCATION_SELECTION_FAILED:RESOLVED"
-    ],
-    "resolved_blockers": [
-      "arkea:ANALYSTE_LOCATION_SELECTION_FAILED"
-    ],
+    "changed_blockers": [],
+    "resolved_blockers": [],
     "persistent_blockers": [
       "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT"
     ],
     "bpce_polled": false
   },
-  "note": "Contrôle du 20/09/2026 à 17:54 (Europe/Paris) : aucune nouvelle offre pertinente. CA, BNP et Arkéa sont complets ; le décalage SG data (11 annoncées, 10 rendues) persiste. BPCE non interrogé.",
+  "note": "Contrôle du 20/09/2026 à 21:11 (Europe/Paris) : aucune nouvelle offre pertinente. CA, BNP et Arkéa complets ; décalage SG data inchangé (11 annoncées, 10 rendues). BPCE non interrogé.",
   "seen_offers": {
     "bnp_paribas:!I_CT_CONSULT_1000": {
       "decision": "ECARTEE",
