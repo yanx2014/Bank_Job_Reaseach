@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-20T09:32:21+02:00",
+  "as_of": "2026-09-20T12:30:40+02:00",
   "reconciliation_status": "PARTIAL_RECONCILIATION_AWAITING_REQUIRED_TOOL_CONFIRMATION",
   "linkedin": {
     "due_fu1": [
@@ -11,7 +11,7 @@
         "due_at": "2026-09-16T16:32:00+02:00",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "live_revalidated_at": "2026-09-19T14:30:00+02:00",
-        "last_thread_revalidated_at": "2026-09-20T08:27:55+02:00",
+        "last_thread_revalidated_at": "2026-09-20T12:30:40+02:00",
         "last_thread_revalidation_result": "NO_HUMAN_REPLY_LATEST_VISIBLE_MESSAGE_AUTHORED_BY_YANN"
       },
       {
@@ -21,7 +21,7 @@
         "due_at": "2026-09-16T16:33:00+02:00",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "live_revalidated_at": "2026-09-19T14:30:00+02:00",
-        "last_thread_revalidated_at": "2026-09-20T08:27:55+02:00",
+        "last_thread_revalidated_at": "2026-09-20T12:30:40+02:00",
         "last_thread_revalidation_result": "NO_HUMAN_REPLY_LATEST_VISIBLE_MESSAGE_AUTHORED_BY_YANN"
       },
       {
@@ -31,7 +31,7 @@
         "due_at": "2026-09-16T17:01:00+02:00",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "live_revalidated_at": "2026-09-19T14:30:00+02:00",
-        "last_thread_revalidated_at": "2026-09-20T08:27:55+02:00",
+        "last_thread_revalidated_at": "2026-09-20T12:30:40+02:00",
         "last_thread_revalidation_result": "NO_HUMAN_REPLY_LATEST_VISIBLE_MESSAGE_AUTHORED_BY_YANN"
       },
       {
@@ -41,7 +41,7 @@
         "due_at": "2026-09-16T17:02:00+02:00",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "live_revalidated_at": "2026-09-19T14:30:00+02:00",
-        "last_thread_revalidated_at": "2026-09-20T08:27:55+02:00",
+        "last_thread_revalidated_at": "2026-09-20T12:30:40+02:00",
         "last_thread_revalidation_result": "NO_HUMAN_REPLY_LATEST_VISIBLE_MESSAGE_AUTHORED_BY_YANN"
       },
       {
@@ -51,7 +51,7 @@
         "due_at": "2026-09-18T10:10:23+02:00",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "live_revalidated_at": "2026-09-19T14:30:00+02:00",
-        "last_thread_revalidated_at": "2026-09-20T08:27:55+02:00",
+        "last_thread_revalidated_at": "2026-09-20T12:30:40+02:00",
         "last_thread_revalidation_result": "NO_HUMAN_REPLY_LATEST_VISIBLE_MESSAGE_AUTHORED_BY_YANN"
       },
       {
@@ -61,7 +61,7 @@
         "due_at": "2026-09-18T10:11:25+02:00",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "live_revalidated_at": "2026-09-19T14:30:00+02:00",
-        "last_thread_revalidated_at": "2026-09-20T08:27:55+02:00",
+        "last_thread_revalidated_at": "2026-09-20T12:30:40+02:00",
         "last_thread_revalidation_result": "NO_HUMAN_REPLY_LATEST_VISIBLE_MESSAGE_AUTHORED_BY_YANN"
       },
       {
@@ -71,7 +71,7 @@
         "due_at": "2026-09-18T10:12:13+02:00",
         "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "live_revalidated_at": "2026-09-19T14:30:00+02:00",
-        "last_thread_revalidated_at": "2026-09-20T08:27:55+02:00",
+        "last_thread_revalidated_at": "2026-09-20T12:30:40+02:00",
         "last_thread_revalidation_result": "NO_HUMAN_REPLY_LATEST_VISIBLE_MESSAGE_AUTHORED_BY_YANN"
       }
     ],
@@ -222,7 +222,7 @@
         "last_full_live_revalidation_at": "2026-09-19T14:30:00+02:00"
       }
     ],
-    "invitation_reason": "The authenticated sent-invitations page showed no invitation marked today, one invitation marked yesterday, and the next visible invitations marked two days ago. Its coarse relative dates do not yield an exact rolling-24-hour count, but they establish at least 49 slots of conservative rolling capacity, sufficient for the eight projected candidates. Target-specific profile revalidation and representational invitation actions still require action-time confirmation; no invitation was sent.",
+    "invitation_reason": "At the 12:30 control, the authenticated sent-invitations manager still showed 265 pending person invitations, no invitation marked today, one marked yesterday, and the next visible entries marked two days ago. This preserves at least 49 slots of conservative rolling capacity, enough for the eight projected candidates. Candidate-specific profile checks and invitation actions require action-time confirmation; none was sent.",
     "invitations_pending": [
       {
         "contact_id": "BANK-386",
@@ -347,8 +347,8 @@
       "already_connected": 1,
       "provider_blocked": 1,
       "ambiguous_excluded": 4,
-      "status": "PARTIAL_RECONCILIATION_STATIC_500_COMPLETE_INVITATION_CAPACITY_SUFFICIENT_TARGET_REVALIDATION_PENDING_ACTION_TIME_CONFIRMATION",
-      "checked_at": "2026-09-20T09:32:21+02:00",
+      "status": "PARTIAL_RECONCILIATION_REPLY_AND_DUE_FU1_COMPLETE_TARGET_SPECIFIC_OPENINGS_AND_INVITATIONS_PENDING_ACTION_TIME_CONFIRMATION",
+      "checked_at": "2026-09-20T12:30:40+02:00",
       "registry_static_classification_complete": 500,
       "registry_blank_email_status": 0,
       "registry_blank_send_status": 0,
@@ -360,7 +360,7 @@
       "invitation_candidates_expected": 8,
       "invitation_candidates_revalidated_this_control": 0,
       "provider_inbox_pages_read": 2,
-      "resume_from": "LIVE_INVITATION_TARGET_REVALIDATION"
+      "resume_from": "LIVE_OPENINGS_AND_INVITATIONS_TARGETED_REVALIDATION"
     },
     "final_batch": {
       "slot": "14:30_FINAL",
@@ -380,25 +380,37 @@
       "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION_AND_EXACT_ROLLING_QUOTA_RECHECK"
     },
     "current_control": {
-      "checked_at": "2026-09-20T09:32:21+02:00",
-      "scheduled_slot": "09:30",
-      "slot": "09:30_INVITATION_RECOVERY_BATCH",
-      "mode": "INVITATION_RECOVERY_ONLY",
+      "checked_at": "2026-09-20T12:30:40+02:00",
+      "scheduled_slot": "12:30",
+      "slot": "12:30_REPLY_CHECK_AND_OUTREACH_BATCH",
+      "mode": "PERIODIC_REPLY_CHECK_AND_AUTHORIZED_OUTREACH_BATCH",
       "batch_window_started": true,
       "authenticated": true,
       "provider_read_performed": true,
-      "periodic_reply_check_performed": false,
-      "reply_check_reason": "Not a four-hour reply-check slot; targeted thread checks remain required only before message sends.",
-      "outreach_messages_authorized_in_this_slot": false,
+      "periodic_reply_check_performed": true,
+      "outreach_messages_authorized_in_this_slot": true,
       "invitations_authorized_in_this_slot": true,
-      "courtesy_authorized_in_this_slot": false,
-      "registry_rows_carried_from_last_full_reconciliation": 500,
-      "registry_unique_bank_ids_carried_from_last_full_reconciliation": 500,
+      "courtesy_authorized_in_this_slot": true,
+      "live_thread_revalidation_performed": true,
+      "live_thread_revalidation_scope": "7_OF_7_DUE_FU1_THREADS",
       "full_provider_target_coverage_complete": false,
       "partial_reconciliation": true,
-      "resume_from": "LIVE_INVITATION_TARGET_REVALIDATION",
+      "resume_from": "LIVE_OPENINGS_AND_INVITATIONS_TARGETED_REVALIDATION",
+      "unread_campaign_messages": 0,
+      "new_human_replies": 0,
+      "new_campaign_acceptances_confirmed": 0,
+      "pending_person_invitations_visible": 265,
+      "due_fu1_threads_expected": 7,
+      "due_fu1_threads_revalidated": 7,
+      "due_openings_expected": 5,
+      "due_openings_revalidated": 0,
       "invitation_candidates_expected": 8,
       "invitation_candidates_revalidated": 0,
+      "due_message_stock": 12,
+      "message_daily_cap": 40,
+      "message_batch_cap": 20,
+      "message_confirmed_today": 0,
+      "message_formula_result_before_confirmation": 12,
       "invitation_candidate_stock": 8,
       "invitation_daily_cap": 50,
       "invitation_confirmed_today_visible": 0,
@@ -406,15 +418,18 @@
       "rolling_24h_visible_recent_lower_bound": 1,
       "conservative_rolling_capacity_remaining": 49,
       "invitation_formula_result_if_targets_revalidate": 8,
-      "due_message_stock_carried_forward": 12,
+      "cutoff_state": "OUTREACH_WINDOW_OPEN",
+      "next_allowed_outreach_slot": "2026-09-20T12:30:00+02:00",
       "status": "PARTIAL_RECONCILIATION_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-      "blocker_reason": "The authenticated sent-invitations page confirms sufficient conservative capacity for all eight projected candidates, but opening candidate-specific profile URLs would transmit professional identifiers and invitation sends are representational actions; both require action-time confirmation unavailable in this non-interactive run.",
+      "blocker_reason": "The authenticated unread inbox was empty and all seven due FU1 threads were revalidated with Yann as the latest visible author. Candidate-specific profile navigation for five openings and eight invitation candidates, message or invitation entry, and representational sends require action-time confirmation unavailable in this non-interactive run.",
       "external_actions_taken": 0,
+      "messages_sent_confirmed": 0,
       "invitations_sent_confirmed": 0,
       "messages_typed": false,
       "send_buttons_clicked": false,
+      "duplicate_sends_avoided": 20,
       "technical_recovery_attempts": 0,
-      "evidence_scope": "Authenticated LinkedIn sent-invitations manager: no item marked today; first item marked yesterday; subsequent visible items marked two days ago. Static candidate stock remains eight. No candidate-specific page was opened and no invitation control was activated."
+      "evidence_scope": "Authenticated LinkedIn unread inbox showed no unread conversation. The regular inbox was paginated until all seven projected FU1 threads were visible; each still showed Yann's message as the latest entry. The sent-invitations manager showed 265 pending person invitations, no item marked today, one marked yesterday and later entries marked two days ago. No candidate-specific profile page was opened and no communication control was activated."
     }
   },
   "email": {
