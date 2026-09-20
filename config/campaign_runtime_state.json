@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9137748",
     "gmail_last_processed_message_id": "1a0b94bd2fb35544",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiFAAAA",
-    "outlook_last_processed_received_at": "2026-09-20T16:11:03Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1Hm9AAAA",
+    "outlook_last_processed_received_at": "2026-09-20T19:03:51Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-18T13:10:20Z"
   },
@@ -31469,14 +31469,16 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-20T19:14:55+02:00",
+    "checked_at": "2026-09-20T23:26:34+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "policy_version": "2.0",
     "provider_pages_examined": 3,
-    "provider_rows_returned": 7,
+    "provider_rows_returned": 30,
     "provider_page_crossed_previous_cursor": true,
-    "inbox_messages_after_cursor": 1,
+    "incoming_messages_after_cursor": 1,
+    "inbox_messages_after_cursor": 0,
+    "junk_messages_after_cursor": 1,
     "sent_messages_after_cursor": 0,
     "classified": 1,
     "outside_campaign": 1,
@@ -31494,8 +31496,9 @@
     "external_messages_sent": 0,
     "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiFAAAA",
-    "inbox_cursor_received_at": "2026-09-20T16:11:03Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1Hm9AAAA",
+    "inbox_cursor_received_at": "2026-09-20T19:03:51Z",
+    "inbox_cursor_source_folder": "Courrier indésirable",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
     "sent_cursor_sent_at": "2026-09-18T13:10:20Z",
     "gmail_cross_channel_checked": true,
@@ -31939,6 +31942,19 @@
       "outlook_category_applied": false,
       "source_folder": "Boîte de réception",
       "reason": "Newsletter promotionnelle automatisée edX sur des formations, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sequence_effect": "NONE"
+    },
+    {
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1Hm9AAAA",
+      "received_at": "2026-09-20T19:03:51Z",
+      "sender": "Reddit <noreply@redditmail.com>",
+      "subject": "\"Give me 14 days and I’ll generate qualified leads with people that actuall...\"",
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-20T23:26:34+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Courrier indésirable",
+      "reason": "Notification Reddit automatisée présentant des offres génériques de génération de prospects et d’outreach, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
       "sequence_effect": "NONE"
     }
   ],
@@ -49152,5 +49168,5 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-20T19:14:55+02:00"
+  "last_updated_at": "2026-09-20T23:26:34+02:00"
 }
