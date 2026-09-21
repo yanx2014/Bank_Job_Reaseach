@@ -48481,7 +48481,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:58:29.691Z",
+  "updated_at": "2026-09-21T06:58:43.584Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -50593,246 +50593,415 @@
     }
   ],
   "email_followup_batch_last_run": {
-    "batch_id": "EMAIL_FOLLOWUPS_20260918_1430_FINAL",
-    "started_at": "2026-09-18T14:39:51+02:00",
-    "completed_at": "2026-09-18T15:10:29+02:00",
-    "slot": "14:30_FINAL",
+    "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+    "started_at": "2026-09-21T08:30:00+02:00",
+    "completed_at": "2026-09-21T06:58:43.584Z",
+    "slot": "08:30",
     "timezone": "Europe/Paris",
-    "status": "COMPLETED_DAILY_CAP_REACHED",
-    "daily_cap": 100,
-    "confirmed_this_batch": 37,
-    "confirmed_today_after_batch": 100,
+    "status": "COMPLETED_CAPACITY_REACHED",
+    "batch_capacity": 50,
+    "confirmed_this_batch": 50,
     "results": [
-      {
-        "id": "BANK-031",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxAAAAA",
-        "fu2_due_at": "2026-09-22T14:48:30+02:00"
-      },
-      {
-        "id": "BANK-032",
-        "status": "SENT_CONFIRMED_AFTER_UNCERTAIN_RECONCILIATION",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxBAAAA",
-        "fu2_due_at": "2026-09-22T14:48:59+02:00"
-      },
-      {
-        "id": "BANK-033",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxCAAAA",
-        "fu2_due_at": "2026-09-22T14:51:20+02:00"
-      },
-      {
-        "id": "BANK-035",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxDAAAA",
-        "fu2_due_at": "2026-09-22T14:51:56+02:00"
-      },
-      {
-        "id": "BANK-036",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxEAAAA",
-        "fu2_due_at": "2026-09-22T14:52:36+02:00"
-      },
       {
         "id": "BANK-037",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxFAAAA",
-        "fu2_due_at": "2026-09-22T14:53:54+02:00"
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpCAAAA",
+        "sent_at": "2026-09-21T06:40:18Z"
       },
       {
-        "id": "BANK-038",
+        "id": "BANK-078",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxGAAAA",
-        "fu2_due_at": "2026-09-22T14:54:22+02:00"
-      },
-      {
-        "id": "BANK-039",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxHAAAA",
-        "fu2_due_at": "2026-09-22T14:54:59+02:00"
-      },
-      {
-        "id": "BANK-040",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxIAAAA",
-        "fu2_due_at": "2026-09-22T14:55:52+02:00"
-      },
-      {
-        "id": "BANK-196",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxJAAAA",
-        "fu2_due_at": "2026-09-22T14:56:24+02:00"
-      },
-      {
-        "id": "BANK-200",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxKAAAA",
-        "fu2_due_at": "2026-09-22T14:56:53+02:00"
-      },
-      {
-        "id": "BANK-207",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxLAAAA",
-        "fu2_due_at": "2026-09-22T14:57:25+02:00"
-      },
-      {
-        "id": "BANK-214",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxMAAAA",
-        "fu2_due_at": "2026-09-22T14:57:57+02:00"
-      },
-      {
-        "id": "BANK-222",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxNAAAA",
-        "fu2_due_at": "2026-09-22T14:58:32+02:00"
-      },
-      {
-        "id": "BANK-228",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxOAAAA",
-        "fu2_due_at": "2026-09-22T14:58:59+02:00"
-      },
-      {
-        "id": "BANK-231",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxPAAAA",
-        "fu2_due_at": "2026-09-22T14:59:29+02:00"
-      },
-      {
-        "id": "BANK-239",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxQAAAA",
-        "fu2_due_at": "2026-09-22T15:00:05+02:00"
-      },
-      {
-        "id": "BANK-246",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxRAAAA",
-        "fu2_due_at": "2026-09-22T15:00:39+02:00"
-      },
-      {
-        "id": "BANK-247",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxSAAAA",
-        "fu2_due_at": "2026-09-22T15:01:08+02:00"
-      },
-      {
-        "id": "BANK-272",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxTAAAA",
-        "fu2_due_at": "2026-09-22T15:01:38+02:00"
-      },
-      {
-        "id": "BANK-279",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxUAAAA",
-        "fu2_due_at": "2026-09-22T15:02:08+02:00"
-      },
-      {
-        "id": "BANK-286",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxVAAAA",
-        "fu2_due_at": "2026-09-22T15:02:39+02:00"
-      },
-      {
-        "id": "BANK-290",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxWAAAA",
-        "fu2_due_at": "2026-09-22T15:03:09+02:00"
-      },
-      {
-        "id": "BANK-294",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxXAAAA",
-        "fu2_due_at": "2026-09-22T15:03:40+02:00"
-      },
-      {
-        "id": "BANK-297",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxYAAAA",
-        "fu2_due_at": "2026-09-22T15:04:11+02:00"
-      },
-      {
-        "id": "BANK-300",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxZAAAA",
-        "fu2_due_at": "2026-09-22T15:04:42+02:00"
-      },
-      {
-        "id": "BANK-305",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxaAAAA",
-        "fu2_due_at": "2026-09-22T15:05:14+02:00"
+        "message_id": "1a0c2b2f98e6294e",
+        "sent_at": "2026-09-21T06:41:43.000Z"
       },
       {
         "id": "BANK-308",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxbAAAA",
-        "fu2_due_at": "2026-09-22T15:05:43+02:00"
+        "channel": "outlook",
+        "kind": "refusal_thanks",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpDAAAA",
+        "sent_at": "2026-09-21T06:43:37Z"
       },
       {
-        "id": "BANK-309",
+        "id": "BANK-195",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxcAAAA",
-        "fu2_due_at": "2026-09-22T15:06:13+02:00"
+        "channel": "gmail",
+        "kind": "refusal_thanks",
+        "message_id": "1a0c2b4ff4c6933b",
+        "sent_at": "2026-09-21T06:43:56.000Z"
       },
       {
-        "id": "BANK-310",
+        "id": "BANK-042",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxdAAAA",
-        "fu2_due_at": "2026-09-22T15:06:45+02:00"
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2b549c1ef72f",
+        "sent_at": "2026-09-21T06:44:15.000Z"
       },
       {
-        "id": "BANK-311",
+        "id": "BANK-369",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxeAAAA",
-        "fu2_due_at": "2026-09-22T15:07:15+02:00"
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpEAAAA",
+        "sent_at": "2026-09-21T06:44:35Z"
       },
       {
-        "id": "BANK-324",
+        "id": "BANK-375",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxfAAAA",
-        "fu2_due_at": "2026-09-22T15:07:46+02:00"
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpFAAAA",
+        "sent_at": "2026-09-21T06:44:56Z"
       },
       {
-        "id": "BANK-328",
+        "id": "BANK-376",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxgAAAA",
-        "fu2_due_at": "2026-09-22T15:08:17+02:00"
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpGAAAA",
+        "sent_at": "2026-09-21T06:45:17Z"
       },
       {
-        "id": "BANK-338",
+        "id": "BANK-384",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxhAAAA",
-        "fu2_due_at": "2026-09-22T15:08:46+02:00"
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpHAAAA",
+        "sent_at": "2026-09-21T06:45:37Z"
       },
       {
-        "id": "BANK-347",
+        "id": "BANK-406",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxiAAAA",
-        "fu2_due_at": "2026-09-22T15:09:16+02:00"
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpIAAAA",
+        "sent_at": "2026-09-21T06:45:57Z"
       },
       {
-        "id": "BANK-365",
+        "id": "BANK-418",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxjAAAA",
-        "fu2_due_at": "2026-09-22T15:09:50+02:00"
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpJAAAA",
+        "sent_at": "2026-09-21T06:46:17Z"
       },
       {
-        "id": "BANK-366",
+        "id": "BANK-463",
         "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
-        "fu2_due_at": "2026-09-22T15:10:20+02:00"
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpKAAAA",
+        "sent_at": "2026-09-21T06:46:37Z"
+      },
+      {
+        "id": "BANK-468",
+        "status": "SENT_CONFIRMED",
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpLAAAA",
+        "sent_at": "2026-09-21T06:46:59Z"
+      },
+      {
+        "id": "BANK-478",
+        "status": "SENT_CONFIRMED",
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpMAAAA",
+        "sent_at": "2026-09-21T06:47:18Z"
+      },
+      {
+        "id": "BANK-493",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2b86017da03a",
+        "sent_at": "2026-09-21T06:47:38.000Z"
+      },
+      {
+        "id": "BANK-496",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2b8a882ae00d",
+        "sent_at": "2026-09-21T06:47:56.000Z"
+      },
+      {
+        "id": "BANK-102",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2b8ee95d9e99",
+        "sent_at": "2026-09-21T06:48:14.000Z"
+      },
+      {
+        "id": "BANK-104",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2b936745e43a",
+        "sent_at": "2026-09-21T06:48:33.000Z"
+      },
+      {
+        "id": "BANK-107",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2b981695a7fd",
+        "sent_at": "2026-09-21T06:48:52.000Z"
+      },
+      {
+        "id": "BANK-108",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2b9c7281ec1c",
+        "sent_at": "2026-09-21T06:49:10.000Z"
+      },
+      {
+        "id": "BANK-110",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2ba11996de96",
+        "sent_at": "2026-09-21T06:49:28.000Z"
+      },
+      {
+        "id": "BANK-118",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2ba59585505f",
+        "sent_at": "2026-09-21T06:49:47.000Z"
+      },
+      {
+        "id": "BANK-119",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2baa164b33e8",
+        "sent_at": "2026-09-21T06:50:05.000Z"
+      },
+      {
+        "id": "BANK-121",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bae646cc17e",
+        "sent_at": "2026-09-21T06:50:23.000Z"
+      },
+      {
+        "id": "BANK-122",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bb36df29cf0",
+        "sent_at": "2026-09-21T06:50:44.000Z"
+      },
+      {
+        "id": "BANK-123",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bb8141832de",
+        "sent_at": "2026-09-21T06:51:03.000Z"
+      },
+      {
+        "id": "BANK-126",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bbc7b424afc",
+        "sent_at": "2026-09-21T06:51:21.000Z"
+      },
+      {
+        "id": "BANK-128",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bc100c3060e",
+        "sent_at": "2026-09-21T06:51:39.000Z"
+      },
+      {
+        "id": "BANK-129",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bc564ffd021",
+        "sent_at": "2026-09-21T06:51:58.000Z"
+      },
+      {
+        "id": "BANK-130",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bca2380af12",
+        "sent_at": "2026-09-21T06:52:17.000Z"
+      },
+      {
+        "id": "BANK-131",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bcebe1a4342",
+        "sent_at": "2026-09-21T06:52:35.000Z"
+      },
+      {
+        "id": "BANK-132",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bd3121cde49",
+        "sent_at": "2026-09-21T06:52:53.000Z"
+      },
+      {
+        "id": "BANK-134",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bd7855415a2",
+        "sent_at": "2026-09-21T06:53:12.000Z"
+      },
+      {
+        "id": "BANK-135",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bdc0c1359e1",
+        "sent_at": "2026-09-21T06:53:30.000Z"
+      },
+      {
+        "id": "BANK-137",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2be09489c4f5",
+        "sent_at": "2026-09-21T06:53:49.000Z"
+      },
+      {
+        "id": "BANK-201",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2be50e3645c6",
+        "sent_at": "2026-09-21T06:54:07.000Z"
+      },
+      {
+        "id": "BANK-202",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2be94efc447c",
+        "sent_at": "2026-09-21T06:54:25.000Z"
+      },
+      {
+        "id": "BANK-205",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bedb45cc25f",
+        "sent_at": "2026-09-21T06:54:43.000Z"
+      },
+      {
+        "id": "BANK-208",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bf23d2f8b65",
+        "sent_at": "2026-09-21T06:55:01.000Z"
+      },
+      {
+        "id": "BANK-209",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bf6bfcfe077",
+        "sent_at": "2026-09-21T06:55:19.000Z"
+      },
+      {
+        "id": "BANK-211",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bfb635348b5",
+        "sent_at": "2026-09-21T06:55:39.000Z"
+      },
+      {
+        "id": "BANK-212",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2bffd309b555",
+        "sent_at": "2026-09-21T06:55:57.000Z"
+      },
+      {
+        "id": "BANK-216",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2c0457195e12",
+        "sent_at": "2026-09-21T06:56:15.000Z"
+      },
+      {
+        "id": "BANK-217",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2c08c935aaa6",
+        "sent_at": "2026-09-21T06:56:33.000Z"
+      },
+      {
+        "id": "BANK-219",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2c0d3736a0bf",
+        "sent_at": "2026-09-21T06:56:51.000Z"
+      },
+      {
+        "id": "BANK-221",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2c11d7fa5a7a",
+        "sent_at": "2026-09-21T06:57:10.000Z"
+      },
+      {
+        "id": "BANK-224",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2c16c484866e",
+        "sent_at": "2026-09-21T06:57:31.000Z"
+      },
+      {
+        "id": "BANK-237",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2c1b2f07912d",
+        "sent_at": "2026-09-21T06:57:49.000Z"
+      },
+      {
+        "id": "BANK-238",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2c1fe9331a65",
+        "sent_at": "2026-09-21T06:58:08.000Z"
+      },
+      {
+        "id": "BANK-241",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c2c24865d4f92",
+        "sent_at": "2026-09-21T06:58:27.000Z"
       }
     ],
-    "skipped": [],
-    "remaining_daily_capacity": 0,
-    "external_initial_emails_sent": 0,
+    "technical_recoveries": 0,
     "templates_modified": false,
-    "projection_source": "config/outreach_action_projection.json",
-    "projection_reconciliation": "FULL_LEDGER_RECONCILIATION_2026_09_18",
-    "persistence_recovery": "FINAL_SUMMARY_REBUILT_FROM_PROVIDER_CONFIRMED_ATOMIC_CHECKPOINTS"
+    "initial_emails_sent": 0
   },
   "campaign_deadline_scope": "INITIAL_EMAIL_ONLY",
   "linkedin_invitation_deadline": null,
@@ -50905,5 +51074,5 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T08:13:26+02:00"
+  "last_updated_at": "2026-09-21T06:58:43.584Z"
 }
