@@ -54642,418 +54642,114 @@
         "BANK-175"
       ],
       "external_messages_sent": 0
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "event": "GMAIL_SAFE_RESUME_COMPLETED",
+      "at": "2026-09-21T13:13:08+02:00",
+      "confirmed_count": 30,
+      "follow_up_1": 24,
+      "follow_up_2": 6,
+      "recipient_guard_passed": 30,
+      "outlook_sends": 0,
+      "eligible_stock_exhausted": true,
+      "batch_capacity_deficit": 12,
+      "daily_functional_remaining": 16,
+      "contact_ids": [
+        "BANK-051",
+        "BANK-053",
+        "BANK-055",
+        "BANK-058",
+        "BANK-060",
+        "BANK-061",
+        "BANK-062",
+        "BANK-063",
+        "BANK-240",
+        "BANK-189",
+        "BANK-424",
+        "BANK-436",
+        "BANK-444",
+        "BANK-445",
+        "BANK-251",
+        "BANK-252",
+        "BANK-255",
+        "BANK-256",
+        "BANK-257",
+        "BANK-260",
+        "BANK-261",
+        "BANK-262",
+        "BANK-263",
+        "BANK-264",
+        "BANK-021",
+        "BANK-022",
+        "BANK-024",
+        "BANK-025",
+        "BANK-028",
+        "BANK-029"
+      ],
+      "message_ids": [
+        "1a0c3a38641ca81d",
+        "1a0c3a4f91061211",
+        "1a0c3a53516b33aa",
+        "1a0c3a56cde6f58f",
+        "1a0c3a5a98fdc0f5",
+        "1a0c3a5e29ad3282",
+        "1a0c3a61d1f700dd",
+        "1a0c3a6598f337a6",
+        "1a0c3a6930aed3e8",
+        "1a0c3a6ce29d878f",
+        "1a0c3a70970de261",
+        "1a0c3a74561acec1",
+        "1a0c3a78167ec053",
+        "1a0c3a7bd5c13b6a",
+        "1a0c3a7fa9dfe25e",
+        "1a0c3a835687100b",
+        "1a0c3a8706d312b4",
+        "1a0c3a8ab68e930e",
+        "1a0c3a8e412310e3",
+        "1a0c3a921a443393",
+        "1a0c3a95d869ecd3",
+        "1a0c3a998496df43",
+        "1a0c3a9d95918b50",
+        "1a0c3aa120cb4cb9",
+        "1a0c3aa4f5776e7b",
+        "1a0c3aa8acdb55c1",
+        "1a0c3aac412b2ef7",
+        "1a0c3aafebd86eba",
+        "1a0c3ab38a1821e7",
+        "1a0c3ab75cc37914"
+      ]
     }
   ],
   "email_followup_batch_last_run": {
-    "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-    "started_at": "2026-09-21T08:30:00+02:00",
-    "completed_at": "2026-09-21T06:58:43.584Z",
-    "slot": "08:30",
-    "timezone": "Europe/Paris",
-    "status": "COMPLETED_CAPACITY_REACHED",
-    "batch_capacity": 50,
-    "confirmed_this_batch": 50,
-    "results": [
-      {
-        "id": "BANK-037",
-        "status": "SENT_CONFIRMED",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpCAAAA",
-        "sent_at": "2026-09-21T06:40:18Z"
-      },
-      {
-        "id": "BANK-078",
-        "status": "SENT_CONFIRMED",
-        "message_id": "1a0c2b2f98e6294e",
-        "sent_at": "2026-09-21T06:41:43.000Z"
-      },
-      {
-        "id": "BANK-308",
-        "status": "SENT_CONFIRMED",
-        "channel": "outlook",
-        "kind": "refusal_thanks",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpDAAAA",
-        "sent_at": "2026-09-21T06:43:37Z"
-      },
-      {
-        "id": "BANK-195",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "refusal_thanks",
-        "message_id": "1a0c2b4ff4c6933b",
-        "sent_at": "2026-09-21T06:43:56.000Z"
-      },
-      {
-        "id": "BANK-042",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2b549c1ef72f",
-        "sent_at": "2026-09-21T06:44:15.000Z"
-      },
-      {
-        "id": "BANK-369",
-        "status": "SENT_CONFIRMED",
-        "channel": "outlook",
-        "kind": "follow_up_1",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpEAAAA",
-        "sent_at": "2026-09-21T06:44:35Z"
-      },
-      {
-        "id": "BANK-375",
-        "status": "SENT_CONFIRMED",
-        "channel": "outlook",
-        "kind": "follow_up_1",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpFAAAA",
-        "sent_at": "2026-09-21T06:44:56Z"
-      },
-      {
-        "id": "BANK-376",
-        "status": "SENT_CONFIRMED",
-        "channel": "outlook",
-        "kind": "follow_up_1",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpGAAAA",
-        "sent_at": "2026-09-21T06:45:17Z"
-      },
-      {
-        "id": "BANK-384",
-        "status": "SENT_CONFIRMED",
-        "channel": "outlook",
-        "kind": "follow_up_1",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpHAAAA",
-        "sent_at": "2026-09-21T06:45:37Z"
-      },
-      {
-        "id": "BANK-406",
-        "status": "SENT_CONFIRMED",
-        "channel": "outlook",
-        "kind": "follow_up_1",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpIAAAA",
-        "sent_at": "2026-09-21T06:45:57Z"
-      },
-      {
-        "id": "BANK-418",
-        "status": "SENT_CONFIRMED",
-        "channel": "outlook",
-        "kind": "follow_up_1",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpJAAAA",
-        "sent_at": "2026-09-21T06:46:17Z"
-      },
-      {
-        "id": "BANK-463",
-        "status": "SENT_CONFIRMED",
-        "channel": "outlook",
-        "kind": "follow_up_1",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpKAAAA",
-        "sent_at": "2026-09-21T06:46:37Z"
-      },
-      {
-        "id": "BANK-468",
-        "status": "SENT_CONFIRMED",
-        "channel": "outlook",
-        "kind": "follow_up_1",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpLAAAA",
-        "sent_at": "2026-09-21T06:46:59Z"
-      },
-      {
-        "id": "BANK-478",
-        "status": "SENT_CONFIRMED",
-        "channel": "outlook",
-        "kind": "follow_up_1",
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpMAAAA",
-        "sent_at": "2026-09-21T06:47:18Z"
-      },
-      {
-        "id": "BANK-493",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2b86017da03a",
-        "sent_at": "2026-09-21T06:47:38.000Z"
-      },
-      {
-        "id": "BANK-496",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2b8a882ae00d",
-        "sent_at": "2026-09-21T06:47:56.000Z"
-      },
-      {
-        "id": "BANK-102",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2b8ee95d9e99",
-        "sent_at": "2026-09-21T06:48:14.000Z"
-      },
-      {
-        "id": "BANK-104",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2b936745e43a",
-        "sent_at": "2026-09-21T06:48:33.000Z"
-      },
-      {
-        "id": "BANK-107",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2b981695a7fd",
-        "sent_at": "2026-09-21T06:48:52.000Z"
-      },
-      {
-        "id": "BANK-108",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2b9c7281ec1c",
-        "sent_at": "2026-09-21T06:49:10.000Z"
-      },
-      {
-        "id": "BANK-110",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2ba11996de96",
-        "sent_at": "2026-09-21T06:49:28.000Z"
-      },
-      {
-        "id": "BANK-118",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2ba59585505f",
-        "sent_at": "2026-09-21T06:49:47.000Z"
-      },
-      {
-        "id": "BANK-119",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2baa164b33e8",
-        "sent_at": "2026-09-21T06:50:05.000Z"
-      },
-      {
-        "id": "BANK-121",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bae646cc17e",
-        "sent_at": "2026-09-21T06:50:23.000Z"
-      },
-      {
-        "id": "BANK-122",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bb36df29cf0",
-        "sent_at": "2026-09-21T06:50:44.000Z"
-      },
-      {
-        "id": "BANK-123",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bb8141832de",
-        "sent_at": "2026-09-21T06:51:03.000Z"
-      },
-      {
-        "id": "BANK-126",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bbc7b424afc",
-        "sent_at": "2026-09-21T06:51:21.000Z"
-      },
-      {
-        "id": "BANK-128",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bc100c3060e",
-        "sent_at": "2026-09-21T06:51:39.000Z"
-      },
-      {
-        "id": "BANK-129",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bc564ffd021",
-        "sent_at": "2026-09-21T06:51:58.000Z"
-      },
-      {
-        "id": "BANK-130",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bca2380af12",
-        "sent_at": "2026-09-21T06:52:17.000Z"
-      },
-      {
-        "id": "BANK-131",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bcebe1a4342",
-        "sent_at": "2026-09-21T06:52:35.000Z"
-      },
-      {
-        "id": "BANK-132",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bd3121cde49",
-        "sent_at": "2026-09-21T06:52:53.000Z"
-      },
-      {
-        "id": "BANK-134",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bd7855415a2",
-        "sent_at": "2026-09-21T06:53:12.000Z"
-      },
-      {
-        "id": "BANK-135",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bdc0c1359e1",
-        "sent_at": "2026-09-21T06:53:30.000Z"
-      },
-      {
-        "id": "BANK-137",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2be09489c4f5",
-        "sent_at": "2026-09-21T06:53:49.000Z"
-      },
-      {
-        "id": "BANK-201",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2be50e3645c6",
-        "sent_at": "2026-09-21T06:54:07.000Z"
-      },
-      {
-        "id": "BANK-202",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2be94efc447c",
-        "sent_at": "2026-09-21T06:54:25.000Z"
-      },
-      {
-        "id": "BANK-205",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bedb45cc25f",
-        "sent_at": "2026-09-21T06:54:43.000Z"
-      },
-      {
-        "id": "BANK-208",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bf23d2f8b65",
-        "sent_at": "2026-09-21T06:55:01.000Z"
-      },
-      {
-        "id": "BANK-209",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bf6bfcfe077",
-        "sent_at": "2026-09-21T06:55:19.000Z"
-      },
-      {
-        "id": "BANK-211",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bfb635348b5",
-        "sent_at": "2026-09-21T06:55:39.000Z"
-      },
-      {
-        "id": "BANK-212",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2bffd309b555",
-        "sent_at": "2026-09-21T06:55:57.000Z"
-      },
-      {
-        "id": "BANK-216",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2c0457195e12",
-        "sent_at": "2026-09-21T06:56:15.000Z"
-      },
-      {
-        "id": "BANK-217",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2c08c935aaa6",
-        "sent_at": "2026-09-21T06:56:33.000Z"
-      },
-      {
-        "id": "BANK-219",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2c0d3736a0bf",
-        "sent_at": "2026-09-21T06:56:51.000Z"
-      },
-      {
-        "id": "BANK-221",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2c11d7fa5a7a",
-        "sent_at": "2026-09-21T06:57:10.000Z"
-      },
-      {
-        "id": "BANK-224",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2c16c484866e",
-        "sent_at": "2026-09-21T06:57:31.000Z"
-      },
-      {
-        "id": "BANK-237",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2c1b2f07912d",
-        "sent_at": "2026-09-21T06:57:49.000Z"
-      },
-      {
-        "id": "BANK-238",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2c1fe9331a65",
-        "sent_at": "2026-09-21T06:58:08.000Z"
-      },
-      {
-        "id": "BANK-241",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_1",
-        "message_id": "1a0c2c24865d4f92",
-        "sent_at": "2026-09-21T06:58:27.000Z"
-      }
+    "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+    "slot": "12:30",
+    "completed_at": "2026-09-21T13:13:08+02:00",
+    "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
+    "classification": "OUTREACH_EMAIL_BATCH",
+    "confirmed_count": 38,
+    "confirmed_before_guard_resume": 8,
+    "confirmed_after_guard_resume": 30,
+    "gmail_confirmed_after_guard_resume": 30,
+    "outlook_confirmed_after_guard_resume": 0,
+    "follow_up_1_confirmed_after_guard_resume": 24,
+    "follow_up_2_confirmed_after_guard_resume": 6,
+    "recipient_guard_passed_count": 30,
+    "self_recipient_blocked_count": 95,
+    "permanent_bounces_processed": [
+      "BANK-306",
+      "BANK-313",
+      "BANK-250"
     ],
-    "technical_recoveries": 0,
-    "templates_modified": false,
-    "initial_emails_sent": 0
+    "linkedin_thread_deferred": [
+      "BANK-112",
+      "BANK-175"
+    ],
+    "daily_functional_confirmed": 84,
+    "daily_capacity_remaining": 16,
+    "eligible_stock_remaining": 0,
+    "external_messages_sent": 30,
+    "model_changes": 0
   },
   "campaign_deadline_scope": "INITIAL_EMAIL_ONLY",
   "linkedin_invitation_deadline": null,
@@ -55165,7 +54861,7 @@
     "started_at": "2026-09-21T12:34:00+02:00",
     "slot": "12:30",
     "timezone": "Europe/Paris",
-    "status": "RESERVED_GMAIL_ONLY_AFTER_RECIPIENT_GUARD",
+    "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
     "batch_capacity": 50,
     "reserved_count": 30,
     "confirmed_count": 38,
@@ -55776,7 +55472,26 @@
     "permanent_bounce_excluded_contact_ids": [
       "BANK-250"
     ],
-    "reservation_persisted_at": "2026-09-21T13:00:00+02:00"
+    "reservation_persisted_at": "2026-09-21T13:00:00+02:00",
+    "completed_at": "2026-09-21T13:13:08+02:00",
+    "sent_this_resume": 30,
+    "sent_fu1": 24,
+    "sent_fu2": 6,
+    "eligible_stock_exhausted": {
+      "code": "ELIGIBLE_STOCK_EXHAUSTED",
+      "checked_at": "2026-09-21T13:13:08+02:00",
+      "normal_batch_capacity": 50,
+      "previously_confirmed_in_batch": 8,
+      "confirmed_in_resume": 30,
+      "confirmed_in_batch": 38,
+      "batch_capacity_deficit": 12,
+      "daily_functional_confirmed": 84,
+      "daily_functional_remaining": 16,
+      "due_safe_stock_remaining": 0,
+      "excluded_outlook_actions": 95,
+      "deferred_linkedin_thread_inaccessible": 2,
+      "permanent_bounce_excluded": 3
+    }
   },
   "ooo_no_return_date_stops": [
     {
