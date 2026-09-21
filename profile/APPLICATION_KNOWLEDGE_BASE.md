@@ -21,10 +21,10 @@ This file stores only verified, reusable answers and evidence from completed or 
 
 ## Reusable application-form mappings
 
-- Greenhouse university reconfirmation: select `Other` when ECE Paris is not present in the employer's university list; retain ECE Paris as the verified school in the main education record.
+- Greenhouse school and university mapping: search the available predefined choices for `ECE Paris` and close name variants first. Select `Other` only when no exact ECE Paris entry exists; never substitute `University of Paris`, which is a different institution. Retain ECE Paris as the verified school in the main education record.
 - Greenhouse degree mapping: `Engineer's Degree`.
-- Greenhouse primary education discipline: `Computer Science`.
-- Verified undergrad disciplines: `Computer Science`, `Cybersecurity`, and `Information Systems`.
+- Greenhouse primary education discipline: `Information Systems` when the form allows only one choice, because it is the closest exact predefined match to the verified degree specialization in Information Systems & Cybersecurity.
+- Verified undergrad disciplines for multi-select or checkbox fields: `Computer Science`, `Cybersecurity`, and `Information Systems`. Use those exact predefined choices and leave `Other` unchecked when they are available.
 - Graduation status: `I've already graduated`.
 - Education form dates: September 2022 to June 2025.
 - Relevant internship experience at a proprietary trading firm: No.
@@ -91,10 +91,11 @@ Do not reuse an employer-specific answer as a universal fact unless it is indepe
 - UK work authorization: No
 - Sponsorship required now or in the future: Yes
 - Visa detail: No current UK visa declared; employer sponsorship required.
-- University list selection: Other (ECE Paris was not listed).
+- University list selection: Other (ECE Paris was absent from the complete 195-option list; University of Paris is not equivalent).
+- School selection: Other only after searches for ECE Paris and close French/English name variants returned no exact institution match.
 - Degree selection: Engineer's Degree.
-- Primary discipline: Computer Science.
-- Additional undergrad disciplines: Computer Science, Cybersecurity, Information Systems.
+- Primary discipline: Information Systems (closest exact predefined match after reviewing all 72 discipline choices).
+- Additional undergrad disciplines: Computer Science, Cybersecurity, Information Systems (all exact matches in the complete 83-option checkbox list; Other left unchecked).
 - Graduation selection: I've already graduated.
 - Proprietary-trading internship experience: No.
 - Country of residence: France.
