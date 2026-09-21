@@ -158,3 +158,12 @@ Use the complete filter set below for each of the five country searches. Do not 
 - Document attached: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`.
 - Candidate email: verified sole candidate email listed in the Identity and contact section.
 - Status: Submitted successfully on 2026-09-21 at 19:25 UTC. Greenhouse displayed `Thank you for applying` and confirmed receipt. English resume attached; corrected disciplines, sole email, and UK sponsorship answers were used.
+
+## Duplicate-prevention registry
+
+- Canonical registry: `data/job_application_registry.csv`; synchronized machine-readable mirror: `data/job_application_registry.json`.
+- Before opening or analyzing any offer, run `python scripts/job_registry.py check` with its stable source ID. If no source ID exists, use company, title and country.
+- A `BLOCK_ALREADY_SUBMITTED` result is a hard stop: never open a new form or submit that offer again.
+- For `MATCH_EXISTING`, resume or review the saved record; never create a duplicate row.
+- Record every screened offer immediately, including eligible, ineligible, blocked and out-of-scope decisions. Update the same record after each application-state change.
+- Run `python scripts/job_registry.py validate` before committing registry changes.
