@@ -45712,13 +45712,13 @@
       "contact_id": "BANK-307",
       "due_at": "2026-09-17T09:21:54.000Z",
       "email": "anthony.simpson@ca-cib.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-307|gmail|follow_up_1|1a0a45f74ddf98cc|anthony.simpson@ca-cib.com",
       "name": "Anthony Simpson",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a45f74ddf98cc",
       "source_sent_at": "2026-09-15T09:21:54.000Z",
-      "status": "RESERVED_FOR_SEND",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a45f74ddf98cc",
       "variable2": "Anthony",
@@ -45755,7 +45755,16 @@
         "duplicate_followup_found": false,
         "bounce_found": false,
         "automatic_absence_found": false
-      }
+      },
+      "sent_at": "2026-09-21T10:40:22.000Z",
+      "sent_message_id": "1a0c38d74046a948",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmed_at": "2026-09-21T10:40:22.000Z",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "confirmed_thread_id": "1a0a45f74ddf98cc"
     },
     {
       "channel": "gmail",
@@ -48853,6 +48862,39 @@
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
       }
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-307",
+      "due_at": "2026-09-23T12:40:22.000+02:00",
+      "email": "anthony.simpson@ca-cib.com",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-307|gmail|follow_up_2|1a0a45f74ddf98cc|anthony.simpson@ca-cib.com",
+      "name": "Anthony Simpson",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0c38d74046a948",
+      "source_sent_at": "2026-09-21T10:40:22.000Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a0a45f74ddf98cc",
+      "variable2": "Anthony",
+      "variable3": "les processus Finance et Risques",
+      "requires_provider_reconciliation_before_send": true,
+      "requires_linkedin_recheck_before_send": true,
+      "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_SAME_LOCAL_TIME",
+      "discovered_at": "2026-09-21T10:40:22.000Z",
+      "registry_validation": {
+        "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
+        "contact_present": true,
+        "path": "data/contacts_bancaires.csv",
+        "row_count": 500
+      },
+      "provider_reconciliation": {
+        "checked_at": null,
+        "human_reply_found": null,
+        "original_send_confirmed_in_state": true,
+        "sent_folder_recheck_required_before_send": true
+      }
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -51504,6 +51546,16 @@
       "sent_at": "2026-09-21T10:40:08.000Z",
       "message_id": "1a0c38d3b71dee68",
       "idempotency_key": "BANK-306|gmail|follow_up_1|1a0a45ecd5545f96|anneperrault@credit-agricole.net"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "contact_id": "BANK-307",
+      "channel": "gmail",
+      "sequence_step": "follow_up_1",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T10:40:22.000Z",
+      "message_id": "1a0c38d74046a948",
+      "idempotency_key": "BANK-307|gmail|follow_up_1|1a0a45f74ddf98cc|anthony.simpson@ca-cib.com"
     }
   ],
   "email_followup_batch_last_run": {
@@ -52008,11 +52060,11 @@
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
-      "confirmed_total": 55,
-      "gmail_confirmed": 44,
+      "confirmed_total": 56,
+      "gmail_confirmed": 45,
       "outlook_confirmed": 11,
       "refusal_thank_you_confirmed": 4,
-      "follow_up_1_confirmed": 51,
+      "follow_up_1_confirmed": 52,
       "manual_request_followups_confirmed": 0,
       "follow_up_2_confirmed": 0,
       "initial_emails_confirmed": 0,
@@ -52027,7 +52079,7 @@
     "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 50,
-    "confirmed_count": 5,
+    "confirmed_count": 6,
     "candidate_keys": [
       "BANK-242|gmail|follow_up_1|1a0a45c3b4e42c6a|vincent.maze@metrane.com",
       "BANK-244|gmail|follow_up_1|1a0a45cdfbf6b168|yannick.bruneau@bpce.fr",
@@ -52126,6 +52178,14 @@
         "kind": "follow_up_1",
         "message_id": "1a0c38d3b71dee68",
         "sent_at": "2026-09-21T10:40:08.000Z"
+      },
+      {
+        "id": "BANK-307",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c38d74046a948",
+        "sent_at": "2026-09-21T10:40:22.000Z"
       }
     ]
   }
