@@ -2861,6 +2861,19 @@
       "gmail_cross_box_matches": 0,
       "reason": "OOO_NO_RETURN_DATE_STOPPED",
       "scope": "ALL_EMAIL_BOXES_AND_ADDRESSES"
+    },
+    {
+      "contact_id": "BANK-134",
+      "channel": "all",
+      "reason": "OOO_NO_RETURN_DATE_STOPPED",
+      "source_message_id": "1a0c2bdaa27e3cae",
+      "thread_id": "1a0c2bdaa27e3cae",
+      "received_at": "2026-09-21T08:53:22+02:00",
+      "stopped_at": "2026-09-21T13:16:00+02:00",
+      "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "next_followup_at": null
     }
   ],
   "email_sequence_suspensions": [
@@ -8948,6 +8961,16 @@
       "smtp_status": "5.1.1",
       "email": "bertrandayoul@credit-agricole.net",
       "processed_at": "2026-09-21T13:00:00+02:00",
+      "external_action_taken": false
+    },
+    {
+      "message_id": "1a0c2bdaa27e3cae",
+      "thread_id": "1a0c2bdaa27e3cae",
+      "contact_id": "BANK-134",
+      "classification": "OOO_NO_RETURN_DATE_STOPPED",
+      "received_at": "2026-09-21T08:53:22+02:00",
+      "processed_at": "2026-09-21T13:16:00+02:00",
+      "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
       "external_action_taken": false
     }
   ],
@@ -50573,7 +50596,7 @@
     {
       "channel": "gmail",
       "contact_id": "BANK-134",
-      "due_at": "2026-09-23T08:53:12.000+02:00",
+      "due_at": null,
       "email": "sonia.aziza@natixis.com",
       "external_action_taken": false,
       "idempotency_key": "BANK-134|gmail|follow_up_2|1a0a4435c46529f3|sonia.aziza@natixis.com",
@@ -50581,11 +50604,16 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0c2bd7855415a2",
       "source_sent_at": "2026-09-21T06:53:12.000Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "OOO_NO_RETURN_DATE_STOPPED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a4435c46529f3",
       "variable2": "Sonia",
-      "variable3": "les processus Finance et Risques"
+      "variable3": "les processus Finance et Risques",
+      "previous_status": "SCHEDULED_NOT_DUE",
+      "next_followup_at": null,
+      "cancelled_at": "2026-09-21T13:16:00+02:00",
+      "cancel_reason": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
+      "ready": false
     },
     {
       "channel": "gmail",
@@ -52435,7 +52463,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T13:13:08+02:00",
+  "updated_at": "2026-09-21T13:16:00+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -54719,6 +54747,16 @@
         "1a0c3ab38a1821e7",
         "1a0c3ab75cc37914"
       ]
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "event": "OOO_NO_RETURN_DATE_STOP_APPLIED",
+      "at": "2026-09-21T13:16:00+02:00",
+      "contact_id": "BANK-134",
+      "source_message_id": "1a0c2bdaa27e3cae",
+      "cancelled_action": "follow_up_2",
+      "next_followup_at": null,
+      "external_messages_sent": 0
     }
   ],
   "email_followup_batch_last_run": {
@@ -54838,7 +54876,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T13:13:08+02:00",
+  "last_updated_at": "2026-09-21T13:16:00+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -55519,6 +55557,18 @@
       "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
       "automatic_reactivation": false,
       "gmail_cross_box_matches": 0
+    },
+    {
+      "contact_id": "BANK-134",
+      "channel": "gmail",
+      "source_message_id": "1a0c2bdaa27e3cae",
+      "thread_id": "1a0c2bdaa27e3cae",
+      "received_at": "2026-09-21T08:53:22+02:00",
+      "classification": "OOO_NO_RETURN_DATE_STOPPED",
+      "next_followup_at": null,
+      "decided_at": "2026-09-21T13:16:00+02:00",
+      "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
+      "automatic_reactivation": false
     }
   ],
   "outlook_reply_send_gate": {
@@ -55920,16 +55970,17 @@
     }
   ],
   "ooo_no_return_date_reclassification_last": {
-    "checked_at": "2026-09-21T12:46:49+02:00",
+    "checked_at": "2026-09-21T13:16:00+02:00",
     "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
-    "historical_candidates_examined": 2,
-    "reclassified": 2,
+    "historical_candidates_examined": 3,
+    "reclassified": 3,
     "contact_ids": [
       "BANK-317",
-      "BANK-378"
+      "BANK-378",
+      "BANK-134"
     ],
     "actions_cancelled": {
-      "email": 0,
+      "email": 1,
       "manual": 0,
       "linkedin": 0
     },
