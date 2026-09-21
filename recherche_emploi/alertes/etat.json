@@ -612,13 +612,13 @@
       "chat_receipt_confirmed": false,
       "note": "La portée se réduit : data a abouti avec CDI et Île-de-France et retrouve uniquement l’ancienne référence 9008. analyste reste à reprendre, car l’option CDI n’a pas été restituée au second essai.",
       "notification_produced_at": "2026-09-21T03:29:35.000Z",
-      "current_notification_status": "PREPARED",
+      "current_notification_status": "PRODUCED",
       "scope_change_count": 2,
       "last_scope_change_at": "2026-09-21T11:38:46.000Z",
       "scope_change_notification_prepared": true,
       "scope_change_notification_prepared_at": "2026-09-21T11:38:46.000Z",
-      "scope_change_notification_produced": false,
-      "scope_change_notification_produced_at": "2026-09-21T07:28:51.000Z"
+      "scope_change_notification_produced": true,
+      "scope_change_notification_produced_at": "2026-09-21T11:38:46.000Z"
     }
   },
   "last_completed_run": {
