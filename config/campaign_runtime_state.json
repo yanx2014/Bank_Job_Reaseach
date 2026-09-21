@@ -171,8 +171,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9137748",
-    "gmail_last_processed_message_id": "1a0b94bd2fb35544",
+    "gmail_last_processed_history_id": "9146801",
+    "gmail_last_processed_message_id": "1a0c38e38cf99537",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FidAAAA",
     "outlook_last_processed_received_at": "2026-09-21T10:47:34Z",
@@ -1977,6 +1977,26 @@
       "smtp_status": "5.1.0",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bjs4AAAA",
       "status": "PERMANENTLY_INVALID"
+    },
+    {
+      "contact_id": "BANK-306",
+      "email": "anneperrault@credit-agricole.net",
+      "address_slot": "Email 1",
+      "status": "PERMANENTLY_INVALID",
+      "provider_status": "USER_UNKNOWN",
+      "smtp_status": "5.1.1",
+      "invalidated_at": "2026-09-21T13:00:00+02:00",
+      "source_message_id": "1a0c38d4ee971c0d"
+    },
+    {
+      "contact_id": "BANK-313",
+      "email": "bertrandayoul@credit-agricole.net",
+      "address_slot": "Email 1",
+      "status": "PERMANENTLY_INVALID",
+      "provider_status": "USER_UNKNOWN",
+      "smtp_status": "5.1.1",
+      "invalidated_at": "2026-09-21T13:00:00+02:00",
+      "source_message_id": "1a0c38e38cf99537"
     }
   ],
   "email_inventory_2026_09_16": {
@@ -8909,6 +8929,26 @@
       "thread_id": "1a0a063db49f63a6",
       "refusal_thank_you_queued": true,
       "refusal_thank_you_idempotency_key": "BANK-195|email|refusal_thanks|1a0a063db49f63a6"
+    },
+    {
+      "message_id": "1a0c38d4ee971c0d",
+      "thread_id": "1a0a45ecd5545f96",
+      "contact_id": "BANK-306",
+      "classification": "PERMANENT_BOUNCE",
+      "smtp_status": "5.1.1",
+      "email": "anneperrault@credit-agricole.net",
+      "processed_at": "2026-09-21T13:00:00+02:00",
+      "external_action_taken": false
+    },
+    {
+      "message_id": "1a0c38e38cf99537",
+      "thread_id": "1a0a460bd104e189",
+      "contact_id": "BANK-313",
+      "classification": "PERMANENT_BOUNCE",
+      "smtp_status": "5.1.1",
+      "email": "bertrandayoul@credit-agricole.net",
+      "processed_at": "2026-09-21T13:00:00+02:00",
+      "external_action_taken": false
     }
   ],
   "gmail_webhook_events_processed": [
@@ -34552,6 +34592,42 @@
       "sent_at": "2026-09-17T09:54:52Z",
       "sent_folder_confirmed": true,
       "status": "EMAIL2_HARD_BOUNCE_CONFIRMED"
+    },
+    {
+      "contact_id": "BANK-306",
+      "name": "Anne Perrault",
+      "channel": "gmail",
+      "email1": "anneperrault@credit-agricole.net",
+      "email1_status": "PERMANENTLY_INVALID",
+      "email1_bounce_message_id": "1a0c38d4ee971c0d",
+      "email1_sent_message_id": "1a0c38d3b71dee68",
+      "email1_thread_id": "1a0a45ecd5545f96",
+      "email2": null,
+      "status": "REVIEW_REQUIRED_EMAIL2_NOT_AVAILABLE",
+      "review_reason": "EMAIL1_PERMANENT_BOUNCE_AND_NO_VERIFIED_EMAIL2_IN_REGISTRY",
+      "created_at": "2026-09-21T13:00:00+02:00",
+      "classified_at": "2026-09-21T13:00:00+02:00",
+      "idempotency_key": "BANK-306|gmail|email2_fallback|EMAIL2_MISSING",
+      "linkedin_effect": "NO_NEW_LINKEDIN_INVITATION_FOR_EMAIL1_BOUNCE",
+      "external_action_taken": false
+    },
+    {
+      "contact_id": "BANK-313",
+      "name": "Bertrand AYOUL",
+      "channel": "gmail",
+      "email1": "bertrandayoul@credit-agricole.net",
+      "email1_status": "PERMANENTLY_INVALID",
+      "email1_bounce_message_id": "1a0c38e38cf99537",
+      "email1_sent_message_id": "1a0c38de637bb685",
+      "email1_thread_id": "1a0a460bd104e189",
+      "email2": null,
+      "status": "REVIEW_REQUIRED_EMAIL2_NOT_AVAILABLE",
+      "review_reason": "EMAIL1_PERMANENT_BOUNCE_AND_NO_VERIFIED_EMAIL2_IN_REGISTRY",
+      "created_at": "2026-09-21T13:00:00+02:00",
+      "classified_at": "2026-09-21T13:00:00+02:00",
+      "idempotency_key": "BANK-313|gmail|email2_fallback|EMAIL2_MISSING",
+      "linkedin_effect": "NO_NEW_LINKEDIN_INVITATION_FOR_EMAIL1_BOUNCE",
+      "external_action_taken": false
     }
   ],
   "pending_email_followups": [
@@ -38413,7 +38489,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0ae1a2c8186391",
       "source_sent_at": "2026-09-17T06:42:28.078Z",
-      "status": "RESERVED_FOR_SEND",
+      "status": "DEFERRED_LINKEDIN_THREAD_INACCESSIBLE",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0ae1a2c8186391",
       "variable2": "David",
@@ -38445,7 +38521,11 @@
         "duplicate_followup_found": false,
         "bounce_found": false,
         "automatic_absence_found": false
-      }
+      },
+      "previous_status": "RESERVED_FOR_SEND",
+      "deferred_at": "2026-09-21T13:00:00+02:00",
+      "defer_reason": "ASSOCIATED_LINKEDIN_THREAD_CANNOT_BE_REVALIDATED",
+      "ready": false
     },
     {
       "channel": "gmail",
@@ -38491,7 +38571,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0ae1df98fe41c2",
       "source_sent_at": "2026-09-17T06:46:36.647Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "DEFERRED_LINKEDIN_THREAD_INACCESSIBLE",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0ae1df98fe41c2",
       "variable2": "Mohamed",
@@ -38511,7 +38591,11 @@
         "human_reply_found": null,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
-      }
+      },
+      "previous_status": "SCHEDULED_NOT_DUE",
+      "deferred_at": "2026-09-21T13:00:00+02:00",
+      "defer_reason": "ASSOCIATED_LINKEDIN_THREAD_CANNOT_BE_REVALIDATED",
+      "ready": false
     },
     {
       "channel": "gmail",
@@ -38557,7 +38641,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0ae1e9155f64d6",
       "source_sent_at": "2026-09-17T06:47:15.695Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "CANCELLED_EMAIL2_PERMANENT_BOUNCE",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0ae1e9155f64d6",
       "variable2": "Aymeric",
@@ -38577,7 +38661,11 @@
         "human_reply_found": null,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
-      }
+      },
+      "previous_status": "SCHEDULED_NOT_DUE",
+      "cancelled_at": "2026-09-21T13:00:00+02:00",
+      "cancel_reason": "EMAIL2_PERMANENT_BOUNCE_550_5_1_0",
+      "bounce_message_id": "1a0ae1e9c2d7ddea"
     },
     {
       "channel": "gmail",
@@ -46828,7 +46916,12 @@
       "confirmation_labels": [
         "SENT"
       ],
-      "confirmed_thread_id": "1a0a45ecd5545f96"
+      "confirmed_thread_id": "1a0a45ecd5545f96",
+      "delivery_status": "PERMANENT_BOUNCE",
+      "delivery_confirmed": false,
+      "bounce_message_id": "1a0c38d4ee971c0d",
+      "smtp_status": "5.1.1",
+      "bounce_classified_at": "2026-09-21T13:00:00+02:00"
     },
     {
       "channel": "gmail",
@@ -47005,7 +47098,12 @@
       "confirmation_labels": [
         "SENT"
       ],
-      "confirmed_thread_id": "1a0a460bd104e189"
+      "confirmed_thread_id": "1a0a460bd104e189",
+      "delivery_status": "PERMANENT_BOUNCE",
+      "delivery_confirmed": false,
+      "bounce_message_id": "1a0c38e38cf99537",
+      "smtp_status": "5.1.1",
+      "bounce_classified_at": "2026-09-21T13:00:00+02:00"
     },
     {
       "channel": "outlook",
@@ -50591,7 +50689,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0c38d3b71dee68",
       "source_sent_at": "2026-09-21T10:40:08.000Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "CANCELLED_PERMANENT_BOUNCE",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a45ecd5545f96",
       "variable2": "Anne",
@@ -50611,7 +50709,10 @@
         "human_reply_found": null,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
-      }
+      },
+      "previous_status": "SCHEDULED_NOT_DUE",
+      "cancelled_at": "2026-09-21T13:00:00+02:00",
+      "cancel_reason": "EMAIL1_PERMANENT_BOUNCE_550_5_1_1"
     },
     {
       "channel": "gmail",
@@ -50690,7 +50791,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0c38de637bb685",
       "source_sent_at": "2026-09-21T10:40:51.000Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "CANCELLED_PERMANENT_BOUNCE",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a460bd104e189",
       "variable2": "Bertrand",
@@ -50710,7 +50811,10 @@
         "human_reply_found": null,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
-      }
+      },
+      "previous_status": "SCHEDULED_NOT_DUE",
+      "cancelled_at": "2026-09-21T13:00:00+02:00",
+      "cancel_reason": "EMAIL1_PERMANENT_BOUNCE_550_5_1_1"
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -51209,7 +51313,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T12:54:33+02:00",
+  "updated_at": "2026-09-21T13:00:00+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -53398,6 +53502,24 @@
       "sent_at": "2026-09-21T10:40:51.000Z",
       "message_id": "1a0c38de637bb685",
       "idempotency_key": "BANK-313|gmail|follow_up_1|1a0a460bd104e189|bertrandayoul@credit-agricole.net"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "event": "RESERVATION_REBUILT_AFTER_EXTERNAL_RECIPIENT_GUARD",
+      "at": "2026-09-21T13:00:00+02:00",
+      "selected_count": 30,
+      "gmail_only": true,
+      "outlook_blocked_count": 95,
+      "permanent_bounces_classified": [
+        "BANK-306",
+        "BANK-313",
+        "BANK-250"
+      ],
+      "linkedin_thread_deferred": [
+        "BANK-112",
+        "BANK-175"
+      ],
+      "external_messages_sent": 0
     }
   ],
   "email_followup_batch_last_run": {
@@ -53898,7 +54020,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T12:54:33+02:00",
+  "last_updated_at": "2026-09-21T13:00:00+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -53910,7 +54032,10 @@
       "manual_request_followups_confirmed": 0,
       "follow_up_2_confirmed": 0,
       "initial_emails_confirmed": 0,
-      "completed_at": null
+      "completed_at": null,
+      "functional_outreach_confirmed": 54,
+      "courtesy_outside_quota_confirmed": 4,
+      "daily_functional_capacity": 100
     }
   },
   "email_followup_batch_active": {
@@ -53918,47 +54043,11 @@
     "started_at": "2026-09-21T12:34:00+02:00",
     "slot": "12:30",
     "timezone": "Europe/Paris",
-    "status": "PAUSED_OUTLOOK_REPLY_ROUTING_INCIDENT",
+    "status": "RESERVED_GMAIL_ONLY_AFTER_RECIPIENT_GUARD",
     "batch_capacity": 50,
-    "reserved_count": 50,
+    "reserved_count": 30,
     "confirmed_count": 8,
     "candidate_keys": [
-      "BANK-242|gmail|follow_up_1|1a0a45c3b4e42c6a|vincent.maze@metrane.com",
-      "BANK-244|gmail|follow_up_1|1a0a45cdfbf6b168|yannick.bruneau@bpce.fr",
-      "BANK-245|gmail|follow_up_1|1a0a45d83e764e3a|yvesmarie.cosquer@bpce.fr",
-      "BANK-301|gmail|follow_up_1|1a0a45e27e0c471b|aboubacar.toure@ca-cib.com",
-      "BANK-306|gmail|follow_up_1|1a0a45ecd5545f96|anneperrault@credit-agricole.net",
-      "BANK-307|gmail|follow_up_1|1a0a45f74ddf98cc|anthony.simpson@ca-cib.com",
-      "BANK-312|gmail|follow_up_1|1a0a460184c67de1|ayad.ouabbou@ca-cib.com",
-      "BANK-313|gmail|follow_up_1|1a0a460bd104e189|bertrandayoul@credit-agricole.net",
-      "BANK-315|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA|caroline.poulin@ca-cib.com",
-      "BANK-318|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA|christophe.roques@ca-assurances.fr",
-      "BANK-322|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA|herve.hoarau@ca-cib.com",
-      "BANK-333|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA|stephane.coulomb@ca-cib.com",
-      "BANK-334|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsuAAAA|timothee.lejeune@ca-paris.fr",
-      "BANK-401|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsvAAAA|abass.atarigbe@socgen.com",
-      "BANK-404|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsyAAAA|alexandre.segouin@socgen.com",
-      "BANK-405|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpszAAAA|angelique.lesourd@socgen.com",
-      "BANK-407|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps0AAAA|celine.alwardini@socgen.com",
-      "BANK-408|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps1AAAA|christine.balan@socgen.com",
-      "BANK-409|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps2AAAA|christine.lecart@socgen.com",
-      "BANK-411|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA|sandra.cochet@socgen.com",
-      "BANK-412|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps5AAAA|dalia.khachab@socgen.com",
-      "BANK-414|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps6AAAA|dekie.liu@socgen.com",
-      "BANK-416|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps7AAAA|elitza.munera@socgen.com",
-      "BANK-417|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA|emmanuel.lebacon@socgen.com",
-      "BANK-422|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps-AAAA|frederic.laurent@socgen.com",
-      "BANK-425|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptBAAAA|karine.hazard@socgen.com",
-      "BANK-426|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptCAAAA|laurence.voinier@socgen.com",
-      "BANK-427|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptDAAAA|lilia.charrada@socgen.com",
-      "BANK-428|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA|marie.lafleuriere@socgen.com",
-      "BANK-433|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptJAAAA|nicolas.contamine@socgen.com",
-      "BANK-435|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptLAAAA|pierre.boisseau@socgen.com",
-      "BANK-438|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA|sylvain.torchin@socgen.com",
-      "BANK-440|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptOAAAA|valerie.andries@socgen.com",
-      "BANK-441|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptPAAAA|valerie.vercoutre@socgen.com",
-      "BANK-442|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptQAAAA|wannes.hubloux@socgen.com",
-      "BANK-443|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA|audrey.wiss@socgen.com",
       "BANK-051|gmail|follow_up_1|1a0a9735b4a61cf8|lilia.fagnon@bnpparibas.com",
       "BANK-053|gmail|follow_up_1|1a0a974c2411f900|nassim.berkane@bnpparibas.com",
       "BANK-055|gmail|follow_up_1|1a0a974f4c0d0632|nicolas.gautier@bnpparibas.com",
@@ -53967,12 +54056,28 @@
       "BANK-061|gmail|follow_up_1|1a0a9758c5691452|renaud_guillot@bnpparibas.com",
       "BANK-062|gmail|follow_up_1|1a0a975becbfeb94|sebastien.neyrinck@bnpparibas.com",
       "BANK-063|gmail|follow_up_1|1a0a975f08a18740|stephane_aubin@bnpparibas.com",
-      "BANK-064|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA|thomas_pavie@bnpparibas.com",
-      "BANK-065|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA|xavier.lefort@bnpparibas.com",
-      "BANK-072|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptYAAAA|celine.khamly@bnpparibas.com",
-      "BANK-073|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA|corentin.herbinet@bnpparibas.com",
-      "BANK-074|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA|fadoua.elhorfi@bnpparibas.com",
-      "BANK-112|gmail|follow_up_1|1a0ae1a2c8186391|david.digridi@natixis.com"
+      "BANK-240|gmail|follow_up_1|1a0ae1d5ff83af95|veronique.dal@bpce.fr",
+      "BANK-189|gmail|follow_up_1|1a0ae1e2b316bc78|ye-ha.quan@natixis.com",
+      "BANK-424|gmail|follow_up_1|1a0ae4dd3cccc168|hugo.ferre@socgen.com",
+      "BANK-436|gmail|follow_up_1|1a0ae4e1fce55f99|romain.hertzog@socgen.com",
+      "BANK-444|gmail|follow_up_1|1a0ae4eabf2b9be5|xavier.chen@socgen.com",
+      "BANK-445|gmail|follow_up_1|1a0ae4eef9eb0d88|xavier.lambillotte@socgen.com",
+      "BANK-251|gmail|follow_up_1|1a0ae4f59dcb4a29|bakari.bidanessy@bpce.fr",
+      "BANK-252|gmail|follow_up_1|1a0ae4f9f78b5720|camille.coustal@bpce.fr",
+      "BANK-255|gmail|follow_up_1|1a0ae5075a5cd69b|dimitri.ghattas@bpce.fr",
+      "BANK-256|gmail|follow_up_1|1a0ae50b996875df|emmanuel.hessemann@bpce.fr",
+      "BANK-257|gmail|follow_up_1|1a0ae50fea288edf|fabien.andre@bpce.fr",
+      "BANK-260|gmail|follow_up_1|1a0ae51d46d6359c|faycel.cheurfa@bpce.fr",
+      "BANK-261|gmail|follow_up_1|1a0ae521dabf0aa9|frederic.debats@bpce.fr",
+      "BANK-262|gmail|follow_up_1|1a0ae52609701bb8|frederic.virot@bpce.fr",
+      "BANK-263|gmail|follow_up_1|1a0ae52a918e3094|guillaume.godart@bpce.fr",
+      "BANK-264|gmail|follow_up_1|1a0ae52f58cbc686|hajar.elkhalifi@bpce.fr",
+      "BANK-021|gmail|follow_up_2|1a094d07df163617|gael.figuiere@bnpparibas.com",
+      "BANK-022|gmail|follow_up_2|1a094d0865fee370|laurent.minot@bnpparibas.com",
+      "BANK-024|gmail|follow_up_2|1a094d0954debae1|laurence.beaumanoir@bnpparibas.com",
+      "BANK-025|gmail|follow_up_2|1a094d09d4312d93|alexandra_zarri@bnpparibas.com",
+      "BANK-028|gmail|follow_up_2|1a094d0b6e8c6749|arnaud.tulipe@bnpparibas.com",
+      "BANK-029|gmail|follow_up_2|1a094d0c02faaa32|aurelie.burfin@bnpparibas.com"
     ],
     "provider_revalidation": {
       "gmail_threads": 17,
@@ -54299,7 +54404,18 @@
       }
     ],
     "outlook_misroutes_confirmed": 21,
-    "pause_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_ROUTED_TO_SENDER_SELF"
+    "pause_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_ROUTED_TO_SENDER_SELF",
+    "remaining_batch_capacity": 42,
+    "functional_daily_remaining_before_send": 46,
+    "outlook_excluded_reason": "RECIPIENT_SELF_ADDRESS_GUARD",
+    "linkedin_deferred_contact_ids": [
+      "BANK-112",
+      "BANK-175"
+    ],
+    "permanent_bounce_excluded_contact_ids": [
+      "BANK-250"
+    ],
+    "reservation_persisted_at": "2026-09-21T13:00:00+02:00"
   },
   "ooo_no_return_date_stops": [
     {
