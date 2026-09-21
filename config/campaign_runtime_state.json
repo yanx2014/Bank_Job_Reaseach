@@ -46915,7 +46915,7 @@
       "requires_full_thread_revalidation_before_send": true,
       "sequence_step": "refusal_thanks",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA",
-      "status": "PENDING",
+      "status": "RESERVED",
       "subject": "RE: [EXTERNAL]  RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Emilie,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
@@ -46924,7 +46924,11 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "NON_BUSINESS_DAY_SATURDAY",
-      "original_priority": "refusal_thanks"
+      "original_priority": "refusal_thanks",
+      "reserved_at": "2026-09-21T06:40:13.905Z",
+      "lease_expires_at": "2026-09-21T06:55:13.906Z",
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "revalidated_at": "2026-09-21T06:40:13.905Z"
     },
     {
       "channel": "email",
