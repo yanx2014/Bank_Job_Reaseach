@@ -11,6 +11,12 @@ The language of the original job posting controls the entire application workflo
 - Detect and lock the application language before preparing documents or entering any form data.
 - If the available CV or cover letter is in the wrong language, stop and create or retrieve the correct-language version before continuing.
 
+## Canonical resumes
+
+- French: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf`
+- English: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`
+- All other resume variants are archives and are not eligible for applications.
+
 ## Pilot application
 
 The DV Trading `Junior Trading Operations Analyst` posting is in English. Its application, documents, form answers, and any questions asked to Yann must therefore be in English.

@@ -1,16 +1,29 @@
 {
-  "mode": "single_canonical_cv",
-  "canonical_cv": {
-    "id": "recherche_emploi",
-    "filename": "CV_Yann-Emmanuel_BROU.pdf",
-    "path": "cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
-    "format": "pdf",
-    "use_for_all_applications": true
+  "mode": "language_based_canonical_cv",
+  "canonical_cvs": {
+    "fr": {
+      "id": "recherche_emploi_fr",
+      "language": "fr",
+      "filename": "CV_Yann-Emmanuel_BROU.pdf",
+      "path": "cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
+      "format": "pdf",
+      "use_for_matching_language_applications": true
+    },
+    "en": {
+      "id": "recherche_emploi_en",
+      "language": "en",
+      "filename": "CV_Yann-Emmanuel_BROU_EN.pdf",
+      "path": "cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf",
+      "format": "pdf",
+      "use_for_matching_language_applications": true
+    }
   },
-  "selection_principle": "Utiliser exclusivement le CV canonique pour toutes les candidatures, quelle que soit l'offre.",
+  "language_source": "config/APPLICATION_LANGUAGE_POLICY.md",
+  "selection_principle": "La langue de l'offre détermine le CV canonique à utiliser. Ne jamais adapter le contenu à une offre particulière.",
   "offer_specific_cv_generation": false,
   "legacy_variants": {
     "status": "archives_only",
+    "path": "cv/pdf/archive/",
     "eligible_for_application": false
   }
 }

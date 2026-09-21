@@ -49,8 +49,9 @@ Apply `config/APPLICATION_LANGUAGE_POLICY.md`. The job posting's language contro
 
 ## Reusable-document references
 
-- French reference CV: `CV_Yann-Emmanuel_BROU.pdf`
-- English reference CV: `CV_Yann-Emmanuel_BROU_EN.pdf`
+- French reference CV: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf`
+- English reference CV: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`
+- Archived variants: `recherche_emploi/cv/pdf/archive/` — never use for an application.
 
 ## Learning loop after every application
 
@@ -77,4 +78,4 @@ Do not reuse an employer-specific answer as a universal fact unless it is indepe
 - UK work authorization: No
 - Sponsorship required now or in the future: Yes
 - Visa detail: No current UK visa declared; employer sponsorship required.
-- Status: English resume awaiting Yann's approval before any form data is entered.
+- Status: English resume validated by Yann and stored as the canonical English resume. The application form has not yet been completed or submitted.

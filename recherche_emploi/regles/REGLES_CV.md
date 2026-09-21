@@ -1,30 +1,32 @@
-# Règles canoniques — CV unique de recherche d'emploi
+# Règles canoniques — CV de recherche d'emploi par langue
 
 Validation : 21 septembre 2026  
 Propriétaire : Yann-Emmanuel BROU
 
-## Référence unique
+## Références actives
 
-Le seul CV autorisé pour toute candidature est :
+Les deux seuls CV autorisés sont :
 
-`cv/pdf/CV_Yann-Emmanuel_BROU.pdf`
+- offre en français : `cv/pdf/CV_Yann-Emmanuel_BROU.pdf` ;
+- offre en anglais : `cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`.
 
-Cette règle s'applique à toutes les offres, tous les groupes et tous les canaux de candidature.
+La langue originale de l'offre contrôle la sélection du CV et de tous les autres éléments de candidature.
 
 ## Utilisation
 
 - Livrable : PDF uniquement.
-- Toujours joindre le fichier canonique ci-dessus.
+- Toujours joindre le fichier canonique correspondant à la langue de l'offre.
 - Ne pas créer, sélectionner, fusionner ou adapter une variante selon l'offre.
 - Ne modifier ni le titre, ni l'introduction, ni les compétences, ni les expériences pour une offre particulière.
-- Toute évolution du CV exige une demande explicite de Yann-Emmanuel BROU et remplace ensuite la version canonique.
-- Les anciens CV conservés dans `cv/pdf/` sont des archives et ne doivent jamais être utilisés pour postuler.
+- Toute évolution d'un CV exige une demande explicite de Yann-Emmanuel BROU et remplace ensuite la référence active dans la langue concernée.
+- Les anciens CV conservés dans `cv/pdf/archive/` sont des archives et ne doivent jamais être utilisés pour postuler.
 
 ## Contrôle avant envoi
 
-- vérifier que le nom du fichier est exactement `CV_Yann-Emmanuel_BROU.pdf` ;
+- détecter et verrouiller la langue de l'offre ;
+- vérifier que le nom du fichier est exactement `CV_Yann-Emmanuel_BROU.pdf` en français ou `CV_Yann-Emmanuel_BROU_EN.pdf` en anglais ;
 - vérifier qu'il s'agit d'une page et que le texte reste sélectionnable ;
 - vérifier que le lien LinkedIn est exact, bleu, souligné et cliquable ;
-- vérifier que le fichier joint provient du chemin canonique.
+- vérifier que le fichier joint provient du chemin canonique correspondant.
 
 L'adaptation à une offre porte uniquement sur le message ou la lettre de motivation, jamais sur le CV.

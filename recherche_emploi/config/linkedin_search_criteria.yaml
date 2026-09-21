@@ -1,14 +1,14 @@
-version: 1
+version: 2
 updated_at: "2026-09-21"
 owner: "Yann-Emmanuel BROU"
 scope: "international_linkedin_job_search"
 
 language:
-  detection: "linkedin_interface"
+  detection: "job_posting"
   supported:
     - fr
     - en
-  rule: "Use the label matching the LinkedIn account interface language."
+  rule: "The original job posting language controls every application element and the canonical CV selection."
 
 search:
   keyword:
@@ -94,6 +94,13 @@ search_architecture:
   recommended_cadence: "PT1H"
   final_cadence_status: "to_validate_after_pilot"
 
+qualification:
+  exclude_internships: true
+  minimum_explicit_skill_matches: 2
+  mandatory_experience_years:
+    rule: "Apply only when verified relevant experience meets the stated mandatory years."
+    if_not_stated: "eligible"
+
 application:
   pilot_first: true
   preferred_route:
@@ -107,6 +114,8 @@ application:
   verification_mailboxes:
     - "Gmail"
     - "Outlook"
-  canonical_cv: "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf"
+  canonical_cv_by_language:
+    fr: "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf"
+    en: "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf"
   no_duplicate_application: true
   no_duplicate_employer_account: true

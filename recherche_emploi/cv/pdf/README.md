@@ -1,11 +1,12 @@
 # CV à utiliser
 
-## Référence active unique
+## Références actives par langue
 
-`CV_Yann-Emmanuel_BROU.pdf`
+- Français : `CV_Yann-Emmanuel_BROU.pdf`
+- English: `CV_Yann-Emmanuel_BROU_EN.pdf`
 
-Ce fichier est le seul CV autorisé pour toutes les candidatures et la prospection.
+La langue de l'offre détermine le CV à joindre : français pour une offre en français, anglais pour une offre en anglais. Ces deux fichiers sont les seules références actives pour la recherche d'emploi.
 
 ## Archives
 
-Tous les autres PDF présents dans ce dossier sont conservés uniquement comme historique. Ils ne doivent être ni sélectionnés, ni envoyés, ni utilisés comme base d'une nouvelle candidature.
+Les anciennes variantes sont conservées dans `archive/` uniquement comme historique. Elles ne doivent être ni sélectionnées, ni envoyées, ni utilisées comme base d'une nouvelle candidature.

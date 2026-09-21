@@ -33,9 +33,9 @@ Après qualification, classer avec le **Problem Exposure Score** : incidents, pr
 2. Archiver l'URL, la référence, l'entité, la date, le contrat et la localisation.
 3. Appliquer les cinq portes.
 4. Documenter verdict, preuves, écarts et Problem Exposure Score.
-5. Joindre exclusivement `cv/pdf/CV_Yann-Emmanuel_BROU.pdf`, sans adaptation à l'offre.
-6. Rédiger le message de motivation pour l'offre.
-7. Rédiger la lettre seulement lorsqu'elle est demandée ou utile.
+5. Détecter la langue de l'offre et joindre exclusivement le CV canonique correspondant : `cv/pdf/CV_Yann-Emmanuel_BROU.pdf` en français ou `cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf` en anglais, sans adaptation à l'offre.
+6. Rédiger le message de motivation dans la langue de l'offre.
+7. Rédiger la lettre dans la langue de l'offre seulement lorsqu'elle est demandée ou utile.
 8. Contrôler ensemble offre, CV canonique, message et lettre.
 9. Conserver le dossier sous `candidatures/[groupe]/[reference]/`.
 10. Enregistrer le statut et la prochaine action.
@@ -44,8 +44,8 @@ Après qualification, classer avec le **Problem Exposure Score** : incidents, pr
 
 - site carrière officiel pour l'offre et son statut ;
 - site officiel du groupe pour le contexte ;
-- CV canonique et preuves validées pour toute affirmation sur Yann-Emmanuel.
+- CV canonique correspondant à la langue et preuves validées pour toute affirmation sur Yann-Emmanuel.
 
 ## Séparation
 
-Ces règles ne gouvernent pas la campagne de prospection directe. Les contacts, emails, messages LinkedIn, relances et quotas de campagne restent dans leur architecture propre. Le CV joint demeure toutefois le même CV canonique.
+Ces règles ne gouvernent pas la campagne de prospection directe. Les contacts, emails, messages LinkedIn, relances et quotas de campagne restent dans leur architecture propre. Lorsqu'un CV est joint, sa langue doit toujours correspondre à celle de l'offre ou du message.

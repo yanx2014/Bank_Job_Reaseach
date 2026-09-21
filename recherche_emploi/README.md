@@ -2,23 +2,24 @@
 
 Ce dossier est la source de vérité pour toute la recherche d'emploi **hors prospection directe par email ou LinkedIn**.
 
-## CV canonique
+## CV canoniques par langue
 
-Le seul CV à utiliser pour postuler est :
+Les deux seuls CV à utiliser pour postuler sont :
 
-`cv/pdf/CV_Yann-Emmanuel_BROU.pdf`
+- français : `cv/pdf/CV_Yann-Emmanuel_BROU.pdf` ;
+- anglais : `cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`.
 
-Il s'applique à toutes les offres. Les anciens PDF restent présents uniquement comme archives et ne doivent pas être joints à une candidature. La personnalisation par offre concerne le message et, si nécessaire, la lettre de motivation — jamais le CV.
+La langue de l'offre détermine automatiquement lequel joindre. Les anciens PDF sont rangés dans `cv/pdf/archive/` et ne doivent pas être joints à une candidature. La personnalisation par offre concerne le message et, si nécessaire, la lettre de motivation — jamais le CV.
 
 ## Périmètre
 
 - `alertes/` : collecte, filtres, état et liste des offres.
 - `offres/` : registre des offres à traiter.
 - `candidatures/` : dossiers produits par groupe et référence.
-- `cv/` : CV canonique et archives historiques.
+- `cv/` : CV canoniques français et anglais, ainsi que les archives historiques.
 - `regles/` : règles canoniques de qualification et de rédaction.
 - `modeles/` : trames de travail pour une candidature à une offre.
-- `config/` : paramètres de recherche et référence du CV unique.
+- `config/` : paramètres de recherche et références des CV par langue.
 - `scripts/` : outils de traitement des candidatures.
 - `entretiens/` : préparation aux entretiens.
 
