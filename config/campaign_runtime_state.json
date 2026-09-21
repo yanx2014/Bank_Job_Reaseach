@@ -47051,11 +47051,15 @@
       "requires_full_thread_revalidation_before_send": true,
       "sequence_step": "refusal_thanks",
       "source_message_id": "1a0b9d96e323101f",
-      "status": "PENDING",
+      "status": "RESERVED",
       "subject": "RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Mathieu,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
-      "thread_id": "1a0a063db49f63a6"
+      "thread_id": "1a0a063db49f63a6",
+      "reserved_at": "2026-09-21T06:43:54.395Z",
+      "lease_expires_at": "2026-09-21T06:58:54.395Z",
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "revalidated_at": "2026-09-21T06:43:54.395Z"
     }
   ],
   "policy_amendments": [
@@ -47278,7 +47282,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:43:40.126Z",
+  "updated_at": "2026-09-21T06:43:54.395Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
