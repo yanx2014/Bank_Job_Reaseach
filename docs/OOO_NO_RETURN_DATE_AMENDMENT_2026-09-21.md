@@ -59,3 +59,7 @@ Conserver les autres règles déjà en vigueur : même boîte, même fil, même 
 - Réponse humaine ou envoi déjà confirmé : arrêt/idempotence inchangés.
 
 Une modification de configuration ou de prompt n'est pas une preuve que tous les fils ont déjà été reclassés ni qu'un message a été envoyé. Les comptes rendus doivent distinguer ces états.
+
+## 6. Incident Outlook du 21 septembre 2026
+
+Lire et appliquer `docs/OUTLOOK_SELF_RECIPIENT_INCIDENT_2026-09-21.md`. Les 21 messages envoyés depuis et vers `yann.brou222@outlook.com` entre 10:41:11Z et 10:47:34Z sont des erreurs de destination, pas des relances livrées aux prospects. Ils ne font avancer aucune séquence prospect. Toute relance corrective exige la résolution du prospect et du fil source, puis l'ensemble des contrôles de réponse, absence, opposition, doublon, échéance et capacité fournisseur.
