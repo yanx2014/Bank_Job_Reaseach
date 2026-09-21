@@ -46959,7 +46959,7 @@
       "requires_full_thread_revalidation_before_send": true,
       "sequence_step": "refusal_thanks",
       "source_message_id": "1a0b4d79eb06d629",
-      "status": "PENDING",
+      "status": "RESERVED",
       "subject": "RE: [EXTERNAL] Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU",
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Guillaume,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
@@ -46968,7 +46968,11 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "NON_BUSINESS_DAY_SATURDAY",
-      "original_priority": "refusal_thanks"
+      "original_priority": "refusal_thanks",
+      "reserved_at": "2026-09-21T06:41:41.770Z",
+      "lease_expires_at": "2026-09-21T06:56:41.770Z",
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "revalidated_at": "2026-09-21T06:41:41.770Z"
     },
     {
       "channel": "email",
