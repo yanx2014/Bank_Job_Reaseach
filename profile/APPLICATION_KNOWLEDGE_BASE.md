@@ -8,6 +8,7 @@ This file stores only verified, reusable answers and evidence from completed or 
 - Preferred pronouns: He/Him
 - Current residence: Nanterre, France
 - Email: yann.brou222@outlook.com
+- Application email policy: use `yann.brou222@outlook.com` as the only candidate email address on every application.
 - Phone: +33 7 63 74 88 36
 - LinkedIn: https://www.linkedin.com/in/yann-emmanuel-brou/
 - French citizen: Yes
@@ -15,6 +16,7 @@ This file stores only verified, reusable answers and evidence from completed or 
 ## Education
 
 - ECE Paris, Engineering Degree in Computer Science - Information Systems & Cybersecurity
+- Verified undergraduate disciplines for application checkboxes: Cybersecurity and Entrepreneurship
 - Attendance: September 2022 to June 2025
 - OMNES Education London School, international semester in Computer Engineering, 2023
 - ESIGELEC, integrated preparatory programme, 2020 to 2022
@@ -24,7 +26,7 @@ This file stores only verified, reusable answers and evidence from completed or 
 - Greenhouse school and university mapping: search the available predefined choices for `ECE Paris` and close name variants first. Select `Other` only when no exact ECE Paris entry exists; never substitute `University of Paris`, which is a different institution. Retain ECE Paris as the verified school in the main education record.
 - Greenhouse degree mapping: `Engineer's Degree`.
 - Greenhouse primary education discipline: `Information Systems` when the form allows only one choice, because it is the closest exact predefined match to the verified degree specialization in Information Systems & Cybersecurity.
-- Verified undergrad disciplines for multi-select or checkbox fields: `Computer Science`, `Cybersecurity`, and `Information Systems`. Use those exact predefined choices and leave `Other` unchecked when they are available.
+- Verified undergrad disciplines for multi-select or checkbox fields: `Cybersecurity` and `Entrepreneurship`. Use those exact predefined choices only and leave `Computer Science`, `Information Systems`, and `Other` unchecked unless Yann later changes this fact.
 - Graduation status: `I've already graduated`.
 - Education form dates: September 2022 to June 2025.
 - Relevant internship experience at a proprietary trading firm: No.
@@ -34,11 +36,15 @@ These mappings are reusable only when the future form offers equivalent labels. 
 
 ## Work authorization
 
-- France: Authorized through French citizenship.
-- United Kingdom: Not currently authorized to work; employer sponsorship required now and in the future. No current UK visa has been declared.
-- United States: Not yet verified. Ask in English when first required by a US application.
-- Luxembourg: Not yet verified. Ask in the language of the offer when first required.
-- Switzerland: Not yet verified. Ask in the language of the offer when first required.
+Answer work-authorization and sponsorship questions country by country; never assume that every foreign role requires sponsorship.
+
+- France: Authorized through French citizenship; no employer sponsorship required.
+- Luxembourg: Authorized to work as a French/EU citizen under EU free-movement rules; no employer sponsorship required. Residence-registration formalities may apply.
+- Switzerland: French/EU citizens generally do not require employer sponsorship under the EU–Switzerland free-movement framework, but cantonal work/residence permit or notification formalities may apply. Read the exact form wording before answering.
+- United Kingdom: Not currently authorized to work; employer sponsorship required now and in the future because no UK immigration status or visa has been declared.
+- United States: French citizenship alone does not confer US work authorization. Existing US status has not been verified; ask in English when first required by a US application.
+
+Official basis checked on 2026-09-21: EU nationals generally do not need a work permit elsewhere in the EU; Luxembourg confirms EU citizens' right to work; Switzerland applies the free-movement framework to French citizens; UK free movement for EU citizens ended on 31 December 2020.
 
 ## Verified professional experience
 
@@ -95,7 +101,7 @@ Do not reuse an employer-specific answer as a universal fact unless it is indepe
 - School selection: Other only after searches for ECE Paris and close French/English name variants returned no exact institution match.
 - Degree selection: Engineer's Degree.
 - Primary discipline: Information Systems (closest exact predefined match after reviewing all 72 discipline choices).
-- Additional undergrad disciplines: Computer Science, Cybersecurity, Information Systems (all exact matches in the complete 83-option checkbox list; Other left unchecked).
+- Undergrad disciplines: Cybersecurity and Entrepreneurship (the two verified exact matches in the complete 83-option checkbox list; Computer Science, Information Systems, and Other left unchecked).
 - Graduation selection: I've already graduated.
 - Proprietary-trading internship experience: No.
 - Country of residence: France.
@@ -103,4 +109,5 @@ Do not reuse an employer-specific answer as a universal fact unless it is indepe
 - Candidate Personal Data Disclosure: acknowledged for this application.
 - DV Trading Privacy Policy: read and agreed for this application.
 - Document attached: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`.
-- Status: All known fields are completed and the English resume is attached. The application has not been submitted.
+- Candidate email: yann.brou222@outlook.com (sole email used).
+- Status: All known fields were rechecked after the discipline, email, and country-specific sponsorship corrections; the English resume is attached. The application has not been submitted.
