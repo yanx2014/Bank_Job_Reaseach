@@ -43289,7 +43289,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsOAAAA",
       "source_sent_at": "2026-09-14T14:51:14Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsOAAAA",
       "variable2": "Mohamed",
@@ -43314,7 +43314,11 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "reserved_at": "2026-09-21T06:45:13.177Z",
+      "lease_expires_at": "2026-09-21T07:00:13.177Z",
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "revalidated_at": "2026-09-21T06:45:13.177Z"
     },
     {
       "channel": "outlook",
@@ -47363,7 +47367,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:44:59.108Z",
+  "updated_at": "2026-09-21T06:45:13.177Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
