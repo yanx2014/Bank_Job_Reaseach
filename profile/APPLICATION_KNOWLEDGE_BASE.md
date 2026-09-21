@@ -86,6 +86,18 @@ Append or update only verified information that can improve future applications:
 
 Do not reuse an employer-specific answer as a universal fact unless it is independently verified and clearly marked reusable.
 
+## Operational application workflow
+
+- Before each application run, obtain current LinkedIn result counts for France, United Kingdom, United States, Luxembourg, and Switzerland.
+- Process countries in ascending order of current result count, finishing with the country that has the most offers.
+- Current order checked on 2026-09-21: Luxembourg (11), Switzerland (21), France (41), United Kingdom (309), United States (2,184).
+- Reject any internship when the title or the full description indicates internship, intern, stage, stagiaire, placement, or an equivalent label.
+- Require at least two verified skill matches.
+- Apply only when Yann meets the stated required years of experience; if no experience duration is stated, this gate passes.
+- Use the offer's language for the CV, form answers, and ChatGPT questions.
+- After an offer has been completed, rejected, or otherwise finished, close its job and application tabs. Keep only tabs still needed for active work to avoid unnecessary memory use.
+- Continue to use the approval gate before final submission unless Yann explicitly changes that rule.
+
 ## Current pilot
 
 - Employer: DV Trading
