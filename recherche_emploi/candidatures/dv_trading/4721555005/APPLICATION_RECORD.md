@@ -10,7 +10,7 @@
 - Job URL: https://job-boards.greenhouse.io/dvtrading/jobs/4721555005?gh_src=osn7o2aw5us
 - Source: LinkedIn
 - Prepared: 2026-09-21
-- Status: Form completed, every dropdown and checkbox option audited, and resume attached; not submitted.
+- Status: Form rechecked after the updated discipline, email, and sponsorship requirements; resume attached; not submitted.
 
 ## Document used
 
@@ -21,7 +21,7 @@
 
 - First name: Yann-Emmanuel
 - Last name: BROU
-- Email: yann.brou222@outlook.com
+- Email: yann.brou222@outlook.com — sole candidate email field and sole address used.
 - Phone country: France (+33)
 - Phone: 7 63 74 88 36
 - LinkedIn: https://www.linkedin.com/in/yann-emmanuel-brou/
@@ -32,12 +32,12 @@
 - End date: June 2025
 - University reconfirmation: Other — the complete 195-option list did not contain ECE Paris; `University of Paris` was rejected because it is a different institution.
 - Graduation status: I've already graduated
-- Undergrad disciplines: Computer Science; Cybersecurity; Information Systems — exact predefined matches selected after reviewing all 83 checkbox options; `Other` left unchecked.
+- Undergrad disciplines: Cybersecurity; Entrepreneurship — the two user-verified exact predefined matches selected after reviewing all 83 checkbox options; Computer Science, Information Systems, and Other left unchecked.
 - Relevant proprietary-trading internship experience: No
 - Country of residence: France
 - US state: Not applicable; left blank
 - Authorized to work in the United Kingdom for any employer: No
-- Employer sponsorship required now or in the future: Yes
+- Employer sponsorship required now or in the future: Yes — correct for this UK role because French citizenship no longer grants UK free-movement work rights and no current UK status or visa has been declared.
 - Visa detail: No current UK visa; employer sponsorship required.
 - Preferred pronouns: He/Him
 - How the role was found: LinkedIn
@@ -52,7 +52,7 @@
 - Education start and end month lists: all 12 options reviewed in each; September and June selected.
 - University reconfirmation list: all 195 options reviewed; Other selected only because ECE Paris is absent.
 - Graduation, internship, work-authorization, sponsorship, pronoun, source, disclosure, and terms lists: every available option reviewed before selection.
-- Undergrad discipline checkboxes: all 83 options reviewed; only the three verified exact matches selected.
+- Undergrad discipline checkboxes: all 83 options reviewed; only Cybersecurity and Entrepreneurship selected.
 - Optional proprietary-trading-firm list: all 31 options reviewed; left blank because the verified internship answer is No.
 - Country-of-residence list: all 195 options reviewed; France selected.
 - US-state list: all 50 options reviewed; left blank because it is not applicable.
@@ -66,4 +66,4 @@
 
 ## Next action
 
-Review the completed form, obtain action-time confirmation for final submission, handle any CAPTCHA only with the required confirmation, and then submit.
+Wait for Yann's explicit approval. After approval, obtain action-time confirmation for final submission, handle any CAPTCHA only with the required confirmation, and then submit.
