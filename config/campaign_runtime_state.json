@@ -44693,13 +44693,13 @@
       "contact_id": "BANK-202",
       "due_at": "2026-09-17T08:54:55.000Z",
       "email": "abdelnacer.bessaih@bpce.fr",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-202|gmail|follow_up_1|1a0a446c31302d3d|abdelnacer.bessaih@bpce.fr",
       "name": "Abdelnacer Bessaih",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a446c31302d3d",
       "source_sent_at": "2026-09-15T08:54:55.000Z",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a446c31302d3d",
       "variable2": "Abdelnacer",
@@ -44726,9 +44726,14 @@
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
       "original_priority": "follow_up_1",
       "reserved_at": "2026-09-21T06:54:23.378Z",
-      "lease_expires_at": "2026-09-21T07:09:23.378Z",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-      "revalidated_at": "2026-09-21T06:54:23.378Z"
+      "revalidated_at": "2026-09-21T06:54:23.378Z",
+      "sent_at": "2026-09-21T06:54:25.000Z",
+      "sent_message_id": "1a0c2be94efc447c",
+      "sent_folder_confirmed": true,
+      "text_content": "Bonjour Abdelnacer,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours et je serais ravi d’échanger brièvement avec vous si vous avez un créneau.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
+      "fu2_due_at": "2026-09-23T08:54:25.000+02:00"
     },
     {
       "channel": "gmail",
@@ -47629,6 +47634,23 @@
       "thread_id": "1a0a446297c84a43",
       "variable2": "Abdelkrim",
       "variable3": "la donnée et le reporting de risque"
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-202",
+      "due_at": "2026-09-23T08:54:25.000+02:00",
+      "email": "abdelnacer.bessaih@bpce.fr",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-202|gmail|follow_up_2|1a0a446c31302d3d|abdelnacer.bessaih@bpce.fr",
+      "name": "Abdelnacer Bessaih",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0c2be94efc447c",
+      "source_sent_at": "2026-09-21T06:54:25.000Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a0a446c31302d3d",
+      "variable2": "Abdelnacer",
+      "variable3": "la donnée et le reporting de risque"
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -48121,7 +48143,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:54:23.378Z",
+  "updated_at": "2026-09-21T06:54:27.086Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -50090,6 +50112,16 @@
       "sent_at": "2026-09-21T06:54:07.000Z",
       "message_id": "1a0c2be50e3645c6",
       "idempotency_key": "BANK-201|gmail|follow_up_1|1a0a446297c84a43|abdelkrim.diab@bpce.fr"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "contact_id": "BANK-202",
+      "channel": "gmail",
+      "sequence_step": "follow_up_1",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T06:54:25.000Z",
+      "message_id": "1a0c2be94efc447c",
+      "idempotency_key": "BANK-202|gmail|follow_up_1|1a0a446c31302d3d|abdelnacer.bessaih@bpce.fr"
     }
   ],
   "email_followup_batch_last_run": {
