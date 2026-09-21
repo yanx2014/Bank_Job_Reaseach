@@ -43941,13 +43941,13 @@
       "contact_id": "BANK-110",
       "due_at": "2026-09-17T08:37:49.000Z",
       "email": "charlotte.pavis@natixis.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-110|gmail|follow_up_1|1a0a4371868924e7|charlotte.pavis@natixis.com",
       "name": "Charlotte PAVIS",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a4371868924e7",
       "source_sent_at": "2026-09-15T08:37:49.000Z",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a4371868924e7",
       "variable2": "Charlotte",
@@ -43974,9 +43974,14 @@
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
       "original_priority": "follow_up_1",
       "reserved_at": "2026-09-21T06:49:26.569Z",
-      "lease_expires_at": "2026-09-21T07:04:26.569Z",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-      "revalidated_at": "2026-09-21T06:49:26.569Z"
+      "revalidated_at": "2026-09-21T06:49:26.569Z",
+      "sent_at": "2026-09-21T06:49:28.000Z",
+      "sent_message_id": "1a0c2ba11996de96",
+      "sent_folder_confirmed": true,
+      "text_content": "Bonjour Charlotte,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours et je serais ravi d’échanger brièvement avec vous si vous avez un créneau.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
+      "fu2_due_at": "2026-09-23T08:49:28.000+02:00"
     },
     {
       "channel": "gmail",
@@ -47213,6 +47218,23 @@
       "thread_id": "1a0a4367d55282e7",
       "variable2": "Cedric",
       "variable3": "la donnée et le reporting de risque"
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-110",
+      "due_at": "2026-09-23T08:49:28.000+02:00",
+      "email": "charlotte.pavis@natixis.com",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-110|gmail|follow_up_2|1a0a4371868924e7|charlotte.pavis@natixis.com",
+      "name": "Charlotte PAVIS",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0c2ba11996de96",
+      "source_sent_at": "2026-09-21T06:49:28.000Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a0a4371868924e7",
+      "variable2": "Charlotte",
+      "variable3": "la transformation des processus bancaires"
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -47705,7 +47727,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:49:26.569Z",
+  "updated_at": "2026-09-21T06:49:30.859Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -49514,6 +49536,16 @@
       "sent_at": "2026-09-21T06:49:10.000Z",
       "message_id": "1a0c2b9c7281ec1c",
       "idempotency_key": "BANK-108|gmail|follow_up_1|1a0a4367d55282e7|cedric.kalvelage@natixis.com"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "contact_id": "BANK-110",
+      "channel": "gmail",
+      "sequence_step": "follow_up_1",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T06:49:28.000Z",
+      "message_id": "1a0c2ba11996de96",
+      "idempotency_key": "BANK-110|gmail|follow_up_1|1a0a4371868924e7|charlotte.pavis@natixis.com"
     }
   ],
   "email_followup_batch_last_run": {
