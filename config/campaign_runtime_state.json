@@ -46669,13 +46669,13 @@
       "contact_id": "BANK-417",
       "due_at": "2026-09-17T14:12:03.000Z",
       "email": "emmanuel.lebacon@socgen.com",
-      "external_action_taken": false,
+      "external_action_taken": null,
       "idempotency_key": "BANK-417|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA|emmanuel.lebacon@socgen.com",
       "name": "Emmanuel LE BACON",
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA",
       "source_sent_at": "2026-09-15T14:12:03.000Z",
-      "status": "RESERVED_FOR_SEND",
+      "status": "RESULT_UNKNOWN_NO_RETRY",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA",
       "variable2": "Emmanuel",
@@ -46712,7 +46712,9 @@
         "duplicate_followup_found": false,
         "bounce_found": false,
         "automatic_absence_found": false
-      }
+      },
+      "result_unknown_at": "2026-09-21T10:45:59.665Z",
+      "block_reason": "OUTLOOK_SENT_FOLDER_CONFIRMATION_MISSING"
     },
     {
       "channel": "outlook",
@@ -52437,6 +52439,13 @@
       },
       {
         "id": "BANK-416",
+        "status": "RESULT_UNKNOWN_NO_RETRY",
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "reason": "OUTLOOK_SENT_FOLDER_CONFIRMATION_MISSING"
+      },
+      {
+        "id": "BANK-417",
         "status": "RESULT_UNKNOWN_NO_RETRY",
         "channel": "outlook",
         "kind": "follow_up_1",
