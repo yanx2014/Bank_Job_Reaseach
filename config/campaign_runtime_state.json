@@ -45418,13 +45418,13 @@
       "contact_id": "BANK-242",
       "due_at": "2026-09-17T09:18:22.000Z",
       "email": "vincent.maze@metrane.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-242|gmail|follow_up_1|1a0a45c3b4e42c6a|vincent.maze@metrane.com",
       "name": "Vincent Maze",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a45c3b4e42c6a",
       "source_sent_at": "2026-09-15T09:18:22.000Z",
-      "status": "RESERVED_FOR_SEND",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a45c3b4e42c6a",
       "variable2": "Vincent",
@@ -45461,7 +45461,15 @@
         "duplicate_followup_found": false,
         "bounce_found": false,
         "automatic_absence_found": false
-      }
+      },
+      "sent_at": "2026-09-21T10:38:02.000Z",
+      "sent_message_id": "1a0c38b501ed72e0",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "confirmed_at": "2026-09-21T10:38:02.000Z"
     },
     {
       "channel": "gmail",
@@ -48644,6 +48652,39 @@
       "thread_id": "1a0a45b98d6e083e",
       "variable2": "Vincent",
       "variable3": "la donnée et le reporting de risque"
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-242",
+      "due_at": "2026-09-23T12:38:02+02:00",
+      "email": "vincent.maze@metrane.com",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-242|gmail|follow_up_2|1a0a45c3b4e42c6a|vincent.maze@metrane.com",
+      "name": "Vincent Maze",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0c38b501ed72e0",
+      "source_sent_at": "2026-09-21T10:38:02.000Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a0a45c3b4e42c6a",
+      "variable2": "Vincent",
+      "variable3": "la donnée et le reporting de risque",
+      "requires_provider_reconciliation_before_send": true,
+      "requires_linkedin_recheck_before_send": true,
+      "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_SAME_LOCAL_TIME",
+      "discovered_at": "2026-09-21T10:38:02.000Z",
+      "registry_validation": {
+        "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
+        "contact_present": true,
+        "path": "data/contacts_bancaires.csv",
+        "row_count": 500
+      },
+      "provider_reconciliation": {
+        "checked_at": null,
+        "human_reply_found": null,
+        "original_send_confirmed_in_state": true,
+        "sent_folder_recheck_required_before_send": true
+      }
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -51245,6 +51286,16 @@
       "sent_at": "2026-09-21T06:58:27.000Z",
       "message_id": "1a0c2c24865d4f92",
       "idempotency_key": "BANK-241|gmail|follow_up_1|1a0a45b98d6e083e|vincent.dai@meritis.fr"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "contact_id": "BANK-242",
+      "channel": "gmail",
+      "sequence_step": "follow_up_1",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T10:38:02.000Z",
+      "message_id": "1a0c38b501ed72e0",
+      "idempotency_key": "BANK-242|gmail|follow_up_1|1a0a45c3b4e42c6a|vincent.maze@metrane.com"
     }
   ],
   "email_followup_batch_last_run": {
@@ -51748,16 +51799,16 @@
   "last_updated_at": "2026-09-21T11:28:15+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
-      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-      "confirmed_total": 50,
-      "gmail_confirmed": 39,
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "confirmed_total": 51,
+      "gmail_confirmed": 40,
       "outlook_confirmed": 11,
       "refusal_thank_you_confirmed": 4,
-      "follow_up_1_confirmed": 46,
+      "follow_up_1_confirmed": 47,
       "manual_request_followups_confirmed": 0,
       "follow_up_2_confirmed": 0,
       "initial_emails_confirmed": 0,
-      "completed_at": "2026-09-21T08:58:27+02:00"
+      "completed_at": null
     }
   },
   "email_followup_batch_active": {
@@ -51765,10 +51816,10 @@
     "started_at": "2026-09-21T12:34:00+02:00",
     "slot": "12:30",
     "timezone": "Europe/Paris",
-    "status": "RESERVED",
+    "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 50,
-    "confirmed_count": 0,
+    "confirmed_count": 1,
     "candidate_keys": [
       "BANK-242|gmail|follow_up_1|1a0a45c3b4e42c6a|vincent.maze@metrane.com",
       "BANK-244|gmail|follow_up_1|1a0a45cdfbf6b168|yannick.bruneau@bpce.fr",
@@ -51826,6 +51877,16 @@
       "outlook_mailbox_matches": 33,
       "checked_at": "2026-09-21T12:34:00+02:00",
       "technical_recoveries": 1
-    }
+    },
+    "results": [
+      {
+        "id": "BANK-242",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c38b501ed72e0",
+        "sent_at": "2026-09-21T10:38:02.000Z"
+      }
+    ]
   }
 }
