@@ -66,6 +66,8 @@ Do not total overlapping roles twice. For each offer, calculate only the relevan
 
 Apply `config/APPLICATION_LANGUAGE_POLICY.md`. The job posting's language controls all documents, form answers, messages, and questions asked to Yann in ChatGPT.
 
+- Mandatory-language gate: if an offer explicitly requires a language that is not verified in Yann's profile, skip the offer. Do not infer proficiency. A language described only as preferred, advantageous, or a plus is not an automatic exclusion.
+
 ## Reusable-document references
 
 - French reference CV: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf`
@@ -94,9 +96,14 @@ Do not reuse an employer-specific answer as a universal fact unless it is indepe
 - Reject any internship when the title or the full description indicates internship, intern, stage, stagiaire, placement, or an equivalent label.
 - Require at least two verified skill matches.
 - Apply only when Yann meets the stated required years of experience; if no experience duration is stated, this gate passes.
+- Skip an offer when it explicitly requires a language that Yann does not speak. Current verified languages are French (native) and English (B2, TOEIC 800). Treat preferred or optional languages as a weakness, not an automatic rejection.
 - Use the offer's language for the CV, form answers, and ChatGPT questions.
 - After an offer has been completed, rejected, or otherwise finished, close its job and application tabs. Keep only tabs still needed for active work to avoid unnecessary memory use.
 - Continue to use the approval gate before final submission unless Yann explicitly changes that rule.
+
+## Screening decisions
+
+- 2026-09-21 — DZ PRIVATBANK AG, `Business Analyst (m|w|d) Operations/Services`, Luxembourg (LinkedIn job 4413219401): skipped. The role is not an internship and passes the skill-match and experience-duration gates, but the posting explicitly requires very good German and English. German proficiency is not verified for Yann, so the mandatory-language gate fails. The job and candidate-account tabs were closed without creating an account or submitting an application.
 
 ## Current pilot
 
