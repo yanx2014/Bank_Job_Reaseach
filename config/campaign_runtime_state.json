@@ -2198,20 +2198,32 @@
     }
   ],
   "email_reply_reconciliation_last": {
-    "checked_at": "2026-09-18T18:26:39+02:00",
-    "contact_id": "BANK-308",
-    "channel": "outlook",
-    "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_nL3VAAAA",
-    "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH_nL3VAAAA",
-    "human_reply_found": true,
-    "classification": "REPONSE_HUMAINE_DEFAVORABLE",
-    "gmail_cross_box_matches": 0,
-    "outlook_sent_matching_messages_after_reply": 0,
-    "linkedin_sequence_absent_in_state": true,
-    "followups_stopped": 1,
-    "refusal_thank_you_queued": true,
-    "deferred_to": "2026-09-21T08:30:00+02:00",
-    "external_messages_sent": 0
+    "checked_at": "2026-09-21T14:36:48+02:00",
+    "channel_scope": [
+      "gmail",
+      "outlook",
+      "linkedin_cross_channel"
+    ],
+    "human_replies_found": 4,
+    "new_human_replies_since_previous_linkedin_control": 2,
+    "contact_ids": [
+      "BANK-042",
+      "BANK-129",
+      "BANK-055",
+      "BANK-061"
+    ],
+    "manual_replies_after_human_reply": [
+      "BANK-129",
+      "BANK-061"
+    ],
+    "all_channel_stops_applied": 4,
+    "ooo_no_return_date_stops_active": [
+      "BANK-317",
+      "BANK-378",
+      "BANK-134"
+    ],
+    "external_messages_sent": 0,
+    "result": "HUMAN_REPLY_AND_OOO_STOPS_PERSISTED"
   },
   "email_returns_reconciliation_last": {
     "candidate_followups": {
@@ -2874,6 +2886,66 @@
       "all_future_email_followups_cancelled": true,
       "all_future_linkedin_followups_cancelled": true,
       "next_followup_at": null
+    },
+    {
+      "contact_id": "BANK-042",
+      "channel": "all",
+      "reason": "HUMAN_REPLY_STOPS_ALL_OUTREACH",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+      "source_message_id": "1a0c2b9180e959e1",
+      "thread_id": "1a09f62edca8fabf",
+      "received_at": "2026-09-21T08:48:13+02:00",
+      "stopped_at": "2026-09-21T14:36:48+02:00",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "next_followup_at": null,
+      "manual_reply_after_event": false
+    },
+    {
+      "contact_id": "BANK-129",
+      "channel": "all",
+      "reason": "HUMAN_REPLY_STOPS_ALL_OUTREACH",
+      "classification": "HUMAN_REPLY_APPLICATION_FORWARDED",
+      "source_message_id": "1a0c2c14d45aac2e",
+      "thread_id": "1a0a44053c75b396",
+      "received_at": "2026-09-21T08:57:19+02:00",
+      "stopped_at": "2026-09-21T14:36:48+02:00",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "next_followup_at": null,
+      "manual_reply_after_event": true,
+      "manual_reply_sent_at": "2026-09-21T09:22:14+02:00",
+      "manual_reply_message_id": "1a0c2d80fb9c670e"
+    },
+    {
+      "contact_id": "BANK-055",
+      "channel": "all",
+      "reason": "HUMAN_REPLY_STOPS_ALL_OUTREACH",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+      "source_message_id": "1a0c3bf6fd8954c8",
+      "thread_id": "1a0a974f4c0d0632",
+      "received_at": "2026-09-21T13:34:53+02:00",
+      "stopped_at": "2026-09-21T14:36:48+02:00",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "next_followup_at": null,
+      "manual_reply_after_event": false
+    },
+    {
+      "contact_id": "BANK-061",
+      "channel": "all",
+      "reason": "HUMAN_REPLY_STOPS_ALL_OUTREACH",
+      "classification": "HUMAN_REPLY_APPLICATION_FORWARDED",
+      "source_message_id": "1a0c3c8232a3f0ec",
+      "thread_id": "1a0a9758c5691452",
+      "received_at": "2026-09-21T13:44:23+02:00",
+      "stopped_at": "2026-09-21T14:36:48+02:00",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "next_followup_at": null,
+      "manual_reply_after_event": true,
+      "manual_reply_sent_at": "2026-09-21T13:59:12+02:00",
+      "manual_reply_message_id": "1a0c3d5a0fa72be8"
     }
   ],
   "email_sequence_suspensions": [
@@ -8972,6 +9044,54 @@
       "processed_at": "2026-09-21T13:16:00+02:00",
       "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
       "external_action_taken": false
+    },
+    {
+      "message_id": "1a0c2b9180e959e1",
+      "thread_id": "1a09f62edca8fabf",
+      "contact_id": "BANK-042",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+      "received_at": "2026-09-21T08:48:13+02:00",
+      "processed_at": "2026-09-21T14:36:48+02:00",
+      "sequence_effect": "STOPPED_ALL_OUTREACH_CHANNELS",
+      "external_action_taken": false,
+      "manual_reply_after_event": false
+    },
+    {
+      "message_id": "1a0c2c14d45aac2e",
+      "thread_id": "1a0a44053c75b396",
+      "contact_id": "BANK-129",
+      "classification": "HUMAN_REPLY_APPLICATION_FORWARDED",
+      "received_at": "2026-09-21T08:57:19+02:00",
+      "processed_at": "2026-09-21T14:36:48+02:00",
+      "sequence_effect": "STOPPED_ALL_OUTREACH_CHANNELS",
+      "external_action_taken": false,
+      "manual_reply_after_event": true,
+      "manual_reply_sent_at": "2026-09-21T09:22:14+02:00",
+      "manual_reply_message_id": "1a0c2d80fb9c670e"
+    },
+    {
+      "message_id": "1a0c3bf6fd8954c8",
+      "thread_id": "1a0a974f4c0d0632",
+      "contact_id": "BANK-055",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+      "received_at": "2026-09-21T13:34:53+02:00",
+      "processed_at": "2026-09-21T14:36:48+02:00",
+      "sequence_effect": "STOPPED_ALL_OUTREACH_CHANNELS",
+      "external_action_taken": false,
+      "manual_reply_after_event": false
+    },
+    {
+      "message_id": "1a0c3c8232a3f0ec",
+      "thread_id": "1a0a9758c5691452",
+      "contact_id": "BANK-061",
+      "classification": "HUMAN_REPLY_APPLICATION_FORWARDED",
+      "received_at": "2026-09-21T13:44:23+02:00",
+      "processed_at": "2026-09-21T14:36:48+02:00",
+      "sequence_effect": "STOPPED_ALL_OUTREACH_CHANNELS",
+      "external_action_taken": false,
+      "manual_reply_after_event": true,
+      "manual_reply_sent_at": "2026-09-21T13:59:12+02:00",
+      "manual_reply_message_id": "1a0c3d5a0fa72be8"
     }
   ],
   "gmail_webhook_events_processed": [
@@ -45289,7 +45409,12 @@
       "sent_message_id": "1a0c2b549c1ef72f",
       "sent_folder_confirmed": true,
       "text_content": "Bonjour Giovanni,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours et je serais ravi d’échanger brièvement avec vous si vous avez un créneau.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
-      "fu2_due_at": "2026-09-23T08:44:15.000+02:00"
+      "sequence_status": "CLOSED_HUMAN_REPLY_ALL_CHANNELS",
+      "next_followup_at": null,
+      "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+      "reply_message_id": "1a0c2b9180e959e1",
+      "reply_received_at": "2026-09-21T08:48:13+02:00",
+      "original_fu2_due_at": "2026-09-23T08:44:15.000+02:00"
     },
     {
       "channel": "gmail",
@@ -45900,7 +46025,12 @@
       "sent_message_id": "1a0c2bc564ffd021",
       "sent_folder_confirmed": true,
       "text_content": "Bonjour Nelly,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours et je serais ravi d’échanger brièvement avec vous si vous avez un créneau.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
-      "fu2_due_at": "2026-09-23T08:51:58.000+02:00"
+      "sequence_status": "CLOSED_HUMAN_REPLY_ALL_CHANNELS",
+      "next_followup_at": null,
+      "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+      "reply_message_id": "1a0c2c14d45aac2e",
+      "reply_received_at": "2026-09-21T08:57:19+02:00",
+      "original_fu2_due_at": "2026-09-23T08:51:58.000+02:00"
     },
     {
       "channel": "gmail",
@@ -46088,7 +46218,11 @@
       "sent_message_id": "1a0c2bd7855415a2",
       "sent_folder_confirmed": true,
       "text_content": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de les processus Finance et Risques m’intéresse toujours et je serais ravi d’échanger brièvement avec vous si vous avez un créneau.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
-      "fu2_due_at": "2026-09-23T08:53:12.000+02:00"
+      "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+      "sequence_status": "OOO_NO_RETURN_DATE_STOPPED",
+      "next_followup_at": null,
+      "original_fu2_due_at": "2026-09-23T08:53:12.000+02:00",
+      "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21"
     },
     {
       "channel": "gmail",
@@ -49420,7 +49554,12 @@
       "confirmation_labels": [
         "SENT"
       ],
-      "recipient_confirmed": "nicolas.gautier@bnpparibas.com"
+      "recipient_confirmed": "nicolas.gautier@bnpparibas.com",
+      "sequence_status": "CLOSED_HUMAN_REPLY_ALL_CHANNELS",
+      "next_followup_at": null,
+      "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+      "reply_message_id": "1a0c3bf6fd8954c8",
+      "reply_received_at": "2026-09-21T13:34:53+02:00"
     },
     {
       "channel": "gmail",
@@ -49603,7 +49742,12 @@
       "confirmation_labels": [
         "SENT"
       ],
-      "recipient_confirmed": "renaud_guillot@bnpparibas.com"
+      "recipient_confirmed": "renaud_guillot@bnpparibas.com",
+      "sequence_status": "CLOSED_HUMAN_REPLY_ALL_CHANNELS",
+      "next_followup_at": null,
+      "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+      "reply_message_id": "1a0c3c8232a3f0ec",
+      "reply_received_at": "2026-09-21T13:44:23+02:00"
     },
     {
       "channel": "gmail",
@@ -50030,7 +50174,7 @@
     {
       "channel": "gmail",
       "contact_id": "BANK-042",
-      "due_at": "2026-09-23T08:44:15.000+02:00",
+      "due_at": null,
       "email": "giovanni.cariello@bnpparibas.com",
       "external_action_taken": false,
       "idempotency_key": "BANK-042|gmail|follow_up_2|1a09f62edca8fabf|giovanni.cariello@bnpparibas.com",
@@ -50038,11 +50182,18 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0c2b549c1ef72f",
       "source_sent_at": "2026-09-21T06:44:15.000Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "STOPPED_HUMAN_REPLY",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a09f62edca8fabf",
       "variable2": "Giovanni",
-      "variable3": "la transformation des processus bancaires"
+      "variable3": "la transformation des processus bancaires",
+      "original_due_at": "2026-09-23T08:44:15.000+02:00",
+      "next_followup_at": null,
+      "cancelled_at": "2026-09-21T14:36:48+02:00",
+      "cancel_reason": "HUMAN_REPLY_CLOSES_ALL_CHANNELS",
+      "ready": false,
+      "deferred_to": null,
+      "last_reconciled_at": "2026-09-21T14:36:48+02:00"
     },
     {
       "channel": "outlook",
@@ -50528,7 +50679,7 @@
     {
       "channel": "gmail",
       "contact_id": "BANK-129",
-      "due_at": "2026-09-23T08:51:58.000+02:00",
+      "due_at": null,
       "email": "nelly.carlin@natixis.com",
       "external_action_taken": false,
       "idempotency_key": "BANK-129|gmail|follow_up_2|1a0a44053c75b396|nelly.carlin@natixis.com",
@@ -50536,11 +50687,18 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0c2bc564ffd021",
       "source_sent_at": "2026-09-21T06:51:58.000Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "STOPPED_HUMAN_REPLY",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a44053c75b396",
       "variable2": "Nelly",
-      "variable3": "la transformation des processus bancaires"
+      "variable3": "la transformation des processus bancaires",
+      "original_due_at": "2026-09-23T08:51:58.000+02:00",
+      "next_followup_at": null,
+      "cancelled_at": "2026-09-21T14:36:48+02:00",
+      "cancel_reason": "HUMAN_REPLY_CLOSES_ALL_CHANNELS",
+      "ready": false,
+      "deferred_to": null,
+      "last_reconciled_at": "2026-09-21T14:36:48+02:00"
     },
     {
       "channel": "gmail",
@@ -50613,7 +50771,12 @@
       "next_followup_at": null,
       "cancelled_at": "2026-09-21T13:16:00+02:00",
       "cancel_reason": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
-      "ready": false
+      "ready": false,
+      "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+      "recheck_at": null,
+      "deferred_to": null,
+      "automatic_reactivation": false,
+      "manual_restart_requires_explicit_yann_instruction": true
     },
     {
       "channel": "gmail",
@@ -51243,7 +51406,7 @@
     {
       "channel": "gmail",
       "contact_id": "BANK-055",
-      "due_at": "2026-09-23T13:06:19+02:00",
+      "due_at": null,
       "email": "nicolas.gautier@bnpparibas.com",
       "external_action_taken": false,
       "idempotency_key": "BANK-055|gmail|follow_up_2|1a0a974f4c0d0632|nicolas.gautier@bnpparibas.com",
@@ -51251,7 +51414,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0c3a53516b33aa",
       "source_sent_at": "2026-09-21T11:06:19.000Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "STOPPED_HUMAN_REPLY",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a974f4c0d0632",
       "variable2": "Nicolas",
@@ -51271,7 +51434,14 @@
         "human_reply_found": null,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
-      }
+      },
+      "original_due_at": "2026-09-23T13:06:19+02:00",
+      "next_followup_at": null,
+      "cancelled_at": "2026-09-21T14:36:48+02:00",
+      "cancel_reason": "HUMAN_REPLY_CLOSES_ALL_CHANNELS",
+      "ready": false,
+      "deferred_to": null,
+      "last_reconciled_at": "2026-09-21T14:36:48+02:00"
     },
     {
       "channel": "gmail",
@@ -51342,7 +51512,7 @@
     {
       "channel": "gmail",
       "contact_id": "BANK-061",
-      "due_at": "2026-09-23T13:07:03+02:00",
+      "due_at": null,
       "email": "renaud_guillot@bnpparibas.com",
       "external_action_taken": false,
       "idempotency_key": "BANK-061|gmail|follow_up_2|1a0a9758c5691452|renaud_guillot@bnpparibas.com",
@@ -51350,7 +51520,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0c3a5e29ad3282",
       "source_sent_at": "2026-09-21T11:07:03.000Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "STOPPED_HUMAN_REPLY",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a9758c5691452",
       "variable2": "Renaud",
@@ -51370,7 +51540,14 @@
         "human_reply_found": null,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
-      }
+      },
+      "original_due_at": "2026-09-23T13:07:03+02:00",
+      "next_followup_at": null,
+      "cancelled_at": "2026-09-21T14:36:48+02:00",
+      "cancel_reason": "HUMAN_REPLY_CLOSES_ALL_CHANNELS",
+      "ready": false,
+      "deferred_to": null,
+      "last_reconciled_at": "2026-09-21T14:36:48+02:00"
     },
     {
       "channel": "gmail",
@@ -54767,6 +54944,50 @@
       "new_bounces": 0,
       "outside_campaign": 2,
       "external_messages_sent": 0
+    },
+    {
+      "batch_id": "LINKEDIN_CONTROL_20260921_1430",
+      "event": "HUMAN_REPLY_STOP_APPLIED",
+      "at": "2026-09-21T14:36:48+02:00",
+      "contact_id": "BANK-042",
+      "source_message_id": "1a0c2b9180e959e1",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+      "cancelled_action": "follow_up_2",
+      "next_followup_at": null,
+      "external_messages_sent": 0
+    },
+    {
+      "batch_id": "LINKEDIN_CONTROL_20260921_1430",
+      "event": "HUMAN_REPLY_STOP_APPLIED",
+      "at": "2026-09-21T14:36:48+02:00",
+      "contact_id": "BANK-129",
+      "source_message_id": "1a0c2c14d45aac2e",
+      "classification": "HUMAN_REPLY_APPLICATION_FORWARDED",
+      "cancelled_action": "follow_up_2",
+      "next_followup_at": null,
+      "external_messages_sent": 0
+    },
+    {
+      "batch_id": "LINKEDIN_CONTROL_20260921_1430",
+      "event": "HUMAN_REPLY_STOP_APPLIED",
+      "at": "2026-09-21T14:36:48+02:00",
+      "contact_id": "BANK-055",
+      "source_message_id": "1a0c3bf6fd8954c8",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+      "cancelled_action": "follow_up_2",
+      "next_followup_at": null,
+      "external_messages_sent": 0
+    },
+    {
+      "batch_id": "LINKEDIN_CONTROL_20260921_1430",
+      "event": "HUMAN_REPLY_STOP_APPLIED",
+      "at": "2026-09-21T14:36:48+02:00",
+      "contact_id": "BANK-061",
+      "source_message_id": "1a0c3c8232a3f0ec",
+      "classification": "HUMAN_REPLY_APPLICATION_FORWARDED",
+      "cancelled_action": "follow_up_2",
+      "next_followup_at": null,
+      "external_messages_sent": 0
     }
   ],
   "email_followup_batch_last_run": {
@@ -56094,5 +56315,19 @@
     "cursor_advanced": false,
     "external_messages_sent": 0,
     "persistence_commit": "c784840c483d68275dc92c139025028bae7c2bdd"
+  },
+  "linkedin_control_last": {
+    "checked_at": "2026-09-21T14:36:48+02:00",
+    "slot": "14:30_FINAL",
+    "authenticated": true,
+    "targeted_reply_revalidation": true,
+    "new_linkedin_human_replies": 0,
+    "new_in_registry_acceptances": 0,
+    "due_messages": 12,
+    "due_invitations": 8,
+    "confirmed_messages_sent": 0,
+    "confirmed_invitations_sent": 0,
+    "blocker": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+    "carryover_to": "2026-09-22T08:30:00+02:00"
   }
 }
