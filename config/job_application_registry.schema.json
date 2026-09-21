@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yanx2014/Bank_Job_Reaseach/blob/main/config/job_application_registry.schema.json",
+  "title": "Job application registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "updated_at_utc", "primary_key", "records"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "updated_at_utc": {"type": "string", "format": "date-time"},
+    "primary_key": {"const": "canonical_key"},
+    "records": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/record"}
+    }
+  },
+  "$defs": {
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_id", "canonical_key", "source", "source_job_id", "source_url",
+        "company", "title", "country", "offer_language", "first_seen_date",
+        "last_reviewed_at_utc", "screening_status", "application_status",
+        "decision_reason", "internship_flag", "skill_match_count", "matched_skills",
+        "required_experience", "experience_gate", "mandatory_languages", "language_gate",
+        "work_authorization", "sponsorship_required", "ats_platform",
+        "external_application_url", "cv_used", "submitted_at_utc",
+        "confirmation_evidence", "notes"
+      ],
+      "properties": {
+        "record_id": {"type": "string", "minLength": 1},
+        "canonical_key": {"type": "string", "pattern": "^([a-z0-9-]+:[A-Za-z0-9._-]+|fingerprint:[a-z0-9-]+\\|[a-z0-9-]+\\|[a-z0-9-]+)$"},
+        "source": {"type": "string", "minLength": 1},
+        "source_job_id": {"type": "string"},
+        "source_url": {"type": "string"},
+        "company": {"type": "string", "minLength": 1},
+        "title": {"type": "string", "minLength": 1},
+        "country": {"type": "string", "minLength": 1},
+        "offer_language": {"type": "string"},
+        "first_seen_date": {"type": "string", "format": "date"},
+        "last_reviewed_at_utc": {"type": "string", "format": "date-time"},
+        "screening_status": {"enum": ["eligible", "ineligible", "blocked", "out_of_scope"]},
+        "application_status": {"enum": ["not_started", "form_in_progress", "awaiting_approval", "submitted", "blocked", "skipped", "out_of_scope"]},
+        "decision_reason": {"type": "string"},
+        "internship_flag": {"type": "boolean"},
+        "skill_match_count": {"type": "integer", "minimum": 0},
+        "matched_skills": {"type": "string"},
+        "required_experience": {"type": "string"},
+        "experience_gate": {"enum": ["passed", "failed", "not_assessed"]},
+        "mandatory_languages": {"type": "string"},
+        "language_gate": {"enum": ["passed", "failed", "not_assessed"]},
+        "work_authorization": {"enum": ["authorized", "not_authorized", "unknown"]},
+        "sponsorship_required": {"enum": ["yes", "no", "unknown"]},
+        "ats_platform": {"type": "string"},
+        "external_application_url": {"type": "string"},
+        "cv_used": {"type": "string"},
+        "submitted_at_utc": {"type": "string"},
+        "confirmation_evidence": {"type": "string"},
+        "notes": {"type": "string"}
+      }
+    }
+  }
+}
