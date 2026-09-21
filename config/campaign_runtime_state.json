@@ -43424,13 +43424,13 @@
       "contact_id": "BANK-418",
       "due_at": "2026-09-16T14:52:00.000Z",
       "email": "emmanuelle.porret@socgen.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-418|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsRAAAA|emmanuelle.porret@socgen.com",
       "name": "Emmanuelle Porret",
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsRAAAA",
       "source_sent_at": "2026-09-14T14:51:26Z",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsRAAAA",
       "variable2": "Emmanuelle",
@@ -43457,9 +43457,14 @@
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
       "original_priority": "follow_up_1",
       "reserved_at": "2026-09-21T06:46:13.829Z",
-      "lease_expires_at": "2026-09-21T07:01:13.829Z",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-      "revalidated_at": "2026-09-21T06:46:13.829Z"
+      "revalidated_at": "2026-09-21T06:46:13.829Z",
+      "sent_at": "2026-09-21T06:46:17Z",
+      "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpJAAAA",
+      "sent_folder_confirmed": true,
+      "text_content": "Bonjour Emmanuelle,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de les processus Finance et Risques m’intéresse toujours et je serais ravi d’échanger brièvement avec vous si vous avez un créneau.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
+      "fu2_due_at": "2026-09-23T08:46:17.000+02:00"
     },
     {
       "channel": "outlook",
@@ -46953,6 +46958,23 @@
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsQAAAA",
       "variable2": "Bunsary",
       "variable3": "la donnée et le reporting de risque"
+    },
+    {
+      "channel": "outlook",
+      "contact_id": "BANK-418",
+      "due_at": "2026-09-23T08:46:17.000+02:00",
+      "email": "emmanuelle.porret@socgen.com",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-418|outlook|follow_up_2|outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsRAAAA|emmanuelle.porret@socgen.com",
+      "name": "Emmanuelle Porret",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpJAAAA",
+      "source_sent_at": "2026-09-21T06:46:17Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsRAAAA",
+      "variable2": "Emmanuelle",
+      "variable3": "les processus Finance et Risques"
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -47445,7 +47467,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:46:13.829Z",
+  "updated_at": "2026-09-21T06:46:20.179Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -49154,6 +49176,16 @@
       "sent_at": "2026-09-21T06:45:57Z",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpIAAAA",
       "idempotency_key": "BANK-406|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsQAAAA|bunsary.lay@socgen.com"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "contact_id": "BANK-418",
+      "channel": "outlook",
+      "sequence_step": "follow_up_1",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T06:46:17Z",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpJAAAA",
+      "idempotency_key": "BANK-418|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsRAAAA|emmanuelle.porret@socgen.com"
     }
   ],
   "email_followup_batch_last_run": {
