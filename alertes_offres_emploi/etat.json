@@ -48,7 +48,7 @@
       "filtered_run_complete": true,
       "cursor": null,
       "last_blocker": null,
-      "checked_at": "2026-09-21T03:29:35.000Z",
+      "checked_at": "2026-09-21T07:28:51.000Z",
       "query_counts": {
         "data": 3,
         "analyste": 4
@@ -67,11 +67,11 @@
       "last_blocker": {
         "code": "DATA_PAGINATION_FILTER_INCONSISTENT",
         "first_seen_at": "2026-09-18T20:22:55.000Z",
-        "last_seen_at": "2026-09-21T03:29:35.000Z",
+        "last_seen_at": "2026-09-21T07:28:51.000Z",
         "attempts": 2,
         "scope": "data annonce 11 offres ; 10 références uniques sont rendues sur les pages 1 et 2. Une référence annoncée reste non rendue."
       },
-      "checked_at": "2026-09-21T03:29:35.000Z",
+      "checked_at": "2026-09-21T07:28:51.000Z",
       "query_counts": {
         "data_announced": 11,
         "data_rendered_unique": 10,
@@ -82,55 +82,45 @@
       "filter_evidence": "CDI/Permanent contract et France vérifiés. data, analyste et Analyst soumis séparément ; aucune nouvelle référence pertinente."
     },
     "bnp_paribas": {
-      "status": "OFFICIAL_ENGINE_PARTIAL_REGION_POSTQUALIFIED_NO_NEW_MATCH",
+      "status": "OFFICIAL_ENGINE_CONFIRMED_FILTERS_COMPLETE_HIDDEN_FILTERS_NON_CONFIRMED_NO_NEW_MATCH",
+      "checked_on": "2026-09-21",
+      "filtered_run_complete": true,
+      "cursor": null,
+      "last_blocker": null,
+      "checked_at": "2026-09-21T07:28:51.000Z",
+      "query_counts": {
+        "data": 7,
+        "analyste": 7
+      },
+      "filter_evidence": "CDI, France et Île-de-France vérifiés dans l’interface pour les recherches distinctes data et analyste. data = 7 et analyste = 7 ; aucune nouvelle offre pertinente. Les cases métier et expérience restent non confirmées.",
+      "exact_hidden_filters_status": "NON_CONFIRMEE"
+    },
+    "arkea": {
+      "status": "OFFICIAL_ENGINE_PARTIAL_FILTER_SELECTION_NOT_PERSISTED_DISCOVERY_ONLY",
       "checked_on": "2026-09-21",
       "filtered_run_complete": false,
       "cursor": {
         "resume_query": "data_then_analyste",
-        "resume_stage": "reapply_ile_de_france_filter",
-        "reason": "Le filtre CDI a été vérifié, mais la saisie régionale n’a pas proposé ni conservé Île-de-France après deux essais. Recherche de secours CDI + France, puis qualification des villes : data = 7 en France dont 6 en Île-de-France ; analyste = 8 en France dont 7 en Île-de-France."
-      },
-      "last_blocker": {
-        "code": "REGION_FILTER_REAPPLICATION_FAILED",
-        "first_seen_at": "2026-09-20T23:23:01.000Z",
-        "last_seen_at": "2026-09-21T03:29:35.000Z",
-        "attempts": 2,
-        "scope": "Le filtre Île-de-France n’a pas pu être réappliqué. Les résultats CDI France ont été post-qualifiés par localisation ; aucune nouvelle référence francilienne, mais la reproduction exacte reste partielle."
-      },
-      "checked_at": "2026-09-21T03:29:35.000Z",
-      "query_counts": {
-        "data": 6,
-        "analyste": 7,
-        "data_france": 7,
-        "analyste_france": 8
-      },
-      "filter_evidence": "CDI et France vérifiés dans l’interface. Île-de-France qualifiée sur chaque carte (data = 6, analyste = 7) après échec persistant du filtre régional ; aucune nouvelle référence francilienne. Les cases métier et expérience restent non confirmées.",
-      "exact_hidden_filters_status": "NON_CONFIRMEE"
-    },
-    "arkea": {
-      "status": "OFFICIAL_ENGINE_PARTIAL_DATA_FILTER_SELECTION_NOT_PERSISTED",
-      "checked_on": "2026-09-21",
-      "filtered_run_complete": false,
-      "cursor": {
-        "resume_query": "data",
         "resume_stage": "reapply_cdi_and_ile_de_france",
-        "reason": "analyste a abouti avec CDI et Île-de-France (0 résultat). Pour data, les sélections CDI et Île-de-France ont disparu avant soumission lors de deux essais ; la liste non filtrée contient 9 résultats et ne prouve pas la couverture cible."
+        "reason": "Les sélections CDI et Île-de-France ont disparu avant la saisie du mot-clé lors de deux essais. Les recherches de découverte non filtrées ont rendu 9 résultats data et 9 analyste ; elles ne prouvent pas la couverture cible. Le dernier contrôle exact analyste trouvait 0 résultat."
       },
       "last_blocker": {
-        "code": "DATA_FILTER_SELECTION_NOT_PERSISTED",
+        "code": "FILTER_SELECTION_NOT_PERSISTED",
         "first_seen_at": "2026-09-21T03:29:35.000Z",
-        "last_seen_at": "2026-09-21T03:29:35.000Z",
+        "last_seen_at": "2026-09-21T07:28:51.000Z",
         "attempts": 2,
-        "scope": "La recherche analyste est complète ; la recherche data reste à reprendre avec CDI et Île-de-France."
+        "scope": "Les filtres requis ont échoué avant le choix du mot-clé ; data et analyste restent à reprendre avec CDI et Île-de-France."
       },
-      "checked_at": "2026-09-21T03:29:35.000Z",
+      "checked_at": "2026-09-21T07:28:51.000Z",
       "query_counts": {
         "data": null,
         "data_unfiltered": 9,
         "data_last_complete": 1,
-        "analyste": 0
+        "analyste": null,
+        "analyste_unfiltered": 9,
+        "analyste_last_complete": 0
       },
-      "filter_evidence": "Moteur officiel : analyste = 0 avec CDI et Île-de-France. data incomplet : CDI et Île-de-France n’ont pas conservé leur état après deux essais ; la liste non filtrée a seulement servi à contrôler les fiches récentes ambiguës."
+      "filter_evidence": "Moteur officiel partiel : CDI et Île-de-France n’ont pas conservé leur état après deux essais. Les recherches non filtrées data et analyste ont servi uniquement à découvrir les fiches ; aucune nouveauté pertinente."
     }
   },
   "offers": {
@@ -342,6 +332,22 @@
       "url": "https://www.recrutement.arkea.com/offre-de-emploi/emploi-chef-de-projet-efficacite-operationnelle-h-f_9112.aspx",
       "reason": "Chef de projet amélioration continue/gestion d’incidents à Saint-Grégoire (Bretagne) ; missions non majoritairement Data Analyst et localisation hors Île-de-France.",
       "config_version": "2026-09-18.1"
+    },
+    "bnp_paribas:!I_ITG_CDF_3126": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-21",
+      "source_date": "2026-09-21",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/ai-cyber-enabler-h-f",
+      "reason": "Rôle IA/cybersécurité centré sur cas d’usage, prototypage, gouvernance et adoption, non Data Analyst ; 3 à 5 ans d’expérience en cybersécurité ou IA sont exigés.",
+      "config_version": "2026-09-18.1"
+    },
+    "arkea:7727": {
+      "decision": "ECARTEE",
+      "checked_on": "2026-09-21",
+      "source_date": "2026-09-16",
+      "url": "https://www.recrutement.arkea.com/offre-de-emploi/emploi-analyste-senior-normes-comptables-h-f_7727.aspx",
+      "reason": "Expertise normes comptables/IFRS à Brest, avec 7 ans d’expérience minimum ; hors activité Data Analyst, hors Île-de-France et hors niveau junior.",
+      "config_version": "2026-09-18.1"
     }
   },
   "known_manual_shortlist": {
@@ -448,7 +454,7 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-18T20:22:55.000Z",
-      "last_seen_at": "2026-09-21T03:29:35.000Z",
+      "last_seen_at": "2026-09-21T07:28:51.000Z",
       "last_changed_on": "2026-09-20",
       "notification_produced": true,
       "chat_receipt_confirmed": false,
@@ -518,7 +524,7 @@
       "chat_receipt_confirmed": false,
       "note": "La recherche data a abouti avec CDI et Île-de-France (ancienne référence 9008). La recherche analyste reste à reprendre : le filtre CDI n’a pas conservé son état après deux essais.",
       "recurrence_count": 2,
-      "resolution_notification_produced": false,
+      "resolution_notification_produced": true,
       "reactivated_at": "2026-09-20T23:23:01.000Z",
       "current_notification_status": "PRODUCED",
       "current_notification_prepared_at": "2026-09-20T23:23:01.000Z",
@@ -527,7 +533,8 @@
       "last_resolution_at": "2026-09-21T03:29:35.000Z",
       "resolution_note": "La recherche analyste a abouti avec CDI et Île-de-France et ne renvoie aucun résultat.",
       "resolution_notification_prepared": true,
-      "resolution_notification_prepared_at": "2026-09-21T03:29:35.000Z"
+      "resolution_notification_prepared_at": "2026-09-21T03:29:35.000Z",
+      "resolution_notification_produced_at": "2026-09-21T03:29:35.000Z"
     },
     "arkea:DATA_LOCATION_SELECTION_NOT_PERSISTED": {
       "reported_on": "2026-09-20",
@@ -549,9 +556,9 @@
       "reported_on": "2026-09-21",
       "channel": "automation_chat",
       "repeat_only_if_changed": true,
-      "status": "ACTIVE",
+      "status": "RESOLVED",
       "first_seen_at": "2026-09-20T23:23:01.000Z",
-      "last_seen_at": "2026-09-21T03:29:35.000Z",
+      "last_seen_at": "2026-09-21T07:28:51.000Z",
       "last_changed_on": "2026-09-21",
       "notification_prepared": true,
       "notification_prepared_at": "2026-09-20T23:23:01.000Z",
@@ -559,7 +566,13 @@
       "chat_receipt_confirmed": false,
       "note": "Le filtre CDI est confirmé, mais Île-de-France n’a pas pu être conservé après deux essais. Contrôle de secours sur CDI + France, puis qualification des localisations : 6 résultats data et 7 analyste en Île-de-France, sans nouvelle référence.",
       "notification_produced_at": "2026-09-20T23:23:01.000Z",
-      "current_notification_status": "PRODUCED"
+      "current_notification_status": "PRODUCED",
+      "resolved_on": "2026-09-21",
+      "last_resolution_at": "2026-09-21T07:28:51.000Z",
+      "resolution_note": "Le filtre Île-de-France a été proposé puis appliqué et vérifié avec CDI pour data et analyste ; les deux listes officielles sont complètes sur les filtres confirmés.",
+      "resolution_notification_prepared": true,
+      "resolution_notification_prepared_at": "2026-09-21T07:28:51.000Z",
+      "resolution_notification_produced": false
     },
     "arkea:DATA_FILTER_SELECTION_NOT_PERSISTED": {
       "reported_on": "2026-09-21",
@@ -567,33 +580,39 @@
       "repeat_only_if_changed": true,
       "status": "ACTIVE",
       "first_seen_at": "2026-09-21T03:29:35.000Z",
-      "last_seen_at": "2026-09-21T03:29:35.000Z",
+      "last_seen_at": "2026-09-21T07:28:51.000Z",
       "last_changed_on": "2026-09-21",
       "notification_prepared": true,
       "notification_prepared_at": "2026-09-21T03:29:35.000Z",
-      "notification_produced": false,
+      "notification_produced": true,
       "chat_receipt_confirmed": false,
-      "note": "La recherche analyste est rétablie avec CDI et Île-de-France (0 résultat). La recherche data reste à reprendre : les filtres CDI et Île-de-France ont disparu avant soumission lors de deux essais."
+      "note": "La portée s’est élargie : les filtres CDI et Île-de-France ont disparu avant le choix du mot-clé lors de deux essais. Les recherches exactes data et analyste sont à reprendre ; l’index non filtré n’a révélé aucune nouveauté pertinente.",
+      "notification_produced_at": "2026-09-21T03:29:35.000Z",
+      "current_notification_status": "PRODUCED",
+      "scope_change_count": 1,
+      "last_scope_change_at": "2026-09-21T07:28:51.000Z",
+      "scope_change_notification_prepared": true,
+      "scope_change_notification_prepared_at": "2026-09-21T07:28:51.000Z",
+      "scope_change_notification_produced": false
     }
   },
   "last_completed_run": {
-    "id": "watch-2026-09-21-0529",
+    "id": "watch-2026-09-21-0928",
     "date": "2026-09-21",
-    "completed_at": "2026-09-21T03:29:35.000Z",
-    "coverage": "PARTIAL_SG_DATA_COUNT_MISMATCH_BNP_REGION_FILTER_ARKEA_DATA_FILTER",
+    "completed_at": "2026-09-21T07:28:51.000Z",
+    "coverage": "PARTIAL_SG_DATA_COUNT_MISMATCH_ARKEA_FILTER_SELECTION_BNP_CONFIRMED_FILTERS_COMPLETE",
     "new_offers": 0,
-    "new_rejected_offers": 1,
+    "new_rejected_offers": 2,
     "existing_matches_reconfirmed": 0,
-    "new_blockers": 1,
+    "new_blockers": 0,
     "changed_blockers": [
-      "arkea:DATA_FILTER_SELECTION_NOT_PERSISTED:NEW"
+      "arkea:DATA_FILTER_SELECTION_NOT_PERSISTED:EXPANDED_SCOPE"
     ],
     "resolved_blockers": [
-      "arkea:CONTRACT_SELECTION_NOT_PERSISTED"
+      "bnp_paribas:REGION_FILTER_REAPPLICATION_FAILED"
     ],
     "persistent_blockers": [
       "societe_generale:DATA_PAGINATION_FILTER_INCONSISTENT",
-      "bnp_paribas:REGION_FILTER_REAPPLICATION_FAILED",
       "arkea:DATA_FILTER_SELECTION_NOT_PERSISTED"
     ],
     "bpce_polled": false
