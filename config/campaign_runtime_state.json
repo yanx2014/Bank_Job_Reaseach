@@ -49284,13 +49284,13 @@
       "contact_id": "BANK-061",
       "due_at": "2026-09-18T09:04:09.000Z",
       "email": "renaud_guillot@bnpparibas.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-061|gmail|follow_up_1|1a0a9758c5691452|renaud_guillot@bnpparibas.com",
       "name": "Renaud Guillot",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a9758c5691452",
       "source_sent_at": "2026-09-16T09:04:09.000Z",
-      "status": "RESERVED_FOR_SEND",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a9758c5691452",
       "variable2": "Renaud",
@@ -49327,7 +49327,18 @@
         "duplicate_followup_found": false,
         "bounce_found": false,
         "automatic_absence_found": false
-      }
+      },
+      "ready": false,
+      "sent_message_id": "1a0c3a5e29ad3282",
+      "sent_at": "2026-09-21T11:07:03.000Z",
+      "confirmed_at": "2026-09-21T11:07:03.000Z",
+      "confirmed_thread_id": "1a0a9758c5691452",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "recipient_confirmed": "renaud_guillot@bnpparibas.com"
     },
     {
       "channel": "gmail",
@@ -51035,6 +51046,39 @@
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
       }
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-061",
+      "due_at": "2026-09-23T13:07:03+02:00",
+      "email": "renaud_guillot@bnpparibas.com",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-061|gmail|follow_up_2|1a0a9758c5691452|renaud_guillot@bnpparibas.com",
+      "name": "Renaud Guillot",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0c3a5e29ad3282",
+      "source_sent_at": "2026-09-21T11:07:03.000Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a0a9758c5691452",
+      "variable2": "Renaud",
+      "variable3": "les parcours et opérations de paiement",
+      "requires_provider_reconciliation_before_send": true,
+      "requires_linkedin_recheck_before_send": true,
+      "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_SAME_LOCAL_TIME",
+      "discovered_at": "2026-09-21T13:07:03+02:00",
+      "registry_validation": {
+        "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
+        "contact_present": true,
+        "path": "data/contacts_bancaires.csv",
+        "row_count": 500
+      },
+      "provider_reconciliation": {
+        "checked_at": null,
+        "human_reply_found": null,
+        "original_send_confirmed_in_state": true,
+        "sent_folder_recheck_required_before_send": true
+      }
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -51533,7 +51577,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T13:06:48+02:00",
+  "updated_at": "2026-09-21T13:07:03+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -54240,20 +54284,20 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T13:06:48+02:00",
+  "last_updated_at": "2026-09-21T13:07:03+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
-      "confirmed_total": 63,
-      "gmail_confirmed": 52,
+      "confirmed_total": 64,
+      "gmail_confirmed": 53,
       "outlook_confirmed": 11,
       "refusal_thank_you_confirmed": 4,
-      "follow_up_1_confirmed": 59,
+      "follow_up_1_confirmed": 60,
       "manual_request_followups_confirmed": 0,
       "follow_up_2_confirmed": 0,
       "initial_emails_confirmed": 0,
       "completed_at": null,
-      "functional_outreach_confirmed": 59,
+      "functional_outreach_confirmed": 60,
       "courtesy_outside_quota_confirmed": 4,
       "daily_functional_capacity": 100
     }
@@ -54266,9 +54310,8 @@
     "status": "RESERVED_GMAIL_ONLY_AFTER_RECIPIENT_GUARD",
     "batch_capacity": 50,
     "reserved_count": 30,
-    "confirmed_count": 13,
+    "confirmed_count": 14,
     "candidate_keys": [
-      "BANK-061|gmail|follow_up_1|1a0a9758c5691452|renaud_guillot@bnpparibas.com",
       "BANK-062|gmail|follow_up_1|1a0a975becbfeb94|sebastien.neyrinck@bnpparibas.com",
       "BANK-063|gmail|follow_up_1|1a0a975f08a18740|stephane_aubin@bnpparibas.com",
       "BANK-240|gmail|follow_up_1|1a0ae1d5ff83af95|veronique.dal@bpce.fr",
@@ -54661,11 +54704,20 @@
         "message_id": "1a0c3a5a98fdc0f5",
         "sent_at": "2026-09-21T11:06:48.000Z",
         "recipient": "regis_morin@bnpparibas.com"
+      },
+      {
+        "id": "BANK-061",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c3a5e29ad3282",
+        "sent_at": "2026-09-21T11:07:03.000Z",
+        "recipient": "renaud_guillot@bnpparibas.com"
       }
     ],
     "outlook_misroutes_confirmed": 21,
     "pause_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_ROUTED_TO_SENDER_SELF",
-    "remaining_batch_capacity": 37,
+    "remaining_batch_capacity": 36,
     "functional_daily_remaining_before_send": 46,
     "outlook_excluded_reason": "RECIPIENT_SELF_ADDRESS_GUARD",
     "linkedin_deferred_contact_ids": [
