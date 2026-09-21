@@ -46045,13 +46045,13 @@
       "contact_id": "BANK-333",
       "due_at": "2026-09-17T09:50:35.000Z",
       "email": "stephane.coulomb@ca-cib.com",
-      "external_action_taken": false,
+      "external_action_taken": null,
       "idempotency_key": "BANK-333|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA|stephane.coulomb@ca-cib.com",
       "name": "Stephane COULOMB",
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA",
       "source_sent_at": "2026-09-15T09:50:35.000Z",
-      "status": "RESERVED_FOR_SEND",
+      "status": "RESULT_UNKNOWN_NO_RETRY",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA",
       "variable2": "Stephane",
@@ -46088,7 +46088,9 @@
         "duplicate_followup_found": false,
         "bounce_found": false,
         "automatic_absence_found": false
-      }
+      },
+      "result_unknown_at": "2026-09-21T10:42:09.631Z",
+      "block_reason": "OUTLOOK_SENT_FOLDER_CONFIRMATION_MISSING"
     },
     {
       "channel": "outlook",
@@ -52329,6 +52331,13 @@
       },
       {
         "id": "BANK-322",
+        "status": "RESULT_UNKNOWN_NO_RETRY",
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "reason": "OUTLOOK_SENT_FOLDER_CONFIRMATION_MISSING"
+      },
+      {
+        "id": "BANK-333",
         "status": "RESULT_UNKNOWN_NO_RETRY",
         "channel": "outlook",
         "kind": "follow_up_1",
