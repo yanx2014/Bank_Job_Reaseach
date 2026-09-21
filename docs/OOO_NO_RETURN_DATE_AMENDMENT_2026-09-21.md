@@ -37,11 +37,18 @@ Les classificateurs et l'orchestrateur annulent les actions non envoyées des co
 
 Le contrôle est une porte d'éligibilité obligatoire, avant le calcul du stock utilisable et avant chaque envoi. Si la couverture de l'historique ou la persistance n'est pas suffisante, différer le contact sans envoyer. Une file ancienne ne peut pas contourner cette porte.
 
-## 4. Séparation des messages
+## 4. Destinataire externe et séparation des messages
 
-Conserver les règles déjà en vigueur : relance externe dans la même boîte, le même fil et sous le même objet, sans pièce jointe, CC ni CCI. Les notifications et comptes rendus internes destinés à Yann restent distincts du corps envoyé au contact.
+Clarification directe de Yann du 21 septembre 2026 : chaque relance externe doit être envoyée au prospect bancaire ciblé, jamais à Yann.
 
-L'instruction du 21 septembre sur « the recipient should not see » ne précise pas l'élément à masquer. Aucune modification supplémentaire du corps validé, aucun destinataire caché, aucun changement de canal de livraison des comptes rendus et aucune désactivation globale des relances ne sont déduits de cette phrase. Le texte actuel peut être montré à Yann pour lever ce point.
+- Le champ destinataire doit être l'adresse vérifiée du contact dans le fil source admissible. Répondre dans ce même fil, depuis la même boîte et sous le même objet.
+- Ne jamais adresser une relance de campagne à `yannebrou@gmail.com`, `yann.brou222@outlook.com`, ni à une autre adresse ou alias appartenant à Yann. Ne jamais mettre Yann en copie ou copie cachée.
+- Les notifications et comptes rendus internes destinés à Yann sont livrés séparément dans ChatGPT et dans les journaux de campagne ; ils ne sont ni envoyés par email au prospect, ni utilisés comme destinataires d'une relance.
+- Le corps externe contient uniquement le modèle de relance validé et ses variables vérifiées, sans compte rendu interne, consigne d'automatisation ou métadonnée de contrôle.
+- Si l'adresse exacte du prospect, le fil source ou la séparation entre prospect et compte de Yann n'est pas vérifiable, classer `RECIPIENT_SELF_ADDRESS_GUARD`, différer l'action et ne rien envoyer.
+- Cette clarification annule toute ancienne interprétation selon laquelle l'instruction sur le destinataire aurait été ambiguë.
+
+Conserver les autres règles déjà en vigueur : même boîte, même fil, même objet, sans pièce jointe, CC ni CCI.
 
 ## 5. Vérification
 
