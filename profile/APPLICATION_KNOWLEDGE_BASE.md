@@ -8,7 +8,7 @@ This file stores only verified, reusable answers and evidence from completed or 
 - Preferred pronouns: He/Him
 - Current residence: Nanterre, France
 - Email: yann.brou222@outlook.com
-- Application email policy: use `yann.brou222@outlook.com` as the only candidate email address on every application.
+- Application email policy: use only the verified candidate email listed above. Enter it once in the designated email field; repeat it only when the form explicitly provides an email-confirmation field. Never repeat it in cover messages, notes, or unrelated fields.
 - Phone: +33 7 63 74 88 36
 - LinkedIn: https://www.linkedin.com/in/yann-emmanuel-brou/
 - French citizen: Yes
@@ -114,7 +114,8 @@ Use the complete filter set below for each of the five country searches. Do not 
 - Skip an offer when it explicitly requires a language that Yann does not speak. Current verified languages are French (native) and English (B2, TOEIC 800). Treat preferred or optional languages as a weakness, not an automatic rejection.
 - Use the offer's language for the CV, form answers, and ChatGPT questions.
 - After an offer has been completed, rejected, or otherwise finished, close its job and application tabs. Keep only tabs still needed for active work to avoid unnecessary memory use.
-- Continue to use the approval gate before final submission unless Yann explicitly changes that rule.
+- Form-filling authorization: Yann has approved completing all fields on ATS and job-application websites without pausing, including contact details and document uploads.
+- Continue to use the approval gate before every final submission. Filling a form is authorized; clicking the final submit/send/apply action is not authorized until Yann approves the prepared application.
 
 ## Screening decisions
 
@@ -144,5 +145,5 @@ Use the complete filter set below for each of the five country searches. Do not 
 - Candidate Personal Data Disclosure: acknowledged for this application.
 - DV Trading Privacy Policy: read and agreed for this application.
 - Document attached: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`.
-- Candidate email: yann.brou222@outlook.com (sole email used).
+- Candidate email: verified sole candidate email listed in the Identity and contact section.
 - Status: Submitted successfully on 2026-09-21 at 19:25 UTC. Greenhouse displayed `Thank you for applying` and confirmed receipt. English resume attached; corrected disciplines, sole email, and UK sponsorship answers were used.
