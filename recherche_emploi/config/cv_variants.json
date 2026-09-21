@@ -2,8 +2,8 @@
   "mode": "single_canonical_cv",
   "canonical_cv": {
     "id": "recherche_emploi",
-    "filename": "CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf",
-    "path": "cv/pdf/CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf",
+    "filename": "CV_Yann-Emmanuel_BROU.pdf",
+    "path": "cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
     "format": "pdf",
     "use_for_all_applications": true
   },

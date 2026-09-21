@@ -33,7 +33,7 @@ Après qualification, classer avec le **Problem Exposure Score** : incidents, pr
 2. Archiver l'URL, la référence, l'entité, la date, le contrat et la localisation.
 3. Appliquer les cinq portes.
 4. Documenter verdict, preuves, écarts et Problem Exposure Score.
-5. Joindre exclusivement `cv/pdf/CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf`, sans adaptation à l'offre.
+5. Joindre exclusivement `cv/pdf/CV_Yann-Emmanuel_BROU.pdf`, sans adaptation à l'offre.
 6. Rédiger le message de motivation pour l'offre.
 7. Rédiger la lettre seulement lorsqu'elle est demandée ou utile.
 8. Contrôler ensemble offre, CV canonique, message et lettre.

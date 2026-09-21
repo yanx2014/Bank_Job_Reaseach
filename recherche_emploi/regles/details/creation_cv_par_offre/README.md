@@ -4,7 +4,7 @@ Cette procédure est désactivée depuis le 21 septembre 2026.
 
 Yann-Emmanuel BROU utilise désormais un seul CV pour toutes ses candidatures :
 
-`../../../cv/pdf/CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf`
+`../../../cv/pdf/CV_Yann-Emmanuel_BROU.pdf`
 
 Aucune variante et aucune adaptation du CV à une offre ne doivent être produites. Les anciennes variantes et l'historique Git sont conservés à titre d'archive uniquement.
 

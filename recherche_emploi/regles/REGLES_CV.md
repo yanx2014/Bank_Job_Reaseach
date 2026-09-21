@@ -7,7 +7,7 @@ Propriétaire : Yann-Emmanuel BROU
 
 Le seul CV autorisé pour toute candidature est :
 
-`cv/pdf/CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf`
+`cv/pdf/CV_Yann-Emmanuel_BROU.pdf`
 
 Cette règle s'applique à toutes les offres, tous les groupes et tous les canaux de candidature.
 
@@ -22,7 +22,7 @@ Cette règle s'applique à toutes les offres, tous les groupes et tous les canau
 
 ## Contrôle avant envoi
 
-- vérifier que le nom du fichier est exactement `CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf` ;
+- vérifier que le nom du fichier est exactement `CV_Yann-Emmanuel_BROU.pdf` ;
 - vérifier qu'il s'agit d'une page et que le texte reste sélectionnable ;
 - vérifier que le lien LinkedIn est exact, bleu, souligné et cliquable ;
 - vérifier que le fichier joint provient du chemin canonique.

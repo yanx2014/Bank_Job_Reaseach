@@ -6,7 +6,7 @@ Ce dossier est la source de vérité pour toute la recherche d'emploi **hors pro
 
 Le seul CV à utiliser pour postuler est :
 
-`cv/pdf/CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf`
+`cv/pdf/CV_Yann-Emmanuel_BROU.pdf`
 
 Il s'applique à toutes les offres. Les anciens PDF restent présents uniquement comme archives et ne doivent pas être joints à une candidature. La personnalisation par offre concerne le message et, si nécessaire, la lettre de motivation — jamais le CV.
 

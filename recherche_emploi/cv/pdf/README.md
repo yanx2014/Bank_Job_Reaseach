@@ -2,7 +2,7 @@
 
 ## Référence active unique
 
-`CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf`
+`CV_Yann-Emmanuel_BROU.pdf`
 
 Ce fichier est le seul CV autorisé pour toutes les candidatures et la prospection.
 

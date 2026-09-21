@@ -41,7 +41,7 @@ Cette grille sert à qualifier l'offre et à préparer le message ou la lettre. 
 
 ## Préparation de la candidature
 
-- CV joint : `CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf`
+- CV joint : `CV_Yann-Emmanuel_BROU.pdf`
 - Arguments principaux :
 - Exemple concret à développer :
 - Motivation pour l'entreprise :
