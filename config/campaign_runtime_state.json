@@ -43607,13 +43607,13 @@
       "contact_id": "BANK-042",
       "due_at": "2026-09-16T10:07:35.000Z",
       "email": "giovanni.cariello@bnpparibas.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-042|gmail|follow_up_1|1a09f62edca8fabf|giovanni.cariello@bnpparibas.com",
       "name": "Giovanni Cariello",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a09f62edca8fabf",
       "source_sent_at": "2026-09-14T10:07:35.000Z",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a09f62edca8fabf",
       "variable2": "Giovanni",
@@ -43640,9 +43640,14 @@
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
       "original_priority": "follow_up_1",
       "reserved_at": "2026-09-21T06:44:13.159Z",
-      "lease_expires_at": "2026-09-21T06:59:13.159Z",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-      "revalidated_at": "2026-09-21T06:44:13.159Z"
+      "revalidated_at": "2026-09-21T06:44:13.159Z",
+      "sent_at": "2026-09-21T06:44:15.000Z",
+      "sent_message_id": "1a0c2b549c1ef72f",
+      "sent_folder_confirmed": true,
+      "text_content": "Bonjour Giovanni,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours et je serais ravi d’échanger brièvement avec vous si vous avez un créneau.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
+      "fu2_due_at": "2026-09-23T08:44:15.000+02:00"
     },
     {
       "channel": "gmail",
@@ -46797,6 +46802,23 @@
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
       "original_priority": "follow_up_1"
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-042",
+      "due_at": "2026-09-23T08:44:15.000+02:00",
+      "email": "giovanni.cariello@bnpparibas.com",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-042|gmail|follow_up_2|1a09f62edca8fabf|giovanni.cariello@bnpparibas.com",
+      "name": "Giovanni Cariello",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0c2b549c1ef72f",
+      "source_sent_at": "2026-09-21T06:44:15.000Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a09f62edca8fabf",
+      "variable2": "Giovanni",
+      "variable3": "la transformation des processus bancaires"
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -47289,7 +47311,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:44:13.159Z",
+  "updated_at": "2026-09-21T06:44:17.853Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -48938,6 +48960,16 @@
       "sent_at": "2026-09-21T06:43:56.000Z",
       "message_id": "1a0c2b4ff4c6933b",
       "idempotency_key": "BANK-195|email|refusal_thanks|1a0a063db49f63a6"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "contact_id": "BANK-042",
+      "channel": "gmail",
+      "sequence_step": "follow_up_1",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T06:44:15.000Z",
+      "message_id": "1a0c2b549c1ef72f",
+      "idempotency_key": "BANK-042|gmail|follow_up_1|1a09f62edca8fabf|giovanni.cariello@bnpparibas.com"
     }
   ],
   "email_followup_batch_last_run": {
