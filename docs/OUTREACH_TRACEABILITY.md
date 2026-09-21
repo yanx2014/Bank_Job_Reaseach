@@ -6261,3 +6261,63 @@ Incident 2026-09-17|gmail|BANK-115-BANK-210|initial_send_after_linkedin_human_re
 - Action vérifiée : ajout de `Campagne/Hors campagne` ; libellés finaux `UNREAD`, `CATEGORY_UPDATES`, `Campagne/Hors campagne`, `SPAM` ; historique post-action `9137825`. Le statut non lu et le classement Spam sont conservés pour éviter de masquer ou de légitimer automatiquement la demande.
 - Clé d’idempotence : `gmail|outside_campaign_manual_attention|1a0b94bd2fb35544|1a0b94bd2fb35544`.
 - Sécurité : aucun lien ouvert, aucun paiement, aucune réponse, aucun transfert et aucun effet sur les séquences de campagne.
+
+
+## EMAIL_FOLLOWUPS_20260921_0830
+
+- Préflight : politique et amendements relus sur `main`; registre de 500 contacts couvert ; Gmail, Outlook Réception/Envoyés et projection réconciliés.
+- Résultat : 50 actions `SENT_CONFIRMED`, chacune réservée avant envoi, revalidée dans son fil, confirmée chez le fournisseur et persistée immédiatement.
+- Séquencement : envoi unitaire, sans CC/CCI/pièce jointe, même boîte et même fil ; délai minimal de 12 secondes respecté après confirmation et persistance.
+- Nouveaux messages hors campagne observés au préflight : six Gmail et une alerte emploi BPCE Outlook ; aucun nouveau retour humain de campagne ni demande manuelle.
+- Reliquat : 49 FU1 et 6 FU2 restent dus ; aucune étape successive rattrapée le même jour pour un même contact.
+
+- BANK-037 — outlook — refusal_thanks — `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpCAAAA` — 2026-09-21T06:40:18Z
+- BANK-078 — gmail — refusal_thanks — `1a0c2b2f98e6294e` — 2026-09-21T06:41:43.000Z
+- BANK-308 — outlook — refusal_thanks — `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpDAAAA` — 2026-09-21T06:43:37Z
+- BANK-195 — gmail — refusal_thanks — `1a0c2b4ff4c6933b` — 2026-09-21T06:43:56.000Z
+- BANK-042 — gmail — follow_up_1 — `1a0c2b549c1ef72f` — 2026-09-21T06:44:15.000Z
+- BANK-369 — outlook — follow_up_1 — `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpEAAAA` — 2026-09-21T06:44:35Z
+- BANK-375 — outlook — follow_up_1 — `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpFAAAA` — 2026-09-21T06:44:56Z
+- BANK-376 — outlook — follow_up_1 — `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpGAAAA` — 2026-09-21T06:45:17Z
+- BANK-384 — outlook — follow_up_1 — `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpHAAAA` — 2026-09-21T06:45:37Z
+- BANK-406 — outlook — follow_up_1 — `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpIAAAA` — 2026-09-21T06:45:57Z
+- BANK-418 — outlook — follow_up_1 — `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpJAAAA` — 2026-09-21T06:46:17Z
+- BANK-463 — outlook — follow_up_1 — `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpKAAAA` — 2026-09-21T06:46:37Z
+- BANK-468 — outlook — follow_up_1 — `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpLAAAA` — 2026-09-21T06:46:59Z
+- BANK-478 — outlook — follow_up_1 — `AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpMAAAA` — 2026-09-21T06:47:18Z
+- BANK-493 — gmail — follow_up_1 — `1a0c2b86017da03a` — 2026-09-21T06:47:38.000Z
+- BANK-496 — gmail — follow_up_1 — `1a0c2b8a882ae00d` — 2026-09-21T06:47:56.000Z
+- BANK-102 — gmail — follow_up_1 — `1a0c2b8ee95d9e99` — 2026-09-21T06:48:14.000Z
+- BANK-104 — gmail — follow_up_1 — `1a0c2b936745e43a` — 2026-09-21T06:48:33.000Z
+- BANK-107 — gmail — follow_up_1 — `1a0c2b981695a7fd` — 2026-09-21T06:48:52.000Z
+- BANK-108 — gmail — follow_up_1 — `1a0c2b9c7281ec1c` — 2026-09-21T06:49:10.000Z
+- BANK-110 — gmail — follow_up_1 — `1a0c2ba11996de96` — 2026-09-21T06:49:28.000Z
+- BANK-118 — gmail — follow_up_1 — `1a0c2ba59585505f` — 2026-09-21T06:49:47.000Z
+- BANK-119 — gmail — follow_up_1 — `1a0c2baa164b33e8` — 2026-09-21T06:50:05.000Z
+- BANK-121 — gmail — follow_up_1 — `1a0c2bae646cc17e` — 2026-09-21T06:50:23.000Z
+- BANK-122 — gmail — follow_up_1 — `1a0c2bb36df29cf0` — 2026-09-21T06:50:44.000Z
+- BANK-123 — gmail — follow_up_1 — `1a0c2bb8141832de` — 2026-09-21T06:51:03.000Z
+- BANK-126 — gmail — follow_up_1 — `1a0c2bbc7b424afc` — 2026-09-21T06:51:21.000Z
+- BANK-128 — gmail — follow_up_1 — `1a0c2bc100c3060e` — 2026-09-21T06:51:39.000Z
+- BANK-129 — gmail — follow_up_1 — `1a0c2bc564ffd021` — 2026-09-21T06:51:58.000Z
+- BANK-130 — gmail — follow_up_1 — `1a0c2bca2380af12` — 2026-09-21T06:52:17.000Z
+- BANK-131 — gmail — follow_up_1 — `1a0c2bcebe1a4342` — 2026-09-21T06:52:35.000Z
+- BANK-132 — gmail — follow_up_1 — `1a0c2bd3121cde49` — 2026-09-21T06:52:53.000Z
+- BANK-134 — gmail — follow_up_1 — `1a0c2bd7855415a2` — 2026-09-21T06:53:12.000Z
+- BANK-135 — gmail — follow_up_1 — `1a0c2bdc0c1359e1` — 2026-09-21T06:53:30.000Z
+- BANK-137 — gmail — follow_up_1 — `1a0c2be09489c4f5` — 2026-09-21T06:53:49.000Z
+- BANK-201 — gmail — follow_up_1 — `1a0c2be50e3645c6` — 2026-09-21T06:54:07.000Z
+- BANK-202 — gmail — follow_up_1 — `1a0c2be94efc447c` — 2026-09-21T06:54:25.000Z
+- BANK-205 — gmail — follow_up_1 — `1a0c2bedb45cc25f` — 2026-09-21T06:54:43.000Z
+- BANK-208 — gmail — follow_up_1 — `1a0c2bf23d2f8b65` — 2026-09-21T06:55:01.000Z
+- BANK-209 — gmail — follow_up_1 — `1a0c2bf6bfcfe077` — 2026-09-21T06:55:19.000Z
+- BANK-211 — gmail — follow_up_1 — `1a0c2bfb635348b5` — 2026-09-21T06:55:39.000Z
+- BANK-212 — gmail — follow_up_1 — `1a0c2bffd309b555` — 2026-09-21T06:55:57.000Z
+- BANK-216 — gmail — follow_up_1 — `1a0c2c0457195e12` — 2026-09-21T06:56:15.000Z
+- BANK-217 — gmail — follow_up_1 — `1a0c2c08c935aaa6` — 2026-09-21T06:56:33.000Z
+- BANK-219 — gmail — follow_up_1 — `1a0c2c0d3736a0bf` — 2026-09-21T06:56:51.000Z
+- BANK-221 — gmail — follow_up_1 — `1a0c2c11d7fa5a7a` — 2026-09-21T06:57:10.000Z
+- BANK-224 — gmail — follow_up_1 — `1a0c2c16c484866e` — 2026-09-21T06:57:31.000Z
+- BANK-237 — gmail — follow_up_1 — `1a0c2c1b2f07912d` — 2026-09-21T06:57:49.000Z
+- BANK-238 — gmail — follow_up_1 — `1a0c2c1fe9331a65` — 2026-09-21T06:58:08.000Z
+- BANK-241 — gmail — follow_up_1 — `1a0c2c24865d4f92` — 2026-09-21T06:58:27.000Z
