@@ -52463,7 +52463,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T13:16:00+02:00",
+  "updated_at": "2026-09-21T13:18:00+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -54757,6 +54757,16 @@
       "cancelled_action": "follow_up_2",
       "next_followup_at": null,
       "external_messages_sent": 0
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "event": "POST_SEND_RECONCILIATION",
+      "at": "2026-09-21T13:18:00+02:00",
+      "gmail_inbox_examined": 2,
+      "new_campaign_events": 0,
+      "new_bounces": 0,
+      "outside_campaign": 2,
+      "external_messages_sent": 0
     }
   ],
   "email_followup_batch_last_run": {
@@ -54787,7 +54797,23 @@
     "daily_capacity_remaining": 16,
     "eligible_stock_remaining": 0,
     "external_messages_sent": 30,
-    "model_changes": 0
+    "model_changes": 0,
+    "post_send_reconciliation": {
+      "checked_at": "2026-09-21T13:18:00+02:00",
+      "gmail_inbox_messages_examined": 2,
+      "campaign_human_replies": 0,
+      "new_bounces": 0,
+      "outside_campaign": 2,
+      "outside_campaign_message_ids": [
+        "1a0c3a73d97ceb2c",
+        "1a0c3a6b115dd3d4"
+      ],
+      "gmail_sent_confirmed_individually": 30,
+      "outlook_send_attempts": 0
+    },
+    "projection_commit": "bb0f38463967739bd5df28461c09e8e74638e470",
+    "reservation_commit": "e1bd09e45c9e2c13eca4bd1b5693bb1942f8edef",
+    "final_state_status": "PERSISTED"
   },
   "campaign_deadline_scope": "INITIAL_EMAIL_ONLY",
   "linkedin_invitation_deadline": null,
@@ -54876,7 +54902,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T13:16:00+02:00",
+  "last_updated_at": "2026-09-21T13:18:00+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
