@@ -43518,13 +43518,13 @@
       "contact_id": "BANK-468",
       "due_at": "2026-09-16T14:52:00.000Z",
       "email": "isabelle.brouaux@socgen.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-468|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsUAAAA|isabelle.brouaux@socgen.com",
       "name": "Isabelle Brouaux",
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsUAAAA",
       "source_sent_at": "2026-09-14T14:51:38Z",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsUAAAA",
       "variable2": "Isabelle",
@@ -43551,9 +43551,14 @@
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
       "original_priority": "follow_up_1",
       "reserved_at": "2026-09-21T06:46:54.043Z",
-      "lease_expires_at": "2026-09-21T07:01:54.043Z",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-      "revalidated_at": "2026-09-21T06:46:54.043Z"
+      "revalidated_at": "2026-09-21T06:46:54.043Z",
+      "sent_at": "2026-09-21T06:46:59Z",
+      "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpLAAAA",
+      "sent_folder_confirmed": true,
+      "text_content": "Bonjour Isabelle,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de les incidents, contrôles et plans d'action m’intéresse toujours et je serais ravi d’échanger brièvement avec vous si vous avez un créneau.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
+      "fu2_due_at": "2026-09-23T08:46:59.000+02:00"
     },
     {
       "channel": "outlook",
@@ -47005,6 +47010,23 @@
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsTAAAA",
       "variable2": "Emilie",
       "variable3": "la donnée et le reporting de risque"
+    },
+    {
+      "channel": "outlook",
+      "contact_id": "BANK-468",
+      "due_at": "2026-09-23T08:46:59.000+02:00",
+      "email": "isabelle.brouaux@socgen.com",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-468|outlook|follow_up_2|outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsUAAAA|isabelle.brouaux@socgen.com",
+      "name": "Isabelle Brouaux",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpLAAAA",
+      "source_sent_at": "2026-09-21T06:46:59Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsUAAAA",
+      "variable2": "Isabelle",
+      "variable3": "les incidents, contrôles et plans d'action"
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -47497,7 +47519,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:46:54.043Z",
+  "updated_at": "2026-09-21T06:47:01.700Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -49226,6 +49248,16 @@
       "sent_at": "2026-09-21T06:46:37Z",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpKAAAA",
       "idempotency_key": "BANK-463|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsTAAAA|emilie.bea@socgen.com"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "contact_id": "BANK-468",
+      "channel": "outlook",
+      "sequence_step": "follow_up_1",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T06:46:59Z",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpLAAAA",
+      "idempotency_key": "BANK-468|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsUAAAA|isabelle.brouaux@socgen.com"
     }
   ],
   "email_followup_batch_last_run": {
