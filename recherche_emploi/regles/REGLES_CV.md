@@ -1,29 +1,30 @@
-# Règles canoniques — CV par offre
+# Règles canoniques — CV unique de recherche d'emploi
 
 Validation : 21 septembre 2026  
 Propriétaire : Yann-Emmanuel BROU
 
-## Format
+## Référence unique
 
-- Livrable final : PDF uniquement.
-- Une page, une colonne, compatible ATS, sans photo.
-- Style finance validé : monochrome, police Liberation Sans, page remplie de façon équilibrée, entreprises en capitales et dates alignées à droite.
-- Le lien LinkedIn doit être exact et cliquable.
+Le seul CV autorisé pour toute candidature est :
 
-## Méthode
+`cv/pdf/CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf`
 
-1. Lire l'offre complète et isoler missions, critères obligatoires, critères souhaités, qualités et contexte.
-2. Choisir le CV source le plus proche des missions, pas seulement de l'intitulé.
-3. Adapter le titre, l'introduction, les compétences et l'ordre des preuves.
-4. Employer naturellement les mots-clés exacts de l'offre lorsqu'ils décrivent réellement le parcours.
-5. Préserver les faits, dates, employeurs, diplômes, responsabilités et résultats.
-6. Ne jamais inventer une compétence, une expérience bancaire ou une mesure.
-7. Ne pas masquer un prérequis obligatoire absent.
-8. Produire une table de correspondance offre → preuve → emplacement dans le CV.
-9. Vérifier extraction ATS, orthographe, liens, alignements, marges et rendu visuel.
+Cette règle s'applique à toutes les offres, tous les groupes et tous les canaux de candidature.
 
-## Contenu
+## Utilisation
 
-Le CV démontre les faits et compétences. Les qualités humaines sont montrées dans la lettre ou le message par des situations concrètes, pas ajoutées comme une liste d'adjectifs.
+- Livrable : PDF uniquement.
+- Toujours joindre le fichier canonique ci-dessus.
+- Ne pas créer, sélectionner, fusionner ou adapter une variante selon l'offre.
+- Ne modifier ni le titre, ni l'introduction, ni les compétences, ni les expériences pour une offre particulière.
+- Toute évolution du CV exige une demande explicite de Yann-Emmanuel BROU et remplace ensuite la version canonique.
+- Les anciens CV conservés dans `cv/pdf/` sont des archives et ne doivent jamais être utilisés pour postuler.
 
-Le fond n'est pas soumis à un pourcentage fixe de conservation. Toute modification doit améliorer la pertinence sans altérer la vérité du parcours.
+## Contrôle avant envoi
+
+- vérifier que le nom du fichier est exactement `CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf` ;
+- vérifier qu'il s'agit d'une page et que le texte reste sélectionnable ;
+- vérifier que le lien LinkedIn est exact, bleu, souligné et cliquable ;
+- vérifier que le fichier joint provient du chemin canonique.
+
+L'adaptation à une offre porte uniquement sur le message ou la lettre de motivation, jamais sur le CV.

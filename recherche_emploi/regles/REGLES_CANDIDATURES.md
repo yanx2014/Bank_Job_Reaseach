@@ -33,10 +33,10 @@ Après qualification, classer avec le **Problem Exposure Score** : incidents, pr
 2. Archiver l'URL, la référence, l'entité, la date, le contrat et la localisation.
 3. Appliquer les cinq portes.
 4. Documenter verdict, preuves, écarts et Problem Exposure Score.
-5. Choisir puis adapter le CV selon `REGLES_CV.md`.
+5. Joindre exclusivement `cv/pdf/CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf`, sans adaptation à l'offre.
 6. Rédiger le message de motivation pour l'offre.
 7. Rédiger la lettre seulement lorsqu'elle est demandée ou utile.
-8. Contrôler ensemble offre, CV, message et lettre.
+8. Contrôler ensemble offre, CV canonique, message et lettre.
 9. Conserver le dossier sous `candidatures/[groupe]/[reference]/`.
 10. Enregistrer le statut et la prochaine action.
 
@@ -44,8 +44,8 @@ Après qualification, classer avec le **Problem Exposure Score** : incidents, pr
 
 - site carrière officiel pour l'offre et son statut ;
 - site officiel du groupe pour le contexte ;
-- CV et preuves validés pour toute affirmation sur Yann-Emmanuel.
+- CV canonique et preuves validées pour toute affirmation sur Yann-Emmanuel.
 
 ## Séparation
 
-Ces règles ne gouvernent pas la campagne de prospection directe. Les contacts, emails, messages LinkedIn, relances et quotas de campagne restent dans leur architecture propre.
+Ces règles ne gouvernent pas la campagne de prospection directe. Les contacts, emails, messages LinkedIn, relances et quotas de campagne restent dans leur architecture propre. Le CV joint demeure toutefois le même CV canonique.

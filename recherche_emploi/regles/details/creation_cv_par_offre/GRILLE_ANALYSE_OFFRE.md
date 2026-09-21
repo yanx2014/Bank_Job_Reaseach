@@ -1,4 +1,6 @@
-# Grille d'analyse d'une offre avant adaptation du CV
+# Grille d'analyse d'une offre
+
+Cette grille sert à qualifier l'offre et à préparer le message ou la lettre. Elle ne sert plus à adapter le CV.
 
 ## Identité de l'offre
 
@@ -31,40 +33,26 @@
   4.
   5.
 
-## Exigences
+## Exigences et preuves
 
-| Exigence de l'offre | Obligatoire / souhaitée | Classe A/B/C/D | Preuve du parcours | Décision CV |
+| Exigence de l'offre | Obligatoire / souhaitée | Preuve du parcours | Écart | Usage dans le message ou la lettre |
 |---|---|---|---|---|
 |  |  |  |  |  |
 
-## Mots-clés retenus
+## Préparation de la candidature
 
-Ne retenir que les mots-clés classés A, B ou C.
-
-- Métier :
-- Processus / missions :
-- Outils :
-- Données / risques / réglementation :
-- Savoir-être prouvé :
-- Verbes d'action :
-
-## Adaptations prévues
-
-- Variante source choisie :
-- Titre fonctionnel :
-- Accroche :
-- Compétences remontées :
-- Puces remontées ou reformulées :
-- Élément retiré faute de pertinence :
-- Écart à signaler :
+- CV joint : `CV_Yann-Emmanuel_BROU_Recherche_Emploi.pdf`
+- Arguments principaux :
+- Exemple concret à développer :
+- Motivation pour l'entreprise :
+- Écart à signaler honnêtement :
+- Lettre nécessaire : oui / non
 
 ## Contrôle final
 
-- [ ] Aucun mot-clé de classe D dans le CV
+- [ ] Offre compatible avec les règles de candidature
+- [ ] CV canonique joint sans modification
 - [ ] Aucun prérequis obligatoire contourné
 - [ ] Aucune expérience industrielle présentée comme bancaire
 - [ ] Aucun chiffre inventé
-- [ ] Cohérence CV / lettre / offre
-- [ ] Une page, une colonne, sans photo
-- [ ] PDF texte sélectionnable et visuellement vérifié
-
+- [ ] Cohérence entre le CV, le message, la lettre et l'offre
