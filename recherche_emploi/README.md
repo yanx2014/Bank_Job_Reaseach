@@ -22,6 +22,15 @@ Il s'applique à toutes les offres. Les anciens PDF restent présents uniquement
 - `scripts/` : outils de traitement des candidatures.
 - `entretiens/` : préparation aux entretiens.
 
+## Recherche LinkedIn internationale
+
+Le nouveau périmètre LinkedIn international est défini par :
+
+- `config/linkedin_search_criteria.yaml` : critères bilingues et paramètres exploitables par l'automatisation ;
+- `regles/REGLES_LINKEDIN_INTERNATIONAL.md` : méthode hybride alertes + recherches périodiques et chaîne de candidature.
+
+Ces règles spécifiques priment sur les anciennes contraintes France/Île-de-France/CDI/cinq banques uniquement pour la recherche LinkedIn internationale.
+
 ## Séparation obligatoire
 
 La campagne de prospection conserve séparément ses contacts, messages email/LinkedIn, relances, quotas, journaux et scripts. Le modèle validé `templates/message_motivation.md` n'est pas modifié par les règles présentes ici.
@@ -29,9 +38,11 @@ La campagne de prospection conserve séparément ses contacts, messages email/Li
 ## Sources canoniques
 
 1. `regles/REGLES_CANDIDATURES.md`
-2. `regles/REGLES_CV.md`
-3. `regles/REGLES_LETTRES_MOTIVATION.md`
-4. `regles/REGLES_MESSAGES_MOTIVATION_OFFRE.md`
-5. `regles/METHODE_FRANCE_TRAVAIL.md`
+2. `regles/REGLES_LINKEDIN_INTERNATIONAL.md`
+3. `config/linkedin_search_criteria.yaml`
+4. `regles/REGLES_CV.md`
+5. `regles/REGLES_LETTRES_MOTIVATION.md`
+6. `regles/REGLES_MESSAGES_MOTIVATION_OFFRE.md`
+7. `regles/METHODE_FRANCE_TRAVAIL.md`
 
-En cas de contradiction, l'instruction explicite la plus récente de Yann-Emmanuel BROU prime, puis ces cinq fichiers. Les anciens modèles déplacés dans `modeles/archive/` sont conservés uniquement comme historique et ne doivent pas piloter une nouvelle rédaction.
+En cas de contradiction, l'instruction explicite la plus récente de Yann-Emmanuel BROU prime, puis la règle propre au canal concerné. Les anciens modèles déplacés dans `modeles/archive/` sont conservés uniquement comme historique et ne doivent pas piloter une nouvelle rédaction.
