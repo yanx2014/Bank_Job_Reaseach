@@ -43236,13 +43236,13 @@
       "contact_id": "BANK-375",
       "due_at": "2026-09-16T14:52:00.000Z",
       "email": "mohamed.soumah@ca-lf.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-375|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsNAAAA|mohamed.soumah@ca-lf.com",
       "name": "Mohamed Lamine SOUMAH",
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsNAAAA",
       "source_sent_at": "2026-09-14T14:51:09Z",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsNAAAA",
       "variable2": "Mohamed",
@@ -43269,9 +43269,14 @@
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
       "original_priority": "follow_up_1",
       "reserved_at": "2026-09-21T06:44:52.338Z",
-      "lease_expires_at": "2026-09-21T06:59:52.338Z",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-      "revalidated_at": "2026-09-21T06:44:52.338Z"
+      "revalidated_at": "2026-09-21T06:44:52.338Z",
+      "sent_at": "2026-09-21T06:44:56Z",
+      "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpFAAAA",
+      "sent_folder_confirmed": true,
+      "text_content": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours et je serais ravi d’échanger brièvement avec vous si vous avez un créneau.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
+      "fu2_due_at": "2026-09-23T08:44:56.000+02:00"
     },
     {
       "channel": "outlook",
@@ -46849,6 +46854,23 @@
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsMAAAA",
       "variable2": "Lopez",
       "variable3": "la donnée et le reporting de risque"
+    },
+    {
+      "channel": "outlook",
+      "contact_id": "BANK-375",
+      "due_at": "2026-09-23T08:44:56.000+02:00",
+      "email": "mohamed.soumah@ca-lf.com",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-375|outlook|follow_up_2|outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsNAAAA|mohamed.soumah@ca-lf.com",
+      "name": "Mohamed Lamine SOUMAH",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpFAAAA",
+      "source_sent_at": "2026-09-21T06:44:56Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsNAAAA",
+      "variable2": "Mohamed",
+      "variable3": "la donnée et le reporting de risque"
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -47341,7 +47363,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:44:52.338Z",
+  "updated_at": "2026-09-21T06:44:59.108Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -49010,6 +49032,16 @@
       "sent_at": "2026-09-21T06:44:35Z",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpEAAAA",
       "idempotency_key": "BANK-369|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsMAAAA|slopez@pacificahost.com"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "contact_id": "BANK-375",
+      "channel": "outlook",
+      "sequence_step": "follow_up_1",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T06:44:56Z",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpFAAAA",
+      "idempotency_key": "BANK-375|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsNAAAA|mohamed.soumah@ca-lf.com"
     }
   ],
   "email_followup_batch_last_run": {
