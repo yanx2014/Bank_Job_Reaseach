@@ -45889,13 +45889,13 @@
       "contact_id": "BANK-315",
       "due_at": "2026-09-17T09:25:22.000Z",
       "email": "caroline.poulin@ca-cib.com",
-      "external_action_taken": false,
+      "external_action_taken": null,
       "idempotency_key": "BANK-315|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA|caroline.poulin@ca-cib.com",
       "name": "Caroline POULIN",
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
       "source_sent_at": "2026-09-15T09:25:22.000Z",
-      "status": "RESERVED_FOR_SEND",
+      "status": "RESULT_UNKNOWN_NO_RETRY",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
       "variable2": "Caroline",
@@ -45932,7 +45932,9 @@
         "duplicate_followup_found": false,
         "bounce_found": false,
         "automatic_absence_found": false
-      }
+      },
+      "result_unknown_at": "2026-09-21T10:41:12.355Z",
+      "block_reason": "OUTLOOK_SENT_FOLDER_CONFIRMATION_MISSING"
     },
     {
       "channel": "outlook",
@@ -52180,7 +52182,7 @@
     "started_at": "2026-09-21T12:34:00+02:00",
     "slot": "12:30",
     "timezone": "Europe/Paris",
-    "status": "IN_PROGRESS",
+    "status": "IN_PROGRESS_WITH_UNKNOWN",
     "batch_capacity": 50,
     "reserved_count": 50,
     "confirmed_count": 8,
@@ -52306,6 +52308,13 @@
         "kind": "follow_up_1",
         "message_id": "1a0c38de637bb685",
         "sent_at": "2026-09-21T10:40:51.000Z"
+      },
+      {
+        "id": "BANK-315",
+        "status": "RESULT_UNKNOWN_NO_RETRY",
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "reason": "OUTLOOK_SENT_FOLDER_CONFIRMATION_MISSING"
       }
     ]
   }
