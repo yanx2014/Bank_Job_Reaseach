@@ -1,3 +1,13 @@
+# AMENDEMENT PRIORITAIRE — DESTINATAIRE DES RELANCES EMAIL (2026-09-21)
+
+Clé : `FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21`. Cette section prévaut sur toute ancienne interprétation ambiguë du destinataire.
+
+- Toute relance email de la campagne bancaire est destinée au prospect bancaire ciblé, dans le fil source vérifié, depuis la même boîte et sous le même objet.
+- Ne jamais envoyer une relance de campagne à Yann, notamment à `yannebrou@gmail.com` ou `yann.brou222@outlook.com`, et ne jamais le mettre en CC/CCI.
+- Les comptes rendus destinés à Yann restent dans ChatGPT et les journaux internes ; ils ne sont jamais une relance email et ne sont jamais inclus dans le corps externe.
+- Avant chaque envoi, vérifier que le destinataire résolu est le contact du registre et qu'il n'est pas un compte ou alias de Yann. Si cette preuve manque, `RECIPIENT_SELF_ADDRESS_GUARD` et aucun envoi.
+- Les règles d'absence restent obligatoires : sans date exploitable, arrêt définitif sans reprise automatique ; avec retour explicite R, premier envoi admissible à R + 2 jours ouvrés, dans un lot autorisé.
+
 # PRIORITY AMENDMENT — LINKEDIN INVITATIONS WITHOUT FIXED END DATE (2026-09-18)
 
 This amendment supersedes every statement below that stops new LinkedIn invitations on 17 September 2026 or any other fixed campaign date.
