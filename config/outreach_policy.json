@@ -1,5 +1,5 @@
 {
-  "version": "2.6",
+  "version": "2.7",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "effective_at": "2026-09-14T17:20:00+02:00",
   "timezone": "Europe/Paris",
@@ -60,7 +60,19 @@
       "delay_business_days": 2,
       "same_mailbox": true,
       "same_thread": true,
-      "third_followup_forbidden": true
+      "third_followup_forbidden": true,
+      "recipient_guard": {
+        "amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+        "recipient_must_be": "VERIFIED_BANK_PROSPECT_FROM_SOURCE_THREAD_AND_REGISTRY",
+        "reply_in_same_thread": true,
+        "self_addresses_forbidden": [
+          "yannebrou@gmail.com",
+          "yann.brou222@outlook.com"
+        ],
+        "cc_bcc_to_user_forbidden": true,
+        "internal_reports_destination": "CHATGPT_AND_CAMPAIGN_LOGS_ONLY",
+        "unresolved_recipient_action": "RECIPIENT_SELF_ADDRESS_GUARD_NO_SEND"
+      }
     },
     "growth_rule": "TARGET_FULL_DAILY_CAP_WHEN_ELIGIBLE_DUE_STOCK_EXISTS",
     "minimum_inter_email_delay_seconds": 12,
