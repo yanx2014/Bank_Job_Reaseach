@@ -47,4 +47,4 @@ Le formulaire officiel demande :
 
 ## CV
 
-Utiliser exclusivement `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf`. La lettre de motivation est facultative sur ce formulaire.
+L’offre et le formulaire étant en anglais, utiliser exclusivement `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`, conformément à la règle linguistique canonique. La lettre de motivation est facultative sur ce formulaire.
