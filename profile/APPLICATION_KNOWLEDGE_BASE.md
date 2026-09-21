@@ -68,6 +68,15 @@ Apply `config/APPLICATION_LANGUAGE_POLICY.md`. The job posting's language contro
 
 - Mandatory-language gate: if an offer explicitly requires a language that is not verified in Yann's profile, skip the offer. Do not infer proficiency. A language described only as preferred, advantageous, or a plus is not an automatic exclusion.
 
+## Motivation messages
+
+- Apply `config/MOTIVATION_MESSAGE_POLICY.md` to every motivation message.
+- Start directly with verified value and relevant evidence after the greeting.
+- Never state or repeat the job offer or job title in the motivation message.
+- Avoid dashes and unnecessary hyphens; use a hyphen only when a word genuinely requires it.
+- Never repeat contact details in the message.
+- Proofread after edits so deleted sentences do not leave fragments or merged words.
+
 ## Reusable-document references
 
 - French reference CV: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf`
