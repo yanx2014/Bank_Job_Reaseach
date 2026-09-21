@@ -46938,7 +46938,7 @@
       "contact_id": "BANK-078",
       "email": "guillaume.roche@bnpparibas.com",
       "eligible_at": "2026-09-18T16:07:24+02:00",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "first_name": "Guillaume",
       "idempotency_key": "BANK-078|email|refusal_thanks|1a0a9893b2c280d9",
       "mailbox": "gmail",
@@ -46959,7 +46959,7 @@
       "requires_full_thread_revalidation_before_send": true,
       "sequence_step": "refusal_thanks",
       "source_message_id": "1a0b4d79eb06d629",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "subject": "RE: [EXTERNAL] Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU",
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Guillaume,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
@@ -46970,9 +46970,12 @@
       "cutoff_reason": "NON_BUSINESS_DAY_SATURDAY",
       "original_priority": "refusal_thanks",
       "reserved_at": "2026-09-21T06:41:41.770Z",
-      "lease_expires_at": "2026-09-21T06:56:41.770Z",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-      "revalidated_at": "2026-09-21T06:41:41.770Z"
+      "revalidated_at": "2026-09-21T06:41:41.770Z",
+      "sent_at": "2026-09-21T06:41:43.000Z",
+      "sent_message_id": "1a0c2b2f98e6294e",
+      "sent_folder_confirmed": true
     },
     {
       "channel": "email",
@@ -47268,7 +47271,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:40:20.882Z",
+  "updated_at": "2026-09-21T06:41:46.026Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -48887,6 +48890,16 @@
       "sent_at": "2026-09-21T06:40:18Z",
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpCAAAA",
       "idempotency_key": "BANK-037|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "contact_id": "BANK-078",
+      "channel": "gmail",
+      "sequence_step": "refusal_thanks",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T06:41:43.000Z",
+      "message_id": "1a0c2b2f98e6294e",
+      "idempotency_key": "BANK-078|email|refusal_thanks|1a0a9893b2c280d9"
     }
   ],
   "email_followup_batch_last_run": {
