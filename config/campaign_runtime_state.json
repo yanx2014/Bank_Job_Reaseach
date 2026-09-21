@@ -46895,7 +46895,7 @@
       "contact_id": "BANK-037",
       "email": "emilie.gotlib@bnpparibas.com",
       "eligible_at": "2026-09-18T15:54:24+02:00",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "first_name": "Emilie",
       "idempotency_key": "BANK-037|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA",
       "mailbox": "outlook",
@@ -46915,10 +46915,10 @@
       "requires_full_thread_revalidation_before_send": true,
       "sequence_step": "refusal_thanks",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "subject": "RE: [EXTERNAL]  RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
       "template_source": "templates/refusal_thank_you.md",
-      "text_content": "Bonjour Emilie,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, principalement sur des sujets liés aux risques mais également sur d’autres fonctions, je vous serais reconnaissant de lui transmettre mon profil si vous le jugez pertinent.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
+      "text_content": "Bonjour Emilie,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
       "thread_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA",
       "due_at": "2026-09-18T15:54:24+02:00",
       "deferred_at": "2026-09-19T08:21:27+02:00",
@@ -46926,9 +46926,12 @@
       "cutoff_reason": "NON_BUSINESS_DAY_SATURDAY",
       "original_priority": "refusal_thanks",
       "reserved_at": "2026-09-21T06:40:13.905Z",
-      "lease_expires_at": "2026-09-21T06:55:13.906Z",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-      "revalidated_at": "2026-09-21T06:40:13.905Z"
+      "revalidated_at": "2026-09-21T06:40:13.905Z",
+      "sent_at": "2026-09-21T06:40:18Z",
+      "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpCAAAA",
+      "sent_folder_confirmed": true
     },
     {
       "channel": "email",
@@ -47261,7 +47264,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-20T08:18:00+02:00",
+  "updated_at": "2026-09-21T06:40:20.882Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -48870,6 +48873,16 @@
       "event": "CANCELLED_HUMAN_REPLY",
       "reply_message_id": "1a0b9d96e323101f",
       "thread_id": "1a0a063db49f63a6"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "contact_id": "BANK-037",
+      "channel": "outlook",
+      "sequence_step": "refusal_thanks",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T06:40:18Z",
+      "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpCAAAA",
+      "idempotency_key": "BANK-037|email|refusal_thanks|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BfENAAAA"
     }
   ],
   "email_followup_batch_last_run": {
