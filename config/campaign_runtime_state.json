@@ -56393,17 +56393,39 @@
     "persistence_commit": "c784840c483d68275dc92c139025028bae7c2bdd"
   },
   "linkedin_control_last": {
-    "checked_at": "2026-09-21T14:36:48+02:00",
-    "slot": "14:30_FINAL",
+    "checked_at": "2026-09-21T16:33:29+02:00",
+    "slot": "16:30_REPLY_CHECK_ONLY",
     "authenticated": true,
-    "targeted_reply_revalidation": true,
+    "provider_read_performed": true,
+    "periodic_reply_check": true,
+    "outreach_authorized": false,
+    "courtesy_authorized": true,
     "new_linkedin_human_replies": 0,
     "new_in_registry_acceptances": 0,
-    "due_messages": 12,
-    "due_invitations": 8,
-    "confirmed_messages_sent": 0,
-    "confirmed_invitations_sent": 0,
-    "blocker": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-    "carryover_to": "2026-09-22T08:30:00+02:00"
-  }
+    "new_out_of_registry_connections_excluded": 1,
+    "new_out_of_registry_connection_names": [
+      "Marc Alix Niamien"
+    ],
+    "due_messages_carried_forward": 12,
+    "due_invitations_carried_forward": 8,
+    "external_actions_taken": 0,
+    "carryover_to": "2026-09-22T08:30:00+02:00",
+    "result": "CONTROL_COMPLETE_NO_NEW_CAMPAIGN_REPLY_OR_IN_REGISTRY_ACCEPTANCE"
+  },
+  "linkedin_reply_check_log": [
+    {
+      "checked_at": "2026-09-21T16:33:29+02:00",
+      "slot": "16:30",
+      "authenticated": true,
+      "inbox_read": true,
+      "unread_campaign_replies": 0,
+      "new_in_registry_acceptances": 0,
+      "out_of_registry_connections_excluded": [
+        "Marc Alix Niamien"
+      ],
+      "courtesies_sent": 0,
+      "outreach_sent": 0,
+      "result": "NO_NEW_CAMPAIGN_EVENT"
+    }
+  ]
 }
