@@ -48481,7 +48481,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:58:43.584Z",
+  "updated_at": "2026-09-21T06:59:38.255Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -51017,13 +51017,9 @@
     "total_outbound_email_actions_deferred": 104
   },
   "full_ledger_reconciliation_last": {
-    "checked_at": "2026-09-19T08:21:27+02:00",
+    "checked_at": "2026-09-21T08:58:27+02:00",
     "policy": "FULL_LEDGER_RECONCILIATION_2026_09_18",
-    "coverage_gate": {
-      "registry_unique_bank_ids": 500,
-      "classified_bank_ids": 500,
-      "status": "PASSED"
-    },
+    "coverage_gate": "PASSED_500_UNIQUE_BANK_IDS",
     "corrective_fu1_projection_count": 132,
     "corrective_fu1_already_persisted": 37,
     "corrective_fu1_omissions_recovered": 95,
@@ -51035,7 +51031,27 @@
     "unresolved_corrective_fu1": 0,
     "next_authorized_batch": "2026-09-21T08:30:00+02:00",
     "external_messages_sent": 0,
-    "note": "All recovered actions retain original due_at and require fresh Inbox, Sent, LinkedIn, identity, absence, bounce and duplicate checks before any send."
+    "note": "All recovered actions retain original due_at and require fresh Inbox, Sent, LinkedIn, identity, absence, bounce and duplicate checks before any send.",
+    "registry_rows": 500,
+    "run_mode": "FULL_REBUILD_FIRST_0830_BATCH",
+    "provider_inbox_delta_status": "COMPLETE",
+    "provider_sent_delta_status": "COMPLETE",
+    "gmail_new_non_campaign_message_ids": [
+      "1a0c29fc59fa26b5",
+      "1a0c27a794a47bc7",
+      "1a0c27a462b311fc",
+      "1a0c25b64850275f",
+      "1a0c257ff2a10a1f",
+      "1a0c25680179e285"
+    ],
+    "outlook_new_non_campaign_message_ids": [
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiHAAAA"
+    ],
+    "campaign_human_replies_new": 0,
+    "manual_request_followups_new": 0,
+    "confirmed_batch_actions": 50,
+    "remaining_overdue_fu1": 49,
+    "remaining_overdue_fu2": 6
   },
   "gmail_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
@@ -51074,5 +51090,19 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T06:58:43.584Z"
+  "last_updated_at": "2026-09-21T06:59:38.255Z",
+  "email_followup_daily_totals": {
+    "2026-09-21": {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "confirmed_total": 50,
+      "gmail_confirmed": 39,
+      "outlook_confirmed": 11,
+      "refusal_thank_you_confirmed": 4,
+      "follow_up_1_confirmed": 46,
+      "manual_request_followups_confirmed": 0,
+      "follow_up_2_confirmed": 0,
+      "initial_emails_confirmed": 0,
+      "completed_at": "2026-09-21T08:58:27+02:00"
+    }
+  }
 }
