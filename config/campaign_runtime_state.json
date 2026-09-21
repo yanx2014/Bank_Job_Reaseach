@@ -37820,7 +37820,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0ae1a2c8186391",
       "source_sent_at": "2026-09-17T06:42:28.078Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0ae1a2c8186391",
       "variable2": "David",
@@ -37840,6 +37840,18 @@
         "human_reply_found": null,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
       }
     },
     {
@@ -45412,7 +45424,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a45c3b4e42c6a",
       "source_sent_at": "2026-09-15T09:18:22.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a45c3b4e42c6a",
       "variable2": "Vincent",
@@ -45437,7 +45449,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -45450,7 +45474,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a45cdfbf6b168",
       "source_sent_at": "2026-09-15T09:19:04.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a45cdfbf6b168",
       "variable2": "Yannick",
@@ -45475,7 +45499,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -45488,7 +45524,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a45d83e764e3a",
       "source_sent_at": "2026-09-15T09:19:46.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a45d83e764e3a",
       "variable2": "Yves-Marie",
@@ -45513,7 +45549,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -45526,7 +45574,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a45e27e0c471b",
       "source_sent_at": "2026-09-15T09:20:28.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a45e27e0c471b",
       "variable2": "Aboubacar",
@@ -45551,7 +45599,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -45564,7 +45624,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a45ecd5545f96",
       "source_sent_at": "2026-09-15T09:21:11.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a45ecd5545f96",
       "variable2": "Anne",
@@ -45589,7 +45649,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -45602,7 +45674,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a45f74ddf98cc",
       "source_sent_at": "2026-09-15T09:21:54.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a45f74ddf98cc",
       "variable2": "Anthony",
@@ -45627,7 +45699,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -45640,7 +45724,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a460184c67de1",
       "source_sent_at": "2026-09-15T09:22:36.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a460184c67de1",
       "variable2": "Ayad",
@@ -45665,7 +45749,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -45678,7 +45774,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a460bd104e189",
       "source_sent_at": "2026-09-15T09:23:18.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a460bd104e189",
       "variable2": "Bertrand",
@@ -45703,7 +45799,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -45716,7 +45824,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
       "source_sent_at": "2026-09-15T09:25:22.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
       "variable2": "Caroline",
@@ -45741,7 +45849,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -45754,7 +45874,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
       "source_sent_at": "2026-09-15T09:41:42.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
       "variable2": "Christophe",
@@ -45779,7 +45899,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -45792,7 +45924,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
       "source_sent_at": "2026-09-15T09:44:23.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
       "variable2": "Hervé",
@@ -45817,7 +45949,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -45830,7 +45974,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA",
       "source_sent_at": "2026-09-15T09:50:35.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA",
       "variable2": "Stephane",
@@ -45855,7 +45999,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -45868,7 +46024,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsuAAAA",
       "source_sent_at": "2026-09-15T09:51:31.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsuAAAA",
       "variable2": "Timothée",
@@ -45893,7 +46049,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -45906,7 +46074,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsvAAAA",
       "source_sent_at": "2026-09-15T09:52:25.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsvAAAA",
       "variable2": "Abass",
@@ -45931,7 +46099,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -45944,7 +46124,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsyAAAA",
       "source_sent_at": "2026-09-15T09:55:06.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsyAAAA",
       "variable2": "Alexandre",
@@ -45969,7 +46149,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -45982,7 +46174,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpszAAAA",
       "source_sent_at": "2026-09-15T12:24:30.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpszAAAA",
       "variable2": "Angélique",
@@ -46007,7 +46199,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46020,7 +46224,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps0AAAA",
       "source_sent_at": "2026-09-15T12:25:17.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps0AAAA",
       "variable2": "Celine",
@@ -46045,7 +46249,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46058,7 +46274,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps1AAAA",
       "source_sent_at": "2026-09-15T12:26:06.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps1AAAA",
       "variable2": "Christine",
@@ -46083,7 +46299,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46096,7 +46324,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps2AAAA",
       "source_sent_at": "2026-09-15T12:26:55.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps2AAAA",
       "variable2": "Christine",
@@ -46121,7 +46349,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46134,7 +46374,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
       "source_sent_at": "2026-09-15T12:28:35.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
       "variable2": "Cochet",
@@ -46159,7 +46399,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46172,7 +46424,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps5AAAA",
       "source_sent_at": "2026-09-15T14:09:39.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps5AAAA",
       "variable2": "Dalia",
@@ -46197,7 +46449,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46210,7 +46474,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps6AAAA",
       "source_sent_at": "2026-09-15T14:10:30.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps6AAAA",
       "variable2": "Dekie",
@@ -46235,7 +46499,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46248,7 +46524,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps7AAAA",
       "source_sent_at": "2026-09-15T14:11:16.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps7AAAA",
       "variable2": "Elitza",
@@ -46273,7 +46549,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46286,7 +46574,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA",
       "source_sent_at": "2026-09-15T14:12:03.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA",
       "variable2": "Emmanuel",
@@ -46311,7 +46599,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46324,7 +46624,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps-AAAA",
       "source_sent_at": "2026-09-15T14:14:32.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps-AAAA",
       "variable2": "Frédéric",
@@ -46349,7 +46649,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46362,7 +46674,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptBAAAA",
       "source_sent_at": "2026-09-15T14:16:14.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptBAAAA",
       "variable2": "Karine",
@@ -46387,7 +46699,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46400,7 +46724,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptCAAAA",
       "source_sent_at": "2026-09-15T14:17:02.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptCAAAA",
       "variable2": "Laurence",
@@ -46425,7 +46749,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46438,7 +46774,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptDAAAA",
       "source_sent_at": "2026-09-15T14:17:51.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptDAAAA",
       "variable2": "Lilia",
@@ -46463,7 +46799,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46476,7 +46824,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA",
       "source_sent_at": "2026-09-15T14:18:43.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA",
       "variable2": "Marie",
@@ -46501,7 +46849,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46514,7 +46874,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptJAAAA",
       "source_sent_at": "2026-09-15T14:22:51.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptJAAAA",
       "variable2": "Nicolas",
@@ -46539,7 +46899,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46552,7 +46924,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptLAAAA",
       "source_sent_at": "2026-09-15T14:24:33.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptLAAAA",
       "variable2": "Pierre",
@@ -46577,7 +46949,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46590,7 +46974,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
       "source_sent_at": "2026-09-15T14:26:11.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
       "variable2": "Sylvain",
@@ -46615,7 +46999,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46628,7 +47024,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptOAAAA",
       "source_sent_at": "2026-09-15T14:27:01.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptOAAAA",
       "variable2": "Valérie",
@@ -46653,7 +47049,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46666,7 +47074,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptPAAAA",
       "source_sent_at": "2026-09-15T14:48:31.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptPAAAA",
       "variable2": "Valérie",
@@ -46691,7 +47099,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46704,7 +47124,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptQAAAA",
       "source_sent_at": "2026-09-15T14:50:18.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptQAAAA",
       "variable2": "Wannes",
@@ -46729,7 +47149,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -46742,7 +47174,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA",
       "source_sent_at": "2026-09-15T14:51:03.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA",
       "variable2": "Wiss",
@@ -46767,7 +47199,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -46780,7 +47224,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a9735b4a61cf8",
       "source_sent_at": "2026-09-16T09:01:44.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a9735b4a61cf8",
       "variable2": "Lilia",
@@ -46805,7 +47249,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -46818,7 +47274,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a974c2411f900",
       "source_sent_at": "2026-09-16T09:03:18.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a974c2411f900",
       "variable2": "Nassim",
@@ -46843,7 +47299,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -46856,7 +47324,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a974f4c0d0632",
       "source_sent_at": "2026-09-16T09:03:31.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a974f4c0d0632",
       "variable2": "Nicolas",
@@ -46881,7 +47349,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -46894,7 +47374,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a97529c027fc4",
       "source_sent_at": "2026-09-16T09:03:44.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a97529c027fc4",
       "variable2": "Rachid",
@@ -46919,7 +47399,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -46932,7 +47424,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a9755b6911215",
       "source_sent_at": "2026-09-16T09:03:57.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a9755b6911215",
       "variable2": "Regis",
@@ -46957,7 +47449,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -46970,7 +47474,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a9758c5691452",
       "source_sent_at": "2026-09-16T09:04:09.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a9758c5691452",
       "variable2": "Renaud",
@@ -46995,7 +47499,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -47008,7 +47524,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a975becbfeb94",
       "source_sent_at": "2026-09-16T09:04:22.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a975becbfeb94",
       "variable2": "Sebastien",
@@ -47033,7 +47549,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -47046,7 +47574,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a975f08a18740",
       "source_sent_at": "2026-09-16T09:04:35.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a975f08a18740",
       "variable2": "Stéphane",
@@ -47071,7 +47599,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -47084,7 +47624,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
       "source_sent_at": "2026-09-16T09:18:14.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
       "variable2": "Thomas",
@@ -47109,7 +47649,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -47122,7 +47674,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA",
       "source_sent_at": "2026-09-16T09:18:40.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA",
       "variable2": "Xavier",
@@ -47147,7 +47699,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -47160,7 +47724,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptYAAAA",
       "source_sent_at": "2026-09-16T09:19:09.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptYAAAA",
       "variable2": "Céline",
@@ -47185,7 +47749,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -47198,7 +47774,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
       "source_sent_at": "2026-09-16T09:19:39.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
       "variable2": "Corentin",
@@ -47223,7 +47799,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "outlook",
@@ -47236,7 +47824,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
       "source_sent_at": "2026-09-16T09:20:09.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED_FOR_SEND",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
       "variable2": "Fadoua",
@@ -47261,7 +47849,19 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "pre_reservation_status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "reserved_at": "2026-09-21T12:34:00+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "revalidated_at": "2026-09-21T12:34:00+02:00",
+      "revalidation": {
+        "gmail_outlook_threads_checked": true,
+        "cross_channel_state_checked": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false
+      }
     },
     {
       "channel": "gmail",
@@ -51158,6 +51758,74 @@
       "follow_up_2_confirmed": 0,
       "initial_emails_confirmed": 0,
       "completed_at": "2026-09-21T08:58:27+02:00"
+    }
+  },
+  "email_followup_batch_active": {
+    "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+    "started_at": "2026-09-21T12:34:00+02:00",
+    "slot": "12:30",
+    "timezone": "Europe/Paris",
+    "status": "RESERVED",
+    "batch_capacity": 50,
+    "reserved_count": 50,
+    "confirmed_count": 0,
+    "candidate_keys": [
+      "BANK-242|gmail|follow_up_1|1a0a45c3b4e42c6a|vincent.maze@metrane.com",
+      "BANK-244|gmail|follow_up_1|1a0a45cdfbf6b168|yannick.bruneau@bpce.fr",
+      "BANK-245|gmail|follow_up_1|1a0a45d83e764e3a|yvesmarie.cosquer@bpce.fr",
+      "BANK-301|gmail|follow_up_1|1a0a45e27e0c471b|aboubacar.toure@ca-cib.com",
+      "BANK-306|gmail|follow_up_1|1a0a45ecd5545f96|anneperrault@credit-agricole.net",
+      "BANK-307|gmail|follow_up_1|1a0a45f74ddf98cc|anthony.simpson@ca-cib.com",
+      "BANK-312|gmail|follow_up_1|1a0a460184c67de1|ayad.ouabbou@ca-cib.com",
+      "BANK-313|gmail|follow_up_1|1a0a460bd104e189|bertrandayoul@credit-agricole.net",
+      "BANK-315|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA|caroline.poulin@ca-cib.com",
+      "BANK-318|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA|christophe.roques@ca-assurances.fr",
+      "BANK-322|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA|herve.hoarau@ca-cib.com",
+      "BANK-333|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA|stephane.coulomb@ca-cib.com",
+      "BANK-334|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsuAAAA|timothee.lejeune@ca-paris.fr",
+      "BANK-401|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsvAAAA|abass.atarigbe@socgen.com",
+      "BANK-404|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsyAAAA|alexandre.segouin@socgen.com",
+      "BANK-405|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpszAAAA|angelique.lesourd@socgen.com",
+      "BANK-407|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps0AAAA|celine.alwardini@socgen.com",
+      "BANK-408|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps1AAAA|christine.balan@socgen.com",
+      "BANK-409|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps2AAAA|christine.lecart@socgen.com",
+      "BANK-411|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA|sandra.cochet@socgen.com",
+      "BANK-412|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps5AAAA|dalia.khachab@socgen.com",
+      "BANK-414|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps6AAAA|dekie.liu@socgen.com",
+      "BANK-416|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps7AAAA|elitza.munera@socgen.com",
+      "BANK-417|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA|emmanuel.lebacon@socgen.com",
+      "BANK-422|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps-AAAA|frederic.laurent@socgen.com",
+      "BANK-425|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptBAAAA|karine.hazard@socgen.com",
+      "BANK-426|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptCAAAA|laurence.voinier@socgen.com",
+      "BANK-427|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptDAAAA|lilia.charrada@socgen.com",
+      "BANK-428|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA|marie.lafleuriere@socgen.com",
+      "BANK-433|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptJAAAA|nicolas.contamine@socgen.com",
+      "BANK-435|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptLAAAA|pierre.boisseau@socgen.com",
+      "BANK-438|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA|sylvain.torchin@socgen.com",
+      "BANK-440|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptOAAAA|valerie.andries@socgen.com",
+      "BANK-441|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptPAAAA|valerie.vercoutre@socgen.com",
+      "BANK-442|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptQAAAA|wannes.hubloux@socgen.com",
+      "BANK-443|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA|audrey.wiss@socgen.com",
+      "BANK-051|gmail|follow_up_1|1a0a9735b4a61cf8|lilia.fagnon@bnpparibas.com",
+      "BANK-053|gmail|follow_up_1|1a0a974c2411f900|nassim.berkane@bnpparibas.com",
+      "BANK-055|gmail|follow_up_1|1a0a974f4c0d0632|nicolas.gautier@bnpparibas.com",
+      "BANK-058|gmail|follow_up_1|1a0a97529c027fc4|rachid.arab@bnpparibas.com",
+      "BANK-060|gmail|follow_up_1|1a0a9755b6911215|regis_morin@bnpparibas.com",
+      "BANK-061|gmail|follow_up_1|1a0a9758c5691452|renaud_guillot@bnpparibas.com",
+      "BANK-062|gmail|follow_up_1|1a0a975becbfeb94|sebastien.neyrinck@bnpparibas.com",
+      "BANK-063|gmail|follow_up_1|1a0a975f08a18740|stephane_aubin@bnpparibas.com",
+      "BANK-064|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA|thomas_pavie@bnpparibas.com",
+      "BANK-065|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA|xavier.lefort@bnpparibas.com",
+      "BANK-072|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptYAAAA|celine.khamly@bnpparibas.com",
+      "BANK-073|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA|corentin.herbinet@bnpparibas.com",
+      "BANK-074|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA|fadoua.elhorfi@bnpparibas.com",
+      "BANK-112|gmail|follow_up_1|1a0ae1a2c8186391|david.digridi@natixis.com"
+    ],
+    "provider_revalidation": {
+      "gmail_threads": 17,
+      "outlook_mailbox_matches": 33,
+      "checked_at": "2026-09-21T12:34:00+02:00",
+      "technical_recoveries": 1
     }
   }
 }
