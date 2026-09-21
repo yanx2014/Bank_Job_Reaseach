@@ -4799,3 +4799,17 @@ Métriques à maintenir par boîte et par groupe : `email2_ready`, `email2_sent_
 - Action Gmail confirmée : libellé `Campagne/Hors campagne` appliqué. Le message reste volontairement `UNREAD` et dans `SPAM` car une vérification manuelle est nécessaire.
 - Aucun lien de paiement ou de confidentialité ouvert, aucun paiement initié, aucun message sortant et aucun effet sur les séquences.
 - Attention : l’authentification technique de l’expéditeur ne valide pas à elle seule l’existence de la dette ; vérifier séparément dans le compte Klarna officiel ou via un canal officiel saisi manuellement.
+
+
+## Lot de relances — 21 septembre 2026, 08:30 Europe/Paris
+
+- Couverture de réconciliation : 500 BANK-ID uniques, porte de couverture validée.
+- Actions email confirmées et persistées : **50/50**.
+- Répartition fournisseurs : **39 Gmail**, **11 Outlook**.
+- Courtoisies après retour défavorable : **4** (BANK-037, BANK-078, BANK-308, BANK-195).
+- FU1 de candidature : **46** (BANK-042, BANK-369, BANK-375, BANK-376, BANK-384, BANK-406, BANK-418, BANK-463, BANK-468, BANK-478, BANK-493, BANK-496, BANK-102, BANK-104, BANK-107, BANK-108, BANK-110, BANK-118, BANK-119, BANK-121, BANK-122, BANK-123, BANK-126, BANK-128, BANK-129, BANK-130, BANK-131, BANK-132, BANK-134, BANK-135, BANK-137, BANK-201, BANK-202, BANK-205, BANK-208, BANK-209, BANK-211, BANK-212, BANK-216, BANK-217, BANK-219, BANK-221, BANK-224, BANK-237, BANK-238, BANK-241).
+- Email initial, relance manuelle et FU2 : **0**.
+- Doublon, envoi incertain, blocage et récupération technique : **0**.
+- Les 46 FU2 correspondantes sont planifiées au **23 septembre 2026**, à la même heure locale que leur FU1, sous réserve de revalidation.
+- Reliquat dû après ce lot : **49 FU1** et **6 FU2**, conservés pour le lot autorisé suivant.
+- Aucun modèle modifié.
