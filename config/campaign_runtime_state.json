@@ -45022,13 +45022,13 @@
       "contact_id": "BANK-217",
       "due_at": "2026-09-17T09:12:43.000Z",
       "email": "hadya.ndieguene@bpce.fr",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-217|gmail|follow_up_1|1a0a4570b511176d|hadya.ndieguene@bpce.fr",
       "name": "Hadya Ndieguene",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a4570b511176d",
       "source_sent_at": "2026-09-15T09:12:43.000Z",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a4570b511176d",
       "variable2": "Hadya",
@@ -45055,9 +45055,14 @@
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
       "original_priority": "follow_up_1",
       "reserved_at": "2026-09-21T06:56:31.739Z",
-      "lease_expires_at": "2026-09-21T07:11:31.739Z",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-      "revalidated_at": "2026-09-21T06:56:31.739Z"
+      "revalidated_at": "2026-09-21T06:56:31.739Z",
+      "sent_at": "2026-09-21T06:56:33.000Z",
+      "sent_message_id": "1a0c2c08c935aaa6",
+      "sent_folder_confirmed": true,
+      "text_content": "Bonjour Hadya,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours et je serais ravi d’échanger brièvement avec vous si vous avez un créneau.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
+      "fu2_due_at": "2026-09-23T08:56:33.000+02:00"
     },
     {
       "channel": "gmail",
@@ -47811,6 +47816,23 @@
       "thread_id": "1a0a4565fccc8109",
       "variable2": "Gautier",
       "variable3": "les parcours et opérations de paiement"
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-217",
+      "due_at": "2026-09-23T08:56:33.000+02:00",
+      "email": "hadya.ndieguene@bpce.fr",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-217|gmail|follow_up_2|1a0a4570b511176d|hadya.ndieguene@bpce.fr",
+      "name": "Hadya Ndieguene",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0c2c08c935aaa6",
+      "source_sent_at": "2026-09-21T06:56:33.000Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a0a4570b511176d",
+      "variable2": "Hadya",
+      "variable3": "la transformation des processus bancaires"
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -48303,7 +48325,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:56:31.739Z",
+  "updated_at": "2026-09-21T06:56:35.728Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -50342,6 +50364,16 @@
       "sent_at": "2026-09-21T06:56:15.000Z",
       "message_id": "1a0c2c0457195e12",
       "idempotency_key": "BANK-216|gmail|follow_up_1|1a0a4565fccc8109|gautier.bariety@bpce.fr"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "contact_id": "BANK-217",
+      "channel": "gmail",
+      "sequence_step": "follow_up_1",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T06:56:33.000Z",
+      "message_id": "1a0c2c08c935aaa6",
+      "idempotency_key": "BANK-217|gmail|follow_up_1|1a0a4570b511176d|hadya.ndieguene@bpce.fr"
     }
   ],
   "email_followup_batch_last_run": {
