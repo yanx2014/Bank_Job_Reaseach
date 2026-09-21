@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
+  "version": "2.6",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "effective_at": "2026-09-14T17:20:00+02:00",
   "timezone": "Europe/Paris",
@@ -98,7 +98,18 @@
       "explicit_return_date_rule": "ACTUAL_RETURN_DATE_PLUS_2_BUSINESS_DAYS",
       "absent_until_inclusive_rule": "NEXT_BUSINESS_DAY_AFTER_STATED_DATE_PLUS_2_BUSINESS_DAYS",
       "no_send_during_absence_or_on_return_day": true,
-      "no_date_rule": "SUSPEND_5_BUSINESS_DAYS_THEN_RECHECK_WITHOUT_SEND_UNTIL_RETURN_ESTABLISHED"
+      "no_date_rule": "STOP_ALL_AUTOMATED_OUTREACH_WITHOUT_AUTOMATIC_REACTIVATION",
+      "no_date_status": "OOO_NO_RETURN_DATE_STOPPED",
+      "no_date_next_followup_at": null,
+      "no_date_automatic_recheck_for_resumption": false,
+      "no_date_resume_requires": "EXPLICIT_NEW_USER_INSTRUCTION",
+      "apply_to_existing_pending_actions": true,
+      "cancel_unsent_followups_and_deferred_actions": true,
+      "cross_channel_bypass_forbidden": true,
+      "ambiguous_return_date_rule": "NO_SEND_NO_ASSUMED_RETURN",
+      "required_before_eligibility_and_each_send": true,
+      "amendment": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
+      "authoritative_amendment_file": "docs/OOO_NO_RETURN_DATE_AMENDMENT_2026-09-21.md"
     }
   },
   "linkedin": {
@@ -167,7 +178,9 @@
   "cross_channel": {
     "any_human_reply_stops_all_automated_followups_for_contact": true,
     "manual_message_after_contact_reply_stops_all_automated_followups": true,
-    "unfavorable_reply_maximum_response": "ONE_VALIDATED_COURTESY_THEN_CLOSED"
+    "unfavorable_reply_maximum_response": "ONE_VALIDATED_COURTESY_THEN_CLOSED",
+    "ooo_without_return_date_stops_all_automated_outreach_for_contact": true,
+    "ooo_without_return_date_bypass_via_email2_other_mailbox_or_linkedin_forbidden": true
   },
   "hard_bounce": {
     "global_pause": false,
@@ -196,7 +209,7 @@
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
   },
-  "updated_at": "2026-09-18T13:20:00+02:00",
+  "updated_at": "2026-09-21T12:47:00+02:00",
   "refusal_thank_you": {
     "status": "ACTIVE_EMAIL_AND_LINKEDIN",
     "validated_at": "2026-09-16",
@@ -324,5 +337,6 @@
       "If eligible stock is below the daily gap, send all eligible stock and persist the unmet gap as ELIGIBLE_STOCK_EXHAUSTED, not as a successful quota fill."
     ]
   },
-  "initial_contact_deadline_scope": "EMAIL_INITIAL_ONLY"
+  "initial_contact_deadline_scope": "EMAIL_INITIAL_ONLY",
+  "priority_absence_amendment": "docs/OOO_NO_RETURN_DATE_AMENDMENT_2026-09-21.md"
 }
