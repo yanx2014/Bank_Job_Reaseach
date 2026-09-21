@@ -19,6 +19,19 @@ This file stores only verified, reusable answers and evidence from completed or 
 - OMNES Education London School, international semester in Computer Engineering, 2023
 - ESIGELEC, integrated preparatory programme, 2020 to 2022
 
+## Reusable application-form mappings
+
+- Greenhouse university reconfirmation: select `Other` when ECE Paris is not present in the employer's university list; retain ECE Paris as the verified school in the main education record.
+- Greenhouse degree mapping: `Engineer's Degree`.
+- Greenhouse primary education discipline: `Computer Science`.
+- Verified undergrad disciplines: `Computer Science`, `Cybersecurity`, and `Information Systems`.
+- Graduation status: `I've already graduated`.
+- Education form dates: September 2022 to June 2025.
+- Relevant internship experience at a proprietary trading firm: No.
+- Job discovery source when found through LinkedIn: `LinkedIn`.
+
+These mappings are reusable only when the future form offers equivalent labels. Never replace the verified underlying facts merely to fit a dropdown.
+
 ## Work authorization
 
 - France: Authorized through French citizenship.
@@ -78,4 +91,15 @@ Do not reuse an employer-specific answer as a universal fact unless it is indepe
 - UK work authorization: No
 - Sponsorship required now or in the future: Yes
 - Visa detail: No current UK visa declared; employer sponsorship required.
-- Status: English resume validated by Yann and stored as the canonical English resume. The application form has not yet been completed or submitted.
+- University list selection: Other (ECE Paris was not listed).
+- Degree selection: Engineer's Degree.
+- Primary discipline: Computer Science.
+- Additional undergrad disciplines: Computer Science, Cybersecurity, Information Systems.
+- Graduation selection: I've already graduated.
+- Proprietary-trading internship experience: No.
+- Country of residence: France.
+- Source: LinkedIn.
+- Candidate Personal Data Disclosure: acknowledged for this application.
+- DV Trading Privacy Policy: read and agreed for this application.
+- Document attached: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`.
+- Status: All known fields are completed and the English resume is attached. The application has not been submitted.
