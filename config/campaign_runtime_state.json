@@ -54810,7 +54810,7 @@
   "outlook_recipient_guard_last": {
     "checked_at": "2026-09-21T12:54:33+02:00",
     "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
-    "status": "PERSISTENCE_PENDING",
+    "status": "PERSISTED",
     "gmail_authenticated_address": "yannebrou@gmail.com",
     "forbidden_self_addresses": [
       "yann.brou222@outlook.com",
@@ -54823,6 +54823,7 @@
     "new_sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 1,
     "cursor_advanced": false,
-    "external_messages_sent": 0
+    "external_messages_sent": 0,
+    "persistence_commit": "c784840c483d68275dc92c139025028bae7c2bdd"
   }
 }
