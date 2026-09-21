@@ -1,0 +1,112 @@
+version: 1
+updated_at: "2026-09-21"
+owner: "Yann-Emmanuel BROU"
+scope: "international_linkedin_job_search"
+
+language:
+  detection: "linkedin_interface"
+  supported:
+    - fr
+    - en
+  rule: "Use the label matching the LinkedIn account interface language."
+
+search:
+  keyword:
+    fr: "analyst"
+    en: "analyst"
+  result_type:
+    fr: "Emplois"
+    en: "Jobs"
+  date_posted:
+    value: "past_week"
+    linkedin_code: "r604800"
+    fr: "La semaine dernière"
+    en: "Past week"
+  experience_level:
+    value: "entry_level"
+    linkedin_code: "2"
+    fr: "Premier emploi"
+    en: "Entry level"
+  job_types:
+    - value: "full_time"
+      linkedin_code: "F"
+      fr: "Temps plein"
+      en: "Full-time"
+    - value: "contract"
+      linkedin_code: "C"
+      fr: "Contrat"
+      en: "Contract"
+  industries:
+    - value: "financial_services"
+      linkedin_code: "43"
+      fr: "Services financiers"
+      en: "Financial Services"
+    - value: "banking"
+      linkedin_code: "41"
+      fr: "Services bancaires"
+      en: "Banking"
+    - value: "investment_banking"
+      linkedin_code: "45"
+      fr: "Banques d’investissement"
+      en: "Investment Banking"
+  distance_km: 25
+
+countries:
+  - code: "FR"
+    fr: "France"
+    en: "France"
+    linkedin_geo_id: "105015875"
+  - code: "GB"
+    fr: "Royaume-Uni"
+    en: "United Kingdom"
+    linkedin_geo_id: "101165590"
+  - code: "US"
+    fr: "États-Unis"
+    en: "United States"
+    linkedin_geo_id: "103644278"
+  - code: "LU"
+    fr: "Luxembourg"
+    en: "Luxembourg"
+    linkedin_geo_id: "104042105"
+  - code: "CH"
+    fr: "Suisse"
+    en: "Switzerland"
+    linkedin_geo_id: "106693272"
+
+alerts:
+  desired_count: 5
+  rule: "Exactly one alert per country, all using the same canonical filters."
+  delivery:
+    frequency: "daily"
+    channels:
+      - email
+      - linkedin_notification
+
+search_architecture:
+  model: "hybrid"
+  inputs:
+    - "linkedin_alert_results"
+    - "scheduled_linkedin_search_results"
+  deduplication_key: "linkedin_job_id"
+  supported_cadences:
+    - "PT1H"
+    - "PT4H"
+  recommended_cadence: "PT1H"
+  final_cadence_status: "to_validate_after_pilot"
+
+application:
+  pilot_first: true
+  preferred_route:
+    - "LinkedIn Easy Apply when complete and suitable"
+    - "Employer career site when LinkedIn redirects externally"
+  account_access_order:
+    - "Use email-only application when available"
+    - "Reuse an existing employer account"
+    - "Reset the existing account password through Gmail or Outlook when required"
+    - "Create a new employer account only when email-only application is unavailable and no reusable account exists"
+  verification_mailboxes:
+    - "Gmail"
+    - "Outlook"
+  canonical_cv: "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf"
+  no_duplicate_application: true
+  no_duplicate_employer_account: true
