@@ -43994,7 +43994,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a438f00a03e36",
       "source_sent_at": "2026-09-15T08:39:49.000Z",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a438f00a03e36",
       "variable2": "Florence",
@@ -44019,7 +44019,11 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
-      "original_priority": "follow_up_1"
+      "original_priority": "follow_up_1",
+      "reserved_at": "2026-09-21T06:49:44.895Z",
+      "lease_expires_at": "2026-09-21T07:04:44.895Z",
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "revalidated_at": "2026-09-21T06:49:44.895Z"
     },
     {
       "channel": "gmail",
@@ -47727,7 +47731,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:49:30.859Z",
+  "updated_at": "2026-09-21T06:49:44.895Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
