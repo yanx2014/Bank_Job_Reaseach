@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9137748",
     "gmail_last_processed_message_id": "1a0b94bd2fb35544",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiHAAAA",
-    "outlook_last_processed_received_at": "2026-09-21T06:17:10Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiIAAAA",
+    "outlook_last_processed_received_at": "2026-09-21T07:43:00Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpMAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-21T06:47:18Z"
   },
@@ -31469,17 +31469,17 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-21T09:24:03+02:00",
+    "checked_at": "2026-09-21T10:11:12+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
     "policy_version": "2.0",
     "provider_pages_examined": 3,
-    "provider_rows_returned": 14,
+    "provider_rows_returned": 3,
     "provider_page_crossed_previous_cursor": true,
     "incoming_messages_after_cursor": 1,
     "inbox_messages_after_cursor": 1,
     "junk_messages_after_cursor": 0,
-    "sent_messages_after_cursor": 11,
+    "sent_messages_after_cursor": 0,
     "classified": 1,
     "outside_campaign": 1,
     "human_replies": 0,
@@ -31495,13 +31495,14 @@
     "courtesy_replies_sent": 0,
     "external_messages_sent": 0,
     "inbox_cursor_advanced": true,
-    "sent_cursor_advanced": true,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiHAAAA",
-    "inbox_cursor_received_at": "2026-09-21T06:17:10Z",
+    "sent_cursor_advanced": false,
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiIAAAA",
+    "inbox_cursor_received_at": "2026-09-21T07:43:00Z",
     "inbox_cursor_source_folder": "Boîte de réception",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpMAAAA",
     "sent_cursor_sent_at": "2026-09-21T06:47:18Z",
-    "gmail_cross_channel_checked": true,
+    "gmail_cross_channel_checked": false,
+    "gmail_cross_channel_check_reason": "NOT_REQUIRED_FOR_OUTSIDE_CAMPAIGN_SELF_TRANSFER",
     "after_absolute_outbound_cutoff": false
   },
   "outlook_delivery_review_required": [
@@ -31981,6 +31982,19 @@
       "outlook_category_applied": false,
       "source_folder": "Boîte de réception",
       "reason": "Alerte emploi automatique BPCE Mobilité, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
+      "sequence_effect": "NONE"
+    },
+    {
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiIAAAA",
+      "received_at": "2026-09-21T07:43:00Z",
+      "sender": "Yann e Brou <yannebrou@gmail.com>",
+      "subject": "CV_Yann-Emmanuel_BROU",
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-21T10:11:12+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Transfert personnel du CV par Yann entre ses propres boîtes Gmail et Outlook, corps vide avec pièce jointe, sans destinataire prospect ni lien avec un fil de campagne.",
       "sequence_effect": "NONE"
     }
   ],
@@ -32897,7 +32911,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-21T09:24:03+02:00",
+    "checked_at": "2026-09-21T10:11:12+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -32906,33 +32920,13 @@
       "sent_at": "2026-09-21T06:47:18Z"
     },
     "manual_request_candidates_created": 0,
-    "messages_examined": 11,
-    "new_sent_messages_after_cursor": 11,
+    "messages_examined": 0,
+    "new_sent_messages_after_cursor": 0,
     "provider_pages_examined": 1,
-    "provider_rows_returned": 12,
+    "provider_rows_returned": 1,
     "provider_page_crossed_previous_cursor": true,
-    "result": "11_CAMPAIGN_SENT_MESSAGES_RECONCILED_ALL_ALREADY_PERSISTED_NO_MANUAL_REQUEST_FOLLOWUP",
-    "already_persisted_breakdown": {
-      "refusal_thank_you": 2,
-      "follow_up_1": 9
-    },
-    "refusal_thank_you_contact_ids": [
-      "BANK-037",
-      "BANK-308"
-    ],
-    "follow_up_1_contact_ids": [
-      "BANK-369",
-      "BANK-375",
-      "BANK-376",
-      "BANK-384",
-      "BANK-406",
-      "BANK-418",
-      "BANK-463",
-      "BANK-468",
-      "BANK-478"
-    ],
-    "excluded_from_manual_request_followups_reason": "Confirmed orchestrator courtesy replies and scheduled FU1 messages are not manually authored explicit requests; refusal courtesies never create manual request follow-ups.",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260921_092403"
+    "result": "NO_NEW_SENT_MESSAGES_AFTER_CURSOR",
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260921_101112"
   },
   "pending_email2_fallbacks": [
     {
@@ -48514,7 +48508,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T09:24:03+02:00",
+  "updated_at": "2026-09-21T10:11:12+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -51123,7 +51117,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T09:24:03+02:00",
+  "last_updated_at": "2026-09-21T10:11:12+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
