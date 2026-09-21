@@ -10,7 +10,9 @@
 - Job URL: https://job-boards.greenhouse.io/dvtrading/jobs/4721555005?gh_src=osn7o2aw5us
 - Source: LinkedIn
 - Prepared: 2026-09-21
-- Status: Form rechecked after the updated discipline, email, and sponsorship requirements; resume attached; not submitted.
+- Submitted: 2026-09-21 19:25 UTC
+- Confirmation URL: https://job-boards.greenhouse.io/dvtrading/jobs/4721555005/confirmation?gh_src=osn7o2aw5us
+- Status: Submitted successfully; Greenhouse confirmation received.
 
 ## Document used
 
@@ -64,6 +66,13 @@
 - US state: Not applicable
 - Referral-source explanation: Not applicable
 
+## Submission result
+
+- The submission redirected to the Greenhouse confirmation URL.
+- The first confirmation-page load returned a temporary 502 gateway error.
+- The same confirmation URL was reloaded without resubmitting the form and displayed: `Thank you for applying` and `We've received your application`.
+- No duplicate submission was made.
+
 ## Next action
 
-Wait for Yann's explicit approval. After approval, obtain action-time confirmation for final submission, handle any CAPTCHA only with the required confirmation, and then submit.
+Monitor for application updates or employer follow-up.
