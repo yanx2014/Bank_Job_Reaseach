@@ -88,6 +88,21 @@ Append or update only verified information that can improve future applications:
 
 Do not reuse an employer-specific answer as a universal fact unless it is independently verified and clearly marked reusable.
 
+## LinkedIn search configuration
+
+Use the complete filter set below for each of the five country searches. Do not begin screening until every filter has been verified in LinkedIn's **All filters** dialog.
+
+- Keyword/title: `analyst`
+- Date posted: Past week (last 7 days)
+- Experience level: Entry level
+- Employment types: Full-time and Contract
+- Industries: Financial Services, Banking, and Investment Banking
+- Country/location: one country at a time — Luxembourg, Switzerland, France, United Kingdom, and United States
+- Workplace type: unrestricted
+- Easy Apply: unrestricted
+- Sort order: no user-defined restriction; process the displayed results from first to last
+- Manual eligibility checks still required: exclude internships based on both title and full description; require at least two verified skills; meet any stated minimum years; and skip offers with a mandatory unsupported language.
+
 ## Operational application workflow
 
 - Before each application run, obtain current LinkedIn result counts for France, United Kingdom, United States, Luxembourg, and Switzerland.
