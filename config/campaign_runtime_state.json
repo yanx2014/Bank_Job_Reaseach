@@ -34896,13 +34896,13 @@
       "contact_id": "BANK-022",
       "due_at": "2026-09-18T16:02:18+02:00",
       "email": "laurent.minot@bnpparibas.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-022|gmail|follow_up_2|1a094d0865fee370|laurent.minot@bnpparibas.com",
       "name": "Laurent Minot",
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0aa8686782c7f4",
       "source_sent_at": "2026-09-16T16:02:18+02:00",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a094d0865fee370",
       "variable2": "Laurent",
@@ -34910,7 +34910,18 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "DUE_AFTER_FINAL_FRIDAY_BATCH_THEN_WEEKEND_NON_BUSINESS_DAYS",
-      "original_priority": "follow_up_2"
+      "original_priority": "follow_up_2",
+      "ready": false,
+      "sent_message_id": "1a0c3aa8acdb55c1",
+      "sent_at": "2026-09-21T11:12:08.000Z",
+      "confirmed_at": "2026-09-21T11:12:08.000Z",
+      "confirmed_thread_id": "1a094d0865fee370",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "recipient_confirmed": "laurent.minot@bnpparibas.com"
     },
     {
       "channel": "gmail",
@@ -52380,7 +52391,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T13:11:53+02:00",
+  "updated_at": "2026-09-21T13:12:08+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -55087,20 +55098,20 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T13:11:53+02:00",
+  "last_updated_at": "2026-09-21T13:12:08+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
-      "confirmed_total": 83,
-      "gmail_confirmed": 72,
+      "confirmed_total": 84,
+      "gmail_confirmed": 73,
       "outlook_confirmed": 11,
       "refusal_thank_you_confirmed": 4,
       "follow_up_1_confirmed": 78,
       "manual_request_followups_confirmed": 0,
-      "follow_up_2_confirmed": 1,
+      "follow_up_2_confirmed": 2,
       "initial_emails_confirmed": 0,
       "completed_at": null,
-      "functional_outreach_confirmed": 79,
+      "functional_outreach_confirmed": 80,
       "courtesy_outside_quota_confirmed": 4,
       "daily_functional_capacity": 100
     }
@@ -55113,9 +55124,8 @@
     "status": "RESERVED_GMAIL_ONLY_AFTER_RECIPIENT_GUARD",
     "batch_capacity": 50,
     "reserved_count": 30,
-    "confirmed_count": 33,
+    "confirmed_count": 34,
     "candidate_keys": [
-      "BANK-022|gmail|follow_up_2|1a094d0865fee370|laurent.minot@bnpparibas.com",
       "BANK-024|gmail|follow_up_2|1a094d0954debae1|laurence.beaumanoir@bnpparibas.com",
       "BANK-025|gmail|follow_up_2|1a094d09d4312d93|alexandra_zarri@bnpparibas.com",
       "BANK-028|gmail|follow_up_2|1a094d0b6e8c6749|arnaud.tulipe@bnpparibas.com",
@@ -55668,11 +55678,20 @@
         "message_id": "1a0c3aa4f5776e7b",
         "sent_at": "2026-09-21T11:11:53.000Z",
         "recipient": "gael.figuiere@bnpparibas.com"
+      },
+      {
+        "id": "BANK-022",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_2",
+        "message_id": "1a0c3aa8acdb55c1",
+        "sent_at": "2026-09-21T11:12:08.000Z",
+        "recipient": "laurent.minot@bnpparibas.com"
       }
     ],
     "outlook_misroutes_confirmed": 21,
     "pause_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_ROUTED_TO_SENDER_SELF",
-    "remaining_batch_capacity": 17,
+    "remaining_batch_capacity": 16,
     "functional_daily_remaining_before_send": 46,
     "outlook_excluded_reason": "RECIPIENT_SELF_ADDRESS_GUARD",
     "linkedin_deferred_contact_ids": [
