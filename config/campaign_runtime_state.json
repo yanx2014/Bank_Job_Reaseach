@@ -44599,13 +44599,13 @@
       "contact_id": "BANK-137",
       "due_at": "2026-09-17T08:53:36.000Z",
       "email": "yassine.hamdi@natixis.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-137|gmail|follow_up_1|1a0a4458c05846ea|yassine.hamdi@natixis.com",
       "name": "Yassine HAMDI, CFA",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a4458c05846ea",
       "source_sent_at": "2026-09-15T08:53:36.000Z",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a4458c05846ea",
       "variable2": "Yassine",
@@ -44632,9 +44632,14 @@
       "cutoff_reason": "FULL_LEDGER_CACHE_OMISSION_DISCOVERED_ON_WEEKEND_NON_BUSINESS_DAY",
       "original_priority": "follow_up_1",
       "reserved_at": "2026-09-21T06:53:47.052Z",
-      "lease_expires_at": "2026-09-21T07:08:47.052Z",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
-      "revalidated_at": "2026-09-21T06:53:47.052Z"
+      "revalidated_at": "2026-09-21T06:53:47.052Z",
+      "sent_at": "2026-09-21T06:53:49.000Z",
+      "sent_message_id": "1a0c2be09489c4f5",
+      "sent_folder_confirmed": true,
+      "text_content": "Bonjour Yassine,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours et je serais ravi d’échanger brièvement avec vous si vous avez un créneau.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
+      "fu2_due_at": "2026-09-23T08:53:49.000+02:00"
     },
     {
       "channel": "gmail",
@@ -47577,6 +47582,23 @@
       "thread_id": "1a0a443f761d6154",
       "variable2": "Stéphanie",
       "variable3": "la transformation des processus bancaires"
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-137",
+      "due_at": "2026-09-23T08:53:49.000+02:00",
+      "email": "yassine.hamdi@natixis.com",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-137|gmail|follow_up_2|1a0a4458c05846ea|yassine.hamdi@natixis.com",
+      "name": "Yassine HAMDI, CFA",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0c2be09489c4f5",
+      "source_sent_at": "2026-09-21T06:53:49.000Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a0a4458c05846ea",
+      "variable2": "Yassine",
+      "variable3": "la donnée et le reporting de risque"
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -48069,7 +48091,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T06:53:47.052Z",
+  "updated_at": "2026-09-21T06:53:51.118Z",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -50018,6 +50040,16 @@
       "sent_at": "2026-09-21T06:53:30.000Z",
       "message_id": "1a0c2bdc0c1359e1",
       "idempotency_key": "BANK-135|gmail|follow_up_1|1a0a443f761d6154|stephanie.courtin@natixis.com"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_0830",
+      "contact_id": "BANK-137",
+      "channel": "gmail",
+      "sequence_step": "follow_up_1",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T06:53:49.000Z",
+      "message_id": "1a0c2be09489c4f5",
+      "idempotency_key": "BANK-137|gmail|follow_up_1|1a0a4458c05846ea|yassine.hamdi@natixis.com"
     }
   ],
   "email_followup_batch_last_run": {
