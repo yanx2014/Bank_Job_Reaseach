@@ -38958,13 +38958,13 @@
       "contact_id": "BANK-255",
       "due_at": "2026-09-21T09:41:43+02:00",
       "email": "dimitri.ghattas@bpce.fr",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-255|gmail|follow_up_1|1a0ae5075a5cd69b|dimitri.ghattas@bpce.fr",
       "name": "Dimitri Ghattas",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0ae5075a5cd69b",
       "source_sent_at": "2026-09-17T07:41:43.941Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0ae5075a5cd69b",
       "variable2": "Dimitri",
@@ -38984,7 +38984,18 @@
         "human_reply_found": null,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
-      }
+      },
+      "ready": false,
+      "sent_message_id": "1a0c3a8706d312b4",
+      "sent_at": "2026-09-21T11:09:51.000Z",
+      "confirmed_at": "2026-09-21T11:09:51.000Z",
+      "confirmed_thread_id": "1a0ae5075a5cd69b",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "recipient_confirmed": "dimitri.ghattas@bpce.fr"
     },
     {
       "channel": "gmail",
@@ -51519,6 +51530,39 @@
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
       }
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-255",
+      "due_at": "2026-09-23T13:09:51+02:00",
+      "email": "dimitri.ghattas@bpce.fr",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-255|gmail|follow_up_2|1a0ae5075a5cd69b|dimitri.ghattas@bpce.fr",
+      "name": "Dimitri Ghattas",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0c3a8706d312b4",
+      "source_sent_at": "2026-09-21T11:09:51.000Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a0ae5075a5cd69b",
+      "variable2": "Dimitri",
+      "variable3": "la transformation des processus bancaires",
+      "requires_provider_reconciliation_before_send": true,
+      "requires_linkedin_recheck_before_send": true,
+      "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_SAME_LOCAL_TIME",
+      "discovered_at": "2026-09-21T13:09:51+02:00",
+      "registry_validation": {
+        "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
+        "contact_present": true,
+        "path": "data/contacts_bancaires.csv",
+        "row_count": 500
+      },
+      "provider_reconciliation": {
+        "checked_at": null,
+        "human_reply_found": null,
+        "original_send_confirmed_in_state": true,
+        "sent_folder_recheck_required_before_send": true
+      }
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -52017,7 +52061,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T13:09:35+02:00",
+  "updated_at": "2026-09-21T13:09:51+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -54724,20 +54768,20 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T13:09:35+02:00",
+  "last_updated_at": "2026-09-21T13:09:51+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
-      "confirmed_total": 74,
-      "gmail_confirmed": 63,
+      "confirmed_total": 75,
+      "gmail_confirmed": 64,
       "outlook_confirmed": 11,
       "refusal_thank_you_confirmed": 4,
-      "follow_up_1_confirmed": 70,
+      "follow_up_1_confirmed": 71,
       "manual_request_followups_confirmed": 0,
       "follow_up_2_confirmed": 0,
       "initial_emails_confirmed": 0,
       "completed_at": null,
-      "functional_outreach_confirmed": 70,
+      "functional_outreach_confirmed": 71,
       "courtesy_outside_quota_confirmed": 4,
       "daily_functional_capacity": 100
     }
@@ -54750,9 +54794,8 @@
     "status": "RESERVED_GMAIL_ONLY_AFTER_RECIPIENT_GUARD",
     "batch_capacity": 50,
     "reserved_count": 30,
-    "confirmed_count": 24,
+    "confirmed_count": 25,
     "candidate_keys": [
-      "BANK-255|gmail|follow_up_1|1a0ae5075a5cd69b|dimitri.ghattas@bpce.fr",
       "BANK-256|gmail|follow_up_1|1a0ae50b996875df|emmanuel.hessemann@bpce.fr",
       "BANK-257|gmail|follow_up_1|1a0ae50fea288edf|fabien.andre@bpce.fr",
       "BANK-260|gmail|follow_up_1|1a0ae51d46d6359c|faycel.cheurfa@bpce.fr",
@@ -55233,11 +55276,20 @@
         "message_id": "1a0c3a835687100b",
         "sent_at": "2026-09-21T11:09:35.000Z",
         "recipient": "camille.coustal@bpce.fr"
+      },
+      {
+        "id": "BANK-255",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c3a8706d312b4",
+        "sent_at": "2026-09-21T11:09:51.000Z",
+        "recipient": "dimitri.ghattas@bpce.fr"
       }
     ],
     "outlook_misroutes_confirmed": 21,
     "pause_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_ROUTED_TO_SENDER_SELF",
-    "remaining_batch_capacity": 26,
+    "remaining_batch_capacity": 25,
     "functional_daily_remaining_before_send": 46,
     "outlook_excluded_reason": "RECIPIENT_SELF_ADDRESS_GUARD",
     "linkedin_deferred_contact_ids": [
