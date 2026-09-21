@@ -46929,13 +46929,13 @@
       "contact_id": "BANK-428",
       "due_at": "2026-09-17T14:18:43.000Z",
       "email": "marie.lafleuriere@socgen.com",
-      "external_action_taken": false,
+      "external_action_taken": null,
       "idempotency_key": "BANK-428|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA|marie.lafleuriere@socgen.com",
       "name": "Marie Lafleuriere",
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA",
       "source_sent_at": "2026-09-15T14:18:43.000Z",
-      "status": "RESERVED_FOR_SEND",
+      "status": "RESULT_UNKNOWN_NO_RETRY",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA",
       "variable2": "Marie",
@@ -46972,7 +46972,9 @@
         "duplicate_followup_found": false,
         "bounce_found": false,
         "automatic_absence_found": false
-      }
+      },
+      "result_unknown_at": "2026-09-21T10:47:33.797Z",
+      "block_reason": "OUTLOOK_SENT_FOLDER_CONFIRMATION_MISSING"
     },
     {
       "channel": "outlook",
@@ -52482,6 +52484,13 @@
       },
       {
         "id": "BANK-427",
+        "status": "RESULT_UNKNOWN_NO_RETRY",
+        "channel": "outlook",
+        "kind": "follow_up_1",
+        "reason": "OUTLOOK_SENT_FOLDER_CONFIRMATION_MISSING"
+      },
+      {
+        "id": "BANK-428",
         "status": "RESULT_UNKNOWN_NO_RETRY",
         "channel": "outlook",
         "kind": "follow_up_1",
