@@ -35024,13 +35024,13 @@
       "contact_id": "BANK-029",
       "due_at": "2026-09-18T16:06:21+02:00",
       "email": "aurelie.burfin@bnpparibas.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-029|gmail|follow_up_2|1a094d0c02faaa32|aurelie.burfin@bnpparibas.com",
       "name": "Aurelie Dutang-Burfin",
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0aa8a3c92ec3fa",
       "source_sent_at": "2026-09-16T16:06:21+02:00",
-      "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a094d0c02faaa32",
       "variable2": "Aurelie",
@@ -35038,7 +35038,18 @@
       "deferred_at": "2026-09-19T08:21:27+02:00",
       "deferred_to": "2026-09-21T08:30:00+02:00",
       "cutoff_reason": "DUE_AFTER_FINAL_FRIDAY_BATCH_THEN_WEEKEND_NON_BUSINESS_DAYS",
-      "original_priority": "follow_up_2"
+      "original_priority": "follow_up_2",
+      "ready": false,
+      "sent_message_id": "1a0c3ab75cc37914",
+      "sent_at": "2026-09-21T11:13:08.000Z",
+      "confirmed_at": "2026-09-21T11:13:08.000Z",
+      "confirmed_thread_id": "1a094d0c02faaa32",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "recipient_confirmed": "aurelie.burfin@bnpparibas.com"
     },
     {
       "channel": "gmail",
@@ -52424,7 +52435,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T13:12:53+02:00",
+  "updated_at": "2026-09-21T13:13:08+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -55131,20 +55142,20 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T13:12:53+02:00",
+  "last_updated_at": "2026-09-21T13:13:08+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
-      "confirmed_total": 87,
-      "gmail_confirmed": 76,
+      "confirmed_total": 88,
+      "gmail_confirmed": 77,
       "outlook_confirmed": 11,
       "refusal_thank_you_confirmed": 4,
       "follow_up_1_confirmed": 78,
       "manual_request_followups_confirmed": 0,
-      "follow_up_2_confirmed": 5,
+      "follow_up_2_confirmed": 6,
       "initial_emails_confirmed": 0,
       "completed_at": null,
-      "functional_outreach_confirmed": 83,
+      "functional_outreach_confirmed": 84,
       "courtesy_outside_quota_confirmed": 4,
       "daily_functional_capacity": 100
     }
@@ -55157,10 +55168,8 @@
     "status": "RESERVED_GMAIL_ONLY_AFTER_RECIPIENT_GUARD",
     "batch_capacity": 50,
     "reserved_count": 30,
-    "confirmed_count": 37,
-    "candidate_keys": [
-      "BANK-029|gmail|follow_up_2|1a094d0c02faaa32|aurelie.burfin@bnpparibas.com"
-    ],
+    "confirmed_count": 38,
+    "candidate_keys": [],
     "provider_revalidation": {
       "gmail_threads": 17,
       "outlook_mailbox_matches": 33,
@@ -55744,11 +55753,20 @@
         "message_id": "1a0c3ab38a1821e7",
         "sent_at": "2026-09-21T11:12:53.000Z",
         "recipient": "arnaud.tulipe@bnpparibas.com"
+      },
+      {
+        "id": "BANK-029",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_2",
+        "message_id": "1a0c3ab75cc37914",
+        "sent_at": "2026-09-21T11:13:08.000Z",
+        "recipient": "aurelie.burfin@bnpparibas.com"
       }
     ],
     "outlook_misroutes_confirmed": 21,
     "pause_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_ROUTED_TO_SENDER_SELF",
-    "remaining_batch_capacity": 13,
+    "remaining_batch_capacity": 12,
     "functional_daily_remaining_before_send": 46,
     "outlook_excluded_reason": "RECIPIENT_SELF_ADDRESS_GUARD",
     "linkedin_deferred_contact_ids": [
