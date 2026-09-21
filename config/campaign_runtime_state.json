@@ -4199,13 +4199,13 @@
     },
     {
       "incident_key": "outlook|reply_to_sent_item_self_routing|2026-09-21",
-      "classification": "OUTLOOK_REPLY_TO_SENT_ITEM_SELF_ROUTING",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "detected_at": "2026-09-21T12:46:49+02:00",
       "status": "OPEN",
       "source_channel": "outlook",
-      "last_seen_at": "2026-09-21T12:46:49+02:00",
+      "last_seen_at": "2026-09-21T12:54:33+02:00",
       "impact": "21 FU1 Outlook ont été envoyées à la propre adresse Outlook de Yann au lieu des prospects; elles ne constituent pas des relances livrées et ne créent aucune FU2.",
-      "containment": "OUTLOOK_REPLY_SEND_GATE_BLOCKED; UNSENT_OUTLOOK_FOLLOWUPS_RETAINED_FOR_MANUAL_REVIEW; NO_RETRY",
+      "containment": "RECIPIENT_SELF_ADDRESS_GUARD_ACTIVE; OUTLOOK_REPLY_SEND_GATE_BLOCKED; UNSENT_ACTIONS_NOT_READY; NO_RETRY",
       "external_action_taken": true,
       "actual_external_recipient": "yann.brou222@outlook.com",
       "target_contacts_affected": 21,
@@ -4233,7 +4233,12 @@
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpfAAAA",
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpgAAAA",
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA"
-      ]
+      ],
+      "previous_classification": "OUTLOOK_REPLY_TO_SENT_ITEM_SELF_ROUTING",
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "functional_quota_count": 0,
+      "prospect_sequences_advanced": 0,
+      "quarantine_status": "ACTIVE_IDS_PRESERVED"
     }
   ],
   "finish_initial_contacts_20260917_0930_current": {
@@ -31581,44 +31586,34 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-21T12:46:49+02:00",
+    "checked_at": "2026-09-21T12:54:33+02:00",
     "classification_and_queue_only": true,
-    "policy_amendment": "OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
-    "policy_version": "2.0",
+    "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 3,
-    "provider_rows_returned": 43,
-    "provider_page_crossed_previous_cursor": true,
-    "incoming_messages_after_cursor": 21,
-    "inbox_messages_after_cursor": 21,
-    "junk_messages_after_cursor": 0,
-    "sent_messages_after_cursor": 21,
-    "classified": 21,
-    "outside_campaign": 21,
+    "provider_rows_returned": 1,
+    "incoming_messages_after_cursor": 0,
+    "sent_messages_after_cursor": 0,
+    "inclusive_cursor_duplicates_ignored": 1,
+    "classified": 0,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "redirections_manual_required": 0,
     "automatic_absences_dated": 0,
     "automatic_absences_no_date_new": 0,
-    "automatic_absences_no_date_reclassified_historical": 2,
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "review_required": 21,
     "courtesy_replies_queued": 0,
     "manual_request_followups_queued": 0,
-    "courtesy_replies_sent": 0,
     "external_messages_sent": 0,
-    "self_routed_outlook_replies": 21,
-    "inbox_cursor_advanced": true,
-    "sent_cursor_advanced": true,
+    "self_recipient_quarantine_reclassified": 21,
+    "recipient_guard_blocked_actions": 95,
+    "inbox_cursor_advanced": false,
+    "sent_cursor_advanced": false,
     "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FidAAAA",
     "inbox_cursor_received_at": "2026-09-21T10:47:34Z",
-    "inbox_cursor_source_folder": "Boîte de réception",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
-    "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "gmail_cross_channel_checked": true,
-    "gmail_cross_channel_matches_for_ooo_stops": 0,
-    "after_absolute_outbound_cutoff": false
+    "sent_cursor_sent_at": "2026-09-21T10:47:30Z"
   },
   "outlook_delivery_review_required": [
     {
@@ -32146,7 +32141,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32154,7 +32149,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-315.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-315",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpNAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpNAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiKAAAA",
@@ -32162,7 +32164,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Business Analyst Finance & Risques – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32170,7 +32172,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-318.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-318",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpOAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpOAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiLAAAA",
@@ -32178,7 +32187,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32186,7 +32195,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-322.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-322",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpPAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpPAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiMAAAA",
@@ -32194,7 +32210,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32202,7 +32218,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-333.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-333",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpQAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpQAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiNAAAA",
@@ -32210,7 +32233,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32218,7 +32241,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-334.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-334",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpRAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpRAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiOAAAA",
@@ -32226,7 +32256,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Business Analyst Paiements – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32234,7 +32264,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-401.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-401",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpSAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpSAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiPAAAA",
@@ -32242,7 +32279,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32250,7 +32287,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-404.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-404",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpTAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpTAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiQAAAA",
@@ -32258,7 +32302,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32266,7 +32310,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-405.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-405",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpUAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpUAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiRAAAA",
@@ -32274,7 +32325,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32282,7 +32333,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-407.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-407",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpVAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpVAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiSAAAA",
@@ -32290,7 +32348,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32298,7 +32356,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-408.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-408",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpWAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpWAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiTAAAA",
@@ -32306,7 +32371,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32314,7 +32379,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-409.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-409",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpXAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpXAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiUAAAA",
@@ -32322,7 +32394,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32330,7 +32402,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-411.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-411",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpYAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpYAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiVAAAA",
@@ -32338,7 +32417,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32346,7 +32425,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-412.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-412",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpZAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpZAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiWAAAA",
@@ -32354,7 +32440,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32362,7 +32448,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-414.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-414",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpaAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpaAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiXAAAA",
@@ -32370,7 +32463,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32378,7 +32471,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-416.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-416",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpbAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpbAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiYAAAA",
@@ -32386,7 +32486,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32394,7 +32494,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-417.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-417",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpcAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpcAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiZAAAA",
@@ -32402,7 +32509,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32410,7 +32517,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-422.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-422",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpdAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpdAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiaAAAA",
@@ -32418,7 +32532,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32426,7 +32540,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-425.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-425",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpeAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpeAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FibAAAA",
@@ -32434,7 +32555,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32442,7 +32563,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-426.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-426",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpfAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpfAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FicAAAA",
@@ -32450,7 +32578,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Analyste Risques Opérationnels – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32458,7 +32586,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-427.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-427",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpgAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpgAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FidAAAA",
@@ -32466,7 +32601,7 @@
       "sender": "Yann Emmanuel BROU <yann.brou222@outlook.com>",
       "recipient": "yann.brou222@outlook.com",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
-      "classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
       "classified_at": "2026-09-21T12:46:49+02:00",
       "external_action_taken": false,
       "outlook_category_applied": false,
@@ -32474,7 +32609,14 @@
       "reason": "Copie reçue d’une relance Outlook routée vers la boîte de Yann au lieu du prospect BANK-428.",
       "sequence_effect": "BLOCK_SOURCE_ACTION_MANUAL_REVIEW_REQUIRED",
       "contact_id": "BANK-428",
-      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA"
+      "related_sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
+      "previous_classification": "HORS_CAMPAGNE_SELF_ROUTED_OUTLOOK_REPLY_COPY",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     }
   ],
   "outlook_returns_last_poll": {
@@ -38935,7 +39077,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -38973,7 +39120,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -39011,7 +39163,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -39049,7 +39206,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -39087,7 +39249,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -39125,7 +39292,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -39163,7 +39335,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -39201,7 +39378,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -39239,7 +39421,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -39277,7 +39464,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -39315,7 +39507,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -39353,7 +39550,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "gmail",
@@ -40501,7 +40703,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "gmail",
@@ -41202,7 +41409,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -41240,7 +41452,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -41278,7 +41495,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -41316,7 +41538,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -41354,7 +41581,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "gmail",
@@ -41553,7 +41785,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -41622,7 +41859,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -41689,7 +41931,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -41756,7 +42003,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -41823,7 +42075,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -41956,7 +42213,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42023,7 +42285,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42090,7 +42357,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42157,7 +42429,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42224,7 +42501,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42291,7 +42573,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42358,7 +42645,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42425,7 +42717,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42492,7 +42789,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42559,7 +42861,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42626,7 +42933,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42693,7 +43005,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42760,7 +43077,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42827,7 +43149,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42894,7 +43221,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -42961,7 +43293,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43028,7 +43365,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43095,7 +43437,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43162,7 +43509,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43229,7 +43581,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43296,7 +43653,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43429,7 +43791,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43496,7 +43863,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43563,7 +43935,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43630,7 +44007,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43697,7 +44079,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43764,7 +44151,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43831,7 +44223,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43898,7 +44295,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -43965,7 +44367,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -46611,7 +47018,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
       "source_sent_at": "2026-09-15T09:25:22.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
       "variable2": "Caroline",
@@ -46659,7 +47066,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -46672,7 +47087,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
       "source_sent_at": "2026-09-15T09:41:42.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
       "variable2": "Christophe",
@@ -46720,7 +47135,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -46733,7 +47156,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
       "source_sent_at": "2026-09-15T09:44:23.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
       "variable2": "Hervé",
@@ -46781,7 +47204,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -46794,7 +47225,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA",
       "source_sent_at": "2026-09-15T09:50:35.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA",
       "variable2": "Stephane",
@@ -46842,7 +47273,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -46855,7 +47294,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsuAAAA",
       "source_sent_at": "2026-09-15T09:51:31.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsuAAAA",
       "variable2": "Timothée",
@@ -46903,7 +47342,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -46916,7 +47363,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsvAAAA",
       "source_sent_at": "2026-09-15T09:52:25.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsvAAAA",
       "variable2": "Abass",
@@ -46964,7 +47411,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -46977,7 +47432,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsyAAAA",
       "source_sent_at": "2026-09-15T09:55:06.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsyAAAA",
       "variable2": "Alexandre",
@@ -47025,7 +47480,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47038,7 +47501,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpszAAAA",
       "source_sent_at": "2026-09-15T12:24:30.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpszAAAA",
       "variable2": "Angélique",
@@ -47086,7 +47549,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47099,7 +47570,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps0AAAA",
       "source_sent_at": "2026-09-15T12:25:17.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps0AAAA",
       "variable2": "Celine",
@@ -47147,7 +47618,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47160,7 +47639,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps1AAAA",
       "source_sent_at": "2026-09-15T12:26:06.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps1AAAA",
       "variable2": "Christine",
@@ -47208,7 +47687,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47221,7 +47708,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps2AAAA",
       "source_sent_at": "2026-09-15T12:26:55.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps2AAAA",
       "variable2": "Christine",
@@ -47269,7 +47756,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47282,7 +47777,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
       "source_sent_at": "2026-09-15T12:28:35.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
       "variable2": "Cochet",
@@ -47330,7 +47825,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47343,7 +47846,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps5AAAA",
       "source_sent_at": "2026-09-15T14:09:39.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps5AAAA",
       "variable2": "Dalia",
@@ -47391,7 +47894,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47404,7 +47915,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps6AAAA",
       "source_sent_at": "2026-09-15T14:10:30.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps6AAAA",
       "variable2": "Dekie",
@@ -47452,7 +47963,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47465,7 +47984,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps7AAAA",
       "source_sent_at": "2026-09-15T14:11:16.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps7AAAA",
       "variable2": "Elitza",
@@ -47513,7 +48032,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47526,7 +48053,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA",
       "source_sent_at": "2026-09-15T14:12:03.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA",
       "variable2": "Emmanuel",
@@ -47574,7 +48101,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47587,7 +48122,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps-AAAA",
       "source_sent_at": "2026-09-15T14:14:32.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps-AAAA",
       "variable2": "Frédéric",
@@ -47635,7 +48170,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47648,7 +48191,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptBAAAA",
       "source_sent_at": "2026-09-15T14:16:14.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptBAAAA",
       "variable2": "Karine",
@@ -47696,7 +48239,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47709,7 +48260,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptCAAAA",
       "source_sent_at": "2026-09-15T14:17:02.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptCAAAA",
       "variable2": "Laurence",
@@ -47757,7 +48308,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47770,7 +48329,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptDAAAA",
       "source_sent_at": "2026-09-15T14:17:51.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptDAAAA",
       "variable2": "Lilia",
@@ -47818,7 +48377,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47831,7 +48398,7 @@
       "sequence_step": "follow_up_1",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA",
       "source_sent_at": "2026-09-15T14:18:43.000Z",
-      "status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "status": "RECIPIENT_SELF_ADDRESS_GUARD",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA",
       "variable2": "Marie",
@@ -47879,7 +48446,15 @@
       "provider_reconciliation_status": "CONFIRMED_NOT_DELIVERED_TO_CONTACT",
       "manual_review_required": true,
       "do_not_retry_until_tooling_fix": true,
-      "reconciled_at": "2026-09-21T12:46:49+02:00"
+      "reconciled_at": "2026-09-21T12:46:49+02:00",
+      "previous_status": "BLOCKED_OUTLOOK_REPLY_ROUTED_TO_SELF",
+      "ready": false,
+      "actual_delivery_classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "corrective_send_requires_verified_external_recipient": true,
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "channel": "outlook",
@@ -47934,7 +48509,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -47989,7 +48569,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -48044,7 +48629,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -48099,7 +48689,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -48154,7 +48749,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -48209,7 +48809,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -48264,7 +48869,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "gmail",
@@ -48719,7 +49329,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -48774,7 +49389,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -48829,7 +49449,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -48884,7 +49509,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -48939,7 +49569,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "gmail",
@@ -48978,7 +49613,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -49000,7 +49640,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -49022,7 +49667,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -49044,7 +49694,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -49066,7 +49721,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -49088,7 +49748,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -49110,7 +49775,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -49132,7 +49802,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "outlook",
@@ -49154,7 +49829,12 @@
       "block_reason": "OUTLOOK_REPLY_TO_SENT_ITEM_CAN_ROUTE_TO_SENDER_SELF",
       "blocked_at": "2026-09-21T12:46:49+02:00",
       "manual_review_required": true,
-      "do_not_retry_until_tooling_fix": true
+      "do_not_retry_until_tooling_fix": true,
+      "ready": false,
+      "recipient_guard_status": "BLOCKED",
+      "recipient_guard_reason": "OUTLOOK_REPLY_MECHANISM_RECIPIENT_UNSAFE",
+      "recipient_guard_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "external_recipient_reverification_required": true
     },
     {
       "channel": "gmail",
@@ -50364,6 +51044,12 @@
       "recorded_at": "2026-09-18T13:20:00+02:00",
       "source": "Instruction explicite de Yann-Emmanuel BROU",
       "change": "Suppression de la date limite fixe des invitations LinkedIn. Continuer chaque jour tant qu'un prospect admissible du registre reste; plafond 50 invitations confirmées par jour et 24h glissantes; remplissage dès 08:30, récupération 09:30 puis 12:30 et 14:30."
+    },
+    {
+      "key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "recorded_at": "2026-09-21T12:54:33+02:00",
+      "source": "docs/OUTLOOK_SELF_RECIPIENT_INCIDENT_2026-09-21.md and priority section of docs/AUTOMATION_POLICY_FINAL.md",
+      "change": "Toute action email doit viser l'adresse externe vérifiée du prospect dans le fil source; les adresses et alias de Yann sont interdits. Les 21 messages Outlook auto-adressés sont mis en quarantaine et ne comptent ni comme livraison prospect ni dans le quota fonctionnel."
     }
   ],
   "policy_version": "2.0",
@@ -50523,7 +51209,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T11:28:15+02:00",
+  "updated_at": "2026-09-21T12:54:33+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -53212,7 +53898,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T11:28:15+02:00",
+  "last_updated_at": "2026-09-21T12:54:33+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -53646,12 +54332,20 @@
   "outlook_reply_send_gate": {
     "status": "BLOCKED",
     "blocked_at": "2026-09-21T12:46:49+02:00",
-    "reason": "OUTLOOK_REPLY_TO_SENT_ITEM_ROUTED_TO_SENDER_SELF",
+    "reason": "RECIPIENT_SELF_ADDRESS_GUARD",
     "scope": "ALL_OUTLOOK_FOLLOWUPS_AND_COURTESIES_USING_REPLY_TO_SENT_ITEM",
     "evidence_count": 21,
     "manual_review_required": true,
     "external_messages_to_contacts_confirmed": 0,
-    "misrouted_messages_confirmed": 21
+    "misrouted_messages_confirmed": 21,
+    "last_revalidated_at": "2026-09-21T12:54:33+02:00",
+    "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+    "forbidden_self_addresses": [
+      "yann.brou222@outlook.com",
+      "yannebrou@gmail.com"
+    ],
+    "requires_verified_external_recipient_from_source_thread": true,
+    "no_ready_action_without_verification": true
   },
   "outlook_reply_misroutes": [
     {
@@ -53662,7 +54356,15 @@
       "sent_at": "2026-09-21T10:41:09Z",
       "intended_recipient": "caroline.poulin@ca-cib.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-318",
@@ -53672,7 +54374,15 @@
       "sent_at": "2026-09-21T10:41:28Z",
       "intended_recipient": "christophe.roques@ca-assurances.fr",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-322",
@@ -53682,7 +54392,15 @@
       "sent_at": "2026-09-21T10:41:47Z",
       "intended_recipient": "herve.hoarau@ca-cib.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-333",
@@ -53692,7 +54410,15 @@
       "sent_at": "2026-09-21T10:42:12Z",
       "intended_recipient": "stephane.coulomb@ca-cib.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-334",
@@ -53702,7 +54428,15 @@
       "sent_at": "2026-09-21T10:42:25Z",
       "intended_recipient": "timothee.lejeune@ca-paris.fr",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-401",
@@ -53712,7 +54446,15 @@
       "sent_at": "2026-09-21T10:42:44Z",
       "intended_recipient": "abass.atarigbe@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-404",
@@ -53722,7 +54464,15 @@
       "sent_at": "2026-09-21T10:43:03Z",
       "intended_recipient": "alexandre.segouin@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-405",
@@ -53732,7 +54482,15 @@
       "sent_at": "2026-09-21T10:43:24Z",
       "intended_recipient": "angelique.lesourd@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-407",
@@ -53742,7 +54500,15 @@
       "sent_at": "2026-09-21T10:43:42Z",
       "intended_recipient": "celine.alwardini@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-408",
@@ -53752,7 +54518,15 @@
       "sent_at": "2026-09-21T10:44:01Z",
       "intended_recipient": "christine.balan@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-409",
@@ -53762,7 +54536,15 @@
       "sent_at": "2026-09-21T10:44:20Z",
       "intended_recipient": "christine.lecart@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-411",
@@ -53772,7 +54554,15 @@
       "sent_at": "2026-09-21T10:44:40Z",
       "intended_recipient": "sandra.cochet@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-412",
@@ -53782,7 +54572,15 @@
       "sent_at": "2026-09-21T10:44:59Z",
       "intended_recipient": "dalia.khachab@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-414",
@@ -53792,7 +54590,15 @@
       "sent_at": "2026-09-21T10:45:18Z",
       "intended_recipient": "dekie.liu@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-416",
@@ -53802,7 +54608,15 @@
       "sent_at": "2026-09-21T10:45:37Z",
       "intended_recipient": "elitza.munera@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-417",
@@ -53812,7 +54626,15 @@
       "sent_at": "2026-09-21T10:45:56Z",
       "intended_recipient": "emmanuel.lebacon@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-422",
@@ -53822,7 +54644,15 @@
       "sent_at": "2026-09-21T10:46:14Z",
       "intended_recipient": "frederic.laurent@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-425",
@@ -53832,7 +54662,15 @@
       "sent_at": "2026-09-21T10:46:34Z",
       "intended_recipient": "karine.hazard@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-426",
@@ -53842,7 +54680,15 @@
       "sent_at": "2026-09-21T10:46:53Z",
       "intended_recipient": "laurence.voinier@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-427",
@@ -53852,7 +54698,15 @@
       "sent_at": "2026-09-21T10:47:13Z",
       "intended_recipient": "lilia.charrada@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     },
     {
       "contact_id": "BANK-428",
@@ -53862,7 +54716,15 @@
       "sent_at": "2026-09-21T10:47:30Z",
       "intended_recipient": "marie.lafleuriere@socgen.com",
       "actual_recipient": "yann.brou222@outlook.com",
-      "classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT"
+      "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+      "previous_classification": "OUTLOOK_REPLY_ROUTED_TO_SELF_NOT_DELIVERED_TO_CONTACT",
+      "quarantine_status": "QUARANTINED_AUDIT_PRESERVED",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "counts_as_functional_outreach_quota": false,
+      "sequence_advance_forbidden": true,
+      "deleted": false,
+      "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21"
     }
   ],
   "ooo_no_return_date_reclassification_last": {
@@ -53881,5 +54743,86 @@
     },
     "external_messages_sent": 0,
     "result": "PERSISTED"
+  },
+  "outlook_self_recipient_quarantine": {
+    "incident_key": "OUTLOOK_SELF_RECIPIENT_INCIDENT_2026_09_21",
+    "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+    "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+    "status": "ACTIVE",
+    "persisted_at": "2026-09-21T12:54:33+02:00",
+    "evidence_window_utc": {
+      "start": "2026-09-21T10:41:11Z",
+      "end": "2026-09-21T10:47:34Z"
+    },
+    "message_count": 21,
+    "sent_message_ids": [
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpNAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpOAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpPAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpQAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpRAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpSAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpTAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpUAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpVAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpWAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpXAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpYAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpZAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpaAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpbAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpcAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpdAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpeAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpfAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpgAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA"
+    ],
+    "inbox_copy_message_ids": [
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiJAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiKAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiLAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiMAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiNAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiOAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiPAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiQAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiRAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiSAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiTAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiUAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiVAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiWAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiXAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiYAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiZAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiaAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FibAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FicAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FidAAAA"
+    ],
+    "deleted": false,
+    "counts_as_human_reply": false,
+    "counts_as_prospect_delivery": false,
+    "counts_as_functional_outreach_quota": false,
+    "prospect_sequences_advanced": 0
+  },
+  "outlook_recipient_guard_last": {
+    "checked_at": "2026-09-21T12:54:33+02:00",
+    "amendment_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+    "status": "PERSISTENCE_PENDING",
+    "gmail_authenticated_address": "yannebrou@gmail.com",
+    "forbidden_self_addresses": [
+      "yann.brou222@outlook.com",
+      "yannebrou@gmail.com"
+    ],
+    "quarantine_reclassified": 21,
+    "affected_pending_actions_blocked": 21,
+    "remaining_outlook_followups_blocked": 74,
+    "new_inbox_messages_after_cursor": 0,
+    "new_sent_messages_after_cursor": 0,
+    "inclusive_cursor_duplicates_ignored": 1,
+    "cursor_advanced": false,
+    "external_messages_sent": 0
   }
 }
