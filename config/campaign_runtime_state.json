@@ -45535,13 +45535,13 @@
       "contact_id": "BANK-245",
       "due_at": "2026-09-17T09:19:46.000Z",
       "email": "yvesmarie.cosquer@bpce.fr",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-245|gmail|follow_up_1|1a0a45d83e764e3a|yvesmarie.cosquer@bpce.fr",
       "name": "Yves-Marie Cosquer",
       "sequence_step": "follow_up_1",
       "source_message_id": "1a0a45d83e764e3a",
       "source_sent_at": "2026-09-15T09:19:46.000Z",
-      "status": "RESERVED_FOR_SEND",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 1",
       "thread_id": "1a0a45d83e764e3a",
       "variable2": "Yves-Marie",
@@ -45578,7 +45578,16 @@
         "duplicate_followup_found": false,
         "bounce_found": false,
         "automatic_absence_found": false
-      }
+      },
+      "sent_at": "2026-09-21T10:39:38.000Z",
+      "sent_message_id": "1a0c38cc94a99af9",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmed_at": "2026-09-21T10:39:38.000Z",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "confirmed_thread_id": "1a0a45d83e764e3a"
     },
     {
       "channel": "gmail",
@@ -48727,6 +48736,39 @@
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
       }
+    },
+    {
+      "channel": "gmail",
+      "contact_id": "BANK-245",
+      "due_at": "2026-09-23T12:39:38.000+02:00",
+      "email": "yvesmarie.cosquer@bpce.fr",
+      "external_action_taken": false,
+      "idempotency_key": "BANK-245|gmail|follow_up_2|1a0a45d83e764e3a|yvesmarie.cosquer@bpce.fr",
+      "name": "Yves-Marie Cosquer",
+      "sequence_step": "follow_up_2",
+      "source_message_id": "1a0c38cc94a99af9",
+      "source_sent_at": "2026-09-21T10:39:38.000Z",
+      "status": "SCHEDULED_NOT_DUE",
+      "template_source": "templates/follow_up_messages.md#Email — relance 2",
+      "thread_id": "1a0a45d83e764e3a",
+      "variable2": "Yves-Marie",
+      "variable3": "la donnée et le reporting de risque",
+      "requires_provider_reconciliation_before_send": true,
+      "requires_linkedin_recheck_before_send": true,
+      "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_SAME_LOCAL_TIME",
+      "discovered_at": "2026-09-21T10:39:38.000Z",
+      "registry_validation": {
+        "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
+        "contact_present": true,
+        "path": "data/contacts_bancaires.csv",
+        "row_count": 500
+      },
+      "provider_reconciliation": {
+        "checked_at": null,
+        "human_reply_found": null,
+        "original_send_confirmed_in_state": true,
+        "sent_folder_recheck_required_before_send": true
+      }
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -51348,6 +51390,16 @@
       "sent_at": "2026-09-21T10:39:23.000Z",
       "message_id": "1a0c38c8f18d025d",
       "idempotency_key": "BANK-244|gmail|follow_up_1|1a0a45cdfbf6b168|yannick.bruneau@bpce.fr"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
+      "contact_id": "BANK-245",
+      "channel": "gmail",
+      "sequence_step": "follow_up_1",
+      "status": "SENT_CONFIRMED",
+      "sent_at": "2026-09-21T10:39:38.000Z",
+      "message_id": "1a0c38cc94a99af9",
+      "idempotency_key": "BANK-245|gmail|follow_up_1|1a0a45d83e764e3a|yvesmarie.cosquer@bpce.fr"
     }
   ],
   "email_followup_batch_last_run": {
@@ -51852,11 +51904,11 @@
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
-      "confirmed_total": 52,
-      "gmail_confirmed": 41,
+      "confirmed_total": 53,
+      "gmail_confirmed": 42,
       "outlook_confirmed": 11,
       "refusal_thank_you_confirmed": 4,
-      "follow_up_1_confirmed": 48,
+      "follow_up_1_confirmed": 49,
       "manual_request_followups_confirmed": 0,
       "follow_up_2_confirmed": 0,
       "initial_emails_confirmed": 0,
@@ -51871,7 +51923,7 @@
     "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 50,
-    "confirmed_count": 2,
+    "confirmed_count": 3,
     "candidate_keys": [
       "BANK-242|gmail|follow_up_1|1a0a45c3b4e42c6a|vincent.maze@metrane.com",
       "BANK-244|gmail|follow_up_1|1a0a45cdfbf6b168|yannick.bruneau@bpce.fr",
@@ -51946,6 +51998,14 @@
         "kind": "follow_up_1",
         "message_id": "1a0c38c8f18d025d",
         "sent_at": "2026-09-21T10:39:23.000Z"
+      },
+      {
+        "id": "BANK-245",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_1",
+        "message_id": "1a0c38cc94a99af9",
+        "sent_at": "2026-09-21T10:39:38.000Z"
       }
     ]
   }
