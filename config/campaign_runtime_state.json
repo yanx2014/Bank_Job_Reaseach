@@ -180,17 +180,19 @@
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z"
   },
   "daily_closure_last": {
-    "checked_at": "2026-09-20T16:43:07+02:00",
+    "checked_at": "2026-09-21T16:44:16+02:00",
     "window": {
-      "date": "2026-09-20",
+      "date": "2026-09-21",
       "timezone": "Europe/Paris",
-      "start": "2026-09-20T00:00:00+02:00",
-      "end": "2026-09-20T16:43:07+02:00"
+      "start": "2026-09-21T00:00:00+02:00",
+      "end": "2026-09-21T16:44:16+02:00"
     },
-    "result": "PARTIAL_LINKEDIN_RECONCILIATION_EMAIL_CHANNELS_FULLY_RECONCILED_NO_OUTBOUND",
+    "result": "RECONCILED_WITH_OUTLOOK_SELF_RECIPIENT_QUARANTINE_AND_TWO_COURTESY_OMISSIONS_RECOVERED",
     "policy_version": "2.0",
-    "policy_sha": "a6378419d758829ea4463b7c6cebe3396f4d6d0b",
+    "policy_sha": "d1d68ad7c8bb24395daf27875372df98d9d4d779",
     "policy_resolution": {
+      "external_recipient_guard": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
+      "ooo_without_return_date": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
       "linkedin_invitations": "LINKEDIN_INVITATIONS_CONTINUOUS_2026_09_18_PREVAILS_OVER_OLD_FIXED_DATE_CUTOFF",
       "new_initial_emails": "CLOSED_AFTER_2026_09_17",
       "campaign_followups_end": "2026-09-30"
@@ -212,43 +214,66 @@
     },
     "provider_github_reconciliation": {
       "gmail": {
-        "inbox_messages_today": 29,
-        "sent_messages_today": 0,
-        "campaign_messages_today": 0,
-        "campaign_human_replies_today": 0,
-        "outside_campaign_today": 29,
-        "latest_inbox_message_id": "1a0bf2fcc7f833d8",
-        "status": "MATCHED_NO_CAMPAIGN_ACTIVITY"
+        "inbox_messages_today": 36,
+        "sent_messages_today": 80,
+        "functional_followups_confirmed": 75,
+        "refusal_thank_you_confirmed": 2,
+        "manual_post_reply_messages": 2,
+        "outside_campaign_sent": 1,
+        "campaign_human_replies_today": 4,
+        "permanent_bounces_today": 2,
+        "automatic_absences_today": 1,
+        "outside_campaign_inbox_today": 29,
+        "status": "MATCHED_CAMPAIGN_MESSAGES_AND_MANUAL_SENDS"
       },
       "outlook": {
-        "inbox_messages_today": 3,
-        "junk_messages_today": 0,
-        "sent_messages_today": 0,
-        "campaign_messages_today": 0,
+        "inbox_messages_today": 27,
+        "junk_messages_today": 2,
+        "sent_messages_today": 32,
+        "functional_followups_confirmed": 9,
+        "refusal_thank_you_confirmed": 2,
+        "misrouted_self_recipient_quarantined": 21,
         "campaign_human_replies_today": 0,
-        "outside_campaign_today": 3,
-        "latest_inbox_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiEAAAA",
-        "status": "MATCHED_AFTER_CLASSIFYING_NEW_OUTSIDE_CAMPAIGN"
+        "outside_campaign_today": 8,
+        "status": "MATCHED_WITH_21_SELF_RECIPIENT_MESSAGES_QUARANTINED"
       },
       "linkedin": {
-        "last_live_provider_reconciliation_at": "2026-09-20T16:29:49+02:00",
-        "closure_live_reconciliation_performed": false,
+        "last_live_provider_reconciliation_at": "2026-09-21T16:33:00+02:00",
         "authenticated_provider_read_performed": true,
-        "unread_campaign_messages": 0,
         "new_human_replies": 0,
+        "new_in_registry_acceptances": 0,
         "confirmed_messages_today": 0,
         "confirmed_invitations_today": 0,
+        "out_of_registry_connections_excluded": [
+          "Marc Alix Niamien"
+        ],
         "carried_forward_messages": 12,
         "carried_forward_invitations": 8,
         "status": "PARTIAL_RECONCILIATION",
-        "reason": "Authenticated unread inbox was empty at 16:29, but target-specific action-time confirmation was not performed because no outreach action was authorized in that slot."
+        "reason": "Authenticated live control completed; retained actions require target-specific action-time revalidation before any later send."
       },
       "discrepancies": [
         {
-          "type": "PARTIAL_RECONCILIATION",
-          "channel": "linkedin",
-          "detail": "No target-specific action-time confirmation for 12 retained messages and 8 retained invitations; no provider evidence of a send today.",
-          "effect": "No external action; retain all actions idempotently for fresh revalidation on 2026-09-21 at 08:30 Europe/Paris."
+          "type": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+          "channel": "outlook",
+          "count": 21,
+          "effect": "Quarantined; not counted as prospect delivery, functional outreach, or a sequence advance."
+        },
+        {
+          "type": "QUEUE_OMISSION_RECOVERED",
+          "channel": "gmail",
+          "count": 2,
+          "contact_ids": [
+            "BANK-042",
+            "BANK-055"
+          ],
+          "effect": "Eligible refusal courtesies queued idempotently for the next authorized orchestrator batch; no message sent by closure."
+        },
+        {
+          "type": "OUTLOOK_REPLY_ROUTING_INCIDENT",
+          "channel": "outlook",
+          "blocked_actions": 95,
+          "effect": "21 actions held by recipient guard and 74 additional actions blocked pending safe thread/recipient routing."
         }
       ]
     },
@@ -259,19 +284,21 @@
         "total": 0
       },
       "followups": {
-        "gmail": 0,
-        "outlook": 0,
-        "total": 0
+        "gmail": 75,
+        "outlook": 9,
+        "total": 84,
+        "fu1": 78,
+        "fu2": 6
       },
       "refusal_thank_you": {
-        "gmail": 0,
-        "outlook": 0,
-        "total": 0
+        "gmail": 2,
+        "outlook": 2,
+        "total": 4
       },
-      "manual_request_followups": {
-        "gmail": 0,
+      "manual_post_reply_messages": {
+        "gmail": 2,
         "outlook": 0,
-        "total": 0
+        "total": 2
       },
       "linkedin": {
         "initial_messages": 0,
@@ -293,29 +320,38 @@
         "email2_primary": 24,
         "email2_fallback": 8
       },
-      "followups_confirmed": 106,
+      "followups_confirmed": 190,
       "followups_by_channel": {
-        "gmail": 63,
-        "outlook": 43
+        "gmail": 138,
+        "outlook": 52
       },
-      "followups_by_send_date": {
-        "2026-09-16": 6,
-        "2026-09-18": 100
-      },
-      "refusal_thank_you_confirmed": 4
+      "refusal_thank_you_confirmed": 8
     },
     "returns_today": {
       "human_replies": {
-        "gmail": 0,
+        "gmail": 4,
         "outlook": 0,
         "linkedin": 0,
-        "total": 0
+        "total": 4
       },
       "unfavorable_replies": {
-        "gmail": 0,
+        "gmail": 2,
         "outlook": 0,
         "linkedin": 0,
-        "total": 0
+        "total": 2,
+        "contact_ids": [
+          "BANK-042",
+          "BANK-055"
+        ]
+      },
+      "application_forwarded": {
+        "gmail": 2,
+        "outlook": 0,
+        "total": 2,
+        "contact_ids": [
+          "BANK-129",
+          "BANK-061"
+        ]
       },
       "redirections": {
         "gmail": 0,
@@ -324,9 +360,13 @@
         "total": 0
       },
       "permanent_bounces": {
-        "gmail": 0,
+        "gmail": 2,
         "outlook": 0,
-        "total": 0
+        "total": 2,
+        "contact_ids": [
+          "BANK-306",
+          "BANK-313"
+        ]
       },
       "temporary_bounces": {
         "gmail": 0,
@@ -334,55 +374,114 @@
         "total": 0
       },
       "automatic_absences": {
-        "gmail": 0,
+        "gmail": 1,
         "outlook": 0,
-        "total": 0
+        "total": 1,
+        "contact_ids": [
+          "BANK-134"
+        ],
+        "undated_stopped": 1
       },
       "outside_campaign": {
-        "gmail": 29,
-        "outlook": 3,
-        "total": 32
+        "gmail_inbox": 29,
+        "gmail_sent": 1,
+        "outlook": 8,
+        "total": 38
       }
     },
     "queues": {
       "email_followups": {
-        "sent_confirmed": 106,
-        "overdue_deferred_to_next_business_batch": 101,
-        "scheduled_not_due": 125,
-        "suspended_automatic_absence": 2,
-        "cancelled_or_stopped_human_reply": 4,
-        "next_authorized_batch": "2026-09-21T08:30:00+02:00"
+        "status_counts": {
+          "SENT_CONFIRMED": 190,
+          "DEFERRED_LINKEDIN_THREAD_INACCESSIBLE": 2,
+          "CANCELLED_EMAIL2_PERMANENT_BOUNCE": 1,
+          "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT": 74,
+          "SCHEDULED_NOT_DUE": 115,
+          "SUSPENDED_AUTOMATIC_ABSENCE": 2,
+          "CANCELLED_HUMAN_REPLY": 3,
+          "STOPPED_HUMAN_REPLY": 5,
+          "RECIPIENT_SELF_ADDRESS_GUARD": 21,
+          "OOO_NO_RETURN_DATE_STOPPED": 1,
+          "CANCELLED_PERMANENT_BOUNCE": 2
+        },
+        "total": 416
       },
-      "refusal_thank_you_pending": 4,
+      "refusal_thank_you_pending": 2,
+      "refusal_thank_you_newly_queued": [
+        "BANK-042",
+        "BANK-055"
+      ],
       "manual_request_followups_pending": 0,
       "linkedin_carryover": {
-        "openings": 5,
-        "fu1": 7,
+        "messages": 12,
         "invitations": 8,
         "total": 20,
-        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-        "next_authorized_batch": "2026-09-21T08:30:00+02:00"
+        "status": "AWAITING_ACTION_TIME_REVALIDATION",
+        "next_authorized_batch": "2026-09-22T08:30:00+02:00"
+      },
+      "outlook_blocked": {
+        "recipient_self_address_guard": 21,
+        "routing_incident": 74,
+        "total": 95
       }
     },
     "idempotency": {
       "active_reserved_locks": 0,
       "reserved_orphan_locks": 0,
       "duplicate_active_action_keys": 0,
-      "duplicate_pending_keys": 0,
-      "provider_duplicate_copies_today": 0
+      "duplicate_active_key_details": [],
+      "provider_duplicate_copies_today": 0,
+      "outlook_self_recipient_quarantine_count": 21
     },
     "notable_events": [
       {
-        "channel": "outlook",
-        "classification": "HORS_CAMPAGNE",
-        "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiEAAAA",
-        "subject": "Pénurie d'ingénieurs en France | Le Top 9 mondial 100% Tech | Inside BNP Paribas avec Léo",
-        "received_at": "2026-09-20T14:19:54Z",
+        "contact_id": "BANK-042",
+        "channel": "gmail",
+        "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "source_message_id": "1a0c2b9180e959e1",
         "external_action_taken": false
+      },
+      {
+        "contact_id": "BANK-055",
+        "channel": "gmail",
+        "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "source_message_id": "1a0c3bf6fd8954c8",
+        "external_action_taken": false
+      },
+      {
+        "contact_id": "BANK-129",
+        "channel": "gmail",
+        "classification": "HUMAN_REPLY_APPLICATION_FORWARDED",
+        "manual_post_reply_message": true
+      },
+      {
+        "contact_id": "BANK-061",
+        "channel": "gmail",
+        "classification": "HUMAN_REPLY_APPLICATION_FORWARDED",
+        "manual_post_reply_message": true
+      },
+      {
+        "contact_id": "BANK-134",
+        "channel": "gmail",
+        "classification": "OOO_NO_RETURN_DATE_STOPPED",
+        "next_followup_at": null
+      },
+      {
+        "contact_id": "BANK-306",
+        "channel": "gmail",
+        "classification": "PERMANENT_BOUNCE_EMAIL1",
+        "next_action": "EMAIL2_REVIEW_REQUIRED"
+      },
+      {
+        "contact_id": "BANK-313",
+        "channel": "gmail",
+        "classification": "PERMANENT_BOUNCE_EMAIL1",
+        "next_action": "EMAIL2_REVIEW_REQUIRED"
       }
     ],
     "next_actions": {
-      "email": "Revalidate 101 overdue FU1/FU2 and 4 pending refusal thank-you actions at the next authorized business batch; do not send early.",
+      "email": "Revalidate all due actions at the next authorized batch; Outlook remains blocked by the routing incident.",
+      "refusal_thank_you": "Revalidate BANK-042 and BANK-055 in the exact Gmail threads before any send.",
       "linkedin": "Revalidate 12 retained messages and 8 retained invitations against the live provider before any action.",
       "bank446": "DO_NOT_RESEND_AUTOMATICALLY"
     }
@@ -52488,6 +52587,80 @@
       "sent_at": "2026-09-21T06:43:56.000Z",
       "sent_message_id": "1a0c2b4ff4c6933b",
       "sent_folder_confirmed": true
+    },
+    {
+      "channel": "email",
+      "contact_id": "BANK-042",
+      "email": "giovanni.cariello@bnpparibas.com",
+      "eligible_at": "2026-09-21T08:48:13+02:00",
+      "due_at": "2026-09-21T08:48:13+02:00",
+      "deferred_at": "2026-09-21T16:44:16+02:00",
+      "deferred_to": "2026-09-22T08:30:00+02:00",
+      "cutoff_reason": "DAILY_CLOSURE_NON_EXECUTOR_SLOT",
+      "original_priority": "refusal_thanks",
+      "external_action_taken": false,
+      "first_name": "Giovanni",
+      "idempotency_key": "BANK-042|email|refusal_thanks|1a09f62edca8fabf",
+      "mailbox": "gmail",
+      "name": "Giovanni Cariello",
+      "policy_eligibility": "ELIGIBLE_HUMAN_UNFAVORABLE_NO_OPEN_POSITION_NO_REDIRECTION",
+      "proof": {
+        "checked_at": "2026-09-21T16:44:16+02:00",
+        "gmail_inbound_message_id": "1a0c2b9180e959e1",
+        "gmail_received_at": "2026-09-21T06:48:13Z",
+        "gmail_thread_messages": 3,
+        "gmail_sent_messages_after_reply": 0,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "duplicate_courtesy_found": false,
+        "manual_post_reply_message_found": false
+      },
+      "queued_at": "2026-09-21T16:44:16+02:00",
+      "requires_full_thread_revalidation_before_send": true,
+      "sequence_step": "refusal_thanks",
+      "source_message_id": "1a0c2b9180e959e1",
+      "status": "DEFERRED_TO_NEXT_AUTHORIZED_BATCH",
+      "subject": "RE: Candidature spontanée – Data Analyst Risques – Yann-Emmanuel BROU",
+      "template_source": "templates/refusal_thank_you.md",
+      "text_content": "# Réponse unique après un retour humain défavorable\n\nModèle et périmètre autorisés par Yann-Emmanuel BROU le 16 septembre 2026.\nAmendement : `UNFAVORABLE_REPLY_2026_09_16`.\n\n## Texte exact : email et LinkedIn\n\nBonjour Giovanni,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU\n\n## Déclencheurs\n\n- Réponse humaine indiquant clairement qu’aucun poste ou recrutement correspondant n’est disponible.\n- Refus humain explicite de la candidature ou de poursuivre l’échange.\n- Autre retour humain clairement défavorable à une suite, sans proposition concrète en cours.\n- Une absence de réponse, un simple remerciement, une formule neutre ou l’indisponibilité pour un seul créneau de rendez-vous ne constituent pas un retour défavorable.\n\n## Règles d’utilisation\n\n- Il s’agit d’une réponse de courtoisie unique, pas d’une nouvelle séquence de relances.\n- Les redirections vers une personne, un service, une équipe, une adresse ou un portail restent `REDIRECTION_MANUAL_REQUIRED`. Même mêlée à une absence de poste ou à un refus, une redirection prévaut : aucune réponse automatique et aucun contact automatique de la cible recommandée.\n- Une candidature transmise à un responsable, une demande d’information ou une proposition d’échange n’est pas un refus. Un cas ambigu reste `REVIEW_REQUIRED`, sans envoi.\n- Email : répondre une seule fois depuis la même boîte et dans le même fil, sans modifier l’objet, sans pièce jointe, CC ni CCI.\n- LinkedIn : répondre une seule fois dans le même fil, sans objet et sans pièce jointe, en respectant les confirmations imposées par l’environnement.\n- Remplacer seulement `Giovanni` par le prénom vérifié du destinataire.\n- Fermer définitivement toutes les relances de candidature du contact sur tous les canaux avant l’envoi.\n- Ne pas envoyer en cas de demande explicite de ne plus être contacté, d’opposition ferme à toute nouvelle sollicitation, de réponse automatique, de boîte `no-reply`, d’absence automatique, de rebond, d’identité ou de fil ambigu, d’état d’envoi incertain ou de persistance GitHub indisponible.\n- Vérifier les deux boîtes et le fil LinkedIn : une réponse de courtoisie ou une demande de transmission déjà envoyée après ce retour, manuellement ou automatiquement, empêche un second envoi, même si le texte est différent.\n- Une modification du modèle ne réinitialise aucune clé, aucun statut terminal et aucune preuve d’envoi. Aucun rattrapage rétroactif de fils déjà traités.\n- Une réponse de courtoisie ne rouvre jamais la séquence et ne déclenche jamais une relance de demande manuelle, même si elle contient une demande de transmission.\n- Clé d’idempotence conservée : `contact_id + channel + refusal_thanks + thread_id`. Une seule réponse après ce retour pour le contact, tous canaux confondus.\n- Le statut `SENT_CONFIRMED` exige une preuve dans Envoyés/Éléments envoyés ou dans le fil LinkedIn.\n- Respecter les créneaux d’action et les autres protections de la politique canonique. Hors créneau, conserver une action éligible non envoyée pour le prochain contrôle autorisé, sans envoi immédiat.\n\n## Périmètre de cette modification\n\nLe premier message d’approche email et LinkedIn et les modèles FU1/FU2 restent inchangés. Le nouveau premier message complet doit encore être présenté à Yann pour validation avant intégration.",
+      "thread_id": "1a09f62edca8fabf"
+    },
+    {
+      "channel": "email",
+      "contact_id": "BANK-055",
+      "email": "nicolas.gautier@bnpparibas.com",
+      "eligible_at": "2026-09-21T13:34:53+02:00",
+      "due_at": "2026-09-21T13:34:53+02:00",
+      "deferred_at": "2026-09-21T16:44:16+02:00",
+      "deferred_to": "2026-09-22T08:30:00+02:00",
+      "cutoff_reason": "DAILY_CLOSURE_NON_EXECUTOR_SLOT",
+      "original_priority": "refusal_thanks",
+      "external_action_taken": false,
+      "first_name": "Nicolas",
+      "idempotency_key": "BANK-055|email|refusal_thanks|1a0a974f4c0d0632",
+      "mailbox": "gmail",
+      "name": "Nicolas Gautier",
+      "policy_eligibility": "ELIGIBLE_HUMAN_UNFAVORABLE_NO_OPEN_POSITION_NO_REDIRECTION",
+      "proof": {
+        "checked_at": "2026-09-21T16:44:16+02:00",
+        "gmail_inbound_message_id": "1a0c3bf6fd8954c8",
+        "gmail_received_at": "2026-09-21T11:34:53Z",
+        "gmail_thread_messages": 3,
+        "gmail_sent_messages_after_reply": 0,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "duplicate_courtesy_found": false,
+        "manual_post_reply_message_found": false
+      },
+      "queued_at": "2026-09-21T16:44:16+02:00",
+      "requires_full_thread_revalidation_before_send": true,
+      "sequence_step": "refusal_thanks",
+      "source_message_id": "1a0c3bf6fd8954c8",
+      "status": "DEFERRED_TO_NEXT_AUTHORIZED_BATCH",
+      "subject": "RE: Candidature spontanée – Data Analyst Risques – Yann-Emmanuel BROU",
+      "template_source": "templates/refusal_thank_you.md",
+      "text_content": "# Réponse unique après un retour humain défavorable\n\nModèle et périmètre autorisés par Yann-Emmanuel BROU le 16 septembre 2026.\nAmendement : `UNFAVORABLE_REPLY_2026_09_16`.\n\n## Texte exact : email et LinkedIn\n\nBonjour Nicolas,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU\n\n## Déclencheurs\n\n- Réponse humaine indiquant clairement qu’aucun poste ou recrutement correspondant n’est disponible.\n- Refus humain explicite de la candidature ou de poursuivre l’échange.\n- Autre retour humain clairement défavorable à une suite, sans proposition concrète en cours.\n- Une absence de réponse, un simple remerciement, une formule neutre ou l’indisponibilité pour un seul créneau de rendez-vous ne constituent pas un retour défavorable.\n\n## Règles d’utilisation\n\n- Il s’agit d’une réponse de courtoisie unique, pas d’une nouvelle séquence de relances.\n- Les redirections vers une personne, un service, une équipe, une adresse ou un portail restent `REDIRECTION_MANUAL_REQUIRED`. Même mêlée à une absence de poste ou à un refus, une redirection prévaut : aucune réponse automatique et aucun contact automatique de la cible recommandée.\n- Une candidature transmise à un responsable, une demande d’information ou une proposition d’échange n’est pas un refus. Un cas ambigu reste `REVIEW_REQUIRED`, sans envoi.\n- Email : répondre une seule fois depuis la même boîte et dans le même fil, sans modifier l’objet, sans pièce jointe, CC ni CCI.\n- LinkedIn : répondre une seule fois dans le même fil, sans objet et sans pièce jointe, en respectant les confirmations imposées par l’environnement.\n- Remplacer seulement `Nicolas` par le prénom vérifié du destinataire.\n- Fermer définitivement toutes les relances de candidature du contact sur tous les canaux avant l’envoi.\n- Ne pas envoyer en cas de demande explicite de ne plus être contacté, d’opposition ferme à toute nouvelle sollicitation, de réponse automatique, de boîte `no-reply`, d’absence automatique, de rebond, d’identité ou de fil ambigu, d’état d’envoi incertain ou de persistance GitHub indisponible.\n- Vérifier les deux boîtes et le fil LinkedIn : une réponse de courtoisie ou une demande de transmission déjà envoyée après ce retour, manuellement ou automatiquement, empêche un second envoi, même si le texte est différent.\n- Une modification du modèle ne réinitialise aucune clé, aucun statut terminal et aucune preuve d’envoi. Aucun rattrapage rétroactif de fils déjà traités.\n- Une réponse de courtoisie ne rouvre jamais la séquence et ne déclenche jamais une relance de demande manuelle, même si elle contient une demande de transmission.\n- Clé d’idempotence conservée : `contact_id + channel + refusal_thanks + thread_id`. Une seule réponse après ce retour pour le contact, tous canaux confondus.\n- Le statut `SENT_CONFIRMED` exige une preuve dans Envoyés/Éléments envoyés ou dans le fil LinkedIn.\n- Respecter les créneaux d’action et les autres protections de la politique canonique. Hors créneau, conserver une action éligible non envoyée pour le prochain contrôle autorisé, sans envoi immédiat.\n\n## Périmètre de cette modification\n\nLe premier message d’approche email et LinkedIn et les modèles FU1/FU2 restent inchangés. Le nouveau premier message complet doit encore être présenté à Yann pour validation avant intégration.",
+      "thread_id": "1a0a974f4c0d0632"
     }
   ],
   "policy_amendments": [
@@ -52716,7 +52889,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T13:18:00+02:00",
+  "updated_at": "2026-09-21T16:44:16+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -55199,7 +55372,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T13:18:00+02:00",
+  "last_updated_at": "2026-09-21T16:44:16+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -55211,7 +55384,7 @@
       "manual_request_followups_confirmed": 0,
       "follow_up_2_confirmed": 6,
       "initial_emails_confirmed": 0,
-      "completed_at": null,
+      "completed_at": "2026-09-21T16:44:16+02:00",
       "functional_outreach_confirmed": 84,
       "courtesy_outside_quota_confirmed": 4,
       "daily_functional_capacity": 100
