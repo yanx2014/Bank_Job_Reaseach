@@ -110,4 +110,4 @@ Do not reuse an employer-specific answer as a universal fact unless it is indepe
 - DV Trading Privacy Policy: read and agreed for this application.
 - Document attached: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`.
 - Candidate email: yann.brou222@outlook.com (sole email used).
-- Status: All known fields were rechecked after the discipline, email, and country-specific sponsorship corrections; the English resume is attached. The application has not been submitted.
+- Status: Submitted successfully on 2026-09-21 at 19:25 UTC. Greenhouse displayed `Thank you for applying` and confirmed receipt. English resume attached; corrected disciplines, sole email, and UK sponsorship answers were used.
