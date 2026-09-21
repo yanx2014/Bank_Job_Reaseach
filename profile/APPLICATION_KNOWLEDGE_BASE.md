@@ -104,6 +104,7 @@ Do not reuse an employer-specific answer as a universal fact unless it is indepe
 ## Screening decisions
 
 - 2026-09-21 — DZ PRIVATBANK AG, `Business Analyst (m|w|d) Operations/Services`, Luxembourg (LinkedIn job 4413219401): skipped. The role is not an internship and passes the skill-match and experience-duration gates, but the posting explicitly requires very good German and English. German proficiency is not verified for Yann, so the mandatory-language gate fails. The job and candidate-account tabs were closed without creating an account or submitting an application.
+- 2026-09-21 — Mediobanca, `Operations Analyst - Mediobanca Management Company S.A.`, Luxembourg (LinkedIn job 4448360659): eligible for application. It is not an internship; English is mandatory and French/Italian are only desirable; it has at least two verified matches (Excel, reporting/data analysis, stakeholder support, operational process work); and no minimum years are stated. Application not submitted because `mediobanca.intervieweb.it` returned only `Your request was blocked.` The blocked portal and job tabs were closed.
 
 ## Current pilot
 
