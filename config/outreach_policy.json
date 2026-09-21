@@ -1,5 +1,5 @@
 {
-  "version": "2.7",
+  "version": "2.8",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "effective_at": "2026-09-14T17:20:00+02:00",
   "timezone": "Europe/Paris",
@@ -72,6 +72,22 @@
         "cc_bcc_to_user_forbidden": true,
         "internal_reports_destination": "CHATGPT_AND_CAMPAIGN_LOGS_ONLY",
         "unresolved_recipient_action": "RECIPIENT_SELF_ADDRESS_GUARD_NO_SEND"
+      },
+      "misrouted_self_recipient_incident": {
+        "incident_key": "OUTLOOK_SELF_RECIPIENT_INCIDENT_2026_09_21",
+        "incident_file": "docs/OUTLOOK_SELF_RECIPIENT_INCIDENT_2026-09-21.md",
+        "affected_mailbox": "yann.brou222@outlook.com",
+        "affected_message_count": 21,
+        "evidence_window_utc": {
+          "start": "2026-09-21T10:41:11Z",
+          "end": "2026-09-21T10:47:34Z"
+        },
+        "classification": "MISROUTED_SELF_RECIPIENT_NOT_PROSPECT_DELIVERY",
+        "counts_as_prospect_delivery": false,
+        "counts_as_functional_outreach_quota": false,
+        "may_count_against_provider_capacity": true,
+        "prospect_sequence_advance_forbidden": true,
+        "corrective_send_requires_full_revalidation": true
       }
     },
     "growth_rule": "TARGET_FULL_DAILY_CAP_WHEN_ELIGIBLE_DUE_STOCK_EXISTS",
