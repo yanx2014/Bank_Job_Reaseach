@@ -31943,16 +31943,17 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-22T17:18:13+02:00",
+    "checked_at": "2026-09-22T18:07:47+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
-    "provider_rows_returned": 61,
-    "incoming_messages_after_cursor": 0,
+    "provider_rows_returned": 62,
+    "incoming_messages_after_cursor": 1,
+    "backfill_older_unpersisted_messages": 3,
     "sent_messages_after_cursor": 0,
-    "inclusive_or_older_rows_ignored": 61,
-    "classified": 0,
-    "outside_campaign": 0,
+    "inclusive_or_older_rows_ignored": 58,
+    "classified": 4,
+    "outside_campaign": 4,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "application_forwarded": 0,
@@ -31968,17 +31969,23 @@
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 42,
     "recipient_guard_blocked_actions": 95,
-    "gmail_cross_box_messages_examined_after_last_human_reply": 13,
+    "gmail_cross_box_messages_examined_after_previous_check": 4,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_outside_campaign": 13,
+    "gmail_cross_box_outside_campaign": 4,
     "manual_actions_admissible": 0,
-    "inbox_cursor_advanced": false,
+    "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiqAAAA",
-    "inbox_cursor_received_at": "2026-09-22T13:51:15Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FirAAAA",
+    "inbox_cursor_received_at": "2026-09-22T15:48:25Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_NEW_CAMPAIGN_OR_OUTSIDE_CAMPAIGN_MESSAGES_AFTER_CURSOR_NO_QUEUE_CHANGE"
+    "outside_campaign_message_ids": [
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1HnBAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FinAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1HnCAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FirAAAA"
+    ],
+    "result": "ONE_NEW_AND_THREE_BACKFILLED_OUTSIDE_CAMPAIGN_MESSAGES_NO_QUEUE_CHANGE"
   },
   "outlook_delivery_review_required": [
     {
@@ -33122,20 +33129,79 @@
       "source_folder": "Boîte de réception",
       "reason": "Alerte emploi automatique BPCE contenant des offres de recrutement, sans réponse d’un contact ni événement de livraison de la campagne de prospection.",
       "sequence_effect": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-22T18:07:47+02:00",
+      "received_at": "2026-09-22T12:04:13Z",
+      "sender": "BGE PaRIF <communication@bge-parif.com>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "Invitation - Webinaire : Entrepreneuriat et Handicap, découvrez les solutions à activer",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1HnBAAAA",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Invitation automatique à un webinaire entrepreneurial, sans lien avec la campagne bancaire ni avec un contact du registre.",
+      "sequence_effect": "NONE",
+      "reconciliation_note": "BACKFILL_PREVIOUS_CURSOR_GAP_NO_CAMPAIGN_EFFECT"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-22T18:07:47+02:00",
+      "received_at": "2026-09-22T13:04:14Z",
+      "sender": "Boomi <marketingteam@go.boomi.com>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "FWD: [Join Us] Do you know what your AI agents are costing you?",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FinAAAA",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Invitation marketing automatique Boomi à un webinaire, sans lien avec la campagne bancaire ni avec un contact du registre.",
+      "sequence_effect": "NONE",
+      "reconciliation_note": "BACKFILL_PREVIOUS_CURSOR_GAP_NO_CAMPAIGN_EFFECT"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-22T18:07:47+02:00",
+      "received_at": "2026-09-22T13:05:34Z",
+      "sender": "France Travail IO <nepasrepondre@email.francetravail.io>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "[ Septembre 2026 ] - L'actualité de francetravail.io",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1HnCAAAA",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Bulletin d’actualité technique France Travail, sans lien avec la campagne bancaire ni avec un contact du registre.",
+      "sequence_effect": "NONE",
+      "reconciliation_note": "BACKFILL_PREVIOUS_CURSOR_GAP_NO_CAMPAIGN_EFFECT"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-22T18:07:47+02:00",
+      "received_at": "2026-09-22T15:48:25Z",
+      "sender": "INSEAD <mastersevents@info.insead.edu>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "Last chance to join our INSEAD OpenDay on the Europe Campus",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FirAAAA",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Invitation marketing automatique INSEAD OpenDay, sans lien avec la campagne bancaire ni avec un contact du registre.",
+      "sequence_effect": "NONE"
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-22T17:18:13+02:00",
-    "cursor_received_at": "2026-09-22T13:51:15Z",
-    "messages_after_cursor": 0,
+    "checked_at": "2026-09-22T18:07:47+02:00",
+    "cursor_received_at": "2026-09-22T15:48:25Z",
+    "messages_after_cursor": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
-    "outside_campaign": 0,
+    "outside_campaign": 1,
     "automatic_absences": 0,
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "result": "NO_NEW_MESSAGES_CURSOR_UNCHANGED"
+    "result": "ONE_NEW_OUTSIDE_CAMPAIGN_MESSAGE_CURSOR_ADVANCED"
   },
   "outlook_returns_processed": [
     {
@@ -34092,7 +34158,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-22T17:18:13+02:00",
+    "checked_at": "2026-09-22T18:07:47+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -34107,7 +34173,7 @@
     "provider_rows_returned": 51,
     "provider_page_crossed_previous_cursor": true,
     "result": "NO_NEW_SENT_MESSAGES_CURSOR_UNCHANGED_SELF_RECIPIENT_INBOX_COPIES_IGNORED",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260922_171813"
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260922_180747"
   },
   "pending_email2_fallbacks": [
     {
