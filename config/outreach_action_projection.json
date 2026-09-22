@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-22T13:03:00+02:00",
-  "reconciliation_status": "COMPLETE_12_30_EMAIL_BATCH_ELIGIBLE_STOCK_EXHAUSTED_EXTERNAL_RECIPIENT_GUARD_PASSED",
+  "as_of": "2026-09-22T13:34:29+02:00",
+  "reconciliation_status": "COMPLETE_OUTLOOK_NO_DELTA_GMAIL_CROSS_BOX_HUMAN_REPLY_PERSISTED",
   "linkedin": {
     "due_fu1": [
       {
@@ -5380,7 +5380,7 @@
     "persisted_sent_confirmed_count": 243,
     "persisted_overdue_deferred_count": 41,
     "unresolved_count": 0,
-    "reconciliation_status": "COMPLETE_12_30_ELIGIBLE_STOCK_EXHAUSTED_EXTERNAL_RECIPIENT_GUARD_PASSED",
+    "reconciliation_status": "COMPLETE_OUTLOOK_NO_DELTA_BANK_138_HUMAN_REPLY_APPLICATION_FORWARDED_STOPPED",
     "next_authorized_batch": "2026-09-22T14:30:00+02:00",
     "reply_events": [
       {
@@ -5449,9 +5449,23 @@
         "manual_reply_sent_at": "2026-09-21T13:59:12+02:00",
         "manual_reply_message_id": "1a0c3d5a0fa72be8",
         "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS"
+      },
+      {
+        "contact_id": "BANK-138",
+        "name": "Adeline FEREC GUIET",
+        "channel": "gmail",
+        "event_type": "HUMAN_REPLY_APPLICATION_FORWARDED",
+        "received_at": "2026-09-22T13:31:57+02:00",
+        "message_id": "1a0c8e3120a04c31",
+        "thread_id": "1a0a990390ddfabd",
+        "summary": "No current need in her team; CV forwarded to Risk division HR after the initial message.",
+        "manual_reply_after_event": false,
+        "courtesy_eligible": false,
+        "courtesy_exclusion_reason": "APPLICATION_FORWARDED",
+        "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS"
       }
     ],
-    "last_reply_reconciled_at": "2026-09-21T14:36:48+02:00",
+    "last_reply_reconciled_at": "2026-09-22T13:34:29+02:00",
     "batch_1230": {
       "checked_at": "2026-09-21T13:13:08+02:00",
       "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
@@ -5572,6 +5586,35 @@
       "technical_recoveries": 1,
       "initial_emails_sent": 0,
       "manual_request_followups_sent": 0
+    },
+    "terminal_reply_stops": [
+      {
+        "contact_id": "BANK-138",
+        "classification": "HUMAN_REPLY_APPLICATION_FORWARDED",
+        "source_message_id": "1a0c8e3120a04c31",
+        "thread_id": "1a0a990390ddfabd",
+        "stopped_at": "2026-09-22T13:34:29+02:00",
+        "next_followup_at": null,
+        "email_followups_closed": true,
+        "linkedin_followups_closed": true,
+        "courtesy_queued": false,
+        "manual_request_followup_queued": false
+      }
+    ],
+    "outlook_classifier_2026_09_22_1334": {
+      "checked_at": "2026-09-22T13:34:29+02:00",
+      "new_outlook_incoming": 0,
+      "new_outlook_sent": 0,
+      "new_gmail_cross_box_human_replies": 1,
+      "contact_ids": [
+        "BANK-138"
+      ],
+      "courtesy_replies_queued": 0,
+      "manual_request_followups_queued": 0,
+      "external_messages_sent": 0,
+      "outlook_cursors_advanced": false,
+      "gmail_cursor_history_id": "9156468",
+      "result": "BANK_138_APPLICATION_FORWARDED_ALL_FOLLOWUPS_CLOSED_NO_COURTESY"
     }
   }
 }
