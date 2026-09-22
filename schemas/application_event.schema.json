@@ -22,7 +22,14 @@
         "browser_prepared",
         "browser_paused",
         "browser_reconciled",
-        "tabs_closed"
+        "tabs_closed",
+        "auth_action_requested",
+        "auth_action_approved",
+        "auth_action_consumed",
+        "credential_handoff_completed",
+        "verification_requested",
+        "verification_completed",
+        "verification_paused"
       ]
     },
     "from_state": {"type": ["string", "null"]},

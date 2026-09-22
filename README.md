@@ -21,7 +21,8 @@ Le socle d'automatisation ATS est documenté dans
 Il fournit un état SQLite local, une déduplication déterministe, un journal
 d'événements, des contrôles anti-secret, une qualification automatique des offres,
 une préparation en navigateur pour Greenhouse et SuccessFactors, des points de
-reprise sans secrets et une autorisation à usage unique avant toute soumission.
+reprise sans secrets, une authentification locale via 1Password et Microsoft Graph,
+et une autorisation à usage unique avant toute soumission.
 
 ### 2. Prospection directe par email et LinkedIn
 

@@ -14,6 +14,15 @@
     "next_action": {"type": "string"},
     "safe_details": {"type": "object"},
     "error_code": {"type": "string"}
+  },
+  "not": {
+    "anyOf": [
+      {"required": ["password"]},
+      {"required": ["verification_code"]},
+      {"required": ["reset_link"]},
+      {"required": ["mailbox_body"]},
+      {"required": ["access_token"]},
+      {"required": ["session_cookie"]}
+    ]
   }
 }
-

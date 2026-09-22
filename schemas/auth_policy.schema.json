@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yanx2014/Bank_Job_Reaseach/blob/main/schemas/auth_policy.schema.json",
+  "title": "Phase 4 credential and mailbox policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "credential_provider",
+    "credential_alias_prefix",
+    "service_account_env",
+    "mailbox_provider",
+    "mailbox_account",
+    "graph_client_id_env",
+    "graph_authority",
+    "graph_scopes",
+    "verification_lookback_minutes",
+    "verification_ttl_minutes",
+    "action_approval_ttl_minutes",
+    "store_verification_material",
+    "model_visible_verification_material"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "credential_provider": {"const": "1password_cli"},
+    "credential_alias_prefix": {"type": "string", "pattern": "^op://"},
+    "service_account_env": {"const": "OP_SERVICE_ACCOUNT_TOKEN"},
+    "mailbox_provider": {"const": "microsoft_graph_delegated"},
+    "mailbox_account": {"const": "yann.brou222@outlook.com"},
+    "graph_client_id_env": {"const": "ATS_GRAPH_CLIENT_ID"},
+    "graph_authority": {"const": "https://login.microsoftonline.com/consumers"},
+    "graph_scopes": {"type": "array", "const": ["Mail.Read"]},
+    "verification_lookback_minutes": {"type": "integer", "minimum": 1, "maximum": 30},
+    "verification_ttl_minutes": {"type": "integer", "minimum": 1, "maximum": 30},
+    "action_approval_ttl_minutes": {"type": "integer", "minimum": 1, "maximum": 120},
+    "store_verification_material": {"const": false},
+    "model_visible_verification_material": {"const": false}
+  }
+}

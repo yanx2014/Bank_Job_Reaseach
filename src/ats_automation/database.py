@@ -9,12 +9,27 @@ from pathlib import Path
 from typing import Any
 from uuid import uuid4
 
-from .enums import AccountState, ApplicationState, ApprovalStatus, EventType
-from .models import AccountMetadata, BrowserCheckpoint, FieldPattern, JobOffer, JobRecord
+from .enums import (
+    AccountState,
+    ApplicationState,
+    ApprovalStatus,
+    AuthAction,
+    EventType,
+    VerificationState,
+)
+from .models import (
+    AccountMetadata,
+    AuthActionApproval,
+    BrowserCheckpoint,
+    FieldPattern,
+    JobOffer,
+    JobRecord,
+    VerificationCheckpoint,
+)
 from .security import assert_no_secrets
 
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 
 
 def utc_now() -> str:
@@ -142,6 +157,40 @@ class WorkflowDatabase:
                     updated_at TEXT NOT NULL,
                     FOREIGN KEY(job_key) REFERENCES jobs(job_key)
                 );
+
+                CREATE TABLE IF NOT EXISTS auth_action_approvals (
+                    approval_id TEXT PRIMARY KEY,
+                    job_key TEXT NOT NULL,
+                    account_key TEXT NOT NULL,
+                    exact_origin TEXT NOT NULL,
+                    action TEXT NOT NULL,
+                    status TEXT NOT NULL,
+                    created_at TEXT NOT NULL,
+                    approved_at TEXT,
+                    expires_at TEXT NOT NULL,
+                    consumed_at TEXT,
+                    FOREIGN KEY(job_key) REFERENCES jobs(job_key),
+                    FOREIGN KEY(account_key) REFERENCES ats_accounts(account_key)
+                );
+
+                CREATE INDEX IF NOT EXISTS idx_auth_approvals_job_status
+                    ON auth_action_approvals(job_key, status);
+
+                CREATE TABLE IF NOT EXISTS verification_checkpoints (
+                    request_id TEXT PRIMARY KEY,
+                    job_key TEXT NOT NULL,
+                    account_key TEXT NOT NULL,
+                    exact_origin TEXT NOT NULL,
+                    sender_domain TEXT NOT NULL,
+                    reference_hash TEXT NOT NULL,
+                    requested_after TEXT NOT NULL,
+                    expires_at TEXT NOT NULL,
+                    state TEXT NOT NULL,
+                    evidence_hash TEXT NOT NULL DEFAULT '',
+                    updated_at TEXT NOT NULL,
+                    FOREIGN KEY(job_key) REFERENCES jobs(job_key),
+                    FOREIGN KEY(account_key) REFERENCES ats_accounts(account_key)
+                );
                 """
             )
             row = connection.execute(
@@ -153,7 +202,7 @@ class WorkflowDatabase:
                     "INSERT INTO schema_metadata(schema_version, applied_at) VALUES (?, ?)",
                     (SCHEMA_VERSION, utc_now()),
                 )
-            elif current == 1:
+            elif current in {1, 2}:
                 connection.execute(
                     "INSERT INTO schema_metadata(schema_version, applied_at) VALUES (?, ?)",
                     (SCHEMA_VERSION, utc_now()),
@@ -431,6 +480,312 @@ class WorkflowDatabase:
                 (*payload.values(), utc_now()),
             )
 
+    def get_account(self, account_key: str) -> AccountMetadata | None:
+        with self.connection() as connection:
+            row = connection.execute(
+                "SELECT * FROM ats_accounts WHERE account_key = ?", (account_key,)
+            ).fetchone()
+        if row is None:
+            return None
+        return AccountMetadata(
+            ats_platform=row["ats_platform"],
+            exact_origin=row["exact_origin"],
+            employer=row["employer"],
+            account_identifier_hint=row["account_identifier_hint"],
+            credential_alias=row["credential_alias"],
+            state=AccountState(row["state"]),
+            verification_channel=row["verification_channel"],
+            notes=row["notes"],
+        )
+
+    def update_account_state(self, account_key: str, state: AccountState) -> None:
+        with self.connection() as connection:
+            cursor = connection.execute(
+                "UPDATE ats_accounts SET state = ?, updated_at = ? WHERE account_key = ?",
+                (state.value, utc_now(), account_key),
+            )
+        if cursor.rowcount != 1:
+            raise DatabaseError(f"account not found: {account_key}")
+
+    def create_auth_action_approval(
+        self,
+        *,
+        job_key: str,
+        account_key: str,
+        exact_origin: str,
+        action: AuthAction,
+        expires_at: str,
+    ) -> str:
+        approval_id = str(uuid4())
+        payload = {
+            "approval_id": approval_id,
+            "account_key": account_key,
+            "exact_origin": exact_origin,
+            "action": action.value,
+            "expires_at": expires_at,
+        }
+        assert_no_secrets(payload)
+        with self.connection() as connection:
+            job = connection.execute(
+                "SELECT state FROM jobs WHERE job_key = ?", (job_key,)
+            ).fetchone()
+            account = connection.execute(
+                "SELECT exact_origin FROM ats_accounts WHERE account_key = ?",
+                (account_key,),
+            ).fetchone()
+            if job is None:
+                raise DatabaseError(f"job not found: {job_key}")
+            if account is None:
+                raise DatabaseError(f"account not found: {account_key}")
+            if account["exact_origin"] != exact_origin:
+                raise DatabaseError("auth approval origin does not match account origin")
+            now = utc_now()
+            connection.execute(
+                """
+                INSERT INTO auth_action_approvals(
+                    approval_id, job_key, account_key, exact_origin, action,
+                    status, created_at, expires_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    approval_id,
+                    job_key,
+                    account_key,
+                    exact_origin,
+                    action.value,
+                    ApprovalStatus.PENDING.value,
+                    now,
+                    expires_at,
+                ),
+            )
+            pending_account_state = (
+                AccountState.ACCOUNT_CREATION_PENDING
+                if action is AuthAction.CREATE_ACCOUNT
+                else AccountState.RESET_REQUESTED
+            )
+            connection.execute(
+                "UPDATE ats_accounts SET state = ?, updated_at = ? WHERE account_key = ?",
+                (pending_account_state.value, now, account_key),
+            )
+            current = ApplicationState(job["state"])
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=EventType.AUTH_ACTION_REQUESTED,
+                from_state=current,
+                to_state=current,
+                payload=payload,
+            )
+        return approval_id
+
+    def approve_auth_action(self, approval_id: str) -> None:
+        now = utc_now()
+        with self.connection() as connection:
+            row = connection.execute(
+                "SELECT * FROM auth_action_approvals WHERE approval_id = ?",
+                (approval_id,),
+            ).fetchone()
+            if row is None:
+                raise DatabaseError(f"auth approval not found: {approval_id}")
+            if row["status"] != ApprovalStatus.PENDING.value:
+                raise DatabaseError(f"auth approval is not pending: {approval_id}")
+            if row["expires_at"] <= now:
+                connection.execute(
+                    "UPDATE auth_action_approvals SET status = ? WHERE approval_id = ?",
+                    (ApprovalStatus.EXPIRED.value, approval_id),
+                )
+                raise DatabaseError(f"auth approval expired: {approval_id}")
+            connection.execute(
+                """
+                UPDATE auth_action_approvals
+                SET status = ?, approved_at = ?
+                WHERE approval_id = ?
+                """,
+                (ApprovalStatus.APPROVED.value, now, approval_id),
+            )
+            current = self._job_state(connection, row["job_key"])
+            self._insert_event(
+                connection,
+                job_key=row["job_key"],
+                event_type=EventType.AUTH_ACTION_APPROVED,
+                from_state=current,
+                to_state=current,
+                payload={
+                    "approval_id": approval_id,
+                    "account_key": row["account_key"],
+                    "action": row["action"],
+                },
+            )
+
+    def consume_auth_action(
+        self,
+        *,
+        approval_id: str,
+        job_key: str,
+        account_key: str,
+        exact_origin: str,
+        action: AuthAction,
+    ) -> None:
+        now = utc_now()
+        with self.connection() as connection:
+            cursor = connection.execute(
+                """
+                UPDATE auth_action_approvals SET status = ?, consumed_at = ?
+                WHERE approval_id = ? AND job_key = ? AND account_key = ?
+                  AND exact_origin = ? AND action = ? AND status = ?
+                  AND expires_at > ?
+                """,
+                (
+                    ApprovalStatus.CONSUMED.value,
+                    now,
+                    approval_id,
+                    job_key,
+                    account_key,
+                    exact_origin,
+                    action.value,
+                    ApprovalStatus.APPROVED.value,
+                    now,
+                ),
+            )
+            if cursor.rowcount != 1:
+                raise DatabaseError(
+                    "auth approval is missing, expired, already used, or mismatched"
+                )
+            connection.execute(
+                "UPDATE ats_accounts SET state = ?, updated_at = ? WHERE account_key = ?",
+                (AccountState.SECURE_HANDOFF.value, now, account_key),
+            )
+            current = self._job_state(connection, job_key)
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=EventType.AUTH_ACTION_CONSUMED,
+                from_state=current,
+                to_state=current,
+                payload={
+                    "approval_id": approval_id,
+                    "account_key": account_key,
+                    "action": action.value,
+                    "exact_origin": exact_origin,
+                },
+            )
+
+    def get_auth_action_approval(self, approval_id: str) -> AuthActionApproval | None:
+        with self.connection() as connection:
+            row = connection.execute(
+                "SELECT * FROM auth_action_approvals WHERE approval_id = ?",
+                (approval_id,),
+            ).fetchone()
+        if row is None:
+            return None
+        return AuthActionApproval(
+            approval_id=row["approval_id"],
+            job_key=row["job_key"],
+            account_key=row["account_key"],
+            exact_origin=row["exact_origin"],
+            action=AuthAction(row["action"]),
+            status=row["status"],
+            created_at=row["created_at"],
+            expires_at=row["expires_at"],
+            approved_at=row["approved_at"] or "",
+            consumed_at=row["consumed_at"] or "",
+        )
+
+    def save_verification_checkpoint(
+        self,
+        *,
+        request_id: str,
+        job_key: str,
+        account_key: str,
+        exact_origin: str,
+        sender_domain: str,
+        reference_hash: str,
+        requested_after: str,
+        expires_at: str,
+        state: VerificationState,
+        evidence_hash: str = "",
+    ) -> None:
+        payload = {
+            "request_id": request_id,
+            "account_key": account_key,
+            "exact_origin": exact_origin,
+            "sender_domain": sender_domain,
+            "reference_hash": reference_hash,
+            "requested_after": requested_after,
+            "expires_at": expires_at,
+            "state": state.value,
+            "evidence_hash": evidence_hash,
+        }
+        assert_no_secrets(payload)
+        with self.connection() as connection:
+            current = self._job_state(connection, job_key)
+            connection.execute(
+                """
+                INSERT INTO verification_checkpoints(
+                    request_id, job_key, account_key, exact_origin, sender_domain,
+                    reference_hash, requested_after, expires_at, state,
+                    evidence_hash, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ON CONFLICT(request_id) DO UPDATE SET
+                    state = excluded.state,
+                    evidence_hash = excluded.evidence_hash,
+                    updated_at = excluded.updated_at
+                """,
+                (
+                    request_id,
+                    job_key,
+                    account_key,
+                    exact_origin,
+                    sender_domain,
+                    reference_hash,
+                    requested_after,
+                    expires_at,
+                    state.value,
+                    evidence_hash,
+                    utc_now(),
+                ),
+            )
+            event_type = (
+                EventType.VERIFICATION_COMPLETED
+                if state is VerificationState.COMPLETED
+                else EventType.VERIFICATION_PAUSED
+                if state
+                in {VerificationState.AMBIGUOUS, VerificationState.USER_ACTION_REQUIRED}
+                else EventType.VERIFICATION_REQUESTED
+            )
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=event_type,
+                from_state=current,
+                to_state=current,
+                payload=payload,
+            )
+
+    def get_verification_checkpoint(
+        self, request_id: str
+    ) -> VerificationCheckpoint | None:
+        with self.connection() as connection:
+            row = connection.execute(
+                "SELECT * FROM verification_checkpoints WHERE request_id = ?",
+                (request_id,),
+            ).fetchone()
+        if row is None:
+            return None
+        return VerificationCheckpoint(
+            request_id=row["request_id"],
+            job_key=row["job_key"],
+            account_key=row["account_key"],
+            exact_origin=row["exact_origin"],
+            sender_domain=row["sender_domain"],
+            reference_hash=row["reference_hash"],
+            requested_after=row["requested_after"],
+            expires_at=row["expires_at"],
+            state=VerificationState(row["state"]),
+            evidence_hash=row["evidence_hash"],
+            updated_at=row["updated_at"],
+        )
+
     def observe_pattern(self, fingerprint: str, pattern: FieldPattern, succeeded: bool) -> None:
         payload = {
             "fingerprint": fingerprint,
@@ -590,6 +945,24 @@ class WorkflowDatabase:
             for row in rows
         ]
 
+    def record_job_event(
+        self,
+        job_key: str,
+        event_type: EventType,
+        payload: Mapping[str, Any],
+    ) -> None:
+        assert_no_secrets(payload)
+        with self.connection() as connection:
+            current = self._job_state(connection, job_key)
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=event_type,
+                from_state=current,
+                to_state=current,
+                payload=payload,
+            )
+
     def integrity_check(self) -> str:
         with self.connection() as connection:
             result = connection.execute("PRAGMA integrity_check").fetchone()[0]
@@ -602,6 +975,17 @@ class WorkflowDatabase:
         for row in rows:
             assert_no_secrets(json.loads(row[0]))
         return str(result)
+
+    @staticmethod
+    def _job_state(
+        connection: sqlite3.Connection, job_key: str
+    ) -> ApplicationState:
+        row = connection.execute(
+            "SELECT state FROM jobs WHERE job_key = ?", (job_key,)
+        ).fetchone()
+        if row is None:
+            raise DatabaseError(f"job not found: {job_key}")
+        return ApplicationState(row["state"])
 
     @staticmethod
     def _insert_event(

@@ -477,8 +477,10 @@ class PlaywrightRuntime:
             raise
 
     def active_page(self) -> PlaywrightPagePort:
-        page = self.context.pages[-1] if self.context.pages else self.context.new_page()
-        return PlaywrightPagePort(page)
+        return PlaywrightPagePort(self.active_native_page())
+
+    def active_native_page(self) -> Any:
+        return self.context.pages[-1] if self.context.pages else self.context.new_page()
 
     def close_completed_tabs(
         self,

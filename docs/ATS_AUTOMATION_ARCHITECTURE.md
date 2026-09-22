@@ -1,7 +1,7 @@
 # Secure ATS Automation Architecture
 
-Status: Phases 1 through 3 implemented on 2026-09-22. Password-manager,
-mailbox and ChatGPT bridge integrations remain pending.
+Status: Phases 1 through 4 implemented on 2026-09-22. Live provider enrollment,
+ATS pilots and final-submission activation remain pending.
 
 ## Goal
 
@@ -144,7 +144,10 @@ Date of birth is sensitive personal data. It is versioned because the user expli
    authentication and challenge pages, reconcile page state and close completed
    tabs while preserving active search pages. Final submission is structurally
    unavailable from this browser interface.
-4. Integrate a credential-provider abstraction and secure browser handoff; then connect Outlook with narrow message filters.
+4. **Completed:** integrate a 1Password CLI provider with an OS-keyring-backed
+   service-account token, exact-origin browser handoff, a delegated Microsoft Graph
+   mailbox broker with narrow message filters, one-use account-action approvals and
+   a ChatGPT-facing MCP control plane that returns only non-secret status.
 5. Pilot account lookup and recovery without final submission, run a security review, then enable one-use submission approvals.
 6. Add scheduling for country queues, monitoring and automated recovery. Reuse
    the Phase 3 reconciliation and safe tab-cleanup primitives.

@@ -28,6 +28,19 @@ class AccountState(StrEnum):
     LOCKED_OR_MFA_REQUIRED = "locked_or_mfa_required"
 
 
+class AuthAction(StrEnum):
+    CREATE_ACCOUNT = "create_account"
+    RESET_PASSWORD = "reset_password"
+
+
+class VerificationState(StrEnum):
+    PENDING = "pending"
+    COMPLETED = "completed"
+    AMBIGUOUS = "ambiguous"
+    EXPIRED = "expired"
+    USER_ACTION_REQUIRED = "user_action_required"
+
+
 class EventType(StrEnum):
     JOB_REGISTERED = "job_registered"
     LEGACY_IMPORTED = "legacy_imported"
@@ -42,6 +55,13 @@ class EventType(StrEnum):
     BROWSER_PAUSED = "browser_paused"
     BROWSER_RECONCILED = "browser_reconciled"
     TABS_CLOSED = "tabs_closed"
+    AUTH_ACTION_REQUESTED = "auth_action_requested"
+    AUTH_ACTION_APPROVED = "auth_action_approved"
+    AUTH_ACTION_CONSUMED = "auth_action_consumed"
+    CREDENTIAL_HANDOFF_COMPLETED = "credential_handoff_completed"
+    VERIFICATION_REQUESTED = "verification_requested"
+    VERIFICATION_COMPLETED = "verification_completed"
+    VERIFICATION_PAUSED = "verification_paused"
 
 
 class ApprovalStatus(StrEnum):

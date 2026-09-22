@@ -1,10 +1,13 @@
 from __future__ import annotations
 
 import argparse
+import getpass
 import json
+import os
 import sys
 from datetime import date
 from pathlib import Path
+from urllib.parse import urlparse
 
 from .browser import (
     BrowserPolicy,
@@ -16,11 +19,23 @@ from .browser import (
     PlaywrightUnavailableError,
     reconcile_page,
 )
+from .auth import (
+    AuthPolicy,
+    GraphOutlookVerificationResolver,
+    MsalKeyringTokenProvider,
+    OnePasswordCliInjector,
+    OnePasswordError,
+    OutlookGraphError,
+    PlaywrightSecretInputSink,
+    SecureAuthError,
+    SecureAuthService,
+    SecureInputError,
+)
 from .database import DatabaseError, WorkflowDatabase
 from .eligibility import EligibilityEngine, EligibilityError, EligibilityPolicy, JobPosting
-from .enums import ApplicationState
+from .enums import AccountState, ApplicationState, AuthAction
 from .idempotency import IdentityError
-from .models import JobOffer
+from .models import AccountMetadata, JobOffer
 from .preflight import PreflightAction, PreflightService
 from .security import SecretDetectedError
 from .service import WorkflowError, WorkflowService
@@ -71,6 +86,67 @@ def build_parser() -> argparse.ArgumentParser:
         "browser-reconcile", help="classify the current ATS page without changing job state"
     )
     _add_browser_arguments(browser_reconcile, require_application_context=False)
+
+    account = commands.add_parser(
+        "register-account", help="store non-secret ATS account metadata"
+    )
+    account.add_argument("--account-key", required=True)
+    account.add_argument("--platform", required=True)
+    account.add_argument("--origin", required=True)
+    account.add_argument("--employer", required=True)
+    account.add_argument("--identifier-hint", required=True)
+    account.add_argument("--credential-alias", required=True)
+
+    auth_check = commands.add_parser(
+        "auth-provider-check", help="check local Phase 4 provider readiness"
+    )
+    auth_check.add_argument("--auth-policy", default="config/auth_policy.json")
+
+    auth_store_token = commands.add_parser(
+        "auth-store-1password-token",
+        help="store the 1Password service-account token in the OS keyring",
+    )
+    auth_store_token.add_argument("--auth-policy", default="config/auth_policy.json")
+
+    auth_request = commands.add_parser(
+        "auth-request-action", help="request one-use account creation or reset approval"
+    )
+    auth_request.add_argument("--job-key", required=True)
+    auth_request.add_argument("--account-key", required=True)
+    auth_request.add_argument(
+        "--action", required=True, choices=[item.value for item in AuthAction]
+    )
+    auth_request.add_argument("--ttl-minutes", type=int)
+    auth_request.add_argument("--auth-policy", default="config/auth_policy.json")
+
+    auth_approve = commands.add_parser(
+        "auth-approve-action", help="approve one pending Phase 4 action"
+    )
+    auth_approve.add_argument("--approval-id", required=True)
+
+    auth_consume = commands.add_parser(
+        "auth-consume-action", help="consume one approved account action"
+    )
+    auth_consume.add_argument("--approval-id", required=True)
+    auth_consume.add_argument("--job-key", required=True)
+    auth_consume.add_argument("--account-key", required=True)
+    auth_consume.add_argument(
+        "--action", required=True, choices=[item.value for item in AuthAction]
+    )
+    auth_consume.add_argument("--page-url", required=True)
+
+    auth_sign_in = commands.add_parser(
+        "auth-sign-in", help="enter an existing ATS credential through 1Password"
+    )
+    _add_secure_browser_arguments(auth_sign_in)
+
+    auth_verify = commands.add_parser(
+        "auth-verify-outlook", help="resolve one restricted Outlook verification challenge"
+    )
+    _add_secure_browser_arguments(auth_verify)
+    auth_verify.add_argument("--sender-domain", required=True)
+    auth_verify.add_argument("--reference", required=True)
+    auth_verify.add_argument("--allowed-link-host", action="append", default=[])
 
     register = commands.add_parser("register-job", help="register a job idempotently")
     register.add_argument("--source", required=True)
@@ -141,6 +217,15 @@ def _add_browser_arguments(
     parser.add_argument("--headed", action="store_true")
 
 
+def _add_secure_browser_arguments(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument("--job-key", required=True)
+    parser.add_argument("--account-key", required=True)
+    parser.add_argument("--url", required=True)
+    parser.add_argument("--browser-policy", default="config/browser_policy.json")
+    parser.add_argument("--auth-policy", default="config/auth_policy.json")
+    parser.add_argument("--headed", action="store_true")
+
+
 def _service(path: str) -> WorkflowService:
     service = WorkflowService(WorkflowDatabase(path))
     service.initialize()
@@ -194,6 +279,23 @@ def _snapshot_json(snapshot) -> dict[str, object]:
     }
 
 
+def _exact_https_origin(value: str) -> str:
+    parsed = urlparse(value)
+    if parsed.scheme != "https" or not parsed.hostname:
+        raise SecureAuthError("ATS account origin must use HTTPS")
+    origin = f"{parsed.scheme}://{parsed.netloc}"
+    if value.rstrip("/") != origin:
+        raise SecureAuthError("ATS account origin must not contain a path, query, or fragment")
+    return origin
+
+
+def _origin_policy(policy: BrowserPolicy) -> OriginPolicy:
+    return OriginPolicy(
+        allowed_origins=policy.allowed_origins,
+        allowed_host_suffixes=policy.allowed_host_suffixes,
+    )
+
+
 def run(args: argparse.Namespace) -> int:
     service = _service(args.db)
     if args.command == "init-db":
@@ -229,10 +331,7 @@ def run(args: argparse.Namespace) -> int:
         try:
             page = runtime.active_page()
             page.navigate(args.url)
-            origin_policy = OriginPolicy(
-                allowed_origins=policy.allowed_origins,
-                allowed_host_suffixes=policy.allowed_host_suffixes,
-            )
+            origin_policy = _origin_policy(policy)
             origin_policy.assert_allowed(page.url)
             if args.command == "browser-reconcile":
                 reconciliation = reconcile_page(page)
@@ -293,6 +392,141 @@ def run(args: argparse.Namespace) -> int:
                 BrowserPreparationStatus.AUTHENTICATION_REQUIRED: 30,
                 BrowserPreparationStatus.CHALLENGE_REQUIRED: 31,
             }[preparation.status]
+        finally:
+            runtime.close()
+    elif args.command == "register-account":
+        if args.identifier_hint.casefold() != "yann.brou222@outlook.com":
+            raise SecureAuthError("only the approved Outlook address may identify ATS accounts")
+        origin = _exact_https_origin(args.origin)
+        service.database.upsert_account(
+            args.account_key,
+            AccountMetadata(
+                ats_platform=args.platform,
+                exact_origin=origin,
+                employer=args.employer,
+                account_identifier_hint=args.identifier_hint,
+                credential_alias=args.credential_alias,
+                state=AccountState.UNKNOWN,
+                verification_channel="outlook",
+            ),
+        )
+        print(json.dumps({"account_key": args.account_key, "stored": True}))
+    elif args.command == "auth-provider-check":
+        policy = AuthPolicy.from_file(args.auth_policy)
+        injector = OnePasswordCliInjector(
+            allowed_alias_prefix=policy.credential_alias_prefix,
+            service_account_env=policy.service_account_env,
+        )
+        op_ready, op_reason = injector.readiness()
+        graph_client_ready = bool(os.environ.get(policy.graph_client_id_env))
+        print(
+            json.dumps(
+                {
+                    "onepassword_ready": op_ready,
+                    "onepassword_reason": op_reason,
+                    "graph_client_id_ready": graph_client_ready,
+                    "mailbox_account": policy.mailbox_account,
+                    "secrets_returned": False,
+                },
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
+        return 0 if op_ready and graph_client_ready else 30
+    elif args.command == "auth-store-1password-token":
+        policy = AuthPolicy.from_file(args.auth_policy)
+        injector = OnePasswordCliInjector(
+            allowed_alias_prefix=policy.credential_alias_prefix,
+            service_account_env=policy.service_account_env,
+        )
+        token = getpass.getpass("1Password service-account token: ")
+        try:
+            injector.store_service_token(token)
+        finally:
+            token = ""
+        print("Stored the service-account token in the OS credential store")
+    elif args.command == "auth-request-action":
+        policy = AuthPolicy.from_file(args.auth_policy)
+        ttl = args.ttl_minutes or policy.action_approval_ttl_minutes
+        approval_id = SecureAuthService(service.database).request_action(
+            job_key=args.job_key,
+            account_key=args.account_key,
+            action=AuthAction(args.action),
+            ttl_minutes=ttl,
+        )
+        print(json.dumps({"approval_id": approval_id, "status": "pending"}))
+    elif args.command == "auth-approve-action":
+        SecureAuthService(service.database).approve_action(args.approval_id)
+        print(json.dumps({"approval_id": args.approval_id, "status": "approved"}))
+    elif args.command == "auth-consume-action":
+        SecureAuthService(service.database).consume_action(
+            approval_id=args.approval_id,
+            job_key=args.job_key,
+            account_key=args.account_key,
+            action=AuthAction(args.action),
+            page_url=args.page_url,
+        )
+        print(json.dumps({"approval_id": args.approval_id, "status": "consumed"}))
+    elif args.command in {"auth-sign-in", "auth-verify-outlook"}:
+        browser_policy = BrowserPolicy.from_file(args.browser_policy)
+        auth_policy = AuthPolicy.from_file(args.auth_policy)
+        runtime = PlaywrightRuntime.launch(
+            user_data_dir=browser_policy.user_data_dir,
+            headless=not args.headed,
+            timeout_ms=browser_policy.timeout_ms,
+        )
+        try:
+            native_page = runtime.active_native_page()
+            native_page.goto(args.url, wait_until="domcontentloaded")
+            sink = PlaywrightSecretInputSink(native_page, _origin_policy(browser_policy))
+            auth_service = SecureAuthService(service.database)
+            if args.command == "auth-sign-in":
+                injector = OnePasswordCliInjector(
+                    allowed_alias_prefix=auth_policy.credential_alias_prefix,
+                    service_account_env=auth_policy.service_account_env,
+                )
+                result = auth_service.secure_sign_in(
+                    job_key=args.job_key,
+                    account_key=args.account_key,
+                    page_url=args.url,
+                    injector=injector,
+                    sink=sink,
+                )
+                print(json.dumps(result.as_dict(), ensure_ascii=False, indent=2))
+                return 0
+            client_id = os.environ.get(auth_policy.graph_client_id_env, "")
+            if not client_id:
+                raise SecureAuthError(
+                    f"{auth_policy.graph_client_id_env} is not set in the local environment"
+                )
+            token_provider = MsalKeyringTokenProvider(
+                client_id=client_id,
+                mailbox_account=auth_policy.mailbox_account,
+                authority=auth_policy.graph_authority,
+                scopes=auth_policy.graph_scopes,
+            )
+            resolver = GraphOutlookVerificationResolver(token_provider)
+            request_id, result = auth_service.resolve_verification(
+                job_key=args.job_key,
+                account_key=args.account_key,
+                page_url=args.url,
+                mailbox_account=auth_policy.mailbox_account,
+                sender_domain=args.sender_domain,
+                reference_token=args.reference,
+                resolver=resolver,
+                sink=sink,
+                lookback_minutes=auth_policy.verification_lookback_minutes,
+                ttl_minutes=auth_policy.verification_ttl_minutes,
+                allowed_link_hosts=tuple(args.allowed_link_host),
+            )
+            print(
+                json.dumps(
+                    {"request_id": request_id, **result.as_dict()},
+                    ensure_ascii=False,
+                    indent=2,
+                )
+            )
+            return 0 if not result.requires_user_action else 30
         finally:
             runtime.close()
     elif args.command == "register-job":
@@ -358,8 +592,12 @@ def main(argv: list[str] | None = None) -> int:
         EligibilityError,
         IdentityError,
         InvalidTransitionError,
+        OnePasswordError,
+        OutlookGraphError,
         PlaywrightUnavailableError,
         SecretDetectedError,
+        SecureAuthError,
+        SecureInputError,
         WorkflowError,
         OSError,
         ValueError,

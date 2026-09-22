@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yanx2014/Bank_Job_Reaseach/blob/main/schemas/verification_checkpoint.schema.json",
+  "title": "Secret-free mailbox verification checkpoint",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "request_id",
+    "job_key",
+    "account_key",
+    "exact_origin",
+    "sender_domain",
+    "reference_hash",
+    "requested_after",
+    "expires_at",
+    "state",
+    "evidence_hash",
+    "updated_at"
+  ],
+  "properties": {
+    "request_id": {"type": "string", "format": "uuid"},
+    "job_key": {"type": "string", "minLength": 1},
+    "account_key": {"type": "string", "minLength": 1},
+    "exact_origin": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "sender_domain": {"type": "string", "minLength": 1},
+    "reference_hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "requested_after": {"type": "string", "format": "date-time"},
+    "expires_at": {"type": "string", "format": "date-time"},
+    "state": {
+      "enum": ["pending", "completed", "ambiguous", "expired", "user_action_required"]
+    },
+    "evidence_hash": {"type": "string", "pattern": "^$|^[a-f0-9]{24}$"},
+    "updated_at": {"type": "string", "format": "date-time"}
+  },
+  "not": {
+    "anyOf": [
+      {"required": ["verification_code"]},
+      {"required": ["magic_link"]},
+      {"required": ["mailbox_body"]},
+      {"required": ["access_token"]}
+    ]
+  }
+}

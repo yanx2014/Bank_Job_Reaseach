@@ -8,6 +8,8 @@ on:
       - "schemas/**"
       - "config/eligibility_policy.json"
       - "config/browser_policy.json"
+      - "config/auth_policy.json"
+      - "apps/mcp_server/**"
       - "examples/job_preflight.example.json"
       - "pyproject.toml"
       - ".github/workflows/ats-automation-ci.yml"
@@ -18,6 +20,8 @@ on:
       - "schemas/**"
       - "config/eligibility_policy.json"
       - "config/browser_policy.json"
+      - "config/auth_policy.json"
+      - "apps/mcp_server/**"
       - "examples/job_preflight.example.json"
       - "pyproject.toml"
 
@@ -34,10 +38,11 @@ jobs:
           python-version: "3.12"
       - name: Compile
         run: python -m compileall -q src tests
-      - name: Validate Phase 2 JSON
+      - name: Validate policy and schema JSON
         run: |
           python -m json.tool config/eligibility_policy.json >/dev/null
           python -m json.tool config/browser_policy.json >/dev/null
+          python -m json.tool config/auth_policy.json >/dev/null
           python -m json.tool examples/job_preflight.example.json >/dev/null
           for file in schemas/*.json; do python -m json.tool "$file" >/dev/null; done
       - name: Test
@@ -59,3 +64,31 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Real Chromium smoke test
         run: python tests/browser_smoke.py
+
+  mcp-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - name: Install MCP runtime
+        run: python -m pip install -e ".[mcp]"
+      - name: Import safe MCP server
+        run: |
+          PYTHONPATH=src python -c "import runpy; server = runpy.run_path('apps/mcp_server/server.py'); assert server['mcp']"
+
+  auth-dependencies-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - name: Install authentication runtime
+        run: python -m pip install -e ".[auth]"
+      - name: Import provider integrations
+        run: |
+          python -c "from ats_automation.auth import MsalKeyringTokenProvider, OnePasswordCliInjector; assert MsalKeyringTokenProvider and OnePasswordCliInjector"

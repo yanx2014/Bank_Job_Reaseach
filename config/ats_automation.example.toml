@@ -10,17 +10,16 @@ resume_existing_applications = true
 block_duplicate_submissions = true
 
 [security]
-credential_provider = "disabled"
+credential_provider = "1password_cli"
 credential_alias_prefix = "op://Job Applications"
 store_verification_material = false
 log_sensitive_input_values = false
 
 [mailbox]
-provider = "disabled"
+provider = "microsoft_graph_delegated"
 allowed_account = "yann.brou222@outlook.com"
 lookback_minutes = 15
 
 [documents]
 english_cv = "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf"
 french_cv = "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_FR.pdf"
-

@@ -3,7 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Any
 
-from .enums import AccountState, ApplicationState
+from .enums import AccountState, ApplicationState, AuthAction, VerificationState
 
 
 @dataclass(frozen=True, slots=True)
@@ -64,4 +64,33 @@ class BrowserCheckpoint:
     answer_fingerprints: dict[str, str]
     state: str
     last_error_category: str
+    updated_at: str
+
+
+@dataclass(frozen=True, slots=True)
+class AuthActionApproval:
+    approval_id: str
+    job_key: str
+    account_key: str
+    exact_origin: str
+    action: AuthAction
+    status: str
+    created_at: str
+    expires_at: str
+    approved_at: str = ""
+    consumed_at: str = ""
+
+
+@dataclass(frozen=True, slots=True)
+class VerificationCheckpoint:
+    request_id: str
+    job_key: str
+    account_key: str
+    exact_origin: str
+    sender_domain: str
+    reference_hash: str
+    requested_after: str
+    expires_at: str
+    state: VerificationState
+    evidence_hash: str
     updated_at: str

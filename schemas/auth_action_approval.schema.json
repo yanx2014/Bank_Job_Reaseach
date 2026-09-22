@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yanx2014/Bank_Job_Reaseach/blob/main/schemas/auth_action_approval.schema.json",
+  "title": "One-use ATS authentication action approval",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "approval_id",
+    "job_key",
+    "account_key",
+    "exact_origin",
+    "action",
+    "status",
+    "created_at",
+    "expires_at"
+  ],
+  "properties": {
+    "approval_id": {"type": "string", "format": "uuid"},
+    "job_key": {"type": "string", "minLength": 1},
+    "account_key": {"type": "string", "minLength": 1},
+    "exact_origin": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "action": {"enum": ["create_account", "reset_password"]},
+    "status": {"enum": ["pending", "approved", "consumed", "rejected", "expired"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "approved_at": {"type": ["string", "null"], "format": "date-time"},
+    "expires_at": {"type": "string", "format": "date-time"},
+    "consumed_at": {"type": ["string", "null"], "format": "date-time"}
+  }
+}

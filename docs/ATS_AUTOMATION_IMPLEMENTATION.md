@@ -2,10 +2,11 @@
 
 ## Current milestone
 
-Phases 1 through 3 are implemented as a Python 3.12 package. The system now has
+Phases 1 through 4 are implemented as a Python 3.12 package. The system now has
 a persistent workflow model, deterministic qualification, duplicate-aware
 preflight checks and a Playwright browser-preparation runtime. Password-manager,
-mailbox and ChatGPT bridge integrations remain disabled.
+an origin-scoped credential broker, restricted Outlook verification broker and
+safe ChatGPT MCP control plane. Live provider enrollment and ATS pilots remain.
 
 Implemented capabilities:
 
@@ -54,6 +55,25 @@ Phase 3 adds:
 - safe completed-tab cleanup that preserves explicitly retained search pages;
 - automatic browser-context shutdown on every CLI exit; and
 - a real Chromium smoke test in CI in addition to the standard unit suite.
+
+Phase 4 adds:
+
+- a schema-v3 store for origin-bound account-action approvals and secret-free
+  verification checkpoints;
+- a 1Password CLI injector restricted to `op://Job Applications/` items;
+- OS-keyring storage for the 1Password service-account bootstrap token;
+- exact ATS-origin checks before every credential lookup or browser handoff;
+- a Microsoft Graph delegated mailbox client restricted to the approved Outlook
+  address and `Mail.Read`;
+- sender-domain, reference-token, time-window and link-host verification filters;
+- DMARC, or combined SPF and DKIM, authentication checks on candidate messages;
+- local code or magic-link entry without returning message content or verification
+  material to the caller;
+- separate one-use approvals for account creation and password reset;
+- `auth-provider-check`, account registration, sign-in, verification and approval
+  CLI commands; and
+- an MCP facade exposing only status and approval tools, never the vault, mailbox
+  or unrestricted browser.
 
 ## Local quick start
 
@@ -144,7 +164,7 @@ and [Locator documentation](https://playwright.dev/python/docs/api/class-locator
 
 ## Next milestone
 
-Phase 4 will introduce an origin-scoped credential-provider abstraction, secure
-browser handoff and narrowly filtered Outlook verification. Phase 5 must then run
-live pilots and a security review before one-use submission can be enabled.
-CAPTCHA and MFA will continue to require user handoff.
+Complete the one-time provider enrollment in
+[`PHASE_4_SETUP.md`](PHASE_4_SETUP.md). Phase 5 must then run live Greenhouse and
+SuccessFactors pilots and a security review before one-use submission can be
+enabled. CAPTCHA and MFA will continue to require user handoff.
