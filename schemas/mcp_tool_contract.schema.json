@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yanx2014/Bank_Job_Reaseach/blob/main/schemas/mcp_tool_contract.schema.json",
+  "title": "ChatGPT-facing ATS tool result envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["ok", "operation", "job_key", "state", "requires_user_action"],
+  "properties": {
+    "ok": {"type": "boolean"},
+    "operation": {"type": "string", "minLength": 1},
+    "job_key": {"type": "string"},
+    "state": {"type": "string"},
+    "requires_user_action": {"type": "boolean"},
+    "next_action": {"type": "string"},
+    "safe_details": {"type": "object"},
+    "error_code": {"type": "string"}
+  }
+}
+

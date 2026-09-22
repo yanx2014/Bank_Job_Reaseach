@@ -2,3 +2,25 @@ __pycache__/
 *.pyc
 ~$*.xlsx
 .DS_Store
+
+# Local ATS runtime state and browser sessions
+runtime/
+*.db
+*.sqlite
+*.sqlite3
+playwright/.auth/
+
+# Local secrets and tool caches
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging output
+build/
+dist/
+*.egg-info/
+

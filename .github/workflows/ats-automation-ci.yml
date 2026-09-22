@@ -1,0 +1,35 @@
+name: ATS automation core
+
+on:
+  push:
+    paths:
+      - "src/ats_automation/**"
+      - "tests/**"
+      - "schemas/**"
+      - "pyproject.toml"
+      - ".github/workflows/ats-automation-ci.yml"
+  pull_request:
+    paths:
+      - "src/ats_automation/**"
+      - "tests/**"
+      - "schemas/**"
+      - "pyproject.toml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile
+        run: python -m compileall -q src tests
+      - name: Test
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+      - name: Existing registry checks
+        run: python scripts/job_registry.py validate
+

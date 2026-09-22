@@ -1,0 +1,528 @@
+from __future__ import annotations
+
+import json
+import sqlite3
+from collections.abc import Iterator, Mapping
+from contextlib import contextmanager
+from datetime import UTC, datetime
+from pathlib import Path
+from typing import Any
+from uuid import uuid4
+
+from .enums import AccountState, ApplicationState, ApprovalStatus, EventType
+from .models import AccountMetadata, FieldPattern, JobOffer, JobRecord
+from .security import assert_no_secrets
+
+
+SCHEMA_VERSION = 1
+
+
+def utc_now() -> str:
+    return datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+class DatabaseError(RuntimeError):
+    pass
+
+
+class WorkflowDatabase:
+    def __init__(self, path: str | Path) -> None:
+        self.path = Path(path)
+
+    @contextmanager
+    def connection(self) -> Iterator[sqlite3.Connection]:
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        connection = sqlite3.connect(self.path)
+        connection.row_factory = sqlite3.Row
+        connection.execute("PRAGMA foreign_keys = ON")
+        try:
+            yield connection
+            connection.commit()
+        except Exception:
+            connection.rollback()
+            raise
+        finally:
+            connection.close()
+
+    def initialize(self) -> None:
+        with self.connection() as connection:
+            connection.executescript(
+                """
+                CREATE TABLE IF NOT EXISTS schema_metadata (
+                    schema_version INTEGER NOT NULL,
+                    applied_at TEXT NOT NULL
+                );
+
+                CREATE TABLE IF NOT EXISTS jobs (
+                    job_key TEXT PRIMARY KEY,
+                    source TEXT NOT NULL,
+                    source_job_id TEXT NOT NULL DEFAULT '',
+                    source_url TEXT NOT NULL DEFAULT '',
+                    employer TEXT NOT NULL,
+                    title TEXT NOT NULL,
+                    country TEXT NOT NULL,
+                    application_url TEXT NOT NULL DEFAULT '',
+                    ats_platform TEXT NOT NULL DEFAULT 'unknown',
+                    language TEXT NOT NULL DEFAULT 'unknown',
+                    state TEXT NOT NULL,
+                    metadata_json TEXT NOT NULL DEFAULT '{}',
+                    created_at TEXT NOT NULL,
+                    updated_at TEXT NOT NULL
+                );
+
+                CREATE TABLE IF NOT EXISTS application_events (
+                    event_id TEXT PRIMARY KEY,
+                    job_key TEXT NOT NULL,
+                    event_type TEXT NOT NULL,
+                    from_state TEXT,
+                    to_state TEXT,
+                    payload_json TEXT NOT NULL DEFAULT '{}',
+                    created_at TEXT NOT NULL,
+                    FOREIGN KEY(job_key) REFERENCES jobs(job_key)
+                );
+
+                CREATE INDEX IF NOT EXISTS idx_application_events_job_time
+                    ON application_events(job_key, created_at);
+
+                CREATE TABLE IF NOT EXISTS approvals (
+                    approval_id TEXT PRIMARY KEY,
+                    job_key TEXT NOT NULL,
+                    action TEXT NOT NULL,
+                    status TEXT NOT NULL,
+                    created_at TEXT NOT NULL,
+                    approved_at TEXT,
+                    expires_at TEXT NOT NULL,
+                    consumed_at TEXT,
+                    FOREIGN KEY(job_key) REFERENCES jobs(job_key)
+                );
+
+                CREATE INDEX IF NOT EXISTS idx_approvals_job_status
+                    ON approvals(job_key, status);
+
+                CREATE TABLE IF NOT EXISTS ats_accounts (
+                    account_key TEXT PRIMARY KEY,
+                    ats_platform TEXT NOT NULL,
+                    exact_origin TEXT NOT NULL,
+                    employer TEXT NOT NULL,
+                    account_identifier_hint TEXT NOT NULL,
+                    credential_alias TEXT NOT NULL,
+                    state TEXT NOT NULL,
+                    verification_channel TEXT NOT NULL,
+                    notes TEXT NOT NULL DEFAULT '',
+                    updated_at TEXT NOT NULL,
+                    UNIQUE(exact_origin, account_identifier_hint)
+                );
+
+                CREATE TABLE IF NOT EXISTS field_patterns (
+                    fingerprint TEXT PRIMARY KEY,
+                    ats_platform TEXT NOT NULL,
+                    employer_domain TEXT NOT NULL,
+                    normalized_label TEXT NOT NULL,
+                    input_type TEXT NOT NULL,
+                    options_hash TEXT NOT NULL DEFAULT '',
+                    answer_key TEXT NOT NULL,
+                    evidence_reference TEXT NOT NULL DEFAULT '',
+                    success_count INTEGER NOT NULL DEFAULT 0,
+                    failure_count INTEGER NOT NULL DEFAULT 0,
+                    confidence REAL NOT NULL DEFAULT 0.0,
+                    last_seen_at TEXT NOT NULL
+                );
+                """
+            )
+            row = connection.execute(
+                "SELECT MAX(schema_version) AS version FROM schema_metadata"
+            ).fetchone()
+            current = row["version"] if row else None
+            if current is None:
+                connection.execute(
+                    "INSERT INTO schema_metadata(schema_version, applied_at) VALUES (?, ?)",
+                    (SCHEMA_VERSION, utc_now()),
+                )
+            elif current != SCHEMA_VERSION:
+                raise DatabaseError(
+                    f"unsupported database schema {current}; expected {SCHEMA_VERSION}"
+                )
+
+    def insert_job(
+        self,
+        job_key: str,
+        offer: JobOffer,
+        *,
+        initial_state: ApplicationState = ApplicationState.DISCOVERED,
+        event_type: EventType = EventType.JOB_REGISTERED,
+        event_payload: Mapping[str, Any] | None = None,
+    ) -> bool:
+        assert_no_secrets(offer.metadata)
+        payload = dict(event_payload or {})
+        assert_no_secrets(payload)
+        now = utc_now()
+        with self.connection() as connection:
+            cursor = connection.execute(
+                """
+                INSERT OR IGNORE INTO jobs(
+                    job_key, source, source_job_id, source_url, employer, title, country,
+                    application_url, ats_platform, language, state, metadata_json,
+                    created_at, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    job_key,
+                    offer.source,
+                    offer.source_job_id,
+                    offer.source_url,
+                    offer.employer,
+                    offer.title,
+                    offer.country,
+                    offer.application_url,
+                    offer.ats_platform,
+                    offer.language,
+                    initial_state.value,
+                    json.dumps(offer.metadata, ensure_ascii=False, sort_keys=True),
+                    now,
+                    now,
+                ),
+            )
+            if cursor.rowcount == 0:
+                return False
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=event_type,
+                from_state=None,
+                to_state=initial_state,
+                payload=payload,
+            )
+            return True
+
+    def get_job(self, job_key: str) -> JobRecord | None:
+        with self.connection() as connection:
+            row = connection.execute(
+                "SELECT * FROM jobs WHERE job_key = ?", (job_key,)
+            ).fetchone()
+        return self._job_from_row(row) if row else None
+
+    def list_jobs(self, state: ApplicationState | None = None) -> list[JobRecord]:
+        query = "SELECT * FROM jobs"
+        parameters: tuple[str, ...] = ()
+        if state is not None:
+            query += " WHERE state = ?"
+            parameters = (state.value,)
+        query += " ORDER BY updated_at DESC, job_key"
+        with self.connection() as connection:
+            rows = connection.execute(query, parameters).fetchall()
+        return [self._job_from_row(row) for row in rows]
+
+    def transition_job(
+        self,
+        job_key: str,
+        expected_state: ApplicationState,
+        target_state: ApplicationState,
+        *,
+        event_type: EventType = EventType.STATE_TRANSITIONED,
+        payload: Mapping[str, Any] | None = None,
+    ) -> None:
+        event_payload = dict(payload or {})
+        assert_no_secrets(event_payload)
+        now = utc_now()
+        with self.connection() as connection:
+            cursor = connection.execute(
+                """
+                UPDATE jobs SET state = ?, updated_at = ?
+                WHERE job_key = ? AND state = ?
+                """,
+                (target_state.value, now, job_key, expected_state.value),
+            )
+            if cursor.rowcount != 1:
+                row = connection.execute(
+                    "SELECT state FROM jobs WHERE job_key = ?", (job_key,)
+                ).fetchone()
+                actual = row["state"] if row else "missing"
+                raise DatabaseError(
+                    f"state changed concurrently for {job_key}: "
+                    f"expected {expected_state.value}, found {actual}"
+                )
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=event_type,
+                from_state=expected_state,
+                to_state=target_state,
+                payload=event_payload,
+            )
+
+    def create_approval(self, job_key: str, expires_at: str) -> str:
+        approval_id = str(uuid4())
+        now = utc_now()
+        with self.connection() as connection:
+            cursor = connection.execute(
+                """
+                UPDATE jobs SET state = ?, updated_at = ?
+                WHERE job_key = ? AND state = ?
+                """,
+                (
+                    ApplicationState.APPROVAL_PENDING.value,
+                    now,
+                    job_key,
+                    ApplicationState.PREPARED.value,
+                ),
+            )
+            if cursor.rowcount != 1:
+                raise DatabaseError("job must be prepared before requesting approval")
+            connection.execute(
+                """
+                INSERT INTO approvals(
+                    approval_id, job_key, action, status, created_at, expires_at
+                ) VALUES (?, ?, 'submit_application', ?, ?, ?)
+                """,
+                (approval_id, job_key, ApprovalStatus.PENDING.value, now, expires_at),
+            )
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=EventType.STATE_TRANSITIONED,
+                from_state=ApplicationState.PREPARED,
+                to_state=ApplicationState.APPROVAL_PENDING,
+                payload={"reason": "submission approval requested"},
+            )
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=EventType.APPROVAL_REQUESTED,
+                from_state=ApplicationState.PREPARED,
+                to_state=ApplicationState.APPROVAL_PENDING,
+                payload={"approval_id": approval_id, "expires_at": expires_at},
+            )
+        return approval_id
+
+    def approve(self, approval_id: str) -> None:
+        now = utc_now()
+        with self.connection() as connection:
+            row = connection.execute(
+                "SELECT * FROM approvals WHERE approval_id = ?", (approval_id,)
+            ).fetchone()
+            if row is None:
+                raise DatabaseError(f"approval not found: {approval_id}")
+            if row["status"] != ApprovalStatus.PENDING.value:
+                raise DatabaseError(f"approval is not pending: {approval_id}")
+            if row["expires_at"] <= now:
+                connection.execute(
+                    "UPDATE approvals SET status = ? WHERE approval_id = ?",
+                    (ApprovalStatus.EXPIRED.value, approval_id),
+                )
+                raise DatabaseError(f"approval expired: {approval_id}")
+            connection.execute(
+                "UPDATE approvals SET status = ?, approved_at = ? WHERE approval_id = ?",
+                (ApprovalStatus.APPROVED.value, now, approval_id),
+            )
+            self._insert_event(
+                connection,
+                job_key=row["job_key"],
+                event_type=EventType.APPROVAL_GRANTED,
+                from_state=ApplicationState.APPROVAL_PENDING,
+                to_state=ApplicationState.APPROVAL_PENDING,
+                payload={"approval_id": approval_id},
+            )
+
+    def consume_approval(self, approval_id: str, job_key: str) -> None:
+        now = utc_now()
+        with self.connection() as connection:
+            cursor = connection.execute(
+                """
+                UPDATE approvals SET status = ?, consumed_at = ?
+                WHERE approval_id = ? AND job_key = ? AND action = 'submit_application'
+                  AND status = ? AND expires_at > ?
+                """,
+                (
+                    ApprovalStatus.CONSUMED.value,
+                    now,
+                    approval_id,
+                    job_key,
+                    ApprovalStatus.APPROVED.value,
+                    now,
+                ),
+            )
+            if cursor.rowcount != 1:
+                raise DatabaseError(
+                    "approval is missing, expired, already used, or for another job"
+                )
+            state_cursor = connection.execute(
+                """
+                UPDATE jobs SET state = ?, updated_at = ?
+                WHERE job_key = ? AND state = ?
+                """,
+                (
+                    ApplicationState.SUBMITTING.value,
+                    now,
+                    job_key,
+                    ApplicationState.APPROVAL_PENDING.value,
+                ),
+            )
+            if state_cursor.rowcount != 1:
+                raise DatabaseError("job is not awaiting submission approval")
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=EventType.APPROVAL_CONSUMED,
+                from_state=ApplicationState.APPROVAL_PENDING,
+                to_state=ApplicationState.SUBMITTING,
+                payload={"approval_id": approval_id},
+            )
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=EventType.STATE_TRANSITIONED,
+                from_state=ApplicationState.APPROVAL_PENDING,
+                to_state=ApplicationState.SUBMITTING,
+                payload={"approval_id": approval_id, "reason": "one-use approval consumed"},
+            )
+
+    def upsert_account(self, account_key: str, metadata: AccountMetadata) -> None:
+        payload = {
+            "account_key": account_key,
+            "ats_platform": metadata.ats_platform,
+            "exact_origin": metadata.exact_origin,
+            "employer": metadata.employer,
+            "account_identifier_hint": metadata.account_identifier_hint,
+            "credential_alias": metadata.credential_alias,
+            "state": metadata.state.value,
+            "verification_channel": metadata.verification_channel,
+            "notes": metadata.notes,
+        }
+        assert_no_secrets(payload)
+        with self.connection() as connection:
+            connection.execute(
+                """
+                INSERT INTO ats_accounts(
+                    account_key, ats_platform, exact_origin, employer,
+                    account_identifier_hint, credential_alias, state,
+                    verification_channel, notes, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ON CONFLICT(account_key) DO UPDATE SET
+                    ats_platform = excluded.ats_platform,
+                    exact_origin = excluded.exact_origin,
+                    employer = excluded.employer,
+                    account_identifier_hint = excluded.account_identifier_hint,
+                    credential_alias = excluded.credential_alias,
+                    state = excluded.state,
+                    verification_channel = excluded.verification_channel,
+                    notes = excluded.notes,
+                    updated_at = excluded.updated_at
+                """,
+                (*payload.values(), utc_now()),
+            )
+
+    def observe_pattern(self, fingerprint: str, pattern: FieldPattern, succeeded: bool) -> None:
+        payload = {
+            "fingerprint": fingerprint,
+            "ats_platform": pattern.ats_platform,
+            "employer_domain": pattern.employer_domain,
+            "normalized_label": pattern.normalized_label,
+            "input_type": pattern.input_type,
+            "options_hash": pattern.options_hash,
+            "answer_key": pattern.answer_key,
+            "evidence_reference": pattern.evidence_reference,
+        }
+        assert_no_secrets(payload)
+        success_increment = 1 if succeeded else 0
+        failure_increment = 0 if succeeded else 1
+        with self.connection() as connection:
+            connection.execute(
+                """
+                INSERT INTO field_patterns(
+                    fingerprint, ats_platform, employer_domain, normalized_label,
+                    input_type, options_hash, answer_key, evidence_reference,
+                    success_count, failure_count, confidence, last_seen_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ON CONFLICT(fingerprint) DO UPDATE SET
+                    success_count = success_count + excluded.success_count,
+                    failure_count = failure_count + excluded.failure_count,
+                    confidence = CAST(success_count + excluded.success_count AS REAL) /
+                        (success_count + failure_count + excluded.success_count +
+                         excluded.failure_count),
+                    evidence_reference = excluded.evidence_reference,
+                    last_seen_at = excluded.last_seen_at
+                """,
+                (
+                    *payload.values(),
+                    success_increment,
+                    failure_increment,
+                    float(success_increment),
+                    utc_now(),
+                ),
+            )
+
+    def events_for(self, job_key: str) -> list[dict[str, Any]]:
+        with self.connection() as connection:
+            rows = connection.execute(
+                "SELECT * FROM application_events WHERE job_key = ? ORDER BY created_at, rowid",
+                (job_key,),
+            ).fetchall()
+        return [
+            {
+                **dict(row),
+                "payload": json.loads(row["payload_json"]),
+            }
+            for row in rows
+        ]
+
+    def integrity_check(self) -> str:
+        with self.connection() as connection:
+            result = connection.execute("PRAGMA integrity_check").fetchone()[0]
+            rows = connection.execute(
+                "SELECT metadata_json FROM jobs UNION ALL "
+                "SELECT payload_json FROM application_events"
+            ).fetchall()
+        for row in rows:
+            assert_no_secrets(json.loads(row[0]))
+        return str(result)
+
+    @staticmethod
+    def _insert_event(
+        connection: sqlite3.Connection,
+        *,
+        job_key: str,
+        event_type: EventType,
+        from_state: ApplicationState | None,
+        to_state: ApplicationState | None,
+        payload: Mapping[str, Any],
+    ) -> None:
+        assert_no_secrets(payload)
+        connection.execute(
+            """
+            INSERT INTO application_events(
+                event_id, job_key, event_type, from_state, to_state,
+                payload_json, created_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?)
+            """,
+            (
+                str(uuid4()),
+                job_key,
+                event_type.value,
+                from_state.value if from_state else None,
+                to_state.value if to_state else None,
+                json.dumps(dict(payload), ensure_ascii=False, sort_keys=True),
+                utc_now(),
+            ),
+        )
+
+    @staticmethod
+    def _job_from_row(row: sqlite3.Row) -> JobRecord:
+        offer = JobOffer(
+            source=row["source"],
+            source_job_id=row["source_job_id"],
+            source_url=row["source_url"],
+            employer=row["employer"],
+            title=row["title"],
+            country=row["country"],
+            application_url=row["application_url"],
+            ats_platform=row["ats_platform"],
+            language=row["language"],
+            metadata=json.loads(row["metadata_json"]),
+        )
+        return JobRecord(
+            job_key=row["job_key"],
+            state=ApplicationState(row["state"]),
+            offer=offer,
+            created_at=row["created_at"],
+            updated_at=row["updated_at"],
+        )

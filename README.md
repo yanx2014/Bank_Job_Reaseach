@@ -16,6 +16,12 @@ Sources canoniques :
 - [règles du message pour une offre](recherche_emploi/regles/REGLES_MESSAGES_MOTIVATION_OFFRE.md) ;
 - [méthode France Travail](recherche_emploi/regles/METHODE_FRANCE_TRAVAIL.md).
 
+Le socle d'automatisation ATS est documenté dans
+[`docs/ATS_AUTOMATION_IMPLEMENTATION.md`](docs/ATS_AUTOMATION_IMPLEMENTATION.md).
+Il fournit un état SQLite local, une déduplication déterministe, un journal
+d'événements, des contrôles anti-secret et une autorisation à usage unique avant
+toute soumission.
+
 ### 2. Prospection directe par email et LinkedIn
 
 La campagne conserve séparément ses 500 contacts, ses variables de personnalisation, son modèle de premier message, ses relances, ses quotas, ses journaux et ses scripts. Le modèle validé `templates/message_motivation.md` reste inchangé.
