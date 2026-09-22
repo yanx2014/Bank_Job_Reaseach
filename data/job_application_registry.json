@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at_utc": "2026-09-21T20:38:55Z",
+  "updated_at_utc": "2026-09-22T10:01:45Z",
   "primary_key": "canonical_key",
   "records": [
     {
@@ -231,10 +231,10 @@
       "country": "Luxembourg",
       "offer_language": "English",
       "first_seen_date": "2026-09-21",
-      "last_reviewed_at_utc": "2026-09-21T20:31:17Z",
+      "last_reviewed_at_utc": "2026-09-22T10:01:16Z",
       "screening_status": "eligible",
       "application_status": "form_in_progress",
-      "decision_reason": "SuccessFactors form is open and final submission is awaiting user approval.",
+      "decision_reason": "All verified non-credential fields are complete; secure credentials still required before final approval.",
       "internship_flag": false,
       "skill_match_count": 4,
       "matched_skills": "data analysis;Excel;reporting;business process analysis",
@@ -248,8 +248,8 @@
       "external_application_url": "https://careers.kpmg.lu/job/English-speaking-Junior-Auditor-Starting-date-October-2026-%28mfd%29/1966-en_GB",
       "cv_used": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf",
       "submitted_at_utc": "",
-      "confirmation_evidence": "",
-      "notes": "Do not submit without explicit approval."
+      "confirmation_evidence": "English CV uploaded successfully; privacy accepted; required dropdowns and authorization answers completed.",
+      "notes": "Credential fields remain blank because secure entry was declined; final Apply untouched."
     }
   ]
 }
