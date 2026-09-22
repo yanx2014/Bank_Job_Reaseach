@@ -30533,7 +30533,7 @@
     },
     "last_preflight_at": "2026-09-19T12:30:55+02:00",
     "last_preflight_result": "TWENTY_ACTIONS_LIVE_REVALIDATED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-    "last_reconciled_at": "2026-09-19T12:30:55+02:00",
+    "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
     "last_reconciliation": {
       "checked_at": "2026-09-19T12:30:55+02:00",
       "daily_cutoff_applied": false,
@@ -30566,7 +30566,7 @@
       "technical_recoveries": 1
     },
     "last_scheduled_control": {
-      "checked_at": "2026-09-19T12:30:55+02:00",
+      "checked_at": "2026-09-22T12:37:55.022+02:00",
       "slot": "12:30_REPLY_CHECK_AND_OUTREACH_BATCH",
       "batch_window_started": true,
       "authenticated": true,
@@ -30580,9 +30580,10 @@
       "eligible_invitations_revalidated": 8,
       "daily_messages_confirmed": 0,
       "daily_invitations_confirmed": 0,
-      "rolling_24h_invitations_confirmed": null,
-      "exact_rolling_quota_requires_send_time_recheck": true,
+      "rolling_24h_invitations_confirmed": 0,
       "external_actions_taken": 0,
+      "technical_recovery_attempts": 1,
+      "next_allowed_at": "2026-09-22T14:30:00+02:00",
       "result": "LIVE_REVALIDATED_AWAITING_REQUIRED_TOOL_CONFIRMATION"
     },
     "non_campaign_connections_observed": [
@@ -30630,7 +30631,7 @@
       {
         "channel": "linkedin",
         "contact_id": "BANK-206",
-        "deferred_to": "2026-09-18T08:30:00+02:00",
+        "deferred_to": "2026-09-22T14:30:00+02:00",
         "due_at": "2026-09-16T16:32:00+02:00",
         "external_action_taken": false,
         "idempotency_key": "BANK-206|linkedin|follow_up_1|2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
@@ -30649,13 +30650,13 @@
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T16:32:00+02:00",
-        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
         "variable2": "Anouar",
         "variable3": "la donnée et le reporting de risque",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T10:40:15+02:00",
+        "deferral_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
         "required_confirmation": {
           "required": true,
           "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
@@ -30664,12 +30665,13 @@
           "send_not_clicked": true,
           "recorded_at": "2026-09-18T08:59:42+02:00"
         },
-        "action": "follow_up_1"
+        "action": "follow_up_1",
+        "live_revalidated_at": "2026-09-22T12:37:55.022+02:00"
       },
       {
         "channel": "linkedin",
         "contact_id": "BANK-213",
-        "deferred_to": "2026-09-18T08:30:00+02:00",
+        "deferred_to": "2026-09-22T14:30:00+02:00",
         "due_at": "2026-09-16T16:33:00+02:00",
         "external_action_taken": false,
         "idempotency_key": "BANK-213|linkedin|follow_up_1|2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
@@ -30688,13 +30690,13 @@
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T16:33:00+02:00",
-        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
         "variable2": "Divyanshu",
         "variable3": "la transformation des processus bancaires",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T10:40:15+02:00",
+        "deferral_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
         "required_confirmation": {
           "required": true,
           "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
@@ -30703,12 +30705,13 @@
           "send_not_clicked": true,
           "recorded_at": "2026-09-18T08:59:42+02:00"
         },
-        "action": "follow_up_1"
+        "action": "follow_up_1",
+        "live_revalidated_at": "2026-09-22T12:37:55.022+02:00"
       },
       {
         "channel": "linkedin",
         "contact_id": "BANK-175",
-        "deferred_to": "2026-09-18T08:30:00+02:00",
+        "deferred_to": "2026-09-22T14:30:00+02:00",
         "due_at": "2026-09-16T17:01:00+02:00",
         "external_action_taken": false,
         "idempotency_key": "BANK-175|linkedin|follow_up_1|2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
@@ -30727,13 +30730,13 @@
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T17:01:00+02:00",
-        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
         "variable2": "Mohamed",
         "variable3": "la donnée et le reporting de risque",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T10:40:15+02:00",
+        "deferral_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
         "required_confirmation": {
           "required": true,
           "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
@@ -30742,12 +30745,13 @@
           "send_not_clicked": true,
           "recorded_at": "2026-09-18T08:59:42+02:00"
         },
-        "action": "follow_up_1"
+        "action": "follow_up_1",
+        "live_revalidated_at": "2026-09-22T12:37:55.022+02:00"
       },
       {
         "channel": "linkedin",
         "contact_id": "BANK-235",
-        "deferred_to": "2026-09-18T08:30:00+02:00",
+        "deferred_to": "2026-09-22T14:30:00+02:00",
         "due_at": "2026-09-16T17:02:00+02:00",
         "external_action_taken": false,
         "idempotency_key": "BANK-235|linkedin|follow_up_1|2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
@@ -30766,13 +30770,13 @@
         },
         "sequence_step": "follow_up_1",
         "source_sent_at": "2026-09-14T17:02:00+02:00",
-        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_source": "templates/follow_up_messages.md#LinkedIn — relance 1",
         "thread_id": "2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
         "variable2": "Sonia",
         "variable3": "la donnée et le reporting de risque",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T10:40:15+02:00",
+        "deferral_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
         "required_confirmation": {
           "required": true,
           "reason": "BROWSER_ACTION_TIME_CONFIRMATION_FOR_REPRESENTATIONAL_COMMUNICATION",
@@ -30781,28 +30785,44 @@
           "send_not_clicked": true,
           "recorded_at": "2026-09-18T08:59:42+02:00"
         },
-        "action": "follow_up_1"
+        "action": "follow_up_1",
+        "live_revalidated_at": "2026-09-22T12:37:55.022+02:00"
       },
       {
         "contact_id": "BANK-066",
         "name": "Yacine Seini",
         "due_at": "2026-09-18T10:10:23+02:00",
         "action": "follow_up_1",
-        "status": "DUE_THREAD_REVALIDATION_AND_TOOL_CONFIRMATION"
+        "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "deferred_to": "2026-09-22T14:30:00+02:00",
+        "deferral_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
+        "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+        "external_action_taken": false
       },
       {
         "contact_id": "BANK-144",
         "name": "Amos .J. IDO",
         "due_at": "2026-09-18T10:11:25+02:00",
         "action": "follow_up_1",
-        "status": "DUE_THREAD_REVALIDATION_AND_TOOL_CONFIRMATION"
+        "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "deferred_to": "2026-09-22T14:30:00+02:00",
+        "deferral_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
+        "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+        "external_action_taken": false
       },
       {
         "contact_id": "BANK-052",
         "name": "Mouhamadou Gueye",
         "due_at": "2026-09-18T10:12:13+02:00",
         "action": "follow_up_1",
-        "status": "DUE_THREAD_REVALIDATION_AND_TOOL_CONFIRMATION"
+        "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "deferred_to": "2026-09-22T14:30:00+02:00",
+        "deferral_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
+        "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+        "external_action_taken": false
       }
     ],
     "pending_priority_initial_messages": [
@@ -31039,7 +31059,7 @@
         "profile_url": "https://www.linkedin.com/in/omayma-ben-aboubou-415a46267/",
         "ready_at": "2026-09-17T16:56:52+02:00",
         "sequence_step": "initial_linkedin_message",
-        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_sha": "89e04e84dc9e94072ce0e8d27229e2b9c87dadab",
         "template_source": "templates/message_motivation.md#LinkedIn",
         "thread_id": "new:ACoAAEF41tEBnXf9bh1YeQ0FD96XlNWLzzGrfic",
@@ -31052,9 +31072,9 @@
           "no_human_reply": true,
           "no_initial_message": true
         },
-        "deferred_to": "2026-09-18T08:30:00+02:00",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "deferred_to": "2026-09-22T14:30:00+02:00",
+        "deferral_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
         "provider_reconciliation": {
           "checked_at": "2026-09-18T08:59:42+02:00",
           "evidence": "Relation de premier niveau confirmée dans Relations triées par ajouts récents ; composeur exact vide, aucun événement de fil, bouton Envoyer désactivé. Gmail : aucune réponse entrante depuis le 14 septembre ; Outlook : aucun message entrant correspondant le 18 septembre.",
@@ -31082,7 +31102,8 @@
           "exact_compose_recheck": "TECHNICAL_TIMEOUT_AFTER_PRIOR_CONFIRMED_EMPTY_CHECK",
           "prior_exact_check_retained_at": "2026-09-18T08:59:42+02:00",
           "external_action_taken": false
-        }
+        },
+        "live_revalidated_at": "2026-09-22T12:37:55.022+02:00"
       },
       {
         "channel": "linkedin",
@@ -31105,7 +31126,7 @@
         "profile_url": "https://www.linkedin.com/in/melika-khelil/",
         "ready_at": "2026-09-17T16:56:52+02:00",
         "sequence_step": "initial_linkedin_message",
-        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_sha": "89e04e84dc9e94072ce0e8d27229e2b9c87dadab",
         "template_source": "templates/message_motivation.md#LinkedIn",
         "thread_id": "new:ACoAAA77d8sBib3grflQbl1HSsXU3sujwvegvBo",
@@ -31118,9 +31139,9 @@
           "no_human_reply": true,
           "no_initial_message": true
         },
-        "deferred_to": "2026-09-18T08:30:00+02:00",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "deferred_to": "2026-09-22T14:30:00+02:00",
+        "deferral_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
         "provider_reconciliation": {
           "checked_at": "2026-09-18T08:59:42+02:00",
           "evidence": "Relation de premier niveau confirmée dans Relations triées par ajouts récents ; composeur exact vide, aucun événement de fil, bouton Envoyer désactivé. Gmail : aucune réponse entrante depuis le 14 septembre ; Outlook : aucun message entrant correspondant le 18 septembre.",
@@ -31148,7 +31169,8 @@
           "exact_compose_recheck": "TECHNICAL_TIMEOUT_AFTER_PRIOR_CONFIRMED_EMPTY_CHECK",
           "prior_exact_check_retained_at": "2026-09-18T08:59:42+02:00",
           "external_action_taken": false
-        }
+        },
+        "live_revalidated_at": "2026-09-22T12:37:55.022+02:00"
       },
       {
         "channel": "linkedin",
@@ -31171,7 +31193,7 @@
         "profile_url": "https://www.linkedin.com/in/raphael-samama-3676a968/",
         "ready_at": "2026-09-17T17:26:25+02:00",
         "sequence_step": "initial_linkedin_message",
-        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_sha": "89e04e84dc9e94072ce0e8d27229e2b9c87dadab",
         "template_source": "templates/message_motivation.md#LinkedIn",
         "thread_id": "new:ACoAAA5XML8BXQRdNuRfaQJM2YDWN7UFi5Cnduw",
@@ -31184,9 +31206,9 @@
           "no_human_reply": true,
           "no_initial_message": true
         },
-        "deferred_to": "2026-09-18T08:30:00+02:00",
-        "deferral_reason": "DAILY_HARD_STOP_AFTER_17_30",
-        "last_reconciled_at": "2026-09-18T08:59:42+02:00",
+        "deferred_to": "2026-09-22T14:30:00+02:00",
+        "deferral_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
         "provider_reconciliation": {
           "checked_at": "2026-09-18T08:59:42+02:00",
           "evidence": "Relation de premier niveau confirmée dans Relations triées par ajouts récents ; composeur exact vide, aucun événement de fil, bouton Envoyer désactivé. Gmail : aucune réponse entrante depuis le 14 septembre ; Outlook : aucun message entrant correspondant le 18 septembre.",
@@ -31214,7 +31236,8 @@
           "exact_compose_recheck": "TECHNICAL_TIMEOUT_AFTER_PRIOR_CONFIRMED_EMPTY_CHECK",
           "prior_exact_check_retained_at": "2026-09-18T08:59:42+02:00",
           "external_action_taken": false
-        }
+        },
+        "live_revalidated_at": "2026-09-22T12:37:55.022+02:00"
       },
       {
         "channel": "linkedin",
@@ -31236,10 +31259,10 @@
         },
         "profile_url": "https://www.linkedin.com/in/zakaria-el-jedoui-73829329/",
         "ready_at": "2026-09-17T19:41:04+02:00",
-        "deferred_to": "2026-09-18T08:30:00+02:00",
-        "deferral_reason": "ACCEPTANCE_FIRST_OBSERVED_AFTER_DAILY_HARD_STOP",
+        "deferred_to": "2026-09-22T14:30:00+02:00",
+        "deferral_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "sequence_step": "initial_linkedin_message",
-        "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "template_sha": "89e04e84dc9e94072ce0e8d27229e2b9c87dadab",
         "template_source": "templates/message_motivation.md#LinkedIn",
         "thread_id": "new:ACoAAAXqGVwB0iaPRSxC1NBnezkVOX_Q1UZ3SRQ",
@@ -31252,7 +31275,7 @@
           "no_human_reply": true,
           "no_initial_message": true
         },
-        "last_reconciled_at": "2026-09-18T10:40:15+02:00",
+        "last_reconciled_at": "2026-09-22T12:37:55.022+02:00",
         "provider_reconciliation": {
           "checked_at": "2026-09-18T10:40:15+02:00",
           "evidence": "Relation de premier niveau confirmée dans Relations triées par ajouts récents ; composeur exact Zakaria vide, aucun événement de fil et bouton Envoyer désactivé. Gmail et Outlook : aucun entrant correspondant depuis le 14 septembre.",
@@ -31270,7 +31293,8 @@
           "prepared_not_typed": true,
           "send_not_clicked": true,
           "recorded_at": "2026-09-18T08:59:42+02:00"
-        }
+        },
+        "live_revalidated_at": "2026-09-22T12:37:55.022+02:00"
       }
     ],
     "priority_automation": {
@@ -31445,7 +31469,7 @@
       "initial_message_count": 5,
       "follow_up_1_count": 7,
       "invitation_count": 8,
-      "confirmation_reason": "The authenticated 12:30 batch was revalidated live, but the browser requires action-time confirmation for each representative communication; the exact rolling 24-hour invitation total must also be checked at action time.",
+      "confirmation_reason": "The authenticated 12:30 batch was fully revalidated live, but the browser requires action-time confirmation for each representational communication.",
       "batch": [
         {
           "contact_id": "BANK-387",
@@ -31455,7 +31479,12 @@
           "thread_id": "new:ACoAABwC2RwBdRaG6EePzyn0W1O9BAyS02ERE3Y",
           "idempotency_key": "BANK-387|linkedin|initial_linkedin_message|new:ACoAABwC2RwBdRaG6EePzyn0W1O9BAyS02ERE3Y",
           "message": "Bonjour Rihab,\n\nEn découvrant les sujets de la transformation des processus bancaires sur lesquels vous intervenez chez Crédit Agricole CIB, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36",
-          "status": "AWAITING_REQUIRED_TOOL_CONFIRMATION"
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         },
         {
           "contact_id": "BANK-381",
@@ -31463,7 +31492,13 @@
           "action": "initial_linkedin_message",
           "profile_url": "https://www.linkedin.com/in/omayma-ben-aboubou-415a46267/",
           "idempotency_key": "BANK-381|linkedin|initial_linkedin_message|new:ACoAAEF41tEBnXf9bh1YeQ0FD96XlNWLzzGrfic",
-          "message": "Bonjour Omayma,\n\nEn découvrant les sujets de data, d’innovation et d’analyse appliquées à la finance sur lesquels vous intervenez chez Crédit Agricole SA, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36"
+          "message": "Bonjour Omayma,\n\nEn découvrant les sujets de data, d’innovation et d’analyse appliquées à la finance sur lesquels vous intervenez chez Crédit Agricole SA, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36",
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         },
         {
           "contact_id": "BANK-373",
@@ -31471,7 +31506,13 @@
           "action": "initial_linkedin_message",
           "profile_url": "https://www.linkedin.com/in/melika-khelil/",
           "idempotency_key": "BANK-373|linkedin|initial_linkedin_message|new:ACoAAA77d8sBib3grflQbl1HSsXU3sujwvegvBo",
-          "message": "Bonjour Melika,\n\nEn découvrant les sujets de risques de marché et de pricing sur lesquels vous intervenez chez Crédit Agricole CIB, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36"
+          "message": "Bonjour Melika,\n\nEn découvrant les sujets de risques de marché et de pricing sur lesquels vous intervenez chez Crédit Agricole CIB, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36",
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         },
         {
           "contact_id": "BANK-385",
@@ -31479,7 +31520,13 @@
           "action": "initial_linkedin_message",
           "profile_url": "https://www.linkedin.com/in/raphael-samama-3676a968/",
           "idempotency_key": "BANK-385|linkedin|initial_linkedin_message|new:ACoAAA5XML8BXQRdNuRfaQJM2YDWN7UFi5Cnduw",
-          "message": "Bonjour Raphael,\n\nEn découvrant les sujets de la transformation des processus bancaires sur lesquels vous intervenez chez Crédit Agricole CIB, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36"
+          "message": "Bonjour Raphael,\n\nEn découvrant les sujets de la transformation des processus bancaires sur lesquels vous intervenez chez Crédit Agricole CIB, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36",
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         },
         {
           "contact_id": "BANK-399",
@@ -31487,7 +31534,13 @@
           "action": "initial_linkedin_message",
           "profile_url": "https://www.linkedin.com/in/zakaria-el-jedoui-73829329/",
           "idempotency_key": "BANK-399|linkedin|initial_linkedin_message|new:ACoAAAXqGVwB0iaPRSxC1NBnezkVOX_Q1UZ3SRQ",
-          "message": "Bonjour Zakaria,\n\nEn découvrant les sujets des parcours et opérations de paiement sur lesquels vous intervenez chez Crédit Agricole CIB, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36"
+          "message": "Bonjour Zakaria,\n\nEn découvrant les sujets des parcours et opérations de paiement sur lesquels vous intervenez chez Crédit Agricole CIB, j’ai eu envie de vous écrire. Ils rejoignent ce que j’aimerais faire aujourd’hui : mettre mon expérience en analyse de données et en amélioration des processus au service des métiers bancaires.\n\nJe suis actuellement à la recherche d’une opportunité en tant que Data Analyst et serais particulièrement intéressé par la possibilité de rejoindre une équipe travaillant sur des sujets comme les vôtres, tout en restant ouvert à d’autres domaines.\n\nChez Safran, j’ai travaillé deux ans entre métier et data, en automatisant des traitements et en fiabilisant des reportings. Chez Technfirms, j’ai conçu des agents IA et mené des analyses de marché. Ces compétences transférables me semblent directement applicables à ce domaine.\n\nJe serais ravi d’échanger quinze minutes avec vous pour comprendre vos priorités et voir comment je pourrais contribuer à votre équipe. Auriez-vous un créneau prochainement ?\n\nBien cordialement,\n\nYann-Emmanuel BROU\n07 63 74 88 36",
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         },
         {
           "contact_id": "BANK-206",
@@ -31496,7 +31549,13 @@
           "profile_url": "https://www.linkedin.com/in/anouar-kourout-37101b76/",
           "thread_id": "2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
           "idempotency_key": "BANK-206|linkedin|follow_up_1|2-OGM0NTNmNDgtN2I0MS00NDcyLTgyMDUtYWZkN2EyMDZlMjNmXzEwMA==",
-          "message": "Bonjour Anouar,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+          "message": "Bonjour Anouar,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         },
         {
           "contact_id": "BANK-213",
@@ -31505,7 +31564,13 @@
           "profile_url": "https://www.linkedin.com/in/divyanshu-gupta-380632131/",
           "thread_id": "2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
           "idempotency_key": "BANK-213|linkedin|follow_up_1|2-ZGZjZGZlMzktNGU3ZC00NTAxLThlOTktMzJmNWI2MDlkMTdlXzEwMA==",
-          "message": "Bonjour Divyanshu,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+          "message": "Bonjour Divyanshu,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la transformation des processus bancaires m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         },
         {
           "contact_id": "BANK-175",
@@ -31514,7 +31579,13 @@
           "profile_url": "https://www.linkedin.com/in/mohamed-yakoubou-1334a3211/",
           "thread_id": "2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
           "idempotency_key": "BANK-175|linkedin|follow_up_1|2-NjJiOWU4MGUtZWE0OC00MTMzLWFlYzItMzU3NjlmMmE3ZTRlXzEwMA==",
-          "message": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+          "message": "Bonjour Mohamed,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         },
         {
           "contact_id": "BANK-235",
@@ -31523,7 +31594,13 @@
           "profile_url": "https://www.linkedin.com/in/sonia-imrek-371a6678/",
           "thread_id": "2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
           "idempotency_key": "BANK-235|linkedin|follow_up_1|2-NTdjYTZkMWYtMzRlZS00ZmE2LTliMDEtYmE4NmE3ZWZmOTA0XzEwMA==",
-          "message": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel"
+          "message": "Bonjour Sonia,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         },
         {
           "contact_id": "BANK-066",
@@ -31533,7 +31610,12 @@
           "thread_id": null,
           "idempotency_key_candidate": "BANK-066|linkedin|follow_up_1|EXACT_THREAD_TO_RESOLVE",
           "message": "Bonjour Yacine,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
-          "status": "DUE_THREAD_REVALIDATION_AND_TOOL_CONFIRMATION"
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         },
         {
           "contact_id": "BANK-144",
@@ -31543,7 +31625,12 @@
           "thread_id": null,
           "idempotency_key_candidate": "BANK-144|linkedin|follow_up_1|EXACT_THREAD_TO_RESOLVE",
           "message": "Bonjour Amos,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
-          "status": "DUE_THREAD_REVALIDATION_AND_TOOL_CONFIRMATION"
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         },
         {
           "contact_id": "BANK-052",
@@ -31553,7 +31640,12 @@
           "thread_id": null,
           "idempotency_key_candidate": "BANK-052|linkedin|follow_up_1|EXACT_THREAD_TO_RESOLVE",
           "message": "Bonjour Mouhamadou,\n\nJe me permets de revenir vers vous concernant mon précédent message. Votre activité autour de la donnée et le reporting de risque m’intéresse toujours. Si vous avez quinze minutes dans les prochains jours, je serais ravi d’échanger.\n\nBien cordialement,\nYann-Emmanuel",
-          "status": "DUE_THREAD_REVALIDATION_AND_TOOL_CONFIRMATION"
+          "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00",
+          "external_action_taken": false
         }
       ],
       "invitations": [
@@ -31565,11 +31657,11 @@
           "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
           "original_priority": 1,
           "idempotency_key": "BANK-295|linkedin|invitation|https://www.linkedin.com/in/yassine-e-26306a22/",
-          "live_revalidated_at": "2026-09-22T09:32:50.694+02:00",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
           "live_relation_signal": "SE_CONNECTER",
-          "deferred_at": "2026-09-22T09:32:50.694+02:00",
-          "cutoff_reason": "09_30_INVITATION_RECOVERY_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-          "next_allowed_at": "2026-09-22T12:30:00+02:00"
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00"
         },
         {
           "contact_id": "BANK-314",
@@ -31579,11 +31671,11 @@
           "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
           "original_priority": 2,
           "idempotency_key": "BANK-314|linkedin|invitation|https://www.linkedin.com/in/caroline-l-916688134/",
-          "live_revalidated_at": "2026-09-22T09:32:50.694+02:00",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
           "live_relation_signal": "SE_CONNECTER",
-          "deferred_at": "2026-09-22T09:32:50.694+02:00",
-          "cutoff_reason": "09_30_INVITATION_RECOVERY_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-          "next_allowed_at": "2026-09-22T12:30:00+02:00"
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00"
         },
         {
           "contact_id": "BANK-331",
@@ -31593,11 +31685,11 @@
           "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
           "original_priority": 3,
           "idempotency_key": "BANK-331|linkedin|invitation|https://www.linkedin.com/in/pierre-de-witte-39338376/",
-          "live_revalidated_at": "2026-09-22T09:32:50.694+02:00",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
           "live_relation_signal": "SE_CONNECTER",
-          "deferred_at": "2026-09-22T09:32:50.694+02:00",
-          "cutoff_reason": "09_30_INVITATION_RECOVERY_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-          "next_allowed_at": "2026-09-22T12:30:00+02:00"
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00"
         },
         {
           "contact_id": "BANK-337",
@@ -31607,11 +31699,11 @@
           "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
           "original_priority": 4,
           "idempotency_key": "BANK-337|linkedin|invitation|https://www.linkedin.com/in/alexandre-stoll-1a787445/",
-          "live_revalidated_at": "2026-09-22T09:32:50.694+02:00",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
           "live_relation_signal": "SE_CONNECTER",
-          "deferred_at": "2026-09-22T09:32:50.694+02:00",
-          "cutoff_reason": "09_30_INVITATION_RECOVERY_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-          "next_allowed_at": "2026-09-22T12:30:00+02:00"
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00"
         },
         {
           "contact_id": "BANK-343",
@@ -31621,11 +31713,11 @@
           "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
           "original_priority": 5,
           "idempotency_key": "BANK-343|linkedin|invitation|https://www.linkedin.com/in/cindy-klaiany-b6821a9a/",
-          "live_revalidated_at": "2026-09-22T09:32:50.694+02:00",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
           "live_relation_signal": "SE_CONNECTER",
-          "deferred_at": "2026-09-22T09:32:50.694+02:00",
-          "cutoff_reason": "09_30_INVITATION_RECOVERY_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-          "next_allowed_at": "2026-09-22T12:30:00+02:00"
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00"
         },
         {
           "contact_id": "BANK-352",
@@ -31635,11 +31727,11 @@
           "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
           "original_priority": 6,
           "idempotency_key": "BANK-352|linkedin|invitation|https://www.linkedin.com/in/farida-t-85517a219/",
-          "live_revalidated_at": "2026-09-22T09:32:50.694+02:00",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
           "live_relation_signal": "SE_CONNECTER",
-          "deferred_at": "2026-09-22T09:32:50.694+02:00",
-          "cutoff_reason": "09_30_INVITATION_RECOVERY_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-          "next_allowed_at": "2026-09-22T12:30:00+02:00"
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00"
         },
         {
           "contact_id": "BANK-358",
@@ -31649,11 +31741,11 @@
           "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
           "original_priority": 7,
           "idempotency_key": "BANK-358|linkedin|invitation|https://www.linkedin.com/in/gregory-boniface-428882106/",
-          "live_revalidated_at": "2026-09-22T09:32:50.694+02:00",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
           "live_relation_signal": "SE_CONNECTER",
-          "deferred_at": "2026-09-22T09:32:50.694+02:00",
-          "cutoff_reason": "09_30_INVITATION_RECOVERY_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-          "next_allowed_at": "2026-09-22T12:30:00+02:00"
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00"
         },
         {
           "contact_id": "BANK-362",
@@ -31663,11 +31755,11 @@
           "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
           "original_priority": 8,
           "idempotency_key": "BANK-362|linkedin|invitation|https://www.linkedin.com/in/ibrahima-dieye-b0933224b/",
-          "live_revalidated_at": "2026-09-22T09:32:50.694+02:00",
+          "live_revalidated_at": "2026-09-22T12:37:55.022+02:00",
           "live_relation_signal": "SE_CONNECTER",
-          "deferred_at": "2026-09-22T09:32:50.694+02:00",
-          "cutoff_reason": "09_30_INVITATION_RECOVERY_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-          "next_allowed_at": "2026-09-22T12:30:00+02:00"
+          "deferred_at": "2026-09-22T12:37:55.022+02:00",
+          "cutoff_reason": "12_30_BATCH_BLOCKED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+          "next_allowed_at": "2026-09-22T14:30:00+02:00"
         }
       ],
       "ambiguous_invitation_candidates": [
@@ -31723,7 +31815,7 @@
       "messages_typed": false,
       "send_buttons_clicked": false,
       "notification_status": "NOT_REPEATED_UNCHANGED_BLOCKER",
-      "last_live_revalidation_at": "2026-09-19T12:30:55+02:00"
+      "last_live_revalidation_at": "2026-09-22T12:37:55.022+02:00"
     },
     "invitation_campaign": {
       "status": "OPEN_UNTIL_ELIGIBLE_REGISTRY_STOCK_EXHAUSTED",
@@ -31742,9 +31834,9 @@
       "updated_at": "2026-09-18T13:20:00+02:00"
     },
     "invitation_batch_last_run": {
-      "batch_id": "LINKEDIN_20260922_0930",
-      "checked_at": "2026-09-22T09:32:50.694+02:00",
-      "slot": "09:30_INVITATION_RECOVERY",
+      "batch_id": "LINKEDIN_20260922_1230",
+      "checked_at": "2026-09-22T12:37:55.022+02:00",
+      "slot": "12:30_INVITATION_BATCH",
       "batch_window_started": true,
       "daily_cap": 50,
       "rolling_24h_cap": 50,
@@ -31756,7 +31848,7 @@
       "formula_status": "EXACT_FROM_SENT_MANAGER_NEWEST_VISIBLE_INVITATION_3_DAYS_OLD",
       "sent_confirmed": 0,
       "status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
-      "next_allowed_at": "2026-09-22T12:30:00+02:00",
+      "next_allowed_at": "2026-09-22T14:30:00+02:00",
       "candidate_contact_ids": [
         "BANK-295",
         "BANK-314",
@@ -31771,12 +31863,12 @@
       "sent_invitation_manager_pending_count": 262,
       "newest_visible_sent_invitation_age": "3_DAYS",
       "registry_rows_read": 500,
-      "periodic_reply_check_performed": false,
+      "periodic_reply_check_performed": true,
       "external_action_taken": false,
       "messages_typed": false,
       "send_buttons_clicked": false,
       "templates_modified": false,
-      "technical_recoveries": 0
+      "technical_recoveries": 1
     },
     "capability_blocker": {
       "classification": "BLOCKED_LINKEDIN_CAPABILITY",
@@ -53396,7 +53488,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-22T12:31:23+02:00",
+  "updated_at": "2026-09-22T12:37:55.022+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -56288,7 +56380,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-22T12:31:23+02:00",
+  "last_updated_at": "2026-09-22T12:37:55.022+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -57152,25 +57244,32 @@
     "persistence_commit": "c784840c483d68275dc92c139025028bae7c2bdd"
   },
   "linkedin_control_last": {
-    "checked_at": "2026-09-22T09:32:50.694+02:00",
-    "slot": "09:30_INVITATION_RECOVERY_BATCH",
-    "actual_mode": "INVITATION_RECOVERY_ONLY",
+    "checked_at": "2026-09-22T12:37:55.022+02:00",
+    "slot": "12:30_REPLY_CHECK_AND_OUTREACH_BATCH",
+    "actual_mode": "PERIODIC_REPLY_CHECK_PLUS_AUTHORIZED_OUTREACH_BATCH",
     "authenticated": true,
     "provider_read_performed": true,
-    "periodic_reply_check": false,
-    "general_inbox_scan_performed": false,
-    "outreach_messages_authorized": false,
+    "periodic_reply_check": true,
+    "general_inbox_scan_performed": true,
+    "unread_filter_checked": true,
+    "outreach_messages_authorized": true,
     "invitations_authorized": true,
-    "courtesy_authorized": false,
-    "campaign_reply_status": "NOT_CHECKED_IN_THIS_NON_PERIODIC_SLOT",
+    "courtesy_authorized": true,
+    "campaign_reply_status": "NO_NEW_CAMPAIGN_HUMAN_REPLY_IN_ACCESSIBLE_INBOX_AND_SEVEN_DUE_THREADS",
+    "new_campaign_human_replies": 0,
+    "new_campaign_acceptances": 0,
+    "new_courtesy_actions": 0,
+    "new_outside_campaign_events": 0,
+    "outside_campaign_event_unchanged": "GUILLAUME_TOURNIAIRE_AYOMI_ALREADY_NOTIFIED",
     "ooo_no_return_date_stops_active": [
       "BANK-317",
       "BANK-378",
       "BANK-134"
     ],
     "registry_unique_bank_ids_verified": 500,
-    "due_messages_carried_forward_unchanged": 12,
+    "due_messages_revalidated": 12,
     "due_invitations_revalidated": 8,
+    "message_formula_result": 12,
     "invitation_formula_result": 8,
     "sent_invitation_manager_pending_count": 262,
     "provider_confirmed_invitations_today": 0,
@@ -57178,10 +57277,13 @@
     "external_actions_taken": 0,
     "messages_sent_confirmed": 0,
     "invitations_sent_confirmed": 0,
-    "technical_recovery_attempts": 0,
-    "invitations_deferred_to": "2026-09-22T12:30:00+02:00",
+    "messages_typed": false,
+    "send_buttons_clicked": false,
+    "technical_recovery_attempts": 1,
+    "messages_deferred_to": "2026-09-22T14:30:00+02:00",
+    "invitations_deferred_to": "2026-09-22T14:30:00+02:00",
     "blocker_reason": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
-    "result": "INVITATION_RECOVERY_REVALIDATED_DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION"
+    "result": "REPLY_CHECK_COMPLETE_ACTION_STOCK_REVALIDATED_DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION"
   },
   "linkedin_reply_check_log": [
     {
@@ -57266,6 +57368,29 @@
         "BANK-134"
       ],
       "result": "CAMPAIGN_NO_NEW_REPLY_OUTSIDE_CAMPAIGN_HUMAN_MESSAGE_DETECTED_ACTIONS_AWAITING_CONFIRMATION"
+    },
+    {
+      "checked_at": "2026-09-22T12:37:55.022+02:00",
+      "slot": "12:30",
+      "authenticated": true,
+      "inbox_read": true,
+      "unread_campaign_replies": 0,
+      "new_campaign_human_replies": 0,
+      "outside_campaign_human_messages_new": 0,
+      "outside_campaign_event_unchanged": "GUILLAUME_TOURNIAIRE_ALREADY_NOTIFIED",
+      "new_in_registry_acceptances": 0,
+      "out_of_registry_connections_excluded": [],
+      "due_messages_revalidated": 12,
+      "due_invitations_revalidated": 8,
+      "courtesies_sent": 0,
+      "outreach_sent": 0,
+      "ooo_no_return_date_stops_active": [
+        "BANK-317",
+        "BANK-378",
+        "BANK-134"
+      ],
+      "technical_recovery_attempts": 1,
+      "result": "NO_NEW_CAMPAIGN_EVENT_ACTIONS_AWAITING_CONFIRMATION"
     }
   ],
   "linkedin_outside_campaign_events": [
