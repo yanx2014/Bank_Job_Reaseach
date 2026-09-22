@@ -42310,13 +42310,13 @@
       "contact_id": "BANK-087",
       "due_at": "2026-09-22T12:47:34+02:00",
       "email": "maxime.porquez@bnpparibas.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-087|gmail|follow_up_2|1a0a98b6126112a9|maxime.porquez@bnpparibas.com",
       "name": "Maxime Porquez",
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b420fca874181",
       "source_sent_at": "2026-09-18T12:47:34+02:00",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a98b6126112a9",
       "variable2": "Maxime",
@@ -42326,15 +42326,16 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T12:47:38+02:00",
       "provider_reconciliation": {
-        "checked_at": "2026-09-22T12:48:20+02:00",
+        "checked_at": "2026-09-22T12:51:28.000+02:00",
         "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true,
+        "sent_folder_recheck_required_before_send": false,
         "gmail_thread_revalidated": true,
         "outlook_cross_box_matches": 0,
         "linkedin_sequence_absent_in_state": true,
         "recipient_external_verified": true,
-        "recipient_self_address_guard_passed": true
+        "recipient_self_address_guard_passed": true,
+        "sent_folder_confirmed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
@@ -42346,7 +42347,10 @@
       "reserved_at": "2026-09-22T12:48:20+02:00",
       "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260922_1230",
-      "revalidated_at": "2026-09-22T12:48:20+02:00"
+      "revalidated_at": "2026-09-22T12:48:20+02:00",
+      "sent_at": "2026-09-22T12:51:28.000+02:00",
+      "sent_message_id": "1a0c8bdf90cb69cd",
+      "sent_folder_confirmed": true
     },
     {
       "channel": "gmail",
@@ -53648,7 +53652,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-22T12:51:13.000+02:00",
+  "updated_at": "2026-09-22T12:51:28.000+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -56566,6 +56570,21 @@
       "sent_folder_confirmed": true,
       "recipient_self_address_guard_passed": true,
       "batch_id": "EMAIL_FOLLOWUPS_20260922_1230"
+    },
+    {
+      "contact_id": "BANK-087",
+      "channel": "gmail",
+      "sequence_step": "follow_up_2",
+      "status": "SENT_CONFIRMED",
+      "idempotency_key": "BANK-087|gmail|follow_up_2|1a0a98b6126112a9|maxime.porquez@bnpparibas.com",
+      "email": "maxime.porquez@bnpparibas.com",
+      "thread_id": "1a0a98b6126112a9",
+      "source_message_id": "1a0b420fca874181",
+      "sent_message_id": "1a0c8bdf90cb69cd",
+      "sent_at": "2026-09-22T12:51:28.000+02:00",
+      "sent_folder_confirmed": true,
+      "recipient_self_address_guard_passed": true,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_1230"
     }
   ],
   "email_followup_batch_last_run": {
@@ -56690,7 +56709,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-22T12:51:13.000+02:00",
+  "last_updated_at": "2026-09-22T12:51:28.000+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -56709,19 +56728,19 @@
     },
     "2026-09-22": {
       "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
-      "confirmed_total": 38,
-      "gmail_confirmed": 38,
+      "confirmed_total": 39,
+      "gmail_confirmed": 39,
       "outlook_confirmed": 0,
       "refusal_thank_you_confirmed": 2,
       "follow_up_1_confirmed": 0,
       "manual_request_followups_confirmed": 0,
-      "follow_up_2_confirmed": 36,
+      "follow_up_2_confirmed": 37,
       "initial_emails_confirmed": 0,
-      "functional_outreach_confirmed": 36,
+      "functional_outreach_confirmed": 37,
       "courtesy_outside_quota_confirmed": 2,
       "daily_functional_capacity": 100,
       "started_at": "2026-09-22T08:45:01+02:00",
-      "last_confirmed_at": "2026-09-22T12:51:13.000+02:00"
+      "last_confirmed_at": "2026-09-22T12:51:28.000+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -56732,7 +56751,7 @@
     "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 12,
-    "confirmed_count": 10,
+    "confirmed_count": 11,
     "candidate_keys": [
       "BANK-067|gmail|follow_up_2|1a0a980d79914a50|yasrine_eljani@bnpparibas.com",
       "BANK-068|gmail|follow_up_2|1a0a9811287a60f2|anne_viole@bnpparibas.com",
@@ -56834,10 +56853,18 @@
         "kind": "follow_up_2",
         "message_id": "1a0c8bdbf66c3b2a",
         "sent_at": "2026-09-22T12:51:13.000+02:00"
+      },
+      {
+        "id": "BANK-087",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_2",
+        "message_id": "1a0c8bdf90cb69cd",
+        "sent_at": "2026-09-22T12:51:28.000+02:00"
       }
     ],
-    "external_messages_sent": 10,
-    "recipient_guard_passed_count": 10,
+    "external_messages_sent": 11,
+    "recipient_guard_passed_count": 11,
     "ooo_no_return_date_excluded_count": 0,
     "classification_only": false,
     "initial_emails_sent": 0,
