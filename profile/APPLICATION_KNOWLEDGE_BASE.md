@@ -167,3 +167,20 @@ Use the complete filter set below for each of the five country searches. Do not 
 - For `MATCH_EXISTING`, resume or review the saved record; never create a duplicate row.
 - Record every screened offer immediately, including eligible, ineligible, blocked and out-of-scope decisions. Update the same record after each application-state change.
 - Run `python scripts/job_registry.py validate` before committing registry changes.
+
+## KPMG SuccessFactors mappings
+
+Verified on 2026-09-22 for KPMG Luxembourg application 1966:
+
+- Salutation: `Mr.`
+- Phone country code: `FRA (+33)`; enter the national mobile number without the leading zero.
+- Country/Region: `France`; City: `Nanterre`; Citizenship: `France`; Country/Region of Residence: `France`.
+- University question: `Other`. ECE Paris was absent after reviewing all 61 predefined university options.
+- Other jobs to keep if employed by KPMG Luxembourg: `No` for the October 2026 start, because the verified independent role ends in September 2026.
+- Regulator, government entity or elected official: `No`.
+- Legal right to work in Luxembourg without sponsorship: `Yes (I'm an EU National / I hold a valid work permit in Luxembourg)`.
+- Optional KPMG job and career notifications: both disabled.
+- English CV uploaded: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`.
+- Data privacy statement: accepted.
+- Optional street, house number, postal box, postal code and date of birth remain blank because they are not verified.
+- Never store the KPMG password or verification codes in this repository.
