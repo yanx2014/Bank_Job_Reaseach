@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-22T00:34:04.798+02:00",
-  "reconciliation_status": "PARTIAL_RECONCILIATION_00_30_REPLY_CHECK_COMPLETE_NO_NEW_CAMPAIGN_REPLY",
+  "as_of": "2026-09-22T04:32:32.379+02:00",
+  "reconciliation_status": "PARTIAL_RECONCILIATION_04_30_REPLY_CHECK_COMPLETE_NO_NEW_CAMPAIGN_REPLY",
   "linkedin": {
     "due_fu1": [
       {
@@ -447,8 +447,8 @@
       "already_connected": 1,
       "provider_blocked": 1,
       "ambiguous_excluded": 4,
-      "status": "PARTIAL_RECONCILIATION_DYNAMIC_PROVIDER_COVERAGE_INCOMPLETE_00_30_DELTA_CHECK_COMPLETE",
-      "checked_at": "2026-09-22T00:34:04.798+02:00",
+      "status": "PARTIAL_RECONCILIATION_DYNAMIC_PROVIDER_COVERAGE_INCOMPLETE_04_30_DELTA_CHECK_COMPLETE",
+      "checked_at": "2026-09-22T04:32:32.379+02:00",
       "registry_static_classification_complete": 500,
       "registry_blank_email_status": 0,
       "registry_blank_send_status": 0,
@@ -459,7 +459,7 @@
       "due_openings_revalidated_this_control": 5,
       "invitation_candidates_expected": 8,
       "invitation_candidates_revalidated_this_control": 8,
-      "provider_inbox_pages_read": 5,
+      "provider_inbox_pages_read": 6,
       "resume_from": "2026-09-22T08:30:00+02:00",
       "out_of_registry_connections_excluded": 3,
       "out_of_registry_connection_names": [
@@ -504,10 +504,10 @@
       "status": "DEFERRED_TO_NEXT_ALLOWED_SLOT_AWAITING_REQUIRED_TOOL_CONFIRMATION"
     },
     "current_control": {
-      "checked_at": "2026-09-22T00:34:04.798+02:00",
-      "scheduled_slot": "00:30",
-      "actual_mode": "00_30_PERIODIC_REPLY_CHECK_ONLY_STRICT_NO_SEND",
-      "slot": "00:30_REPLY_CHECK_STRICT_NO_SEND",
+      "checked_at": "2026-09-22T04:32:32.379+02:00",
+      "scheduled_slot": "04:30",
+      "actual_mode": "04_30_PERIODIC_REPLY_CHECK_ONLY_STRICT_NO_SEND",
+      "slot": "04:30_REPLY_CHECK_STRICT_NO_SEND",
       "mode": "PERIODIC_REPLY_CHECK_ONLY",
       "authenticated": true,
       "provider_read_performed": true,
@@ -539,7 +539,7 @@
       "blocker_reason": null,
       "technical_recovery_attempts": 1,
       "status": "CONTROL_COMPLETE_NO_NEW_CAMPAIGN_REPLY_OR_IN_REGISTRY_ACCEPTANCE",
-      "evidence_scope": "Authenticated LinkedIn inbox, unread filter, recent conversation list and recent connections were read after recovering the existing authenticated tab. No unread campaign conversation and no new in-registry connection appeared since the prior control. The three undated out-of-office stops remain active. This 00:30 control was strictly no-send; no message, invitation or courtesy was typed or sent."
+      "evidence_scope": "Authenticated LinkedIn inbox, unread filter, recent conversation list and recent connections were read. No unread campaign conversation and no new in-registry connection appeared since the prior control. The three undated out-of-office stops remain active. This 04:30 control was strictly no-send; no message, invitation or courtesy was typed or sent."
     },
     "batch_0830": {
       "slot": "08:30",
