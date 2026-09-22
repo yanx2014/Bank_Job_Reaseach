@@ -90,6 +90,15 @@ It does not yet control a live browser or authenticate to an ATS.
 - Test CAPTCHA, MFA, lockout and unexpected-question handoff behavior.
 - Enable final submission only through short-lived, one-use approval.
 
+### Phase 6
+
+- Schedule the five country queues using fresh result counts and process the
+  smallest queue first.
+- Add monitoring, recovery and reconciliation for interrupted application runs.
+- Close completed offer and ATS tabs while retaining only active search results
+  and applications.
+- Export sanitized application outcomes back to the GitHub audit registry.
+
 Full automatic application is not available after Phase 3. At that point, supported
 forms can be prepared automatically, but authentication and verification still need
 Phases 4 and 5. CAPTCHA and MFA will always require user handoff.
