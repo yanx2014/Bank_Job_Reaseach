@@ -56691,14 +56691,18 @@
     "persistence_commit": "c784840c483d68275dc92c139025028bae7c2bdd"
   },
   "linkedin_control_last": {
-    "checked_at": "2026-09-22T04:32:32.379+02:00",
-    "slot": "04:30_REPLY_CHECK_STRICT_NO_SEND",
+    "checked_at": "2026-09-22T08:36:27.470+02:00",
+    "slot": "08:30_REPLY_CHECK_AND_OUTREACH_BATCH",
     "authenticated": true,
     "provider_read_performed": true,
     "periodic_reply_check": true,
-    "outreach_authorized": false,
-    "courtesy_authorized": false,
+    "outreach_authorized": true,
+    "courtesy_authorized": true,
     "new_linkedin_human_replies": 0,
+    "outside_campaign_human_messages": 1,
+    "outside_campaign_sender_names": [
+      "Guillaume Tourniaire"
+    ],
     "new_in_registry_acceptances": 0,
     "new_out_of_registry_connections_excluded": 0,
     "new_out_of_registry_connection_names": [],
@@ -56707,12 +56711,22 @@
       "BANK-378",
       "BANK-134"
     ],
-    "due_messages_carried_forward": 12,
-    "due_invitations_carried_forward": 8,
+    "registry_unique_bank_ids_verified": 500,
+    "due_messages_revalidated": 12,
+    "due_invitations_revalidated": 8,
+    "message_formula_result": 12,
+    "invitation_formula_result": 8,
+    "sent_invitation_manager_pending_count": 262,
+    "provider_confirmed_invitations_today": 0,
+    "provider_confirmed_invitations_rolling_24h": 0,
     "external_actions_taken": 0,
+    "messages_sent_confirmed": 0,
+    "invitations_sent_confirmed": 0,
     "technical_recovery_attempts": 1,
-    "carryover_to": "2026-09-22T08:30:00+02:00",
-    "result": "CONTROL_COMPLETE_NO_NEW_CAMPAIGN_REPLY_OR_IN_REGISTRY_ACCEPTANCE"
+    "messages_deferred_to": "2026-09-22T12:30:00+02:00",
+    "invitations_deferred_to": "2026-09-22T09:30:00+02:00",
+    "blocker_reason": "AWAITING_REQUIRED_TOOL_CONFIRMATION",
+    "result": "REVALIDATED_ACTION_STOCK_DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION"
   },
   "linkedin_reply_check_log": [
     {
@@ -56774,6 +56788,43 @@
         "BANK-134"
       ],
       "result": "NO_NEW_CAMPAIGN_EVENT"
+    },
+    {
+      "checked_at": "2026-09-22T08:36:27.470+02:00",
+      "slot": "08:30",
+      "authenticated": true,
+      "inbox_read": true,
+      "unread_campaign_replies": 0,
+      "outside_campaign_human_messages": 1,
+      "outside_campaign_sender_names": [
+        "Guillaume Tourniaire"
+      ],
+      "new_in_registry_acceptances": 0,
+      "out_of_registry_connections_excluded": [],
+      "due_messages_revalidated": 12,
+      "due_invitations_revalidated": 8,
+      "courtesies_sent": 0,
+      "outreach_sent": 0,
+      "ooo_no_return_date_stops_active": [
+        "BANK-317",
+        "BANK-378",
+        "BANK-134"
+      ],
+      "result": "CAMPAIGN_NO_NEW_REPLY_OUTSIDE_CAMPAIGN_HUMAN_MESSAGE_DETECTED_ACTIONS_AWAITING_CONFIRMATION"
+    }
+  ],
+  "linkedin_outside_campaign_events": [
+    {
+      "event_key": "linkedin|outside_campaign_human_message|guillaume_tourniaire|2026-09-22T07:14:00+02:00",
+      "observed_at": "2026-09-22T08:36:27.470+02:00",
+      "received_at": "2026-09-22T07:14:00+02:00",
+      "sender": "Guillaume Tourniaire",
+      "campaign_registry_match": false,
+      "classification": "OUTSIDE_CAMPAIGN_HUMAN_MESSAGE_MANUAL_ONLY",
+      "summary": "Potential TechNfirms investment outreach; sender asks for a phone number to discuss.",
+      "campaign_sequence_effect": "NONE",
+      "automated_reply_sent": false,
+      "manual_attention_required": true
     }
   ]
 }
