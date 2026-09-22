@@ -1124,43 +1124,16 @@
     "sent_folder_confirmed": true
   },
   "email_followups_last_check": {
-    "checked_at": "2026-09-19T08:21:27+02:00",
-    "policy_amendment": "FOLLOWUP_EXECUTION_2026_09_17",
-    "reconciliation": {
-      "gmail_inbox_and_sent_checked": true,
-      "outlook_inbox_and_sent_checked": true,
-      "provider_pagination_complete": true,
-      "new_inbox_messages_after_cursors": 1,
-      "new_sent_messages_after_cursors": 0,
-      "new_outside_campaign_messages": 1,
-      "associated_linkedin_sequences_checked": false,
-      "linkedin_check_reason": "No email send is authorized on Saturday; live cross-channel revalidation remains mandatory before Monday send."
-    },
-    "due_followups": {
-      "gmail": 0,
-      "outlook": 0,
-      "total": 0
-    },
-    "deferred_to_next_business_batch": {
-      "follow_up_2": 6,
-      "refusal_thank_you": 3,
-      "total": 9
-    },
-    "pending_manual_request_followups": 0,
-    "sent": {
-      "refusal_thank_you": 0,
-      "manual_request_followup": 0,
-      "follow_up_1": 0,
-      "follow_up_2": 0
-    },
-    "external_messages_sent": 0,
-    "next_authorized_batch": "2026-09-21T08:30:00+02:00",
-    "result": "WEEKEND_READ_CLASSIFY_AND_DEFER_NO_OUTBOUND",
-    "blockers": [],
-    "reconciliation_mode": "FULL_LEDGER_PLUS_PROVIDER_DELTAS",
-    "registry_coverage": "500/500",
-    "corrective_fu1_omissions_added": 95,
-    "due_actions_deferred_to_next_business_batch": 101
+    "checked_at": "2026-09-22T09:03:52+02:00",
+    "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
+    "due_actions_found": 28,
+    "confirmed_sent": 28,
+    "courtesies": 2,
+    "follow_up_2": 26,
+    "next_due_at": "2026-09-22T11:16:43+02:00",
+    "next_authorized_batch": "2026-09-22T12:30:00+02:00",
+    "recipient_guard": "PASSED_ALL_28_EXTERNAL_RECIPIENTS",
+    "model_changes": 0
   },
   "email_initial_automations": {
     "active_through": "2026-09-17T17:30:00+02:00",
@@ -53408,7 +53381,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-22T09:03:52.000+02:00",
+  "updated_at": "2026-09-22T09:03:52+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -56179,49 +56152,36 @@
     }
   ],
   "email_followup_batch_last_run": {
-    "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
-    "slot": "12:30",
-    "completed_at": "2026-09-21T13:13:08+02:00",
+    "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+    "slot": "08:30",
+    "completed_at": "2026-09-22T09:03:52+02:00",
     "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
     "classification": "OUTREACH_EMAIL_BATCH",
-    "confirmed_count": 38,
-    "confirmed_before_guard_resume": 8,
-    "confirmed_after_guard_resume": 30,
-    "gmail_confirmed_after_guard_resume": 30,
-    "outlook_confirmed_after_guard_resume": 0,
-    "follow_up_1_confirmed_after_guard_resume": 24,
-    "follow_up_2_confirmed_after_guard_resume": 6,
-    "recipient_guard_passed_count": 30,
-    "self_recipient_blocked_count": 95,
-    "permanent_bounces_processed": [
-      "BANK-306",
-      "BANK-313",
-      "BANK-250"
-    ],
-    "linkedin_thread_deferred": [
-      "BANK-112",
-      "BANK-175"
-    ],
-    "daily_functional_confirmed": 84,
-    "daily_capacity_remaining": 16,
+    "confirmed_count": 28,
+    "gmail_confirmed": 28,
+    "outlook_confirmed": 0,
+    "refusal_thank_you_confirmed": 2,
+    "follow_up_1_confirmed": 0,
+    "follow_up_2_confirmed": 26,
+    "manual_request_followups_confirmed": 0,
+    "recipient_guard_passed_count": 28,
+    "self_recipient_blocked_count": 0,
+    "ooo_no_return_date_excluded_count": 0,
+    "daily_functional_confirmed": 26,
+    "daily_capacity_remaining": 74,
     "eligible_stock_remaining": 0,
-    "external_messages_sent": 30,
+    "batch_capacity_deficit": 22,
+    "external_messages_sent": 28,
+    "initial_emails_sent": 0,
     "model_changes": 0,
-    "post_send_reconciliation": {
-      "checked_at": "2026-09-21T13:18:00+02:00",
-      "gmail_inbox_messages_examined": 2,
-      "campaign_human_replies": 0,
-      "new_bounces": 0,
-      "outside_campaign": 2,
-      "outside_campaign_message_ids": [
-        "1a0c3a73d97ceb2c",
-        "1a0c3a6b115dd3d4"
-      ],
-      "gmail_sent_confirmed_individually": 30,
-      "outlook_send_attempts": 0
+    "next_due_at": "2026-09-22T11:16:43+02:00",
+    "next_authorized_batch": "2026-09-22T12:30:00+02:00",
+    "provider_reconciliation": {
+      "gmail_threads": 28,
+      "outlook_cross_box_matches": 0,
+      "linkedin_sequences_absent": 28,
+      "technical_recoveries": 2
     },
-    "projection_commit": "bb0f38463967739bd5df28461c09e8e74638e470",
-    "reservation_commit": "e1bd09e45c9e2c13eca4bd1b5693bb1942f8edef",
     "final_state_status": "PERSISTED"
   },
   "campaign_deadline_scope": "INITIAL_EMAIL_ONLY",
@@ -56311,7 +56271,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-22T09:03:52.000+02:00",
+  "last_updated_at": "2026-09-22T09:03:52+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -56350,7 +56310,7 @@
     "started_at": "2026-09-22T08:45:01+02:00",
     "slot": "08:30",
     "timezone": "Europe/Paris",
-    "status": "IN_PROGRESS",
+    "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
     "batch_capacity": 50,
     "reserved_count": 28,
     "confirmed_count": 28,
@@ -56626,7 +56586,13 @@
     "refusal_thank_you_reserved": 2,
     "follow_up_2_reserved": 26,
     "follow_up_1_reserved": 0,
-    "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21"
+    "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21",
+    "completed_at": "2026-09-22T09:03:52+02:00",
+    "eligible_stock_remaining": 0,
+    "batch_capacity_deficit": 22,
+    "next_due_at": "2026-09-22T11:16:43+02:00",
+    "next_authorized_batch": "2026-09-22T12:30:00+02:00",
+    "daily_functional_remaining": 74
   },
   "ooo_no_return_date_stops": [
     {
