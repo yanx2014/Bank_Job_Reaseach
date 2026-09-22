@@ -42584,13 +42584,13 @@
       "contact_id": "BANK-097",
       "due_at": "2026-09-22T12:50:12+02:00",
       "email": "sophie.testelin@bnpparibas.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-097|gmail|follow_up_2|1a0a98f7f1bf2854|sophie.testelin@bnpparibas.com",
       "name": "Sophie Testelin",
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b423633b566b9",
       "source_sent_at": "2026-09-18T12:50:12+02:00",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a98f7f1bf2854",
       "variable2": "Sophie",
@@ -42600,14 +42600,15 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T12:50:15+02:00",
       "provider_reconciliation": {
-        "checked_at": "2026-09-22T12:52:00+02:00",
+        "checked_at": "2026-09-22T12:57:24.000+02:00",
         "human_reply_found": false,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true,
-        "gmail_thread_message_count": 2,
-        "latest_message_id": "1a0b423633b566b9",
+        "gmail_thread_message_count": 3,
+        "latest_message_id": "1a0c8c369f3325ff",
         "outlook_cross_box_matches": 0,
-        "linkedin_sequence_absent": true
+        "linkedin_sequence_absent": true,
+        "sent_folder_confirmed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
@@ -42617,7 +42618,11 @@
       },
       "reserved_at": "2026-09-22T12:52:00+02:00",
       "batch_id": "EMAIL_FOLLOWUPS_20260922_1230",
-      "recipient_self_address_guard_passed": true
+      "recipient_self_address_guard_passed": true,
+      "sent_message_id": "1a0c8c369f3325ff",
+      "sent_at": "2026-09-22T12:57:24.000+02:00",
+      "sent_folder_confirmed": true,
+      "confirmed_at": "2026-09-22T12:57:24.000+02:00"
     },
     {
       "channel": "gmail",
@@ -53732,7 +53737,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-22T12:57:09.000+02:00",
+  "updated_at": "2026-09-22T12:57:24.000+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -56740,6 +56745,21 @@
       "sent_folder_confirmed": true,
       "recipient_self_address_guard_passed": true,
       "batch_id": "EMAIL_FOLLOWUPS_20260922_1230"
+    },
+    {
+      "contact_id": "BANK-097",
+      "channel": "gmail",
+      "sequence_step": "follow_up_2",
+      "status": "SENT_CONFIRMED",
+      "idempotency_key": "BANK-097|gmail|follow_up_2|1a0a98f7f1bf2854|sophie.testelin@bnpparibas.com",
+      "email": "sophie.testelin@bnpparibas.com",
+      "thread_id": "1a0a98f7f1bf2854",
+      "source_message_id": "1a0b423633b566b9",
+      "sent_message_id": "1a0c8c369f3325ff",
+      "sent_at": "2026-09-22T12:57:24.000+02:00",
+      "sent_folder_confirmed": true,
+      "recipient_self_address_guard_passed": true,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_1230"
     }
   ],
   "email_followup_batch_last_run": {
@@ -56883,19 +56903,19 @@
     },
     "2026-09-22": {
       "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
-      "confirmed_total": 44,
-      "gmail_confirmed": 44,
+      "confirmed_total": 45,
+      "gmail_confirmed": 45,
       "outlook_confirmed": 0,
       "refusal_thank_you_confirmed": 2,
       "follow_up_1_confirmed": 0,
       "manual_request_followups_confirmed": 0,
-      "follow_up_2_confirmed": 42,
+      "follow_up_2_confirmed": 43,
       "initial_emails_confirmed": 0,
-      "functional_outreach_confirmed": 42,
+      "functional_outreach_confirmed": 43,
       "courtesy_outside_quota_confirmed": 2,
       "daily_functional_capacity": 100,
       "started_at": "2026-09-22T08:45:01+02:00",
-      "last_confirmed_at": "2026-09-22T12:57:09.000+02:00"
+      "last_confirmed_at": "2026-09-22T12:57:24.000+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -56906,7 +56926,7 @@
     "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 20,
-    "confirmed_count": 16,
+    "confirmed_count": 17,
     "candidate_keys": [
       "BANK-067|gmail|follow_up_2|1a0a980d79914a50|yasrine_eljani@bnpparibas.com",
       "BANK-068|gmail|follow_up_2|1a0a9811287a60f2|anne_viole@bnpparibas.com",
@@ -57064,10 +57084,18 @@
         "kind": "follow_up_2",
         "message_id": "1a0c8c32e92eecbb",
         "sent_at": "2026-09-22T12:57:09.000+02:00"
+      },
+      {
+        "id": "BANK-097",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_2",
+        "message_id": "1a0c8c369f3325ff",
+        "sent_at": "2026-09-22T12:57:24.000+02:00"
       }
     ],
-    "external_messages_sent": 16,
-    "recipient_guard_passed_count": 16,
+    "external_messages_sent": 17,
+    "recipient_guard_passed_count": 17,
     "ooo_no_return_date_excluded_count": 0,
     "classification_only": false,
     "initial_emails_sent": 0,
