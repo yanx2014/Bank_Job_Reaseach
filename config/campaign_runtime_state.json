@@ -52747,7 +52747,7 @@
       "deferred_to": "2026-09-22T08:30:00+02:00",
       "cutoff_reason": "DAILY_CLOSURE_NON_EXECUTOR_SLOT",
       "original_priority": "refusal_thanks",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "first_name": "Giovanni",
       "idempotency_key": "BANK-042|email|refusal_thanks|1a09f62edca8fabf",
       "mailbox": "gmail",
@@ -52774,7 +52774,7 @@
       "requires_full_thread_revalidation_before_send": true,
       "sequence_step": "refusal_thanks",
       "source_message_id": "1a0c2b9180e959e1",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "subject": "RE: [EXTERNAL] Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Giovanni,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
@@ -52782,7 +52782,10 @@
       "reserved_at": "2026-09-22T08:45:01+02:00",
       "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
-      "revalidated_at": "2026-09-22T08:45:01+02:00"
+      "revalidated_at": "2026-09-22T08:45:01+02:00",
+      "sent_at": "2026-09-22T08:48:19+02:00",
+      "sent_message_id": "1a0c7df5ebb21a88",
+      "sent_folder_confirmed": true
     },
     {
       "channel": "email",
@@ -55406,6 +55409,21 @@
       "cancelled_action": "follow_up_2",
       "next_followup_at": null,
       "external_messages_sent": 0
+    },
+    {
+      "contact_id": "BANK-042",
+      "channel": "gmail",
+      "sequence_step": "refusal_thanks",
+      "status": "SENT_CONFIRMED",
+      "idempotency_key": "BANK-042|email|refusal_thanks|1a09f62edca8fabf",
+      "email": "giovanni.cariello@bnpparibas.com",
+      "thread_id": "1a09f62edca8fabf",
+      "source_message_id": "1a0c2b9180e959e1",
+      "sent_message_id": "1a0c7df5ebb21a88",
+      "sent_at": "2026-09-22T08:48:19+02:00",
+      "sent_folder_confirmed": true,
+      "recipient_self_address_guard_passed": true,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830"
     }
   ],
   "email_followup_batch_last_run": {
@@ -55560,18 +55578,19 @@
     },
     "2026-09-22": {
       "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
-      "confirmed_total": 0,
-      "gmail_confirmed": 0,
+      "confirmed_total": 1,
+      "gmail_confirmed": 1,
       "outlook_confirmed": 0,
-      "refusal_thank_you_confirmed": 0,
+      "refusal_thank_you_confirmed": 1,
       "follow_up_1_confirmed": 0,
       "manual_request_followups_confirmed": 0,
       "follow_up_2_confirmed": 0,
       "initial_emails_confirmed": 0,
       "functional_outreach_confirmed": 0,
-      "courtesy_outside_quota_confirmed": 0,
+      "courtesy_outside_quota_confirmed": 1,
       "daily_functional_capacity": 100,
-      "started_at": "2026-09-22T08:45:01+02:00"
+      "started_at": "2026-09-22T08:45:01+02:00",
+      "last_confirmed_at": "2026-09-22T08:48:19+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -55579,10 +55598,10 @@
     "started_at": "2026-09-22T08:45:01+02:00",
     "slot": "08:30",
     "timezone": "Europe/Paris",
-    "status": "RESERVED_READY_TO_SEND",
+    "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 4,
-    "confirmed_count": 0,
+    "confirmed_count": 1,
     "candidate_keys": [
       "BANK-042|email|refusal_thanks|1a09f62edca8fabf",
       "BANK-055|email|refusal_thanks|1a0a974f4c0d0632",
@@ -55596,8 +55615,17 @@
       "checked_at": "2026-09-22T08:45:01+02:00",
       "technical_recoveries": 0
     },
-    "results": [],
-    "external_messages_sent": 0,
+    "results": [
+      {
+        "id": "BANK-042",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "refusal_thanks",
+        "message_id": "1a0c7df5ebb21a88",
+        "sent_at": "2026-09-22T08:48:19+02:00"
+      }
+    ],
+    "external_messages_sent": 1,
     "recipient_guard_passed_count": 4,
     "ooo_no_return_date_excluded_count": 0,
     "classification_only": false,
