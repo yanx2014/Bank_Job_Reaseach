@@ -16,12 +16,22 @@ La présente version courte remplace toute ancienne structure ajoutant un paragr
 - Une formule d'appel, exactement trois paragraphes courts, puis une formule de clôture.
 - Langue identique à celle de l'offre.
 - Pas d'en-tête de lettre, pas d'adresse postale, pas de longue formule de politesse.
+- Appliquer la méthode France Travail adaptée au format court : entreprise, profil, invitation.
 
-## 1. Entreprise et intérêt précis
+## 1. Entreprise et raison de postuler
 
-Commencer par expliquer pourquoi Yann-Emmanuel souhaite rejoindre l'entreprise ou l'entité. Utiliser un élément précis et vérifié de l'offre ou du contexte de l'entreprise, puis le relier naturellement au domaine concerné.
+Le premier paragraphe doit parler **majoritairement de l'entreprise ou de l'entité** et justifier clairement pourquoi Yann-Emmanuel souhaite la rejoindre.
 
-L'intitulé ou la référence de l'offre peut être cité si cela améliore la clarté, mais ne doit pas alourdir le message.
+Utiliser un ou deux éléments précis et vérifiés sur :
+- son activité ou son positionnement ;
+- sa stratégie ou un projet structurant ;
+- son actualité ;
+- son organisation ;
+- ses valeurs lorsqu'elles sont démontrées par des actions concrètes.
+
+Expliquer ensuite pourquoi ces éléments rendent l'entreprise attractive pour Yann-Emmanuel. Le lien avec l'offre, le métier ou le domaine visé doit rester bref.
+
+Ne pas transformer ce paragraphe en résumé du poste. Ne pas énumérer les missions et ne pas consacrer la majorité du texte à dire qu'elles sont intéressantes. L'intitulé ou la référence peut être cité si nécessaire, mais l'entreprise doit rester le sujet principal.
 
 ## 2. Profil et expérience pertinente
 
@@ -39,12 +49,12 @@ Ne pas ajouter avant cette invitation un paragraphe distinct détaillant :
 - les technologies ou compétences qu'il souhaite approfondir ;
 - une nouvelle liste de qualités ou d'outils.
 
-Ne pas réintroduire ce contenu supprimé en l'intégrant artificiellement dans la phrase finale. La personnalisation liée aux missions doit être portée par les deux premiers paragraphes.
+Ne pas réintroduire ce contenu supprimé en l'intégrant artificiellement dans la phrase finale.
 
 ## Sources
 
-1. offre officielle complète ;
-2. site officiel de l'entreprise si un contexte est nécessaire ;
+1. site officiel de l'entreprise ou de l'entité pour le premier paragraphe ;
+2. offre officielle complète pour comprendre le besoin et choisir la preuve ;
 3. CV et preuves validés.
 
 ## Règles de rédaction
@@ -56,14 +66,17 @@ Ne pas réintroduire ce contenu supprimé en l'intégrant artificiellement dans 
 - rester crédible pour un profil junior ;
 - ne jamais inventer une compétence, une mesure, une expérience bancaire ou une responsabilité ;
 - supprimer tous les placeholders ;
-- conserver la logique courte même si l'offre contient de nombreuses missions.
+- conserver la logique courte même si l'offre contient de nombreuses missions ;
+- vérifier que le premier paragraphe pourrait difficilement être envoyé à une autre entreprise en changeant seulement son nom.
 
 ## Contrôle final
 
 - 100 à 140 mots pour le corps ;
 - exactement trois paragraphes : entreprise, profil, invitation ;
-- entreprise et contexte exacts ;
-- une preuve réelle reliée au besoin ;
+- premier paragraphe majoritairement consacré à l'entreprise et à la raison de la rejoindre ;
+- un ou deux faits d'entreprise précis, vérifiés et non génériques ;
+- lien avec l'offre bref, sans résumé des missions ;
+- une preuve réelle reliée au besoin dans le deuxième paragraphe ;
 - invitation à l'entretien concise ;
 - aucun paragraphe autonome de contribution future ou de compétences à développer ;
 - aucune confusion avec le message de prospection ;
