@@ -31865,7 +31865,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-22T10:04:19+02:00",
+    "checked_at": "2026-09-22T11:14:47+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
@@ -33042,7 +33042,7 @@
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-22T10:04:19+02:00",
+    "checked_at": "2026-09-22T11:14:47+02:00",
     "cursor_received_at": "2026-09-22T06:24:17Z",
     "messages_after_cursor": 0,
     "human_replies": 0,
@@ -34009,7 +34009,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-22T10:04:19+02:00",
+    "checked_at": "2026-09-22T11:14:47+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -34024,7 +34024,7 @@
     "provider_rows_returned": 0,
     "provider_page_crossed_previous_cursor": false,
     "result": "NO_NEW_SENT_MESSAGES_CURSOR_UNCHANGED",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260922_100419"
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260922_111447"
   },
   "pending_email2_fallbacks": [
     {
@@ -53396,7 +53396,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-22T10:04:19+02:00",
+  "updated_at": "2026-09-22T11:14:47+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -56288,7 +56288,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-22T10:04:19+02:00",
+  "last_updated_at": "2026-09-22T11:14:47+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
