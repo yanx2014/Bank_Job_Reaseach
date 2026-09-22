@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9146801",
     "gmail_last_processed_message_id": "1a0c38e38cf99537",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiiAAAA",
-    "outlook_last_processed_received_at": "2026-09-21T19:26:07Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FijAAAA",
+    "outlook_last_processed_received_at": "2026-09-22T00:40:26Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z"
   },
@@ -31878,16 +31878,16 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-21T22:30:56+02:00",
+    "checked_at": "2026-09-22T04:26:59+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 3,
-    "provider_rows_returned": 1,
-    "incoming_messages_after_cursor": 0,
+    "provider_rows_returned": 2,
+    "incoming_messages_after_cursor": 1,
     "sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 1,
-    "classified": 0,
-    "outside_campaign": 0,
+    "classified": 1,
+    "outside_campaign": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "redirections_manual_required": 0,
@@ -31901,13 +31901,13 @@
     "external_messages_sent": 0,
     "self_recipient_quarantine_reclassified": 0,
     "recipient_guard_blocked_actions": 95,
-    "inbox_cursor_advanced": false,
+    "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiiAAAA",
-    "inbox_cursor_received_at": "2026-09-21T19:26:07Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FijAAAA",
+    "inbox_cursor_received_at": "2026-09-22T00:40:26Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_NEW_MESSAGES_CURSORS_UNCHANGED_AFTER_DAILY_HARD_STOP"
+    "result": "OUTSIDE_CAMPAIGN_CLASSIFIED_CURSOR_ADVANCED_AFTER_DAILY_HARD_STOP"
   },
   "outlook_delivery_review_required": [
     {
@@ -32995,20 +32995,34 @@
       "source_folder": "Boîte de réception",
       "reason": "Accusé de réception automatique d’une candidature DV Trading distincte, sans lien avec la campagne de prospection bancaire ni avec un contact du registre.",
       "sequence_effect": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-22T04:26:59+02:00",
+      "received_at": "2026-09-22T00:40:26Z",
+      "sender": "Crédit Agricole S.A. recruitment website <groupecreditagricole@profils.org>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "A new job matches your search criteria.",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FijAAAA",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Alerte emploi automatique Crédit Agricole pour un stage, sans lien avec une réponse d’un contact de la campagne bancaire.",
+      "sequence_effect": "NONE"
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-21T22:30:56+02:00",
-    "cursor_received_at": "2026-09-21T19:26:07Z",
-    "messages_after_cursor": 0,
+    "checked_at": "2026-09-22T04:26:59+02:00",
+    "cursor_received_at": "2026-09-22T00:40:26Z",
+    "messages_after_cursor": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
-    "outside_campaign": 0,
+    "outside_campaign": 1,
     "automatic_absences": 0,
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "result": "NO_NEW_MESSAGES_CURSOR_UNCHANGED"
+    "result": "OUTSIDE_CAMPAIGN_CLASSIFIED_CURSOR_ADVANCED"
   },
   "outlook_returns_processed": [
     {
@@ -33940,10 +33954,21 @@
       "sequence_effect": "NONE",
       "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FigAAAA",
       "subject": "Nouvelles offres d'emploi publiées par careers.capgemini.com"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-22T04:26:59+02:00",
+      "received_at": "2026-09-22T00:40:26Z",
+      "sender": "Crédit Agricole S.A. recruitment website <groupecreditagricole@profils.org>",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FijAAAA",
+      "subject": "A new job matches your search criteria.",
+      "proof": "Alerte emploi automatique Crédit Agricole pour un stage, sans lien avec une réponse d’un contact de la campagne bancaire.",
+      "return_key": "outlook_reconciliation:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FijAAAA",
+      "sequence_effect": "NONE"
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-21T22:30:56+02:00",
+    "checked_at": "2026-09-22T04:26:59+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -33958,7 +33983,7 @@
     "provider_rows_returned": 0,
     "provider_page_crossed_previous_cursor": false,
     "result": "NO_NEW_SENT_MESSAGES_CURSOR_UNCHANGED",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260921_223056"
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260922_042659"
   },
   "pending_email2_fallbacks": [
     {
