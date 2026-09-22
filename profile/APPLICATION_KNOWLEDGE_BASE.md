@@ -7,6 +7,8 @@ This file stores only verified, reusable answers and evidence from completed or 
 - Full name: Yann-Emmanuel BROU
 - Preferred pronouns: He/Him
 - Current residence: Nanterre, France
+- Postal code: 92000
+- Date of birth: 7 December 2002 (application format: `07/12/2002` when DD/MM/YYYY is requested)
 - Email: yann.brou222@outlook.com
 - Application email policy: use only the verified candidate email listed above. Enter it once in the designated email field; repeat it only when the form explicitly provides an email-confirmation field. Never repeat it in cover messages, notes, or unrelated fields.
 - Phone: +33 7 63 74 88 36
@@ -182,5 +184,5 @@ Verified on 2026-09-22 for KPMG Luxembourg application 1966:
 - Optional KPMG job and career notifications: both disabled.
 - English CV uploaded: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`.
 - Data privacy statement: accepted.
-- Optional street, house number, postal box, postal code and date of birth remain blank because they are not verified.
+- Postal code and date of birth are verified in the Identity and contact section. Optional street, house number and postal box remain blank until verified.
 - Never store the KPMG password or verification codes in this repository.
