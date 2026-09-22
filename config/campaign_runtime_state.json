@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9146801",
     "gmail_last_processed_message_id": "1a0c38e38cf99537",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FikAAAA",
-    "outlook_last_processed_received_at": "2026-09-22T02:35:54Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FilAAAA",
+    "outlook_last_processed_received_at": "2026-09-22T05:22:04Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z"
   },
@@ -31878,16 +31878,16 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-22T06:55:53+02:00",
+    "checked_at": "2026-09-22T08:07:34+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 3,
-    "provider_rows_returned": 1,
-    "incoming_messages_after_cursor": 0,
+    "provider_rows_returned": 2,
+    "incoming_messages_after_cursor": 1,
     "sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 1,
-    "classified": 0,
-    "outside_campaign": 0,
+    "classified": 1,
+    "outside_campaign": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "redirections_manual_required": 0,
@@ -31901,13 +31901,13 @@
     "external_messages_sent": 0,
     "self_recipient_quarantine_reclassified": 0,
     "recipient_guard_blocked_actions": 95,
-    "inbox_cursor_advanced": false,
+    "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FikAAAA",
-    "inbox_cursor_received_at": "2026-09-22T02:35:54Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FilAAAA",
+    "inbox_cursor_received_at": "2026-09-22T05:22:04Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_NEW_MESSAGES_OR_SENT_ITEMS_CURSOR_UNCHANGED"
+    "result": "OUTSIDE_CAMPAIGN_CLASSIFIED_CURSOR_ADVANCED"
   },
   "outlook_delivery_review_required": [
     {
@@ -33023,20 +33023,34 @@
       "source_folder": "Boîte de réception",
       "reason": "Alerte technique automatique de consommation Brave Search API, sans lien avec la campagne bancaire ni avec un contact du registre.",
       "sequence_effect": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-22T08:07:34+02:00",
+      "received_at": "2026-09-22T05:22:04Z",
+      "sender": "Votre CAF <noreply@emailing.caf.fr>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "Votre Caf vous informe",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FilAAAA",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Notification administrative automatique de la CAF concernant le dossier personnel de Yann, sans lien avec la campagne bancaire ni avec un contact du registre.",
+      "sequence_effect": "NONE"
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-22T06:55:53+02:00",
-    "cursor_received_at": "2026-09-22T02:35:54Z",
-    "messages_after_cursor": 0,
+    "checked_at": "2026-09-22T08:07:34+02:00",
+    "cursor_received_at": "2026-09-22T05:22:04Z",
+    "messages_after_cursor": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
-    "outside_campaign": 0,
+    "outside_campaign": 1,
     "automatic_absences": 0,
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "result": "NO_NEW_MESSAGES_CURSOR_UNCHANGED"
+    "result": "OUTSIDE_CAMPAIGN_CLASSIFIED_CURSOR_ADVANCED"
   },
   "outlook_returns_processed": [
     {
@@ -33993,7 +34007,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-22T06:55:53+02:00",
+    "checked_at": "2026-09-22T08:07:34+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -34008,7 +34022,7 @@
     "provider_rows_returned": 0,
     "provider_page_crossed_previous_cursor": false,
     "result": "NO_NEW_SENT_MESSAGES_CURSOR_UNCHANGED",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260922_065553"
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260922_080734"
   },
   "pending_email2_fallbacks": [
     {
