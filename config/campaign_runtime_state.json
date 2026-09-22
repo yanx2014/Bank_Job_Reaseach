@@ -32014,7 +32014,9 @@
     "inbox_cursor_received_at": "2026-09-22T06:24:17Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_NEW_OUTLOOK_MESSAGES_ONE_NEW_GMAIL_HUMAN_REPLY_APPLICATION_FORWARDED_PERSISTED"
+    "result": "NO_NEW_OUTLOOK_MESSAGES_ONE_NEW_GMAIL_HUMAN_REPLY_APPLICATION_FORWARDED_PERSISTED",
+    "projection_commit": "e75c44b3d5f4e41aa93a518e0899f7d29b1d6b44",
+    "persistence_state_commit": "37c1256c64f12817536ce41dfd4adcd105cd46b6"
   },
   "outlook_delivery_review_required": [
     {
@@ -53863,7 +53865,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-22T13:34:29+02:00",
+  "updated_at": "2026-09-22T13:35:00+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
