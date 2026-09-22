@@ -42719,13 +42719,13 @@
       "contact_id": "BANK-138",
       "due_at": "2026-09-22T12:51:33+02:00",
       "email": "adeline.ferec@natixis.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-138|gmail|follow_up_2|1a0a990390ddfabd|adeline.ferec@natixis.com",
       "name": "Adeline FEREC GUIET",
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b4249e959c85d",
       "source_sent_at": "2026-09-18T12:51:33+02:00",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a990390ddfabd",
       "variable2": "Adeline",
@@ -42735,14 +42735,15 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T12:51:36+02:00",
       "provider_reconciliation": {
-        "checked_at": "2026-09-22T12:52:00+02:00",
+        "checked_at": "2026-09-22T12:58:09.000+02:00",
         "human_reply_found": false,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true,
-        "gmail_thread_message_count": 2,
-        "latest_message_id": "1a0b4249e959c85d",
+        "gmail_thread_message_count": 3,
+        "latest_message_id": "1a0c8c416ecb147b",
         "outlook_cross_box_matches": 0,
-        "linkedin_sequence_absent": true
+        "linkedin_sequence_absent": true,
+        "sent_folder_confirmed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
@@ -42752,7 +42753,11 @@
       },
       "reserved_at": "2026-09-22T12:52:00+02:00",
       "batch_id": "EMAIL_FOLLOWUPS_20260922_1230",
-      "recipient_self_address_guard_passed": true
+      "recipient_self_address_guard_passed": true,
+      "sent_message_id": "1a0c8c416ecb147b",
+      "sent_at": "2026-09-22T12:58:09.000+02:00",
+      "sent_folder_confirmed": true,
+      "confirmed_at": "2026-09-22T12:58:09.000+02:00"
     },
     {
       "channel": "gmail",
@@ -53747,7 +53752,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-22T12:57:54.000+02:00",
+  "updated_at": "2026-09-22T12:58:09.000+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -56800,6 +56805,21 @@
       "sent_folder_confirmed": true,
       "recipient_self_address_guard_passed": true,
       "batch_id": "EMAIL_FOLLOWUPS_20260922_1230"
+    },
+    {
+      "contact_id": "BANK-138",
+      "channel": "gmail",
+      "sequence_step": "follow_up_2",
+      "status": "SENT_CONFIRMED",
+      "idempotency_key": "BANK-138|gmail|follow_up_2|1a0a990390ddfabd|adeline.ferec@natixis.com",
+      "email": "adeline.ferec@natixis.com",
+      "thread_id": "1a0a990390ddfabd",
+      "source_message_id": "1a0b4249e959c85d",
+      "sent_message_id": "1a0c8c416ecb147b",
+      "sent_at": "2026-09-22T12:58:09.000+02:00",
+      "sent_folder_confirmed": true,
+      "recipient_self_address_guard_passed": true,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_1230"
     }
   ],
   "email_followup_batch_last_run": {
@@ -56943,19 +56963,19 @@
     },
     "2026-09-22": {
       "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
-      "confirmed_total": 47,
-      "gmail_confirmed": 47,
+      "confirmed_total": 48,
+      "gmail_confirmed": 48,
       "outlook_confirmed": 0,
       "refusal_thank_you_confirmed": 2,
       "follow_up_1_confirmed": 0,
       "manual_request_followups_confirmed": 0,
-      "follow_up_2_confirmed": 45,
+      "follow_up_2_confirmed": 46,
       "initial_emails_confirmed": 0,
-      "functional_outreach_confirmed": 45,
+      "functional_outreach_confirmed": 46,
       "courtesy_outside_quota_confirmed": 2,
       "daily_functional_capacity": 100,
       "started_at": "2026-09-22T08:45:01+02:00",
-      "last_confirmed_at": "2026-09-22T12:57:54.000+02:00"
+      "last_confirmed_at": "2026-09-22T12:58:09.000+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -56966,7 +56986,7 @@
     "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 20,
-    "confirmed_count": 19,
+    "confirmed_count": 20,
     "candidate_keys": [
       "BANK-067|gmail|follow_up_2|1a0a980d79914a50|yasrine_eljani@bnpparibas.com",
       "BANK-068|gmail|follow_up_2|1a0a9811287a60f2|anne_viole@bnpparibas.com",
@@ -57148,10 +57168,18 @@
         "kind": "follow_up_2",
         "message_id": "1a0c8c3ddbad986b",
         "sent_at": "2026-09-22T12:57:54.000+02:00"
+      },
+      {
+        "id": "BANK-138",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_2",
+        "message_id": "1a0c8c416ecb147b",
+        "sent_at": "2026-09-22T12:58:09.000+02:00"
       }
     ],
-    "external_messages_sent": 19,
-    "recipient_guard_passed_count": 19,
+    "external_messages_sent": 20,
+    "recipient_guard_passed_count": 20,
     "ooo_no_return_date_excluded_count": 0,
     "classification_only": false,
     "initial_emails_sent": 0,
