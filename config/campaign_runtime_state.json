@@ -40439,7 +40439,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b3432e11fd348",
       "source_sent_at": "2026-09-18T08:45:19+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046a59d53391",
       "variable2": "Gaelle",
@@ -40449,17 +40449,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:45:22+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40472,7 +40482,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b34382e266e26",
       "source_sent_at": "2026-09-18T08:45:41+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046adb0e6b43",
       "variable2": "Marina",
@@ -40482,17 +40492,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:45:44+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40505,7 +40525,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b343d67746419",
       "source_sent_at": "2026-09-18T08:46:02+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046b5fe3cc2b",
       "variable2": "Patrick",
@@ -40515,17 +40535,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:46:05+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40538,7 +40568,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b344286cbbeeb",
       "source_sent_at": "2026-09-18T08:46:23+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046b9cf677a2",
       "variable2": "Simon",
@@ -40548,17 +40578,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:46:26+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40571,7 +40611,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b3447b763716f",
       "source_sent_at": "2026-09-18T08:46:44+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046bae5e58d1",
       "variable2": "Zineb",
@@ -40581,17 +40621,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:46:47+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40604,7 +40654,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b344d3a78f9e0",
       "source_sent_at": "2026-09-18T08:47:06+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046c1a686cdd",
       "variable2": "Abdellatif",
@@ -40614,17 +40664,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:47:09+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40637,7 +40697,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b345243ca2c5d",
       "source_sent_at": "2026-09-18T08:47:28+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046c5a944288",
       "variable2": "Biki",
@@ -40647,17 +40707,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:47:31+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40670,7 +40740,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b345769160b3e",
       "source_sent_at": "2026-09-18T08:47:49+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046ca5373bb4",
       "variable2": "Christophe",
@@ -40680,17 +40750,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:47:52+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40703,7 +40783,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b345cbae499bf",
       "source_sent_at": "2026-09-18T08:48:10+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046cf238ba4a",
       "variable2": "Fabien",
@@ -40713,17 +40793,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:48:13+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40736,7 +40826,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b3461e0a8c7ca",
       "source_sent_at": "2026-09-18T08:48:32+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046d11353cc4",
       "variable2": "Ludovic",
@@ -40746,17 +40836,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:48:35+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40769,7 +40869,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b34678e376bd6",
       "source_sent_at": "2026-09-18T08:48:55+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046d4a56ba75",
       "variable2": "Marc",
@@ -40779,17 +40879,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:48:57+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40802,7 +40912,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b346c82e9ec20",
       "source_sent_at": "2026-09-18T08:49:15+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046e107d5399",
       "variable2": "Thierry",
@@ -40812,17 +40922,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:49:18+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40877,7 +40997,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b34771de3a3e9",
       "source_sent_at": "2026-09-18T08:49:58+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046eb9412a87",
       "variable2": "Etienne",
@@ -40887,17 +41007,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:50:01+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40910,7 +41040,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b347c28c7a0e3",
       "source_sent_at": "2026-09-18T08:50:19+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046ee334bc6e",
       "variable2": "Florence",
@@ -40920,17 +41050,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:50:22+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -40943,7 +41083,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b3481558a4c29",
       "source_sent_at": "2026-09-18T08:50:40+02:00",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046f26b5c06e",
       "variable2": "Gwénolé",
@@ -40953,17 +41093,27 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:50:43+02:00",
       "provider_reconciliation": {
-        "checked_at": null,
-        "human_reply_found": null,
+        "checked_at": "2026-09-22T08:52:00+02:00",
+        "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true
+        "sent_folder_recheck_required_before_send": true,
+        "gmail_thread_revalidated": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
         "contact_present": true,
         "path": "data/contacts_bancaires.csv",
         "row_count": 500
-      }
+      },
+      "pre_reservation_status": "SCHEDULED_NOT_DUE",
+      "reserved_at": "2026-09-22T08:52:00+02:00",
+      "lease_expires_at": null,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
+      "revalidated_at": "2026-09-22T08:52:00+02:00"
     },
     {
       "channel": "gmail",
@@ -53072,7 +53222,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-21T22:30:56+02:00",
+  "updated_at": "2026-09-22T08:52:00+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -55615,7 +55765,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-21T22:30:56+02:00",
+  "last_updated_at": "2026-09-22T08:52:00+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -55656,20 +55806,35 @@
     "timezone": "Europe/Paris",
     "status": "IN_PROGRESS",
     "batch_capacity": 50,
-    "reserved_count": 4,
+    "reserved_count": 19,
     "confirmed_count": 4,
     "candidate_keys": [
       "BANK-042|email|refusal_thanks|1a09f62edca8fabf",
       "BANK-055|email|refusal_thanks|1a0a974f4c0d0632",
       "BANK-056|gmail|follow_up_2|1a0a0469a1da760b|nicolas.oliveros@bnpparibas.com",
-      "BANK-057|gmail|follow_up_2|1a0a0469dfb2dda4|olivier.toche@bnpparibas.com"
+      "BANK-057|gmail|follow_up_2|1a0a0469dfb2dda4|olivier.toche@bnpparibas.com",
+      "BANK-075|gmail|follow_up_2|1a0a046a59d53391|gaelle.gondran-tellier@bnpparibas.com",
+      "BANK-086|gmail|follow_up_2|1a0a046adb0e6b43|marina.legout@bnpparibas.com",
+      "BANK-092|gmail|follow_up_2|1a0a046b5fe3cc2b|patrick.gracia@bnpparibas.com",
+      "BANK-095|gmail|follow_up_2|1a0a046b9cf677a2|simon.quenel@bnpparibas.com",
+      "BANK-100|gmail|follow_up_2|1a0a046bae5e58d1|zineb.akram@bnpparibas.com",
+      "BANK-101|gmail|follow_up_2|1a0a046c1a686cdd|abdellatif.moutaouakil@natixis.com",
+      "BANK-105|gmail|follow_up_2|1a0a046c5a944288|biki.monofila-foumena@natixis.com",
+      "BANK-111|gmail|follow_up_2|1a0a046ca5373bb4|christophe.lamiral@natixis.com",
+      "BANK-117|gmail|follow_up_2|1a0a046cf238ba4a|fabien.doux@natixis.com",
+      "BANK-124|gmail|follow_up_2|1a0a046d11353cc4|ludovic.branger@natixis.com",
+      "BANK-125|gmail|follow_up_2|1a0a046d4a56ba75|marc.leopold@natixis.com",
+      "BANK-136|gmail|follow_up_2|1a0a046e107d5399|thierry.blancheteau@natixis.com",
+      "BANK-149|gmail|follow_up_2|1a0a046eb9412a87|etienne.bonnefon@natixis.com",
+      "BANK-150|gmail|follow_up_2|1a0a046ee334bc6e|florence.bourjij@natixis.com",
+      "BANK-155|gmail|follow_up_2|1a0a046f26b5c06e|gwenole.lecom@natixis.com"
     ],
     "provider_revalidation": {
-      "gmail_threads": 4,
+      "gmail_threads": 19,
       "outlook_cross_box_matches": 0,
-      "linkedin_sequences_absent": 4,
-      "checked_at": "2026-09-22T08:45:01+02:00",
-      "technical_recoveries": 0
+      "linkedin_sequences_absent": 19,
+      "checked_at": "2026-09-22T08:52:00+02:00",
+      "technical_recoveries": 2
     },
     "results": [
       {
@@ -55712,7 +55877,7 @@
     "initial_emails_sent": 0,
     "manual_request_followups_sent": 0,
     "refusal_thank_you_reserved": 2,
-    "follow_up_2_reserved": 2,
+    "follow_up_2_reserved": 17,
     "follow_up_1_reserved": 0,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21"
   },
