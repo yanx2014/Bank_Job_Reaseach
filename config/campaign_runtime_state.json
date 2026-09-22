@@ -56182,7 +56182,9 @@
       "linkedin_sequences_absent": 28,
       "technical_recoveries": 2
     },
-    "final_state_status": "PERSISTED"
+    "final_state_status": "PERSISTED",
+    "projection_commit": "3fa3b77f241383b3c8ed302e693629352ac72a84",
+    "final_state_commit": "2bd9724c2d3f7ed164c4366d7e520e478de03e30"
   },
   "campaign_deadline_scope": "INITIAL_EMAIL_ONLY",
   "linkedin_invitation_deadline": null,
@@ -56592,7 +56594,9 @@
     "batch_capacity_deficit": 22,
     "next_due_at": "2026-09-22T11:16:43+02:00",
     "next_authorized_batch": "2026-09-22T12:30:00+02:00",
-    "daily_functional_remaining": 74
+    "daily_functional_remaining": 74,
+    "projection_commit": "3fa3b77f241383b3c8ed302e693629352ac72a84",
+    "final_state_commit": "2bd9724c2d3f7ed164c4366d7e520e478de03e30"
   },
   "ooo_no_return_date_stops": [
     {
