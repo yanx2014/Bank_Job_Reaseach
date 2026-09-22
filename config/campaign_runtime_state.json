@@ -40341,13 +40341,13 @@
       "contact_id": "BANK-056",
       "due_at": "2026-09-22T08:44:37+02:00",
       "email": "nicolas.oliveros@bnpparibas.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-056|gmail|follow_up_2|1a0a0469a1da760b|nicolas.oliveros@bnpparibas.com",
       "name": "Nicolas Oliveros",
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b34288098fdd7",
       "source_sent_at": "2026-09-18T08:44:37+02:00",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a0469a1da760b",
       "variable2": "Nicolas",
@@ -40357,7 +40357,7 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:44:40+02:00",
       "provider_reconciliation": {
-        "checked_at": "2026-09-22T08:45:01+02:00",
+        "checked_at": "2026-09-22T08:50:01+02:00",
         "human_reply_found": false,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": false,
@@ -40365,7 +40365,8 @@
         "outlook_cross_box_matches": 0,
         "linkedin_sequence_absent_in_state": true,
         "recipient_external_verified": true,
-        "recipient_self_address_guard_passed": true
+        "recipient_self_address_guard_passed": true,
+        "sent_folder_confirmed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
@@ -40376,7 +40377,10 @@
       "reserved_at": "2026-09-22T08:45:01+02:00",
       "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
-      "revalidated_at": "2026-09-22T08:45:01+02:00"
+      "revalidated_at": "2026-09-22T08:45:01+02:00",
+      "sent_at": "2026-09-22T08:50:01+02:00",
+      "sent_message_id": "1a0c7e0e8a154797",
+      "sent_folder_confirmed": true
     },
     {
       "channel": "gmail",
@@ -55442,6 +55446,21 @@
       "sent_folder_confirmed": true,
       "recipient_self_address_guard_passed": true,
       "batch_id": "EMAIL_FOLLOWUPS_20260922_0830"
+    },
+    {
+      "contact_id": "BANK-056",
+      "channel": "gmail",
+      "sequence_step": "follow_up_2",
+      "status": "SENT_CONFIRMED",
+      "idempotency_key": "BANK-056|gmail|follow_up_2|1a0a0469a1da760b|nicolas.oliveros@bnpparibas.com",
+      "email": "nicolas.oliveros@bnpparibas.com",
+      "thread_id": "1a0a0469a1da760b",
+      "source_message_id": "1a0b34288098fdd7",
+      "sent_message_id": "1a0c7e0e8a154797",
+      "sent_at": "2026-09-22T08:50:01+02:00",
+      "sent_folder_confirmed": true,
+      "recipient_self_address_guard_passed": true,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830"
     }
   ],
   "email_followup_batch_last_run": {
@@ -55596,19 +55615,19 @@
     },
     "2026-09-22": {
       "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
-      "confirmed_total": 2,
-      "gmail_confirmed": 2,
+      "confirmed_total": 3,
+      "gmail_confirmed": 3,
       "outlook_confirmed": 0,
       "refusal_thank_you_confirmed": 2,
       "follow_up_1_confirmed": 0,
       "manual_request_followups_confirmed": 0,
-      "follow_up_2_confirmed": 0,
+      "follow_up_2_confirmed": 1,
       "initial_emails_confirmed": 0,
-      "functional_outreach_confirmed": 0,
+      "functional_outreach_confirmed": 1,
       "courtesy_outside_quota_confirmed": 2,
       "daily_functional_capacity": 100,
       "started_at": "2026-09-22T08:45:01+02:00",
-      "last_confirmed_at": "2026-09-22T08:49:12+02:00"
+      "last_confirmed_at": "2026-09-22T08:50:01+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -55619,7 +55638,7 @@
     "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 4,
-    "confirmed_count": 2,
+    "confirmed_count": 3,
     "candidate_keys": [
       "BANK-042|email|refusal_thanks|1a09f62edca8fabf",
       "BANK-055|email|refusal_thanks|1a0a974f4c0d0632",
@@ -55649,9 +55668,17 @@
         "kind": "refusal_thanks",
         "message_id": "1a0c7e02d70289ba",
         "sent_at": "2026-09-22T08:49:12+02:00"
+      },
+      {
+        "id": "BANK-056",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_2",
+        "message_id": "1a0c7e0e8a154797",
+        "sent_at": "2026-09-22T08:50:01+02:00"
       }
     ],
-    "external_messages_sent": 2,
+    "external_messages_sent": 3,
     "recipient_guard_passed_count": 4,
     "ooo_no_return_date_excluded_count": 0,
     "classification_only": false,
