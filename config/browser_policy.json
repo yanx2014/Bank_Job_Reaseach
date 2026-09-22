@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "user_data_dir": "runtime/browser-profile",
+  "allowed_origins": [
+    "https://boards.greenhouse.io",
+    "https://job-boards.greenhouse.io"
+  ],
+  "allowed_host_suffixes": [
+    "greenhouse.io",
+    "successfactors.com",
+    "successfactors.eu"
+  ],
+  "timeout_ms": 30000,
+  "close_runtime_on_exit": true,
+  "blocked_challenges": [
+    "authentication_required",
+    "captcha",
+    "mfa_or_verification_code"
+  ],
+  "final_submit_enabled": false
+}
+

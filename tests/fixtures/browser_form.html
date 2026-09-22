@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>ATS browser smoke fixture</title></head>
+  <body>
+    <form>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="country">Country</label>
+      <select id="country" name="country" required>
+        <option value="fr">France</option>
+        <option value="lu">Luxembourg</option>
+      </select>
+
+      <fieldset>
+        <legend>Work authorization</legend>
+        <label><input name="work_authorization" type="radio" value="yes" required>Yes</label>
+        <label><input name="work_authorization" type="radio" value="no" required>No</label>
+      </fieldset>
+
+      <label><input id="alerts" type="checkbox">Receive job alerts</label>
+
+      <label for="resume">Resume</label>
+      <input id="resume" name="resume" type="file" required hidden>
+
+      <button id="submit" type="submit">Submit Application</button>
+    </form>
+  </body>
+</html>

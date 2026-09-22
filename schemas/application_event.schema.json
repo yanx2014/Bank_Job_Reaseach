@@ -17,7 +17,12 @@
         "approval_granted",
         "approval_consumed",
         "account_metadata_updated",
-        "field_pattern_observed"
+        "field_pattern_observed",
+        "browser_checkpointed",
+        "browser_prepared",
+        "browser_paused",
+        "browser_reconciled",
+        "tabs_closed"
       ]
     },
     "from_state": {"type": ["string", "null"]},
@@ -26,4 +31,3 @@
     "created_at": {"type": "string", "format": "date-time"}
   }
 }
-

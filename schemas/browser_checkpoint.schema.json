@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yanx2014/Bank_Job_Reaseach/blob/main/schemas/browser_checkpoint.schema.json",
+  "title": "Secret-safe browser preparation checkpoint",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "job_key",
+    "adapter",
+    "origin",
+    "page_url",
+    "phase",
+    "form_fingerprint",
+    "completed_fields",
+    "answer_fingerprints",
+    "state",
+    "updated_at"
+  ],
+  "properties": {
+    "job_key": {"type": "string", "minLength": 1},
+    "adapter": {"enum": ["Greenhouse", "SAP SuccessFactors", "SuccessFactors"]},
+    "origin": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "page_url": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "phase": {"enum": ["authentication", "inspection", "validation", "fill", "prepared", "reconciliation"]},
+    "form_fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "completed_fields": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "answer_fingerprints": {
+      "type": "object",
+      "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+    },
+    "state": {"enum": ["paused", "blocked", "in_progress", "prepared", "reconciled"]},
+    "last_error_category": {"type": "string"},
+    "updated_at": {"type": "string", "format": "date-time"}
+  }
+}

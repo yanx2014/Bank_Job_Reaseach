@@ -2,10 +2,10 @@
 
 ## Current milestone
 
-Phases 1 and 2 are implemented as a dependency-light Python 3.12 package. The
-system now has a persistent workflow model, deterministic qualification and
-duplicate-aware preflight checks. Browser, password-manager, mailbox and ChatGPT
-integrations remain disabled.
+Phases 1 through 3 are implemented as a Python 3.12 package. The system now has
+a persistent workflow model, deterministic qualification, duplicate-aware
+preflight checks and a Playwright browser-preparation runtime. Password-manager,
+mailbox and ChatGPT bridge integrations remain disabled.
 
 Implemented capabilities:
 
@@ -38,6 +38,23 @@ Phase 2 adds:
   email confirmation and disabled marketing consent;
 - an explicit refusal to perform live browser submission during Phase 2.
 
+Phase 3 adds:
+
+- a schema-v2 browser checkpoint store containing field identifiers and answer
+  fingerprints, but no plaintext answers or secrets;
+- a persistent Chromium context in the ignored `runtime/browser-profile` path;
+- HTTPS origin allowlisting before navigation results can mutate workflow state;
+- live inventory of text fields, native selects, ARIA combo boxes, radio groups,
+  checkbox groups, file inputs and the final action;
+- complete option-list enforcement before a selectable answer is accepted;
+- non-secret field filling, CV upload and per-field readback validation;
+- deterministic pauses for sign-in, password, CAPTCHA, MFA and verification-code
+  pages;
+- read-only form, challenge, authentication and confirmation reconciliation;
+- safe completed-tab cleanup that preserves explicitly retained search pages;
+- automatic browser-context shutdown on every CLI exit; and
+- a real Chromium smoke test in CI in addition to the standard unit suite.
+
 ## Local quick start
 
 Use Python 3.12 or newer from the repository root:
@@ -58,6 +75,35 @@ Install the local CLI if preferred:
 python -m pip install -e .
 ats-automation init-db
 ```
+
+Install the Phase 3 browser runtime and Chromium:
+
+```bash
+python -m pip install -e ".[browser]"
+python -m playwright install chromium
+```
+
+Inspect a supported ATS form without filling it:
+
+```bash
+ats-automation browser-inspect \
+  --url "https://boards.greenhouse.io/example/jobs/123" \
+  --platform Greenhouse --application-language en --headed
+```
+
+Prepare a previously eligible application without submitting it:
+
+```bash
+ats-automation browser-prepare \
+  --job-key "linkedin:123" \
+  --url "https://boards.greenhouse.io/example/jobs/123" \
+  --platform Greenhouse --application-language en \
+  --answers runtime/answers/linkedin-123.json --headed
+```
+
+Answer files are runtime inputs and must remain ignored by Git. They may contain
+verified non-secret form values only. Passwords, codes, reset links, cookies and
+tokens are rejected.
 
 Run tests without downloading dependencies:
 
@@ -89,9 +135,16 @@ Never pass passwords, verification codes, reset links, magic links, cookies or
 tokens to the CLI. The secret guard rejects known secret-bearing field names and
 common token formats as defense in depth.
 
+## Browser implementation basis
+
+The runtime uses Playwright's documented persistent browser context and locator
+operations. See the official
+[BrowserType documentation](https://playwright.dev/python/docs/api/class-browsertype)
+and [Locator documentation](https://playwright.dev/python/docs/api/class-locator).
+
 ## Next milestone
 
-Phase 3 will connect the Greenhouse and SuccessFactors planning logic to a live
-Playwright browser, extract all form controls and options, fill non-secret fields,
-upload the correct CV, save resumable progress and reconcile page state. It will
-still stop for authentication, CAPTCHA, MFA, account creation and final submission.
+Phase 4 will introduce an origin-scoped credential-provider abstraction, secure
+browser handoff and narrowly filtered Outlook verification. Phase 5 must then run
+live pilots and a security review before one-use submission can be enabled.
+CAPTCHA and MFA will continue to require user handoff.

@@ -1,0 +1,499 @@
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any
+from urllib.parse import urlparse
+
+from ..adapters.base import FieldInspection, FormSnapshot
+from ..adapters.structured import AdapterError
+from .tabs import close_completed_tabs
+
+
+class PlaywrightUnavailableError(RuntimeError):
+    pass
+
+
+@dataclass(slots=True)
+class _FieldReference:
+    kind: str
+    locator: Any = None
+    option_locators: dict[str, Any] | None = None
+
+
+class PlaywrightPagePort:
+    """Synchronous Playwright adapter that never exposes a submit operation."""
+
+    _CONTROL_SELECTOR = (
+        'input:not([type="hidden"]):not([role="combobox"]), '
+        'textarea, select, [role="combobox"], button'
+    )
+
+    def __init__(self, page: Any) -> None:
+        self._page = page
+        self._field_refs: dict[str, _FieldReference] = {}
+
+    @property
+    def url(self) -> str:
+        return str(self._page.url)
+
+    def navigate(self, url: str) -> None:
+        self._page.goto(url, wait_until="domcontentloaded")
+
+    def inventory(
+        self,
+        *,
+        platform: str,
+        application_language: str,
+        cv_path: str,
+        candidate_email: str,
+    ) -> FormSnapshot:
+        self._field_refs.clear()
+        raw_controls = self._scan_controls()
+        fields: list[FieldInspection] = []
+        grouped_indexes: set[int] = set()
+
+        for kind in ("radio", "checkbox"):
+            groups: dict[str, list[dict[str, Any]]] = {}
+            for control in raw_controls:
+                if control["input_type"] == kind and control["name"]:
+                    groups.setdefault(control["name"], []).append(control)
+            for name, group in groups.items():
+                if kind == "checkbox" and len(group) == 1:
+                    continue
+                grouped_indexes.update(item["index"] for item in group)
+                field_id = self._unique_id(name or f"{kind}_group")
+                options = tuple(item["label"] for item in group if item["label"])
+                option_locators = {
+                    item["label"]: item["locator"] for item in group if item["label"]
+                }
+                semantic = self._semantic(
+                    " ".join(item["label"] for item in group), name, "", kind
+                )
+                fields.append(
+                    FieldInspection(
+                        field_id=field_id,
+                        label=group[0]["group_label"] or name,
+                        input_type="radio" if kind == "radio" else "checkbox_group",
+                        required=any(item["required"] for item in group),
+                        options=options,
+                        options_complete=len(options) == len(group),
+                        semantic=semantic,
+                    )
+                )
+                self._field_refs[field_id] = _FieldReference(
+                    kind="radio" if kind == "radio" else "checkbox_group",
+                    option_locators=option_locators,
+                )
+
+        final_action_label = ""
+        for control in raw_controls:
+            if control["index"] in grouped_indexes:
+                continue
+            semantic = self._semantic(
+                control["label"],
+                control["name"],
+                control["autocomplete"],
+                control["input_type"],
+            )
+            if control["input_type"] == "button" and semantic != "final_submit":
+                continue
+            field_id = self._unique_id(
+                control["field_id"] or control["name"] or f"field_{control['index']}"
+            )
+            inspection = FieldInspection(
+                field_id=field_id,
+                label=control["label"] or field_id,
+                input_type=control["input_type"],
+                required=control["required"],
+                options=control["options"],
+                options_complete=control["options_complete"],
+                semantic=semantic,
+                checked=control["checked"],
+            )
+            fields.append(inspection)
+            self._field_refs[field_id] = _FieldReference(
+                kind=control["input_type"], locator=control["locator"]
+            )
+            if semantic == "final_submit":
+                final_action_label = inspection.label
+
+        return FormSnapshot(
+            origin=self._origin(),
+            platform=platform,
+            fields=tuple(fields),
+            final_action_label=final_action_label,
+            application_language=application_language,
+            cv_path=cv_path,
+            candidate_email=candidate_email,
+        )
+
+    def challenge_category(self) -> str | None:
+        if self._page.locator('input[type="password"]:visible').count() > 0:
+            return "authentication_required"
+        text = self.page_text().casefold()
+        if any(
+            marker in text
+            for marker in (
+                "captcha",
+                "verify you are human",
+                "i am not a robot",
+                "je ne suis pas un robot",
+            )
+        ):
+            return "captcha"
+        if self._page.locator('[autocomplete="one-time-code"]:visible').count() > 0:
+            return "mfa_or_verification_code"
+        if any(
+            marker in text
+            for marker in (
+                "verification code",
+                "two-factor authentication",
+                "multi-factor authentication",
+                "code de vérification",
+            )
+        ):
+            return "mfa_or_verification_code"
+        return None
+
+    def fill_field(self, field_id: str, value: object) -> None:
+        reference = self._field_refs.get(field_id)
+        if reference is None:
+            raise AdapterError(f"live field not found: {field_id}")
+        if reference.kind == "button":
+            raise AdapterError("button actions are forbidden during browser preparation")
+        if reference.kind in {"text", "email", "tel", "date", "number", "textarea"}:
+            reference.locator.fill(str(value))
+        elif reference.kind == "select":
+            reference.locator.select_option(label=str(value))
+        elif reference.kind == "combobox":
+            reference.locator.click()
+            self._page.get_by_role("option", name=str(value), exact=True).click()
+        elif reference.kind == "checkbox":
+            reference.locator.check() if bool(value) else reference.locator.uncheck()
+        elif reference.kind == "radio":
+            self._select_one(reference, str(value))
+        elif reference.kind == "checkbox_group":
+            desired = {str(item) for item in self._as_sequence(value)}
+            for option, locator in (reference.option_locators or {}).items():
+                locator.check() if option in desired else locator.uncheck()
+        elif reference.kind == "file":
+            path = Path(str(value)).resolve()
+            if not path.is_file():
+                raise AdapterError(f"upload file does not exist: {path}")
+            reference.locator.set_input_files(str(path))
+        elif reference.kind == "password":
+            raise AdapterError("credential fields require secure handoff")
+        else:
+            raise AdapterError(f"unsupported live field type: {reference.kind}")
+
+    def read_field(self, field_id: str) -> object:
+        reference = self._field_refs.get(field_id)
+        if reference is None:
+            raise AdapterError(f"live field not found: {field_id}")
+        if reference.kind in {"text", "email", "tel", "date", "number", "textarea"}:
+            return reference.locator.input_value()
+        if reference.kind == "select":
+            return reference.locator.evaluate(
+                "element => element.selectedOptions[0]?.textContent?.trim() || ''"
+            )
+        if reference.kind == "combobox":
+            try:
+                return reference.locator.input_value()
+            except Exception:
+                return reference.locator.inner_text().strip()
+        if reference.kind == "checkbox":
+            return reference.locator.is_checked()
+        if reference.kind == "radio":
+            checked = self._checked_options(reference)
+            return checked[0] if checked else ""
+        if reference.kind == "checkbox_group":
+            return self._checked_options(reference)
+        if reference.kind == "file":
+            return reference.locator.evaluate(
+                "element => Array.from(element.files || []).map(file => file.name)"
+            )
+        return None
+
+    def page_text(self) -> str:
+        try:
+            return self._page.locator("body").inner_text(timeout=5000)[:100000]
+        except Exception:
+            return ""
+
+    def close(self) -> None:
+        self._page.close()
+
+    def _scan_controls(self) -> list[dict[str, Any]]:
+        controls = self._page.locator(self._CONTROL_SELECTOR)
+        scanned: list[dict[str, Any]] = []
+        for index in range(controls.count()):
+            locator = controls.nth(index)
+            metadata = locator.evaluate(
+                r"""
+                element => {
+                  const id = element.id || '';
+                  const explicit = id
+                    ? document.querySelector(`label[for="${CSS.escape(id)}"]`)
+                    : null;
+                  const wrapping = element.closest('label');
+                  const container = element.closest(
+                    'fieldset, .field, .form-field, [data-automation-id]'
+                  );
+                  const nearby = container ? container.querySelector('legend, label') : null;
+                  const label = element.getAttribute('aria-label') ||
+                    (explicit && explicit.innerText) || (wrapping && wrapping.innerText) ||
+                    (nearby && nearby.innerText) || element.getAttribute('placeholder') ||
+                    element.innerText || '';
+                  const legend = element.closest('fieldset')
+                    ?.querySelector('legend')?.innerText || '';
+                  return {
+                    tag: element.tagName.toLowerCase(),
+                    id,
+                    name: element.getAttribute('name') || '',
+                    type: (element.getAttribute('type') || '').toLowerCase(),
+                    role: (element.getAttribute('role') || '').toLowerCase(),
+                    required: element.required || element.getAttribute('aria-required') === 'true',
+                    autocomplete: element.getAttribute('autocomplete') || '',
+                    label: label.trim().replace(/\s+/g, ' '),
+                    groupLabel: legend.trim().replace(/\s+/g, ' '),
+                    checked: typeof element.checked === 'boolean' ? element.checked : null,
+                    visible: !!(
+                      element.offsetWidth || element.offsetHeight ||
+                      element.getClientRects().length
+                    )
+                  };
+                }
+                """
+            )
+            input_type = self._input_type(metadata)
+            if not metadata["visible"] and input_type not in {"file", "password"}:
+                continue
+            options: tuple[str, ...] = ()
+            options_complete = True
+            if input_type == "select":
+                options = tuple(
+                    text.strip()
+                    for text in locator.locator("option").all_text_contents()
+                    if text.strip()
+                )
+                options_complete = bool(options)
+            elif input_type == "combobox":
+                options, options_complete = self._inspect_combobox_options(locator)
+            scanned.append(
+                {
+                    "index": index,
+                    "locator": locator,
+                    "field_id": metadata["id"],
+                    "name": metadata["name"],
+                    "label": metadata["label"],
+                    "group_label": metadata["groupLabel"],
+                    "autocomplete": metadata["autocomplete"],
+                    "input_type": input_type,
+                    "required": bool(metadata["required"]),
+                    "checked": metadata["checked"],
+                    "options": options,
+                    "options_complete": options_complete,
+                }
+            )
+        return scanned
+
+    def _inspect_combobox_options(self, locator: Any) -> tuple[tuple[str, ...], bool]:
+        try:
+            locator.click()
+            option_locator = self._page.locator('[role="option"]:visible')
+            options: list[str] = []
+            reached_end = False
+            for _ in range(100):
+                for text in option_locator.all_text_contents():
+                    normalized = text.strip()
+                    if normalized and normalized not in options:
+                        options.append(normalized)
+                if option_locator.count() == 0:
+                    break
+                scroll = option_locator.first.evaluate(
+                    r"""
+                    option => {
+                      let container = option.parentElement;
+                      while (container) {
+                        if (container.scrollHeight > container.clientHeight + 1) {
+                          const before = container.scrollTop;
+                          const maximum = container.scrollHeight - container.clientHeight;
+                          container.scrollTop = Math.min(maximum, before + container.clientHeight);
+                          return {before, after: container.scrollTop, maximum};
+                        }
+                        container = container.parentElement;
+                      }
+                      return {before: 0, after: 0, maximum: 0};
+                    }
+                    """
+                )
+                if scroll["maximum"] == 0:
+                    reached_end = True
+                    break
+                if scroll["after"] >= scroll["maximum"]:
+                    self._page.wait_for_timeout(50)
+                    for text in option_locator.all_text_contents():
+                        normalized = text.strip()
+                        if normalized and normalized not in options:
+                            options.append(normalized)
+                    reached_end = True
+                    break
+                if scroll["after"] == scroll["before"]:
+                    break
+                self._page.wait_for_timeout(50)
+            self._page.keyboard.press("Escape")
+            return tuple(options), bool(options) and reached_end
+        except Exception:
+            try:
+                self._page.keyboard.press("Escape")
+            except Exception:
+                pass
+            return (), False
+
+    def _origin(self) -> str:
+        parsed = urlparse(self.url)
+        return f"{parsed.scheme}://{parsed.netloc}"
+
+    def _unique_id(self, candidate: str) -> str:
+        normalized = re.sub(r"[^a-zA-Z0-9_.-]+", "_", candidate).strip("_") or "field"
+        result = normalized
+        counter = 2
+        while result in self._field_refs:
+            result = f"{normalized}_{counter}"
+            counter += 1
+        return result
+
+    @staticmethod
+    def _input_type(metadata: dict[str, Any]) -> str:
+        if metadata["tag"] == "textarea":
+            return "textarea"
+        if metadata["tag"] == "select":
+            return "select"
+        if metadata["role"] == "combobox":
+            return "combobox"
+        if metadata["tag"] == "button" or metadata["type"] in {"submit", "button"}:
+            return "button"
+        return metadata["type"] or "text"
+
+    @staticmethod
+    def _semantic(label: str, name: str, autocomplete: str, input_type: str) -> str:
+        haystack = " ".join((label, name, autocomplete)).casefold()
+        if input_type == "password":
+            return "credential"
+        if "one-time-code" in autocomplete or any(
+            marker in haystack for marker in ("verification code", "code de vérification", "otp")
+        ):
+            return "verification_code"
+        if "email" in haystack and any(marker in haystack for marker in ("confirm", "verify")):
+            return "email_confirmation"
+        if "email" in haystack:
+            return "email"
+        if any(marker in haystack for marker in ("resume", "curriculum", "cv")):
+            return "resume"
+        if any(marker in haystack for marker in ("job alert", "talent community", "marketing")):
+            return "marketing_opt_in"
+        if any(marker in haystack for marker in ("privacy", "terms", "data consent")):
+            return "required_consent"
+        if input_type == "button" and any(
+            marker in haystack
+            for marker in ("submit application", "send application", "apply", "postuler")
+        ):
+            return "final_submit"
+        return ""
+
+    @staticmethod
+    def _as_sequence(value: object) -> tuple[object, ...]:
+        if isinstance(value, (list, tuple)):
+            return tuple(value)
+        raise AdapterError("checkbox group answer must be a list")
+
+    @staticmethod
+    def _select_one(reference: _FieldReference, value: str) -> None:
+        locator = (reference.option_locators or {}).get(value)
+        if locator is None:
+            raise AdapterError(f"radio option was not inspected: {value}")
+        locator.check()
+
+    @staticmethod
+    def _checked_options(reference: _FieldReference) -> list[str]:
+        return [
+            option
+            for option, locator in (reference.option_locators or {}).items()
+            if locator.is_checked()
+        ]
+
+
+class PlaywrightTab:
+    def __init__(self, page: Any) -> None:
+        self.page = page
+
+    @property
+    def url(self) -> str:
+        return str(self.page.url)
+
+    @property
+    def closed(self) -> bool:
+        return bool(self.page.is_closed())
+
+    def close(self) -> None:
+        self.page.close()
+
+
+class PlaywrightRuntime:
+    def __init__(self, manager: Any, context: Any) -> None:
+        self._manager = manager
+        self.context = context
+
+    @classmethod
+    def launch(
+        cls,
+        *,
+        user_data_dir: str | Path,
+        headless: bool = True,
+        timeout_ms: int = 30000,
+    ) -> PlaywrightRuntime:
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError as exc:
+            raise PlaywrightUnavailableError(
+                "install the browser extra and Chromium: pip install -e '.[browser]' && "
+                "python -m playwright install chromium"
+            ) from exc
+        profile = Path(user_data_dir)
+        profile.mkdir(parents=True, exist_ok=True)
+        manager = sync_playwright().start()
+        try:
+            context = manager.chromium.launch_persistent_context(
+                user_data_dir=str(profile),
+                headless=headless,
+                accept_downloads=False,
+            )
+            context.set_default_timeout(timeout_ms)
+            return cls(manager, context)
+        except Exception:
+            manager.stop()
+            raise
+
+    def active_page(self) -> PlaywrightPagePort:
+        page = self.context.pages[-1] if self.context.pages else self.context.new_page()
+        return PlaywrightPagePort(page)
+
+    def close_completed_tabs(
+        self,
+        *,
+        completed_url_prefixes: tuple[str, ...],
+        keep_urls: tuple[str, ...] = (),
+    ) -> tuple[str, ...]:
+        return close_completed_tabs(
+            (PlaywrightTab(page) for page in self.context.pages),
+            completed_url_prefixes=completed_url_prefixes,
+            keep_urls=keep_urls,
+        )
+
+    def close(self) -> None:
+        try:
+            self.context.close()
+        finally:
+            self._manager.stop()

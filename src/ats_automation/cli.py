@@ -6,6 +6,16 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from .browser import (
+    BrowserPolicy,
+    BrowserPreparationError,
+    BrowserPreparationService,
+    BrowserPreparationStatus,
+    OriginPolicy,
+    PlaywrightRuntime,
+    PlaywrightUnavailableError,
+    reconcile_page,
+)
 from .database import DatabaseError, WorkflowDatabase
 from .eligibility import EligibilityEngine, EligibilityError, EligibilityPolicy, JobPosting
 from .enums import ApplicationState
@@ -44,6 +54,23 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="persist the audited decision and workflow state",
     )
+
+    browser_inspect = commands.add_parser(
+        "browser-inspect", help="inspect a live ATS form without entering values"
+    )
+    _add_browser_arguments(browser_inspect)
+
+    browser_prepare = commands.add_parser(
+        "browser-prepare", help="fill and validate a supported ATS form without submitting"
+    )
+    _add_browser_arguments(browser_prepare)
+    browser_prepare.add_argument("--job-key", required=True)
+    browser_prepare.add_argument("--answers", required=True, help="non-secret JSON answers")
+
+    browser_reconcile = commands.add_parser(
+        "browser-reconcile", help="classify the current ATS page without changing job state"
+    )
+    _add_browser_arguments(browser_reconcile, require_application_context=False)
 
     register = commands.add_parser("register-job", help="register a job idempotently")
     register.add_argument("--source", required=True)
@@ -94,6 +121,26 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
+def _add_browser_arguments(
+    parser: argparse.ArgumentParser, *, require_application_context: bool = True
+) -> None:
+    parser.add_argument("--url", required=True)
+    parser.add_argument(
+        "--platform",
+        required=require_application_context,
+        choices=["Greenhouse", "SuccessFactors", "SAP SuccessFactors"],
+    )
+    parser.add_argument(
+        "--application-language",
+        required=require_application_context,
+        choices=["en", "fr"],
+    )
+    parser.add_argument("--cv-path")
+    parser.add_argument("--candidate-email", default="yann.brou222@outlook.com")
+    parser.add_argument("--browser-policy", default="config/browser_policy.json")
+    parser.add_argument("--headed", action="store_true")
+
+
 def _service(path: str) -> WorkflowService:
     service = WorkflowService(WorkflowDatabase(path))
     service.initialize()
@@ -112,6 +159,38 @@ def _job_json(job) -> dict[str, object]:
         "ats_platform": job.offer.ats_platform,
         "language": job.offer.language,
         "updated_at": job.updated_at,
+    }
+
+
+def _cv_path(application_language: str, explicit_path: str | None) -> str:
+    if explicit_path:
+        return explicit_path
+    return {
+        "en": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf",
+        "fr": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
+    }[application_language]
+
+
+def _snapshot_json(snapshot) -> dict[str, object]:
+    return {
+        "origin": snapshot.origin,
+        "platform": snapshot.platform,
+        "application_language": snapshot.application_language,
+        "cv_path": snapshot.cv_path,
+        "final_action_label": snapshot.final_action_label,
+        "fields": [
+            {
+                "field_id": field.field_id,
+                "label": field.label,
+                "input_type": field.input_type,
+                "required": field.required,
+                "options": list(field.options),
+                "options_complete": field.options_complete,
+                "semantic": field.semantic,
+                "checked": field.checked,
+            }
+            for field in snapshot.fields
+        ],
     }
 
 
@@ -140,6 +219,82 @@ def run(args: argparse.Namespace) -> int:
             PreflightAction.SKIP: 20,
             PreflightAction.MANUAL_REVIEW: 30,
         }[result.action]
+    elif args.command in {"browser-inspect", "browser-prepare", "browser-reconcile"}:
+        policy = BrowserPolicy.from_file(args.browser_policy)
+        runtime = PlaywrightRuntime.launch(
+            user_data_dir=policy.user_data_dir,
+            headless=not args.headed,
+            timeout_ms=policy.timeout_ms,
+        )
+        try:
+            page = runtime.active_page()
+            page.navigate(args.url)
+            origin_policy = OriginPolicy(
+                allowed_origins=policy.allowed_origins,
+                allowed_host_suffixes=policy.allowed_host_suffixes,
+            )
+            origin_policy.assert_allowed(page.url)
+            if args.command == "browser-reconcile":
+                reconciliation = reconcile_page(page)
+                print(
+                    json.dumps(
+                        {
+                            "state": reconciliation.state.value,
+                            "reason": reconciliation.reason,
+                            "page_url": reconciliation.page_url,
+                        },
+                        ensure_ascii=False,
+                        indent=2,
+                    )
+                )
+                return 0
+            cv_path = _cv_path(args.application_language, args.cv_path)
+            if args.command == "browser-inspect":
+                challenge = page.challenge_category()
+                if challenge:
+                    print(
+                        json.dumps(
+                            {
+                                "status": "paused",
+                                "challenge_category": challenge,
+                                "page_url": page.url,
+                            },
+                            indent=2,
+                        )
+                    )
+                    return 30
+                snapshot = page.inventory(
+                    platform=args.platform,
+                    application_language=args.application_language,
+                    cv_path=cv_path,
+                    candidate_email=args.candidate_email,
+                )
+                print(json.dumps(_snapshot_json(snapshot), ensure_ascii=False, indent=2))
+                return 0
+            answers = json.loads(Path(args.answers).read_text(encoding="utf-8"))
+            if not isinstance(answers, dict):
+                raise BrowserPreparationError("browser answers must be a JSON object")
+            preparation = BrowserPreparationService(
+                service.database, origin_policy
+            ).prepare(
+                job_key=args.job_key,
+                page=page,
+                platform=args.platform,
+                answers=answers,
+                application_language=args.application_language,
+                cv_path=cv_path,
+                candidate_email=args.candidate_email,
+            )
+            print(json.dumps(preparation.as_dict(), ensure_ascii=False, indent=2))
+            return {
+                BrowserPreparationStatus.PREPARED: 0,
+                BrowserPreparationStatus.ALREADY_PREPARED: 0,
+                BrowserPreparationStatus.BLOCKED: 20,
+                BrowserPreparationStatus.AUTHENTICATION_REQUIRED: 30,
+                BrowserPreparationStatus.CHALLENGE_REQUIRED: 31,
+            }[preparation.status]
+        finally:
+            runtime.close()
     elif args.command == "register-job":
         offer = JobOffer(
             source=args.source,
@@ -198,10 +353,12 @@ def main(argv: list[str] | None = None) -> int:
     try:
         return run(build_parser().parse_args(argv))
     except (
+        BrowserPreparationError,
         DatabaseError,
         EligibilityError,
         IdentityError,
         InvalidTransitionError,
+        PlaywrightUnavailableError,
         SecretDetectedError,
         WorkflowError,
         OSError,

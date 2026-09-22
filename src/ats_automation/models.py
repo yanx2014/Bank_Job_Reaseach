@@ -51,3 +51,17 @@ class JobRecord:
     created_at: str
     updated_at: str
 
+
+@dataclass(frozen=True, slots=True)
+class BrowserCheckpoint:
+    job_key: str
+    adapter: str
+    origin: str
+    page_url: str
+    phase: str
+    form_fingerprint: str
+    completed_fields: tuple[str, ...]
+    answer_fingerprints: dict[str, str]
+    state: str
+    last_error_category: str
+    updated_at: str

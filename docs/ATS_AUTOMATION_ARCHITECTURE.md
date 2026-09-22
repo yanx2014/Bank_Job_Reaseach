@@ -1,6 +1,7 @@
 # Secure ATS Automation Architecture
 
-Status: Phases 1 and 2 implemented on 2026-09-22. Live browser, password-manager, mailbox and ChatGPT bridge integrations remain pending.
+Status: Phases 1 through 3 implemented on 2026-09-22. Password-manager,
+mailbox and ChatGPT bridge integrations remain pending.
 
 ## Goal
 
@@ -137,10 +138,16 @@ Date of birth is sensitive personal data. It is versioned because the user expli
 
 1. **Completed:** add schemas for ATS account metadata, event records and adapter contracts; build validation and secret-scanning tests.
 2. **Completed:** implement the orchestrator state machine, deterministic eligibility engine and preflight checks against the existing job registry.
-3. **Partially completed:** Greenhouse and SuccessFactors form-planning logic and fixture-based field and option tests are complete; live browser extraction, filling and reconciliation remain.
+3. **Completed:** add a Playwright runtime for Greenhouse and SuccessFactors,
+   inspect live controls and complete option lists, fill and read back non-secret
+   answers, upload the selected CV, checkpoint resumable progress, classify
+   authentication and challenge pages, reconcile page state and close completed
+   tabs while preserving active search pages. Final submission is structurally
+   unavailable from this browser interface.
 4. Integrate a credential-provider abstraction and secure browser handoff; then connect Outlook with narrow message filters.
 5. Pilot account lookup and recovery without final submission, run a security review, then enable one-use submission approvals.
-6. Add scheduling for country queues, monitoring, reconciliation and safe browser-tab cleanup.
+6. Add scheduling for country queues, monitoring and automated recovery. Reuse
+   the Phase 3 reconciliation and safe tab-cleanup primitives.
 
 ## Acceptance criteria before unattended preparation
 

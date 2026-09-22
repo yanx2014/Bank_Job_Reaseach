@@ -20,8 +20,8 @@ Le socle d'automatisation ATS est documenté dans
 [`docs/ATS_AUTOMATION_IMPLEMENTATION.md`](docs/ATS_AUTOMATION_IMPLEMENTATION.md).
 Il fournit un état SQLite local, une déduplication déterministe, un journal
 d'événements, des contrôles anti-secret, une qualification automatique des offres,
-une préparation testée pour Greenhouse et SuccessFactors et une autorisation à
-usage unique avant toute soumission.
+une préparation en navigateur pour Greenhouse et SuccessFactors, des points de
+reprise sans secrets et une autorisation à usage unique avant toute soumission.
 
 ### 2. Prospection directe par email et LinkedIn
 

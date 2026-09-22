@@ -10,11 +10,11 @@ from typing import Any
 from uuid import uuid4
 
 from .enums import AccountState, ApplicationState, ApprovalStatus, EventType
-from .models import AccountMetadata, FieldPattern, JobOffer, JobRecord
+from .models import AccountMetadata, BrowserCheckpoint, FieldPattern, JobOffer, JobRecord
 from .security import assert_no_secrets
 
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 
 
 def utc_now() -> str:
@@ -127,6 +127,21 @@ class WorkflowDatabase:
                     confidence REAL NOT NULL DEFAULT 0.0,
                     last_seen_at TEXT NOT NULL
                 );
+
+                CREATE TABLE IF NOT EXISTS browser_checkpoints (
+                    job_key TEXT PRIMARY KEY,
+                    adapter TEXT NOT NULL,
+                    origin TEXT NOT NULL,
+                    page_url TEXT NOT NULL,
+                    phase TEXT NOT NULL,
+                    form_fingerprint TEXT NOT NULL,
+                    completed_fields_json TEXT NOT NULL DEFAULT '[]',
+                    answer_fingerprints_json TEXT NOT NULL DEFAULT '{}',
+                    state TEXT NOT NULL,
+                    last_error_category TEXT NOT NULL DEFAULT '',
+                    updated_at TEXT NOT NULL,
+                    FOREIGN KEY(job_key) REFERENCES jobs(job_key)
+                );
                 """
             )
             row = connection.execute(
@@ -134,6 +149,11 @@ class WorkflowDatabase:
             ).fetchone()
             current = row["version"] if row else None
             if current is None:
+                connection.execute(
+                    "INSERT INTO schema_metadata(schema_version, applied_at) VALUES (?, ?)",
+                    (SCHEMA_VERSION, utc_now()),
+                )
+            elif current == 1:
                 connection.execute(
                     "INSERT INTO schema_metadata(schema_version, applied_at) VALUES (?, ?)",
                     (SCHEMA_VERSION, utc_now()),
@@ -451,6 +471,111 @@ class WorkflowDatabase:
                 ),
             )
 
+    def save_browser_checkpoint(
+        self,
+        *,
+        job_key: str,
+        adapter: str,
+        origin: str,
+        page_url: str,
+        phase: str,
+        form_fingerprint: str,
+        completed_fields: tuple[str, ...],
+        answer_fingerprints: Mapping[str, str],
+        state: str,
+        last_error_category: str = "",
+        event_type: EventType = EventType.BROWSER_CHECKPOINTED,
+    ) -> None:
+        payload = {
+            "adapter": adapter,
+            "origin": origin,
+            "page_url": page_url,
+            "phase": phase,
+            "form_fingerprint": form_fingerprint,
+            "completed_fields": list(completed_fields),
+            "answer_fingerprints": dict(answer_fingerprints),
+            "state": state,
+            "last_error_category": last_error_category,
+        }
+        assert_no_secrets(payload)
+        now = utc_now()
+        with self.connection() as connection:
+            job_row = connection.execute(
+                "SELECT state FROM jobs WHERE job_key = ?", (job_key,)
+            ).fetchone()
+            if job_row is None:
+                raise DatabaseError(f"job not found: {job_key}")
+            connection.execute(
+                """
+                INSERT INTO browser_checkpoints(
+                    job_key, adapter, origin, page_url, phase, form_fingerprint,
+                    completed_fields_json, answer_fingerprints_json, state,
+                    last_error_category, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ON CONFLICT(job_key) DO UPDATE SET
+                    adapter = excluded.adapter,
+                    origin = excluded.origin,
+                    page_url = excluded.page_url,
+                    phase = excluded.phase,
+                    form_fingerprint = excluded.form_fingerprint,
+                    completed_fields_json = excluded.completed_fields_json,
+                    answer_fingerprints_json = excluded.answer_fingerprints_json,
+                    state = excluded.state,
+                    last_error_category = excluded.last_error_category,
+                    updated_at = excluded.updated_at
+                """,
+                (
+                    job_key,
+                    adapter,
+                    origin,
+                    page_url,
+                    phase,
+                    form_fingerprint,
+                    json.dumps(list(completed_fields), ensure_ascii=False),
+                    json.dumps(dict(answer_fingerprints), ensure_ascii=False, sort_keys=True),
+                    state,
+                    last_error_category,
+                    now,
+                ),
+            )
+            current_state = ApplicationState(job_row["state"])
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=event_type,
+                from_state=current_state,
+                to_state=current_state,
+                payload=payload,
+            )
+
+    def get_browser_checkpoint(self, job_key: str) -> BrowserCheckpoint | None:
+        with self.connection() as connection:
+            row = connection.execute(
+                "SELECT * FROM browser_checkpoints WHERE job_key = ?", (job_key,)
+            ).fetchone()
+        if row is None:
+            return None
+        return BrowserCheckpoint(
+            job_key=row["job_key"],
+            adapter=row["adapter"],
+            origin=row["origin"],
+            page_url=row["page_url"],
+            phase=row["phase"],
+            form_fingerprint=row["form_fingerprint"],
+            completed_fields=tuple(json.loads(row["completed_fields_json"])),
+            answer_fingerprints=dict(json.loads(row["answer_fingerprints_json"])),
+            state=row["state"],
+            last_error_category=row["last_error_category"],
+            updated_at=row["updated_at"],
+        )
+
+    def delete_browser_checkpoint(self, job_key: str) -> bool:
+        with self.connection() as connection:
+            cursor = connection.execute(
+                "DELETE FROM browser_checkpoints WHERE job_key = ?", (job_key,)
+            )
+        return cursor.rowcount == 1
+
     def events_for(self, job_key: str) -> list[dict[str, Any]]:
         with self.connection() as connection:
             rows = connection.execute(
@@ -470,7 +595,9 @@ class WorkflowDatabase:
             result = connection.execute("PRAGMA integrity_check").fetchone()[0]
             rows = connection.execute(
                 "SELECT metadata_json FROM jobs UNION ALL "
-                "SELECT payload_json FROM application_events"
+                "SELECT payload_json FROM application_events UNION ALL "
+                "SELECT completed_fields_json FROM browser_checkpoints UNION ALL "
+                "SELECT answer_fingerprints_json FROM browser_checkpoints"
             ).fetchall()
         for row in rows:
             assert_no_secrets(json.loads(row[0]))
