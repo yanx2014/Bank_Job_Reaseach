@@ -40433,13 +40433,13 @@
       "contact_id": "BANK-075",
       "due_at": "2026-09-22T08:45:19+02:00",
       "email": "gaelle.gondran-tellier@bnpparibas.com",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-075|gmail|follow_up_2|1a0a046a59d53391|gaelle.gondran-tellier@bnpparibas.com",
       "name": "Gaelle Gondran-Tellier",
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b3432e11fd348",
       "source_sent_at": "2026-09-18T08:45:19+02:00",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046a59d53391",
       "variable2": "Gaelle",
@@ -40449,15 +40449,16 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:45:22+02:00",
       "provider_reconciliation": {
-        "checked_at": "2026-09-22T08:52:00+02:00",
+        "checked_at": "2026-09-22T08:56:37.000+02:00",
         "human_reply_found": false,
         "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true,
+        "sent_folder_recheck_required_before_send": false,
         "gmail_thread_revalidated": true,
         "outlook_cross_box_matches": 0,
         "linkedin_sequence_absent_in_state": true,
         "recipient_external_verified": true,
-        "recipient_self_address_guard_passed": true
+        "recipient_self_address_guard_passed": true,
+        "sent_folder_confirmed": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
@@ -40469,7 +40470,10 @@
       "reserved_at": "2026-09-22T08:52:00+02:00",
       "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
-      "revalidated_at": "2026-09-22T08:52:00+02:00"
+      "revalidated_at": "2026-09-22T08:52:00+02:00",
+      "sent_at": "2026-09-22T08:56:37.000+02:00",
+      "sent_message_id": "1a0c7e6f614e2e61",
+      "sent_folder_confirmed": true
     },
     {
       "channel": "gmail",
@@ -53222,7 +53226,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-22T08:52:00+02:00",
+  "updated_at": "2026-09-22T08:56:37.000+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -55630,6 +55634,21 @@
       "sent_folder_confirmed": true,
       "recipient_self_address_guard_passed": true,
       "batch_id": "EMAIL_FOLLOWUPS_20260922_0830"
+    },
+    {
+      "contact_id": "BANK-075",
+      "channel": "gmail",
+      "sequence_step": "follow_up_2",
+      "status": "SENT_CONFIRMED",
+      "idempotency_key": "BANK-075|gmail|follow_up_2|1a0a046a59d53391|gaelle.gondran-tellier@bnpparibas.com",
+      "email": "gaelle.gondran-tellier@bnpparibas.com",
+      "thread_id": "1a0a046a59d53391",
+      "source_message_id": "1a0b3432e11fd348",
+      "sent_message_id": "1a0c7e6f614e2e61",
+      "sent_at": "2026-09-22T08:56:37.000+02:00",
+      "sent_folder_confirmed": true,
+      "recipient_self_address_guard_passed": true,
+      "batch_id": "EMAIL_FOLLOWUPS_20260922_0830"
     }
   ],
   "email_followup_batch_last_run": {
@@ -55765,7 +55784,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-22T08:52:00+02:00",
+  "last_updated_at": "2026-09-22T08:56:37.000+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -55784,19 +55803,19 @@
     },
     "2026-09-22": {
       "batch_id": "EMAIL_FOLLOWUPS_20260922_0830",
-      "confirmed_total": 4,
-      "gmail_confirmed": 4,
+      "confirmed_total": 5,
+      "gmail_confirmed": 5,
       "outlook_confirmed": 0,
       "refusal_thank_you_confirmed": 2,
       "follow_up_1_confirmed": 0,
       "manual_request_followups_confirmed": 0,
-      "follow_up_2_confirmed": 2,
+      "follow_up_2_confirmed": 3,
       "initial_emails_confirmed": 0,
-      "functional_outreach_confirmed": 2,
+      "functional_outreach_confirmed": 3,
       "courtesy_outside_quota_confirmed": 2,
       "daily_functional_capacity": 100,
       "started_at": "2026-09-22T08:45:01+02:00",
-      "last_confirmed_at": "2026-09-22T08:50:57+02:00"
+      "last_confirmed_at": "2026-09-22T08:56:37.000+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -55807,7 +55826,7 @@
     "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 19,
-    "confirmed_count": 4,
+    "confirmed_count": 5,
     "candidate_keys": [
       "BANK-042|email|refusal_thanks|1a09f62edca8fabf",
       "BANK-055|email|refusal_thanks|1a0a974f4c0d0632",
@@ -55868,10 +55887,18 @@
         "kind": "follow_up_2",
         "message_id": "1a0c7e1c6a57e377",
         "sent_at": "2026-09-22T08:50:57+02:00"
+      },
+      {
+        "id": "BANK-075",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_2",
+        "message_id": "1a0c7e6f614e2e61",
+        "sent_at": "2026-09-22T08:56:37.000+02:00"
       }
     ],
-    "external_messages_sent": 4,
-    "recipient_guard_passed_count": 4,
+    "external_messages_sent": 5,
+    "recipient_guard_passed_count": 5,
     "ooo_no_return_date_excluded_count": 0,
     "classification_only": false,
     "initial_emails_sent": 0,
