@@ -53836,7 +53836,7 @@
     "unique_contacts_approached": 499,
     "linkedin_openings_awaiting_required_tool_confirmation": 0
   },
-  "updated_at": "2026-09-22T13:03:00+02:00",
+  "updated_at": "2026-09-22T13:03:20+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -57045,7 +57045,9 @@
       "outlook_campaign_returns_after_cursor": 0,
       "technical_recoveries": 1
     },
-    "final_state_status": "PERSISTED_PENDING_PROJECTION"
+    "final_state_status": "PERSISTED",
+    "projection_commit": "7f0f1f4cad3e2e9929c94c1765e2f41a0723768b",
+    "final_state_commit": "b9f98f09a20a8b48bfd8213a1053c8032066f198"
   },
   "campaign_deadline_scope": "INITIAL_EMAIL_ONLY",
   "linkedin_invitation_deadline": null,
@@ -57453,7 +57455,9 @@
     "daily_functional_confirmed": 53,
     "daily_capacity_remaining": 47,
     "technical_recoveries": 1,
-    "model_changes": 0
+    "model_changes": 0,
+    "projection_commit": "7f0f1f4cad3e2e9929c94c1765e2f41a0723768b",
+    "projection_status": "PERSISTED"
   },
   "ooo_no_return_date_stops": [
     {
