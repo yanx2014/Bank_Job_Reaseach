@@ -6,10 +6,13 @@ from typing import Protocol
 
 @dataclass(frozen=True, slots=True)
 class FieldInspection:
+    field_id: str
     label: str
     input_type: str
     required: bool
     options: tuple[str, ...] = ()
+    options_complete: bool = True
+    semantic: str = ""
     checked: bool | None = None
 
 
@@ -19,10 +22,14 @@ class FormSnapshot:
     platform: str
     fields: tuple[FieldInspection, ...]
     final_action_label: str
+    application_language: str = "unknown"
+    cv_path: str = ""
+    candidate_email: str = ""
 
 
 @dataclass(frozen=True, slots=True)
 class ValidationIssue:
+    code: str
     field: str
     message: str
     blocking: bool = True
@@ -37,7 +44,7 @@ class ATSAdapter(Protocol):
 
     def inspect(self) -> FormSnapshot: ...
 
-    def fill(self, answers: dict[str, str]) -> None: ...
+    def fill(self, answers: dict[str, object]) -> None: ...
 
     def validate(self) -> tuple[ValidationIssue, ...]: ...
 

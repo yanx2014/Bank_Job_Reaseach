@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "source_policy": "config/JOB_QUALIFICATION_POLICY.md",
+  "maximum_posting_age_days": 7,
+  "target_countries": {
+    "FR": ["France"],
+    "GB": ["United Kingdom", "UK", "Royaume-Uni"],
+    "US": ["United States", "USA", "États-Unis"],
+    "LU": ["Luxembourg"],
+    "CH": ["Switzerland", "Suisse"]
+  },
+  "allowed_contract_types": ["full_time", "full-time", "contract", "cdi", "cdd"],
+  "internship_terms": [
+    "internship",
+    "intern",
+    "stage",
+    "stagiaire",
+    "placement year",
+    "industrial placement"
+  ],
+  "minimum_skill_matches": 2,
+  "verified_skills": {
+    "Python": ["python"],
+    "SQL": ["sql"],
+    "Power BI": ["power bi", "powerbi"],
+    "DAX": ["dax"],
+    "Power Query": ["power query"],
+    "Excel": ["excel", "microsoft excel"],
+    "VBA": ["vba", "visual basic for applications"],
+    "SAP": ["sap"],
+    "OCR": ["ocr", "optical character recognition"],
+    "Power Automate": ["power automate"],
+    "Power Apps": ["power apps", "powerapps"],
+    "SharePoint": ["sharepoint"],
+    "REST APIs": ["rest api", "rest apis", "api rest"],
+    "OpenAI API": ["openai api"],
+    "Claude Code": ["claude code"],
+    "Vapi": ["vapi"],
+    "Linux": ["linux", "scheduled linux tasks"],
+    "requirements gathering": ["requirements gathering", "business requirements"],
+    "process analysis": ["process analysis", "business process analysis"],
+    "reporting": ["reporting", "management reporting"],
+    "data quality": ["data quality"],
+    "user enablement": ["user enablement", "user support", "training users"],
+    "governance": ["governance"],
+    "compliance": ["compliance"],
+    "workflow improvement": ["workflow improvement", "process improvement", "automation"]
+  },
+  "verified_languages": {
+    "French": "native",
+    "English": "B2"
+  },
+  "language_aliases": {
+    "French": ["français", "francais", "fr"],
+    "English": ["anglais", "en"]
+  },
+  "work_authorization": {
+    "FR": {
+      "status": "authorized",
+      "sponsorship_required": "no",
+      "reason": "French citizen; no employer sponsorship required"
+    },
+    "LU": {
+      "status": "authorized",
+      "sponsorship_required": "no",
+      "reason": "French and EU citizen; no employer sponsorship required"
+    },
+    "CH": {
+      "status": "authorized",
+      "sponsorship_required": "no",
+      "reason": "EU-Switzerland free movement applies; permit formalities may remain"
+    },
+    "GB": {
+      "status": "not_authorized",
+      "sponsorship_required": "yes",
+      "reason": "No current UK work authorization; employer sponsorship required"
+    },
+    "US": {
+      "status": "unknown",
+      "sponsorship_required": "unknown",
+      "reason": "US immigration status has not been verified; ask when first required"
+    }
+  },
+  "cv_by_language": {
+    "fr": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
+    "en": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf"
+  }
+}
+

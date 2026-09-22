@@ -3,12 +3,15 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from datetime import date
 from pathlib import Path
 
 from .database import DatabaseError, WorkflowDatabase
+from .eligibility import EligibilityEngine, EligibilityError, EligibilityPolicy, JobPosting
 from .enums import ApplicationState
 from .idempotency import IdentityError
 from .models import JobOffer
+from .preflight import PreflightAction, PreflightService
 from .security import SecretDetectedError
 from .service import WorkflowError, WorkflowService
 from .state_machine import InvalidTransitionError
@@ -27,6 +30,20 @@ def build_parser() -> argparse.ArgumentParser:
 
     legacy = commands.add_parser("import-registry", help="import the existing JSON registry")
     legacy.add_argument("--path", default="data/job_application_registry.json")
+
+    preflight = commands.add_parser(
+        "preflight", help="qualify and deduplicate a structured job posting"
+    )
+    preflight.add_argument(
+        "--input", required=True, help="JSON input matching job_preflight schema"
+    )
+    preflight.add_argument("--policy", default="config/eligibility_policy.json")
+    preflight.add_argument("--evaluated-on", help="deterministic evaluation date in YYYY-MM-DD")
+    preflight.add_argument(
+        "--record",
+        action="store_true",
+        help="persist the audited decision and workflow state",
+    )
 
     register = commands.add_parser("register-job", help="register a job idempotently")
     register.add_argument("--source", required=True)
@@ -105,6 +122,24 @@ def run(args: argparse.Namespace) -> int:
     elif args.command == "import-registry":
         inserted, existing = service.import_legacy_registry(args.path)
         print(f"Imported {inserted}; already present {existing}")
+    elif args.command == "preflight":
+        payload = json.loads(Path(args.input).read_text(encoding="utf-8"))
+        if not isinstance(payload, dict):
+            raise EligibilityError("preflight input must be a JSON object")
+        posting = JobPosting.from_mapping(payload)
+        engine = EligibilityEngine(EligibilityPolicy.from_file(args.policy))
+        evaluated_on = date.fromisoformat(args.evaluated_on) if args.evaluated_on else None
+        result = PreflightService(service.database, engine).evaluate(
+            posting, evaluated_on=evaluated_on, record=args.record
+        )
+        print(json.dumps(result.as_dict(), ensure_ascii=False, indent=2))
+        return {
+            PreflightAction.APPLY: 0,
+            PreflightAction.RESUME_EXISTING: 0,
+            PreflightAction.BLOCK_ALREADY_SUBMITTED: 10,
+            PreflightAction.SKIP: 20,
+            PreflightAction.MANUAL_REVIEW: 30,
+        }[result.action]
     elif args.command == "register-job":
         offer = JobOffer(
             source=args.source,
@@ -164,6 +199,7 @@ def main(argv: list[str] | None = None) -> int:
         return run(build_parser().parse_args(argv))
     except (
         DatabaseError,
+        EligibilityError,
         IdentityError,
         InvalidTransitionError,
         SecretDetectedError,

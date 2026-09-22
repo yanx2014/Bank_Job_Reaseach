@@ -1,6 +1,6 @@
 # Secure ATS Automation Architecture
 
-Status: Phase 1 foundation implemented on 2026-09-22. Browser, password-manager, mailbox and ChatGPT bridge integrations remain pending.
+Status: Phases 1 and 2 implemented on 2026-09-22. Live browser, password-manager, mailbox and ChatGPT bridge integrations remain pending.
 
 ## Goal
 
@@ -136,8 +136,8 @@ Date of birth is sensitive personal data. It is versioned because the user expli
 ## Proposed implementation phases
 
 1. **Completed:** add schemas for ATS account metadata, event records and adapter contracts; build validation and secret-scanning tests.
-2. Implement the orchestrator state machine and deterministic preflight checks against the existing job registry.
-3. Implement ATS adapters, starting with SuccessFactors and Greenhouse, with fixture-based field and option tests.
+2. **Completed:** implement the orchestrator state machine, deterministic eligibility engine and preflight checks against the existing job registry.
+3. **Partially completed:** Greenhouse and SuccessFactors form-planning logic and fixture-based field and option tests are complete; live browser extraction, filling and reconciliation remain.
 4. Integrate a credential-provider abstraction and secure browser handoff; then connect Outlook with narrow message filters.
 5. Pilot account lookup and recovery without final submission, run a security review, then enable one-use submission approvals.
 6. Add scheduling for country queues, monitoring, reconciliation and safe browser-tab cleanup.
@@ -151,4 +151,3 @@ Date of birth is sensitive personal data. It is versioned because the user expli
 - Account creation, password changes and final submission have distinct gates.
 - An uncertain submit cannot trigger a blind retry.
 - The end-to-end pilot passes on at least two ATS platforms with redacted audit evidence.
-

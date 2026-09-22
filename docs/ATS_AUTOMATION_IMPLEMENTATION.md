@@ -2,9 +2,10 @@
 
 ## Current milestone
 
-Phase 1 is implemented as a dependency-light Python 3.12 package. It establishes
-the persistent local workflow model and the safety boundaries needed before adding
-browser, password-manager, mailbox or ChatGPT integrations.
+Phases 1 and 2 are implemented as a dependency-light Python 3.12 package. The
+system now has a persistent workflow model, deterministic qualification and
+duplicate-aware preflight checks. Browser, password-manager, mailbox and ChatGPT
+integrations remain disabled.
 
 Implemented capabilities:
 
@@ -20,6 +21,23 @@ Implemented capabilities:
   submit and reconcile;
 - a CLI and standard-library test suite suitable for CI.
 
+Phase 2 adds:
+
+- a machine-readable eligibility policy bound to the five-country search rules;
+- deterministic country, recency, contract, internship, skill, experience,
+  mandatory-language, indispensable-requirement and work-authorization gates;
+- country-specific sponsorship behavior for France, Luxembourg, Switzerland, the
+  United Kingdom and the United States;
+- posting-language selection of the canonical French or English CV;
+- duplicate preflight actions that block submitted jobs and resume unfinished jobs;
+- audited persistence of eligible, rejected and review-required decisions;
+- fixture-driven Greenhouse and SuccessFactors form planning;
+- complete option-list enforcement before selecting combo-boxes, dropdowns,
+  radio groups or checkbox groups;
+- validation of the approved Outlook address, CV language, required fields,
+  email confirmation and disabled marketing consent;
+- an explicit refusal to perform live browser submission during Phase 2.
+
 ## Local quick start
 
 Use Python 3.12 or newer from the repository root:
@@ -30,6 +48,8 @@ PYTHONPATH=src python -m ats_automation --db runtime/ats_automation.db \
   import-registry --path data/job_application_registry.json
 PYTHONPATH=src python -m ats_automation --db runtime/ats_automation.db list
 PYTHONPATH=src python -m ats_automation --db runtime/ats_automation.db validate-store
+PYTHONPATH=src python -m ats_automation --db runtime/ats_automation.db preflight \
+  --input examples/job_preflight.example.json --evaluated-on 2026-09-22 --record
 ```
 
 Install the local CLI if preferred:
@@ -71,7 +91,7 @@ common token formats as defense in depth.
 
 ## Next milestone
 
-Phase 2 will implement the eligibility engine and fixture-tested Greenhouse and
-SuccessFactors adapters. The first live pilot will prepare forms without submitting
-and will require explicit approval before any account creation or final application.
-
+Phase 3 will connect the Greenhouse and SuccessFactors planning logic to a live
+Playwright browser, extract all form controls and options, fill non-secret fields,
+upload the correct CV, save resumable progress and reconcile page state. It will
+still stop for authentication, CAPTCHA, MFA, account creation and final submission.

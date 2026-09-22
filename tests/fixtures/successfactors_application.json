@@ -1,0 +1,73 @@
+{
+  "platform": "SAP SuccessFactors",
+  "origin": "https://career5.successfactors.eu/career",
+  "page_text": "SAP SuccessFactors candidate profile",
+  "application_language": "en",
+  "cv_path": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf",
+  "candidate_email": "yann.brou222@outlook.com",
+  "final_action_label": "Apply",
+  "fields": [
+    {
+      "field_id": "email",
+      "label": "Email Address",
+      "input_type": "email",
+      "required": true,
+      "semantic": "email"
+    },
+    {
+      "field_id": "email_confirmation",
+      "label": "Confirm Email Address",
+      "input_type": "email",
+      "required": true,
+      "semantic": "email_confirmation"
+    },
+    {
+      "field_id": "country",
+      "label": "Country/Region of Residence",
+      "input_type": "select",
+      "required": true,
+      "options": ["France", "Luxembourg", "Switzerland", "United Kingdom", "United States"],
+      "options_complete": true,
+      "semantic": "country"
+    },
+    {
+      "field_id": "work_authorization",
+      "label": "Are you legally authorized to work in this country?",
+      "input_type": "radio",
+      "required": true,
+      "options": ["Yes", "No"],
+      "options_complete": true,
+      "semantic": "work_authorization"
+    },
+    {
+      "field_id": "privacy",
+      "label": "Privacy statement",
+      "input_type": "checkbox",
+      "required": true,
+      "semantic": "required_consent",
+      "checked": false
+    },
+    {
+      "field_id": "talent_community",
+      "label": "Join our talent community",
+      "input_type": "checkbox",
+      "required": false,
+      "semantic": "marketing_opt_in",
+      "checked": false
+    },
+    {
+      "field_id": "resume",
+      "label": "Resume",
+      "input_type": "file",
+      "required": true,
+      "semantic": "resume"
+    },
+    {
+      "field_id": "apply",
+      "label": "Apply",
+      "input_type": "button",
+      "required": false,
+      "semantic": "final_submit"
+    }
+  ]
+}

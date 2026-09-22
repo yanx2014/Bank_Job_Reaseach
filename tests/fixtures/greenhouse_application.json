@@ -1,0 +1,72 @@
+{
+  "platform": "Greenhouse",
+  "origin": "https://job-boards.greenhouse.io/dvtrading",
+  "page_text": "Powered by Greenhouse",
+  "application_language": "en",
+  "cv_path": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf",
+  "candidate_email": "yann.brou222@outlook.com",
+  "final_action_label": "Submit Application",
+  "fields": [
+    {
+      "field_id": "first_name",
+      "label": "First Name",
+      "input_type": "text",
+      "required": true,
+      "semantic": "first_name"
+    },
+    {
+      "field_id": "email",
+      "label": "Email",
+      "input_type": "email",
+      "required": true,
+      "semantic": "email"
+    },
+    {
+      "field_id": "school",
+      "label": "School",
+      "input_type": "combobox",
+      "required": true,
+      "options": ["École Polytechnique", "University of Paris", "Other"],
+      "options_complete": true,
+      "semantic": "school"
+    },
+    {
+      "field_id": "undergraduate_disciplines",
+      "label": "Undergraduate disciplines",
+      "input_type": "checkbox_group",
+      "required": true,
+      "options": [
+        "Accounting",
+        "Computer Science",
+        "Cybersecurity",
+        "Entrepreneurship",
+        "Information Systems",
+        "Other"
+      ],
+      "options_complete": true,
+      "semantic": "undergraduate_disciplines"
+    },
+    {
+      "field_id": "resume",
+      "label": "Resume",
+      "input_type": "file",
+      "required": true,
+      "semantic": "resume"
+    },
+    {
+      "field_id": "job_alerts",
+      "label": "Receive job alerts",
+      "input_type": "checkbox",
+      "required": false,
+      "semantic": "marketing_opt_in",
+      "checked": false
+    },
+    {
+      "field_id": "submit",
+      "label": "Submit Application",
+      "input_type": "button",
+      "required": false,
+      "semantic": "final_submit"
+    }
+  ]
+}

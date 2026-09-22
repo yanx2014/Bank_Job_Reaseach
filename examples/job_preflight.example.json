@@ -1,0 +1,22 @@
+{
+  "source": "LinkedIn",
+  "source_job_id": "example-001",
+  "source_url": "https://www.linkedin.com/jobs/view/example-001",
+  "employer": "Example Bank",
+  "title": "Junior Data Analyst",
+  "country": "France",
+  "application_url": "https://jobs.example.test/apply/example-001",
+  "ats_platform": "Greenhouse",
+  "posting_date": "2026-09-22",
+  "contract_type": "full_time",
+  "description": "Permanent analyst role using Python and SQL.",
+  "required_skills": ["Python", "SQL", "Excel"],
+  "posting_language": "English",
+  "mandatory_experience_years": null,
+  "verified_relevant_experience_years": null,
+  "language_requirements": [
+    {"language": "English", "mandatory": true, "minimum_level": "B2"}
+  ],
+  "indispensable_requirements": [],
+  "sponsorship_available": "unknown"
+}

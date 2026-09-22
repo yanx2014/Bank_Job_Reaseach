@@ -37,3 +37,12 @@ An offer is eligible only if it passes every gate below.
 ## Audit trail
 
 For every qualified or rejected offer, record: offer URL/reference, company, title, country, language, posting date, contract type, explicit years requirement, Yann's relevant experience calculation, matched skills, missing mandatory requirements, gate-by-gate result, final decision, and evidence.
+
+## Automation binding
+
+- The deterministic implementation reads `config/eligibility_policy.json` and emits the gate evidence defined in `schemas/job_preflight.schema.json`.
+- Required skills, mandatory experience, mandatory languages and indispensable requirements must be supplied as structured, evidence-backed facts. The engine does not infer them from ambiguous text.
+- Missing information that prevents a reliable mandatory decision produces `needs_review`; it must never be converted silently into an automatic pass.
+- Existing submitted job keys are blocked before ATS preparation. Existing unfinished records are resumed instead of duplicated.
+- Any policy or verified-profile change must update the machine-readable policy and its regression tests in the same commit.
+
