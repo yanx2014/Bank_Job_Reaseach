@@ -3079,6 +3079,21 @@
       "next_followup_at": null,
       "automatic_reactivation": false,
       "date_interpretation": "STALE_OR_AMBIGUOUS_24_08_NO_USABLE_FUTURE_RETURN"
+    },
+    {
+      "contact_id": "BANK-104",
+      "channel": "all",
+      "reason": "HUMAN_REPLY_STOPS_ALL_OUTREACH",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+      "source_message_id": "1a0ce332deff0c3c",
+      "thread_id": "1a0a434a43c1648b",
+      "received_at": "2026-09-23T14:17:33+02:00",
+      "stopped_at": "2026-09-23T14:47:45.454+02:00",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "next_followup_at": null,
+      "manual_reply_after_event": false,
+      "linkedIn_sequence_absent_in_state": true
     }
   ],
   "email_sequence_suspensions": [
@@ -9321,6 +9336,20 @@
       "courtesy_eligible": false,
       "courtesy_exclusion_reason": "AUTOMATIC_ABSENCE",
       "summary": "Automatic absence cites Monday 24/08 without a usable future return date; the date is stale/ambiguous on 2026-09-23 and cannot authorize an inferred return."
+    },
+    {
+      "message_id": "1a0ce332deff0c3c",
+      "thread_id": "1a0a434a43c1648b",
+      "contact_id": "BANK-104",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+      "received_at": "2026-09-23T14:17:33+02:00",
+      "processed_at": "2026-09-23T14:47:45.454+02:00",
+      "sequence_effect": "STOPPED_ALL_OUTREACH_CHANNELS",
+      "external_action_taken": false,
+      "manual_reply_after_event": false,
+      "courtesy_eligible": true,
+      "courtesy_exclusion_reason": null,
+      "summary": "No position is currently open in the contact's teams; no redirection, opposition, proposal, or application forwarding."
     }
   ],
   "gmail_webhook_events_processed": [
@@ -32287,34 +32316,34 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-23T13:25:20+02:00",
+    "checked_at": "2026-09-23T14:47:45.454+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
-    "provider_rows_returned": 200,
+    "provider_rows_returned": 100,
     "incoming_messages_after_cursor": 0,
     "sent_messages_after_cursor": 0,
-    "inclusive_or_older_rows_ignored": 200,
-    "classified": 3,
+    "inclusive_or_older_rows_ignored": 100,
+    "classified": 1,
     "outside_campaign": 0,
-    "human_replies": 2,
-    "unfavorable_replies": 2,
+    "human_replies": 1,
+    "unfavorable_replies": 1,
     "application_forwarded": 0,
     "redirections_manual_required": 0,
     "automatic_absences_dated": 0,
-    "automatic_absences_no_date_new": 1,
+    "automatic_absences_no_date_new": 0,
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "courtesy_replies_queued": 2,
+    "courtesy_replies_queued": 1,
     "manual_request_followups_queued": 0,
     "external_messages_sent": 0,
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 42,
     "recipient_guard_blocked_actions": 95,
-    "gmail_cross_box_messages_examined_after_previous_check": 77,
-    "gmail_cross_box_campaign_matches_after_cursor": 3,
-    "gmail_cross_box_outside_campaign_not_reclassified": 74,
+    "gmail_cross_box_messages_examined_after_previous_check": 3,
+    "gmail_cross_box_campaign_matches_after_cursor": 1,
+    "gmail_cross_box_outside_campaign_not_reclassified": 2,
     "manual_actions_admissible": 0,
     "inbox_cursor_advanced": false,
     "sent_cursor_advanced": false,
@@ -32322,7 +32351,9 @@
     "inbox_cursor_received_at": "2026-09-23T09:27:10Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_NEW_OUTLOOK_MESSAGES_TWO_GMAIL_HUMAN_REPLIES_AND_ONE_OOO_STOP_CLASSIFIED_QUEUES_UPDATED"
+    "gmail_cross_box_last_classified_message_id": "1a0ce332deff0c3c",
+    "gmail_cross_box_last_classified_history_id": "9163305",
+    "result": "NO_NEW_OUTLOOK_MESSAGES_ONE_GMAIL_HUMAN_UNFAVORABLE_REPLY_CLASSIFIED_COURTESY_QUEUED"
   },
   "outlook_delivery_review_required": [
     {
@@ -33758,7 +33789,7 @@
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-23T12:39:01+02:00",
+    "checked_at": "2026-09-23T14:47:45.454+02:00",
     "cursor_received_at": "2026-09-23T09:27:10Z",
     "messages_after_cursor": 0,
     "human_replies": 0,
@@ -34725,7 +34756,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-23T12:39:01+02:00",
+    "checked_at": "2026-09-23T14:47:45.454+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -34737,10 +34768,10 @@
     "messages_examined": 0,
     "new_sent_messages_after_cursor": 0,
     "provider_pages_examined": 1,
-    "provider_rows_returned": 100,
+    "provider_rows_returned": 50,
     "provider_page_crossed_previous_cursor": true,
     "result": "NO_NEW_SENT_MESSAGES_CURSOR_UNCHANGED_SELF_RECIPIENT_SENT_ITEMS_IGNORED",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260923_123901"
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260923144745"
   },
   "pending_email2_fallbacks": [
     {
@@ -55719,6 +55750,47 @@
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Fabrice,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
       "thread_id": "1a0a435dc2e5abf0"
+    },
+    {
+      "channel": "email",
+      "contact_id": "BANK-104",
+      "email": "benoit.guillot-legoff@natixis.com",
+      "eligible_at": "2026-09-23T14:17:33+02:00",
+      "due_at": "2026-09-23T14:17:33+02:00",
+      "external_action_taken": false,
+      "first_name": "Benoît",
+      "idempotency_key": "BANK-104|email|refusal_thanks|1a0a434a43c1648b",
+      "mailbox": "gmail",
+      "name": "Benoît Guillot-Le Goff",
+      "policy_eligibility": "ELIGIBLE_HUMAN_UNFAVORABLE_NO_OPEN_POSITION_NO_REDIRECTION",
+      "proof": {
+        "checked_at": "2026-09-23T14:47:45.454+02:00",
+        "gmail_inbound_message_id": "1a0ce332deff0c3c",
+        "gmail_received_at": "2026-09-23T14:17:33+02:00",
+        "gmail_thread_messages": 4,
+        "gmail_sent_messages_after_reply": 0,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "duplicate_courtesy_found": false,
+        "manual_post_reply_message_found": false,
+        "template_sha": "a3bc1cf7f2f6ec0a53735e6aca31eabe71cce549",
+        "template_exact_section": "## Texte exact : email et LinkedIn",
+        "subject_revalidated_from_gmail_thread": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true,
+        "verified_first_name_source": "INBOUND_SIGNATURE_AND_REGISTRY_FULL_NAME",
+        "registry_path": "data/contacts_bancaires.csv",
+        "registry_contact_id": "BANK-104"
+      },
+      "queued_at": "2026-09-23T14:47:45.454+02:00",
+      "requires_full_thread_revalidation_before_send": true,
+      "sequence_step": "refusal_thanks",
+      "source_message_id": "1a0ce332deff0c3c",
+      "status": "PENDING",
+      "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
+      "template_source": "templates/refusal_thank_you.md",
+      "text_content": "Bonjour Benoît,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
+      "thread_id": "1a0a434a43c1648b"
     }
   ],
   "policy_amendments": [
@@ -59720,7 +59792,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-23T14:40:17.022+02:00",
+  "last_updated_at": "2026-09-23T14:47:45.454+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
