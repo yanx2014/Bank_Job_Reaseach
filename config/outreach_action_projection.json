@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-23T13:12:12+02:00",
-  "reconciliation_status": "BATCH_1230_COMPLETED_50_CONFIRMED_ONE_ADDRESS_MISMATCH_BLOCKED",
+  "as_of": "2026-09-23T13:25:20+02:00",
+  "reconciliation_status": "OUTLOOK_NO_NEW_MESSAGES_GMAIL_CROSS_BOX_TWO_HUMAN_REPLIES_ONE_OOO_STOP_PERSISTED",
   "linkedin": {
     "due_fu1": [
       {
@@ -5557,9 +5557,54 @@
         "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS",
         "courtesy_sent": false,
         "courtesy_block_reason": "REGISTRY_EMAIL_DIFFERS_FROM_INBOUND_SENDER_EXACT_ADDRESS_NOT_VERIFIABLE"
+      },
+      {
+        "contact_id": "BANK-102",
+        "name": "Adrien Maurel",
+        "channel": "gmail",
+        "event_type": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "received_at": "2026-09-23T12:58:53+02:00",
+        "message_id": "1a0cdeb264bf1b46",
+        "thread_id": "1a0a433686431465",
+        "summary": "No position is currently open in the team.",
+        "manual_reply_after_event": false,
+        "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS",
+        "courtesy_sent": false,
+        "courtesy_queued": true,
+        "courtesy_idempotency_key": "BANK-102|email|refusal_thanks|1a0a433686431465"
+      },
+      {
+        "contact_id": "BANK-107",
+        "name": "Cairon Fabrice",
+        "channel": "gmail",
+        "event_type": "HUMAN_REPLY_UNFAVORABLE_TARGETING_MISMATCH",
+        "received_at": "2026-09-23T13:09:45+02:00",
+        "message_id": "1a0cdf51e7d9d591",
+        "thread_id": "1a0a435dc2e5abf0",
+        "summary": "The contact no longer works in risk.",
+        "manual_reply_after_event": false,
+        "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS",
+        "courtesy_sent": false,
+        "courtesy_queued": true,
+        "courtesy_idempotency_key": "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0"
+      },
+      {
+        "contact_id": "BANK-205",
+        "name": "Alexis THIERY",
+        "channel": "gmail",
+        "event_type": "OOO_NO_RETURN_DATE_STOPPED",
+        "received_at": "2026-09-23T13:01:03+02:00",
+        "message_id": "1a0cded37c6934c3",
+        "thread_id": "1a0cded37c6934c3",
+        "summary": "Automatic absence cites stale/ambiguous 24/08 and provides no usable future return date.",
+        "manual_reply_after_event": false,
+        "sequence_effect": "CLOSED_ALL_AUTOMATIC_OUTREACH_ALL_CHANNELS",
+        "courtesy_sent": false,
+        "courtesy_queued": false,
+        "courtesy_exclusion_reason": "AUTOMATIC_ABSENCE"
       }
     ],
-    "last_reply_reconciled_at": "2026-09-22T13:34:29+02:00",
+    "last_reply_reconciled_at": "2026-09-23T13:25:20+02:00",
     "batch_1230": {
       "checked_at": "2026-09-21T13:13:08+02:00",
       "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
@@ -5608,6 +5653,18 @@
         "status": "OOO_NO_RETURN_DATE_STOPPED",
         "next_followup_at": null,
         "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21"
+      },
+      {
+        "contact_id": "BANK-205",
+        "name": "Alexis THIERY",
+        "channel": "gmail",
+        "source_message_id": "1a0cded37c6934c3",
+        "thread_id": "1a0cded37c6934c3",
+        "received_at": "2026-09-23T13:01:03+02:00",
+        "status": "OOO_NO_RETURN_DATE_STOPPED",
+        "next_followup_at": null,
+        "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
+        "date_interpretation": "STALE_OR_AMBIGUOUS_24_08_NO_USABLE_FUTURE_RETURN"
       }
     ],
     "batch_0830_2026_09_22": {
@@ -5737,6 +5794,48 @@
         "courtesy_sent": false,
         "courtesy_block_reason": "REGISTRY_EMAIL_DIFFERS_FROM_INBOUND_SENDER_EXACT_ADDRESS_NOT_VERIFIABLE",
         "manual_request_followup_queued": false
+      },
+      {
+        "contact_id": "BANK-102",
+        "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "source_message_id": "1a0cdeb264bf1b46",
+        "thread_id": "1a0a433686431465",
+        "stopped_at": "2026-09-23T13:25:20+02:00",
+        "next_followup_at": null,
+        "email_followups_closed": true,
+        "linkedin_followups_closed": true,
+        "courtesy_queued": true,
+        "courtesy_sent": false,
+        "courtesy_block_reason": null,
+        "manual_request_followup_queued": false
+      },
+      {
+        "contact_id": "BANK-107",
+        "classification": "HUMAN_REPLY_UNFAVORABLE_TARGETING_MISMATCH",
+        "source_message_id": "1a0cdf51e7d9d591",
+        "thread_id": "1a0a435dc2e5abf0",
+        "stopped_at": "2026-09-23T13:25:20+02:00",
+        "next_followup_at": null,
+        "email_followups_closed": true,
+        "linkedin_followups_closed": true,
+        "courtesy_queued": true,
+        "courtesy_sent": false,
+        "courtesy_block_reason": null,
+        "manual_request_followup_queued": false
+      },
+      {
+        "contact_id": "BANK-205",
+        "classification": "OOO_NO_RETURN_DATE_STOPPED",
+        "source_message_id": "1a0cded37c6934c3",
+        "thread_id": "1a0cded37c6934c3",
+        "stopped_at": "2026-09-23T13:25:20+02:00",
+        "next_followup_at": null,
+        "email_followups_closed": true,
+        "linkedin_followups_closed": true,
+        "courtesy_queued": false,
+        "courtesy_sent": false,
+        "courtesy_block_reason": "AUTOMATIC_ABSENCE",
+        "manual_request_followup_queued": false
       }
     ],
     "outlook_classifier_2026_09_22_1334": {
@@ -5796,6 +5895,37 @@
         "BANK-264"
       ],
       "next_authorized_batch": "2026-09-23T14:30:00+02:00"
-    }
+    },
+    "outlook_classifier_2026_09_23_1325": {
+      "checked_at": "2026-09-23T13:25:20+02:00",
+      "outlook_incoming_after_cursor": 0,
+      "outlook_sent_after_cursor": 0,
+      "gmail_cross_box_campaign_events": 3,
+      "new_human_replies": 2,
+      "new_ooo_no_return_date_stops": 1,
+      "courtesy_actions_queued": 2,
+      "external_messages_sent": 0,
+      "self_recipient_quarantine_count": 21,
+      "self_recipient_quarantine_preserved": true,
+      "result": "PERSISTED"
+    },
+    "courtesy_queue_2026_09_23_classifier": [
+      {
+        "contact_id": "BANK-102",
+        "status": "PENDING",
+        "recipient": "adrien.maurel@natixis.com",
+        "thread_id": "1a0a433686431465",
+        "source_message_id": "1a0cdeb264bf1b46",
+        "idempotency_key": "BANK-102|email|refusal_thanks|1a0a433686431465"
+      },
+      {
+        "contact_id": "BANK-107",
+        "status": "PENDING",
+        "recipient": "fabrice.cairon@natixis.com",
+        "thread_id": "1a0a435dc2e5abf0",
+        "source_message_id": "1a0cdf51e7d9d591",
+        "idempotency_key": "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0"
+      }
+    ]
   }
 }
