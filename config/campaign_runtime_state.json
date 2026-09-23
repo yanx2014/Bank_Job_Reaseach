@@ -52940,19 +52940,19 @@
       "contact_id": "BANK-211",
       "due_at": "2026-09-23T08:55:39.000+02:00",
       "email": "christophe.couchi@bpce.fr",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-211|gmail|follow_up_2|1a0a4493ba671d3a|christophe.couchi@bpce.fr",
       "name": "Christophe Couchi",
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0c2bfb635348b5",
       "source_sent_at": "2026-09-21T06:55:39.000Z",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a4493ba671d3a",
       "variable2": "Christophe",
       "variable3": "la transformation des processus bancaires",
       "reserved_at": "2026-09-23T12:53:30+02:00",
-      "lease_expires_at": "2026-09-23T13:30:00+02:00",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260923_1230",
       "revalidated_at": "2026-09-23T12:53:30+02:00",
       "revalidation": {
@@ -52965,7 +52965,17 @@
         "automatic_absence_found": false,
         "recipient_external_verified": true,
         "recipient_self_address_guard_passed": true
-      }
+      },
+      "sent_at": "2026-09-23T13:01:36.000+02:00",
+      "sent_message_id": "1a0cded9ab2c9254",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "confirmed_at": "2026-09-23T13:01:36.000+02:00",
+      "text_content": "Bonjour Christophe,\n\nJe me permets une dernière relance au sujet de ma candidature spontanée. Si mon profil peut être utile à votre équipe, je serais ravi d’échanger quelques minutes avec vous. Dans le cas contraire, merci d’avoir pris le temps de me lire.\n\nBien cordialement,\n\nYann-Emmanuel BROU  \n07 63 74 88 36",
+      "subject": "Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU"
     },
     {
       "channel": "gmail",
@@ -55107,7 +55117,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-23T13:01:23.000+02:00",
+  "updated_at": "2026-09-23T13:01:36.000+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -58407,7 +58417,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-23T13:01:23.000+02:00",
+  "last_updated_at": "2026-09-23T13:01:36.000+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -58442,19 +58452,19 @@
     },
     "2026-09-23": {
       "batch_id": "EMAIL_FOLLOWUPS_20260923_1230",
-      "confirmed_total": 24,
-      "gmail_confirmed": 24,
+      "confirmed_total": 25,
+      "gmail_confirmed": 25,
       "outlook_confirmed": 0,
       "refusal_thank_you_confirmed": 2,
       "follow_up_1_confirmed": 0,
       "manual_request_followups_confirmed": 0,
-      "follow_up_2_confirmed": 22,
+      "follow_up_2_confirmed": 23,
       "initial_emails_confirmed": 0,
-      "functional_outreach_confirmed": 22,
+      "functional_outreach_confirmed": 23,
       "courtesy_outside_quota_confirmed": 2,
       "daily_functional_capacity": 100,
       "started_at": "2026-09-23T12:53:30+02:00",
-      "last_confirmed_at": "2026-09-23T13:01:23.000+02:00"
+      "last_confirmed_at": "2026-09-23T13:01:36.000+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -58465,7 +58475,7 @@
     "status": "RESERVED_PENDING_SEQUENTIAL_SEND",
     "batch_capacity": 50,
     "reserved_count": 40,
-    "confirmed_count": 24,
+    "confirmed_count": 25,
     "candidate_keys": [
       "BANK-110|email|refusal_thanks|1a0a4371868924e7",
       "BANK-130|email|refusal_thanks|1a0a440f5fa93e0c",
@@ -58709,9 +58719,17 @@
         "kind": "follow_up_2",
         "message_id": "1a0cded68205aeb6",
         "sent_at": "2026-09-23T13:01:23.000+02:00"
+      },
+      {
+        "id": "BANK-211",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_2",
+        "message_id": "1a0cded9ab2c9254",
+        "sent_at": "2026-09-23T13:01:36.000+02:00"
       }
     ],
-    "external_messages_sent": 24,
+    "external_messages_sent": 25,
     "recipient_guard_passed_count": 40,
     "ooo_no_return_date_excluded_count": 3,
     "classification_only": false,
