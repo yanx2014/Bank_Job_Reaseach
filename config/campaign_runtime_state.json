@@ -55243,22 +55243,26 @@
         "template_sha": "a3bc1cf7f2f6ec0a53735e6aca31eabe71cce549",
         "template_exact_section": "## Texte exact : email et LinkedIn",
         "subject_revalidated_from_gmail_thread": true,
-        "recipient_external_verified": true,
-        "recipient_self_address_guard_passed": true
+        "recipient_external_verified": false,
+        "recipient_self_address_guard_passed": true,
+        "inbound_sender": "stephane.aubin@bnpparibas.com",
+        "registry_email": "stephane_aubin@bnpparibas.com"
       },
       "queued_at": "2026-09-23T13:10:00+02:00",
       "requires_full_thread_revalidation_before_send": true,
       "sequence_step": "refusal_thanks",
       "source_message_id": "1a0cd26671775879",
-      "status": "RESERVED",
+      "status": "RECIPIENT_ADDRESS_MISMATCH_REVIEW_REQUIRED",
       "subject": "RE: [EXTERNAL] Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Stéphane,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
       "thread_id": "1a0a975f08a18740",
       "reserved_at": "2026-09-23T13:10:00+02:00",
-      "lease_expires_at": "2026-09-23T13:40:00+02:00",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260923_1230",
-      "revalidated_at": "2026-09-23T13:10:00+02:00"
+      "revalidated_at": "2026-09-23T13:10:00+02:00",
+      "blocked_at": "2026-09-23T13:08:04+02:00",
+      "block_reason": "REGISTRY_EMAIL_STEPHANE_AUBIN_DIFFERS_FROM_INBOUND_SENDER_STEPHANE.AUBIN_EXACT_ADDRESS_NOT_VERIFIABLE"
     }
   ],
   "policy_amendments": [
@@ -55476,7 +55480,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-23T13:10:00+02:00",
+  "updated_at": "2026-09-23T13:08:04+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -58776,7 +58780,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-23T13:10:00+02:00",
+  "last_updated_at": "2026-09-23T13:08:04+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -59216,6 +59220,13 @@
         "kind": "follow_up_2",
         "message_id": "1a0cdf0898d99c7d",
         "sent_at": "2026-09-23T13:04:48.000+02:00"
+      },
+      {
+        "id": "BANK-063",
+        "status": "RECIPIENT_ADDRESS_MISMATCH_REVIEW_REQUIRED",
+        "channel": "gmail",
+        "kind": "refusal_thanks",
+        "external_action_taken": false
       }
     ],
     "external_messages_sent": 40,
@@ -59224,10 +59235,11 @@
     "classification_only": false,
     "initial_emails_sent": 0,
     "manual_request_followups_sent": 0,
-    "refusal_thank_you_reserved": 3,
+    "refusal_thank_you_reserved": 2,
     "follow_up_2_reserved": 47,
     "follow_up_1_reserved": 0,
-    "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21"
+    "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21",
+    "recipient_address_mismatch_blocked_count": 1
   },
   "ooo_no_return_date_stops": [
     {
