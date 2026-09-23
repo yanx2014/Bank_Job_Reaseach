@@ -54627,7 +54627,7 @@
       "email": "olivier.guieu@natixis.com",
       "eligible_at": "2026-09-22T08:25:51+02:00",
       "due_at": "2026-09-22T08:25:51+02:00",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "first_name": "Olivier",
       "idempotency_key": "BANK-130|email|refusal_thanks|1a0a440f5fa93e0c",
       "mailbox": "gmail",
@@ -54653,15 +54653,23 @@
       "requires_full_thread_revalidation_before_send": true,
       "sequence_step": "refusal_thanks",
       "source_message_id": "1a0c7cad3e21746c",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "subject": "Re: Candidature spontanée – Business Analyst Transformation & Opérations – Yann-Emmanuel BROU",
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Olivier,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
       "thread_id": "1a0a440f5fa93e0c",
       "reserved_at": "2026-09-23T12:53:30+02:00",
-      "lease_expires_at": "2026-09-23T13:30:00+02:00",
+      "lease_expires_at": null,
       "batch_id": "EMAIL_FOLLOWUPS_20260923_1230",
-      "revalidated_at": "2026-09-23T12:53:30+02:00"
+      "revalidated_at": "2026-09-23T12:53:30+02:00",
+      "sent_at": "2026-09-23T12:55:25+02:00",
+      "sent_message_id": "1a0cde7f340d742b",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "confirmed_at": "2026-09-23T12:55:25+02:00"
     }
   ],
   "policy_amendments": [
@@ -54879,7 +54887,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-23T12:54:30+02:00",
+  "updated_at": "2026-09-23T12:55:25+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -58179,7 +58187,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-23T12:54:30+02:00",
+  "last_updated_at": "2026-09-23T12:55:25+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -58214,19 +58222,19 @@
     },
     "2026-09-23": {
       "batch_id": "EMAIL_FOLLOWUPS_20260923_1230",
-      "confirmed_total": 1,
-      "gmail_confirmed": 1,
+      "confirmed_total": 2,
+      "gmail_confirmed": 2,
       "outlook_confirmed": 0,
-      "refusal_thank_you_confirmed": 1,
+      "refusal_thank_you_confirmed": 2,
       "follow_up_1_confirmed": 0,
       "manual_request_followups_confirmed": 0,
       "follow_up_2_confirmed": 0,
       "initial_emails_confirmed": 0,
       "functional_outreach_confirmed": 0,
-      "courtesy_outside_quota_confirmed": 1,
+      "courtesy_outside_quota_confirmed": 2,
       "daily_functional_capacity": 100,
       "started_at": "2026-09-23T12:53:30+02:00",
-      "last_confirmed_at": "2026-09-23T12:54:30+02:00"
+      "last_confirmed_at": "2026-09-23T12:55:25+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -58237,7 +58245,7 @@
     "status": "RESERVED_PENDING_SEQUENTIAL_SEND",
     "batch_capacity": 50,
     "reserved_count": 40,
-    "confirmed_count": 1,
+    "confirmed_count": 2,
     "candidate_keys": [
       "BANK-110|email|refusal_thanks|1a0a4371868924e7",
       "BANK-130|email|refusal_thanks|1a0a440f5fa93e0c",
@@ -58297,9 +58305,17 @@
         "kind": "refusal_thanks",
         "message_id": "1a0cde71a3bc2c00",
         "sent_at": "2026-09-23T12:54:30+02:00"
+      },
+      {
+        "id": "BANK-130",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "refusal_thanks",
+        "message_id": "1a0cde7f340d742b",
+        "sent_at": "2026-09-23T12:55:25+02:00"
       }
     ],
-    "external_messages_sent": 1,
+    "external_messages_sent": 2,
     "recipient_guard_passed_count": 40,
     "ooo_no_return_date_excluded_count": 3,
     "classification_only": false,
