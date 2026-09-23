@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-23T12:35:38.471+02:00",
-  "reconciliation_status": "PARTIAL_RECONCILIATION_12_30_PERIODIC_REPLY_CHECK_AND_BATCH_DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+  "as_of": "2026-09-23T13:12:12+02:00",
+  "reconciliation_status": "BATCH_1230_COMPLETED_50_CONFIRMED_ONE_ADDRESS_MISMATCH_BLOCKED",
   "linkedin": {
     "due_fu1": [
       {
@@ -791,7 +791,7 @@
         "sent_at": "2026-09-18T14:48:35+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxAAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-032",
@@ -807,7 +807,7 @@
         "sent_at": "2026-09-18T14:48:59+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxBAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-033",
@@ -823,7 +823,7 @@
         "sent_at": "2026-09-18T14:51:27+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxCAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-035",
@@ -839,7 +839,7 @@
         "sent_at": "2026-09-18T14:52:06+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxDAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-036",
@@ -855,7 +855,7 @@
         "sent_at": "2026-09-18T14:52:42+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxEAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-037",
@@ -871,7 +871,7 @@
         "sent_at": "2026-09-18T14:53:59+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxFAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-038",
@@ -887,7 +887,7 @@
         "sent_at": "2026-09-18T14:54:29+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxGAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-039",
@@ -903,7 +903,7 @@
         "sent_at": "2026-09-18T14:55:06+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxHAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-040",
@@ -919,7 +919,7 @@
         "sent_at": "2026-09-18T14:55:59+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxIAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-196",
@@ -935,7 +935,7 @@
         "sent_at": "2026-09-18T14:56:30+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxJAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-200",
@@ -951,7 +951,7 @@
         "sent_at": "2026-09-18T14:57:01+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxKAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-207",
@@ -967,7 +967,7 @@
         "sent_at": "2026-09-18T14:57:31+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxLAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-214",
@@ -983,7 +983,7 @@
         "sent_at": "2026-09-18T14:58:04+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxMAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-222",
@@ -999,7 +999,7 @@
         "sent_at": "2026-09-18T14:58:36+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxNAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-228",
@@ -1015,7 +1015,7 @@
         "sent_at": "2026-09-18T14:59:06+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxOAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-231",
@@ -1031,7 +1031,7 @@
         "sent_at": "2026-09-18T14:59:35+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxPAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-239",
@@ -1047,7 +1047,7 @@
         "sent_at": "2026-09-18T15:00:12+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxQAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-246",
@@ -1063,7 +1063,7 @@
         "sent_at": "2026-09-18T15:00:43+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxRAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-247",
@@ -1079,7 +1079,7 @@
         "sent_at": "2026-09-18T15:01:14+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxSAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-272",
@@ -1095,7 +1095,7 @@
         "sent_at": "2026-09-18T15:01:44+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxTAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-279",
@@ -1111,7 +1111,7 @@
         "sent_at": "2026-09-18T15:02:15+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxUAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-286",
@@ -1127,7 +1127,7 @@
         "sent_at": "2026-09-18T15:02:46+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxVAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-290",
@@ -1143,7 +1143,7 @@
         "sent_at": "2026-09-18T15:03:16+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxWAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-294",
@@ -1159,7 +1159,7 @@
         "sent_at": "2026-09-18T15:03:47+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxXAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-297",
@@ -1175,7 +1175,7 @@
         "sent_at": "2026-09-18T15:04:17+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxYAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-300",
@@ -1191,7 +1191,7 @@
         "sent_at": "2026-09-18T15:04:50+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxZAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-305",
@@ -1207,7 +1207,7 @@
         "sent_at": "2026-09-18T15:05:20+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxaAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-308",
@@ -1223,7 +1223,7 @@
         "sent_at": "2026-09-18T15:05:50+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxbAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-309",
@@ -1239,7 +1239,7 @@
         "sent_at": "2026-09-18T15:06:20+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxcAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-310",
@@ -1255,7 +1255,7 @@
         "sent_at": "2026-09-18T15:06:50+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxdAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-311",
@@ -1271,7 +1271,7 @@
         "sent_at": "2026-09-18T15:07:23+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxeAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-324",
@@ -1287,7 +1287,7 @@
         "sent_at": "2026-09-18T15:07:53+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxfAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-328",
@@ -1303,7 +1303,7 @@
         "sent_at": "2026-09-18T15:08:23+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxgAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-338",
@@ -1319,7 +1319,7 @@
         "sent_at": "2026-09-18T15:08:53+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxhAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-347",
@@ -1335,7 +1335,7 @@
         "sent_at": "2026-09-18T15:09:23+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxiAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-365",
@@ -1351,7 +1351,7 @@
         "sent_at": "2026-09-18T15:09:56+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxjAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-366",
@@ -1367,7 +1367,7 @@
         "sent_at": "2026-09-18T15:10:27+02:00",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpxkAAAA",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-369",
@@ -1382,8 +1382,8 @@
         "idempotency_key": "BANK-369|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsMAAAA|slopez@pacificahost.com",
         "sent_at": "2026-09-21T06:44:35Z",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpEAAAA",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-375",
@@ -1398,8 +1398,8 @@
         "idempotency_key": "BANK-375|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsNAAAA|mohamed.soumah@ca-lf.com",
         "sent_at": "2026-09-21T06:44:56Z",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpFAAAA",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-376",
@@ -1414,8 +1414,8 @@
         "idempotency_key": "BANK-376|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsOAAAA|mohamedwajdi.boutiti@ca-cib.com",
         "sent_at": "2026-09-21T06:45:17Z",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpGAAAA",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-384",
@@ -1430,8 +1430,8 @@
         "idempotency_key": "BANK-384|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsPAAAA|rhocine@ca-pfm.com",
         "sent_at": "2026-09-21T06:45:37Z",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpHAAAA",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-406",
@@ -1446,8 +1446,8 @@
         "idempotency_key": "BANK-406|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsQAAAA|bunsary.lay@socgen.com",
         "sent_at": "2026-09-21T06:45:57Z",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpIAAAA",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-418",
@@ -1462,8 +1462,8 @@
         "idempotency_key": "BANK-418|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsRAAAA|emmanuelle.porret@socgen.com",
         "sent_at": "2026-09-21T06:46:17Z",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpJAAAA",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-463",
@@ -1478,8 +1478,8 @@
         "idempotency_key": "BANK-463|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsTAAAA|emilie.bea@socgen.com",
         "sent_at": "2026-09-21T06:46:37Z",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpKAAAA",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-468",
@@ -1494,8 +1494,8 @@
         "idempotency_key": "BANK-468|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsUAAAA|isabelle.brouaux@socgen.com",
         "sent_at": "2026-09-21T06:46:59Z",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpLAAAA",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-478",
@@ -1510,8 +1510,8 @@
         "idempotency_key": "BANK-478|outlook|follow_up_1|AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsVAAAA|ndeye.gueye@socgen.com",
         "sent_at": "2026-09-21T06:47:18Z",
         "sent_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpMAAAA",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-493",
@@ -1526,8 +1526,8 @@
         "idempotency_key": "BANK-493|gmail|follow_up_1|1a0a4175756c9c01|thierry.assuied@socgen.com",
         "sent_at": "2026-09-21T06:47:38.000Z",
         "sent_message_id": "1a0c2b86017da03a",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-496",
@@ -1542,8 +1542,8 @@
         "idempotency_key": "BANK-496|gmail|follow_up_1|1a0a41a59ec7340d|yasmine.hemdane@socgen.com",
         "sent_at": "2026-09-21T06:47:56.000Z",
         "sent_message_id": "1a0c2b8a882ae00d",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-042",
@@ -1558,8 +1558,8 @@
         "idempotency_key": "BANK-042|gmail|follow_up_1|1a09f62edca8fabf|giovanni.cariello@bnpparibas.com",
         "sent_at": "2026-09-21T06:44:15.000Z",
         "sent_message_id": "1a0c2b549c1ef72f",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T12:37:02+02:00",
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "post_send_reply_status": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
         "reply_message_id": "1a0c2b9180e959e1",
         "reply_received_at": "2026-09-21T08:48:13+02:00",
@@ -1578,8 +1578,8 @@
         "idempotency_key": "BANK-102|gmail|follow_up_1|1a0a433686431465|adrien.maurel@natixis.com",
         "sent_at": "2026-09-21T06:48:14.000Z",
         "sent_message_id": "1a0c2b8ee95d9e99",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-104",
@@ -1594,8 +1594,8 @@
         "idempotency_key": "BANK-104|gmail|follow_up_1|1a0a434a43c1648b|benoit.guillot-legoff@natixis.com",
         "sent_at": "2026-09-21T06:48:33.000Z",
         "sent_message_id": "1a0c2b936745e43a",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-107",
@@ -1610,8 +1610,8 @@
         "idempotency_key": "BANK-107|gmail|follow_up_1|1a0a435dc2e5abf0|fabrice.cairon@natixis.com",
         "sent_at": "2026-09-21T06:48:52.000Z",
         "sent_message_id": "1a0c2b981695a7fd",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-108",
@@ -1626,8 +1626,8 @@
         "idempotency_key": "BANK-108|gmail|follow_up_1|1a0a4367d55282e7|cedric.kalvelage@natixis.com",
         "sent_at": "2026-09-21T06:49:10.000Z",
         "sent_message_id": "1a0c2b9c7281ec1c",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-110",
@@ -1642,8 +1642,8 @@
         "idempotency_key": "BANK-110|gmail|follow_up_1|1a0a4371868924e7|charlotte.pavis@natixis.com",
         "sent_at": "2026-09-21T06:49:28.000Z",
         "sent_message_id": "1a0c2ba11996de96",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-118",
@@ -1658,8 +1658,8 @@
         "idempotency_key": "BANK-118|gmail|follow_up_1|1a0a438f00a03e36|florence.katz@natixis.com",
         "sent_at": "2026-09-21T06:49:47.000Z",
         "sent_message_id": "1a0c2ba59585505f",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-119",
@@ -1674,8 +1674,8 @@
         "idempotency_key": "BANK-119|gmail|follow_up_1|1a0a43ab222e8bf8|florent.buiret@natixis.com",
         "sent_at": "2026-09-21T06:50:05.000Z",
         "sent_message_id": "1a0c2baa164b33e8",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-121",
@@ -1690,8 +1690,8 @@
         "idempotency_key": "BANK-121|gmail|follow_up_1|1a0a43b5084c458a|guillaume.lemenager@natixis.com",
         "sent_at": "2026-09-21T06:50:23.000Z",
         "sent_message_id": "1a0c2bae646cc17e",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-122",
@@ -1706,8 +1706,8 @@
         "idempotency_key": "BANK-122|gmail|follow_up_1|1a0a43bebcf3762a|julien.nguyen@natixis.com",
         "sent_at": "2026-09-21T06:50:44.000Z",
         "sent_message_id": "1a0c2bb36df29cf0",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-123",
@@ -1722,8 +1722,8 @@
         "idempotency_key": "BANK-123|gmail|follow_up_1|1a0a43c88a02aaec|kevin.boissel@natixis.com",
         "sent_at": "2026-09-21T06:51:03.000Z",
         "sent_message_id": "1a0c2bb8141832de",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-126",
@@ -1738,8 +1738,8 @@
         "idempotency_key": "BANK-126|gmail|follow_up_1|1a0a43f0fdfb4d6d|mathieu.kniest@natixis.com",
         "sent_at": "2026-09-21T06:51:21.000Z",
         "sent_message_id": "1a0c2bbc7b424afc",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-128",
@@ -1754,8 +1754,8 @@
         "idempotency_key": "BANK-128|gmail|follow_up_1|1a0a43fadeabbdb7|narjess.cheikh@natixis.com",
         "sent_at": "2026-09-21T06:51:39.000Z",
         "sent_message_id": "1a0c2bc100c3060e",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-129",
@@ -1770,8 +1770,8 @@
         "idempotency_key": "BANK-129|gmail|follow_up_1|1a0a44053c75b396|nelly.carlin@natixis.com",
         "sent_at": "2026-09-21T06:51:58.000Z",
         "sent_message_id": "1a0c2bc564ffd021",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T12:37:02+02:00",
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "post_send_reply_status": "HUMAN_REPLY_APPLICATION_FORWARDED_MANUAL_THANK_YOU_SENT",
         "reply_message_id": "1a0c2c14d45aac2e",
         "reply_received_at": "2026-09-21T08:57:19+02:00",
@@ -1792,8 +1792,8 @@
         "idempotency_key": "BANK-130|gmail|follow_up_1|1a0a440f5fa93e0c|olivier.guieu@natixis.com",
         "sent_at": "2026-09-21T06:52:17.000Z",
         "sent_message_id": "1a0c2bca2380af12",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-131",
@@ -1808,8 +1808,8 @@
         "idempotency_key": "BANK-131|gmail|follow_up_1|1a0a4418e0d96c5e|romain.thiebaut@natixis.com",
         "sent_at": "2026-09-21T06:52:35.000Z",
         "sent_message_id": "1a0c2bcebe1a4342",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-132",
@@ -1824,8 +1824,8 @@
         "idempotency_key": "BANK-132|gmail|follow_up_1|1a0a442266cc83f2|sabrina.chobert@natixis.com",
         "sent_at": "2026-09-21T06:52:53.000Z",
         "sent_message_id": "1a0c2bd3121cde49",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-134",
@@ -1840,8 +1840,8 @@
         "idempotency_key": "BANK-134|gmail|follow_up_1|1a0a4435c46529f3|sonia.aziza@natixis.com",
         "sent_at": "2026-09-21T06:53:12.000Z",
         "sent_message_id": "1a0c2bd7855415a2",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "post_send_reply_status": "AUTOMATIC_OUT_OF_OFFICE_NO_RETURN_DATE",
         "reply_message_id": "1a0c2bdaa27e3cae",
         "reply_received_at": "2026-09-21T08:53:22+02:00",
@@ -1863,8 +1863,8 @@
         "idempotency_key": "BANK-135|gmail|follow_up_1|1a0a443f761d6154|stephanie.courtin@natixis.com",
         "sent_at": "2026-09-21T06:53:30.000Z",
         "sent_message_id": "1a0c2bdc0c1359e1",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-137",
@@ -1879,8 +1879,8 @@
         "idempotency_key": "BANK-137|gmail|follow_up_1|1a0a4458c05846ea|yassine.hamdi@natixis.com",
         "sent_at": "2026-09-21T06:53:49.000Z",
         "sent_message_id": "1a0c2be09489c4f5",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-201",
@@ -1895,8 +1895,8 @@
         "idempotency_key": "BANK-201|gmail|follow_up_1|1a0a446297c84a43|abdelkrim.diab@bpce.fr",
         "sent_at": "2026-09-21T06:54:07.000Z",
         "sent_message_id": "1a0c2be50e3645c6",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-202",
@@ -1911,8 +1911,8 @@
         "idempotency_key": "BANK-202|gmail|follow_up_1|1a0a446c31302d3d|abdelnacer.bessaih@bpce.fr",
         "sent_at": "2026-09-21T06:54:25.000Z",
         "sent_message_id": "1a0c2be94efc447c",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-205",
@@ -1927,8 +1927,8 @@
         "idempotency_key": "BANK-205|gmail|follow_up_1|1a0a447636e6365d|alexis.thiery@bpce.fr",
         "sent_at": "2026-09-21T06:54:43.000Z",
         "sent_message_id": "1a0c2bedb45cc25f",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-208",
@@ -1943,8 +1943,8 @@
         "idempotency_key": "BANK-208|gmail|follow_up_1|1a0a44802644380c|aristide.buirette@protiviti.com",
         "sent_at": "2026-09-21T06:55:01.000Z",
         "sent_message_id": "1a0c2bf23d2f8b65",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-209",
@@ -1959,8 +1959,8 @@
         "idempotency_key": "BANK-209|gmail|follow_up_1|1a0a4489d088a01c|aurelie.sar@bpce.fr",
         "sent_at": "2026-09-21T06:55:19.000Z",
         "sent_message_id": "1a0c2bf6bfcfe077",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-211",
@@ -1975,8 +1975,8 @@
         "idempotency_key": "BANK-211|gmail|follow_up_1|1a0a4493ba671d3a|christophe.couchi@bpce.fr",
         "sent_at": "2026-09-21T06:55:39.000Z",
         "sent_message_id": "1a0c2bfb635348b5",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-212",
@@ -1991,8 +1991,8 @@
         "idempotency_key": "BANK-212|gmail|follow_up_1|1a0a455b6032c26e|david.soulat@bpce.fr",
         "sent_at": "2026-09-21T06:55:57.000Z",
         "sent_message_id": "1a0c2bffd309b555",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-216",
@@ -2007,8 +2007,8 @@
         "idempotency_key": "BANK-216|gmail|follow_up_1|1a0a4565fccc8109|gautier.bariety@bpce.fr",
         "sent_at": "2026-09-21T06:56:15.000Z",
         "sent_message_id": "1a0c2c0457195e12",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-217",
@@ -2023,8 +2023,8 @@
         "idempotency_key": "BANK-217|gmail|follow_up_1|1a0a4570b511176d|hadya.ndieguene@bpce.fr",
         "sent_at": "2026-09-21T06:56:33.000Z",
         "sent_message_id": "1a0c2c08c935aaa6",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-219",
@@ -2039,8 +2039,8 @@
         "idempotency_key": "BANK-219|gmail|follow_up_1|1a0a457afdac8a49|iris.dahan@bpce.fr",
         "sent_at": "2026-09-21T06:56:51.000Z",
         "sent_message_id": "1a0c2c0d3736a0bf",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-221",
@@ -2055,8 +2055,8 @@
         "idempotency_key": "BANK-221|gmail|follow_up_1|1a0a45855efbe08e|jeanpaul.bey@bpce.fr",
         "sent_at": "2026-09-21T06:57:10.000Z",
         "sent_message_id": "1a0c2c11d7fa5a7a",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-224",
@@ -2071,8 +2071,8 @@
         "idempotency_key": "BANK-224|gmail|follow_up_1|1a0a458f82deb730|jonathan.mattheuws@bpce.fr",
         "sent_at": "2026-09-21T06:57:31.000Z",
         "sent_message_id": "1a0c2c16c484866e",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-237",
@@ -2087,8 +2087,8 @@
         "idempotency_key": "BANK-237|gmail|follow_up_1|1a0a45a479610c5a|stephanie.tardieux@bpce.fr",
         "sent_at": "2026-09-21T06:57:49.000Z",
         "sent_message_id": "1a0c2c1b2f07912d",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-238",
@@ -2103,8 +2103,8 @@
         "idempotency_key": "BANK-238|gmail|follow_up_1|1a0a45aecfe7fabd|tetiana.bila@bpce.fr",
         "sent_at": "2026-09-21T06:58:08.000Z",
         "sent_message_id": "1a0c2c1fe9331a65",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-241",
@@ -2119,8 +2119,8 @@
         "idempotency_key": "BANK-241|gmail|follow_up_1|1a0a45b98d6e083e|vincent.dai@meritis.fr",
         "sent_at": "2026-09-21T06:58:27.000Z",
         "sent_message_id": "1a0c2c24865d4f92",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-242",
@@ -2128,15 +2128,15 @@
         "channel": "gmail",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:18:22.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0a45c3b4e42c6a",
         "recipient": "vincent.maze@metrane.com",
         "thread_id": "1a0a45c3b4e42c6a",
         "idempotency_key": "BANK-242|gmail|follow_up_1|1a0a45c3b4e42c6a|vincent.maze@metrane.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-21T10:38:02.000Z",
+        "sent_message_id": "1a0c38b501ed72e0",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-244",
@@ -2144,15 +2144,15 @@
         "channel": "gmail",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:19:04.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0a45cdfbf6b168",
         "recipient": "yannick.bruneau@bpce.fr",
         "thread_id": "1a0a45cdfbf6b168",
         "idempotency_key": "BANK-244|gmail|follow_up_1|1a0a45cdfbf6b168|yannick.bruneau@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-21T10:39:23.000Z",
+        "sent_message_id": "1a0c38c8f18d025d",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-245",
@@ -2160,15 +2160,15 @@
         "channel": "gmail",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:19:46.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0a45d83e764e3a",
         "recipient": "yvesmarie.cosquer@bpce.fr",
         "thread_id": "1a0a45d83e764e3a",
         "idempotency_key": "BANK-245|gmail|follow_up_1|1a0a45d83e764e3a|yvesmarie.cosquer@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-21T10:39:38.000Z",
+        "sent_message_id": "1a0c38cc94a99af9",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-301",
@@ -2176,15 +2176,15 @@
         "channel": "gmail",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:20:28.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0a45e27e0c471b",
         "recipient": "aboubacar.toure@ca-cib.com",
         "thread_id": "1a0a45e27e0c471b",
         "idempotency_key": "BANK-301|gmail|follow_up_1|1a0a45e27e0c471b|aboubacar.toure@ca-cib.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-21T10:39:53.000Z",
+        "sent_message_id": "1a0c38d0121ad989",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-306",
@@ -2192,15 +2192,15 @@
         "channel": "gmail",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:21:11.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0a45ecd5545f96",
         "recipient": "anneperrault@credit-agricole.net",
         "thread_id": "1a0a45ecd5545f96",
         "idempotency_key": "BANK-306|gmail|follow_up_1|1a0a45ecd5545f96|anneperrault@credit-agricole.net",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-21T10:40:08.000Z",
+        "sent_message_id": "1a0c38d3b71dee68",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-307",
@@ -2208,15 +2208,15 @@
         "channel": "gmail",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:21:54.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0a45f74ddf98cc",
         "recipient": "anthony.simpson@ca-cib.com",
         "thread_id": "1a0a45f74ddf98cc",
         "idempotency_key": "BANK-307|gmail|follow_up_1|1a0a45f74ddf98cc|anthony.simpson@ca-cib.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-21T10:40:22.000Z",
+        "sent_message_id": "1a0c38d74046a948",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-312",
@@ -2224,15 +2224,15 @@
         "channel": "gmail",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:22:36.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0a460184c67de1",
         "recipient": "ayad.ouabbou@ca-cib.com",
         "thread_id": "1a0a460184c67de1",
         "idempotency_key": "BANK-312|gmail|follow_up_1|1a0a460184c67de1|ayad.ouabbou@ca-cib.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-21T10:40:37.000Z",
+        "sent_message_id": "1a0c38dae583f9cd",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-313",
@@ -2240,15 +2240,15 @@
         "channel": "gmail",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:23:18.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0a460bd104e189",
         "recipient": "bertrandayoul@credit-agricole.net",
         "thread_id": "1a0a460bd104e189",
         "idempotency_key": "BANK-313|gmail|follow_up_1|1a0a460bd104e189|bertrandayoul@credit-agricole.net",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-21T10:40:51.000Z",
+        "sent_message_id": "1a0c38de637bb685",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-315",
@@ -2256,7 +2256,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:25:22.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
         "recipient": "caroline.poulin@ca-cib.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsgAAAA",
@@ -2264,7 +2264,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-318",
@@ -2272,7 +2272,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:41:42.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
         "recipient": "christophe.roques@ca-assurances.fr",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsjAAAA",
@@ -2280,7 +2280,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-322",
@@ -2288,7 +2288,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:44:23.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
         "recipient": "herve.hoarau@ca-cib.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsmAAAA",
@@ -2296,7 +2296,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-333",
@@ -2304,7 +2304,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:50:35.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA",
         "recipient": "stephane.coulomb@ca-cib.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpstAAAA",
@@ -2312,7 +2312,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-334",
@@ -2320,7 +2320,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:51:31.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsuAAAA",
         "recipient": "timothee.lejeune@ca-paris.fr",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsuAAAA",
@@ -2328,7 +2328,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-401",
@@ -2336,7 +2336,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:52:25.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsvAAAA",
         "recipient": "abass.atarigbe@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsvAAAA",
@@ -2344,7 +2344,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-404",
@@ -2352,7 +2352,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T09:55:06.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsyAAAA",
         "recipient": "alexandre.segouin@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsyAAAA",
@@ -2360,7 +2360,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-405",
@@ -2368,7 +2368,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T12:24:30.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpszAAAA",
         "recipient": "angelique.lesourd@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpszAAAA",
@@ -2376,7 +2376,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-407",
@@ -2384,7 +2384,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T12:25:17.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps0AAAA",
         "recipient": "celine.alwardini@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps0AAAA",
@@ -2392,7 +2392,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-408",
@@ -2400,7 +2400,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T12:26:06.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps1AAAA",
         "recipient": "christine.balan@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps1AAAA",
@@ -2408,7 +2408,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-409",
@@ -2416,7 +2416,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T12:26:55.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps2AAAA",
         "recipient": "christine.lecart@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps2AAAA",
@@ -2424,7 +2424,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-411",
@@ -2432,7 +2432,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T12:28:35.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
         "recipient": "sandra.cochet@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps4AAAA",
@@ -2440,7 +2440,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-412",
@@ -2448,7 +2448,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:09:39.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps5AAAA",
         "recipient": "dalia.khachab@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps5AAAA",
@@ -2456,7 +2456,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-414",
@@ -2464,7 +2464,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:10:30.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps6AAAA",
         "recipient": "dekie.liu@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps6AAAA",
@@ -2472,7 +2472,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-416",
@@ -2480,7 +2480,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:11:16.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps7AAAA",
         "recipient": "elitza.munera@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps7AAAA",
@@ -2488,7 +2488,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-417",
@@ -2496,7 +2496,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:12:03.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA",
         "recipient": "emmanuel.lebacon@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps8AAAA",
@@ -2504,7 +2504,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-422",
@@ -2512,7 +2512,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:14:32.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps-AAAA",
         "recipient": "frederic.laurent@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7Bps-AAAA",
@@ -2520,7 +2520,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-425",
@@ -2528,7 +2528,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:16:14.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptBAAAA",
         "recipient": "karine.hazard@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptBAAAA",
@@ -2536,7 +2536,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-426",
@@ -2544,7 +2544,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:17:02.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptCAAAA",
         "recipient": "laurence.voinier@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptCAAAA",
@@ -2552,7 +2552,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-427",
@@ -2560,7 +2560,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:17:51.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptDAAAA",
         "recipient": "lilia.charrada@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptDAAAA",
@@ -2568,7 +2568,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-428",
@@ -2576,7 +2576,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:18:43.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "RECIPIENT_SELF_ADDRESS_GUARD",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA",
         "recipient": "marie.lafleuriere@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptEAAAA",
@@ -2584,7 +2584,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-433",
@@ -2592,7 +2592,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:22:51.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptJAAAA",
         "recipient": "nicolas.contamine@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptJAAAA",
@@ -2600,7 +2600,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-435",
@@ -2608,7 +2608,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:24:33.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptLAAAA",
         "recipient": "pierre.boisseau@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptLAAAA",
@@ -2616,7 +2616,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-438",
@@ -2624,7 +2624,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:26:11.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
         "recipient": "sylvain.torchin@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptNAAAA",
@@ -2632,7 +2632,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-440",
@@ -2640,7 +2640,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:27:01.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptOAAAA",
         "recipient": "valerie.andries@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptOAAAA",
@@ -2648,7 +2648,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-441",
@@ -2656,7 +2656,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:48:31.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptPAAAA",
         "recipient": "valerie.vercoutre@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptPAAAA",
@@ -2664,7 +2664,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-442",
@@ -2672,7 +2672,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:50:18.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptQAAAA",
         "recipient": "wannes.hubloux@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptQAAAA",
@@ -2680,7 +2680,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-443",
@@ -2688,7 +2688,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-17T14:51:03.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA",
         "recipient": "audrey.wiss@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptRAAAA",
@@ -2696,7 +2696,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-051",
@@ -2712,7 +2712,7 @@
         "sent_at": "2026-09-21T11:04:29.000Z",
         "sent_message_id": "1a0c3a38641ca81d",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -2729,7 +2729,7 @@
         "sent_at": "2026-09-21T11:06:03.000Z",
         "sent_message_id": "1a0c3a4f91061211",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -2746,7 +2746,7 @@
         "sent_at": "2026-09-21T11:06:19.000Z",
         "sent_message_id": "1a0c3a53516b33aa",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sequence_status": "CLOSED_HUMAN_REPLY_ALL_CHANNELS",
         "next_followup_at": null
@@ -2765,7 +2765,7 @@
         "sent_at": "2026-09-21T11:06:33.000Z",
         "sent_message_id": "1a0c3a56cde6f58f",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -2782,7 +2782,7 @@
         "sent_at": "2026-09-21T11:06:48.000Z",
         "sent_message_id": "1a0c3a5a98fdc0f5",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -2799,7 +2799,7 @@
         "sent_at": "2026-09-21T11:07:03.000Z",
         "sent_message_id": "1a0c3a5e29ad3282",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sequence_status": "CLOSED_HUMAN_REPLY_ALL_CHANNELS",
         "next_followup_at": null
@@ -2818,7 +2818,7 @@
         "sent_at": "2026-09-21T11:07:18.000Z",
         "sent_message_id": "1a0c3a61d1f700dd",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -2835,7 +2835,7 @@
         "sent_at": "2026-09-21T11:07:33.000Z",
         "sent_message_id": "1a0c3a6598f337a6",
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -2844,7 +2844,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-18T09:18:14.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
         "recipient": "thomas_pavie@bnpparibas.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptWAAAA",
@@ -2852,7 +2852,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-065",
@@ -2860,7 +2860,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-18T09:18:40.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA",
         "recipient": "xavier.lefort@bnpparibas.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptXAAAA",
@@ -2868,7 +2868,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-072",
@@ -2876,7 +2876,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-18T09:19:09.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptYAAAA",
         "recipient": "celine.khamly@bnpparibas.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptYAAAA",
@@ -2884,7 +2884,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-073",
@@ -2892,7 +2892,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-18T09:19:39.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
         "recipient": "corentin.herbinet@bnpparibas.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptZAAAA",
@@ -2900,7 +2900,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-074",
@@ -2908,7 +2908,7 @@
         "channel": "outlook",
         "action": "email_fu1",
         "due_at": "2026-09-18T09:20:09.000Z",
-        "status": "OVERDUE_DEFERRED_TO_NEXT_BUSINESS_BATCH",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
         "recipient": "fadoua.elhorfi@bnpparibas.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BptaAAAA",
@@ -2916,7 +2916,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": "2026-09-21T08:30:00+02:00",
-        "last_reconciled_at": "2026-09-19T08:21:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-042",
@@ -2924,7 +2924,7 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:44:15.000+02:00",
-        "status": "CLOSED_HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "status": "STOPPED_HUMAN_REPLY",
         "source_message_id": "1a0c2b549c1ef72f",
         "recipient": "giovanni.cariello@bnpparibas.com",
         "thread_id": "1a09f62edca8fabf",
@@ -2932,10 +2932,11 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T12:37:02+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "closed_at": "2026-09-21T12:37:02+02:00",
         "closure_source_message_id": "1a0c2b9180e959e1",
-        "closure_reason": "HUMAN_REPLY_CLOSES_FOLLOWUPS_BOTH_CHANNELS"
+        "closure_reason": "HUMAN_REPLY_CLOSES_FOLLOWUPS_BOTH_CHANNELS",
+        "cancelled_at": "2026-09-21T14:36:48+02:00"
       },
       {
         "contact_id": "BANK-369",
@@ -2943,7 +2944,7 @@
         "channel": "outlook",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:44:35.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpEAAAA",
         "recipient": "slopez@pacificahost.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsMAAAA",
@@ -2951,7 +2952,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-375",
@@ -2959,7 +2960,7 @@
         "channel": "outlook",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:44:56.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpFAAAA",
         "recipient": "mohamed.soumah@ca-lf.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsNAAAA",
@@ -2967,7 +2968,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-376",
@@ -2975,7 +2976,7 @@
         "channel": "outlook",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:45:17.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpGAAAA",
         "recipient": "mohamedwajdi.boutiti@ca-cib.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsOAAAA",
@@ -2983,7 +2984,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-384",
@@ -2991,7 +2992,7 @@
         "channel": "outlook",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:45:37.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpHAAAA",
         "recipient": "rhocine@ca-pfm.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsPAAAA",
@@ -2999,7 +3000,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-406",
@@ -3007,7 +3008,7 @@
         "channel": "outlook",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:45:57.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpIAAAA",
         "recipient": "bunsary.lay@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsQAAAA",
@@ -3015,7 +3016,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-418",
@@ -3023,7 +3024,7 @@
         "channel": "outlook",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:46:17.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpJAAAA",
         "recipient": "emmanuelle.porret@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsRAAAA",
@@ -3031,7 +3032,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-463",
@@ -3039,7 +3040,7 @@
         "channel": "outlook",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:46:37.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpKAAAA",
         "recipient": "emilie.bea@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsTAAAA",
@@ -3047,7 +3048,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-468",
@@ -3055,7 +3056,7 @@
         "channel": "outlook",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:46:59.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpLAAAA",
         "recipient": "isabelle.brouaux@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsUAAAA",
@@ -3063,7 +3064,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-478",
@@ -3071,7 +3072,7 @@
         "channel": "outlook",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:47:18.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT",
         "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LpMAAAA",
         "recipient": "ndeye.gueye@socgen.com",
         "thread_id": "outlook:AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH7BpsVAAAA",
@@ -3079,7 +3080,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-493",
@@ -3087,15 +3088,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:47:38.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2b86017da03a",
         "recipient": "thierry.assuied@socgen.com",
         "thread_id": "1a0a4175756c9c01",
         "idempotency_key": "BANK-493|gmail|follow_up_2|1a0a4175756c9c01|thierry.assuied@socgen.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:56:56.000+02:00",
+        "sent_message_id": "1a0cde956dd59aa8",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-496",
@@ -3103,15 +3104,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:47:56.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2b8a882ae00d",
         "recipient": "yasmine.hemdane@socgen.com",
         "thread_id": "1a0a41a59ec7340d",
         "idempotency_key": "BANK-496|gmail|follow_up_2|1a0a41a59ec7340d|yasmine.hemdane@socgen.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:57:09.000+02:00",
+        "sent_message_id": "1a0cde9865db88a0",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-102",
@@ -3119,15 +3120,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:48:14.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2b8ee95d9e99",
         "recipient": "adrien.maurel@natixis.com",
         "thread_id": "1a0a433686431465",
         "idempotency_key": "BANK-102|gmail|follow_up_2|1a0a433686431465|adrien.maurel@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:57:22.000+02:00",
+        "sent_message_id": "1a0cde9bb46c47e8",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-104",
@@ -3135,15 +3136,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:48:33.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2b936745e43a",
         "recipient": "benoit.guillot-legoff@natixis.com",
         "thread_id": "1a0a434a43c1648b",
         "idempotency_key": "BANK-104|gmail|follow_up_2|1a0a434a43c1648b|benoit.guillot-legoff@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:57:35.000+02:00",
+        "sent_message_id": "1a0cde9ed36e05c6",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-107",
@@ -3151,15 +3152,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:48:52.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2b981695a7fd",
         "recipient": "fabrice.cairon@natixis.com",
         "thread_id": "1a0a435dc2e5abf0",
         "idempotency_key": "BANK-107|gmail|follow_up_2|1a0a435dc2e5abf0|fabrice.cairon@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:57:48.000+02:00",
+        "sent_message_id": "1a0cdea224f0eb12",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-108",
@@ -3167,15 +3168,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:49:10.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2b9c7281ec1c",
         "recipient": "cedric.kalvelage@natixis.com",
         "thread_id": "1a0a4367d55282e7",
         "idempotency_key": "BANK-108|gmail|follow_up_2|1a0a4367d55282e7|cedric.kalvelage@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:58:00.000+02:00",
+        "sent_message_id": "1a0cdea53df53d88",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-110",
@@ -3183,7 +3184,7 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:49:28.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "CANCELLED_HUMAN_REPLY",
         "source_message_id": "1a0c2ba11996de96",
         "recipient": "charlotte.pavis@natixis.com",
         "thread_id": "1a0a4371868924e7",
@@ -3191,7 +3192,9 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
+        "cancelled_at": "2026-09-23T12:53:30+02:00",
+        "cancellation_reason": "HUMAN_REPLY_STOPS_ALL_OUTREACH"
       },
       {
         "contact_id": "BANK-118",
@@ -3199,15 +3202,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:49:47.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2ba59585505f",
         "recipient": "florence.katz@natixis.com",
         "thread_id": "1a0a438f00a03e36",
         "idempotency_key": "BANK-118|gmail|follow_up_2|1a0a438f00a03e36|florence.katz@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:58:13.000+02:00",
+        "sent_message_id": "1a0cdea81b769544",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-119",
@@ -3215,15 +3218,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:50:05.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2baa164b33e8",
         "recipient": "florent.buiret@natixis.com",
         "thread_id": "1a0a43ab222e8bf8",
         "idempotency_key": "BANK-119|gmail|follow_up_2|1a0a43ab222e8bf8|florent.buiret@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:58:25.000+02:00",
+        "sent_message_id": "1a0cdeab567cca3a",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-121",
@@ -3231,15 +3234,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:50:23.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bae646cc17e",
         "recipient": "guillaume.lemenager@natixis.com",
         "thread_id": "1a0a43b5084c458a",
         "idempotency_key": "BANK-121|gmail|follow_up_2|1a0a43b5084c458a|guillaume.lemenager@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:58:37.000+02:00",
+        "sent_message_id": "1a0cdeae2ed1e6a1",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-122",
@@ -3247,15 +3250,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:50:44.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bb36df29cf0",
         "recipient": "julien.nguyen@natixis.com",
         "thread_id": "1a0a43bebcf3762a",
         "idempotency_key": "BANK-122|gmail|follow_up_2|1a0a43bebcf3762a|julien.nguyen@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:58:50.000+02:00",
+        "sent_message_id": "1a0cdeb13f206fff",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-123",
@@ -3263,15 +3266,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:51:03.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bb8141832de",
         "recipient": "kevin.boissel@natixis.com",
         "thread_id": "1a0a43c88a02aaec",
         "idempotency_key": "BANK-123|gmail|follow_up_2|1a0a43c88a02aaec|kevin.boissel@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:59:03.000+02:00",
+        "sent_message_id": "1a0cdeb450c04703",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-126",
@@ -3279,15 +3282,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:51:21.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bbc7b424afc",
         "recipient": "mathieu.kniest@natixis.com",
         "thread_id": "1a0a43f0fdfb4d6d",
         "idempotency_key": "BANK-126|gmail|follow_up_2|1a0a43f0fdfb4d6d|mathieu.kniest@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:59:15.000+02:00",
+        "sent_message_id": "1a0cdeb7752fe6f6",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-128",
@@ -3295,15 +3298,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:51:39.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bc100c3060e",
         "recipient": "narjess.cheikh@natixis.com",
         "thread_id": "1a0a43fadeabbdb7",
         "idempotency_key": "BANK-128|gmail|follow_up_2|1a0a43fadeabbdb7|narjess.cheikh@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:59:27.000+02:00",
+        "sent_message_id": "1a0cdeba6f0104b9",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-129",
@@ -3311,7 +3314,7 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:51:58.000+02:00",
-        "status": "CLOSED_HUMAN_REPLY_AND_MANUAL_RESPONSE_SENT",
+        "status": "STOPPED_HUMAN_REPLY",
         "source_message_id": "1a0c2bc564ffd021",
         "recipient": "nelly.carlin@natixis.com",
         "thread_id": "1a0a44053c75b396",
@@ -3319,11 +3322,12 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T12:37:02+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "closed_at": "2026-09-21T12:37:02+02:00",
         "closure_source_message_id": "1a0c2c14d45aac2e",
         "manual_reply_message_id": "1a0c2d80fb9c670e",
-        "closure_reason": "HUMAN_REPLY_AND_LATER_YANN_RESPONSE_CLOSE_FOLLOWUPS_BOTH_CHANNELS"
+        "closure_reason": "HUMAN_REPLY_AND_LATER_YANN_RESPONSE_CLOSE_FOLLOWUPS_BOTH_CHANNELS",
+        "cancelled_at": "2026-09-21T14:36:48+02:00"
       },
       {
         "contact_id": "BANK-130",
@@ -3331,7 +3335,7 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:52:17.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "CANCELLED_HUMAN_REPLY",
         "source_message_id": "1a0c2bca2380af12",
         "recipient": "olivier.guieu@natixis.com",
         "thread_id": "1a0a440f5fa93e0c",
@@ -3339,7 +3343,9 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
+        "cancelled_at": "2026-09-23T12:53:30+02:00",
+        "cancellation_reason": "HUMAN_REPLY_STOPS_ALL_OUTREACH"
       },
       {
         "contact_id": "BANK-131",
@@ -3347,15 +3353,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:52:35.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bcebe1a4342",
         "recipient": "romain.thiebaut@natixis.com",
         "thread_id": "1a0a4418e0d96c5e",
         "idempotency_key": "BANK-131|gmail|follow_up_2|1a0a4418e0d96c5e|romain.thiebaut@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:59:40.000+02:00",
+        "sent_message_id": "1a0cdebd5a3c8939",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-132",
@@ -3363,15 +3369,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:52:53.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bd3121cde49",
         "recipient": "sabrina.chobert@natixis.com",
         "thread_id": "1a0a442266cc83f2",
         "idempotency_key": "BANK-132|gmail|follow_up_2|1a0a442266cc83f2|sabrina.chobert@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T12:59:53.000+02:00",
+        "sent_message_id": "1a0cdec09303eb56",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-134",
@@ -3387,7 +3393,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "suspended_at": "2026-09-21T12:37:02+02:00",
         "suspension_source_message_id": "1a0c2bdaa27e3cae",
         "recheck_at": null,
@@ -3397,7 +3403,8 @@
         "original_due_at": "2026-09-23T08:53:12.000+02:00",
         "automatic_reactivation": false,
         "manual_restart_requires_explicit_yann_instruction": true,
-        "ready": false
+        "ready": false,
+        "cancelled_at": "2026-09-21T13:16:00+02:00"
       },
       {
         "contact_id": "BANK-135",
@@ -3405,15 +3412,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:53:30.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bdc0c1359e1",
         "recipient": "stephanie.courtin@natixis.com",
         "thread_id": "1a0a443f761d6154",
         "idempotency_key": "BANK-135|gmail|follow_up_2|1a0a443f761d6154|stephanie.courtin@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:00:06.000+02:00",
+        "sent_message_id": "1a0cdec3b5be0661",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-137",
@@ -3421,15 +3428,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:53:49.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2be09489c4f5",
         "recipient": "yassine.hamdi@natixis.com",
         "thread_id": "1a0a4458c05846ea",
         "idempotency_key": "BANK-137|gmail|follow_up_2|1a0a4458c05846ea|yassine.hamdi@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:00:19.000+02:00",
+        "sent_message_id": "1a0cdec6d40bb129",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-201",
@@ -3437,15 +3444,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:54:07.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2be50e3645c6",
         "recipient": "abdelkrim.diab@bpce.fr",
         "thread_id": "1a0a446297c84a43",
         "idempotency_key": "BANK-201|gmail|follow_up_2|1a0a446297c84a43|abdelkrim.diab@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:00:32.000+02:00",
+        "sent_message_id": "1a0cdeca12087d9c",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-202",
@@ -3453,15 +3460,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:54:25.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2be94efc447c",
         "recipient": "abdelnacer.bessaih@bpce.fr",
         "thread_id": "1a0a446c31302d3d",
         "idempotency_key": "BANK-202|gmail|follow_up_2|1a0a446c31302d3d|abdelnacer.bessaih@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:00:45.000+02:00",
+        "sent_message_id": "1a0cdecd2f40278f",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-205",
@@ -3469,15 +3476,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:54:43.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bedb45cc25f",
         "recipient": "alexis.thiery@bpce.fr",
         "thread_id": "1a0a447636e6365d",
         "idempotency_key": "BANK-205|gmail|follow_up_2|1a0a447636e6365d|alexis.thiery@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:00:58.000+02:00",
+        "sent_message_id": "1a0cded078c66a9a",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-208",
@@ -3485,15 +3492,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:55:01.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bf23d2f8b65",
         "recipient": "aristide.buirette@protiviti.com",
         "thread_id": "1a0a44802644380c",
         "idempotency_key": "BANK-208|gmail|follow_up_2|1a0a44802644380c|aristide.buirette@protiviti.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:01:10.000+02:00",
+        "sent_message_id": "1a0cded39dd1b701",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-209",
@@ -3501,15 +3508,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:55:19.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bf6bfcfe077",
         "recipient": "aurelie.sar@bpce.fr",
         "thread_id": "1a0a4489d088a01c",
         "idempotency_key": "BANK-209|gmail|follow_up_2|1a0a4489d088a01c|aurelie.sar@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:01:23.000+02:00",
+        "sent_message_id": "1a0cded68205aeb6",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-211",
@@ -3517,15 +3524,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:55:39.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bfb635348b5",
         "recipient": "christophe.couchi@bpce.fr",
         "thread_id": "1a0a4493ba671d3a",
         "idempotency_key": "BANK-211|gmail|follow_up_2|1a0a4493ba671d3a|christophe.couchi@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:01:36.000+02:00",
+        "sent_message_id": "1a0cded9ab2c9254",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-212",
@@ -3533,15 +3540,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:55:57.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2bffd309b555",
         "recipient": "david.soulat@bpce.fr",
         "thread_id": "1a0a455b6032c26e",
         "idempotency_key": "BANK-212|gmail|follow_up_2|1a0a455b6032c26e|david.soulat@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:01:49.000+02:00",
+        "sent_message_id": "1a0cdedcfec95621",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-216",
@@ -3549,15 +3556,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:56:15.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2c0457195e12",
         "recipient": "gautier.bariety@bpce.fr",
         "thread_id": "1a0a4565fccc8109",
         "idempotency_key": "BANK-216|gmail|follow_up_2|1a0a4565fccc8109|gautier.bariety@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:02:01.000+02:00",
+        "sent_message_id": "1a0cdee00752375c",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-217",
@@ -3565,15 +3572,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:56:33.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2c08c935aaa6",
         "recipient": "hadya.ndieguene@bpce.fr",
         "thread_id": "1a0a4570b511176d",
         "idempotency_key": "BANK-217|gmail|follow_up_2|1a0a4570b511176d|hadya.ndieguene@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:02:14.000+02:00",
+        "sent_message_id": "1a0cdee2f615da00",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-219",
@@ -3581,15 +3588,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:56:51.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2c0d3736a0bf",
         "recipient": "iris.dahan@bpce.fr",
         "thread_id": "1a0a457afdac8a49",
         "idempotency_key": "BANK-219|gmail|follow_up_2|1a0a457afdac8a49|iris.dahan@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:02:27.000+02:00",
+        "sent_message_id": "1a0cdee63059cf5b",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-221",
@@ -3597,15 +3604,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:57:10.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2c11d7fa5a7a",
         "recipient": "jeanpaul.bey@bpce.fr",
         "thread_id": "1a0a45855efbe08e",
         "idempotency_key": "BANK-221|gmail|follow_up_2|1a0a45855efbe08e|jeanpaul.bey@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:02:40.000+02:00",
+        "sent_message_id": "1a0cdee95480ec08",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-224",
@@ -3613,15 +3620,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:57:31.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2c16c484866e",
         "recipient": "jonathan.mattheuws@bpce.fr",
         "thread_id": "1a0a458f82deb730",
         "idempotency_key": "BANK-224|gmail|follow_up_2|1a0a458f82deb730|jonathan.mattheuws@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:02:53.000+02:00",
+        "sent_message_id": "1a0cdeec96791b6b",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-237",
@@ -3629,15 +3636,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:57:49.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2c1b2f07912d",
         "recipient": "stephanie.tardieux@bpce.fr",
         "thread_id": "1a0a45a479610c5a",
         "idempotency_key": "BANK-237|gmail|follow_up_2|1a0a45a479610c5a|stephanie.tardieux@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:03:06.000+02:00",
+        "sent_message_id": "1a0cdeefca801ec4",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-238",
@@ -3645,15 +3652,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:58:08.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2c1fe9331a65",
         "recipient": "tetiana.bila@bpce.fr",
         "thread_id": "1a0a45aecfe7fabd",
         "idempotency_key": "BANK-238|gmail|follow_up_2|1a0a45aecfe7fabd|tetiana.bila@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:03:19.000+02:00",
+        "sent_message_id": "1a0cdef2eb20b432",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-241",
@@ -3661,15 +3668,15 @@
         "channel": "gmail",
         "action": "email_fu2",
         "due_at": "2026-09-23T08:58:27.000+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c2c24865d4f92",
         "recipient": "vincent.dai@meritis.fr",
         "thread_id": "1a0a45b98d6e083e",
         "idempotency_key": "BANK-241|gmail|follow_up_2|1a0a45b98d6e083e|vincent.dai@meritis.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:03:32.000+02:00",
+        "sent_message_id": "1a0cdef6149c758d",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T08:58:27+02:00"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00"
       },
       {
         "contact_id": "BANK-051",
@@ -3677,15 +3684,15 @@
         "channel": "gmail",
         "action": "follow_up_2",
         "due_at": "2026-09-23T13:04:29+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c3a38641ca81d",
         "recipient": "lilia.fagnon@bnpparibas.com",
         "thread_id": "1a0a9735b4a61cf8",
         "idempotency_key": "BANK-051|gmail|follow_up_2|1a0a9735b4a61cf8|lilia.fagnon@bnpparibas.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:09:12.000+02:00",
+        "sent_message_id": "1a0cdf490d982168",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3694,15 +3701,15 @@
         "channel": "gmail",
         "action": "follow_up_2",
         "due_at": "2026-09-23T13:06:03+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c3a4f91061211",
         "recipient": "nassim.berkane@bnpparibas.com",
         "thread_id": "1a0a974c2411f900",
         "idempotency_key": "BANK-053|gmail|follow_up_2|1a0a974c2411f900|nassim.berkane@bnpparibas.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:09:24.000+02:00",
+        "sent_message_id": "1a0cdf4c2156148b",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3719,7 +3726,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND",
         "original_due_at": "2026-09-23T13:06:19+02:00",
         "next_followup_at": null,
@@ -3733,15 +3740,15 @@
         "channel": "gmail",
         "action": "follow_up_2",
         "due_at": "2026-09-23T13:06:33+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c3a56cde6f58f",
         "recipient": "rachid.arab@bnpparibas.com",
         "thread_id": "1a0a97529c027fc4",
         "idempotency_key": "BANK-058|gmail|follow_up_2|1a0a97529c027fc4|rachid.arab@bnpparibas.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:09:37.000+02:00",
+        "sent_message_id": "1a0cdf4f035920bf",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3750,15 +3757,15 @@
         "channel": "gmail",
         "action": "follow_up_2",
         "due_at": "2026-09-23T13:06:48+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c3a5a98fdc0f5",
         "recipient": "regis_morin@bnpparibas.com",
         "thread_id": "1a0a9755b6911215",
         "idempotency_key": "BANK-060|gmail|follow_up_2|1a0a9755b6911215|regis_morin@bnpparibas.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:09:50.000+02:00",
+        "sent_message_id": "1a0cdf5246a7d3a9",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3775,7 +3782,7 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T14:36:48+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND",
         "original_due_at": "2026-09-23T13:07:03+02:00",
         "next_followup_at": null,
@@ -3789,15 +3796,15 @@
         "channel": "gmail",
         "action": "follow_up_2",
         "due_at": "2026-09-23T13:07:18+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c3a61d1f700dd",
         "recipient": "sebastien.neyrinck@bnpparibas.com",
         "thread_id": "1a0a975becbfeb94",
         "idempotency_key": "BANK-062|gmail|follow_up_2|1a0a975becbfeb94|sebastien.neyrinck@bnpparibas.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:10:03.000+02:00",
+        "sent_message_id": "1a0cdf5572505613",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3806,7 +3813,7 @@
         "channel": "gmail",
         "action": "follow_up_2",
         "due_at": "2026-09-23T13:07:33+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "CANCELLED_HUMAN_REPLY",
         "source_message_id": "1a0c3a6598f337a6",
         "recipient": "stephane_aubin@bnpparibas.com",
         "thread_id": "1a0a975f08a18740",
@@ -3814,8 +3821,10 @@
         "sent_at": null,
         "sent_message_id": null,
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
-        "recipient_guard": "REVALIDATE_BEFORE_SEND"
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
+        "recipient_guard": "REVALIDATE_BEFORE_SEND",
+        "cancelled_at": "2026-09-23T13:10:00+02:00",
+        "cancellation_reason": "HUMAN_REPLY_STOPS_ALL_OUTREACH"
       },
       {
         "contact_id": "BANK-240",
@@ -3823,15 +3832,15 @@
         "channel": "gmail",
         "action": "follow_up_2",
         "due_at": "2026-09-23T13:07:49+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c3a6930aed3e8",
         "recipient": "veronique.dal@bpce.fr",
         "thread_id": "1a0ae1d5ff83af95",
         "idempotency_key": "BANK-240|gmail|follow_up_2|1a0ae1d5ff83af95|veronique.dal@bpce.fr",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:10:16.000+02:00",
+        "sent_message_id": "1a0cdf58bcc8cc02",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3840,15 +3849,15 @@
         "channel": "gmail",
         "action": "follow_up_2",
         "due_at": "2026-09-23T13:08:04+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c3a6ce29d878f",
         "recipient": "ye-ha.quan@natixis.com",
         "thread_id": "1a0ae1e2b316bc78",
         "idempotency_key": "BANK-189|gmail|follow_up_2|1a0ae1e2b316bc78|ye-ha.quan@natixis.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:10:33.000+02:00",
+        "sent_message_id": "1a0cdf5cd516ac76",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3857,15 +3866,15 @@
         "channel": "gmail",
         "action": "follow_up_2",
         "due_at": "2026-09-23T13:08:19+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c3a70970de261",
         "recipient": "hugo.ferre@socgen.com",
         "thread_id": "1a0ae4dd3cccc168",
         "idempotency_key": "BANK-424|gmail|follow_up_2|1a0ae4dd3cccc168|hugo.ferre@socgen.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:10:45.000+02:00",
+        "sent_message_id": "1a0cdf5fee4e9b89",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3874,15 +3883,15 @@
         "channel": "gmail",
         "action": "follow_up_2",
         "due_at": "2026-09-23T13:08:34+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c3a74561acec1",
         "recipient": "romain.hertzog@socgen.com",
         "thread_id": "1a0ae4e1fce55f99",
         "idempotency_key": "BANK-436|gmail|follow_up_2|1a0ae4e1fce55f99|romain.hertzog@socgen.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:10:59.000+02:00",
+        "sent_message_id": "1a0cdf632b282600",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3891,15 +3900,15 @@
         "channel": "gmail",
         "action": "follow_up_2",
         "due_at": "2026-09-23T13:08:50+02:00",
-        "status": "SCHEDULED_NOT_DUE",
+        "status": "SENT_CONFIRMED",
         "source_message_id": "1a0c3a78167ec053",
         "recipient": "xavier.chen@socgen.com",
         "thread_id": "1a0ae4eabf2b9be5",
         "idempotency_key": "BANK-444|gmail|follow_up_2|1a0ae4eabf2b9be5|xavier.chen@socgen.com",
-        "sent_at": null,
-        "sent_message_id": null,
+        "sent_at": "2026-09-23T13:12:12+02:00",
+        "sent_message_id": "1a0cdf74ff292701",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3915,8 +3924,8 @@
         "idempotency_key": "BANK-445|gmail|follow_up_2|1a0ae4eef9eb0d88|xavier.lambillotte@socgen.com",
         "sent_at": null,
         "sent_message_id": null,
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "deferred_to": "2026-09-23T14:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3932,8 +3941,8 @@
         "idempotency_key": "BANK-251|gmail|follow_up_2|1a0ae4f59dcb4a29|bakari.bidanessy@bpce.fr",
         "sent_at": null,
         "sent_message_id": null,
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "deferred_to": "2026-09-23T14:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3949,8 +3958,8 @@
         "idempotency_key": "BANK-252|gmail|follow_up_2|1a0ae4f9f78b5720|camille.coustal@bpce.fr",
         "sent_at": null,
         "sent_message_id": null,
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "deferred_to": "2026-09-23T14:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3966,8 +3975,8 @@
         "idempotency_key": "BANK-255|gmail|follow_up_2|1a0ae5075a5cd69b|dimitri.ghattas@bpce.fr",
         "sent_at": null,
         "sent_message_id": null,
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "deferred_to": "2026-09-23T14:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -3983,8 +3992,8 @@
         "idempotency_key": "BANK-256|gmail|follow_up_2|1a0ae50b996875df|emmanuel.hessemann@bpce.fr",
         "sent_at": null,
         "sent_message_id": null,
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "deferred_to": "2026-09-23T14:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -4000,8 +4009,8 @@
         "idempotency_key": "BANK-257|gmail|follow_up_2|1a0ae50fea288edf|fabien.andre@bpce.fr",
         "sent_at": null,
         "sent_message_id": null,
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "deferred_to": "2026-09-23T14:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -4017,8 +4026,8 @@
         "idempotency_key": "BANK-260|gmail|follow_up_2|1a0ae51d46d6359c|faycel.cheurfa@bpce.fr",
         "sent_at": null,
         "sent_message_id": null,
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "deferred_to": "2026-09-23T14:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -4034,8 +4043,8 @@
         "idempotency_key": "BANK-261|gmail|follow_up_2|1a0ae521dabf0aa9|frederic.debats@bpce.fr",
         "sent_at": null,
         "sent_message_id": null,
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "deferred_to": "2026-09-23T14:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -4051,8 +4060,8 @@
         "idempotency_key": "BANK-262|gmail|follow_up_2|1a0ae52609701bb8|frederic.virot@bpce.fr",
         "sent_at": null,
         "sent_message_id": null,
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "deferred_to": "2026-09-23T14:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -4068,8 +4077,8 @@
         "idempotency_key": "BANK-263|gmail|follow_up_2|1a0ae52a918e3094|guillaume.godart@bpce.fr",
         "sent_at": null,
         "sent_message_id": null,
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "deferred_to": "2026-09-23T14:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -4085,8 +4094,8 @@
         "idempotency_key": "BANK-264|gmail|follow_up_2|1a0ae52f58cbc686|hajar.elkhalifi@bpce.fr",
         "sent_at": null,
         "sent_message_id": null,
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:13:08+02:00",
+        "deferred_to": "2026-09-23T14:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "REVALIDATE_BEFORE_SEND"
       },
       {
@@ -4103,7 +4112,7 @@
         "sent_at": "2026-09-21T11:07:49.000Z",
         "sent_message_id": "1a0c3a6930aed3e8",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4120,7 +4129,7 @@
         "sent_at": "2026-09-21T11:08:04.000Z",
         "sent_message_id": "1a0c3a6ce29d878f",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4137,7 +4146,7 @@
         "sent_at": "2026-09-21T11:08:19.000Z",
         "sent_message_id": "1a0c3a70970de261",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4154,7 +4163,7 @@
         "sent_at": "2026-09-21T11:08:34.000Z",
         "sent_message_id": "1a0c3a74561acec1",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4171,7 +4180,7 @@
         "sent_at": "2026-09-21T11:08:50.000Z",
         "sent_message_id": "1a0c3a78167ec053",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4188,7 +4197,7 @@
         "sent_at": "2026-09-21T11:09:05.000Z",
         "sent_message_id": "1a0c3a7bd5c13b6a",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4205,7 +4214,7 @@
         "sent_at": "2026-09-21T11:09:21.000Z",
         "sent_message_id": "1a0c3a7fa9dfe25e",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4222,7 +4231,7 @@
         "sent_at": "2026-09-21T11:09:35.000Z",
         "sent_message_id": "1a0c3a835687100b",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4239,7 +4248,7 @@
         "sent_at": "2026-09-21T11:09:51.000Z",
         "sent_message_id": "1a0c3a8706d312b4",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4256,7 +4265,7 @@
         "sent_at": "2026-09-21T11:10:06.000Z",
         "sent_message_id": "1a0c3a8ab68e930e",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4273,7 +4282,7 @@
         "sent_at": "2026-09-21T11:10:21.000Z",
         "sent_message_id": "1a0c3a8e412310e3",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4290,7 +4299,7 @@
         "sent_at": "2026-09-21T11:10:36.000Z",
         "sent_message_id": "1a0c3a921a443393",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4307,7 +4316,7 @@
         "sent_at": "2026-09-21T11:10:51.000Z",
         "sent_message_id": "1a0c3a95d869ecd3",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4324,7 +4333,7 @@
         "sent_at": "2026-09-21T11:11:07.000Z",
         "sent_message_id": "1a0c3a998496df43",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4341,7 +4350,7 @@
         "sent_at": "2026-09-21T11:11:23.000Z",
         "sent_message_id": "1a0c3a9d95918b50",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4358,7 +4367,7 @@
         "sent_at": "2026-09-21T11:11:38.000Z",
         "sent_message_id": "1a0c3aa120cb4cb9",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4374,8 +4383,8 @@
         "idempotency_key": "BANK-021|gmail|follow_up_2|1a094d07df163617|gael.figuiere@bnpparibas.com",
         "sent_at": "2026-09-21T11:11:53.000Z",
         "sent_message_id": "1a0c3aa4f5776e7b",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4391,8 +4400,8 @@
         "idempotency_key": "BANK-022|gmail|follow_up_2|1a094d0865fee370|laurent.minot@bnpparibas.com",
         "sent_at": "2026-09-21T11:12:08.000Z",
         "sent_message_id": "1a0c3aa8acdb55c1",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4408,8 +4417,8 @@
         "idempotency_key": "BANK-024|gmail|follow_up_2|1a094d0954debae1|laurence.beaumanoir@bnpparibas.com",
         "sent_at": "2026-09-21T11:12:23.000Z",
         "sent_message_id": "1a0c3aac412b2ef7",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4425,8 +4434,8 @@
         "idempotency_key": "BANK-025|gmail|follow_up_2|1a094d09d4312d93|alexandra_zarri@bnpparibas.com",
         "sent_at": "2026-09-21T11:12:38.000Z",
         "sent_message_id": "1a0c3aafebd86eba",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4442,8 +4451,8 @@
         "idempotency_key": "BANK-028|gmail|follow_up_2|1a094d0b6e8c6749|arnaud.tulipe@bnpparibas.com",
         "sent_at": "2026-09-21T11:12:53.000Z",
         "sent_message_id": "1a0c3ab38a1821e7",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4459,8 +4468,8 @@
         "idempotency_key": "BANK-029|gmail|follow_up_2|1a094d0c02faaa32|aurelie.burfin@bnpparibas.com",
         "sent_at": "2026-09-21T11:13:08.000Z",
         "sent_message_id": "1a0c3ab75cc37914",
-        "deferred_to": null,
-        "last_reconciled_at": "2026-09-21T13:16:00+02:00",
+        "deferred_to": "2026-09-21T08:30:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
       },
       {
@@ -4477,7 +4486,7 @@
         "sent_at": "2026-09-22T08:50:01+02:00",
         "sent_message_id": "1a0c7e0e8a154797",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4495,7 +4504,7 @@
         "sent_at": "2026-09-22T08:50:57+02:00",
         "sent_message_id": "1a0c7e1c6a57e377",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4513,7 +4522,7 @@
         "sent_at": "2026-09-22T08:56:37.000+02:00",
         "sent_message_id": "1a0c7e6f614e2e61",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4531,7 +4540,7 @@
         "sent_at": "2026-09-22T08:56:52.000+02:00",
         "sent_message_id": "1a0c7e73152ced4c",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4549,7 +4558,7 @@
         "sent_at": "2026-09-22T08:57:07.000+02:00",
         "sent_message_id": "1a0c7e76ad7af340",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4567,7 +4576,7 @@
         "sent_at": "2026-09-22T08:57:22.000+02:00",
         "sent_message_id": "1a0c7e7a573ff8fc",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4585,7 +4594,7 @@
         "sent_at": "2026-09-22T08:57:37.000+02:00",
         "sent_message_id": "1a0c7e7def90be22",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4603,7 +4612,7 @@
         "sent_at": "2026-09-22T08:57:51.000+02:00",
         "sent_message_id": "1a0c7e8181c3d3cb",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4621,7 +4630,7 @@
         "sent_at": "2026-09-22T08:58:06.000+02:00",
         "sent_message_id": "1a0c7e850ba8de3a",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4639,7 +4648,7 @@
         "sent_at": "2026-09-22T08:58:21.000+02:00",
         "sent_message_id": "1a0c7e88ae12723d",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4657,7 +4666,7 @@
         "sent_at": "2026-09-22T08:58:35.000+02:00",
         "sent_message_id": "1a0c7e8c33edf44d",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4675,7 +4684,7 @@
         "sent_at": "2026-09-22T08:58:49.000+02:00",
         "sent_message_id": "1a0c7e8fcee96298",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4693,7 +4702,7 @@
         "sent_at": "2026-09-22T08:59:04.000+02:00",
         "sent_message_id": "1a0c7e934c993c5d",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4711,7 +4720,7 @@
         "sent_at": "2026-09-22T08:59:19.000+02:00",
         "sent_message_id": "1a0c7e96d789fa30",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4729,7 +4738,7 @@
         "sent_at": "2026-09-22T08:59:33.000+02:00",
         "sent_message_id": "1a0c7e9a61676c1a",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4747,7 +4756,7 @@
         "sent_at": "2026-09-22T08:59:48.000+02:00",
         "sent_message_id": "1a0c7e9dfa8927b9",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4765,7 +4774,7 @@
         "sent_at": "2026-09-22T09:00:02.000+02:00",
         "sent_message_id": "1a0c7ea1877bf0ed",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4783,7 +4792,7 @@
         "sent_at": "2026-09-22T09:01:54.000+02:00",
         "sent_message_id": "1a0c7ebcc6516ec5",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4801,7 +4810,7 @@
         "sent_at": "2026-09-22T09:02:09.000+02:00",
         "sent_message_id": "1a0c7ec07712d505",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4819,7 +4828,7 @@
         "sent_at": "2026-09-22T09:02:24.000+02:00",
         "sent_message_id": "1a0c7ec41ba9a698",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4837,7 +4846,7 @@
         "sent_at": "2026-09-22T09:02:38.000+02:00",
         "sent_message_id": "1a0c7ec7942de6e4",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4855,7 +4864,7 @@
         "sent_at": "2026-09-22T09:02:53.000+02:00",
         "sent_message_id": "1a0c7ecb28e3b96a",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4873,7 +4882,7 @@
         "sent_at": "2026-09-22T09:03:08.000+02:00",
         "sent_message_id": "1a0c7eced809c3de",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4891,7 +4900,7 @@
         "sent_at": "2026-09-22T09:03:22.000+02:00",
         "sent_message_id": "1a0c7ed27ab64f26",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4909,7 +4918,7 @@
         "sent_at": "2026-09-22T09:03:38.000+02:00",
         "sent_message_id": "1a0c7ed609966ec2",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4927,7 +4936,7 @@
         "sent_at": "2026-09-22T09:03:52.000+02:00",
         "sent_message_id": "1a0c7ed9bf9619d2",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T09:03:52+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4945,7 +4954,7 @@
         "sent_at": "2026-09-22T12:47:21.000+02:00",
         "sent_message_id": "1a0c8ba32bb19ab8",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4963,7 +4972,7 @@
         "sent_at": "2026-09-22T12:47:36.000+02:00",
         "sent_message_id": "1a0c8ba6e1e4d106",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4981,7 +4990,7 @@
         "sent_at": "2026-09-22T12:47:50.000+02:00",
         "sent_message_id": "1a0c8baa60b7142c",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -4999,7 +5008,7 @@
         "sent_at": "2026-09-22T12:48:06.000+02:00",
         "sent_message_id": "1a0c8bae3baa9fad",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5017,7 +5026,7 @@
         "sent_at": "2026-09-22T12:49:58.000+02:00",
         "sent_message_id": "1a0c8bc9b179a9ee",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5035,7 +5044,7 @@
         "sent_at": "2026-09-22T12:50:13.000+02:00",
         "sent_message_id": "1a0c8bcd461bcb2a",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5053,7 +5062,7 @@
         "sent_at": "2026-09-22T12:50:28.000+02:00",
         "sent_message_id": "1a0c8bd0e0a01722",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5071,7 +5080,7 @@
         "sent_at": "2026-09-22T12:50:43.000+02:00",
         "sent_message_id": "1a0c8bd4a7caa6b8",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5089,7 +5098,7 @@
         "sent_at": "2026-09-22T12:50:58.000+02:00",
         "sent_message_id": "1a0c8bd848a6feb1",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5107,7 +5116,7 @@
         "sent_at": "2026-09-22T12:51:13.000+02:00",
         "sent_message_id": "1a0c8bdbf66c3b2a",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5125,7 +5134,7 @@
         "sent_at": "2026-09-22T12:51:28.000+02:00",
         "sent_message_id": "1a0c8bdf90cb69cd",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5143,7 +5152,7 @@
         "sent_at": "2026-09-22T12:51:43.000+02:00",
         "sent_message_id": "1a0c8be32bbcd7b7",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5161,7 +5170,7 @@
         "sent_at": "2026-09-22T12:56:24.000+02:00",
         "sent_message_id": "1a0c8c27d5c3af35",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5179,7 +5188,7 @@
         "sent_at": "2026-09-22T12:56:39.000+02:00",
         "sent_message_id": "1a0c8c2b62fc9e6d",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5197,7 +5206,7 @@
         "sent_at": "2026-09-22T12:56:54.000+02:00",
         "sent_message_id": "1a0c8c2f5ff896f2",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5215,7 +5224,7 @@
         "sent_at": "2026-09-22T12:57:09.000+02:00",
         "sent_message_id": "1a0c8c32e92eecbb",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5233,7 +5242,7 @@
         "sent_at": "2026-09-22T12:57:24.000+02:00",
         "sent_message_id": "1a0c8c369f3325ff",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5251,7 +5260,7 @@
         "sent_at": "2026-09-22T12:57:39.000+02:00",
         "sent_message_id": "1a0c8c3a31d4a3e2",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5269,7 +5278,7 @@
         "sent_at": "2026-09-22T12:57:54.000+02:00",
         "sent_message_id": "1a0c8c3ddbad986b",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5287,7 +5296,7 @@
         "sent_at": "2026-09-22T12:58:09.000+02:00",
         "sent_message_id": "1a0c8c416ecb147b",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5305,7 +5314,7 @@
         "sent_at": "2026-09-22T12:59:55.000+02:00",
         "sent_message_id": "1a0c8c5b6a3357c3",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5323,7 +5332,7 @@
         "sent_at": "2026-09-22T13:00:10.000+02:00",
         "sent_message_id": "1a0c8c5f06a277f7",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5341,7 +5350,7 @@
         "sent_at": "2026-09-22T13:00:25.000+02:00",
         "sent_message_id": "1a0c8c62c9eca9d6",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5359,7 +5368,7 @@
         "sent_at": "2026-09-22T13:00:40.000+02:00",
         "sent_message_id": "1a0c8c6661c377aa",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5377,7 +5386,7 @@
         "sent_at": "2026-09-22T13:00:56.000+02:00",
         "sent_message_id": "1a0c8c6a26d228d1",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5395,7 +5404,7 @@
         "sent_at": "2026-09-22T13:01:10.000+02:00",
         "sent_message_id": "1a0c8c6dbb831912",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       },
@@ -5413,7 +5422,7 @@
         "sent_at": "2026-09-22T13:01:25.000+02:00",
         "sent_message_id": "1a0c8c717d00e54d",
         "deferred_to": null,
-        "last_reconciled_at": "2026-09-22T13:03:00+02:00",
+        "last_reconciled_at": "2026-09-23T13:12:12+02:00",
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
         "sent_folder_confirmed": true
       }
@@ -5506,6 +5515,48 @@
         "courtesy_eligible": false,
         "courtesy_exclusion_reason": "APPLICATION_FORWARDED",
         "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS"
+      },
+      {
+        "contact_id": "BANK-110",
+        "name": "Charlotte PAVIS",
+        "channel": "gmail",
+        "event_type": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "received_at": "2026-09-21T17:37:11+02:00",
+        "message_id": "1a0c49d42a816e54",
+        "thread_id": "1a0a4371868924e7",
+        "summary": "No position open; wished success.",
+        "manual_reply_after_event": false,
+        "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS",
+        "courtesy_sent": true,
+        "courtesy_message_id": "1a0cde71a3bc2c00"
+      },
+      {
+        "contact_id": "BANK-130",
+        "name": "Olivier Guieu",
+        "channel": "gmail",
+        "event_type": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "received_at": "2026-09-22T08:25:51+02:00",
+        "message_id": "1a0c7cad3e21746c",
+        "thread_id": "1a0a440f5fa93e0c",
+        "summary": "No position open now; possible needs early next year.",
+        "manual_reply_after_event": false,
+        "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS",
+        "courtesy_sent": true,
+        "courtesy_message_id": "1a0cde7f340d742b"
+      },
+      {
+        "contact_id": "BANK-063",
+        "name": "Stéphane AUBIN",
+        "channel": "gmail",
+        "event_type": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "received_at": "2026-09-23T09:23:54+02:00",
+        "message_id": "1a0cd26671775879",
+        "thread_id": "1a0a975f08a18740",
+        "summary": "No sourcing need now or projected in the medium term.",
+        "manual_reply_after_event": false,
+        "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS",
+        "courtesy_sent": false,
+        "courtesy_block_reason": "REGISTRY_EMAIL_DIFFERS_FROM_INBOUND_SENDER_EXACT_ADDRESS_NOT_VERIFIABLE"
       }
     ],
     "last_reply_reconciled_at": "2026-09-22T13:34:29+02:00",
@@ -5535,14 +5586,16 @@
       "self_recipients_sent": 0,
       "outlook_gate": "BLOCKED",
       "checked_at": "2026-09-21T13:13:08+02:00",
-      "last_checked_at": "2026-09-22T13:03:00+02:00",
+      "last_checked_at": "2026-09-23T13:12:12+02:00",
       "self_addresses_blocked": [
         "yannebrou@gmail.com",
         "yann.brou222@outlook.com"
       ],
       "verified_external_recipients_confirmed": 55,
       "self_recipient_send_attempts": 0,
-      "outlook_misrouted_messages_quarantined": 21
+      "outlook_misrouted_messages_quarantined": 21,
+      "batch_20260923_external_recipients_confirmed": 50,
+      "batch_20260923_self_recipient_send_attempts": 0
     },
     "ooo_no_return_date_stopped": [
       {
@@ -5642,6 +5695,48 @@
         "linkedin_followups_closed": true,
         "courtesy_queued": false,
         "manual_request_followup_queued": false
+      },
+      {
+        "contact_id": "BANK-110",
+        "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "source_message_id": "1a0c49d42a816e54",
+        "thread_id": "1a0a4371868924e7",
+        "stopped_at": "2026-09-23T13:10:00+02:00",
+        "next_followup_at": null,
+        "email_followups_closed": true,
+        "linkedin_followups_closed": true,
+        "courtesy_queued": false,
+        "courtesy_sent": true,
+        "courtesy_block_reason": null,
+        "manual_request_followup_queued": false
+      },
+      {
+        "contact_id": "BANK-130",
+        "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "source_message_id": "1a0c7cad3e21746c",
+        "thread_id": "1a0a440f5fa93e0c",
+        "stopped_at": "2026-09-23T13:10:00+02:00",
+        "next_followup_at": null,
+        "email_followups_closed": true,
+        "linkedin_followups_closed": true,
+        "courtesy_queued": false,
+        "courtesy_sent": true,
+        "courtesy_block_reason": null,
+        "manual_request_followup_queued": false
+      },
+      {
+        "contact_id": "BANK-063",
+        "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "source_message_id": "1a0cd26671775879",
+        "thread_id": "1a0a975f08a18740",
+        "stopped_at": "2026-09-23T13:10:00+02:00",
+        "next_followup_at": null,
+        "email_followups_closed": true,
+        "linkedin_followups_closed": true,
+        "courtesy_queued": false,
+        "courtesy_sent": false,
+        "courtesy_block_reason": "REGISTRY_EMAIL_DIFFERS_FROM_INBOUND_SENDER_EXACT_ADDRESS_NOT_VERIFIABLE",
+        "manual_request_followup_queued": false
       }
     ],
     "outlook_classifier_2026_09_22_1334": {
@@ -5658,6 +5753,49 @@
       "outlook_cursors_advanced": false,
       "gmail_cursor_history_id": "9156468",
       "result": "BANK_138_APPLICATION_FORWARDED_ALL_FOLLOWUPS_CLOSED_NO_COURTESY"
+    },
+    "batch_1230_2026_09_23": {
+      "batch_id": "EMAIL_FOLLOWUPS_20260923_1230",
+      "status": "COMPLETED_BATCH_CAPACITY_FILLED",
+      "confirmed_total": 50,
+      "gmail_confirmed": 50,
+      "outlook_confirmed": 0,
+      "refusal_thank_you_confirmed": 2,
+      "follow_up_2_confirmed": 48,
+      "functional_outreach_confirmed": 48,
+      "courtesy_outside_quota_confirmed": 2,
+      "recipient_external_verified_confirmed": 50,
+      "self_recipient_send_attempts": 0,
+      "recipient_address_mismatch_blocked": [
+        {
+          "contact_id": "BANK-063",
+          "registry_email": "stephane_aubin@bnpparibas.com",
+          "inbound_sender": "stephane.aubin@bnpparibas.com"
+        }
+      ],
+      "outlook_actions_sent": 0,
+      "outlook_actions_blocked": 95,
+      "ooo_no_return_date_stopped": [
+        "BANK-134",
+        "BANK-317",
+        "BANK-378"
+      ],
+      "completed_at": "2026-09-23T13:12:12+02:00",
+      "deferred_to_final_slot_count": 11,
+      "deferred_contact_ids": [
+        "BANK-445",
+        "BANK-251",
+        "BANK-252",
+        "BANK-255",
+        "BANK-256",
+        "BANK-257",
+        "BANK-260",
+        "BANK-261",
+        "BANK-262",
+        "BANK-263",
+        "BANK-264"
+      ],
+      "next_authorized_batch": "2026-09-23T14:30:00+02:00"
     }
   }
 }
