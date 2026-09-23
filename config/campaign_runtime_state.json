@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9157490",
     "gmail_last_processed_message_id": "1a0c96b2d0c4452f",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1Fi5AAAA",
-    "outlook_last_processed_received_at": "2026-09-23T09:27:10Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1Fi6AAAA",
+    "outlook_last_processed_received_at": "2026-09-23T18:13:08Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z"
   },
@@ -32400,18 +32400,17 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-23T14:47:45.454+02:00",
+    "checked_at": "2026-09-23T20:46:00+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
-    "provider_rows_returned": 100,
-    "incoming_messages_after_cursor": 0,
+    "provider_rows_returned": 200,
+    "incoming_messages_after_cursor": 1,
     "sent_messages_after_cursor": 0,
-    "inclusive_or_older_rows_ignored": 100,
     "classified": 1,
-    "outside_campaign": 0,
-    "human_replies": 1,
-    "unfavorable_replies": 1,
+    "outside_campaign": 1,
+    "human_replies": 0,
+    "unfavorable_replies": 0,
     "application_forwarded": 0,
     "redirections_manual_required": 0,
     "automatic_absences_dated": 0,
@@ -32419,25 +32418,23 @@
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "courtesy_replies_queued": 1,
+    "courtesy_replies_queued": 0,
     "manual_request_followups_queued": 0,
     "external_messages_sent": 0,
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 42,
     "recipient_guard_blocked_actions": 95,
-    "gmail_cross_box_messages_examined_after_previous_check": 3,
-    "gmail_cross_box_campaign_matches_after_cursor": 1,
-    "gmail_cross_box_outside_campaign_not_reclassified": 2,
+    "gmail_cross_box_messages_examined_after_previous_check": 8,
+    "gmail_cross_box_campaign_matches_after_cursor": 0,
+    "gmail_cross_box_outside_campaign_not_reclassified": 8,
     "manual_actions_admissible": 0,
-    "inbox_cursor_advanced": false,
+    "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1Fi5AAAA",
-    "inbox_cursor_received_at": "2026-09-23T09:27:10Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1Fi6AAAA",
+    "inbox_cursor_received_at": "2026-09-23T18:13:08Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "gmail_cross_box_last_classified_message_id": "1a0ce332deff0c3c",
-    "gmail_cross_box_last_classified_history_id": "9163305",
-    "result": "NO_NEW_OUTLOOK_MESSAGES_ONE_GMAIL_HUMAN_UNFAVORABLE_REPLY_CLASSIFIED_COURTESY_QUEUED"
+    "result": "ONE_OUTSIDE_CAMPAIGN_NEWSLETTER_CLASSIFIED_NO_ACTION_QUEUED"
   },
   "outlook_delivery_review_required": [
     {
@@ -33870,20 +33867,36 @@
       "source_folder": "Boîte de réception",
       "reason": "Rappel marketing INSEAD concernant une candidature MIM, sans lien avec la campagne bancaire.",
       "sequence_effect": "NONE"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_NEWSLETTER",
+      "classified_at": "2026-09-23T20:46:00+02:00",
+      "received_at": "2026-09-23T18:13:08Z",
+      "sender": null,
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "La psychologie de la manipulation expliquée par une profileuse",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1Fi6AAAA",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Newsletter éditoriale Entrepreneurs.com / Le Déclic sur la psychologie et l’influence, sans lien avec la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "sender_not_exposed_by_provider_fetch": true
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-23T14:47:45.454+02:00",
-    "cursor_received_at": "2026-09-23T09:27:10Z",
-    "messages_after_cursor": 0,
+    "checked_at": "2026-09-23T20:46:00+02:00",
+    "cursor_received_at": "2026-09-23T18:13:08Z",
+    "messages_after_cursor": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
-    "outside_campaign": 0,
+    "outside_campaign": 1,
     "automatic_absences": 0,
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "result": "NO_NEW_MESSAGES_CURSOR_UNCHANGED"
+    "result": "ONE_OUTSIDE_CAMPAIGN_NEWSLETTER_CLASSIFIED_CURSOR_ADVANCED"
   },
   "outlook_returns_processed": [
     {
@@ -34840,7 +34853,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-23T14:47:45.454+02:00",
+    "checked_at": "2026-09-23T20:46:00+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -34852,10 +34865,10 @@
     "messages_examined": 0,
     "new_sent_messages_after_cursor": 0,
     "provider_pages_examined": 1,
-    "provider_rows_returned": 50,
+    "provider_rows_returned": 100,
     "provider_page_crossed_previous_cursor": true,
     "result": "NO_NEW_SENT_MESSAGES_CURSOR_UNCHANGED_SELF_RECIPIENT_SENT_ITEMS_IGNORED",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260923144745"
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260923204600"
   },
   "pending_email2_fallbacks": [
     {
@@ -59832,7 +59845,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-23T20:31:25.249+02:00",
+  "last_updated_at": "2026-09-23T20:46:00+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
