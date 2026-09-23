@@ -30892,7 +30892,7 @@
     },
     "last_preflight_at": "2026-09-23T14:40:17.022+02:00",
     "last_preflight_result": "FINAL_BATCH_DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION_NO_EXTERNAL_ACTION",
-    "last_reconciled_at": "2026-09-23T16:34:48.831+02:00",
+    "last_reconciled_at": "2026-09-23T20:31:25.249+02:00",
     "last_reconciliation": {
       "checked_at": "2026-09-19T12:30:55+02:00",
       "daily_cutoff_applied": false,
@@ -30925,8 +30925,8 @@
       "technical_recoveries": 1
     },
     "last_scheduled_control": {
-      "checked_at": "2026-09-23T16:34:48.831+02:00",
-      "slot": "16:30_CONTROL_ONLY",
+      "checked_at": "2026-09-23T20:31:25.249+02:00",
+      "slot": "20:30_CONTROL_ONLY_STRICT_NO_SEND",
       "batch_window_started": false,
       "authenticated": true,
       "provider_read_performed": true,
@@ -30939,8 +30939,8 @@
       "courtesies_sent": 0,
       "outreach_sent": 0,
       "external_actions_taken": 0,
-      "cross_channel_stop_preserved": "BANK-104",
-      "result": "NO_NEW_LINKEDIN_CAMPAIGN_EVENT_NO_OUTREACH"
+      "technical_recovery_attempts": 1,
+      "result": "NO_NEW_LINKEDIN_CAMPAIGN_EVENT_STRICT_NO_SEND"
     },
     "non_campaign_connections_observed": [
       {
@@ -56048,7 +56048,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-23T16:34:48.831+02:00",
+  "updated_at": "2026-09-23T20:31:25.249+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -59832,7 +59832,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-23T16:43:20+02:00",
+  "last_updated_at": "2026-09-23T20:31:25.249+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -60980,9 +60980,9 @@
     "new_self_address_internal_messages": 0
   },
   "linkedin_control_last": {
-    "checked_at": "2026-09-23T16:34:48.831+02:00",
-    "slot": "16:30_CONTROL_ONLY",
-    "actual_mode": "PERIODIC_REPLY_ACCEPTANCE_CONTROL_NO_OUTREACH_BATCH",
+    "checked_at": "2026-09-23T20:31:25.249+02:00",
+    "slot": "20:30_CONTROL_ONLY_STRICT_NO_SEND",
+    "actual_mode": "PERIODIC_REPLY_ACCEPTANCE_CONTROL_STRICT_NO_SEND",
     "authenticated": true,
     "provider_read_performed": true,
     "periodic_reply_check": true,
@@ -60991,11 +60991,11 @@
     "connections_recent_checked": true,
     "outreach_messages_authorized": false,
     "invitations_authorized": false,
-    "courtesy_authorized": true,
+    "courtesy_authorized": false,
+    "message_cutoff_passed": true,
     "campaign_reply_status": "NO_NEW_LINKEDIN_CAMPAIGN_HUMAN_REPLY",
     "new_campaign_human_replies": 0,
     "new_campaign_acceptances": 0,
-    "new_courtesy_actions_linkedin": 0,
     "unread_campaign_messages": 0,
     "recent_connection_latest_date": "2026-09-21",
     "new_in_registry_acceptances": 0,
@@ -61018,9 +61018,11 @@
     "courtesies_sent_confirmed": 0,
     "messages_typed": false,
     "send_buttons_clicked": false,
+    "technical_recovery_attempts": 1,
+    "transient_provider_error_recovered": "LINKEDIN_502_BAD_GATEWAY_PEER_CLOSED_CONNECTION",
     "next_outreach_allowed_at": "2026-09-24T08:30:00+02:00",
-    "result": "CONTROL_COMPLETED_NO_NEW_LINKEDIN_EVENT_NO_OUTREACH",
-    "evidence_scope": "Authenticated inbox read; newest visible human conversation remained Guillaume Tourniaire from 22 September. Unread filter was empty. Recent connections showed no addition after 21 September. No external action was taken."
+    "result": "CONTROL_COMPLETED_NO_NEW_LINKEDIN_EVENT_STRICT_NO_SEND",
+    "evidence_scope": "Authenticated inbox read after one transient 502 recovery. Newest visible human conversation remained Guillaume Tourniaire from 22 September. Unread filter was empty. Recent connections showed no addition after 21 September. No external action was taken."
   },
   "linkedin_reply_check_log": [
     {
@@ -61194,6 +61196,30 @@
         "BANK-205"
       ],
       "result": "NO_NEW_LINKEDIN_CAMPAIGN_EVENT_CONTROL_ONLY"
+    },
+    {
+      "checked_at": "2026-09-23T20:31:25.249+02:00",
+      "slot": "20:30",
+      "authenticated": true,
+      "inbox_read": true,
+      "unread_filter_checked": true,
+      "unread_campaign_replies": 0,
+      "new_campaign_human_replies": 0,
+      "new_campaign_acceptances": 0,
+      "outside_campaign_human_messages_new": 0,
+      "outside_campaign_event_unchanged": "GUILLAUME_TOURNIAIRE_ALREADY_NOTIFIED",
+      "recent_connection_latest_date": "2026-09-21",
+      "cross_channel_stop_preserved": "BANK-104",
+      "courtesies_sent": 0,
+      "outreach_sent": 0,
+      "ooo_no_return_date_stops_active": [
+        "BANK-317",
+        "BANK-378",
+        "BANK-134",
+        "BANK-205"
+      ],
+      "technical_recovery_attempts": 1,
+      "result": "NO_NEW_LINKEDIN_CAMPAIGN_EVENT_STRICT_NO_SEND"
     }
   ],
   "linkedin_outside_campaign_events": [
