@@ -2225,28 +2225,32 @@
     }
   ],
   "email_reply_reconciliation_last": {
-    "checked_at": "2026-09-22T13:34:29+02:00",
+    "checked_at": "2026-09-23T13:25:20+02:00",
     "channel_scope": [
       "gmail",
       "outlook",
       "linkedin_cross_channel"
     ],
-    "human_replies_found": 1,
-    "new_human_replies_since_previous_control": 1,
+    "human_replies_found": 2,
+    "new_human_replies_since_previous_control": 2,
+    "automatic_absences_no_usable_return_found": 1,
     "contact_ids": [
-      "BANK-138"
+      "BANK-102",
+      "BANK-107",
+      "BANK-205"
     ],
     "manual_replies_after_human_reply": [],
-    "all_channel_stops_applied": 1,
+    "all_channel_stops_applied": 3,
     "ooo_no_return_date_stops_active": [
       "BANK-317",
       "BANK-378",
-      "BANK-134"
+      "BANK-134",
+      "BANK-205"
     ],
     "external_messages_sent": 0,
-    "courtesy_replies_queued": 0,
+    "courtesy_replies_queued": 2,
     "manual_request_followups_queued": 0,
-    "result": "NEW_HUMAN_REPLY_APPLICATION_FORWARDED_STOP_PERSISTED_NO_COURTESY"
+    "result": "TWO_NEW_UNFAVORABLE_HUMAN_REPLIES_AND_ONE_OOO_NO_RETURN_DATE_STOP_PERSISTED"
   },
   "email_returns_reconciliation_last": {
     "candidate_followups": {
@@ -3029,6 +3033,52 @@
       "next_followup_at": null,
       "manual_reply_after_event": false,
       "linkedIn_sequence_absent_in_state": true
+    },
+    {
+      "contact_id": "BANK-102",
+      "channel": "all",
+      "reason": "HUMAN_REPLY_STOPS_ALL_OUTREACH",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+      "source_message_id": "1a0cdeb264bf1b46",
+      "thread_id": "1a0a433686431465",
+      "received_at": "2026-09-23T12:58:53+02:00",
+      "stopped_at": "2026-09-23T13:25:20+02:00",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "next_followup_at": null,
+      "manual_reply_after_event": false,
+      "linkedIn_sequence_absent_in_state": true
+    },
+    {
+      "contact_id": "BANK-107",
+      "channel": "all",
+      "reason": "HUMAN_REPLY_STOPS_ALL_OUTREACH",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_TARGETING_MISMATCH",
+      "source_message_id": "1a0cdf51e7d9d591",
+      "thread_id": "1a0a435dc2e5abf0",
+      "received_at": "2026-09-23T13:09:45+02:00",
+      "stopped_at": "2026-09-23T13:25:20+02:00",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "next_followup_at": null,
+      "manual_reply_after_event": false,
+      "linkedIn_sequence_absent_in_state": true
+    },
+    {
+      "contact_id": "BANK-205",
+      "channel": "all",
+      "reason": "OOO_NO_RETURN_DATE_STOPPED",
+      "classification": "OOO_NO_RETURN_DATE_STOPPED",
+      "source_message_id": "1a0cded37c6934c3",
+      "thread_id": "1a0cded37c6934c3",
+      "received_at": "2026-09-23T13:01:03+02:00",
+      "stopped_at": "2026-09-23T13:25:20+02:00",
+      "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
+      "all_future_email_followups_cancelled": true,
+      "all_future_linkedin_followups_cancelled": true,
+      "next_followup_at": null,
+      "automatic_reactivation": false,
+      "date_interpretation": "STALE_OR_AMBIGUOUS_24_08_NO_USABLE_FUTURE_RETURN"
     }
   ],
   "email_sequence_suspensions": [
@@ -9229,6 +9279,48 @@
       "courtesy_eligible": true,
       "courtesy_exclusion_reason": null,
       "summary": "No sourcing need now or projected in the medium term; no redirection or opposition."
+    },
+    {
+      "message_id": "1a0cdeb264bf1b46",
+      "thread_id": "1a0a433686431465",
+      "contact_id": "BANK-102",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+      "received_at": "2026-09-23T12:58:53+02:00",
+      "processed_at": "2026-09-23T13:25:20+02:00",
+      "sequence_effect": "STOPPED_ALL_OUTREACH_CHANNELS",
+      "external_action_taken": false,
+      "manual_reply_after_event": false,
+      "courtesy_eligible": true,
+      "courtesy_exclusion_reason": null,
+      "summary": "No position is currently open in the team; no redirection or opposition."
+    },
+    {
+      "message_id": "1a0cdf51e7d9d591",
+      "thread_id": "1a0a435dc2e5abf0",
+      "contact_id": "BANK-107",
+      "classification": "HUMAN_REPLY_UNFAVORABLE_TARGETING_MISMATCH",
+      "received_at": "2026-09-23T13:09:45+02:00",
+      "processed_at": "2026-09-23T13:25:20+02:00",
+      "sequence_effect": "STOPPED_ALL_OUTREACH_CHANNELS",
+      "external_action_taken": false,
+      "manual_reply_after_event": false,
+      "courtesy_eligible": true,
+      "courtesy_exclusion_reason": null,
+      "summary": "The contact no longer works in risk; no redirection or opposition."
+    },
+    {
+      "message_id": "1a0cded37c6934c3",
+      "thread_id": "1a0cded37c6934c3",
+      "contact_id": "BANK-205",
+      "classification": "OOO_NO_RETURN_DATE_STOPPED",
+      "received_at": "2026-09-23T13:01:03+02:00",
+      "processed_at": "2026-09-23T13:25:20+02:00",
+      "sequence_effect": "STOPPED_ALL_OUTREACH_CHANNELS",
+      "external_action_taken": false,
+      "manual_reply_after_event": false,
+      "courtesy_eligible": false,
+      "courtesy_exclusion_reason": "AUTOMATIC_ABSENCE",
+      "summary": "Automatic absence cites Monday 24/08 without a usable future return date; the date is stale/ambiguous on 2026-09-23 and cannot authorize an inferred return."
     }
   ],
   "gmail_webhook_events_processed": [
@@ -15054,6 +15146,84 @@
       ],
       "refusal_thank_you_idempotency_key": "BANK-195|email|refusal_thanks|1a0a063db49f63a6",
       "refusal_thank_you_status": "PENDING_CLASSIFIER_ONLY",
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+      "classified_at": "2026-09-23T13:25:20+02:00",
+      "contact_id": "BANK-102",
+      "event_id": "gmail:reconciled:1a0cdeb264bf1b46:message_added",
+      "external_action": "REFUSAL_THANKS_QUEUED_NO_EMAIL_SENT",
+      "idempotency_key": "BANK-102|gmail|human_unfavorable_reply|1a0a433686431465|1a0cdeb264bf1b46",
+      "message_id": "1a0cdeb264bf1b46",
+      "thread_id": "1a0a433686431465",
+      "observed_at": "2026-09-23T13:25:20+02:00",
+      "source_history_id": "9163167",
+      "provider_history_id": "9163167",
+      "sender": "adrien.maurel@natixis.com",
+      "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
+      "reason": "Réponse humaine indiquant clairement qu’aucun poste n’est ouvert dans l’équipe ; aucune redirection ni opposition.",
+      "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "marked_read": false,
+      "provider_labels": [
+        "IMPORTANT",
+        "CATEGORY_PERSONAL",
+        "INBOX"
+      ],
+      "refusal_thank_you_idempotency_key": "BANK-102|email|refusal_thanks|1a0a433686431465",
+      "refusal_thank_you_status": "PENDING_CLASSIFIER_ONLY",
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "REPONSE_HUMAINE_DEFAVORABLE",
+      "classified_at": "2026-09-23T13:25:20+02:00",
+      "contact_id": "BANK-107",
+      "event_id": "gmail:reconciled:1a0cdf51e7d9d591:message_added",
+      "external_action": "REFUSAL_THANKS_QUEUED_NO_EMAIL_SENT",
+      "idempotency_key": "BANK-107|gmail|human_unfavorable_reply|1a0a435dc2e5abf0|1a0cdf51e7d9d591",
+      "message_id": "1a0cdf51e7d9d591",
+      "thread_id": "1a0a435dc2e5abf0",
+      "observed_at": "2026-09-23T13:25:20+02:00",
+      "source_history_id": "9162911",
+      "provider_history_id": "9162911",
+      "sender": "fabrice.cairon@natixis.com",
+      "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
+      "reason": "Réponse humaine indiquant que le contact ne travaille plus aux risques ; aucune redirection ni opposition générale.",
+      "sequence_effect": "STOP_ALL_EMAIL_AND_LINKEDIN_FOLLOWUPS",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "IMPORTANT",
+        "CATEGORY_PERSONAL",
+        "INBOX"
+      ],
+      "refusal_thank_you_idempotency_key": "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0",
+      "refusal_thank_you_status": "PENDING_CLASSIFIER_ONLY",
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "ABSENCE_AUTOMATIQUE_SANS_DATE_EXPLOITABLE",
+      "classified_at": "2026-09-23T13:25:20+02:00",
+      "contact_id": "BANK-205",
+      "event_id": "gmail:reconciled:1a0cded37c6934c3:message_added",
+      "external_action": "OOO_NO_RETURN_DATE_STOP_PERSISTED_NO_EMAIL_SENT",
+      "idempotency_key": "BANK-205|gmail|ooo_no_return_date_stop|1a0cded37c6934c3",
+      "message_id": "1a0cded37c6934c3",
+      "thread_id": "1a0cded37c6934c3",
+      "observed_at": "2026-09-23T13:25:20+02:00",
+      "source_history_id": "9162208",
+      "provider_history_id": "9162208",
+      "sender": "alexis.thiery@bpce.fr",
+      "subject": "Réponse automatique : Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
+      "reason": "La date 24/08 est antérieure au message du 23 septembre 2026 et sans année exploitable ; aucun retour futur ne peut être supposé.",
+      "sequence_effect": "OOO_NO_RETURN_DATE_STOPPED_ALL_CHANNELS",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_PERSONAL",
+        "INBOX"
+      ],
+      "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
       "verification_links_clicked": false
     }
   ],
@@ -27747,6 +27917,30 @@
         "deferred_to": "2026-09-21T08:30:00+02:00",
         "cutoff_reason": "DAILY_HARD_STOP_AFTER_18_00_RESPONSES_INCLUDED",
         "original_priority": "refusal_thanks"
+      },
+      {
+        "channel": "gmail",
+        "contact_id": "BANK-102",
+        "idempotency_key": "BANK-102|email|refusal_thanks|1a0a433686431465",
+        "lock_key": "BANK-102|email|refusal_thanks|1a0a433686431465",
+        "queued_at": "2026-09-23T13:25:20+02:00",
+        "recipient": "adrien.maurel@natixis.com",
+        "sequence_step": "refusal_thanks",
+        "source_message_id": "1a0cdeb264bf1b46",
+        "status": "PENDING",
+        "thread_id": "1a0a433686431465"
+      },
+      {
+        "channel": "gmail",
+        "contact_id": "BANK-107",
+        "idempotency_key": "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0",
+        "lock_key": "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0",
+        "queued_at": "2026-09-23T13:25:20+02:00",
+        "recipient": "fabrice.cairon@natixis.com",
+        "sequence_step": "refusal_thanks",
+        "source_message_id": "1a0cdf51e7d9d591",
+        "status": "PENDING",
+        "thread_id": "1a0a435dc2e5abf0"
       }
     ],
     "states": [
@@ -32077,7 +32271,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-23T12:39:01+02:00",
+    "checked_at": "2026-09-23T13:25:20+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
@@ -32085,26 +32279,26 @@
     "incoming_messages_after_cursor": 0,
     "sent_messages_after_cursor": 0,
     "inclusive_or_older_rows_ignored": 200,
-    "classified": 0,
+    "classified": 3,
     "outside_campaign": 0,
-    "human_replies": 0,
-    "unfavorable_replies": 0,
+    "human_replies": 2,
+    "unfavorable_replies": 2,
     "application_forwarded": 0,
     "redirections_manual_required": 0,
     "automatic_absences_dated": 0,
-    "automatic_absences_no_date_new": 0,
+    "automatic_absences_no_date_new": 1,
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "courtesy_replies_queued": 0,
+    "courtesy_replies_queued": 2,
     "manual_request_followups_queued": 0,
     "external_messages_sent": 0,
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 42,
     "recipient_guard_blocked_actions": 95,
-    "gmail_cross_box_messages_examined_after_previous_check": 5,
-    "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_outside_campaign": 5,
+    "gmail_cross_box_messages_examined_after_previous_check": 77,
+    "gmail_cross_box_campaign_matches_after_cursor": 3,
+    "gmail_cross_box_outside_campaign_not_reclassified": 74,
     "manual_actions_admissible": 0,
     "inbox_cursor_advanced": false,
     "sent_cursor_advanced": false,
@@ -32112,7 +32306,7 @@
     "inbox_cursor_received_at": "2026-09-23T09:27:10Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_NEW_OUTLOOK_MESSAGES_AFTER_CURSOR_NO_QUEUE_CHANGE"
+    "result": "NO_NEW_OUTLOOK_MESSAGES_TWO_GMAIL_HUMAN_REPLIES_AND_ONE_OOO_STOP_CLASSIFIED_QUEUES_UPDATED"
   },
   "outlook_delivery_review_required": [
     {
@@ -55432,6 +55626,83 @@
       "revalidated_at": "2026-09-23T13:10:00+02:00",
       "blocked_at": "2026-09-23T13:08:04+02:00",
       "block_reason": "REGISTRY_EMAIL_STEPHANE_AUBIN_DIFFERS_FROM_INBOUND_SENDER_STEPHANE.AUBIN_EXACT_ADDRESS_NOT_VERIFIABLE"
+    },
+    {
+      "channel": "email",
+      "contact_id": "BANK-102",
+      "email": "adrien.maurel@natixis.com",
+      "eligible_at": "2026-09-23T12:58:53+02:00",
+      "due_at": "2026-09-23T12:58:53+02:00",
+      "external_action_taken": false,
+      "first_name": "Adrien",
+      "idempotency_key": "BANK-102|email|refusal_thanks|1a0a433686431465",
+      "mailbox": "gmail",
+      "name": "Adrien Maurel",
+      "policy_eligibility": "ELIGIBLE_HUMAN_UNFAVORABLE_NO_OPEN_POSITION_NO_REDIRECTION",
+      "proof": {
+        "checked_at": "2026-09-23T13:25:20+02:00",
+        "gmail_inbound_message_id": "1a0cdeb264bf1b46",
+        "gmail_received_at": "2026-09-23T12:58:53+02:00",
+        "gmail_thread_messages": 4,
+        "gmail_sent_messages_after_reply": 0,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "duplicate_courtesy_found": false,
+        "manual_post_reply_message_found": false,
+        "template_sha": "a3bc1cf7f2f6ec0a53735e6aca31eabe71cce549",
+        "template_exact_section": "## Texte exact : email et LinkedIn",
+        "subject_revalidated_from_gmail_thread": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
+      },
+      "queued_at": "2026-09-23T13:25:20+02:00",
+      "requires_full_thread_revalidation_before_send": true,
+      "sequence_step": "refusal_thanks",
+      "source_message_id": "1a0cdeb264bf1b46",
+      "status": "PENDING",
+      "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
+      "template_source": "templates/refusal_thank_you.md",
+      "text_content": "Bonjour Adrien,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
+      "thread_id": "1a0a433686431465"
+    },
+    {
+      "channel": "email",
+      "contact_id": "BANK-107",
+      "email": "fabrice.cairon@natixis.com",
+      "eligible_at": "2026-09-23T13:09:45+02:00",
+      "due_at": "2026-09-23T13:09:45+02:00",
+      "external_action_taken": false,
+      "first_name": "Fabrice",
+      "idempotency_key": "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0",
+      "mailbox": "gmail",
+      "name": "Cairon Fabrice",
+      "policy_eligibility": "ELIGIBLE_HUMAN_UNFAVORABLE_TARGETING_MISMATCH_NO_REDIRECTION",
+      "proof": {
+        "checked_at": "2026-09-23T13:25:20+02:00",
+        "gmail_inbound_message_id": "1a0cdf51e7d9d591",
+        "gmail_received_at": "2026-09-23T13:09:45+02:00",
+        "gmail_thread_messages": 4,
+        "gmail_sent_messages_after_reply": 0,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "duplicate_courtesy_found": false,
+        "manual_post_reply_message_found": false,
+        "template_sha": "a3bc1cf7f2f6ec0a53735e6aca31eabe71cce549",
+        "template_exact_section": "## Texte exact : email et LinkedIn",
+        "subject_revalidated_from_gmail_thread": true,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true,
+        "verified_first_name_source": "INBOUND_SIGNATURE_AND_REGISTRY_FULL_NAME"
+      },
+      "queued_at": "2026-09-23T13:25:20+02:00",
+      "requires_full_thread_revalidation_before_send": true,
+      "sequence_step": "refusal_thanks",
+      "source_message_id": "1a0cdf51e7d9d591",
+      "status": "PENDING",
+      "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
+      "template_source": "templates/refusal_thank_you.md",
+      "text_content": "Bonjour Fabrice,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
+      "thread_id": "1a0a435dc2e5abf0"
     }
   ],
   "policy_amendments": [
@@ -60044,6 +60315,22 @@
       "decided_at": "2026-09-21T13:16:00+02:00",
       "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
       "automatic_reactivation": false
+    },
+    {
+      "contact_id": "BANK-205",
+      "channel": "gmail",
+      "mailbox": "yannebrou@gmail.com",
+      "source_message_id": "1a0cded37c6934c3",
+      "thread_id": "1a0cded37c6934c3",
+      "received_at": "2026-09-23T13:01:03+02:00",
+      "classification": "OOO_NO_RETURN_DATE_STOPPED",
+      "next_followup_at": null,
+      "decided_at": "2026-09-23T13:25:20+02:00",
+      "amendment_key": "OOO_NO_RETURN_DATE_STOP_2026_09_21",
+      "automatic_reactivation": false,
+      "date_text": "jusqu'au lundi 24/08 / back on Monday 08/24",
+      "date_interpretation": "NO_USABLE_FUTURE_RETURN_STALE_OR_AMBIGUOUS_DATE",
+      "source_in_reply_to": "<CAJYKiDYJdVOk4FeNu0XH6hVvYJDH06sDjBQ+zReH__OBMt-r8g@mail.gmail.com>"
     }
   ],
   "outlook_reply_send_gate": {
