@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-23T16:43:20+02:00",
-  "reconciliation_status": "DAILY_CLOSURE_2026_09_23_GMAIL_FINAL_BATCH_GAP_LINKEDIN_PARTIAL",
+  "as_of": "2026-09-23T20:30:47.356+02:00",
+  "reconciliation_status": "DAILY_CLOSURE_2026_09_23_GMAIL_FINAL_BATCH_GAP_LINKEDIN_20_30_CONTROL_NO_NEW_EVENT",
   "linkedin": {
     "due_fu1": [
       {
@@ -601,11 +601,11 @@
       "status": "DEFERRED_TO_NEXT_ALLOWED_SLOT_AWAITING_REQUIRED_TOOL_CONFIRMATION"
     },
     "current_control": {
-      "checked_at": "2026-09-23T16:34:12.340+02:00",
-      "scheduled_slot": "16:30",
-      "actual_mode": "16_30_PERIODIC_REPLY_AND_ACCEPTANCE_CONTROL",
-      "slot": "16:30_CONTROL_ONLY",
-      "mode": "PERIODIC_REPLY_ACCEPTANCE_CONTROL_NO_OUTREACH_BATCH",
+      "checked_at": "2026-09-23T20:30:47.356+02:00",
+      "scheduled_slot": "20:30",
+      "actual_mode": "20_30_PERIODIC_REPLY_AND_ACCEPTANCE_CONTROL",
+      "slot": "20:30_CONTROL_ONLY_STRICT_NO_SEND",
+      "mode": "PERIODIC_REPLY_ACCEPTANCE_CONTROL_STRICT_NO_SEND",
       "authenticated": true,
       "provider_read_performed": true,
       "periodic_reply_check_performed": true,
@@ -614,7 +614,8 @@
       "connections_recent_checked": true,
       "outreach_messages_authorized_in_this_slot": false,
       "invitations_authorized_in_this_slot": false,
-      "courtesy_authorized_in_this_slot": true,
+      "courtesy_authorized_in_this_slot": false,
+      "message_cutoff_passed": true,
       "campaign_reply_status": "NO_NEW_LINKEDIN_CAMPAIGN_HUMAN_REPLY",
       "new_campaign_human_replies_linkedin": 0,
       "new_campaign_acceptances_linkedin": 0,
@@ -627,7 +628,6 @@
       "cross_channel_effects_preserved": [
         "BANK-104"
       ],
-      "cross_channel_event_note": "BANK-104_GMAIL_HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION_RECEIVED_2026_09_23T14_17_33_PLUS02_ALL_OUTREACH_CLOSED",
       "ooo_no_return_date_stops_active": [
         "BANK-317",
         "BANK-378",
@@ -642,9 +642,11 @@
       "courtesies_sent_confirmed": 0,
       "messages_typed": false,
       "send_buttons_clicked": false,
+      "technical_recovery_attempts": 1,
+      "transient_provider_error_recovered": "LINKEDIN_502_BAD_GATEWAY_PEER_CLOSED_CONNECTION",
       "next_outreach_allowed_at": "2026-09-24T08:30:00+02:00",
-      "status": "CONTROL_COMPLETED_NO_NEW_LINKEDIN_EVENT_NO_OUTREACH",
-      "evidence_scope": "Authenticated LinkedIn inbox was read. The newest visible human conversation remained Guillaume Tourniaire from 22 September, already recorded outside the campaign. The unread filter contained no conversation. Connections sorted by recent additions showed no connection after 21 September. No message, invitation, or courtesy was typed or sent."
+      "status": "CONTROL_COMPLETED_NO_NEW_LINKEDIN_EVENT_STRICT_NO_SEND",
+      "evidence_scope": "Authenticated LinkedIn inbox was read after one transient 502 recovery. The newest visible human conversation remained Guillaume Tourniaire from 22 September, already recorded outside the campaign. The unread filter contained no conversation. Connections sorted by recent additions showed no connection after 21 September. No communication was typed or sent."
     },
     "batch_0830": {
       "slot": "08:30",
