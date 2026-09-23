@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-23T14:38:51.437+02:00",
+  "as_of": "2026-09-23T14:48:41.047+02:00",
   "reconciliation_status": "PARTIAL_RECONCILIATION_14_30_FINAL_BATCH_DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION_CROSS_CHANNEL_STOPS_APPLIED",
   "linkedin": {
     "due_fu1": [
@@ -578,7 +578,8 @@
         "BANK-063",
         "BANK-102",
         "BANK-107",
-        "BANK-205"
+        "BANK-205",
+        "BANK-104"
       ],
       "ooo_no_return_date_stops_active": [
         "BANK-317",
@@ -623,7 +624,8 @@
         "BANK-063",
         "BANK-102",
         "BANK-107",
-        "BANK-205"
+        "BANK-205",
+        "BANK-104"
       ],
       "ooo_no_return_date_stops_active": [
         "BANK-317",
@@ -5646,9 +5648,24 @@
         "courtesy_sent": false,
         "courtesy_queued": false,
         "courtesy_exclusion_reason": "AUTOMATIC_ABSENCE"
+      },
+      {
+        "contact_id": "BANK-104",
+        "name": "Benoît Guillot-Le Goff",
+        "channel": "gmail",
+        "event_type": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "received_at": "2026-09-23T14:17:33+02:00",
+        "message_id": "1a0ce332deff0c3c",
+        "thread_id": "1a0a434a43c1648b",
+        "summary": "No position is currently open in the contact's teams.",
+        "manual_reply_after_event": false,
+        "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS",
+        "courtesy_sent": false,
+        "courtesy_queued": true,
+        "courtesy_idempotency_key": "BANK-104|email|refusal_thanks|1a0a434a43c1648b"
       }
     ],
-    "last_reply_reconciled_at": "2026-09-23T13:25:20+02:00",
+    "last_reply_reconciled_at": "2026-09-23T14:48:41.047+02:00",
     "batch_1230": {
       "checked_at": "2026-09-21T13:13:08+02:00",
       "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
@@ -5880,6 +5897,20 @@
         "courtesy_sent": false,
         "courtesy_block_reason": "AUTOMATIC_ABSENCE",
         "manual_request_followup_queued": false
+      },
+      {
+        "contact_id": "BANK-104",
+        "classification": "HUMAN_REPLY_UNFAVORABLE_NO_OPEN_POSITION",
+        "source_message_id": "1a0ce332deff0c3c",
+        "thread_id": "1a0a434a43c1648b",
+        "stopped_at": "2026-09-23T14:48:41.047+02:00",
+        "next_followup_at": null,
+        "email_followups_closed": true,
+        "linkedin_followups_closed": true,
+        "courtesy_queued": true,
+        "courtesy_sent": false,
+        "courtesy_block_reason": null,
+        "manual_request_followup_queued": false
       }
     ],
     "outlook_classifier_2026_09_22_1334": {
@@ -5969,7 +6000,27 @@
         "thread_id": "1a0a435dc2e5abf0",
         "source_message_id": "1a0cdf51e7d9d591",
         "idempotency_key": "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0"
+      },
+      {
+        "contact_id": "BANK-104",
+        "status": "PENDING",
+        "recipient": "benoit.guillot-legoff@natixis.com",
+        "thread_id": "1a0a434a43c1648b",
+        "source_message_id": "1a0ce332deff0c3c",
+        "idempotency_key": "BANK-104|email|refusal_thanks|1a0a434a43c1648b"
       }
-    ]
+    ],
+    "outlook_classifier_2026_09_23_1447": {
+      "checked_at": "2026-09-23T14:48:41.047+02:00",
+      "outlook_incoming_after_cursor": 0,
+      "outlook_sent_after_cursor": 0,
+      "gmail_cross_box_human_replies": 1,
+      "contact_ids": [
+        "BANK-104"
+      ],
+      "courtesies_queued": 1,
+      "external_messages_sent": 0,
+      "result": "BANK_104_HUMAN_UNFAVORABLE_REPLY_CLASSIFIED_AND_QUEUED"
+    }
   }
 }
