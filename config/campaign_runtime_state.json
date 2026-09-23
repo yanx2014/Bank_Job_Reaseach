@@ -54453,7 +54453,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0c3a78167ec053",
       "source_sent_at": "2026-09-21T11:08:50.000Z",
-      "status": "SCHEDULED_NOT_DUE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0ae4eabf2b9be5",
       "variable2": "Xavier",
@@ -54473,6 +54473,21 @@
         "human_reply_found": null,
         "original_send_confirmed_in_state": true,
         "sent_folder_recheck_required_before_send": true
+      },
+      "reserved_at": "2026-09-23T13:11:30+02:00",
+      "lease_expires_at": "2026-09-23T13:40:00+02:00",
+      "batch_id": "EMAIL_FOLLOWUPS_20260923_1230",
+      "revalidated_at": "2026-09-23T13:11:30+02:00",
+      "revalidation": {
+        "gmail_thread_checked": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_absent_in_state": true,
+        "human_reply_found": false,
+        "duplicate_followup_found": false,
+        "bounce_found": false,
+        "automatic_absence_found": false,
+        "recipient_external_verified": true,
+        "recipient_self_address_guard_passed": true
       }
     },
     {
@@ -55570,7 +55585,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-23T13:10:59.000+02:00",
+  "updated_at": "2026-09-23T13:11:30+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -58870,7 +58885,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-23T13:10:59.000+02:00",
+  "last_updated_at": "2026-09-23T13:11:30+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -58979,7 +58994,8 @@
       "BANK-240|gmail|follow_up_2|1a0ae1d5ff83af95|veronique.dal@bpce.fr",
       "BANK-189|gmail|follow_up_2|1a0ae1e2b316bc78|ye-ha.quan@natixis.com",
       "BANK-424|gmail|follow_up_2|1a0ae4dd3cccc168|hugo.ferre@socgen.com",
-      "BANK-436|gmail|follow_up_2|1a0ae4e1fce55f99|romain.hertzog@socgen.com"
+      "BANK-436|gmail|follow_up_2|1a0ae4e1fce55f99|romain.hertzog@socgen.com",
+      "BANK-444|gmail|follow_up_2|1a0ae4eabf2b9be5|xavier.chen@socgen.com"
     ],
     "provider_revalidation": {
       "gmail_threads": 50,
@@ -59398,10 +59414,12 @@
     "initial_emails_sent": 0,
     "manual_request_followups_sent": 0,
     "refusal_thank_you_reserved": 2,
-    "follow_up_2_reserved": 47,
+    "follow_up_2_reserved": 48,
     "follow_up_1_reserved": 0,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21",
-    "recipient_address_mismatch_blocked_count": 1
+    "recipient_address_mismatch_blocked_count": 1,
+    "replacement_for_blocked_count": 1,
+    "replacement_reason": "BANK-063_COURTESY_ADDRESS_MISMATCH"
   },
   "ooo_no_return_date_stops": [
     {
