@@ -1136,14 +1136,12 @@
     "result": "DAILY_CAPS_FILLED_50_GMAIL_50_OUTLOOK"
   },
   "email_followup_last_action": {
-    "action": "SEND_FU2",
-    "checked_at": "2026-09-23T13:12:12+02:00",
-    "contact_id": "BANK-444",
-    "recipient": "xavier.chen@socgen.com",
-    "message_id": "1a0cdf74ff292701",
-    "thread_id": "1a0ae4eabf2b9be5",
+    "contact_id": "BANK-102",
+    "sequence_step": "refusal_thanks",
     "status": "SENT_CONFIRMED",
-    "sent_folder_confirmed": true
+    "message_id": "1a0d229313e7c50c",
+    "thread_id": "1a0a433686431465",
+    "confirmed_at": "2026-09-24T08:45:09+02:00"
   },
   "email_followups_last_check": {
     "checked_at": "2026-09-23T13:12:12+02:00",
@@ -55896,7 +55894,7 @@
       "email": "adrien.maurel@natixis.com",
       "eligible_at": "2026-09-23T12:58:53+02:00",
       "due_at": "2026-09-23T12:58:53+02:00",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "first_name": "Adrien",
       "idempotency_key": "BANK-102|email|refusal_thanks|1a0a433686431465",
       "mailbox": "gmail",
@@ -55922,7 +55920,7 @@
       "requires_full_thread_revalidation_before_send": true,
       "sequence_step": "refusal_thanks",
       "source_message_id": "1a0cdeb264bf1b46",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Adrien,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
@@ -55930,7 +55928,18 @@
       "reserved_at": "2026-09-24T08:44:00+02:00",
       "reservation_batch_id": "EMAIL_FOLLOWUPS_20260924_0830",
       "last_revalidated_at": "2026-09-24T08:44:00+02:00",
-      "provider_revalidation": "GMAIL_THREAD_NO_POST_REPLY_OUTBOUND_OR_DUPLICATE"
+      "provider_revalidation": "GMAIL_THREAD_NO_POST_REPLY_OUTBOUND_OR_DUPLICATE",
+      "sent_message_id": "1a0d229313e7c50c",
+      "sent_at": "2026-09-24T08:45:09+02:00",
+      "confirmed_at": "2026-09-24T08:45:09+02:00",
+      "confirmed_thread_id": "1a0a433686431465",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "recipient_confirmed": "adrien.maurel@natixis.com",
+      "ready": false
     },
     {
       "channel": "email",
@@ -60020,7 +60029,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-24T08:44:00+02:00",
+  "last_updated_at": "2026-09-24T08:45:09+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -60088,6 +60097,22 @@
       ],
       "next_authorized_batch": "2026-09-24T08:30:00+02:00",
       "outlook_messages_confirmed": 0
+    },
+    "2026-09-24": {
+      "batch_id": "EMAIL_FOLLOWUPS_20260924_0830",
+      "confirmed_total": 1,
+      "gmail_confirmed": 1,
+      "outlook_confirmed": 0,
+      "refusal_thank_you_confirmed": 1,
+      "follow_up_1_confirmed": 0,
+      "manual_request_followups_confirmed": 0,
+      "follow_up_2_confirmed": 0,
+      "initial_emails_confirmed": 0,
+      "functional_outreach_confirmed": 0,
+      "courtesy_outside_quota_confirmed": 1,
+      "daily_functional_capacity": 100,
+      "started_at": "2026-09-24T08:44:00+02:00",
+      "last_confirmed_at": "2026-09-24T08:45:09+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -60098,7 +60123,7 @@
     "status": "RESERVED",
     "batch_capacity": 50,
     "reserved_count": 14,
-    "confirmed_count": 0,
+    "confirmed_count": 1,
     "candidate_keys": [
       "BANK-102|email|refusal_thanks|1a0a433686431465",
       "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0",
@@ -60115,8 +60140,17 @@
       "BANK-263|gmail|follow_up_2|1a0ae52a918e3094|guillaume.godart@bpce.fr",
       "BANK-264|gmail|follow_up_2|1a0ae52f58cbc686|hajar.elkhalifi@bpce.fr"
     ],
-    "results": [],
-    "external_messages_sent": 0,
+    "results": [
+      {
+        "id": "BANK-102",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "refusal_thanks",
+        "message_id": "1a0d229313e7c50c",
+        "sent_at": "2026-09-24T08:45:09+02:00"
+      }
+    ],
+    "external_messages_sent": 1,
     "functional_outreach_reserved": 11,
     "courtesy_outside_quota_reserved": 3,
     "recipient_guard_passed_count": 14,
