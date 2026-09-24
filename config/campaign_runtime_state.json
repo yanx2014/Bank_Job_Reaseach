@@ -171,11 +171,11 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9168497",
-    "gmail_last_processed_message_id": "1a0d3153b47c8b3a",
+    "gmail_last_processed_history_id": "9168715",
+    "gmail_last_processed_message_id": "1a0d349bb7365409",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0OAAAAA==",
-    "outlook_last_processed_received_at": "2026-09-24T07:51:03Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0OQAAAA==",
+    "outlook_last_processed_received_at": "2026-09-24T11:54:08Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z"
   },
@@ -15508,6 +15508,75 @@
       "sender": "KPRC 2 <kprc2@newsletters.click2houston.com>",
       "subject": "2 Newsletter: Arrest made in deadly shooting of student near Westfield High School",
       "reason": "Newsletter d’actualité locale, sans lien avec un contact ni un fil de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-24T14:05:03+02:00",
+      "event_id": "gmail:reconciled:1a0d340059452945:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0d340059452945|1a0d340059452945",
+      "message_id": "1a0d340059452945",
+      "thread_id": "1a0d340059452945",
+      "observed_at": "2026-09-24T14:05:03+02:00",
+      "source_history_id": "9168587",
+      "provider_history_id": "9168587",
+      "sender": "Samuel sur Facebook <close_friend_updates@facebookmail.com>",
+      "subject": "💬 Samuel Kouassi a commenté une publication",
+      "reason": "Notification automatique Facebook, sans lien avec un contact ni un fil de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_SOCIAL",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-24T14:05:03+02:00",
+      "event_id": "gmail:reconciled:1a0d3458dde2fe2a:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0d3458dde2fe2a|1a0d3458dde2fe2a",
+      "message_id": "1a0d3458dde2fe2a",
+      "thread_id": "1a0d3458dde2fe2a",
+      "observed_at": "2026-09-24T14:05:03+02:00",
+      "source_history_id": "9168644",
+      "provider_history_id": "9168644",
+      "sender": "SeLoger <annonces@alertes.seloger.com>",
+      "subject": "1 nouvelle annonce : Bezons",
+      "reason": "Alerte immobilière automatique SeLoger, sans lien avec un contact ni un fil de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-24T14:05:03+02:00",
+      "event_id": "gmail:reconciled:1a0d349bb7365409:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0d349bb7365409|1a0d349bb7365409",
+      "message_id": "1a0d349bb7365409",
+      "thread_id": "1a0d349bb7365409",
+      "observed_at": "2026-09-24T14:05:03+02:00",
+      "source_history_id": "9168715",
+      "provider_history_id": "9168715",
+      "sender": "eFinancialCareers <emails@efinancialcareers.com>",
+      "subject": "Connect with recruiters and hiring managers in real-time!",
+      "reason": "Communication promotionnelle d’une plateforme emploi, sans réponse d’un prospect ni rattachement à un fil de la campagne bancaire.",
       "sequence_effect": "NONE",
       "marked_read": false,
       "provider_labels": [
@@ -32916,14 +32985,14 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-24T13:02:49+02:00",
+    "checked_at": "2026-09-24T14:05:03+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
-    "incoming_messages_after_cursor": 0,
+    "incoming_messages_after_cursor": 1,
     "sent_messages_after_cursor": 0,
-    "classified": 0,
-    "outside_campaign": 0,
+    "classified": 1,
+    "outside_campaign": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "application_forwarded": 0,
@@ -32939,17 +33008,17 @@
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 42,
     "recipient_guard_blocked_actions": 95,
-    "gmail_cross_box_messages_examined_after_previous_check": 4,
+    "gmail_cross_box_messages_examined_after_previous_check": 3,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_check_reason": "FOUR_NEW_OUTSIDE_CAMPAIGN_NEWSLETTERS_SCREENED_NO_OUTLOOK_ACTION_CANDIDATE",
+    "gmail_cross_box_check_reason": "THREE_NEW_GMAIL_OUTSIDE_CAMPAIGN_MESSAGES_SCREENED_NO_OUTLOOK_ACTION_CANDIDATE",
     "manual_actions_admissible": 0,
-    "inbox_cursor_advanced": false,
+    "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0OAAAAA==",
-    "inbox_cursor_received_at": "2026-09-24T07:51:03Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0OQAAAA==",
+    "inbox_cursor_received_at": "2026-09-24T11:54:08Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_NEW_OUTLOOK_EVENT_FOUR_GMAIL_OUTSIDE_CAMPAIGN_MESSAGES_CLASSIFIED_NO_ACTION_QUEUED"
+    "result": "ONE_OUTLOOK_AND_THREE_GMAIL_OUTSIDE_CAMPAIGN_MESSAGES_CLASSIFIED_NO_ACTION_QUEUED"
   },
   "outlook_delivery_review_required": [
     {
@@ -34470,20 +34539,38 @@
       "counts_as_human_reply": false,
       "counts_as_prospect_delivery": false,
       "action_created": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_FRANCE_TRAVAIL_INFORMATION",
+      "classified_at": "2026-09-24T14:05:03+02:00",
+      "received_at": "2026-09-24T11:54:08Z",
+      "sender": "France Travail <noreply@email.francetravail.fr>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "Information sur le suivi de certains de nos e-mails",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0OQAAAA==",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Information automatique de France Travail sur les pixels et liens de suivi de ses e-mails, sans lien avec un contact ni un fil de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "action_created": false
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-24T13:02:49+02:00",
-    "cursor_received_at": "2026-09-24T07:51:03Z",
-    "messages_after_cursor": 0,
+    "checked_at": "2026-09-24T14:05:03+02:00",
+    "cursor_received_at": "2026-09-24T11:54:08Z",
+    "messages_after_cursor": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
-    "outside_campaign": 0,
+    "outside_campaign": 1,
     "automatic_absences": 0,
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "result": "NO_NEW_OUTLOOK_MESSAGE_CURSOR_UNCHANGED"
+    "result": "ONE_NEW_OUTSIDE_CAMPAIGN_FRANCE_TRAVAIL_INFORMATION_CLASSIFIED_CURSOR_ADVANCED"
   },
   "outlook_returns_processed": [
     {
@@ -61771,25 +61858,24 @@
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-24T13:02:49+02:00",
-    "gmail_messages_after_cursor": 4,
+    "run_at": "2026-09-24T14:05:03+02:00",
+    "gmail_messages_after_cursor": 3,
     "campaign_related_messages_after_cursor": 0,
-    "outside_campaign_messages": 4,
+    "outside_campaign_messages": 3,
     "outside_campaign_message_ids": [
-      "1a0d2d59d80be0dd",
-      "1a0d2dfafec0e331",
-      "1a0d305c265ad637",
-      "1a0d3153b47c8b3a"
+      "1a0d340059452945",
+      "1a0d3458dde2fe2a",
+      "1a0d349bb7365409"
     ],
     "gmail_sent_messages_after_cursor": 0,
-    "outlook_incoming_messages_after_cursor": 0,
+    "outlook_incoming_messages_after_cursor": 1,
     "outlook_sent_messages_after_cursor": 0,
     "classifications_created": 4,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_advanced_to_history_id": "9168497",
-    "cursor_advanced_to_message_id": "1a0d3153b47c8b3a",
-    "result": "FOUR_GMAIL_OUTSIDE_CAMPAIGN_MESSAGES_CLASSIFIED_NO_CAMPAIGN_ACTION"
+    "cursor_advanced_to_history_id": "9168715",
+    "cursor_advanced_to_message_id": "1a0d349bb7365409",
+    "result": "THREE_GMAIL_AND_ONE_OUTLOOK_OUTSIDE_CAMPAIGN_MESSAGES_CLASSIFIED_NO_CAMPAIGN_ACTION"
   },
   "outlook_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
