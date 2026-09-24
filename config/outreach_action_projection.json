@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-24T20:32:00+02:00",
-  "reconciliation_status": "LINKEDIN_2026_09_24_20_30_PERIODIC_CONTROL_NO_NEW_EVENT_STRICT_NO_SEND",
+  "as_of": "2026-09-25T00:31:30+02:00",
+  "reconciliation_status": "LINKEDIN_2026_09_25_00_30_PERIODIC_CONTROL_NO_NEW_EVENT_STRICT_NO_SEND",
   "linkedin": {
     "due_fu1": [
       {
@@ -624,8 +624,8 @@
       "already_connected": 1,
       "provider_blocked": 1,
       "ambiguous_excluded": 4,
-      "status": "PARTIAL_RECONCILIATION_20_30_DELTA_CONTROL_COMPLETE_FOR_ACCESSIBLE_RECENT_INBOX_AND_CONNECTIONS_DYNAMIC_PROVIDER_500_INCOMPLETE",
-      "checked_at": "2026-09-24T20:32:00+02:00",
+      "status": "PARTIAL_RECONCILIATION_00_30_DELTA_CONTROL_COMPLETE_FOR_ACCESSIBLE_RECENT_INBOX_AND_CONNECTIONS_DYNAMIC_PROVIDER_500_INCOMPLETE",
+      "checked_at": "2026-09-25T00:31:30+02:00",
       "registry_static_classification_complete": 500,
       "registry_blank_email_status": 0,
       "registry_blank_send_status": 0,
@@ -645,7 +645,7 @@
         "Marc Alix Niamien"
       ],
       "provider_full_500_dynamic_coverage_complete": false,
-      "provider_full_scan_resume_point": "DURABLE_DELTA_CURSOR_PRESERVED_AFTER_20_30_RECENT_INBOX_AND_CONNECTIONS_CONTROL",
+      "provider_full_scan_resume_point": "DURABLE_DELTA_CURSOR_PRESERVED_AFTER_00_30_RECENT_INBOX_AND_CONNECTIONS_CONTROL",
       "provider_sent_invitation_manager_pending_count": 262,
       "provider_newest_visible_invitation_age": "3_DAYS",
       "provider_confirmed_invitations_today": 0,
@@ -730,8 +730,8 @@
       "status": "DEFERRED_TO_NEXT_AUTHORIZED_SLOT_WITH_IDEMPOTENCY_KEYS_PRESERVED"
     },
     "current_control": {
-      "checked_at": "2026-09-24T20:32:00+02:00",
-      "slot": "20:30",
+      "checked_at": "2026-09-25T00:31:30+02:00",
+      "slot": "00:30",
       "actual_mode": "PERIODIC_REPLY_ACCEPTANCE_CONTROL_STRICT_NO_SEND",
       "authenticated": true,
       "provider_read_performed": true,
@@ -1012,6 +1012,45 @@
     "control_2030": {
       "checked_at": "2026-09-24T20:32:00+02:00",
       "slot": "20:30",
+      "actual_mode": "PERIODIC_REPLY_ACCEPTANCE_CONTROL_STRICT_NO_SEND",
+      "authenticated": true,
+      "provider_read_performed": true,
+      "periodic_reply_check": true,
+      "general_inbox_scan_performed": true,
+      "unread_filter_checked": true,
+      "connections_recent_checked": true,
+      "outbound_authorized_for_slot": false,
+      "outreach_batch_created": false,
+      "new_campaign_human_replies": 0,
+      "new_campaign_acceptances": 0,
+      "unread_campaign_messages": 0,
+      "latest_in_registry_connection_unchanged": "BANK-296",
+      "outside_campaign_human_messages_new": 0,
+      "outside_campaign_event_unchanged": "GUILLAUME_TOURNIAIRE_ALREADY_NOTIFIED",
+      "courtesy_candidates_due": 0,
+      "courtesy_messages_sent_confirmed": 0,
+      "due_messages_carried_forward": 13,
+      "due_openings_carried_forward": 6,
+      "due_fu1_carried_forward": 7,
+      "due_invitations_carried_forward": 8,
+      "next_authorized_outreach_slot": "2026-09-25T08:30:00+02:00",
+      "external_actions_taken": 0,
+      "messages_sent_confirmed": 0,
+      "invitations_sent_confirmed": 0,
+      "messages_typed": false,
+      "send_buttons_clicked": false,
+      "ooo_no_return_date_stops_active": [
+        "BANK-317",
+        "BANK-378",
+        "BANK-134",
+        "BANK-205"
+      ],
+      "result": "PERIODIC_CONTROL_COMPLETED_NO_NEW_CAMPAIGN_EVENT_STRICT_NO_SEND",
+      "evidence_scope": "Authenticated LinkedIn general inbox, empty unread conversation list, and recent connections sorted by additions were read. The latest in-registry connection remained BANK-296; the newest inbox event remained the already-notified outside-campaign Guillaume Tourniaire message. No outbound action was authorized or performed."
+    },
+    "control_0030": {
+      "checked_at": "2026-09-25T00:31:30+02:00",
+      "slot": "00:30",
       "actual_mode": "PERIODIC_REPLY_ACCEPTANCE_CONTROL_STRICT_NO_SEND",
       "authenticated": true,
       "provider_read_performed": true,
