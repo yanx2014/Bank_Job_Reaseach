@@ -33088,7 +33088,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-24T15:27:06+02:00",
+    "checked_at": "2026-09-24T16:37:29+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
@@ -33111,17 +33111,17 @@
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 21,
     "recipient_guard_blocked_actions": 95,
-    "gmail_cross_box_messages_examined_after_previous_check": 10,
-    "gmail_cross_box_campaign_matches_after_cursor": 1,
-    "gmail_cross_box_check_reason": "ONE_ALREADY_PERSISTED_GMAIL_TERMINAL_REPLY_SEND_CONFIRMATION_AND_NINE_OUTSIDE_CAMPAIGN_MESSAGES; NO_NEW_INBOUND_CAMPAIGN_ACTION",
+    "gmail_cross_box_messages_examined_after_previous_check": 2,
+    "gmail_cross_box_campaign_matches_after_cursor": 0,
+    "gmail_cross_box_check_reason": "TWO_NEW_GMAIL_OUTSIDE_CAMPAIGN_MESSAGES_SCREENED_NO_OUTLOOK_ACTION_CANDIDATE",
     "manual_actions_admissible": 0,
     "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0OgAAAA==",
-    "inbox_cursor_received_at": "2026-09-24T13:16:23Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0OwAAAA==",
+    "inbox_cursor_received_at": "2026-09-24T14:29:57Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "ONE_OUTLOOK_OUTSIDE_CAMPAIGN_MESSAGE_CLASSIFIED_NO_ACTION_QUEUED"
+    "result": "ONE_OUTLOOK_AND_TWO_GMAIL_OUTSIDE_CAMPAIGN_MESSAGES_CLASSIFIED_NO_ACTION_QUEUED"
   },
   "outlook_delivery_review_required": [
     {
@@ -34678,11 +34678,29 @@
       "counts_as_human_reply": false,
       "counts_as_prospect_delivery": false,
       "action_created": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_ACCOUNT_VERIFICATION",
+      "classified_at": "2026-09-24T16:37:29+02:00",
+      "received_at": "2026-09-24T14:29:57Z",
+      "sender": "Stack Overflow <do-not-reply@stackoverflow.email>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "Stack Overflow: Verify your email address",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0OwAAAA==",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Message automatique de vérification d’un compte Stack Overflow, sans lien avec un contact ni un fil de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "action_created": false
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-24T15:27:06+02:00",
-    "cursor_received_at": "2026-09-24T13:16:23Z",
+    "checked_at": "2026-09-24T16:37:29+02:00",
+    "cursor_received_at": "2026-09-24T14:29:57Z",
     "messages_after_cursor": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
@@ -34691,7 +34709,7 @@
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "result": "ONE_NEW_OUTSIDE_CAMPAIGN_FRANCE_TRAVAIL_INFORMATION_CLASSIFIED_CURSOR_ADVANCED"
+    "result": "ONE_NEW_OUTSIDE_CAMPAIGN_ACCOUNT_VERIFICATION_CLASSIFIED_CURSOR_ADVANCED"
   },
   "outlook_returns_processed": [
     {
@@ -35648,7 +35666,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-24T15:27:06+02:00",
+    "checked_at": "2026-09-24T16:37:29+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -61354,7 +61372,7 @@
   },
   "outlook_recipient_guard_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-24T15:27:06+02:00",
+    "run_at": "2026-09-24T16:37:29+02:00",
     "new_inbox_messages_after_cursor": 1,
     "new_sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 1,
