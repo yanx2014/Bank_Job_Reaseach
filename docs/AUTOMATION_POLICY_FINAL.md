@@ -1,3 +1,22 @@
+# AMENDEMENT PRIORITAIRE — RÈGLES FU1/FU2 ET RÉPONSES PERSONNALISÉES TERMINALES (2026-09-24)
+
+Clé : `FOLLOWUP_TERMINAL_REPLY_VARIANTS_2026_09_24`. Cet amendement, validé explicitement par Yann-Emmanuel BROU le 24 septembre 2026, prévaut sur toute règle antérieure contradictoire concernant les absences, les FU1/FU2 et les réponses après absence de poste.
+
+1. **Absence sans date de retour exploitable** : retirer et annuler toutes les FU1/FU2 et toute autre action automatique non envoyée. Statut `OOO_NO_RETURN_DATE_STOPPED`, `next_followup_at=null`. Aucun recontrôle ni réactivation par l’écoulement du temps ; seule une nouvelle instruction explicite de Yann peut lever l’arrêt.
+2. **Absence avec date de retour explicite R** : la prochaine étape encore due devient admissible à R + deux jours ouvrés, à la même heure locale connue, puis au premier lot autorisé. Si aucune FU1 n’a été envoyée, cette étape est la FU1 ; si la FU1 est déjà confirmée, cette étape est la FU2. Aucun envoi pendant l’absence ni le jour du retour.
+3. **Aucune réponse** : poursuivre la séquence normale FU1 puis FU2, chacune à deux jours ouvrés de l’envoi confirmé précédent, sous réserve de tous les contrôles.
+4. **Après FU2** : fermer définitivement la séquence. Aucune FU3, aucune relance manuelle créée automatiquement et aucun autre contact de rattrapage.
+5. **Yann a déjà répondu après le retour du contact** : fermer définitivement toutes les actions automatiques de suivi sur email et LinkedIn. Le message manuel de Yann est terminal pour l’automatisation.
+6. **Aucune place dans l’équipe** : fermer immédiatement les FU1/FU2 puis autoriser au plus une réponse personnalisée terminale demandant si le contact connaît une équipe ou une personne recrutant un profil de data analyst et, le cas échéant, une mise en relation ou une transmission de candidature. Cette réponse n’est pas une FU et ne crée aucune suite.
+7. **Choix de la variante** :
+   - si le contact conseille explicitement de consulter le site d’offres ou le site carrières, utiliser la variante `CAREERS_SITE_ADVICE`, qui conserve la phrase sur la consultation des offres ;
+   - si le contact indique seulement qu’il n’y a pas de place dans son équipe, sans conseil relatif au site d’offres, utiliser la variante `NO_TEAM_VACANCY`, sans passage sur les offres ;
+   - si les deux éléments sont présents, `CAREERS_SITE_ADVICE` prévaut ;
+   - un conseil générique de consulter le site carrières n’est pas une redirection manuelle. Une redirection vers une personne, une équipe, un service, une adresse précise ou une démarche spécifique reste `REDIRECTION_MANUAL_REQUIRED`.
+8. **Sécurité et terminalité** : toute réponse humaine ferme d’abord les FU1/FU2. Au plus un des deux messages personnalisés peut ensuite être envoyé, uniquement au prospect externe vérifié, dans le même fil et par le même canal/compte, sans pièce jointe, CC ni CCI. Dédupliquer sur tous les canaux et toutes les versions de texte. Après `SENT_CONFIRMED`, statut `TERMINAL_PERSONALIZED_REPLY_SENT` et aucune action ultérieure. En cas d’identité, de fil, d’intention ou d’état d’envoi incertain : `REVIEW_REQUIRED` et aucun envoi.
+
+Textes exacts et règles de sélection : `templates/refusal_thank_you.md`.
+
 # AMENDEMENT PRIORITAIRE — DESTINATAIRE DES RELANCES EMAIL (2026-09-21)
 
 Clé : `FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21`. Cette section prévaut sur toute ancienne interprétation ambiguë du destinataire.
@@ -56,7 +75,7 @@ Clé : `RELANCES_BATCH_2026_09_18`. Cette section prévaut sur toute fréquence 
 - Une réponse automatique d'absence suspend toutes les relances pendant l'absence et le jour du retour.
 - Si le retour réel est attesté à la date R, la prochaine relance devient éligible à **R + 2 jours ouvrés**. Elle part au premier lot de 08:30 ou 12:30 postérieur à cette échéance.
 - Si le message indique « absent jusqu'au D inclus », R est le premier jour ouvré suivant D ; ajouter ensuite deux jours ouvrés.
-- Une nouvelle absence recalcule l'échéance. Une réponse humaine ferme la séquence. Sans date de retour, suspendre cinq jours ouvrés puis recontrôler, sans envoyer tant que le retour effectif n'est pas raisonnablement établi.
+- Une nouvelle absence recalcule l'échéance. Une réponse humaine ferme la séquence. Sans date de retour exploitable, arrêter définitivement toute automatisation vers la personne avec le statut `OOO_NO_RETURN_DATE_STOPPED` et `next_followup_at=null`, sans recontrôle ni réactivation automatique.
 
 
 ## 1. Hiérarchie des règles
@@ -193,8 +212,8 @@ Avant chaque relance de candidature, contrôler les deux boîtes, le fil LinkedI
 | Absence de poste, refus explicite ou autre retour humain clairement défavorable, sans redirection | Fermeture définitive multicanale ; réponse de courtoisie unique dans le même fil sur email ou LinkedIn selon `templates/refusal_thank_you.md`, sauf opposition à tout nouveau contact ou réponse déjà traitée |
 | Redirection humaine vers une personne, un service, une équipe, une adresse ou un portail | Arrêt de la séquence automatique initiale ; classement `REDIRECTION_MANUAL_REQUIRED` ; traitement réservé à Yann ; aucune réponse de refus ni prise de contact automatique avec la cible indiquée |
 | Retour défavorable et redirection mêlés ou ambigus | La redirection prévaut par prudence : classement `REDIRECTION_MANUAL_REQUIRED`, aucune réponse automatique et notification à Yann |
-| Absence automatique avec date | Suspension jusqu’au prochain jour ouvré après la date de retour |
-| Absence automatique sans date | Suspension pendant cinq jours ouvrés, puis nouveau contrôle du fil |
+| Absence automatique avec date | Prochaine étape encore due à la date de retour explicite + 2 jours ouvrés, jamais pendant l’absence ni le jour du retour |
+| Absence automatique sans date | Arrêt définitif `OOO_NO_RETURN_DATE_STOPPED`, `next_followup_at=null`, sans réactivation automatique |
 | Accusé automatique | Ne compte pas comme réponse humaine ; séquence maintenue |
 | Rejet automatique du processus | Fermeture de la séquence concernée |
 | Rebond permanent 5.1.1/5.1.10 ou adresse inexistante | Arrêt d’Email 1 ; test unique d’Email 2 ; file LinkedIn seulement après échec permanent d’Email 2, sauf séquence LinkedIn déjà engagée |
