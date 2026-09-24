@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9157490",
     "gmail_last_processed_message_id": "1a0c96b2d0c4452f",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1HnEAAAA",
-    "outlook_last_processed_received_at": "2026-09-23T19:08:39Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0NgAAAA==",
+    "outlook_last_processed_received_at": "2026-09-24T02:06:03Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z"
   },
@@ -32408,15 +32408,15 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-24T03:31:44+02:00",
+    "checked_at": "2026-09-24T04:30:19+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
-    "provider_rows_returned": 1,
-    "incoming_messages_after_cursor": 0,
+    "provider_rows_returned": 2,
+    "incoming_messages_after_cursor": 1,
     "sent_messages_after_cursor": 0,
-    "classified": 0,
-    "outside_campaign": 0,
+    "classified": 1,
+    "outside_campaign": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "application_forwarded": 0,
@@ -32436,13 +32436,13 @@
     "gmail_cross_box_campaign_matches_after_cursor": 0,
     "gmail_cross_box_check_reason": "ONE_OUTSIDE_CAMPAIGN_NEWSLETTER_SCREENED_NO_OUTLOOK_ACTION_CANDIDATE",
     "manual_actions_admissible": 0,
-    "inbox_cursor_advanced": false,
+    "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1HnEAAAA",
-    "inbox_cursor_received_at": "2026-09-23T19:08:39Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0NgAAAA==",
+    "inbox_cursor_received_at": "2026-09-24T02:06:03Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_NEW_OUTLOOK_MESSAGES_AFTER_DURABLE_CURSORS_NO_ACTION_QUEUED"
+    "result": "ONE_OUTSIDE_CAMPAIGN_MESSAGE_CLASSIFIED_AND_PERSISTED_NO_ACTION_QUEUED"
   },
   "outlook_delivery_review_required": [
     {
@@ -33909,20 +33909,38 @@
       "counts_as_human_reply": false,
       "counts_as_prospect_delivery": false,
       "action_created": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_NEWSLETTER",
+      "classified_at": "2026-09-24T04:30:19+02:00",
+      "received_at": "2026-09-24T02:06:03Z",
+      "sender": "edX Team <news@sfmc.edx.org>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "Build new skills and unlock more career opportunities",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0NgAAAA==",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Newsletter promotionnelle edX présentant des formations, sans lien avec un contact ni un fil de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "action_created": false
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-24T03:31:44+02:00",
-    "cursor_received_at": "2026-09-23T19:08:39Z",
-    "messages_after_cursor": 0,
+    "checked_at": "2026-09-24T04:30:19+02:00",
+    "cursor_received_at": "2026-09-24T02:06:03Z",
+    "messages_after_cursor": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
-    "outside_campaign": 0,
+    "outside_campaign": 1,
     "automatic_absences": 0,
     "permanent_bounces": 0,
     "temporary_bounces": 0,
     "indeterminate_bounces": 0,
-    "result": "NO_NEW_MESSAGES_AFTER_CURSOR_DUPLICATE_CURSOR_ROW_IGNORED"
+    "result": "ONE_NEW_OUTSIDE_CAMPAIGN_NEWSLETTER_CLASSIFIED_CURSOR_ADVANCED"
   },
   "outlook_returns_processed": [
     {
@@ -34879,7 +34897,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-24T03:31:44+02:00",
+    "checked_at": "2026-09-24T04:30:19+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -34894,7 +34912,7 @@
     "provider_rows_returned": 0,
     "provider_page_crossed_previous_cursor": true,
     "result": "NO_NEW_SENT_MESSAGES_CURSOR_UNCHANGED",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260924033144"
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260924043019"
   },
   "pending_email2_fallbacks": [
     {
