@@ -1136,12 +1136,12 @@
     "result": "DAILY_CAPS_FILLED_50_GMAIL_50_OUTLOOK"
   },
   "email_followup_last_action": {
-    "contact_id": "BANK-107",
+    "contact_id": "BANK-104",
     "sequence_step": "refusal_thanks",
     "status": "SENT_CONFIRMED",
-    "message_id": "1a0d22a4ad51fa28",
-    "thread_id": "1a0a435dc2e5abf0",
-    "confirmed_at": "2026-09-24T08:46:22+02:00"
+    "message_id": "1a0d22b323649ac2",
+    "thread_id": "1a0a434a43c1648b",
+    "confirmed_at": "2026-09-24T08:47:21+02:00"
   },
   "email_followups_last_check": {
     "checked_at": "2026-09-23T13:12:12+02:00",
@@ -56035,7 +56035,7 @@
       "requires_full_thread_revalidation_before_send": true,
       "sequence_step": "refusal_thanks",
       "source_message_id": "1a0ce332deff0c3c",
-      "status": "SEND_CONFIRMATION_MISMATCH_REVIEW_REQUIRED",
+      "status": "SENT_CONFIRMED",
       "subject": "RE: Candidature spontanée – Risk Data Analyst – Yann-Emmanuel BROU",
       "template_source": "templates/refusal_thank_you.md",
       "text_content": "Bonjour Benoît,\n\nMerci pour votre retour et pour le temps accordé à ma démarche.\n\nLes offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.\n\nSi vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.\n\nBien cordialement,\n\nYann-Emmanuel BROU",
@@ -56045,13 +56045,21 @@
       "last_revalidated_at": "2026-09-24T08:44:00+02:00",
       "provider_revalidation": "GMAIL_THREAD_NO_POST_REPLY_OUTBOUND_OR_DUPLICATE",
       "sent_message_id": "1a0d22b323649ac2",
-      "sent_at": "2026-09-24T08:47:21.000+02:00",
+      "sent_at": "2026-09-24T08:47:21+02:00",
       "confirmation_labels": [
         "SENT"
       ],
       "cc_observed": null,
       "bcc_observed": null,
-      "ready": false
+      "ready": false,
+      "confirmed_at": "2026-09-24T08:47:21+02:00",
+      "confirmed_thread_id": "1a0a434a43c1648b",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "recipient_confirmed": "benoit.guillot-legoff@natixis.com",
+      "recipient_observed": "benoit.guillot-legoff@natixis.com",
+      "confirmation_reconciled_at": "2026-09-24T08:48:30+02:00",
+      "confirmation_reconciliation": "GMAIL_SENT_EXACT_TO_THREAD_NO_CC_BCC"
     }
   ],
   "policy_amendments": [
@@ -60053,7 +60061,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-24T08:47:21.000+02:00",
+  "last_updated_at": "2026-09-24T08:48:30+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -60124,19 +60132,19 @@
     },
     "2026-09-24": {
       "batch_id": "EMAIL_FOLLOWUPS_20260924_0830",
-      "confirmed_total": 2,
-      "gmail_confirmed": 2,
+      "confirmed_total": 3,
+      "gmail_confirmed": 3,
       "outlook_confirmed": 0,
-      "refusal_thank_you_confirmed": 2,
+      "refusal_thank_you_confirmed": 3,
       "follow_up_1_confirmed": 0,
       "manual_request_followups_confirmed": 0,
       "follow_up_2_confirmed": 0,
       "initial_emails_confirmed": 0,
       "functional_outreach_confirmed": 0,
-      "courtesy_outside_quota_confirmed": 2,
+      "courtesy_outside_quota_confirmed": 3,
       "daily_functional_capacity": 100,
       "started_at": "2026-09-24T08:44:00+02:00",
-      "last_confirmed_at": "2026-09-24T08:46:22+02:00"
+      "last_confirmed_at": "2026-09-24T08:47:21+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -60144,10 +60152,10 @@
     "started_at": "2026-09-24T08:44:00+02:00",
     "slot": "08:30",
     "timezone": "Europe/Paris",
-    "status": "BLOCKED_SEND_CONFIRMATION_MISMATCH",
+    "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 14,
-    "confirmed_count": 2,
+    "confirmed_count": 3,
     "candidate_keys": [
       "BANK-102|email|refusal_thanks|1a0a433686431465",
       "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0",
@@ -60180,9 +60188,17 @@
         "kind": "refusal_thanks",
         "message_id": "1a0d22a4ad51fa28",
         "sent_at": "2026-09-24T08:46:22+02:00"
+      },
+      {
+        "id": "BANK-104",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "refusal_thanks",
+        "message_id": "1a0d22b323649ac2",
+        "sent_at": "2026-09-24T08:47:21+02:00"
       }
     ],
-    "external_messages_sent": 2,
+    "external_messages_sent": 3,
     "functional_outreach_reserved": 11,
     "courtesy_outside_quota_reserved": 3,
     "recipient_guard_passed_count": 14,
