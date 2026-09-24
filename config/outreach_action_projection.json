@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-24T14:35:15+02:00",
+  "as_of": "2026-09-24T14:48:51+02:00",
   "reconciliation_status": "LINKEDIN_2026_09_24_14_30_FINAL_BATCH_AWAITING_REQUIRED_TOOL_CONFIRMATION",
   "linkedin": {
     "due_fu1": [
@@ -5661,7 +5661,7 @@
     "persisted_overdue_deferred_count": 0,
     "unresolved_count": 0,
     "reconciliation_status": "2026_09_24_08_30_11_FU2_AND_3_COURTESIES_CONFIRMED_ELIGIBLE_STOCK_EXHAUSTED",
-    "next_authorized_batch": "2026-09-24T12:30:00+02:00",
+    "next_authorized_batch": "2026-09-25T08:30:00+02:00",
     "reply_events": [
       {
         "contact_id": "BANK-042",
@@ -5869,9 +5869,12 @@
         "summary": "No opportunity matching the candidate's profile and skills is available in the contact's direction.",
         "manual_reply_after_event": false,
         "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS",
-        "terminal_personalized_reply_queued": true,
+        "terminal_personalized_reply_queued": false,
         "terminal_reply_variant": "NO_TEAM_VACANCY",
-        "terminal_reply_idempotency_key": "BANK-255|email|terminal_personalized_reply|1a0ae5075a5cd69b"
+        "terminal_reply_idempotency_key": "BANK-255|email|terminal_personalized_reply|1a0ae5075a5cd69b",
+        "terminal_personalized_reply_sent": true,
+        "terminal_reply_sent_at": "2026-09-24T14:48:51+02:00",
+        "terminal_reply_sent_message_id": "1a0d37629de23ab4"
       }
     ],
     "last_reply_reconciled_at": "2026-09-24T12:05:12+02:00",
@@ -6132,8 +6135,11 @@
         "linkedin_followups_closed": true,
         "terminal_personalized_reply_queued": true,
         "terminal_reply_variant": "NO_TEAM_VACANCY",
-        "terminal_personalized_reply_sent": false,
-        "manual_request_followup_queued": false
+        "terminal_personalized_reply_sent": true,
+        "manual_request_followup_queued": false,
+        "terminal_reply_sent_at": "2026-09-24T14:48:51+02:00",
+        "terminal_reply_sent_message_id": "1a0d37629de23ab4",
+        "terminal_sequence_closed": true
       }
     ],
     "outlook_classifier_2026_09_22_1334": {
@@ -6349,13 +6355,54 @@
     "terminal_personalized_reply_queue_2026_09_24_classifier": [
       {
         "contact_id": "BANK-255",
-        "status": "PENDING",
+        "status": "SENT_CONFIRMED",
         "recipient": "dimitri.ghattas@bpce.fr",
         "thread_id": "1a0ae5075a5cd69b",
         "source_message_id": "1a0d2ce771a1f05b",
         "variant": "NO_TEAM_VACANCY",
-        "idempotency_key": "BANK-255|email|terminal_personalized_reply|1a0ae5075a5cd69b"
+        "idempotency_key": "BANK-255|email|terminal_personalized_reply|1a0ae5075a5cd69b",
+        "sent_at": "2026-09-24T14:48:51+02:00",
+        "sent_message_id": "1a0d37629de23ab4",
+        "sent_folder_confirmed": true,
+        "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT",
+        "cc_bcc_empty": true,
+        "creates_followup": false
       }
-    ]
+    ],
+    "batch_1430_2026_09_24": {
+      "batch_id": "EMAIL_FOLLOWUPS_20260924_FINAL_1430",
+      "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
+      "started_at": "2026-09-24T14:45:26+02:00",
+      "completed_at": "2026-09-24T14:48:51+02:00",
+      "confirmed_total": 1,
+      "gmail_confirmed": 1,
+      "outlook_confirmed": 0,
+      "terminal_personalized_reply_confirmed": 1,
+      "follow_up_1_confirmed": 0,
+      "follow_up_2_confirmed": 0,
+      "functional_outreach_confirmed": 0,
+      "courtesy_outside_quota_confirmed": 1,
+      "daily_functional_confirmed": 11,
+      "daily_capacity_remaining": 89,
+      "eligible_due_stock_remaining": 0,
+      "recipient_guard_passed_count": 1,
+      "self_recipient_send_attempts": 0,
+      "actions": [
+        {
+          "contact_id": "BANK-255",
+          "action": "terminal_personalized_reply",
+          "variant": "NO_TEAM_VACANCY",
+          "status": "SENT_CONFIRMED",
+          "recipient": "dimitri.ghattas@bpce.fr",
+          "thread_id": "1a0ae5075a5cd69b",
+          "source_message_id": "1a0d2ce771a1f05b",
+          "sent_message_id": "1a0d37629de23ab4",
+          "sent_at": "2026-09-24T14:48:51+02:00",
+          "idempotency_key": "BANK-255|email|terminal_personalized_reply|1a0ae5075a5cd69b",
+          "creates_followup": false,
+          "terminal_sequence_closed": true
+        }
+      ]
+    }
   }
 }
