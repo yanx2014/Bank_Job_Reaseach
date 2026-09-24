@@ -1,46 +1,51 @@
-# Réponse unique après un retour humain défavorable
+# Réponses personnalisées terminales après retour humain défavorable
 
-Modèle et périmètre autorisés par Yann-Emmanuel BROU le 16 septembre 2026.
-Amendement : `UNFAVORABLE_REPLY_2026_09_16`.
+Validées explicitement par Yann-Emmanuel BROU le 24 septembre 2026.  
+Amendement prioritaire : `FOLLOWUP_TERMINAL_REPLY_VARIANTS_2026_09_24`.
 
-## Texte exact : email et LinkedIn
+## Variante 1 — `CAREERS_SITE_ADVICE`
+
+Déclencheur : le contact conseille explicitement de consulter le site d’offres ou le site carrières de l’entreprise ou du groupe.
 
 Bonjour [Prénom],
 
-Merci pour votre retour et pour le temps accordé à ma démarche.
+Merci pour votre retour et pour votre conseil.
 
-Les offres publiées correspondant à ma recherche étant peu nombreuses, je souhaite également faire connaître ma candidature auprès des équipes susceptibles d’avoir des besoins actuels ou à venir.
+Je vais consulter les offres actuellement disponibles au sein de [entreprise ou groupe]. Si vous avez connaissance d’une équipe susceptible de recruter un profil de data analyst, ou d’une personne avec laquelle il serait pertinent d’échanger, je vous serais reconnaissant de bien vouloir nous mettre en relation.
 
-Si vous connaissez, dans votre groupe ou votre réseau, une équipe recherchant un Data Analyst, notamment sur des sujets liés aux risques mais aussi sur d’autres fonctions, je vous serais reconnaissant de transmettre ma candidature à la personne concernée, si vous la jugez pertinente.
-
-Bien cordialement,
-
+Cordialement,  
 Yann-Emmanuel BROU
 
-## Déclencheurs
+## Variante 2 — `NO_TEAM_VACANCY`
 
-- Réponse humaine indiquant clairement qu’aucun poste ou recrutement correspondant n’est disponible.
-- Refus humain explicite de la candidature ou de poursuivre l’échange.
-- Autre retour humain clairement défavorable à une suite, sans proposition concrète en cours.
-- Une absence de réponse, un simple remerciement, une formule neutre ou l’indisponibilité pour un seul créneau de rendez-vous ne constituent pas un retour défavorable.
+Déclencheur : le contact indique qu’il n’y a pas de place ou de poste disponible dans son équipe, sans conseiller de consulter le site d’offres.
 
-## Règles d’utilisation
+Bonjour [Prénom],
 
-- Il s’agit d’une réponse de courtoisie unique, pas d’une nouvelle séquence de relances.
-- Les redirections vers une personne, un service, une équipe, une adresse ou un portail restent `REDIRECTION_MANUAL_REQUIRED`. Même mêlée à une absence de poste ou à un refus, une redirection prévaut : aucune réponse automatique et aucun contact automatique de la cible recommandée.
-- Une candidature transmise à un responsable, une demande d’information ou une proposition d’échange n’est pas un refus. Un cas ambigu reste `REVIEW_REQUIRED`, sans envoi.
-- Email : répondre une seule fois depuis la même boîte et dans le même fil, sans modifier l’objet, sans pièce jointe, CC ni CCI.
-- LinkedIn : répondre une seule fois dans le même fil, sans objet et sans pièce jointe, en respectant les confirmations imposées par l’environnement.
-- Remplacer seulement `[Prénom]` par le prénom vérifié du destinataire.
-- Fermer définitivement toutes les relances de candidature du contact sur tous les canaux avant l’envoi.
-- Ne pas envoyer en cas de demande explicite de ne plus être contacté, d’opposition ferme à toute nouvelle sollicitation, de réponse automatique, de boîte `no-reply`, d’absence automatique, de rebond, d’identité ou de fil ambigu, d’état d’envoi incertain ou de persistance GitHub indisponible.
-- Vérifier les deux boîtes et le fil LinkedIn : une réponse de courtoisie ou une demande de transmission déjà envoyée après ce retour, manuellement ou automatiquement, empêche un second envoi, même si le texte est différent.
-- Une modification du modèle ne réinitialise aucune clé, aucun statut terminal et aucune preuve d’envoi. Aucun rattrapage rétroactif de fils déjà traités.
-- Une réponse de courtoisie ne rouvre jamais la séquence et ne déclenche jamais une relance de demande manuelle, même si elle contient une demande de transmission.
-- Clé d’idempotence conservée : `contact_id + channel + refusal_thanks + thread_id`. Une seule réponse après ce retour pour le contact, tous canaux confondus.
-- Le statut `SENT_CONFIRMED` exige une preuve dans Envoyés/Éléments envoyés ou dans le fil LinkedIn.
-- Respecter les créneaux d’action et les autres protections de la politique canonique. Hors créneau, conserver une action éligible non envoyée pour le prochain contrôle autorisé, sans envoi immédiat.
+Merci pour votre retour.
 
-## Périmètre de cette modification
+Je sais que, dans les grands groupes, la majorité des postes sont d’abord proposés en interne et que le recrutement externe intervient lorsqu’aucun profil interne ne permet de répondre au besoin.
 
-Le premier message d’approche email et LinkedIn et les modèles FU1/FU2 restent inchangés. Le nouveau premier message complet doit encore être présenté à Yann pour validation avant intégration.
+Même si votre équipe ne recrute pas actuellement, connaissez-vous, au sein du groupe ou dans votre réseau, une personne susceptible de recruter un profil de data analyst ?
+
+Si oui, je vous serais reconnaissant de bien vouloir me mettre en relation avec elle ou de lui transmettre ma candidature.
+
+Cordialement,  
+Yann
+
+## Sélection et terminalité
+
+- Si le contact mentionne à la fois l’absence de place et le site d’offres, utiliser `CAREERS_SITE_ADVICE`.
+- Le conseil générique de consulter le site d’offres ou le site carrières n’est pas une redirection manuelle.
+- Une redirection vers une personne, une équipe, un service, une adresse précise ou une démarche spécifique reste `REDIRECTION_MANUAL_REQUIRED` : aucune réponse automatique.
+- Avant de préparer l’un de ces messages, fermer toutes les FU1/FU2 de candidature sur email et LinkedIn.
+- Au plus un message personnalisé terminal est autorisé pour le même retour, tous canaux et toutes versions de texte confondus.
+- Après son envoi confirmé, la situation est terminée : aucune FU1, FU2, relance de demande manuelle, Email 2, invitation ou message LinkedIn supplémentaire.
+- Email : même boîte, même fil et même objet, sans pièce jointe, CC ni CCI.
+- LinkedIn : même fil, sans pièce jointe.
+- Remplacer uniquement les variables vérifiées `[Prénom]` et `[entreprise ou groupe]`. Ne rien inventer.
+- Ne pas envoyer après une opposition, une demande de ne plus être contacté, une candidature déjà transmise, une proposition d’échange, une réponse ambiguë, une identité ou un fil incertain, ou si Yann a déjà répondu.
+- En cas d’incertitude : `REVIEW_REQUIRED`, aucune action prête.
+- Clé d’idempotence : `contact_id + channel + terminal_personalized_reply + thread_id`.
+- Statut final après preuve fournisseur : `TERMINAL_PERSONALIZED_REPLY_SENT`.
+- Une modification ultérieure du modèle ne réinitialise aucun verrou, aucune preuve ni aucun statut terminal.
