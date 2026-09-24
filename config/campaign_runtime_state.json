@@ -174,8 +174,8 @@
     "gmail_last_processed_history_id": "9166599",
     "gmail_last_processed_message_id": "1a0d22ccbc81da52",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0NwAAAA==",
-    "outlook_last_processed_received_at": "2026-09-24T06:23:09Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0OAAAAA==",
+    "outlook_last_processed_received_at": "2026-09-24T07:51:03Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z"
   },
@@ -32566,7 +32566,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-24T08:38:08+02:00",
+    "checked_at": "2026-09-24T10:03:34+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
@@ -32590,14 +32590,14 @@
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 42,
     "recipient_guard_blocked_actions": 95,
-    "gmail_cross_box_messages_examined_after_previous_check": 5,
+    "gmail_cross_box_messages_examined_after_previous_check": 1,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_check_reason": "FIVE_NEW_OUTSIDE_CAMPAIGN_NEWSLETTERS_ALERTS_OR_TRAVEL_EMAILS_SCREENED_NO_OUTLOOK_ACTION_CANDIDATE",
+    "gmail_cross_box_check_reason": "ONE_NEW_OUTSIDE_CAMPAIGN_TIKTOK_NOTIFICATION_SCREENED_NO_OUTLOOK_ACTION_CANDIDATE",
     "manual_actions_admissible": 0,
     "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0NwAAAA==",
-    "inbox_cursor_received_at": "2026-09-24T06:23:09Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0OAAAAA==",
+    "inbox_cursor_received_at": "2026-09-24T07:51:03Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
     "result": "ONE_OUTSIDE_CAMPAIGN_MESSAGE_CLASSIFIED_AND_PERSISTED_NO_ACTION_QUEUED"
@@ -34103,6 +34103,24 @@
       "counts_as_human_reply": false,
       "counts_as_prospect_delivery": false,
       "action_created": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_NEWSLETTER_EVENT",
+      "classified_at": "2026-09-24T10:03:34+02:00",
+      "received_at": "2026-09-24T07:51:03Z",
+      "sender": "Open Source Experience <contact@opensource-experience.com>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "Prenez la parole : Lightning Talks - Nouveauté 2026",
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0OAAAAA==",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Newsletter et invitation événementielle Open Source Experience concernant des Lightning Talks, sans lien avec un contact ni un fil de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "action_created": false
     }
   ],
   "outlook_returns_last_poll": {
@@ -35073,7 +35091,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-24T08:38:08+02:00",
+    "checked_at": "2026-09-24T10:03:34+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -35088,7 +35106,7 @@
     "provider_rows_returned": 0,
     "provider_page_crossed_previous_cursor": true,
     "result": "NO_NEW_SENT_MESSAGES_CURSOR_UNCHANGED",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260924083808"
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260924100334"
   },
   "pending_email2_fallbacks": [
     {
@@ -56479,7 +56497,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-24T09:32:07+02:00",
+  "updated_at": "2026-09-24T10:03:34+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -60133,7 +60151,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-24T09:32:07+02:00",
+  "last_updated_at": "2026-09-24T10:03:34+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
