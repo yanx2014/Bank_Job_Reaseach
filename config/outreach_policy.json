@@ -1,5 +1,5 @@
 {
-  "version": "2.8",
+  "version": "2.1",
   "authoritative_policy_file": "docs/AUTOMATION_POLICY_FINAL.md",
   "effective_at": "2026-09-14T17:20:00+02:00",
   "timezone": "Europe/Paris",
@@ -88,7 +88,15 @@
         "may_count_against_provider_capacity": true,
         "prospect_sequence_advance_forbidden": true,
         "corrective_send_requires_full_revalidation": true
-      }
+      },
+      "no_reply_sequence": [
+        "FU1",
+        "FU2",
+        "CLOSED_NO_REPLY"
+      ],
+      "after_fu2": "TERMINAL_NO_FURTHER_CONTACT",
+      "yann_post_reply_message": "TERMINAL_NO_AUTOMATED_FOLLOWUP",
+      "human_reply_closes_fu1_fu2": true
     },
     "growth_rule": "TARGET_FULL_DAILY_CAP_WHEN_ELIGIBLE_DUE_STOCK_EXISTS",
     "minimum_inter_email_delay_seconds": 12,
@@ -206,9 +214,11 @@
   "cross_channel": {
     "any_human_reply_stops_all_automated_followups_for_contact": true,
     "manual_message_after_contact_reply_stops_all_automated_followups": true,
-    "unfavorable_reply_maximum_response": "ONE_VALIDATED_COURTESY_THEN_CLOSED",
+    "unfavorable_reply_maximum_response": "ONE_SELECTED_TERMINAL_PERSONALIZED_REPLY_THEN_CLOSED",
     "ooo_without_return_date_stops_all_automated_outreach_for_contact": true,
-    "ooo_without_return_date_bypass_via_email2_other_mailbox_or_linkedin_forbidden": true
+    "ooo_without_return_date_bypass_via_email2_other_mailbox_or_linkedin_forbidden": true,
+    "terminal_personalized_reply_stops_all_future_actions": true,
+    "no_followup_after_terminal_personalized_reply": true
   },
   "hard_bounce": {
     "global_pause": false,
@@ -237,17 +247,16 @@
     "audit_log": "docs/OUTREACH_TRACEABILITY.md",
     "stop_new_external_actions_if_policy_unavailable": true
   },
-  "updated_at": "2026-09-21T12:47:00+02:00",
+  "updated_at": "2026-09-24T10:16:00+02:00",
   "refusal_thank_you": {
     "status": "ACTIVE_EMAIL_AND_LINKEDIN",
-    "validated_at": "2026-09-16",
-    "amendment": "UNFAVORABLE_REPLY_2026_09_16",
+    "validated_at": "2026-09-24",
+    "amendment": "FOLLOWUP_TERMINAL_REPLY_VARIANTS_2026_09_24",
     "template": "templates/refusal_thank_you.md",
-    "trigger": "CLEAR_HUMAN_UNFAVORABLE_REPLY_WITHOUT_REDIRECTION",
+    "trigger": "HUMAN_REPLY_CAREERS_SITE_ADVICE_OR_NO_TEAM_VACANCY",
     "trigger_reasons": [
-      "NO_MATCHING_VACANCY_OR_RECRUITMENT",
-      "EXPLICIT_HUMAN_REFUSAL",
-      "CLEARLY_UNFAVORABLE_TO_FURTHER_PROCESS"
+      "CAREERS_SITE_ADVICE",
+      "NO_TEAM_VACANCY"
     ],
     "channels": {
       "email": {
@@ -280,7 +289,7 @@
     "idempotency_key": [
       "contact_id",
       "channel",
-      "refusal_thanks",
+      "terminal_personalized_reply",
       "thread_id"
     ],
     "closes_all_followups_before_send": true,
@@ -292,7 +301,17 @@
     "refresh_only_unsent_still_eligible_pending_replies": true,
     "respect_existing_execution_window": true,
     "standing_user_authorization": true,
-    "environment_action_time_confirmation_still_applies": true
+    "environment_action_time_confirmation_still_applies": true,
+    "variant_selection": {
+      "careers_site_advice": "CAREERS_SITE_ADVICE",
+      "no_team_vacancy_without_jobs_site_advice": "NO_TEAM_VACANCY",
+      "both_present": "CAREERS_SITE_ADVICE",
+      "generic_careers_site_advice_is_redirection_manual_required": false,
+      "explicit_person_team_service_address_or_specific_process_redirection": "REDIRECTION_MANUAL_REQUIRED"
+    },
+    "terminal_after_send": true,
+    "terminal_status": "TERMINAL_PERSONALIZED_REPLY_SENT",
+    "maximum_messages_per_source_reply": 1
   },
   "temporary_overrides": [
     {
@@ -366,5 +385,23 @@
     ]
   },
   "initial_contact_deadline_scope": "EMAIL_INITIAL_ONLY",
-  "priority_absence_amendment": "docs/OOO_NO_RETURN_DATE_AMENDMENT_2026-09-21.md"
+  "priority_absence_amendment": "docs/OOO_NO_RETURN_DATE_AMENDMENT_2026-09-21.md",
+  "priority_terminal_reply_amendment": {
+    "key": "FOLLOWUP_TERMINAL_REPLY_VARIANTS_2026_09_24",
+    "validated_at": "2026-09-24T10:16:00+02:00",
+    "authoritative_template": "templates/refusal_thank_you.md",
+    "ooo_no_return_date": "OOO_NO_RETURN_DATE_STOPPED_NO_AUTOMATIC_REACTIVATION",
+    "ooo_dated": "NEXT_UNSENT_STEP_AT_RETURN_DATE_PLUS_2_BUSINESS_DAYS",
+    "no_reply_sequence": [
+      "FU1",
+      "FU2",
+      "CLOSED_NO_REPLY"
+    ],
+    "after_fu2": "TERMINAL_NO_FURTHER_CONTACT",
+    "yann_post_reply_message": "TERMINAL_NO_AUTOMATED_FOLLOWUP",
+    "maximum_terminal_personalized_replies": 1,
+    "after_terminal_personalized_reply": "TERMINAL_PERSONALIZED_REPLY_SENT_NO_FURTHER_ACTION",
+    "careers_site_advice_is_manual_redirection": false,
+    "explicit_person_team_service_address_or_specific_process_redirection": "REDIRECTION_MANUAL_REQUIRED"
+  }
 }
