@@ -180,19 +180,19 @@
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z"
   },
   "daily_closure_last": {
-    "checked_at": "2026-09-23T16:43:20+02:00",
+    "checked_at": "2026-09-24T16:48:02+02:00",
     "window": {
-      "date": "2026-09-23",
+      "date": "2026-09-24",
       "timezone": "Europe/Paris",
-      "start": "2026-09-23T00:00:00+02:00",
-      "end": "2026-09-23T16:43:20+02:00"
+      "start": "2026-09-24T00:00:00+02:00",
+      "end": "2026-09-24T16:48:02+02:00"
     },
-    "result": "RECONCILED_WITH_GMAIL_FINAL_BATCH_GAP_LINKEDIN_PARTIAL_NO_ORPHAN_LOCKS_NO_EXTERNAL_ACTION_BY_CLOSURE",
-    "policy_version": "2.0",
-    "policy_sha": "d1d68ad7c8bb24395daf27875372df98d9d4d779",
+    "result": "RECONCILED_GMAIL_EXACT_IDS_MATCHED_OUTLOOK_NO_CAMPAIGN_SEND_LINKEDIN_PARTIAL_NO_ORPHAN_LOCKS_NO_EXTERNAL_ACTION_BY_CLOSURE",
+    "policy_version": "CURRENT_MAIN",
+    "policy_sha": "e05492ce080a5de7b04bf846e4d547cd7b633bdc",
     "policy_resolution": {
       "new_initial_emails": "CLOSED_AFTER_2026_09_17",
-      "new_linkedin_invitations": "CLOSED_AFTER_2026_09_17_BY_CURRENT_CLOSURE_INSTRUCTION",
+      "new_linkedin_invitations": "CLOSED_AFTER_2026_09_17",
       "campaign_classifications_and_followups_end": "2026-09-30",
       "outlook_self_recipient_incident": "QUARANTINE_21_MESSAGES_NOT_PROSPECT_DELIVERY",
       "ooo_without_return_date": "OOO_NO_RETURN_DATE_STOP_2026_09_21"
@@ -214,22 +214,25 @@
     },
     "provider_github_reconciliation": {
       "gmail": {
-        "inbox_messages_today": 32,
-        "sent_messages_today": 50,
-        "functional_followups_confirmed": 48,
+        "inbox_messages_today": 44,
+        "sent_messages_today_broad_search": 14,
+        "sent_messages_today_exact_confirmed": 15,
+        "functional_followups_confirmed": 11,
         "follow_up_1_confirmed": 0,
-        "follow_up_2_confirmed": 48,
-        "refusal_thank_you_confirmed": 2,
+        "follow_up_2_confirmed": 11,
+        "refusal_thank_you_confirmed": 3,
+        "terminal_personalized_reply_confirmed": 1,
         "initial_emails_confirmed": 0,
-        "campaign_human_replies_today": 4,
+        "campaign_human_replies_today": 2,
         "permanent_bounces_today": 0,
         "temporary_bounces_today": 0,
         "automatic_absences_today": 1,
-        "outside_campaign_inbox_today": 27,
-        "provider_and_github_status": "MATCHED_CONFIRMED_BATCH;FINAL_BATCH_NOT_EXECUTED"
+        "outside_campaign_inbox_today": 41,
+        "provider_and_github_status": "MATCHED_AFTER_EXACT_MESSAGE_ID_RECONCILIATION",
+        "broad_search_index_note": "Gmail broad Sent search omitted BANK-445 message 1a0d22c33847dee5; direct provider read confirmed SENT, exact recipient, thread and timestamp."
       },
       "outlook": {
-        "inbox_messages_today": 4,
+        "inbox_messages_today": 6,
         "sent_messages_today": 0,
         "functional_followups_confirmed": 0,
         "refusal_thank_you_confirmed": 0,
@@ -238,41 +241,34 @@
         "permanent_bounces_today": 0,
         "temporary_bounces_today": 0,
         "automatic_absences_today": 0,
-        "outside_campaign_today": 4,
+        "outside_campaign_today": 6,
         "provider_and_github_status": "MATCHED_NO_CAMPAIGN_EVENT"
       },
       "linkedin": {
-        "last_provider_evidence_at": "2026-09-23T14:38:51.437+02:00",
-        "provider_scope": "PARTIAL_PREPARE_ONLY_NO_ACTION_TIME_SEND_CONFIRMATION",
+        "last_provider_evidence_at": "2026-09-24T16:31:16+02:00",
+        "provider_scope": "AUTHENTICATED_RECENT_INBOX_UNREAD_AND_RECENT_CONNECTIONS_DELTA_READ_DYNAMIC_PROVIDER_500_RECONCILIATION_PARTIAL",
         "new_human_replies": 0,
-        "new_in_registry_acceptances": 0,
+        "new_in_registry_acceptances": 1,
+        "new_acceptance_contact_ids": [
+          "BANK-296"
+        ],
         "confirmed_messages_today": 0,
         "confirmed_invitations_today": 0,
-        "carried_forward_messages": 12,
+        "carried_forward_messages": 13,
         "carried_forward_invitations": 8,
         "carried_forward_invitation_disposition": "HELD_NO_NEW_INVITATIONS_AFTER_2026_09_17",
         "status": "PARTIAL_RECONCILIATION_NO_EXTERNAL_ACTION_CONFIRMED"
       },
       "discrepancies": [
         {
-          "type": "GMAIL_FINAL_BATCH_NOT_EXECUTED",
+          "type": "GMAIL_BROAD_SENT_SEARCH_INDEX_OMISSION_RESOLVED",
           "channel": "gmail",
-          "count": 11,
+          "count": 1,
           "contact_ids": [
-            "BANK-445",
-            "BANK-251",
-            "BANK-252",
-            "BANK-255",
-            "BANK-256",
-            "BANK-257",
-            "BANK-260",
-            "BANK-261",
-            "BANK-262",
-            "BANK-263",
-            "BANK-264"
+            "BANK-445"
           ],
-          "provider_evidence": "NO_SENT_MESSAGE_MATCH_2026_09_23",
-          "effect": "FU2 preserved and deferred to 2026-09-24T08:30:00+02:00 for full revalidation; no send by closure."
+          "provider_evidence": "Direct read of message 1a0d22c33847dee5 returned SENT in thread 1a0ae4eef9eb0d88 to xavier.lambillotte@socgen.com.",
+          "effect": "No state correction required; provider and GitHub match after exact-ID reconciliation."
         },
         {
           "type": "STANDING_OUTLOOK_REPLY_ROUTING_INCIDENT",
@@ -280,35 +276,43 @@
           "quarantined_self_recipient_messages": 21,
           "blocked_additional_actions": 74,
           "total_blocked_actions": 95,
-          "effect": "No Outlook follow-up treated as delivered or retried until safe prospect recipient and source thread are verified."
+          "effect": "No quarantined self-recipient message counted as prospect delivery and no Outlook follow-up retried."
         },
         {
           "type": "LINKEDIN_PROVIDER_RECONCILIATION_PARTIAL",
           "channel": "linkedin",
-          "carried_forward_messages": 12,
+          "carried_forward_messages": 13,
           "held_invitations": 8,
-          "effect": "No LinkedIn action counted; action-time provider confirmation remains required and new invitations remain closed by this task."
+          "effect": "No LinkedIn action counted; action-time confirmation remains required and new invitations remain closed."
         }
       ],
-      "day_level_provider_github_mismatch_count": 1
+      "unresolved_day_level_provider_github_mismatch_count": 0
     },
     "outbound_today": {
       "initial_email": {
         "gmail": 0,
         "outlook": 0,
-        "total": 0
+        "total": 0,
+        "email_1": 0,
+        "email_2_primary": 0,
+        "email_2_fallback": 0
       },
       "followups": {
-        "gmail": 48,
+        "gmail": 11,
         "outlook": 0,
-        "total": 48,
+        "total": 11,
         "fu1": 0,
-        "fu2": 48
+        "fu2": 11
       },
       "refusal_thank_you": {
-        "gmail": 2,
+        "gmail": 3,
         "outlook": 0,
-        "total": 2
+        "total": 3
+      },
+      "terminal_personalized_reply": {
+        "gmail": 1,
+        "outlook": 0,
+        "total": 1
       },
       "manual_request_followups": {
         "gmail": 0,
@@ -335,30 +339,42 @@
         "email2_primary": 24,
         "email2_fallback": 8
       },
-      "followups_confirmed": 291,
+      "followups_confirmed": 302,
       "followups_by_channel": {
-        "gmail": 239,
+        "gmail": 250,
         "outlook": 52
       },
-      "refusal_thank_you_confirmed": 12
+      "followups_by_step": {
+        "follow_up_1": 184,
+        "follow_up_2": 118
+      },
+      "refusal_or_terminal_replies_confirmed": 16
     },
     "returns_today": {
       "human_replies": {
-        "gmail": 4,
+        "gmail": 2,
         "outlook": 0,
         "linkedin": 0,
-        "total": 4
+        "total": 2,
+        "contact_ids": [
+          "BANK-102",
+          "BANK-255"
+        ]
       },
       "unfavorable_replies": {
-        "gmail": 4,
+        "gmail": 1,
         "outlook": 0,
         "linkedin": 0,
-        "total": 4,
+        "total": 1,
         "contact_ids": [
-          "BANK-063",
-          "BANK-102",
-          "BANK-107",
-          "BANK-104"
+          "BANK-255"
+        ]
+      },
+      "acknowledgements_after_terminal": {
+        "gmail": 1,
+        "total": 1,
+        "contact_ids": [
+          "BANK-102"
         ]
       },
       "redirections": {
@@ -383,20 +399,28 @@
         "outlook": 0,
         "total": 1,
         "contact_ids": [
-          "BANK-205"
+          "BANK-251"
         ],
-        "disposition": "OOO_NO_RETURN_DATE_STOPPED_AFTER_REPLY_RECEIVED"
-      },
-      "outside_campaign": {
-        "gmail_inbox": 27,
-        "outlook": 4,
-        "total": 31
+        "dated": 1,
+        "no_return_date": 0,
+        "disposition": "DATED_RETURN_2026_09_25; SEQUENCE_ALREADY_TERMINAL_AFTER_CONFIRMED_FU2; NO_REOPEN"
       }
+    },
+    "linkedin_today": {
+      "acceptances_confirmed_new": 1,
+      "acceptance_contact_ids": [
+        "BANK-296"
+      ],
+      "invitations_confirmed": 0,
+      "initial_messages_confirmed": 0,
+      "follow_up_1_confirmed": 0,
+      "follow_up_2_confirmed": 0,
+      "human_replies": 0
     },
     "queues": {
       "email_followups": {
         "status_counts": {
-          "SENT_CONFIRMED": 291,
+          "SENT_CONFIRMED": 302,
           "DEFERRED_LINKEDIN_THREAD_INACCESSIBLE": 2,
           "CANCELLED_EMAIL2_PERMANENT_BOUNCE": 1,
           "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT": 74,
@@ -405,25 +429,25 @@
           "STOPPED_HUMAN_REPLY": 5,
           "RECIPIENT_SELF_ADDRESS_GUARD": 21,
           "OOO_NO_RETURN_DATE_STOPPED": 1,
-          "CANCELLED_PERMANENT_BOUNCE": 2,
-          "DEFERRED_FINAL_BATCH_NOT_EXECUTED": 11
+          "CANCELLED_PERMANENT_BOUNCE": 2
         },
-        "total": 416
+        "eligible_due_remaining": 0
       },
-      "refusal_thank_you": {
+      "refusal_or_terminal_replies": {
         "status_counts": {
-          "SENT_CONFIRMED": 12,
-          "RECIPIENT_ADDRESS_MISMATCH_REVIEW_REQUIRED": 1,
-          "PENDING": 3
+          "SENT_CONFIRMED": 16,
+          "RECIPIENT_ADDRESS_MISMATCH_REVIEW_REQUIRED": 1
         },
-        "pending": 3,
-        "review_required": 1
+        "review_required_contact_ids": [
+          "BANK-063"
+        ]
       },
       "manual_request_followups_pending": 0,
       "linkedin_carryover": {
-        "messages": 12,
+        "messages": 13,
+        "follow_up_1": 7,
         "invitations": 8,
-        "total": 20,
+        "total": 21,
         "messages_status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "invitations_status": "HELD_NO_NEW_INVITATIONS_AFTER_2026_09_17"
       },
@@ -431,154 +455,80 @@
         "recipient_self_address_guard": 21,
         "routing_incident": 74,
         "total": 95
-      },
-      "due_email_carryover": {
-        "count": 11,
-        "contact_ids": [
-          "BANK-445",
-          "BANK-251",
-          "BANK-252",
-          "BANK-255",
-          "BANK-256",
-          "BANK-257",
-          "BANK-260",
-          "BANK-261",
-          "BANK-262",
-          "BANK-263",
-          "BANK-264"
-        ],
-        "deferred_to": "2026-09-24T08:30:00+02:00",
-        "reason": "FINAL_BATCH_2026_09_23_NO_PROVIDER_SENT_EVIDENCE"
       }
     },
     "integrity_checks": {
       "orphan_reserved_locks": 0,
-      "duplicate_idempotency_keys": 0,
       "duplicate_active_composite_actions": 0,
+      "mirrored_linkedin_idempotency_keys_across_canonical_and_cache": 4,
+      "mirrored_keys_are_not_separate_actionable_items": true,
       "sender_alias_recipient_violations_today": 0,
       "self_recipient_incident_quarantined_count": 21,
-      "status": "PASSED_EXCEPT_REPORTED_FINAL_BATCH_GAP"
+      "status": "PASSED_WITH_DECLARED_CACHE_MIRRORS_AND_PARTIAL_LINKEDIN_SCOPE"
     },
     "evidence": {
-      "gmail_confirmed_batch_message_ids": [
-        "1a0cde71a3bc2c00",
-        "1a0cde7f340d742b",
-        "1a0cde956dd59aa8",
-        "1a0cde9865db88a0",
-        "1a0cde9bb46c47e8",
-        "1a0cde9ed36e05c6",
-        "1a0cdea224f0eb12",
-        "1a0cdea53df53d88",
-        "1a0cdea81b769544",
-        "1a0cdeab567cca3a",
-        "1a0cdeae2ed1e6a1",
-        "1a0cdeb13f206fff",
-        "1a0cdeb450c04703",
-        "1a0cdeb7752fe6f6",
-        "1a0cdeba6f0104b9",
-        "1a0cdebd5a3c8939",
-        "1a0cdec09303eb56",
-        "1a0cdec3b5be0661",
-        "1a0cdec6d40bb129",
-        "1a0cdeca12087d9c",
-        "1a0cdecd2f40278f",
-        "1a0cded078c66a9a",
-        "1a0cded39dd1b701",
-        "1a0cded68205aeb6",
-        "1a0cded9ab2c9254",
-        "1a0cdedcfec95621",
-        "1a0cdee00752375c",
-        "1a0cdee2f615da00",
-        "1a0cdee63059cf5b",
-        "1a0cdee95480ec08",
-        "1a0cdeec96791b6b",
-        "1a0cdeefca801ec4",
-        "1a0cdef2eb20b432",
-        "1a0cdef6149c758d",
-        "1a0cdef92680c189",
-        "1a0cdefc12d1b8e0",
-        "1a0cdeff0ac51a7d",
-        "1a0cdf02345de990",
-        "1a0cdf054abfd18e",
-        "1a0cdf0898d99c7d",
-        "1a0cdf490d982168",
-        "1a0cdf4c2156148b",
-        "1a0cdf4f035920bf",
-        "1a0cdf5246a7d3a9",
-        "1a0cdf5572505613",
-        "1a0cdf58bcc8cc02",
-        "1a0cdf5cd516ac76",
-        "1a0cdf5fee4e9b89",
-        "1a0cdf632b282600",
-        "1a0cdf74ff292701"
+      "gmail_confirmed_message_ids": [
+        "1a0d229313e7c50c",
+        "1a0d22a4ad51fa28",
+        "1a0d22b323649ac2",
+        "1a0d22c33847dee5",
+        "1a0d22c6e429bb95",
+        "1a0d22cbd566bee5",
+        "1a0d22cf6a9e5ffb",
+        "1a0d22d33df36a98",
+        "1a0d22d705e0c47f",
+        "1a0d22daa5f48009",
+        "1a0d22de54fa1e03",
+        "1a0d22e201eebd7a",
+        "1a0d22e5c4f4b7b0",
+        "1a0d22e9999471e1",
+        "1a0d37629de23ab4"
       ],
-      "gmail_final_batch_search": "NO_MATCH_FOR_11_EXPECTED_RECIPIENTS",
-      "outlook_latest_sent_at": "2026-09-21T10:47:30Z",
-      "outlook_latest_inbox_at": "2026-09-23T09:27:10Z",
-      "projection_as_of": "2026-09-23T16:34:12.340+02:00"
+      "gmail_broad_sent_search_count": 14,
+      "gmail_exact_direct_read_additional_message_id": "1a0d22c33847dee5",
+      "outlook_sent_today": 0,
+      "outlook_inbox_today": 6,
+      "linkedin_last_live_control_at": "2026-09-24T16:31:16+02:00",
+      "projection_as_of": "2026-09-24T16:31:16+02:00"
     }
   },
   "daily_reconciliation_last": {
-    "automatic_absences_gmail": 2,
-    "automatic_absences_outlook": 1,
-    "calls_scheduled": 1,
-    "checked_at": "2026-09-14T13:36:30+02:00",
-    "deduplication_note": "76 personnes uniques = 30 contacts email + 50 invitations LinkedIn - 4 personnes déjà approchées par email puis invitées après rebond. BANK-235 était déjà comptée parmi les invitations; son acceptation n'ajoute pas une nouvelle personne.",
-    "email_channel_status": "OPEN",
-    "email_followups_sent_gmail": 0,
+    "checked_at": "2026-09-24T16:48:02+02:00",
+    "date": "2026-09-24",
+    "timezone": "Europe/Paris",
+    "unique_contacts_approached": 499,
+    "contacts_remaining": 1,
+    "remaining_contact_ids": [
+      "BANK-446"
+    ],
+    "gmail_initial_sent_today": 0,
+    "outlook_initial_sent_today": 0,
+    "email_followups_sent_gmail": 11,
     "email_followups_sent_outlook": 0,
-    "followups_due": 0,
-    "gmail_initial_sent": 30,
-    "gmail_initial_sent_today": 10,
-    "hard_bounces_gmail": 7,
-    "hard_bounces_outlook": 2,
-    "human_replies_email_gmail": 1,
+    "refusal_or_terminal_replies_sent_gmail": 4,
+    "human_replies_email_gmail": 2,
     "human_replies_email_outlook": 0,
-    "human_replies_linkedin": 2,
-    "human_replies_unique_contacts": 2,
-    "interviews": 0,
-    "linkedin_acceptances_confirmed": 10,
-    "linkedin_followups_sent": 0,
-    "linkedin_initial_messages_sent": 7,
-    "linkedin_invitations_sent": 50,
+    "human_replies_linkedin": 0,
+    "automatic_absences_gmail": 1,
+    "automatic_absences_outlook": 0,
+    "hard_bounces_gmail": 0,
+    "hard_bounces_outlook": 0,
+    "temporary_bounces_gmail": 0,
+    "temporary_bounces_outlook": 0,
+    "redirections": 0,
+    "linkedin_acceptances_confirmed_new": 1,
     "linkedin_invitations_sent_today": 0,
-    "outlook_initial_sent": 20,
-    "outlook_initial_sent_today": 10,
-    "pending_actions": [
-      "Relances dues à partir du 15 septembre 2026 pour les premiers lots, sous réserve d’absence de réponse, refus, absence active ou rebond.",
-      "Prochains premiers lots email à poursuivre dans la limite de 50 messages par boîte sur 24 heures glissantes et avant le 17 septembre 2026 à 16:00."
-    ],
-    "permanent_bounce_actions": {
-      "already_invited_on_linkedin": [
-        "BANK-002",
-        "BANK-006",
-        "BANK-011",
-        "BANK-012"
-      ],
-      "global_email_pause": false,
-      "individually_stopped_contact_ids": [
-        "BANK-002",
-        "BANK-006",
-        "BANK-011",
-        "BANK-012",
-        "BANK-023",
-        "BANK-026",
-        "BANK-030"
-      ],
-      "queued_without_duplicate": [
-        "BANK-023",
-        "BANK-026",
-        "BANK-030"
-      ]
-    },
-    "redirections": 1,
+    "linkedin_initial_messages_sent": 0,
+    "linkedin_followups_sent": 0,
+    "orphan_reserved_locks": 0,
+    "duplicate_active_composite_actions": 0,
+    "provider_github_unresolved_mismatches": 0,
+    "external_actions_taken_by_closure": 0,
     "technical_blockers": [
-      "Aucun moteur actif de premiers envois email n'a exécuté les créneaux du 13 septembre; le plan du jour est resté à 0 / 40 pour Gmail / Outlook.",
-      "LinkedIn : les moteurs de messages et d'invitations initiales ne sont pas actifs; BANK-206 et BANK-213 restent bloqués par la validation exigée au moment de la communication.",
-      "Outlook : le dernier blocage attesté reste l'autorisation de transmission du CV et du numéro pour BANK-031; aucun nouvel essai n'a été effectué.",
-      "Aucune déconnexion de Gmail ou Outlook, aucun CAPTCHA, avertissement ou restriction LinkedIn observé pendant ce bilan."
-    ],
-    "unique_contacts_approached": 97
+      "Outlook follow-ups remain blocked by the standing self-recipient routing incident: 21 quarantined self-recipient messages and 74 additional blocked actions.",
+      "LinkedIn reconciliation is partial; 13 messages require action-time confirmation and 8 invitations remain held because new invitations closed after 2026-09-17.",
+      "BANK-063 terminal/courtesy action remains REVIEW_REQUIRED because the registry address differs from the inbound sender."
+    ]
   },
   "doubled_quota_backend_2026_09_16": {
     "completed_at": "2026-09-16T11:50:00Z",
