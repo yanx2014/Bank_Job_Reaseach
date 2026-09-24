@@ -28321,9 +28321,12 @@
         "recipient": "dimitri.ghattas@bpce.fr",
         "sequence_step": "terminal_personalized_reply",
         "source_message_id": "1a0d2ce771a1f05b",
-        "status": "PENDING",
+        "status": "RESERVED",
         "thread_id": "1a0ae5075a5cd69b",
-        "variant": "NO_TEAM_VACANCY"
+        "variant": "NO_TEAM_VACANCY",
+        "reserved_at": "2026-09-24T14:45:26+02:00",
+        "reservation_batch_id": "EMAIL_FOLLOWUPS_20260924_FINAL_1430",
+        "lease_expires_at": "2026-09-24T15:15:26+02:00"
       }
     ]
   },
@@ -56798,7 +56801,7 @@
       "amendment": "FOLLOWUP_TERMINAL_REPLY_VARIANTS_2026_09_24",
       "terminal_reply_variant": "NO_TEAM_VACANCY",
       "proof": {
-        "checked_at": "2026-09-24T12:05:12+02:00",
+        "checked_at": "2026-09-24T14:45:26+02:00",
         "gmail_inbound_message_id": "1a0d2ce771a1f05b",
         "gmail_received_at": "2026-09-24T11:45:39+02:00",
         "gmail_thread_messages": 4,
@@ -56821,12 +56824,15 @@
       "requires_full_thread_revalidation_before_send": true,
       "sequence_step": "terminal_personalized_reply",
       "source_message_id": "1a0d2ce771a1f05b",
-      "status": "PENDING",
+      "status": "RESERVED",
       "subject": "RE: Candidature spontanée – Data Analyst – Yann-Emmanuel BROU",
       "template_source": "templates/refusal_thank_you.md#Variante 2 — NO_TEAM_VACANCY",
       "text_content": "Bonjour Dimitri,\n\nMerci pour votre retour.\n\nJe sais que, dans les grands groupes, la majorité des postes sont d’abord proposés en interne et que le recrutement externe intervient lorsqu’aucun profil interne ne permet de répondre au besoin.\n\nMême si votre équipe ne recrute pas actuellement, connaissez-vous, au sein du groupe ou dans votre réseau, une personne susceptible de recruter un profil de data analyst ?\n\nSi oui, je vous serais reconnaissant de bien vouloir me mettre en relation avec elle ou de lui transmettre ma candidature.\n\nCordialement,\nYann",
       "thread_id": "1a0ae5075a5cd69b",
-      "ready": false
+      "ready": true,
+      "reserved_at": "2026-09-24T14:45:26+02:00",
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260924_FINAL_1430",
+      "last_revalidated_at": "2026-09-24T14:45:26+02:00"
     }
   ],
   "policy_amendments": [
@@ -60787,186 +60793,29 @@
     }
   },
   "email_followup_batch_active": {
-    "batch_id": "EMAIL_FOLLOWUPS_20260924_0830",
-    "started_at": "2026-09-24T08:44:00+02:00",
-    "slot": "08:30",
+    "batch_id": "EMAIL_FOLLOWUPS_20260924_FINAL_1430",
+    "started_at": "2026-09-24T14:45:26+02:00",
+    "slot": "14:30_FINAL",
     "timezone": "Europe/Paris",
-    "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
-    "batch_capacity": 50,
-    "reserved_count": 14,
-    "confirmed_count": 14,
+    "status": "RESERVED",
+    "batch_capacity": 89,
+    "reserved_count": 1,
+    "confirmed_count": 0,
     "candidate_keys": [
-      "BANK-102|email|refusal_thanks|1a0a433686431465",
-      "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0",
-      "BANK-104|email|refusal_thanks|1a0a434a43c1648b",
-      "BANK-445|gmail|follow_up_2|1a0ae4eef9eb0d88|xavier.lambillotte@socgen.com",
-      "BANK-251|gmail|follow_up_2|1a0ae4f59dcb4a29|bakari.bidanessy@bpce.fr",
-      "BANK-252|gmail|follow_up_2|1a0ae4f9f78b5720|camille.coustal@bpce.fr",
-      "BANK-255|gmail|follow_up_2|1a0ae5075a5cd69b|dimitri.ghattas@bpce.fr",
-      "BANK-256|gmail|follow_up_2|1a0ae50b996875df|emmanuel.hessemann@bpce.fr",
-      "BANK-257|gmail|follow_up_2|1a0ae50fea288edf|fabien.andre@bpce.fr",
-      "BANK-260|gmail|follow_up_2|1a0ae51d46d6359c|faycel.cheurfa@bpce.fr",
-      "BANK-261|gmail|follow_up_2|1a0ae521dabf0aa9|frederic.debats@bpce.fr",
-      "BANK-262|gmail|follow_up_2|1a0ae52609701bb8|frederic.virot@bpce.fr",
-      "BANK-263|gmail|follow_up_2|1a0ae52a918e3094|guillaume.godart@bpce.fr",
-      "BANK-264|gmail|follow_up_2|1a0ae52f58cbc686|hajar.elkhalifi@bpce.fr"
+      "BANK-255|email|terminal_personalized_reply|1a0ae5075a5cd69b"
     ],
-    "results": [
-      {
-        "id": "BANK-102",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "refusal_thanks",
-        "message_id": "1a0d229313e7c50c",
-        "sent_at": "2026-09-24T08:45:09+02:00"
-      },
-      {
-        "id": "BANK-107",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "refusal_thanks",
-        "message_id": "1a0d22a4ad51fa28",
-        "sent_at": "2026-09-24T08:46:22+02:00"
-      },
-      {
-        "id": "BANK-104",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "refusal_thanks",
-        "message_id": "1a0d22b323649ac2",
-        "sent_at": "2026-09-24T08:47:21+02:00"
-      },
-      {
-        "id": "BANK-445",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_2",
-        "message_id": "1a0d22c33847dee5",
-        "sent_at": "2026-09-24T08:48:27.000+02:00"
-      },
-      {
-        "id": "BANK-251",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_2",
-        "message_id": "1a0d22c6e429bb95",
-        "sent_at": "2026-09-24T08:48:42.000+02:00"
-      },
-      {
-        "id": "BANK-252",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_2",
-        "message_id": "1a0d22cbd566bee5",
-        "sent_at": "2026-09-24T08:49:02.000+02:00"
-      },
-      {
-        "id": "BANK-255",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_2",
-        "message_id": "1a0d22cf6a9e5ffb",
-        "sent_at": "2026-09-24T08:49:17.000+02:00"
-      },
-      {
-        "id": "BANK-256",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_2",
-        "message_id": "1a0d22d33df36a98",
-        "sent_at": "2026-09-24T08:49:32.000+02:00"
-      },
-      {
-        "id": "BANK-257",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_2",
-        "message_id": "1a0d22d705e0c47f",
-        "sent_at": "2026-09-24T08:49:48.000+02:00"
-      },
-      {
-        "id": "BANK-260",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_2",
-        "message_id": "1a0d22daa5f48009",
-        "sent_at": "2026-09-24T08:50:03.000+02:00"
-      },
-      {
-        "id": "BANK-261",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_2",
-        "message_id": "1a0d22de54fa1e03",
-        "sent_at": "2026-09-24T08:50:18.000+02:00"
-      },
-      {
-        "id": "BANK-262",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_2",
-        "message_id": "1a0d22e201eebd7a",
-        "sent_at": "2026-09-24T08:50:33.000+02:00"
-      },
-      {
-        "id": "BANK-263",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_2",
-        "message_id": "1a0d22e5c4f4b7b0",
-        "sent_at": "2026-09-24T08:50:49.000+02:00"
-      },
-      {
-        "id": "BANK-264",
-        "status": "SENT_CONFIRMED",
-        "channel": "gmail",
-        "kind": "follow_up_2",
-        "message_id": "1a0d22e9999471e1",
-        "sent_at": "2026-09-24T08:51:04.000+02:00"
-      }
-    ],
-    "external_messages_sent": 14,
-    "functional_outreach_reserved": 11,
-    "courtesy_outside_quota_reserved": 3,
-    "recipient_guard_passed_count": 14,
+    "external_messages_sent": 0,
+    "functional_outreach_reserved": 0,
+    "courtesy_outside_quota_reserved": 1,
+    "recipient_guard_passed_count": 1,
     "self_recipient_send_attempts": 0,
     "provider_revalidation": {
-      "gmail_threads": 14,
-      "outlook_inbox_new_campaign_matches": 0,
-      "outlook_sent_new_messages": 0,
+      "gmail_threads": 1,
+      "outlook_cross_box_post_reply_messages": 0,
       "registry_unique_contacts_covered": 500,
-      "checked_at": "2026-09-24T08:44:00+02:00"
+      "checked_at": "2026-09-24T14:45:26+02:00"
     },
-    "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21",
-    "completed_at": "2026-09-24T08:52:30+02:00",
-    "refusal_thank_you_confirmed": 3,
-    "follow_up_1_confirmed": 0,
-    "follow_up_2_confirmed": 11,
-    "manual_request_followups_confirmed": 0,
-    "functional_outreach_confirmed": 11,
-    "courtesy_outside_quota_confirmed": 3,
-    "gmail_confirmed": 14,
-    "outlook_confirmed": 0,
-    "initial_emails_sent": 0,
-    "eligible_due_stock_remaining": 0,
-    "batch_capacity_deficit": 36,
-    "daily_functional_confirmed": 11,
-    "daily_capacity_remaining": 89,
-    "next_authorized_batch": "2026-09-24T12:30:00+02:00",
-    "new_dated_ooo_count": 1,
-    "new_dated_ooo_contact_ids": [
-      "BANK-251"
-    ],
-    "provider_final_reconciliation": {
-      "gmail_sent_exact_count": 14,
-      "gmail_sent_all_external_recipients": true,
-      "gmail_cc_bcc_empty_count": 14,
-      "new_campaign_human_replies": 0,
-      "new_automatic_absences_dated": 1,
-      "outlook_new_campaign_incoming": 0,
-      "outlook_new_sent": 0,
-      "checked_at": "2026-09-24T08:52:30+02:00"
-    }
+    "policy_amendment": "FOLLOWUP_TERMINAL_REPLY_VARIANTS_2026_09_24_OVER_FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21"
   },
   "ooo_no_return_date_stops": [
     {
