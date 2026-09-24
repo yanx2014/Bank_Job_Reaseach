@@ -1136,12 +1136,12 @@
     "result": "DAILY_CAPS_FILLED_50_GMAIL_50_OUTLOOK"
   },
   "email_followup_last_action": {
-    "contact_id": "BANK-263",
+    "contact_id": "BANK-264",
     "sequence_step": "follow_up_2",
     "status": "SENT_CONFIRMED",
-    "message_id": "1a0d22e5c4f4b7b0",
-    "thread_id": "1a0ae52a918e3094",
-    "confirmed_at": "2026-09-24T08:50:49.000+02:00"
+    "message_id": "1a0d22e9999471e1",
+    "thread_id": "1a0ae52f58cbc686",
+    "confirmed_at": "2026-09-24T08:51:04.000+02:00"
   },
   "email_followups_last_check": {
     "checked_at": "2026-09-23T13:12:12+02:00",
@@ -55451,13 +55451,13 @@
       "contact_id": "BANK-264",
       "due_at": "2026-09-23T13:11:38+02:00",
       "email": "hajar.elkhalifi@bpce.fr",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-264|gmail|follow_up_2|1a0ae52f58cbc686|hajar.elkhalifi@bpce.fr",
       "name": "hajar elkhalifi",
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0c3aa120cb4cb9",
       "source_sent_at": "2026-09-21T11:11:38.000Z",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0ae52f58cbc686",
       "variable2": "Hajar",
@@ -55480,7 +55480,18 @@
       "carryover_idempotency_key": "BANK-264|gmail|follow_up_2|1a0ae52f58cbc686|hajar.elkhalifi@bpce.fr",
       "last_reconciled_at": "2026-09-24T08:44:00+02:00",
       "reserved_at": "2026-09-24T08:44:00+02:00",
-      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260924_0830"
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260924_0830",
+      "sent_message_id": "1a0d22e9999471e1",
+      "sent_at": "2026-09-24T08:51:04.000+02:00",
+      "confirmed_at": "2026-09-24T08:51:04.000+02:00",
+      "confirmed_thread_id": "1a0ae52f58cbc686",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "recipient_confirmed": "hajar.elkhalifi@bpce.fr",
+      "ready": false
     }
   ],
   "pending_linkedin_refusal_thank_you_replies": [],
@@ -60171,7 +60182,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-24T08:50:49.000+02:00",
+  "last_updated_at": "2026-09-24T08:51:04.000+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -60242,19 +60253,19 @@
     },
     "2026-09-24": {
       "batch_id": "EMAIL_FOLLOWUPS_20260924_0830",
-      "confirmed_total": 13,
-      "gmail_confirmed": 13,
+      "confirmed_total": 14,
+      "gmail_confirmed": 14,
       "outlook_confirmed": 0,
       "refusal_thank_you_confirmed": 3,
       "follow_up_1_confirmed": 0,
       "manual_request_followups_confirmed": 0,
-      "follow_up_2_confirmed": 10,
+      "follow_up_2_confirmed": 11,
       "initial_emails_confirmed": 0,
-      "functional_outreach_confirmed": 10,
+      "functional_outreach_confirmed": 11,
       "courtesy_outside_quota_confirmed": 3,
       "daily_functional_capacity": 100,
       "started_at": "2026-09-24T08:44:00+02:00",
-      "last_confirmed_at": "2026-09-24T08:50:49.000+02:00"
+      "last_confirmed_at": "2026-09-24T08:51:04.000+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -60265,7 +60276,7 @@
     "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 14,
-    "confirmed_count": 13,
+    "confirmed_count": 14,
     "candidate_keys": [
       "BANK-102|email|refusal_thanks|1a0a433686431465",
       "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0",
@@ -60386,9 +60397,17 @@
         "kind": "follow_up_2",
         "message_id": "1a0d22e5c4f4b7b0",
         "sent_at": "2026-09-24T08:50:49.000+02:00"
+      },
+      {
+        "id": "BANK-264",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_2",
+        "message_id": "1a0d22e9999471e1",
+        "sent_at": "2026-09-24T08:51:04.000+02:00"
       }
     ],
-    "external_messages_sent": 13,
+    "external_messages_sent": 14,
     "functional_outreach_reserved": 11,
     "courtesy_outside_quota_reserved": 3,
     "recipient_guard_passed_count": 14,
