@@ -1136,12 +1136,12 @@
     "result": "DAILY_CAPS_FILLED_50_GMAIL_50_OUTLOOK"
   },
   "email_followup_last_action": {
-    "contact_id": "BANK-251",
+    "contact_id": "BANK-252",
     "sequence_step": "follow_up_2",
     "status": "SENT_CONFIRMED",
-    "message_id": "1a0d22c6e429bb95",
-    "thread_id": "1a0ae4f59dcb4a29",
-    "confirmed_at": "2026-09-24T08:48:42.000+02:00"
+    "message_id": "1a0d22cbd566bee5",
+    "thread_id": "1a0ae4f9f78b5720",
+    "confirmed_at": "2026-09-24T08:49:02.000+02:00"
   },
   "email_followups_last_check": {
     "checked_at": "2026-09-23T13:12:12+02:00",
@@ -55075,13 +55075,13 @@
       "contact_id": "BANK-252",
       "due_at": "2026-09-23T13:09:35+02:00",
       "email": "camille.coustal@bpce.fr",
-      "external_action_taken": false,
+      "external_action_taken": true,
       "idempotency_key": "BANK-252|gmail|follow_up_2|1a0ae4f9f78b5720|camille.coustal@bpce.fr",
       "name": "Camille COUSTAL",
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0c3a835687100b",
       "source_sent_at": "2026-09-21T11:09:35.000Z",
-      "status": "RESERVED",
+      "status": "SENT_CONFIRMED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0ae4f9f78b5720",
       "variable2": "Camille",
@@ -55104,7 +55104,18 @@
       "carryover_idempotency_key": "BANK-252|gmail|follow_up_2|1a0ae4f9f78b5720|camille.coustal@bpce.fr",
       "last_reconciled_at": "2026-09-24T08:44:00+02:00",
       "reserved_at": "2026-09-24T08:44:00+02:00",
-      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260924_0830"
+      "reservation_batch_id": "EMAIL_FOLLOWUPS_20260924_0830",
+      "sent_message_id": "1a0d22cbd566bee5",
+      "sent_at": "2026-09-24T08:49:02.000+02:00",
+      "confirmed_at": "2026-09-24T08:49:02.000+02:00",
+      "confirmed_thread_id": "1a0ae4f9f78b5720",
+      "sent_folder_confirmed": true,
+      "confirmation_provider": "gmail",
+      "confirmation_labels": [
+        "SENT"
+      ],
+      "recipient_confirmed": "camille.coustal@bpce.fr",
+      "ready": false
     },
     {
       "channel": "gmail",
@@ -60083,7 +60094,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-24T08:48:42.000+02:00",
+  "last_updated_at": "2026-09-24T08:49:02.000+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -60154,19 +60165,19 @@
     },
     "2026-09-24": {
       "batch_id": "EMAIL_FOLLOWUPS_20260924_0830",
-      "confirmed_total": 5,
-      "gmail_confirmed": 5,
+      "confirmed_total": 6,
+      "gmail_confirmed": 6,
       "outlook_confirmed": 0,
       "refusal_thank_you_confirmed": 3,
       "follow_up_1_confirmed": 0,
       "manual_request_followups_confirmed": 0,
-      "follow_up_2_confirmed": 2,
+      "follow_up_2_confirmed": 3,
       "initial_emails_confirmed": 0,
-      "functional_outreach_confirmed": 2,
+      "functional_outreach_confirmed": 3,
       "courtesy_outside_quota_confirmed": 3,
       "daily_functional_capacity": 100,
       "started_at": "2026-09-24T08:44:00+02:00",
-      "last_confirmed_at": "2026-09-24T08:48:42.000+02:00"
+      "last_confirmed_at": "2026-09-24T08:49:02.000+02:00"
     }
   },
   "email_followup_batch_active": {
@@ -60177,7 +60188,7 @@
     "status": "IN_PROGRESS",
     "batch_capacity": 50,
     "reserved_count": 14,
-    "confirmed_count": 5,
+    "confirmed_count": 6,
     "candidate_keys": [
       "BANK-102|email|refusal_thanks|1a0a433686431465",
       "BANK-107|email|refusal_thanks|1a0a435dc2e5abf0",
@@ -60234,9 +60245,17 @@
         "kind": "follow_up_2",
         "message_id": "1a0d22c6e429bb95",
         "sent_at": "2026-09-24T08:48:42.000+02:00"
+      },
+      {
+        "id": "BANK-252",
+        "status": "SENT_CONFIRMED",
+        "channel": "gmail",
+        "kind": "follow_up_2",
+        "message_id": "1a0d22cbd566bee5",
+        "sent_at": "2026-09-24T08:49:02.000+02:00"
       }
     ],
-    "external_messages_sent": 5,
+    "external_messages_sent": 6,
     "functional_outreach_reserved": 11,
     "courtesy_outside_quota_reserved": 3,
     "recipient_guard_passed_count": 14,
