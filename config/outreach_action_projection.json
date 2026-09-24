@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-24T09:32:07+02:00",
+  "as_of": "2026-09-24T12:05:12+02:00",
   "reconciliation_status": "LINKEDIN_2026_09_24_09_30_INVITATION_RECOVERY_AWAITING_REQUIRED_TOOL_CONFIRMATION",
   "linkedin": {
     "due_fu1": [
@@ -5793,9 +5793,24 @@
         "summary": "Automatic absence with explicit return on 2026-09-25.",
         "sequence_effect": "NO_FUTURE_ACTION_SEQUENCE_ALREADY_TERMINAL_AFTER_FU2",
         "next_outreach_allowed_at": "2026-09-29T08:48:42+02:00"
+      },
+      {
+        "contact_id": "BANK-255",
+        "name": "Dimitri Ghattas",
+        "channel": "gmail",
+        "event_type": "HUMAN_REPLY_UNFAVORABLE_NO_TEAM_VACANCY",
+        "received_at": "2026-09-24T11:45:39+02:00",
+        "message_id": "1a0d2ce771a1f05b",
+        "thread_id": "1a0ae5075a5cd69b",
+        "summary": "No opportunity matching the candidate's profile and skills is available in the contact's direction.",
+        "manual_reply_after_event": false,
+        "sequence_effect": "CLOSED_ALL_AUTOMATIC_FOLLOWUPS_BOTH_CHANNELS",
+        "terminal_personalized_reply_queued": true,
+        "terminal_reply_variant": "NO_TEAM_VACANCY",
+        "terminal_reply_idempotency_key": "BANK-255|email|terminal_personalized_reply|1a0ae5075a5cd69b"
       }
     ],
-    "last_reply_reconciled_at": "2026-09-24T08:52:30+02:00",
+    "last_reply_reconciled_at": "2026-09-24T12:05:12+02:00",
     "batch_1230": {
       "checked_at": "2026-09-21T13:13:08+02:00",
       "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
@@ -6041,6 +6056,20 @@
         "courtesy_sent": false,
         "courtesy_block_reason": null,
         "manual_request_followup_queued": false
+      },
+      {
+        "contact_id": "BANK-255",
+        "classification": "HUMAN_REPLY_UNFAVORABLE_NO_TEAM_VACANCY",
+        "source_message_id": "1a0d2ce771a1f05b",
+        "thread_id": "1a0ae5075a5cd69b",
+        "stopped_at": "2026-09-24T12:05:12+02:00",
+        "next_followup_at": null,
+        "email_followups_closed": true,
+        "linkedin_followups_closed": true,
+        "terminal_personalized_reply_queued": true,
+        "terminal_reply_variant": "NO_TEAM_VACANCY",
+        "terminal_personalized_reply_sent": false,
+        "manual_request_followup_queued": false
       }
     ],
     "outlook_classifier_2026_09_22_1334": {
@@ -6251,6 +6280,17 @@
         "sent_message_id": "1a0d22b323649ac2",
         "sent_folder_confirmed": true,
         "recipient_guard": "PASSED_VERIFIED_EXTERNAL_PROSPECT"
+      }
+    ],
+    "terminal_personalized_reply_queue_2026_09_24_classifier": [
+      {
+        "contact_id": "BANK-255",
+        "status": "PENDING",
+        "recipient": "dimitri.ghattas@bpce.fr",
+        "thread_id": "1a0ae5075a5cd69b",
+        "source_message_id": "1a0d2ce771a1f05b",
+        "variant": "NO_TEAM_VACANCY",
+        "idempotency_key": "BANK-255|email|terminal_personalized_reply|1a0ae5075a5cd69b"
       }
     ]
   }
