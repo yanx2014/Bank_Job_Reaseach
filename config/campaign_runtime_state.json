@@ -57123,7 +57123,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-25T00:31:30+02:00",
+  "updated_at": "2026-09-25T04:32:10+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -61368,8 +61368,8 @@
     "external_action_taken": false
   },
   "linkedin_control_last": {
-    "checked_at": "2026-09-25T00:31:30+02:00",
-    "slot": "00:30_PERIODIC_CONTROL_STRICT_NO_SEND",
+    "checked_at": "2026-09-25T04:32:10+02:00",
+    "slot": "04:30_PERIODIC_CONTROL_STRICT_NO_SEND",
     "actual_mode": "PERIODIC_REPLY_ACCEPTANCE_CONTROL_STRICT_NO_SEND",
     "authenticated": true,
     "provider_read_performed": true,
@@ -61786,6 +61786,29 @@
     {
       "checked_at": "2026-09-25T00:31:30+02:00",
       "slot": "00:30",
+      "authenticated": true,
+      "inbox_read": true,
+      "unread_filter_checked": true,
+      "unread_campaign_replies": 0,
+      "new_campaign_human_replies": 0,
+      "new_campaign_acceptances": 0,
+      "outside_campaign_human_messages_new": 0,
+      "outside_campaign_event_unchanged": "GUILLAUME_TOURNIAIRE_ALREADY_NOTIFIED",
+      "recent_connection_latest_date": "2026-09-23",
+      "latest_in_registry_connection_unchanged": "BANK-296",
+      "courtesies_sent": 0,
+      "outreach_sent": 0,
+      "ooo_no_return_date_stops_active": [
+        "BANK-317",
+        "BANK-378",
+        "BANK-134",
+        "BANK-205"
+      ],
+      "result": "NO_NEW_LINKEDIN_CAMPAIGN_EVENT_STRICT_NO_SEND"
+    },
+    {
+      "checked_at": "2026-09-25T04:32:10+02:00",
+      "slot": "04:30",
       "authenticated": true,
       "inbox_read": true,
       "unread_filter_checked": true,
