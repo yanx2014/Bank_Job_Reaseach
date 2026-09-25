@@ -10,6 +10,11 @@ class BrowserPolicy:
     user_data_dir: str
     allowed_origins: tuple[str, ...]
     allowed_host_suffixes: tuple[str, ...]
+    runtime_engine: str = "seleniumbase_playwright"
+    headed_by_default: bool = True
+    manual_captcha_timeout_seconds: int = 1800
+    captcha_poll_interval_seconds: float = 2.0
+    notify_on_captcha: bool = True
     timeout_ms: int = 30000
     close_runtime_on_exit: bool = True
 
@@ -22,6 +27,15 @@ class BrowserPolicy:
             allowed_host_suffixes=tuple(
                 str(item) for item in payload["allowed_host_suffixes"]
             ),
+            runtime_engine=str(payload.get("runtime_engine", "seleniumbase_playwright")),
+            headed_by_default=bool(payload.get("headed_by_default", True)),
+            manual_captcha_timeout_seconds=int(
+                payload.get("manual_captcha_timeout_seconds", 1800)
+            ),
+            captcha_poll_interval_seconds=float(
+                payload.get("captcha_poll_interval_seconds", 2.0)
+            ),
+            notify_on_captcha=bool(payload.get("notify_on_captcha", True)),
             timeout_ms=int(payload.get("timeout_ms", 30000)),
             close_runtime_on_exit=bool(payload.get("close_runtime_on_exit", True)),
         )
