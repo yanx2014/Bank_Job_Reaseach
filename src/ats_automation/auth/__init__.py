@@ -16,6 +16,7 @@ from .outlook_graph import (
 )
 from .playwright_sink import PlaywrightSecretInputSink, SecureInputError
 from .service import SecureAuthError, SecureAuthService
+from .username_policy import UsernamePolicy
 
 __all__ = [
     "AccessTokenProvider",
@@ -35,4 +36,5 @@ __all__ = [
     "SecureInputError",
     "VerificationRequest",
     "VerificationResolver",
+    "UsernamePolicy",
 ]
