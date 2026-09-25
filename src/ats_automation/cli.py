@@ -14,10 +14,13 @@ from .browser import (
     BrowserPreparationError,
     BrowserPreparationService,
     BrowserPreparationStatus,
+    CaptchaNotice,
     OriginPolicy,
     PlaywrightRuntime,
     PlaywrightUnavailableError,
+    notify_manual_captcha,
     reconcile_page,
+    wait_for_manual_captcha,
 )
 from .auth import (
     AuthPolicy,
@@ -325,8 +328,9 @@ def run(args: argparse.Namespace) -> int:
         policy = BrowserPolicy.from_file(args.browser_policy)
         runtime = PlaywrightRuntime.launch(
             user_data_dir=policy.user_data_dir,
-            headless=not args.headed,
+            headless=not (args.headed or policy.headed_by_default),
             timeout_ms=policy.timeout_ms,
+            runtime_engine=policy.runtime_engine,
         )
         try:
             page = runtime.active_page()
@@ -350,6 +354,19 @@ def run(args: argparse.Namespace) -> int:
             cv_path = _cv_path(args.application_language, args.cv_path)
             if args.command == "browser-inspect":
                 challenge = page.challenge_category()
+                if challenge == "captcha":
+                    notice = CaptchaNotice.from_page(
+                        job_key="browser-inspection",
+                        ats_name=args.platform,
+                        page_url=page.url,
+                    )
+                    notify_manual_captcha(notice, desktop=policy.notify_on_captcha)
+                    cleared = wait_for_manual_captcha(
+                        runtime.active_native_page(),
+                        timeout_seconds=policy.manual_captcha_timeout_seconds,
+                        poll_interval_seconds=policy.captcha_poll_interval_seconds,
+                    )
+                    challenge = page.challenge_category() if cleared else "captcha"
                 if challenge:
                     print(
                         json.dumps(
@@ -373,9 +390,8 @@ def run(args: argparse.Namespace) -> int:
             answers = json.loads(Path(args.answers).read_text(encoding="utf-8"))
             if not isinstance(answers, dict):
                 raise BrowserPreparationError("browser answers must be a JSON object")
-            preparation = BrowserPreparationService(
-                service.database, origin_policy
-            ).prepare(
+            preparation_service = BrowserPreparationService(service.database, origin_policy)
+            preparation = preparation_service.prepare(
                 job_key=args.job_key,
                 page=page,
                 platform=args.platform,
@@ -384,6 +400,30 @@ def run(args: argparse.Namespace) -> int:
                 cv_path=cv_path,
                 candidate_email=args.candidate_email,
             )
+            if (
+                preparation.status is BrowserPreparationStatus.CHALLENGE_REQUIRED
+                and preparation.challenge_category == "captcha"
+            ):
+                notice = CaptchaNotice.from_page(
+                    job_key=args.job_key,
+                    ats_name=args.platform,
+                    page_url=page.url,
+                )
+                notify_manual_captcha(notice, desktop=policy.notify_on_captcha)
+                if wait_for_manual_captcha(
+                    runtime.active_native_page(),
+                    timeout_seconds=policy.manual_captcha_timeout_seconds,
+                    poll_interval_seconds=policy.captcha_poll_interval_seconds,
+                ):
+                    preparation = preparation_service.prepare(
+                        job_key=args.job_key,
+                        page=page,
+                        platform=args.platform,
+                        answers=answers,
+                        application_language=args.application_language,
+                        cv_path=cv_path,
+                        candidate_email=args.candidate_email,
+                    )
             print(json.dumps(preparation.as_dict(), ensure_ascii=False, indent=2))
             return {
                 BrowserPreparationStatus.PREPARED: 0,
@@ -472,8 +512,9 @@ def run(args: argparse.Namespace) -> int:
         auth_policy = AuthPolicy.from_file(args.auth_policy)
         runtime = PlaywrightRuntime.launch(
             user_data_dir=browser_policy.user_data_dir,
-            headless=not args.headed,
+            headless=not (args.headed or browser_policy.headed_by_default),
             timeout_ms=browser_policy.timeout_ms,
+            runtime_engine=browser_policy.runtime_engine,
         )
         try:
             native_page = runtime.active_native_page()
