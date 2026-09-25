@@ -33038,7 +33038,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-25T05:24:52+02:00",
+    "checked_at": "2026-09-25T06:15:56+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
@@ -34685,7 +34685,7 @@
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-25T05:24:52+02:00",
+    "checked_at": "2026-09-25T06:15:56+02:00",
     "cursor_received_at": "2026-09-24T16:21:23Z",
     "messages_after_cursor": 0,
     "human_replies": 0,
@@ -35652,7 +35652,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-25T05:24:52+02:00",
+    "checked_at": "2026-09-25T06:15:56+02:00",
     "classification_and_queue_only": true,
     "distinct_sent_cursor_initialized": true,
     "external_messages_sent": 0,
@@ -35667,7 +35667,7 @@
     "provider_rows_returned": 1,
     "provider_page_crossed_previous_cursor": true,
     "result": "NO_NEW_SENT_MESSAGES_AFTER_DISTINCT_SENT_CURSOR_INCLUSIVE_QUARANTINED_DUPLICATE_IGNORED",
-    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260925052452"
+    "trace_id": "OUTLOOK_SENT_RECONCILIATION_20260925061556"
   },
   "pending_email2_fallbacks": [
     {
@@ -61358,7 +61358,7 @@
   },
   "outlook_recipient_guard_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-25T05:24:52+02:00",
+    "run_at": "2026-09-25T06:15:56+02:00",
     "new_inbox_messages_after_cursor": 0,
     "new_sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 1,
