@@ -42816,7 +42816,7 @@
       "sequence_step": "follow_up_2",
       "source_message_id": "1a0b3471dbcc6783",
       "source_sent_at": "2026-09-18T08:49:37+02:00",
-      "status": "SUSPENDED_AUTOMATIC_ABSENCE",
+      "status": "RESERVED",
       "template_source": "templates/follow_up_messages.md#Email — relance 2",
       "thread_id": "1a0a046e6d6abf6a",
       "variable2": "Antoine",
@@ -42826,12 +42826,24 @@
       "schedule_basis": "FOLLOWUP_EXECUTION_2026_09_17_TWO_BUSINESS_DAYS_AFTER_REAL_FU1_SAME_LOCAL_TIME",
       "discovered_at": "2026-09-18T08:49:40+02:00",
       "provider_reconciliation": {
-        "checked_at": "2026-09-18T08:54:34+02:00",
-        "human_reply_found": false,
-        "original_send_confirmed_in_state": true,
-        "sent_folder_recheck_required_before_send": true,
-        "automatic_absence_found": true,
-        "automatic_absence_message_id": "1a0b3474bdc5a720"
+        "checked_at": "2026-09-25T14:40:49+02:00",
+        "gmail_thread_messages": 2,
+        "gmail_sent_source_confirmed": true,
+        "gmail_later_followup_found": false,
+        "gmail_human_reply_found": false,
+        "gmail_automatic_absence_found": true,
+        "automatic_absence_message_id": "1a0b3474bdc5a720",
+        "automatic_absence_until_inclusive": "2026-09-22",
+        "computed_return_date": "2026-09-23",
+        "next_outreach_allowed_at": "2026-09-25T08:49:37+02:00",
+        "ooo_gate_passed": true,
+        "outlook_cross_box_matches": 0,
+        "linkedin_sequence_associated": false,
+        "registry_external_recipient_verified": true,
+        "recipient_self_address_guard_passed": true,
+        "exact_thread_verified": true,
+        "subject_verified": true,
+        "cc_bcc_empty_required": true
       },
       "registry_validation": {
         "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
@@ -42844,8 +42856,12 @@
       "followups_resume_on": "2026-09-25",
       "suspension_source_message_id": "1a0b3474bdc5a720",
       "suspension_recorded_at": "2026-09-18T08:54:34+02:00",
-      "last_revalidated_at": "2026-09-18T11:45:38+02:00",
-      "next_eligible_batch_at": "2026-09-25T12:30:00+02:00"
+      "last_revalidated_at": "2026-09-25T14:40:49+02:00",
+      "next_eligible_batch_at": "2026-09-25T12:30:00+02:00",
+      "pre_reservation_status": "SUSPENDED_AUTOMATIC_ABSENCE",
+      "reserved_at": "2026-09-25T14:40:49+02:00",
+      "batch_id": "EMAIL_FOLLOWUPS_20260925_FINAL_1430",
+      "lease_expires_at": null
     },
     {
       "channel": "gmail",
@@ -57305,7 +57321,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-25T14:34:35+02:00",
+  "updated_at": "2026-09-25T14:40:49+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -60864,7 +60880,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-25T14:34:35+02:00",
+  "last_updated_at": "2026-09-25T14:40:49+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -60973,16 +60989,18 @@
     }
   },
   "email_followup_batch_active": {
-    "batch_id": "EMAIL_FOLLOWUPS_20260925_0830",
-    "started_at": "2026-09-25T08:36:54+02:00",
-    "completed_at": "2026-09-25T08:36:54+02:00",
-    "slot": "08:30",
+    "batch_id": "EMAIL_FOLLOWUPS_20260925_FINAL_1430",
+    "started_at": "2026-09-25T14:40:49+02:00",
+    "completed_at": null,
+    "slot": "14:30_FINAL",
     "timezone": "Europe/Paris",
-    "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
-    "batch_capacity": 50,
-    "reserved_count": 0,
+    "status": "IN_PROGRESS_RESERVED",
+    "batch_capacity": 100,
+    "reserved_count": 1,
     "confirmed_count": 0,
-    "candidate_keys": [],
+    "candidate_keys": [
+      "BANK-146|gmail|follow_up_2|1a0a046e6d6abf6a|antoine.delestre@natixis.com"
+    ],
     "results": [],
     "external_messages_sent": 0,
     "refusal_thank_you_confirmed": 0,
@@ -60995,38 +61013,27 @@
     "gmail_confirmed": 0,
     "outlook_confirmed": 0,
     "initial_emails_sent": 0,
-    "eligible_due_stock_remaining": 0,
-    "batch_capacity_deficit": 50,
+    "eligible_due_stock_remaining": 1,
+    "batch_capacity_deficit": 99,
     "daily_functional_confirmed": 0,
     "daily_capacity_remaining": 100,
-    "recipient_guard_passed_count": 0,
+    "recipient_guard_passed_count": 1,
     "self_recipient_send_attempts": 0,
     "outlook_actions_sent": 0,
     "outlook_actions_blocked": 95,
     "registry_unique_contacts_covered": 500,
     "registry_coverage_gate": "PASSED_500_UNIQUE_BANK_IDS",
     "provider_revalidation": {
-      "gmail_pages_examined": 2,
-      "gmail_new_campaign_messages": 0,
-      "outlook_inbox_pages_examined": 1,
-      "outlook_sent_pages_examined": 1,
-      "outlook_new_campaign_messages": 0,
-      "outlook_new_outside_campaign_messages": 1,
-      "outlook_inclusive_quarantined_self_duplicate_ignored": 1,
-      "checked_at": "2026-09-25T08:36:54+02:00"
+      "gmail_exact_contact_search_complete": true,
+      "gmail_thread_complete": true,
+      "gmail_human_reply_found": false,
+      "gmail_auto_absence_until": "2026-09-22",
+      "outlook_cross_box_matches": 0,
+      "linkedin_sequence_associated": false,
+      "checked_at": "2026-09-25T14:40:49+02:00"
     },
     "policy_amendment": "FOLLOWUP_TERMINAL_REPLY_VARIANTS_2026_09_24_OVER_FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21",
-    "next_authorized_batch": "2026-09-25T12:30:00+02:00",
-    "upcoming_due_actions": [
-      {
-        "contact_id": "BANK-146",
-        "channel": "gmail",
-        "sequence_step": "follow_up_2",
-        "deferred_until": "2026-09-25T08:49:37+02:00",
-        "next_eligible_batch_at": "2026-09-25T12:30:00+02:00",
-        "status": "SUSPENDED_AUTOMATIC_ABSENCE"
-      }
-    ],
+    "next_authorized_batch": null,
     "blockers_preserved": {
       "outlook_reply_routing_incident": 74,
       "outlook_self_recipient_guard": 21,
