@@ -39,11 +39,25 @@ An ATS account registry may contain only:
 
 ## Operational behavior
 
+- For each exact ATS origin, first search 1Password for an existing credential associated with that origin.
+- If no credential exists, check whether an account already uses `yann.brou222@outlook.com`.
+- If the account exists, request an origin-bound password-reset approval, retrieve the expected reset link or code through the restricted Outlook broker, generate a unique strong password with 1Password, complete the reset and update the 1Password item.
+- If no account exists, request account-creation approval, register with `yann.brou222@outlook.com`, generate a unique strong password with 1Password, save the exact ATS website address and credential in 1Password, and complete email verification through the same mailbox.
+- When a username is required, try exactly `yannebrou`, `yannebrou_`, `yannebrou__`, then `yannebrou___`, in that order. If all four are unavailable, stop and notify the user. Never invent another username.
 - If an account exists, do not create a duplicate. Start the sign-in flow and use recovery only when authentication fails for a known account.
 - Request a reset email at most once per recovery attempt; reconcile mailbox and ATS state before retrying.
-- Never generate a new password in model-visible output. Generation and storage belong inside the password manager.
+- Never generate a new password in model-visible output. Strong-password generation and storage belong inside 1Password.
 - Never submit a form from an ambiguous page state. Confirm the ATS receipt before recording `submitted`.
 - Close completed ATS and offer tabs to limit memory and session exposure.
+
+## CAPTCHA behavior
+
+- A detected CAPTCHA is a high-priority blocking event.
+- Keep the headed browser session and persistent Phase 5 profile open while waiting.
+- Save only a secret-free checkpoint and notify the user with the ATS name and job key.
+- Wait for manual completion, verify that the CAPTCHA is no longer present, then resume from the checkpoint.
+- Do not call SeleniumBase CAPTCHA-solving helpers, click CAPTCHA controls automatically or use a solver service.
+- Any future solver must be a separately approved integration and disabled by default.
 
 ## Developer mode boundary
 
