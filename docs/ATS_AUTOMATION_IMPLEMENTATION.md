@@ -2,11 +2,23 @@
 
 ## Current milestone
 
-Phases 1 through 4 are implemented as a Python 3.12 package. The system now has
+Phases 1 through 4 are implemented as a Python 3.12 package. Phase 5 browser
+hardening is now implemented for local validation. The system has
 a persistent workflow model, deterministic qualification, duplicate-aware
 preflight checks and a Playwright browser-preparation runtime. Password-manager,
 an origin-scoped credential broker, restricted Outlook verification broker and
 safe ChatGPT MCP control plane. Live provider enrollment and ATS pilots remain.
+
+Phase 5 browser hardening adds:
+
+- SeleniumBase `sb_cdp` browser startup with synchronous Playwright attached over CDP;
+- a dedicated persistent headed browser profile for manual challenge handoff;
+- CAPTCHA detection across the main document and child frames;
+- high-priority, secret-free terminal and Windows notifications;
+- a 30-minute manual CAPTCHA wait followed by detection-based resume;
+- an explicit prohibition on automatic CAPTCHA solving or challenge clicking; and
+- the exact username sequence `yannebrou`, `yannebrou_`, `yannebrou__`,
+  `yannebrou___`, followed by stop-and-notify.
 
 Implemented capabilities:
 
