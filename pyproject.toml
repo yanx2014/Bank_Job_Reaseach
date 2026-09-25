@@ -10,11 +10,12 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.optional-dependencies]
-browser = ["playwright>=1.49,<2"]
+browser = ["playwright>=1.49,<2", "seleniumbase>=4.45,<5"]
 auth = ["msal>=1.31,<2", "keyring>=25,<26"]
 mcp = ["mcp>=1.13,<2"]
 phase4 = [
   "playwright>=1.49,<2",
+  "seleniumbase>=4.45,<5",
   "msal>=1.31,<2",
   "keyring>=25,<26",
   "mcp>=1.13,<2",
