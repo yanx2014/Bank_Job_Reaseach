@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-25T14:34:35+02:00",
+  "as_of": "2026-09-25T14:43:29+02:00",
   "reconciliation_status": "LINKEDIN_2026_09_25_14_30_FINAL_BATCH_REVALIDATED_AWAITING_CONFIRMATION_DEFERRED_TO_NEXT_DAY",
   "linkedin": {
     "due_fu1": [
@@ -5927,8 +5927,8 @@
     "persisted_sent_confirmed_count": 227,
     "persisted_overdue_deferred_count": 0,
     "unresolved_count": 0,
-    "reconciliation_status": "2026_09_25_08_30_FULL_STATIC_AND_PROVIDER_DELTA_RECONCILIATION_NO_DUE_ADMISSIBLE_ACTION",
-    "next_authorized_batch": "2026-09-25T12:30:00+02:00",
+    "reconciliation_status": "2026_09_25_14_30_FINAL_BATCH_BANK_146_FU2_SENT_CONFIRMED_ELIGIBLE_STOCK_EXHAUSTED",
+    "next_authorized_batch": "2026-09-28T08:30:00+02:00",
     "reply_events": [
       {
         "contact_id": "BANK-042",
@@ -6171,7 +6171,7 @@
       "self_recipients_sent": 0,
       "outlook_gate": "BLOCKED",
       "checked_at": "2026-09-21T13:13:08+02:00",
-      "last_checked_at": "2026-09-25T08:36:54+02:00",
+      "last_checked_at": "2026-09-25T14:43:29+02:00",
       "self_addresses_blocked": [
         "yannebrou@gmail.com",
         "yann.brou222@outlook.com"
@@ -6718,6 +6718,39 @@
         }
       ],
       "next_authorized_batch": "2026-09-25T12:30:00+02:00"
+    },
+    "batch_1430_2026_09_25": {
+      "batch_id": "EMAIL_FOLLOWUPS_20260925_FINAL_1430",
+      "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED",
+      "started_at": "2026-09-25T14:40:49+02:00",
+      "completed_at": "2026-09-25T14:43:29+02:00",
+      "confirmed_total": 1,
+      "gmail_confirmed": 1,
+      "outlook_confirmed": 0,
+      "refusal_thank_you_confirmed": 0,
+      "terminal_personalized_reply_confirmed": 0,
+      "follow_up_1_confirmed": 0,
+      "follow_up_2_confirmed": 1,
+      "manual_request_followups_confirmed": 0,
+      "functional_outreach_confirmed": 1,
+      "courtesy_outside_quota_confirmed": 0,
+      "daily_functional_confirmed": 1,
+      "daily_capacity_remaining": 99,
+      "eligible_due_stock_remaining": 0,
+      "batch_capacity_deficit": 99,
+      "recipient_external_verified_confirmed": 1,
+      "self_recipient_send_attempts": 0,
+      "outlook_actions_sent": 0,
+      "outlook_actions_blocked": 95,
+      "registry_unique_contacts_covered": 500,
+      "completed_contact_ids": [
+        "BANK-146"
+      ],
+      "confirmed_message_ids": [
+        "1a0d89797fb81569"
+      ],
+      "ooo_gate": "DATED_ABSENCE_UNTIL_2026_09_22_RETURN_2026_09_23_PLUS_2_BUSINESS_DAYS_PASSED",
+      "next_authorized_batch": "2026-09-28T08:30:00+02:00"
     }
   }
 }
