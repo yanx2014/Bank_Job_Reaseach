@@ -180,14 +180,14 @@
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z"
   },
   "daily_closure_last": {
-    "checked_at": "2026-09-25T16:46:52+02:00",
+    "checked_at": "2026-09-26T16:42:23+02:00",
     "window": {
-      "date": "2026-09-25",
+      "date": "2026-09-26",
       "timezone": "Europe/Paris",
-      "start": "2026-09-25T00:00:00+02:00",
-      "end": "2026-09-25T16:46:52+02:00"
+      "start": "2026-09-26T00:00:00+02:00",
+      "end": "2026-09-26T16:42:23+02:00"
     },
-    "result": "RECONCILED_GMAIL_ONE_FU2_MATCHED_OUTLOOK_NO_CAMPAIGN_SEND_LINKEDIN_NO_NEW_EVENT_EIGHT_INVITATIONS_POLICY_HELD_NO_ORPHAN_LOCKS_NO_EXTERNAL_ACTION_BY_CLOSURE",
+    "result": "RECONCILED_WEEKEND_NO_EMAIL_OR_LINKEDIN_CAMPAIGN_SEND_NO_NEW_CAMPAIGN_RETURN_NO_ORPHAN_LOCKS_NO_DUPLICATES_NO_EXTERNAL_ACTION_BY_CLOSURE",
     "policy_version": "CURRENT_MAIN",
     "policy_sha": "e05492ce080a5de7b04bf846e4d547cd7b633bdc",
     "policy_resolution": {
@@ -215,11 +215,11 @@
     },
     "provider_github_reconciliation": {
       "gmail": {
-        "inbox_messages_today": 37,
-        "sent_messages_today": 1,
-        "functional_followups_confirmed": 1,
+        "inbox_messages_today": 30,
+        "sent_messages_today": 0,
+        "functional_followups_confirmed": 0,
         "follow_up_1_confirmed": 0,
-        "follow_up_2_confirmed": 1,
+        "follow_up_2_confirmed": 0,
         "refusal_thank_you_confirmed": 0,
         "terminal_personalized_reply_confirmed": 0,
         "initial_emails_confirmed": 0,
@@ -227,11 +227,11 @@
         "permanent_bounces_today": 0,
         "temporary_bounces_today": 0,
         "automatic_absences_today": 0,
-        "outside_campaign_inbox_today": 37,
-        "provider_and_github_status": "MATCHED_EXACT_SENT_MESSAGE_ID_THREAD_RECIPIENT_AND_TIMESTAMP"
+        "outside_campaign_inbox_today": 30,
+        "provider_and_github_status": "MATCHED_NO_CAMPAIGN_EVENT"
       },
       "outlook": {
-        "inbox_messages_today": 3,
+        "inbox_messages_today": 2,
         "sent_messages_today": 0,
         "functional_followups_confirmed": 0,
         "refusal_thank_you_confirmed": 0,
@@ -240,12 +240,14 @@
         "permanent_bounces_today": 0,
         "temporary_bounces_today": 0,
         "automatic_absences_today": 0,
-        "outside_campaign_today": 3,
+        "outside_campaign_today": 2,
         "provider_and_github_status": "MATCHED_NO_CAMPAIGN_EVENT"
       },
       "linkedin": {
-        "last_provider_evidence_at": "2026-09-25T16:29:24+02:00",
-        "provider_scope": "AUTHENTICATED_GENERAL_INBOX_UNREAD_RECENT_CONNECTIONS_AND_CURRENT_ACTION_STOCK_READ_DYNAMIC_500_RECONCILIATION_PARTIAL",
+        "last_provider_evidence_at": "2026-09-26T16:42:23+02:00",
+        "provider_scope": "AUTHENTICATED_RECENT_CONNECTIONS_MESSAGING_NOTIFICATIONS_AND_SENT_INVITATIONS_READ_ONLY_CONTROL",
+        "newest_connection_displayed": "Yosr Moumen — 2026-09-23",
+        "global_pending_sent_invitations_displayed": 258,
         "new_human_replies": 0,
         "new_in_registry_acceptances": 0,
         "confirmed_messages_today": 0,
@@ -253,25 +255,9 @@
         "carried_forward_messages": 13,
         "carried_forward_invitations": 8,
         "carried_forward_invitation_disposition": "HELD_NO_NEW_INVITATIONS_AFTER_2026_09_17",
-        "status": "PARTIAL_RECONCILIATION_CURRENT_ACTION_STOCK_REVALIDATED_NO_EXTERNAL_ACTION_CONFIRMED"
+        "status": "PARTIAL_RECONCILIATION_LIVE_RECENT_CONNECTIONS_AND_ACTION_STOCK_REVALIDATED_NO_EXTERNAL_ACTION_CONFIRMED"
       },
       "discrepancies": [
-        {
-          "type": "LINKEDIN_INVITATION_POLICY_PROJECTION_MISMATCH_CORRECTED",
-          "channel": "linkedin",
-          "count": 8,
-          "contact_ids": [
-            "BANK-295",
-            "BANK-314",
-            "BANK-331",
-            "BANK-337",
-            "BANK-343",
-            "BANK-352",
-            "BANK-358",
-            "BANK-362"
-          ],
-          "effect": "All eight invitations changed from deferred/sendable projection to HELD_NO_NEW_INVITATIONS_AFTER_2026_09_17; no invitation was sent."
-        },
         {
           "type": "STANDING_OUTLOOK_REPLY_ROUTING_INCIDENT",
           "channel": "outlook",
@@ -285,7 +271,14 @@
           "channel": "linkedin",
           "carried_forward_messages": 13,
           "held_invitations": 8,
-          "effect": "No LinkedIn action counted; message action-time confirmation remains required and invitations are policy-held."
+          "effect": "Live recent connections, messaging, notifications and sent invitations were checked; no new campaign event was observed, while action-time thread confirmation remains required for any future message."
+        },
+        {
+          "type": "RECIPIENT_ADDRESS_MISMATCH_REVIEW_REQUIRED",
+          "channel": "email",
+          "contact_id": "BANK-063",
+          "count": 1,
+          "effect": "No courtesy or terminal reply may be sent until the recipient identity mismatch is resolved."
         }
       ],
       "unresolved_day_level_provider_github_mismatch_count": 0
@@ -300,14 +293,12 @@
         "email_2_fallback": 0
       },
       "followups": {
-        "gmail": 1,
+        "gmail": 0,
         "outlook": 0,
-        "total": 1,
+        "total": 0,
         "fu1": 0,
-        "fu2": 1,
-        "contact_ids": [
-          "BANK-146"
-        ]
+        "fu2": 0,
+        "contact_ids": []
       },
       "refusal_thank_you": {
         "gmail": 0,
@@ -412,12 +403,22 @@
           "DEFERRED_LINKEDIN_THREAD_INACCESSIBLE": 2,
           "CANCELLED_EMAIL2_PERMANENT_BOUNCE": 1,
           "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT": 74,
-          "SUSPENDED_AUTOMATIC_ABSENCE": 1,
           "CANCELLED_HUMAN_REPLY": 6,
+          "SUSPENDED_AUTOMATIC_ABSENCE": 1,
           "STOPPED_HUMAN_REPLY": 5,
           "RECIPIENT_SELF_ADDRESS_GUARD": 21,
           "OOO_NO_RETURN_DATE_STOPPED": 1,
           "CANCELLED_PERMANENT_BOUNCE": 2
+        },
+        "eligible_due_remaining": 0
+      },
+      "email2_fallbacks": {
+        "status_counts": {
+          "EMAIL2_HARD_BOUNCE_CONFIRMED": 23,
+          "SENT_CONFIRMED": 4,
+          "PERMANENTLY_INVALID": 2,
+          "REVIEW_REQUIRED": 3,
+          "REVIEW_REQUIRED_EMAIL2_NOT_AVAILABLE": 2
         },
         "eligible_due_remaining": 0
       },
@@ -440,6 +441,11 @@
         "messages_status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
         "invitations_status": "HELD_NO_NEW_INVITATIONS_AFTER_2026_09_17"
       },
+      "linkedin_provider_observation": {
+        "global_pending_sent_invitations": 258,
+        "newest_connection_date": "2026-09-23",
+        "new_campaign_acceptances_today": 0
+      },
       "outlook_blocked": {
         "recipient_self_address_guard": 21,
         "routing_incident": 74,
@@ -457,25 +463,59 @@
       "status": "PASSED_WITH_EIGHT_INVITATIONS_POLICY_HELD_AND_PARTIAL_LINKEDIN_FULL_POPULATION_SCOPE"
     },
     "evidence": {
-      "gmail_confirmed_message_ids": [
-        "1a0d89797fb81569"
+      "gmail_inbox_message_ids": [
+        "1a0de168b2aa65a0",
+        "1a0de0450b0952b2",
+        "1a0ddccba83a597b",
+        "1a0ddb8267e033bf",
+        "1a0dd9adccc7904c",
+        "1a0dd995ba4c12f4",
+        "1a0dd979faeddff8",
+        "1a0dd96743d60922",
+        "1a0dd6b5f68fbc37",
+        "1a0dd2b751b7ffa2",
+        "1a0dd14a460dab1a",
+        "1a0dd030200bfd46",
+        "1a0dd000ad338903",
+        "1a0dcedd6b30aaaf",
+        "1a0dcc39d68d8359",
+        "1a0dc9fc9b82eb9d",
+        "1a0dc9d0ed720ae5",
+        "1a0dc97a20aaf709",
+        "1a0dc8a8454b67b5",
+        "1a0dc758d96bf7ab",
+        "1a0dc61e3ec14398",
+        "1a0dc546557463bd",
+        "1a0dc3a4205ac789",
+        "1a0dc1f3f9ba9d76",
+        "1a0dc1e42eb717c9",
+        "1a0dc1a0872ebda0",
+        "1a0db802b49400e2",
+        "1a0dafdcaf800936",
+        "1a0dada10ff15857",
+        "1a0daa4b0a187aa0"
       ],
-      "gmail_confirmed_thread_ids": [
-        "1a0a046e6d6abf6a"
-      ],
+      "gmail_sent_today": 0,
       "outlook_inbox_message_ids": [
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0PwAAAA==",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0QAAAAA==",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0QQAAAA=="
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0QwAAAA==",
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0RAAAAA=="
       ],
       "outlook_sent_today": 0,
-      "linkedin_last_live_control_at": "2026-09-25T16:29:24+02:00",
-      "projection_as_of": "2026-09-25T16:29:24+02:00"
+      "linkedin_last_live_control_at": "2026-09-26T16:42:23+02:00",
+      "linkedin_live_pages": [
+        "MESSAGING",
+        "NOTIFICATIONS",
+        "SENT_INVITATIONS",
+        "RECENT_CONNECTIONS"
+      ],
+      "linkedin_newest_connection_displayed": "Yosr Moumen — Connexion le 23 septembre 2026",
+      "linkedin_pending_sent_invitations_displayed": 258,
+      "projection_as_of": "2026-09-26T14:31:32+02:00"
     }
   },
   "daily_reconciliation_last": {
-    "checked_at": "2026-09-25T16:46:52+02:00",
-    "date": "2026-09-25",
+    "checked_at": "2026-09-26T16:42:23+02:00",
+    "date": "2026-09-26",
     "timezone": "Europe/Paris",
     "unique_contacts_approached": 499,
     "contacts_remaining": 1,
@@ -484,7 +524,7 @@
     ],
     "gmail_initial_sent_today": 0,
     "outlook_initial_sent_today": 0,
-    "email_followups_sent_gmail": 1,
+    "email_followups_sent_gmail": 0,
     "email_followups_sent_outlook": 0,
     "refusal_or_terminal_replies_sent_gmail": 0,
     "human_replies_email_gmail": 0,
@@ -57939,7 +57979,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-26T16:33:31+02:00",
+  "updated_at": "2026-09-26T16:42:23+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -61515,7 +61555,7 @@
     "traceability_commit": "329a4891539804d54b986f61ac7496e0c647abe1",
     "notification_prepared_at": "2026-09-19T12:53:35+02:00"
   },
-  "last_updated_at": "2026-09-26T16:33:31+02:00",
+  "last_updated_at": "2026-09-26T16:42:23+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -62948,5 +62988,339 @@
     "orphan_reserved_locks": 0,
     "provider_github_unresolved_mismatches": 0,
     "external_actions_taken_by_closure": 0
+  },
+  "daily_closure_2026_09_26": {
+    "checked_at": "2026-09-26T16:42:23+02:00",
+    "window": {
+      "date": "2026-09-26",
+      "timezone": "Europe/Paris",
+      "start": "2026-09-26T00:00:00+02:00",
+      "end": "2026-09-26T16:42:23+02:00"
+    },
+    "result": "RECONCILED_WEEKEND_NO_EMAIL_OR_LINKEDIN_CAMPAIGN_SEND_NO_NEW_CAMPAIGN_RETURN_NO_ORPHAN_LOCKS_NO_DUPLICATES_NO_EXTERNAL_ACTION_BY_CLOSURE",
+    "policy_version": "CURRENT_MAIN",
+    "policy_sha": "e05492ce080a5de7b04bf846e4d547cd7b633bdc",
+    "policy_resolution": {
+      "new_initial_emails": "CLOSED_AFTER_2026_09_17",
+      "new_linkedin_invitations": "CLOSED_AFTER_2026_09_17",
+      "campaign_classifications_and_followups_end": "2026-09-30",
+      "outlook_self_recipient_incident": "QUARANTINE_21_MESSAGES_NOT_PROSPECT_DELIVERY",
+      "ooo_without_return_date": "OOO_NO_RETURN_DATE_STOP_2026_09_21"
+    },
+    "registry": {
+      "path": "data/contacts_bancaires.csv",
+      "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
+      "row_count": 500,
+      "unique_bank_ids": 500,
+      "coverage_status": "PASSED"
+    },
+    "campaign_population": {
+      "total": 500,
+      "unique_people_approached": 499,
+      "remaining_to_approach": 1,
+      "remaining_contact_ids": [
+        "BANK-446"
+      ],
+      "remaining_status": "PROVIDER_RESULT_UNKNOWN_DO_NOT_RESEND"
+    },
+    "provider_github_reconciliation": {
+      "gmail": {
+        "inbox_messages_today": 30,
+        "sent_messages_today": 0,
+        "functional_followups_confirmed": 0,
+        "follow_up_1_confirmed": 0,
+        "follow_up_2_confirmed": 0,
+        "refusal_thank_you_confirmed": 0,
+        "terminal_personalized_reply_confirmed": 0,
+        "initial_emails_confirmed": 0,
+        "campaign_human_replies_today": 0,
+        "permanent_bounces_today": 0,
+        "temporary_bounces_today": 0,
+        "automatic_absences_today": 0,
+        "outside_campaign_inbox_today": 30,
+        "provider_and_github_status": "MATCHED_NO_CAMPAIGN_EVENT"
+      },
+      "outlook": {
+        "inbox_messages_today": 2,
+        "sent_messages_today": 0,
+        "functional_followups_confirmed": 0,
+        "refusal_thank_you_confirmed": 0,
+        "initial_emails_confirmed": 0,
+        "campaign_human_replies_today": 0,
+        "permanent_bounces_today": 0,
+        "temporary_bounces_today": 0,
+        "automatic_absences_today": 0,
+        "outside_campaign_today": 2,
+        "provider_and_github_status": "MATCHED_NO_CAMPAIGN_EVENT"
+      },
+      "linkedin": {
+        "last_provider_evidence_at": "2026-09-26T16:42:23+02:00",
+        "provider_scope": "AUTHENTICATED_RECENT_CONNECTIONS_MESSAGING_NOTIFICATIONS_AND_SENT_INVITATIONS_READ_ONLY_CONTROL",
+        "newest_connection_displayed": "Yosr Moumen — 2026-09-23",
+        "global_pending_sent_invitations_displayed": 258,
+        "new_human_replies": 0,
+        "new_in_registry_acceptances": 0,
+        "confirmed_messages_today": 0,
+        "confirmed_invitations_today": 0,
+        "carried_forward_messages": 13,
+        "carried_forward_invitations": 8,
+        "carried_forward_invitation_disposition": "HELD_NO_NEW_INVITATIONS_AFTER_2026_09_17",
+        "status": "PARTIAL_RECONCILIATION_LIVE_RECENT_CONNECTIONS_AND_ACTION_STOCK_REVALIDATED_NO_EXTERNAL_ACTION_CONFIRMED"
+      },
+      "discrepancies": [
+        {
+          "type": "STANDING_OUTLOOK_REPLY_ROUTING_INCIDENT",
+          "channel": "outlook",
+          "quarantined_self_recipient_messages": 21,
+          "blocked_additional_actions": 74,
+          "total_blocked_actions": 95,
+          "effect": "No quarantined self-recipient message counted as prospect delivery and no Outlook follow-up retried."
+        },
+        {
+          "type": "LINKEDIN_PROVIDER_RECONCILIATION_PARTIAL",
+          "channel": "linkedin",
+          "carried_forward_messages": 13,
+          "held_invitations": 8,
+          "effect": "Live recent connections, messaging, notifications and sent invitations were checked; no new campaign event was observed, while action-time thread confirmation remains required for any future message."
+        },
+        {
+          "type": "RECIPIENT_ADDRESS_MISMATCH_REVIEW_REQUIRED",
+          "channel": "email",
+          "contact_id": "BANK-063",
+          "count": 1,
+          "effect": "No courtesy or terminal reply may be sent until the recipient identity mismatch is resolved."
+        }
+      ],
+      "unresolved_day_level_provider_github_mismatch_count": 0
+    },
+    "outbound_today": {
+      "initial_email": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0,
+        "email_1": 0,
+        "email_2_primary": 0,
+        "email_2_fallback": 0
+      },
+      "followups": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0,
+        "fu1": 0,
+        "fu2": 0,
+        "contact_ids": []
+      },
+      "refusal_thank_you": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
+      },
+      "terminal_personalized_reply": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
+      },
+      "manual_request_followups": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
+      },
+      "linkedin": {
+        "initial_messages": 0,
+        "followups_fu1": 0,
+        "followups_fu2": 0,
+        "invitations": 0
+      },
+      "external_actions_taken_by_closure": 0
+    },
+    "cumulative_email_state": {
+      "unique_initial_actions_confirmed": 332,
+      "unique_initial_contacts": 324,
+      "initial_actions_by_channel": {
+        "gmail": 189,
+        "outlook": 143
+      },
+      "initial_actions_by_step": {
+        "initial_email": 300,
+        "email2_primary": 24,
+        "email2_fallback": 8
+      },
+      "followups_confirmed": 303,
+      "followups_by_channel": {
+        "gmail": 251,
+        "outlook": 52
+      },
+      "followups_by_step": {
+        "follow_up_1": 184,
+        "follow_up_2": 119
+      },
+      "refusal_or_terminal_replies_confirmed": 16
+    },
+    "returns_today": {
+      "human_replies": {
+        "gmail": 0,
+        "outlook": 0,
+        "linkedin": 0,
+        "total": 0,
+        "contact_ids": []
+      },
+      "unfavorable_replies": {
+        "gmail": 0,
+        "outlook": 0,
+        "linkedin": 0,
+        "total": 0,
+        "contact_ids": []
+      },
+      "redirections": {
+        "gmail": 0,
+        "outlook": 0,
+        "linkedin": 0,
+        "total": 0
+      },
+      "permanent_bounces": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0,
+        "contact_ids": []
+      },
+      "temporary_bounces": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
+      },
+      "automatic_absences": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0,
+        "contact_ids": [],
+        "dated": 0,
+        "no_return_date": 0
+      }
+    },
+    "linkedin_today": {
+      "acceptances_confirmed_new": 0,
+      "acceptance_contact_ids": [],
+      "invitations_confirmed": 0,
+      "initial_messages_confirmed": 0,
+      "follow_up_1_confirmed": 0,
+      "follow_up_2_confirmed": 0,
+      "human_replies": 0
+    },
+    "queues": {
+      "email_followups": {
+        "status_counts": {
+          "SENT_CONFIRMED": 303,
+          "DEFERRED_LINKEDIN_THREAD_INACCESSIBLE": 2,
+          "CANCELLED_EMAIL2_PERMANENT_BOUNCE": 1,
+          "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT": 74,
+          "CANCELLED_HUMAN_REPLY": 6,
+          "SUSPENDED_AUTOMATIC_ABSENCE": 1,
+          "STOPPED_HUMAN_REPLY": 5,
+          "RECIPIENT_SELF_ADDRESS_GUARD": 21,
+          "OOO_NO_RETURN_DATE_STOPPED": 1,
+          "CANCELLED_PERMANENT_BOUNCE": 2
+        },
+        "eligible_due_remaining": 0
+      },
+      "email2_fallbacks": {
+        "status_counts": {
+          "EMAIL2_HARD_BOUNCE_CONFIRMED": 23,
+          "SENT_CONFIRMED": 4,
+          "PERMANENTLY_INVALID": 2,
+          "REVIEW_REQUIRED": 3,
+          "REVIEW_REQUIRED_EMAIL2_NOT_AVAILABLE": 2
+        },
+        "eligible_due_remaining": 0
+      },
+      "refusal_or_terminal_replies": {
+        "status_counts": {
+          "SENT_CONFIRMED": 16,
+          "RECIPIENT_ADDRESS_MISMATCH_REVIEW_REQUIRED": 1
+        },
+        "review_required_contact_ids": [
+          "BANK-063"
+        ]
+      },
+      "manual_request_followups_pending": 0,
+      "linkedin_carryover": {
+        "messages": 13,
+        "openings": 6,
+        "follow_up_1": 7,
+        "invitations_held": 8,
+        "total": 21,
+        "messages_status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "invitations_status": "HELD_NO_NEW_INVITATIONS_AFTER_2026_09_17"
+      },
+      "linkedin_provider_observation": {
+        "global_pending_sent_invitations": 258,
+        "newest_connection_date": "2026-09-23",
+        "new_campaign_acceptances_today": 0
+      },
+      "outlook_blocked": {
+        "recipient_self_address_guard": 21,
+        "routing_incident": 74,
+        "total": 95
+      }
+    },
+    "integrity_checks": {
+      "orphan_reserved_locks": 0,
+      "duplicate_active_composite_actions": 0,
+      "duplicate_active_idempotency_keys": 0,
+      "mirrored_linkedin_idempotency_keys_across_canonical_and_cache": 4,
+      "mirrored_keys_are_not_separate_actionable_items": true,
+      "sender_alias_recipient_violations_today": 0,
+      "self_recipient_incident_quarantined_count": 21,
+      "status": "PASSED_WITH_EIGHT_INVITATIONS_POLICY_HELD_AND_PARTIAL_LINKEDIN_FULL_POPULATION_SCOPE"
+    },
+    "evidence": {
+      "gmail_inbox_message_ids": [
+        "1a0de168b2aa65a0",
+        "1a0de0450b0952b2",
+        "1a0ddccba83a597b",
+        "1a0ddb8267e033bf",
+        "1a0dd9adccc7904c",
+        "1a0dd995ba4c12f4",
+        "1a0dd979faeddff8",
+        "1a0dd96743d60922",
+        "1a0dd6b5f68fbc37",
+        "1a0dd2b751b7ffa2",
+        "1a0dd14a460dab1a",
+        "1a0dd030200bfd46",
+        "1a0dd000ad338903",
+        "1a0dcedd6b30aaaf",
+        "1a0dcc39d68d8359",
+        "1a0dc9fc9b82eb9d",
+        "1a0dc9d0ed720ae5",
+        "1a0dc97a20aaf709",
+        "1a0dc8a8454b67b5",
+        "1a0dc758d96bf7ab",
+        "1a0dc61e3ec14398",
+        "1a0dc546557463bd",
+        "1a0dc3a4205ac789",
+        "1a0dc1f3f9ba9d76",
+        "1a0dc1e42eb717c9",
+        "1a0dc1a0872ebda0",
+        "1a0db802b49400e2",
+        "1a0dafdcaf800936",
+        "1a0dada10ff15857",
+        "1a0daa4b0a187aa0"
+      ],
+      "gmail_sent_today": 0,
+      "outlook_inbox_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0QwAAAA==",
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0RAAAAA=="
+      ],
+      "outlook_sent_today": 0,
+      "linkedin_last_live_control_at": "2026-09-26T16:42:23+02:00",
+      "linkedin_live_pages": [
+        "MESSAGING",
+        "NOTIFICATIONS",
+        "SENT_INVITATIONS",
+        "RECENT_CONNECTIONS"
+      ],
+      "linkedin_newest_connection_displayed": "Yosr Moumen — Connexion le 23 septembre 2026",
+      "linkedin_pending_sent_invitations_displayed": 258,
+      "projection_as_of": "2026-09-26T14:31:32+02:00"
+    }
   }
 }
