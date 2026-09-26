@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-26T14:31:32+02:00",
-  "reconciliation_status": "EMAIL_FINAL_WEEKEND_2026_09_26_14_30_NO_ELIGIBLE_ACTION",
+  "as_of": "2026-09-26T16:42:23+02:00",
+  "reconciliation_status": "DAILY_CLOSURE_2026_09_26_RECONCILED_NO_CAMPAIGN_SEND",
   "linkedin": {
     "due_fu1": [
       {
@@ -1253,6 +1253,18 @@
       "corrected_at": "2026-09-25T16:46:52+02:00",
       "held_candidate_count": 8,
       "source": "CURRENT_AUTOMATION_REQUEST_AFTER_POLICY_READ",
+      "external_actions_taken": 0
+    },
+    "daily_closure_2026_09_26": {
+      "checked_at": "2026-09-26T16:42:23+02:00",
+      "status": "PARTIAL_RECONCILIATION_LIVE_RECENT_CONNECTIONS_AND_ACTION_STOCK_REVALIDATED_NO_EXTERNAL_ACTION",
+      "recent_connections_newest_date": "2026-09-23",
+      "new_campaign_acceptances": 0,
+      "new_campaign_messages": 0,
+      "new_campaign_human_replies": 0,
+      "global_pending_sent_invitations_displayed": 258,
+      "carried_forward_messages": 13,
+      "invitations_held_after_policy_cutoff": 8,
       "external_actions_taken": 0
     }
   },
@@ -6848,6 +6860,59 @@
         "refusal_recipient_mismatch_review_required": 1
       },
       "next_authorized_batch": "2026-09-28T08:30:00+02:00"
+    },
+    "daily_closure_2026_09_26": {
+      "checked_at": "2026-09-26T16:42:23+02:00",
+      "status": "RECONCILED_NO_EMAIL_CAMPAIGN_EVENT",
+      "gmail": {
+        "inbox_total": 30,
+        "outside_campaign": 30,
+        "sent_total": 0
+      },
+      "outlook": {
+        "inbox_total": 2,
+        "outside_campaign": 2,
+        "sent_total": 0
+      },
+      "provider_github_unresolved_mismatches": 0,
+      "external_actions_taken": 0
     }
+  },
+  "daily_closure_2026_09_26": {
+    "checked_at": "2026-09-26T16:42:23+02:00",
+    "result": "NO_CAMPAIGN_SEND_NO_NEW_CAMPAIGN_RETURN_NO_ORPHAN_LOCKS_NO_DUPLICATES",
+    "email": {
+      "gmail_inbox_today": 30,
+      "gmail_sent_today": 0,
+      "outlook_inbox_today": 2,
+      "outlook_sent_today": 0,
+      "campaign_events_today": 0
+    },
+    "linkedin": {
+      "live_control_scope": [
+        "MESSAGING",
+        "NOTIFICATIONS",
+        "SENT_INVITATIONS",
+        "RECENT_CONNECTIONS"
+      ],
+      "newest_connection_displayed": "Yosr Moumen — 2026-09-23",
+      "global_pending_sent_invitations_displayed": 258,
+      "new_campaign_acceptances_today": 0,
+      "new_campaign_messages_today": 0,
+      "new_campaign_human_replies_today": 0,
+      "carried_forward_messages": 13,
+      "held_new_invitations": 8
+    },
+    "integrity": {
+      "orphan_reserved_locks": 0,
+      "duplicate_active_composite_actions": 0,
+      "duplicate_active_idempotency_keys": 0
+    },
+    "standing_blocks": {
+      "outlook_self_recipient_quarantine": 21,
+      "outlook_additional_routing_blocked": 74,
+      "bank_063_recipient_mismatch_review_required": 1
+    },
+    "external_actions_taken": 0
   }
 }
