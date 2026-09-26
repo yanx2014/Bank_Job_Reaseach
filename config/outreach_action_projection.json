@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-25T16:46:52+02:00",
-  "reconciliation_status": "DAILY_CLOSURE_2026_09_25_PROVIDER_MATCHED_INVITATIONS_POLICY_HELD",
+  "as_of": "2026-09-26T12:55:19+02:00",
+  "reconciliation_status": "EMAIL_WEEKEND_2026_09_26_12_30_NO_ELIGIBLE_ACTION_ONE_OUTSIDE_CAMPAIGN_MESSAGE_CLASSIFIED",
   "linkedin": {
     "due_fu1": [
       {
@@ -5938,7 +5938,7 @@
     "persisted_sent_confirmed_count": 227,
     "persisted_overdue_deferred_count": 0,
     "unresolved_count": 0,
-    "reconciliation_status": "2026_09_25_14_30_FINAL_BATCH_BANK_146_FU2_SENT_CONFIRMED_ELIGIBLE_STOCK_EXHAUSTED",
+    "reconciliation_status": "2026_09_26_12_30_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
     "next_authorized_batch": "2026-09-28T08:30:00+02:00",
     "reply_events": [
       {
@@ -6761,6 +6761,50 @@
         "1a0d89797fb81569"
       ],
       "ooo_gate": "DATED_ABSENCE_UNTIL_2026_09_22_RETURN_2026_09_23_PLUS_2_BUSINESS_DAYS_PASSED",
+      "next_authorized_batch": "2026-09-28T08:30:00+02:00"
+    },
+    "batch_1230_2026_09_26": {
+      "batch_id": "EMAIL_FOLLOWUPS_20260926_1230",
+      "status": "COMPLETED_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
+      "started_at": "2026-09-26T12:55:19+02:00",
+      "completed_at": "2026-09-26T12:55:19+02:00",
+      "confirmed_total": 0,
+      "gmail_confirmed": 0,
+      "outlook_confirmed": 0,
+      "refusal_thank_you_confirmed": 0,
+      "terminal_personalized_reply_confirmed": 0,
+      "follow_up_1_confirmed": 0,
+      "follow_up_2_confirmed": 0,
+      "manual_request_followups_confirmed": 0,
+      "functional_outreach_confirmed": 0,
+      "courtesy_outside_quota_confirmed": 0,
+      "daily_functional_confirmed": 0,
+      "daily_capacity_remaining": 100,
+      "eligible_due_stock_remaining": 0,
+      "batch_capacity_deficit": 50,
+      "recipient_external_verified_confirmed": 0,
+      "self_recipient_send_attempts": 0,
+      "outlook_actions_sent": 0,
+      "outlook_actions_blocked": 95,
+      "registry_unique_contacts_covered": 500,
+      "provider_delta": {
+        "gmail_inbox_after_previous_check": 1,
+        "gmail_campaign_related": 0,
+        "gmail_outside_campaign_message_ids": [
+          "1a0dd2b751b7ffa2"
+        ],
+        "gmail_sent_after_previous_check": 0,
+        "outlook_inbox_after_previous_cursor": 0,
+        "outlook_inclusive_duplicate_ignored": 1,
+        "outlook_campaign_related": 0,
+        "outlook_sent_after_previous_cursor": 0
+      },
+      "blockers_preserved": {
+        "outlook_reply_routing_incident": 74,
+        "outlook_self_recipient_guard": 21,
+        "linkedin_thread_inaccessible": 2,
+        "refusal_recipient_mismatch_review_required": 1
+      },
       "next_authorized_batch": "2026-09-28T08:30:00+02:00"
     }
   }
