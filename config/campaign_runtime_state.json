@@ -180,20 +180,20 @@
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z"
   },
   "daily_closure_last": {
-    "checked_at": "2026-09-26T16:42:23+02:00",
+    "checked_at": "2026-09-27T16:47:19+02:00",
     "window": {
-      "date": "2026-09-26",
+      "date": "2026-09-27",
       "timezone": "Europe/Paris",
-      "start": "2026-09-26T00:00:00+02:00",
-      "end": "2026-09-26T16:42:23+02:00"
+      "start": "2026-09-27T00:00:00+02:00",
+      "end": "2026-09-27T16:47:19+02:00"
     },
-    "result": "RECONCILED_WEEKEND_NO_EMAIL_OR_LINKEDIN_CAMPAIGN_SEND_NO_NEW_CAMPAIGN_RETURN_NO_ORPHAN_LOCKS_NO_DUPLICATES_NO_EXTERNAL_ACTION_BY_CLOSURE",
+    "result": "RECONCILED_WEEKEND_NO_EMAIL_CAMPAIGN_SEND_OR_RETURN_ONE_LINKEDIN_ACCEPTANCE_CLASSIFIED_NO_ORPHAN_LOCKS_NO_DUPLICATES_NO_EXTERNAL_ACTION_BY_CLOSURE",
     "policy_version": "CURRENT_MAIN",
     "policy_sha": "e05492ce080a5de7b04bf846e4d547cd7b633bdc",
     "policy_resolution": {
       "new_initial_emails": "CLOSED_AFTER_2026_09_17",
       "new_linkedin_invitations": "CLOSED_AFTER_2026_09_17",
-      "campaign_classifications_and_followups_end": "2026-09-30",
+      "campaign_classifications_authorized_replies_and_followups_end": "2026-09-30",
       "outlook_self_recipient_incident": "QUARANTINE_21_MESSAGES_NOT_PROSPECT_DELIVERY",
       "ooo_without_return_date": "OOO_NO_RETURN_DATE_STOP_2026_09_21"
     },
@@ -215,7 +215,7 @@
     },
     "provider_github_reconciliation": {
       "gmail": {
-        "inbox_messages_today": 30,
+        "inbox_messages_today": 26,
         "sent_messages_today": 0,
         "functional_followups_confirmed": 0,
         "follow_up_1_confirmed": 0,
@@ -227,7 +227,7 @@
         "permanent_bounces_today": 0,
         "temporary_bounces_today": 0,
         "automatic_absences_today": 0,
-        "outside_campaign_inbox_today": 30,
+        "outside_campaign_inbox_today": 26,
         "provider_and_github_status": "MATCHED_NO_CAMPAIGN_EVENT"
       },
       "outlook": {
@@ -244,18 +244,24 @@
         "provider_and_github_status": "MATCHED_NO_CAMPAIGN_EVENT"
       },
       "linkedin": {
-        "last_provider_evidence_at": "2026-09-26T16:42:23+02:00",
-        "provider_scope": "AUTHENTICATED_RECENT_CONNECTIONS_MESSAGING_NOTIFICATIONS_AND_SENT_INVITATIONS_READ_ONLY_CONTROL",
-        "newest_connection_displayed": "Yosr Moumen — 2026-09-23",
-        "global_pending_sent_invitations_displayed": 258,
+        "last_provider_evidence_at": "2026-09-27T16:47:19+02:00",
+        "provider_scope": "AUTHENTICATED_RECENT_CONNECTIONS_MESSAGING_AND_SENT_INVITATIONS_READ_ONLY_CONTROL",
+        "newest_connection_displayed": "Lotfi ZAHIR — 2026-09-27",
+        "newest_connection_contact_id": "BANK-275",
+        "global_pending_sent_invitations_displayed": 257,
         "new_human_replies": 0,
-        "new_in_registry_acceptances": 0,
+        "new_in_registry_acceptances": 1,
+        "new_acceptance_contact_ids": [
+          "BANK-275"
+        ],
+        "source_invitation_proof_for_new_acceptance": false,
         "confirmed_messages_today": 0,
         "confirmed_invitations_today": 0,
         "carried_forward_messages": 13,
         "carried_forward_invitations": 8,
         "carried_forward_invitation_disposition": "HELD_NO_NEW_INVITATIONS_AFTER_2026_09_17",
-        "status": "PARTIAL_RECONCILIATION_LIVE_RECENT_CONNECTIONS_AND_ACTION_STOCK_REVALIDATED_NO_EXTERNAL_ACTION_CONFIRMED"
+        "outbound_action_for_new_acceptance": false,
+        "status": "LIVE_RECONCILED_NEW_CONNECTION_CLASSIFIED_NO_SOURCE_INVITATION_PROOF_NO_EXTERNAL_ACTION"
       },
       "discrepancies": [
         {
@@ -267,11 +273,10 @@
           "effect": "No quarantined self-recipient message counted as prospect delivery and no Outlook follow-up retried."
         },
         {
-          "type": "LINKEDIN_PROVIDER_RECONCILIATION_PARTIAL",
+          "type": "LINKEDIN_ACCEPTANCE_SOURCE_INVITATION_UNATTESTED",
           "channel": "linkedin",
-          "carried_forward_messages": 13,
-          "held_invitations": 8,
-          "effect": "Live recent connections, messaging, notifications and sent invitations were checked; no new campaign event was observed, while action-time thread confirmation remains required for any future message."
+          "contact_id": "BANK-275",
+          "effect": "Connection persisted as observed, but no opening message or other action was created because the individual source invitation was not proven."
         },
         {
           "type": "RECIPIENT_ADDRESS_MISMATCH_REVIEW_REQUIRED",
@@ -388,13 +393,17 @@
       }
     },
     "linkedin_today": {
-      "acceptances_confirmed_new": 0,
-      "acceptance_contact_ids": [],
+      "acceptances_confirmed_new": 1,
+      "acceptance_contact_ids": [
+        "BANK-275"
+      ],
+      "acceptance_source_invitation_proof_available": false,
       "invitations_confirmed": 0,
       "initial_messages_confirmed": 0,
       "follow_up_1_confirmed": 0,
       "follow_up_2_confirmed": 0,
-      "human_replies": 0
+      "human_replies": 0,
+      "action_created_for_acceptance": false
     },
     "queues": {
       "email_followups": {
@@ -442,9 +451,12 @@
         "invitations_status": "HELD_NO_NEW_INVITATIONS_AFTER_2026_09_17"
       },
       "linkedin_provider_observation": {
-        "global_pending_sent_invitations": 258,
-        "newest_connection_date": "2026-09-23",
-        "new_campaign_acceptances_today": 0
+        "global_pending_sent_invitations": 257,
+        "newest_connection_date": "2026-09-27",
+        "new_campaign_acceptances_today": 1,
+        "new_campaign_acceptance_contact_ids": [
+          "BANK-275"
+        ]
       },
       "outlook_blocked": {
         "recipient_self_address_guard": 21,
@@ -460,62 +472,58 @@
       "mirrored_keys_are_not_separate_actionable_items": true,
       "sender_alias_recipient_violations_today": 0,
       "self_recipient_incident_quarantined_count": 21,
-      "status": "PASSED_WITH_EIGHT_INVITATIONS_POLICY_HELD_AND_PARTIAL_LINKEDIN_FULL_POPULATION_SCOPE"
+      "status": "PASSED_WITH_EIGHT_INVITATIONS_POLICY_HELD_AND_LINKEDIN_ACCEPTANCE_SOURCE_UNATTESTED"
     },
     "evidence": {
       "gmail_inbox_message_ids": [
-        "1a0de168b2aa65a0",
-        "1a0de0450b0952b2",
-        "1a0ddccba83a597b",
-        "1a0ddb8267e033bf",
-        "1a0dd9adccc7904c",
-        "1a0dd995ba4c12f4",
-        "1a0dd979faeddff8",
-        "1a0dd96743d60922",
-        "1a0dd6b5f68fbc37",
-        "1a0dd2b751b7ffa2",
-        "1a0dd14a460dab1a",
-        "1a0dd030200bfd46",
-        "1a0dd000ad338903",
-        "1a0dcedd6b30aaaf",
-        "1a0dcc39d68d8359",
-        "1a0dc9fc9b82eb9d",
-        "1a0dc9d0ed720ae5",
-        "1a0dc97a20aaf709",
-        "1a0dc8a8454b67b5",
-        "1a0dc758d96bf7ab",
-        "1a0dc61e3ec14398",
-        "1a0dc546557463bd",
-        "1a0dc3a4205ac789",
-        "1a0dc1f3f9ba9d76",
-        "1a0dc1e42eb717c9",
-        "1a0dc1a0872ebda0",
-        "1a0db802b49400e2",
-        "1a0dafdcaf800936",
-        "1a0dada10ff15857",
-        "1a0daa4b0a187aa0"
+        "1a0e33165516a55a",
+        "1a0e32d8c17f8914",
+        "1a0e31f9013aa86e",
+        "1a0e2d93d4463610",
+        "1a0e2c016e7313bc",
+        "1a0e2bec33886c93",
+        "1a0e28210026e683",
+        "1a0e2342553bf4bb",
+        "1a0e22f6937b3bbe",
+        "1a0e22019d4f5aa0",
+        "1a0e21c72b695330",
+        "1a0e21862f31f14f",
+        "1a0e1f77b9708c49",
+        "1a0e1e6ff4baae9f",
+        "1a0e1e5d03af795f",
+        "1a0e1dd27a71e7ec",
+        "1a0e1c5d6315dbf9",
+        "1a0e1b9a483ade8a",
+        "1a0e17a0b2d5300b",
+        "1a0e176e9a573560",
+        "1a0e16469e3197f6",
+        "1a0e160a0b3d73d7",
+        "1a0e14338f487f4e",
+        "1a0e1411d11626fc",
+        "1a0e0dbeb30e2a28",
+        "1a0e0247d69ef5fa"
       ],
       "gmail_sent_today": 0,
       "outlook_inbox_message_ids": [
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0QwAAAA==",
-        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0RAAAAA=="
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0RwAAAA==",
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0SAAAAA=="
       ],
       "outlook_sent_today": 0,
-      "linkedin_last_live_control_at": "2026-09-26T16:42:23+02:00",
+      "linkedin_last_live_control_at": "2026-09-27T16:47:19+02:00",
       "linkedin_live_pages": [
         "MESSAGING",
-        "NOTIFICATIONS",
-        "SENT_INVITATIONS",
-        "RECENT_CONNECTIONS"
+        "RECENT_CONNECTIONS",
+        "SENT_INVITATIONS"
       ],
-      "linkedin_newest_connection_displayed": "Yosr Moumen — Connexion le 23 septembre 2026",
-      "linkedin_pending_sent_invitations_displayed": 258,
-      "projection_as_of": "2026-09-26T14:31:32+02:00"
+      "linkedin_newest_connection_displayed": "Lotfi ZAHIR — Connexion le 27 septembre 2026",
+      "linkedin_newest_connection_contact_id": "BANK-275",
+      "linkedin_pending_sent_invitations_displayed": 257,
+      "projection_as_of": "2026-09-27T14:37:47+02:00"
     }
   },
   "daily_reconciliation_last": {
-    "checked_at": "2026-09-26T16:42:23+02:00",
-    "date": "2026-09-26",
+    "checked_at": "2026-09-27T16:47:19+02:00",
+    "date": "2026-09-27",
     "timezone": "Europe/Paris",
     "unique_contacts_approached": 499,
     "contacts_remaining": 1,
@@ -537,7 +545,10 @@
     "temporary_bounces_gmail": 0,
     "temporary_bounces_outlook": 0,
     "redirections": 0,
-    "linkedin_acceptances_confirmed_new": 0,
+    "linkedin_acceptances_confirmed_new": 1,
+    "linkedin_acceptance_contact_ids": [
+      "BANK-275"
+    ],
     "linkedin_invitations_sent_today": 0,
     "linkedin_initial_messages_sent": 0,
     "linkedin_followups_sent": 0,
@@ -547,6 +558,7 @@
     "external_actions_taken_by_closure": 0,
     "technical_blockers": [
       "Outlook follow-ups remain blocked by the standing self-recipient routing incident: 21 quarantined self-recipient messages and 74 additional blocked actions.",
+      "BANK-275 is a newly observed first-degree connection, but the individual source invitation is not attested; no outbound action was created.",
       "Thirteen LinkedIn messages require action-time confirmation before any future send.",
       "Eight LinkedIn invitation candidates are held because new invitations are prohibited after 2026-09-17.",
       "BANK-063 terminal/courtesy action remains REVIEW_REQUIRED because the registry address differs from the inbound sender."
@@ -30317,6 +30329,21 @@
         "thread_empty": true,
         "evidence": "Page Relations triée par Ajouts récents : Yosr Moumen, connexion affichée le 23 septembre 2026 ; profil exact BANK-296 et relation de premier niveau confirmés. Recherche de messagerie exacte : aucune conversation existante. Heure exacte d’acceptation non attestée ; échéance dérivée de first_observed_at + 10 minutes. Aucun envoi au contrôle strictement sans envoi.",
         "last_observed_at": "2026-09-24T08:34:18+02:00"
+      },
+      {
+        "accepted_at": null,
+        "accepted_date_displayed": "2026-09-27",
+        "accepted_time_attested": false,
+        "contact_id": "BANK-275",
+        "first_observed_at": "2026-09-27T16:47:19+02:00",
+        "last_observed_at": "2026-09-27T16:47:19+02:00",
+        "human_reply_present": false,
+        "name": "Lotfi ZAHIR",
+        "profile_url": "https://www.linkedin.com/in/lotfi-zahir-6917a93b/",
+        "relation_first_degree_confirmed": true,
+        "source_invitation_proof_available": false,
+        "status": "OBSERVED_RELATION_NO_SOURCE_INVITATION_PROOF_NO_OUTBOUND_ACTION",
+        "evidence": "Page Relations LinkedIn authentifiée, triée par Ajouts récents : Lotfi ZAHIR, profil exact du registre BANK-275, connexion affichée le 27 septembre 2026. La messagerie générale ne montre aucun message de campagne daté du jour. Le nombre global d’invitations envoyées en attente est 257, sans preuve individuelle suffisante reliant la relation à une invitation de campagne. Aucun message ni invitation n’a été créé ou envoyé."
       }
     ],
     "action_time_authorization_2026_09_14": {
@@ -62511,29 +62538,26 @@
     "result": "ONE_NEW_OUTLOOK_OUTSIDE_CAMPAIGN_GUARD_STANDING"
   },
   "linkedin_control_last": {
-    "checked_at": "2026-09-25T16:29:24+02:00",
-    "slot": "16:30",
-    "actual_mode": "PERIODIC_REPLY_ACCEPTANCE_CONTROL_ONLY",
+    "checked_at": "2026-09-27T16:47:19+02:00",
+    "slot": "daily_closure",
+    "actual_mode": "AUTHENTICATED_READ_ONLY_DAILY_CLOSURE",
     "authenticated": true,
     "provider_read_performed": true,
-    "periodic_reply_check": true,
     "general_inbox_scan_performed": true,
-    "unread_filter_checked": true,
     "connections_recent_checked": true,
+    "sent_invitations_checked": true,
     "outbound_authorized_for_slot": false,
     "outreach_batch_created": false,
     "new_campaign_human_replies": 0,
-    "new_campaign_acceptances": 0,
+    "new_campaign_acceptances": 1,
+    "new_campaign_acceptance_contact_ids": [
+      "BANK-275"
+    ],
     "unread_campaign_messages": 0,
-    "latest_in_registry_connection_unchanged": "BANK-296",
-    "outside_campaign_event_unchanged": "GUILLAUME_TOURNIAIRE_ALREADY_NOTIFIED",
-    "courtesy_candidates_due": 0,
-    "courtesy_messages_sent_confirmed": 0,
-    "due_messages_carried_forward": 13,
-    "due_openings_carried_forward": 6,
-    "due_fu1_carried_forward": 7,
-    "due_invitations_carried_forward": 8,
-    "next_authorized_outreach_slot": "2026-09-26T08:30:00+02:00",
+    "newest_in_registry_connection": "BANK-275",
+    "global_pending_sent_invitations_displayed": 257,
+    "source_invitation_proof_for_new_acceptance": false,
+    "action_created_for_new_acceptance": false,
     "external_actions_taken": 0,
     "messages_sent_confirmed": 0,
     "invitations_sent_confirmed": 0,
@@ -62545,8 +62569,8 @@
       "BANK-134",
       "BANK-205"
     ],
-    "result": "PERIODIC_CONTROL_COMPLETED_NO_NEW_CAMPAIGN_EVENT_NO_OUTREACH_AUTHORIZED",
-    "evidence_scope": "Authenticated LinkedIn general inbox, unread filter, and recent connections sorted by additions were read. The latest in-registry connection remained BANK-296. Guillaume Tourniaire's already-notified outside-campaign message remained the only visible unread human message; no outreach batch was created at this control-only slot."
+    "result": "NEW_IN_REGISTRY_CONNECTION_CLASSIFIED_NO_SOURCE_INVITATION_PROOF_NO_OUTBOUND_ACTION_DAILY_CLOSURE",
+    "evidence_scope": "Authenticated LinkedIn messaging, recent connections sorted by additions, and sent-invitation manager were read. BANK-275 Lotfi ZAHIR is displayed as a connection dated 27 September 2026. No campaign message dated today was visible and no individual source invitation proof was available, so no outbound action was created."
   },
   "linkedin_reply_check_log": [
     {
@@ -63046,6 +63070,32 @@
         "BANK-205"
       ],
       "result": "NO_NEW_LINKEDIN_CAMPAIGN_EVENT_CONTROL_ONLY_NO_OUTREACH"
+    },
+    {
+      "checked_at": "2026-09-27T16:47:19+02:00",
+      "slot": "daily_closure",
+      "authenticated": true,
+      "inbox_read": true,
+      "unread_campaign_replies": 0,
+      "new_campaign_human_replies": 0,
+      "new_campaign_acceptances": 1,
+      "new_campaign_acceptance_contact_ids": [
+        "BANK-275"
+      ],
+      "recent_connection_latest_date": "2026-09-27",
+      "latest_in_registry_connection": "BANK-275",
+      "source_invitation_proof_for_new_acceptance": false,
+      "global_pending_sent_invitations": 257,
+      "courtesies_sent": 0,
+      "outreach_sent": 0,
+      "invitations_sent": 0,
+      "ooo_no_return_date_stops_active": [
+        "BANK-317",
+        "BANK-378",
+        "BANK-134",
+        "BANK-205"
+      ],
+      "result": "NEW_CAMPAIGN_CONNECTION_CLASSIFIED_NO_OUTBOUND_ACTION"
     }
   ],
   "linkedin_outside_campaign_events": [
@@ -63554,6 +63604,348 @@
       "linkedin_newest_connection_displayed": "Yosr Moumen — Connexion le 23 septembre 2026",
       "linkedin_pending_sent_invitations_displayed": 258,
       "projection_as_of": "2026-09-26T14:31:32+02:00"
+    }
+  },
+  "daily_closure_2026_09_27": {
+    "checked_at": "2026-09-27T16:47:19+02:00",
+    "window": {
+      "date": "2026-09-27",
+      "timezone": "Europe/Paris",
+      "start": "2026-09-27T00:00:00+02:00",
+      "end": "2026-09-27T16:47:19+02:00"
+    },
+    "result": "RECONCILED_WEEKEND_NO_EMAIL_CAMPAIGN_SEND_OR_RETURN_ONE_LINKEDIN_ACCEPTANCE_CLASSIFIED_NO_ORPHAN_LOCKS_NO_DUPLICATES_NO_EXTERNAL_ACTION_BY_CLOSURE",
+    "policy_version": "CURRENT_MAIN",
+    "policy_sha": "e05492ce080a5de7b04bf846e4d547cd7b633bdc",
+    "policy_resolution": {
+      "new_initial_emails": "CLOSED_AFTER_2026_09_17",
+      "new_linkedin_invitations": "CLOSED_AFTER_2026_09_17",
+      "campaign_classifications_authorized_replies_and_followups_end": "2026-09-30",
+      "outlook_self_recipient_incident": "QUARANTINE_21_MESSAGES_NOT_PROSPECT_DELIVERY",
+      "ooo_without_return_date": "OOO_NO_RETURN_DATE_STOP_2026_09_21"
+    },
+    "registry": {
+      "path": "data/contacts_bancaires.csv",
+      "blob_sha": "e32c9fedb2cba2e1a98e759823fcf9eb280e7fa5",
+      "row_count": 500,
+      "unique_bank_ids": 500,
+      "coverage_status": "PASSED"
+    },
+    "campaign_population": {
+      "total": 500,
+      "unique_people_approached": 499,
+      "remaining_to_approach": 1,
+      "remaining_contact_ids": [
+        "BANK-446"
+      ],
+      "remaining_status": "PROVIDER_RESULT_UNKNOWN_DO_NOT_RESEND"
+    },
+    "provider_github_reconciliation": {
+      "gmail": {
+        "inbox_messages_today": 26,
+        "sent_messages_today": 0,
+        "functional_followups_confirmed": 0,
+        "follow_up_1_confirmed": 0,
+        "follow_up_2_confirmed": 0,
+        "refusal_thank_you_confirmed": 0,
+        "terminal_personalized_reply_confirmed": 0,
+        "initial_emails_confirmed": 0,
+        "campaign_human_replies_today": 0,
+        "permanent_bounces_today": 0,
+        "temporary_bounces_today": 0,
+        "automatic_absences_today": 0,
+        "outside_campaign_inbox_today": 26,
+        "provider_and_github_status": "MATCHED_NO_CAMPAIGN_EVENT"
+      },
+      "outlook": {
+        "inbox_messages_today": 2,
+        "sent_messages_today": 0,
+        "functional_followups_confirmed": 0,
+        "refusal_thank_you_confirmed": 0,
+        "initial_emails_confirmed": 0,
+        "campaign_human_replies_today": 0,
+        "permanent_bounces_today": 0,
+        "temporary_bounces_today": 0,
+        "automatic_absences_today": 0,
+        "outside_campaign_today": 2,
+        "provider_and_github_status": "MATCHED_NO_CAMPAIGN_EVENT"
+      },
+      "linkedin": {
+        "last_provider_evidence_at": "2026-09-27T16:47:19+02:00",
+        "provider_scope": "AUTHENTICATED_RECENT_CONNECTIONS_MESSAGING_AND_SENT_INVITATIONS_READ_ONLY_CONTROL",
+        "newest_connection_displayed": "Lotfi ZAHIR — 2026-09-27",
+        "newest_connection_contact_id": "BANK-275",
+        "global_pending_sent_invitations_displayed": 257,
+        "new_human_replies": 0,
+        "new_in_registry_acceptances": 1,
+        "new_acceptance_contact_ids": [
+          "BANK-275"
+        ],
+        "source_invitation_proof_for_new_acceptance": false,
+        "confirmed_messages_today": 0,
+        "confirmed_invitations_today": 0,
+        "carried_forward_messages": 13,
+        "carried_forward_invitations": 8,
+        "carried_forward_invitation_disposition": "HELD_NO_NEW_INVITATIONS_AFTER_2026_09_17",
+        "outbound_action_for_new_acceptance": false,
+        "status": "LIVE_RECONCILED_NEW_CONNECTION_CLASSIFIED_NO_SOURCE_INVITATION_PROOF_NO_EXTERNAL_ACTION"
+      },
+      "discrepancies": [
+        {
+          "type": "STANDING_OUTLOOK_REPLY_ROUTING_INCIDENT",
+          "channel": "outlook",
+          "quarantined_self_recipient_messages": 21,
+          "blocked_additional_actions": 74,
+          "total_blocked_actions": 95,
+          "effect": "No quarantined self-recipient message counted as prospect delivery and no Outlook follow-up retried."
+        },
+        {
+          "type": "LINKEDIN_ACCEPTANCE_SOURCE_INVITATION_UNATTESTED",
+          "channel": "linkedin",
+          "contact_id": "BANK-275",
+          "effect": "Connection persisted as observed, but no opening message or other action was created because the individual source invitation was not proven."
+        },
+        {
+          "type": "RECIPIENT_ADDRESS_MISMATCH_REVIEW_REQUIRED",
+          "channel": "email",
+          "contact_id": "BANK-063",
+          "count": 1,
+          "effect": "No courtesy or terminal reply may be sent until the recipient identity mismatch is resolved."
+        }
+      ],
+      "unresolved_day_level_provider_github_mismatch_count": 0
+    },
+    "outbound_today": {
+      "initial_email": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0,
+        "email_1": 0,
+        "email_2_primary": 0,
+        "email_2_fallback": 0
+      },
+      "followups": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0,
+        "fu1": 0,
+        "fu2": 0,
+        "contact_ids": []
+      },
+      "refusal_thank_you": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
+      },
+      "terminal_personalized_reply": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
+      },
+      "manual_request_followups": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
+      },
+      "linkedin": {
+        "initial_messages": 0,
+        "followups_fu1": 0,
+        "followups_fu2": 0,
+        "invitations": 0
+      },
+      "external_actions_taken_by_closure": 0
+    },
+    "cumulative_email_state": {
+      "unique_initial_actions_confirmed": 332,
+      "unique_initial_contacts": 324,
+      "initial_actions_by_channel": {
+        "gmail": 189,
+        "outlook": 143
+      },
+      "initial_actions_by_step": {
+        "initial_email": 300,
+        "email2_primary": 24,
+        "email2_fallback": 8
+      },
+      "followups_confirmed": 303,
+      "followups_by_channel": {
+        "gmail": 251,
+        "outlook": 52
+      },
+      "followups_by_step": {
+        "follow_up_1": 184,
+        "follow_up_2": 119
+      },
+      "refusal_or_terminal_replies_confirmed": 16
+    },
+    "returns_today": {
+      "human_replies": {
+        "gmail": 0,
+        "outlook": 0,
+        "linkedin": 0,
+        "total": 0,
+        "contact_ids": []
+      },
+      "unfavorable_replies": {
+        "gmail": 0,
+        "outlook": 0,
+        "linkedin": 0,
+        "total": 0,
+        "contact_ids": []
+      },
+      "redirections": {
+        "gmail": 0,
+        "outlook": 0,
+        "linkedin": 0,
+        "total": 0
+      },
+      "permanent_bounces": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0,
+        "contact_ids": []
+      },
+      "temporary_bounces": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0
+      },
+      "automatic_absences": {
+        "gmail": 0,
+        "outlook": 0,
+        "total": 0,
+        "contact_ids": [],
+        "dated": 0,
+        "no_return_date": 0
+      }
+    },
+    "linkedin_today": {
+      "acceptances_confirmed_new": 1,
+      "acceptance_contact_ids": [
+        "BANK-275"
+      ],
+      "acceptance_source_invitation_proof_available": false,
+      "invitations_confirmed": 0,
+      "initial_messages_confirmed": 0,
+      "follow_up_1_confirmed": 0,
+      "follow_up_2_confirmed": 0,
+      "human_replies": 0,
+      "action_created_for_acceptance": false
+    },
+    "queues": {
+      "email_followups": {
+        "status_counts": {
+          "SENT_CONFIRMED": 303,
+          "DEFERRED_LINKEDIN_THREAD_INACCESSIBLE": 2,
+          "CANCELLED_EMAIL2_PERMANENT_BOUNCE": 1,
+          "BLOCKED_OUTLOOK_REPLY_ROUTING_INCIDENT": 74,
+          "CANCELLED_HUMAN_REPLY": 6,
+          "SUSPENDED_AUTOMATIC_ABSENCE": 1,
+          "STOPPED_HUMAN_REPLY": 5,
+          "RECIPIENT_SELF_ADDRESS_GUARD": 21,
+          "OOO_NO_RETURN_DATE_STOPPED": 1,
+          "CANCELLED_PERMANENT_BOUNCE": 2
+        },
+        "eligible_due_remaining": 0
+      },
+      "email2_fallbacks": {
+        "status_counts": {
+          "EMAIL2_HARD_BOUNCE_CONFIRMED": 23,
+          "SENT_CONFIRMED": 4,
+          "PERMANENTLY_INVALID": 2,
+          "REVIEW_REQUIRED": 3,
+          "REVIEW_REQUIRED_EMAIL2_NOT_AVAILABLE": 2
+        },
+        "eligible_due_remaining": 0
+      },
+      "refusal_or_terminal_replies": {
+        "status_counts": {
+          "SENT_CONFIRMED": 16,
+          "RECIPIENT_ADDRESS_MISMATCH_REVIEW_REQUIRED": 1
+        },
+        "review_required_contact_ids": [
+          "BANK-063"
+        ]
+      },
+      "manual_request_followups_pending": 0,
+      "linkedin_carryover": {
+        "messages": 13,
+        "openings": 6,
+        "follow_up_1": 7,
+        "invitations_held": 8,
+        "total": 21,
+        "messages_status": "DEFERRED_AWAITING_REQUIRED_TOOL_CONFIRMATION",
+        "invitations_status": "HELD_NO_NEW_INVITATIONS_AFTER_2026_09_17"
+      },
+      "linkedin_provider_observation": {
+        "global_pending_sent_invitations": 257,
+        "newest_connection_date": "2026-09-27",
+        "new_campaign_acceptances_today": 1,
+        "new_campaign_acceptance_contact_ids": [
+          "BANK-275"
+        ]
+      },
+      "outlook_blocked": {
+        "recipient_self_address_guard": 21,
+        "routing_incident": 74,
+        "total": 95
+      }
+    },
+    "integrity_checks": {
+      "orphan_reserved_locks": 0,
+      "duplicate_active_composite_actions": 0,
+      "duplicate_active_idempotency_keys": 0,
+      "mirrored_linkedin_idempotency_keys_across_canonical_and_cache": 4,
+      "mirrored_keys_are_not_separate_actionable_items": true,
+      "sender_alias_recipient_violations_today": 0,
+      "self_recipient_incident_quarantined_count": 21,
+      "status": "PASSED_WITH_EIGHT_INVITATIONS_POLICY_HELD_AND_LINKEDIN_ACCEPTANCE_SOURCE_UNATTESTED"
+    },
+    "evidence": {
+      "gmail_inbox_message_ids": [
+        "1a0e33165516a55a",
+        "1a0e32d8c17f8914",
+        "1a0e31f9013aa86e",
+        "1a0e2d93d4463610",
+        "1a0e2c016e7313bc",
+        "1a0e2bec33886c93",
+        "1a0e28210026e683",
+        "1a0e2342553bf4bb",
+        "1a0e22f6937b3bbe",
+        "1a0e22019d4f5aa0",
+        "1a0e21c72b695330",
+        "1a0e21862f31f14f",
+        "1a0e1f77b9708c49",
+        "1a0e1e6ff4baae9f",
+        "1a0e1e5d03af795f",
+        "1a0e1dd27a71e7ec",
+        "1a0e1c5d6315dbf9",
+        "1a0e1b9a483ade8a",
+        "1a0e17a0b2d5300b",
+        "1a0e176e9a573560",
+        "1a0e16469e3197f6",
+        "1a0e160a0b3d73d7",
+        "1a0e14338f487f4e",
+        "1a0e1411d11626fc",
+        "1a0e0dbeb30e2a28",
+        "1a0e0247d69ef5fa"
+      ],
+      "gmail_sent_today": 0,
+      "outlook_inbox_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0RwAAAA==",
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0SAAAAA=="
+      ],
+      "outlook_sent_today": 0,
+      "linkedin_last_live_control_at": "2026-09-27T16:47:19+02:00",
+      "linkedin_live_pages": [
+        "MESSAGING",
+        "RECENT_CONNECTIONS",
+        "SENT_INVITATIONS"
+      ],
+      "linkedin_newest_connection_displayed": "Lotfi ZAHIR — Connexion le 27 septembre 2026",
+      "linkedin_newest_connection_contact_id": "BANK-275",
+      "linkedin_pending_sent_invitations_displayed": 257,
+      "projection_as_of": "2026-09-27T14:37:47+02:00"
     }
   }
 }
