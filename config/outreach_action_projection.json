@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-27T08:27:00+02:00",
-  "reconciliation_status": "2026_09_27_08_30_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
+  "as_of": "2026-09-27T12:01:42+02:00",
+  "reconciliation_status": "2026_09_27_12_30_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
   "linkedin": {
     "due_fu1": [
       {
@@ -5950,7 +5950,7 @@
     "persisted_sent_confirmed_count": 227,
     "persisted_overdue_deferred_count": 0,
     "unresolved_count": 0,
-    "reconciliation_status": "2026_09_27_08_30_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
+    "reconciliation_status": "2026_09_27_12_30_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
     "next_authorized_batch": "2026-09-28T08:30:00+02:00",
     "reply_events": [
       {
@@ -6194,7 +6194,7 @@
       "self_recipients_sent": 0,
       "outlook_gate": "BLOCKED_EXISTING_ROUTING_INCIDENT",
       "checked_at": "2026-09-21T13:13:08+02:00",
-      "last_checked_at": "2026-09-27T08:27:00+02:00",
+      "last_checked_at": "2026-09-27T12:01:42+02:00",
       "self_addresses_blocked": [
         "yannebrou@gmail.com",
         "yann.brou222@outlook.com"
@@ -6905,6 +6905,32 @@
       "outlook_outside_campaign_message_ids": [
         "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0RwAAAA=="
       ],
+      "provider_inbox_delta_status": "COMPLETE",
+      "provider_sent_delta_status": "COMPLETE",
+      "next_authorized_batch": "2026-09-28T08:30:00+02:00"
+    },
+    "batch_1230_2026_09_27": {
+      "checked_at": "2026-09-27T12:01:42+02:00",
+      "status": "COMPLETED_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
+      "registry_unique_contacts_covered": 500,
+      "registry_coverage_gate": "PASSED_500_UNIQUE_BANK_IDS",
+      "eligible_due_actions": 0,
+      "confirmed_total": 0,
+      "gmail_confirmed": 0,
+      "outlook_confirmed": 0,
+      "follow_up_1_confirmed": 0,
+      "follow_up_2_confirmed": 0,
+      "refusal_thank_you_confirmed": 0,
+      "manual_request_followups_confirmed": 0,
+      "initial_emails_sent": 0,
+      "external_messages_sent": 0,
+      "recipient_guard": "NO_SEND_ATTEMPT",
+      "outlook_actions_blocked": 95,
+      "gmail_outside_campaign_message_ids": [
+        "1a0e2342553bf4bb",
+        "1a0e22f6937b3bbe"
+      ],
+      "outlook_outside_campaign_message_ids": [],
       "provider_inbox_delta_status": "COMPLETE",
       "provider_sent_delta_status": "COMPLETE",
       "next_authorized_batch": "2026-09-28T08:30:00+02:00"
