@@ -16123,6 +16123,54 @@
         "INBOX"
       ],
       "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_COMMERCIAL_NEWSLETTER",
+      "classified_at": "2026-09-27T14:18:34+02:00",
+      "event_id": "gmail:reconciled:1a0e2c016e7313bc:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e2c016e7313bc|1a0e2c016e7313bc",
+      "message_id": "1a0e2c016e7313bc",
+      "thread_id": "1a0e2c016e7313bc",
+      "observed_at": "2026-09-27T14:18:34+02:00",
+      "source_history_id": null,
+      "provider_history_id": null,
+      "sender": "Nicolas Boucher <hello@nicolasboucher.online>",
+      "subject": "Are you going to continue ignoring this?",
+      "reason": "Newsletter commerciale de formation/marketing sans lien avec un contact ni un fil de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_AUTOMATED_JOB_ALERT",
+      "classified_at": "2026-09-27T14:18:34+02:00",
+      "event_id": "gmail:reconciled:1a0e2bec33886c93:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e2bec33886c93|1a0e2bec33886c93",
+      "message_id": "1a0e2bec33886c93",
+      "thread_id": "1a0e2bec33886c93",
+      "observed_at": "2026-09-27T14:18:34+02:00",
+      "source_history_id": null,
+      "provider_history_id": null,
+      "sender": "Hellowork notifications <notification@emails.hellowork.com>",
+      "subject": "Yann Emmanuel, E.Leclerc recrute un Data Scientist H/F",
+      "reason": "Alerte emploi automatique Hellowork sans réponse d’un contact ni rattachement à un fil de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "verification_links_clicked": false
     }
   ],
   "gmail_webhook_last_action": {
@@ -33734,7 +33782,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-27T13:27:37+02:00",
+    "checked_at": "2026-09-27T14:18:34+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
@@ -33759,16 +33807,17 @@
     "self_recipient_quarantine_matches_already_persisted": 21,
     "recipient_guard_blocked_actions": 95,
     "outlook_outside_campaign_message_ids": [],
-    "gmail_cross_box_provider_rows_examined": 31,
-    "gmail_cross_box_messages_examined_after_previous_check": 1,
+    "gmail_cross_box_provider_rows_examined": 34,
+    "gmail_cross_box_messages_examined_after_previous_check": 2,
     "gmail_cross_box_duplicate_rows_ignored": 0,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_outside_campaign_messages": 1,
+    "gmail_cross_box_outside_campaign_messages": 2,
     "gmail_cross_box_outside_campaign_message_ids": [
-      "1a0e28210026e683"
+      "1a0e2c016e7313bc",
+      "1a0e2bec33886c93"
     ],
     "gmail_cross_box_sent_messages_after_previous_check": 0,
-    "gmail_cross_box_check_reason": "ONE_NEW_GMAIL_TECH_EDUCATION_NEWSLETTER_OUTSIDE_CAMPAIGN",
+    "gmail_cross_box_check_reason": "TWO_NEW_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN",
     "manual_actions_admissible": 0,
     "inbox_cursor_advanced": false,
     "sent_cursor_advanced": false,
@@ -33776,7 +33825,7 @@
     "inbox_cursor_received_at": "2026-09-27T06:17:26Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "ONE_GMAIL_OUTSIDE_CAMPAIGN_NO_ACTION_QUEUED"
+    "result": "TWO_GMAIL_OUTSIDE_CAMPAIGN_NO_ACTION_QUEUED"
   },
   "outlook_delivery_review_required": [
     {
@@ -36522,7 +36571,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-27T13:27:37+02:00",
+    "checked_at": "2026-09-27T14:18:34+02:00",
     "distinct_sent_cursor_initialized": true,
     "latest_sent_cursor": {
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
@@ -58019,7 +58068,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-27T13:27:37+02:00",
+  "updated_at": "2026-09-27T14:18:34+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
