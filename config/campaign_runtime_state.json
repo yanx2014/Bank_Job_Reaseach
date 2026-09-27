@@ -33710,7 +33710,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-27T08:38:59+02:00",
+    "checked_at": "2026-09-27T09:10:18+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
@@ -36496,7 +36496,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-27T08:38:59+02:00",
+    "checked_at": "2026-09-27T09:10:18+02:00",
     "distinct_sent_cursor_initialized": true,
     "latest_sent_cursor": {
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
@@ -57993,7 +57993,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-27T08:38:59+02:00",
+  "updated_at": "2026-09-27T09:10:18+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -62937,7 +62937,7 @@
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-27T08:38:59+02:00",
+    "run_at": "2026-09-27T09:10:18+02:00",
     "gmail_messages_after_cursor": 0,
     "campaign_related_messages_after_cursor": 0,
     "outside_campaign_messages": 0,
@@ -62948,7 +62948,7 @@
     "classifications_created": 0,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_basis": "AFTER_PREVIOUS_PERSISTED_RECONCILIATION_2026-09-27T08:27:00+02:00",
+    "cursor_basis": "AFTER_PREVIOUS_PERSISTED_RECONCILIATION_2026-09-27T08:38:59+02:00",
     "provider_rows_returned": 1,
     "duplicate_already_processed_rows_ignored": 1,
     "result": "NO_NEW_GMAIL_OR_OUTLOOK_MESSAGE_NO_ACTION"
