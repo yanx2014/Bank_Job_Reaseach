@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-26T16:42:23+02:00",
-  "reconciliation_status": "DAILY_CLOSURE_2026_09_26_RECONCILED_NO_CAMPAIGN_SEND",
+  "as_of": "2026-09-27T08:27:00+02:00",
+  "reconciliation_status": "2026_09_27_08_30_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
   "linkedin": {
     "due_fu1": [
       {
@@ -5950,7 +5950,7 @@
     "persisted_sent_confirmed_count": 227,
     "persisted_overdue_deferred_count": 0,
     "unresolved_count": 0,
-    "reconciliation_status": "2026_09_26_14_30_FINAL_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
+    "reconciliation_status": "2026_09_27_08_30_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
     "next_authorized_batch": "2026-09-28T08:30:00+02:00",
     "reply_events": [
       {
@@ -6192,9 +6192,9 @@
       ],
       "verified_external_recipients_sent": 30,
       "self_recipients_sent": 0,
-      "outlook_gate": "BLOCKED",
+      "outlook_gate": "BLOCKED_EXISTING_ROUTING_INCIDENT",
       "checked_at": "2026-09-21T13:13:08+02:00",
-      "last_checked_at": "2026-09-25T14:43:29+02:00",
+      "last_checked_at": "2026-09-27T08:27:00+02:00",
       "self_addresses_blocked": [
         "yannebrou@gmail.com",
         "yann.brou222@outlook.com"
@@ -6876,6 +6876,38 @@
       },
       "provider_github_unresolved_mismatches": 0,
       "external_actions_taken": 0
+    },
+    "batch_0830_2026_09_27": {
+      "checked_at": "2026-09-27T08:27:00+02:00",
+      "status": "COMPLETED_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
+      "registry_unique_contacts_covered": 500,
+      "registry_coverage_gate": "PASSED_500_UNIQUE_BANK_IDS",
+      "eligible_due_actions": 0,
+      "confirmed_total": 0,
+      "gmail_confirmed": 0,
+      "outlook_confirmed": 0,
+      "follow_up_1_confirmed": 0,
+      "follow_up_2_confirmed": 0,
+      "refusal_thank_you_confirmed": 0,
+      "manual_request_followups_confirmed": 0,
+      "initial_emails_sent": 0,
+      "external_messages_sent": 0,
+      "recipient_guard": "NO_SEND_ATTEMPT",
+      "outlook_actions_blocked": 95,
+      "gmail_outside_campaign_message_ids": [
+        "1a0e17a0b2d5300b",
+        "1a0e176e9a573560",
+        "1a0e16469e3197f6",
+        "1a0e160a0b3d73d7",
+        "1a0e14338f487f4e",
+        "1a0e1411d11626fc"
+      ],
+      "outlook_outside_campaign_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAICACd0RwAAAA=="
+      ],
+      "provider_inbox_delta_status": "COMPLETE",
+      "provider_sent_delta_status": "COMPLETE",
+      "next_authorized_batch": "2026-09-28T08:30:00+02:00"
     }
   },
   "daily_closure_2026_09_26": {
