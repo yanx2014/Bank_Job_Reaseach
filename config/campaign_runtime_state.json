@@ -16333,6 +16333,31 @@
       ],
       "links_opened": false,
       "reply_sent": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_LANGUAGE_COURSE_PROMOTION",
+      "classified_at": "2026-09-28T06:29:00+02:00",
+      "event_id": "gmail:reconciled:1a0e602507eba005:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e602507eba005|1a0e602507eba005",
+      "message_id": "1a0e602507eba005",
+      "thread_id": "1a0e602507eba005",
+      "observed_at": "2026-09-28T05:15:06+02:00",
+      "source_history_id": "9185810",
+      "provider_history_id": "9185810",
+      "sender": "E2Language <hello@e2language.com>",
+      "subject": "PEAK25 ends soon: 25% OFF closes 30 September",
+      "reason": "Promotion commerciale E2Language sans lien avec la campagne bancaire ni avec un fil de prospect.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false
     }
   ],
   "gmail_webhook_last_action": {
@@ -33959,7 +33984,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-28T03:40:14+02:00",
+    "checked_at": "2026-09-28T06:29:00+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
@@ -33990,7 +34015,7 @@
     "gmail_cross_box_campaign_matches_after_cursor": 0,
     "gmail_cross_box_outside_campaign_messages": 1,
     "gmail_cross_box_outside_campaign_message_ids": [
-      "1a0e5a63fa450696"
+      "1a0e602507eba005"
     ],
     "gmail_cross_box_sent_messages_after_previous_check": 0,
     "gmail_cross_box_check_reason": "ONE_NEW_GMAIL_LANGUAGE_COURSE_PROMOTION_OUTSIDE_BANKING_OUTREACH_CAMPAIGN",
@@ -35820,7 +35845,7 @@
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-28T03:40:14+02:00",
+    "checked_at": "2026-09-28T06:29:00+02:00",
     "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEo-EYAAAA",
     "cursor_received_at": "2026-09-27T18:57:08Z",
     "provider_pages_examined": 1,
@@ -36808,7 +36833,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-28T03:40:14+02:00",
+    "checked_at": "2026-09-28T06:29:00+02:00",
     "distinct_sent_cursor_initialized": true,
     "latest_sent_cursor": {
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
@@ -62604,7 +62629,7 @@
     "prospect_sequences_advanced": 0
   },
   "outlook_recipient_guard_last": {
-    "checked_at": "2026-09-28T03:40:14+02:00",
+    "checked_at": "2026-09-28T06:29:00+02:00",
     "policy_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
     "incident_key": "OUTLOOK_SELF_RECIPIENT_INCIDENT_2026_09_21",
     "quarantined_self_recipient_messages": 21,
@@ -63240,12 +63265,12 @@
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-28T03:40:14+02:00",
+    "run_at": "2026-09-28T06:29:00+02:00",
     "gmail_messages_after_cursor": 1,
     "campaign_related_messages_after_cursor": 0,
     "outside_campaign_messages": 1,
     "outside_campaign_message_ids": [
-      "1a0e5a63fa450696"
+      "1a0e602507eba005"
     ],
     "gmail_sent_messages_after_cursor": 0,
     "outlook_incoming_messages_after_cursor": 0,
@@ -63253,7 +63278,7 @@
     "classifications_created": 1,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_basis": "AFTER_PREVIOUS_DURABLE_CROSS_BOX_CHECK_2026-09-28T03:18:45+02:00",
+    "cursor_basis": "AFTER_PREVIOUS_DURABLE_CROSS_BOX_CHECK_2026-09-28T03:40:14+02:00",
     "provider_rows_returned": 1,
     "duplicate_already_processed_rows_ignored": 0,
     "cross_box_duplicate_pairs": [],
