@@ -59187,7 +59187,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-28T12:34:46+02:00",
+  "updated_at": "2026-09-28T12:37:01+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -62611,13 +62611,13 @@
     }
   ],
   "email_followup_batch_last_run": {
-    "batch_id": "EMAIL_FOLLOWUPS_20260927_FINAL_1430",
-    "started_at": "2026-09-27T14:37:47+02:00",
-    "completed_at": "2026-09-27T14:37:47+02:00",
-    "slot": "14:30",
+    "batch_id": "EMAIL_FOLLOWUPS_20260928_1230",
+    "started_at": "2026-09-28T12:37:01+02:00",
+    "completed_at": "2026-09-28T12:37:01+02:00",
+    "slot": "12:30",
     "timezone": "Europe/Paris",
-    "status": "COMPLETED_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
-    "batch_capacity": 100,
+    "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED_NO_SEND",
+    "batch_capacity": 50,
     "reserved_count": 0,
     "confirmed_count": 0,
     "candidate_keys": [],
@@ -62634,7 +62634,7 @@
     "outlook_confirmed": 0,
     "initial_emails_sent": 0,
     "eligible_due_stock_remaining": 0,
-    "batch_capacity_deficit": 100,
+    "batch_capacity_deficit": 50,
     "daily_functional_confirmed": 0,
     "daily_capacity_remaining": 100,
     "recipient_guard_passed_count": 0,
@@ -62646,21 +62646,19 @@
     "provider_revalidation": {
       "gmail_inbox_delta_complete": true,
       "gmail_sent_delta_complete": true,
-      "gmail_inbox_messages_after_previous_check": 1,
+      "gmail_inbox_messages_after_previous_check": 0,
       "gmail_campaign_matches": 0,
-      "gmail_outside_campaign_messages": 1,
-      "gmail_outside_campaign_message_ids": [
-        "1a0e2d93d4463610"
-      ],
+      "gmail_outside_campaign_messages": 0,
+      "gmail_sent_messages_after_previous_check": 0,
       "outlook_inbox_delta_complete": true,
       "outlook_sent_delta_complete": true,
       "outlook_inbox_messages_after_previous_cursor": 0,
-      "outlook_inclusive_duplicate_ignored": 1,
       "outlook_campaign_matches": 0,
-      "checked_at": "2026-09-27T14:37:47+02:00"
+      "outlook_sent_messages_after_previous_cursor": 0,
+      "checked_at": "2026-09-28T12:37:01+02:00"
     },
     "policy_amendment": "FOLLOWUP_TERMINAL_REPLY_VARIANTS_2026_09_24_OVER_FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21",
-    "next_authorized_batch": "2026-09-28T08:30:00+02:00",
+    "next_authorized_batch": "2026-09-28T14:30:00+02:00",
     "blockers_preserved": {
       "outlook_reply_routing_incident": 74,
       "outlook_self_recipient_guard": 21,
@@ -62747,7 +62745,7 @@
     "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
     "notification_prepared_at": "2026-09-28T12:34:46+02:00"
   },
-  "last_updated_at": "2026-09-28T12:34:46+02:00",
+  "last_updated_at": "2026-09-28T12:37:01+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -62892,16 +62890,37 @@
       "completed_at": "2026-09-27T14:37:47+02:00",
       "next_authorized_batch": "2026-09-28T08:30:00+02:00",
       "status": "WEEKEND_FINAL_BATCH_ELIGIBLE_STOCK_EXHAUSTED_NO_SEND"
+    },
+    "2026-09-28": {
+      "date": "2026-09-28",
+      "timezone": "Europe/Paris",
+      "functional_outreach_confirmed": 0,
+      "follow_up_1_confirmed": 0,
+      "follow_up_2_confirmed": 0,
+      "manual_request_followups_confirmed": 0,
+      "refusal_thank_you_confirmed": 0,
+      "terminal_personalized_reply_confirmed": 0,
+      "courtesy_outside_quota_confirmed": 0,
+      "gmail_confirmed": 0,
+      "outlook_confirmed": 0,
+      "external_messages_sent": 0,
+      "daily_capacity": 100,
+      "daily_capacity_remaining": 100,
+      "completed_batch_count": 1,
+      "last_completed_batch_id": "EMAIL_FOLLOWUPS_20260928_1230",
+      "eligible_due_stock_remaining": 0,
+      "next_authorized_batch": "2026-09-28T14:30:00+02:00",
+      "status": "ELIGIBLE_STOCK_EXHAUSTED_NO_SEND"
     }
   },
   "email_followup_batch_active": {
-    "batch_id": "EMAIL_FOLLOWUPS_20260927_FINAL_1430",
-    "started_at": "2026-09-27T14:37:47+02:00",
-    "completed_at": "2026-09-27T14:37:47+02:00",
-    "slot": "14:30",
+    "batch_id": "EMAIL_FOLLOWUPS_20260928_1230",
+    "started_at": "2026-09-28T12:37:01+02:00",
+    "completed_at": "2026-09-28T12:37:01+02:00",
+    "slot": "12:30",
     "timezone": "Europe/Paris",
-    "status": "COMPLETED_WEEKEND_DEFERRED_NO_ELIGIBLE_ACTION",
-    "batch_capacity": 100,
+    "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED_NO_SEND",
+    "batch_capacity": 50,
     "reserved_count": 0,
     "confirmed_count": 0,
     "candidate_keys": [],
@@ -62918,7 +62937,7 @@
     "outlook_confirmed": 0,
     "initial_emails_sent": 0,
     "eligible_due_stock_remaining": 0,
-    "batch_capacity_deficit": 100,
+    "batch_capacity_deficit": 50,
     "daily_functional_confirmed": 0,
     "daily_capacity_remaining": 100,
     "recipient_guard_passed_count": 0,
@@ -62930,21 +62949,19 @@
     "provider_revalidation": {
       "gmail_inbox_delta_complete": true,
       "gmail_sent_delta_complete": true,
-      "gmail_inbox_messages_after_previous_check": 1,
+      "gmail_inbox_messages_after_previous_check": 0,
       "gmail_campaign_matches": 0,
-      "gmail_outside_campaign_messages": 1,
-      "gmail_outside_campaign_message_ids": [
-        "1a0e2d93d4463610"
-      ],
+      "gmail_outside_campaign_messages": 0,
+      "gmail_sent_messages_after_previous_check": 0,
       "outlook_inbox_delta_complete": true,
       "outlook_sent_delta_complete": true,
       "outlook_inbox_messages_after_previous_cursor": 0,
-      "outlook_inclusive_duplicate_ignored": 1,
       "outlook_campaign_matches": 0,
-      "checked_at": "2026-09-27T14:37:47+02:00"
+      "outlook_sent_messages_after_previous_cursor": 0,
+      "checked_at": "2026-09-28T12:37:01+02:00"
     },
     "policy_amendment": "FOLLOWUP_TERMINAL_REPLY_VARIANTS_2026_09_24_OVER_FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21",
-    "next_authorized_batch": "2026-09-28T08:30:00+02:00",
+    "next_authorized_batch": "2026-09-28T14:30:00+02:00",
     "blockers_preserved": {
       "outlook_reply_routing_incident": 74,
       "outlook_self_recipient_guard": 21,
@@ -64094,15 +64111,12 @@
     }
   ],
   "email_followup_delta_reconciliation_last": {
-    "checked_at": "2026-09-27T14:37:47+02:00",
+    "checked_at": "2026-09-28T12:37:01+02:00",
     "gmail": {
-      "pages_examined": 2,
-      "messages_after_previous_check": 1,
+      "pages_examined": 1,
+      "messages_after_previous_check": 0,
       "campaign_related": 0,
-      "outside_campaign": 1,
-      "outside_campaign_message_ids": [
-        "1a0e2d93d4463610"
-      ],
+      "outside_campaign": 0,
       "sent_messages_after_previous_check": 0,
       "cursor_unchanged": true
     },
@@ -64115,12 +64129,11 @@
       "message_ids": [],
       "cursor_unchanged": true,
       "sent_messages_after_previous_cursor": 0,
-      "inclusive_quarantined_self_recipient_duplicate_ignored": 1,
       "sent_cursor_unchanged": true
     },
     "external_messages_sent_by_delta_reconciliation": 0,
     "technical_recoveries": 0,
-    "result": "ONE_GMAIL_OUTSIDE_CAMPAIGN_WEEKEND_FINAL_BATCH_NO_SEND"
+    "result": "NO_NEW_PROVIDER_EVENT_ELIGIBLE_STOCK_EXHAUSTED_NO_SEND"
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
