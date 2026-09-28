@@ -35057,15 +35057,15 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-29T00:37:10+02:00",
+    "checked_at": "2026-09-29T01:26:29+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 4,
     "incoming_messages_after_cursor": 0,
     "sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 1,
-    "classified": 0,
-    "outside_campaign": 0,
+    "classified": 4,
+    "outside_campaign": 4,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "application_forwarded": 0,
@@ -35082,23 +35082,25 @@
     "self_recipient_quarantine_matches_already_persisted": 21,
     "recipient_guard_blocked_actions": 95,
     "outlook_outside_campaign_message_ids": [],
-    "gmail_cross_box_provider_rows_examined": 2,
+    "gmail_cross_box_provider_rows_examined": 4,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_outside_campaign_messages": 2,
+    "gmail_cross_box_outside_campaign_messages": 4,
     "gmail_cross_box_outside_campaign_message_ids": [
-      "1a0e9fe8575076d3",
-      "1a0e9eece39ad7d7"
+      "1a0ea501c1617005",
+      "1a0ea4f8298d6257",
+      "1a0ea35a94f71c7d",
+      "1a0ea2f59a68ce7b"
     ],
     "gmail_cross_box_sent_manual_request_candidates": 0,
-    "gmail_cross_box_check_reason": "TWO_NEW_GMAIL_OUTSIDE_CAMPAIGN_NO_MANUAL_ATTENTION",
-    "manual_actions_admissible": 0,
+    "gmail_cross_box_check_reason": "FOUR_NEW_GMAIL_OUTSIDE_CAMPAIGN_ONE_MANUAL_EMAIL_VERIFICATION",
+    "manual_actions_admissible": 1,
     "inbox_cursor_advanced": false,
     "sent_cursor_advanced": false,
     "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkBAAAA",
     "inbox_cursor_received_at": "2026-09-28T16:04:43Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_NEW_OUTLOOK_MESSAGE_NO_ACTION_QUEUED"
+    "result": "NO_NEW_OUTLOOK_MESSAGE_ONE_GMAIL_MANUAL_ATTENTION_NO_CAMPAIGN_ACTION_NO_SEND"
   },
   "outlook_delivery_review_required": [
     {
@@ -59546,7 +59548,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-29T00:37:10+02:00",
+  "updated_at": "2026-09-29T01:26:29+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -63074,18 +63076,19 @@
   },
   "gmail_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
-    "secondary_classification": "MANUAL_ATTENTION_REQUIRED",
-    "classified_at": "2026-09-28T15:37:23+02:00",
+    "secondary_classification": "MANUAL_EMAIL_VERIFICATION_REQUIRED",
+    "classified_at": "2026-09-29T01:26:29+02:00",
     "action_count": 1,
     "actions": [
       {
-        "message_id": "1a0e82c38d54fce2",
-        "thread_id": "1a0e82c38d54fce2",
-        "sender": "Ministère de la Justice <ne-pas-repondre@justice.gouv.fr>",
-        "subject": "Une nouvelle information liée à votre demande d’aide juridictionnelle est disponible",
-        "observed_at": "2026-09-28T15:20:06+02:00",
-        "deadline_at": null,
-        "manual_action": "Consulter l’espace personnel officiel d’aide juridictionnelle afin de prendre connaissance de la nouvelle information liée à la demande.",
+        "message_id": "1a0ea501c1617005",
+        "thread_id": "1a0ea501c1617005",
+        "sender": "NQT <onboarding@nqt.fr>",
+        "subject": "Vérification de l'adresse email",
+        "observed_at": "2026-09-29T01:18:33+02:00",
+        "deadline_at": "2026-10-06T01:18:33+02:00",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "manual_action": "Si l’inscription NQT a bien été initiée, vérifier l’adresse email depuis le message authentifié ; sinon ignorer le message.",
         "campaign_sequence_effect": "NONE"
       }
     ],
@@ -63093,9 +63096,9 @@
     "replies_sent": 0,
     "campaign_sequence_effect": "NONE",
     "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
-    "notification_prepared_at": "2026-09-28T15:37:23+02:00"
+    "notification_prepared_at": "2026-09-29T01:26:29+02:00"
   },
-  "last_updated_at": "2026-09-29T00:37:10+02:00",
+  "last_updated_at": "2026-09-29T01:26:29+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -63855,7 +63858,7 @@
     "prospect_sequences_advanced": 0
   },
   "outlook_recipient_guard_last": {
-    "checked_at": "2026-09-29T00:37:10+02:00",
+    "checked_at": "2026-09-29T01:26:29+02:00",
     "policy_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
     "incident_key": "OUTLOOK_SELF_RECIPIENT_INCIDENT_2026_09_21",
     "quarantined_self_recipient_messages": 21,
@@ -64487,32 +64490,33 @@
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-28T18:14:32+02:00",
-    "gmail_messages_after_cursor": 5,
+    "run_at": "2026-09-29T01:26:29+02:00",
+    "gmail_messages_after_cursor": 4,
     "campaign_related_messages_after_cursor": 0,
-    "outside_campaign_messages": 5,
+    "outside_campaign_messages": 4,
     "outside_campaign_message_ids": [
-      "1a0e89c2d8aca941",
-      "1a0e8b3e5faf763f",
-      "1a0e8bee75721267",
-      "1a0e8c10bbc22832",
-      "1a0e8c1594aca508"
+      "1a0ea501c1617005",
+      "1a0ea4f8298d6257",
+      "1a0ea35a94f71c7d",
+      "1a0ea2f59a68ce7b"
     ],
     "gmail_sent_messages_after_cursor": 0,
     "gmail_sent_message_ids": [],
     "sent_manual_request_candidates": 0,
-    "outlook_incoming_messages_after_cursor": 1,
+    "outlook_incoming_messages_after_cursor": 0,
     "outlook_sent_messages_after_cursor": 0,
-    "classifications_created": 6,
+    "classifications_created": 4,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_basis": "AFTER_PREVIOUS_OUTLOOK_CLASSIFIER_CHECK_2026-09-28T16:47:34+02:00",
-    "provider_rows_returned": 6,
+    "cursor_basis": "AFTER_PREVIOUS_OUTLOOK_CLASSIFIER_CHECK_2026-09-29T00:37:10+02:00",
+    "provider_rows_returned": 5,
     "duplicate_already_processed_rows_ignored": 1,
     "cross_box_duplicate_pairs": [],
-    "manual_actions_admissible": 0,
-    "manual_attention_message_ids": [],
-    "result": "ONE_OUTLOOK_AND_FIVE_GMAIL_OUTSIDE_CAMPAIGN_NO_ACTION_NO_SEND"
+    "manual_actions_admissible": 1,
+    "manual_attention_message_ids": [
+      "1a0ea501c1617005"
+    ],
+    "result": "FOUR_GMAIL_OUTSIDE_CAMPAIGN_ONE_MANUAL_VERIFICATION_NO_CAMPAIGN_ACTION_NO_SEND"
   },
   "outlook_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
@@ -65443,6 +65447,30 @@
       "campaign_sequence_effect": "NONE",
       "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
       "notification_prepared_at": "2026-09-28T15:37:23+02:00"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "MANUAL_EMAIL_VERIFICATION_REQUIRED",
+      "classified_at": "2026-09-29T01:26:29+02:00",
+      "action_count": 1,
+      "actions": [
+        {
+          "message_id": "1a0ea501c1617005",
+          "thread_id": "1a0ea501c1617005",
+          "sender": "NQT <onboarding@nqt.fr>",
+          "subject": "Vérification de l'adresse email",
+          "observed_at": "2026-09-29T01:18:33+02:00",
+          "deadline_at": "2026-10-06T01:18:33+02:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "manual_action": "Si l’inscription NQT a bien été initiée, vérifier l’adresse email depuis le message authentifié ; sinon ignorer le message.",
+          "campaign_sequence_effect": "NONE"
+        }
+      ],
+      "automatic_links_clicked": false,
+      "replies_sent": 0,
+      "campaign_sequence_effect": "NONE",
+      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+      "notification_prepared_at": "2026-09-29T01:26:29+02:00"
     }
   ]
 }
