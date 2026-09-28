@@ -171,8 +171,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9187113",
-    "gmail_last_processed_message_id": "1a0e6a14bb627d5b",
+    "gmail_last_processed_history_id": "9187504",
+    "gmail_last_processed_message_id": "1a0e71e1c68613a7",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj9AAAA",
     "outlook_last_processed_received_at": "2026-09-28T06:16:54Z",
@@ -16639,6 +16639,110 @@
       "marked_read": false,
       "provider_labels": [
         "CATEGORY_UPDATES",
+        "UNREAD",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_DRIVING_SCHOOL_PROMOTION",
+      "classified_at": "2026-09-28T10:24:37+02:00",
+      "event_id": "gmail:reconciled:1a0e71e1c68613a7:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e71e1c68613a7|1a0e71e1c68613a7",
+      "message_id": "1a0e71e1c68613a7",
+      "thread_id": "1a0e71e1c68613a7",
+      "observed_at": "2026-09-28T10:25:05+02:00",
+      "source_history_id": "9187504",
+      "provider_history_id": "9187504",
+      "sender": "L'auto-école Ornikar <info@conduite.ornikar.com>",
+      "subject": "Jusqu'à -100€ sur votre permis ⚡️",
+      "reason": "Promotion commerciale Ornikar relative au permis de conduire, sans lien avec la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "UNREAD",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_TRAVEL_ORDER_CONFIRMATION",
+      "classified_at": "2026-09-28T10:24:37+02:00",
+      "event_id": "gmail:reconciled:1a0e71d20baf929a:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e71d20baf929a|1a0e71d20baf929a",
+      "message_id": "1a0e71d20baf929a",
+      "thread_id": "1a0e71d20baf929a",
+      "observed_at": "2026-09-28T10:24:00+02:00",
+      "source_history_id": "9187442",
+      "provider_history_id": "9187442",
+      "sender": "Mes billets TER <mesbilletsTER-noreply@ter-sncf.fr>",
+      "subject": "Confirmation de votre commande de billets TER - mail à conserver",
+      "reason": "Confirmation automatique d’une commande de billets TER, sans lien avec la campagne bancaire et sans action urgente indiquée.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_RETAIL_PROMOTION",
+      "classified_at": "2026-09-28T10:24:37+02:00",
+      "event_id": "gmail:reconciled:1a0e6fb2154e0029:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e6fb2154e0029|1a0e6fb2154e0029",
+      "message_id": "1a0e6fb2154e0029",
+      "thread_id": "1a0e6fb2154e0029",
+      "observed_at": "2026-09-28T09:46:52+02:00",
+      "source_history_id": "9187301",
+      "provider_history_id": "9187301",
+      "sender": "Cleor <info@mkt.cleor.com>",
+      "subject": "Tic, Tac, Tic, Tac : -15% sur TOUT le site",
+      "reason": "Promotion commerciale Cleor, sans lien avec la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "UNREAD",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_TECH_NEWSLETTER",
+      "classified_at": "2026-09-28T10:24:37+02:00",
+      "event_id": "gmail:reconciled:1a0e6e12c29e91ba:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e6e12c29e91ba|1a0e6e12c29e91ba",
+      "message_id": "1a0e6e12c29e91ba",
+      "thread_id": "1a0e6e12c29e91ba",
+      "observed_at": "2026-09-28T09:18:30+02:00",
+      "source_history_id": "9187218",
+      "provider_history_id": "9187218",
+      "sender": "Journal du Net <actualite@ga.journaldunet.com>",
+      "subject": "Plongée dans le dark web, Robot policier, Pangram sur le grill, Test Unlimitail, SEO Square, Protocole sécurité, IA agentique...",
+      "reason": "Newsletter éditoriale Journal du Net, sans réponse d’un contact ni rattachement à un fil de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
         "UNREAD",
         "INBOX"
       ],
@@ -34271,15 +34375,15 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-28T08:33:12+02:00",
+    "checked_at": "2026-09-28T10:24:37+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
-    "incoming_messages_after_cursor": 1,
+    "incoming_messages_after_cursor": 0,
     "sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 1,
-    "classified": 1,
-    "outside_campaign": 1,
+    "classified": 0,
+    "outside_campaign": 0,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "application_forwarded": 0,
@@ -34295,33 +34399,28 @@
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 21,
     "recipient_guard_blocked_actions": 95,
-    "outlook_outside_campaign_message_ids": [
-      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj9AAAA"
-    ],
-    "gmail_cross_box_provider_rows_examined": 14,
-    "gmail_cross_box_messages_examined_after_previous_check": 7,
-    "gmail_cross_box_duplicate_rows_ignored": 7,
+    "outlook_outside_campaign_message_ids": [],
+    "gmail_cross_box_provider_rows_examined": 18,
+    "gmail_cross_box_messages_examined_after_previous_check": 4,
+    "gmail_cross_box_duplicate_rows_ignored": 14,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_outside_campaign_messages": 7,
+    "gmail_cross_box_outside_campaign_messages": 4,
     "gmail_cross_box_outside_campaign_message_ids": [
-      "1a0e6a14bb627d5b",
-      "1a0e6a1068a8990f",
-      "1a0e69f763401628",
-      "1a0e69f6e2cb6582",
-      "1a0e686ff5d0b956",
-      "1a0e669e4dbb3bde",
-      "1a0e666dace784e0"
+      "1a0e71e1c68613a7",
+      "1a0e71d20baf929a",
+      "1a0e6fb2154e0029",
+      "1a0e6e12c29e91ba"
     ],
     "gmail_cross_box_sent_messages_after_previous_check": 0,
-    "gmail_cross_box_check_reason": "SEVEN_NEW_GMAIL_AND_ONE_NEW_OUTLOOK_OUTSIDE_CAMPAIGN",
+    "gmail_cross_box_check_reason": "FOUR_NEW_GMAIL_OUTSIDE_CAMPAIGN_NO_OUTLOOK_DELTA",
     "manual_actions_admissible": 0,
-    "inbox_cursor_advanced": true,
+    "inbox_cursor_advanced": false,
     "sent_cursor_advanced": false,
     "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj9AAAA",
     "inbox_cursor_received_at": "2026-09-28T06:16:54Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "ONE_OUTLOOK_AND_SEVEN_GMAIL_OUTSIDE_CAMPAIGN_NO_ACTION_QUEUED"
+    "result": "FOUR_GMAIL_OUTSIDE_CAMPAIGN_NO_ACTION_QUEUED"
   },
   "outlook_delivery_review_required": [
     {
@@ -36172,16 +36271,16 @@
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-28T08:33:12+02:00",
+    "checked_at": "2026-09-28T10:24:37+02:00",
     "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj9AAAA",
     "cursor_received_at": "2026-09-28T06:16:54Z",
     "provider_pages_examined": 1,
-    "messages_returned_inclusive": 2,
+    "messages_returned_inclusive": 1,
     "inclusive_cursor_duplicates_ignored": 1,
-    "messages_after_cursor": 1,
-    "cursor_advanced": true,
-    "classified_outside_campaign": 1,
-    "result": "ONE_NEW_OUTLOOK_OUTSIDE_CAMPAIGN_CURSOR_ADVANCED"
+    "messages_after_cursor": 0,
+    "cursor_advanced": false,
+    "classified_outside_campaign": 0,
+    "result": "NO_NEW_OUTLOOK_MESSAGE_AFTER_DURABLE_CURSOR"
   },
   "outlook_returns_processed": [
     {
@@ -37160,7 +37259,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-28T08:33:12+02:00",
+    "checked_at": "2026-09-28T10:24:37+02:00",
     "distinct_sent_cursor_initialized": true,
     "latest_sent_cursor": {
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
@@ -58657,7 +58756,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-28T08:33:12+02:00",
+  "updated_at": "2026-09-28T10:24:37+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -62218,7 +62317,7 @@
     "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
     "notification_prepared_at": "2026-09-28T07:01:13+02:00"
   },
-  "last_updated_at": "2026-09-28T08:33:12+02:00",
+  "last_updated_at": "2026-09-28T10:24:37+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -63595,40 +63694,34 @@
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-28T08:33:12+02:00",
-    "gmail_messages_after_cursor": 7,
+    "run_at": "2026-09-28T10:24:37+02:00",
+    "gmail_messages_after_cursor": 4,
     "campaign_related_messages_after_cursor": 0,
-    "outside_campaign_messages": 7,
+    "outside_campaign_messages": 4,
     "outside_campaign_message_ids": [
-      "1a0e6a14bb627d5b",
-      "1a0e6a1068a8990f",
-      "1a0e69f763401628",
-      "1a0e69f6e2cb6582",
-      "1a0e686ff5d0b956",
-      "1a0e669e4dbb3bde",
-      "1a0e666dace784e0"
+      "1a0e71e1c68613a7",
+      "1a0e71d20baf929a",
+      "1a0e6fb2154e0029",
+      "1a0e6e12c29e91ba"
     ],
     "gmail_sent_messages_after_cursor": 0,
-    "outlook_incoming_messages_after_cursor": 1,
+    "outlook_incoming_messages_after_cursor": 0,
     "outlook_sent_messages_after_cursor": 0,
-    "classifications_created": 8,
+    "classifications_created": 4,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_basis": "AFTER_PREVIOUS_DURABLE_CROSS_BOX_CHECK_2026-09-28T07:01:13+02:00",
-    "provider_rows_returned": 14,
-    "duplicate_already_processed_rows_ignored": 7,
+    "cursor_basis": "AFTER_PREVIOUS_DURABLE_CROSS_BOX_CHECK_2026-09-28T08:33:12+02:00",
+    "provider_rows_returned": 18,
+    "duplicate_already_processed_rows_ignored": 14,
     "cross_box_duplicate_pairs": [],
     "outside_campaign_reasons": {
-      "1a0e6a14bb627d5b": "OUTSIDE_CAMPAIGN_COURSE_PROMOTION",
-      "1a0e6a1068a8990f": "OUTSIDE_CAMPAIGN_RETAIL_PROMOTION",
-      "1a0e69f763401628": "OUTSIDE_CAMPAIGN_SOCIAL_EVENT_NOTIFICATION",
-      "1a0e69f6e2cb6582": "OUTSIDE_CAMPAIGN_SOCIAL_EVENT_NOTIFICATION",
-      "1a0e686ff5d0b956": "OUTSIDE_CAMPAIGN_CONTENT_DIGEST",
-      "1a0e669e4dbb3bde": "OUTSIDE_CAMPAIGN_FINANCIAL_MARKETING_NEWSLETTER",
-      "1a0e666dace784e0": "OUTSIDE_CAMPAIGN_TRAINING_REMINDER"
+      "1a0e71e1c68613a7": "OUTSIDE_CAMPAIGN_DRIVING_SCHOOL_PROMOTION",
+      "1a0e71d20baf929a": "OUTSIDE_CAMPAIGN_TRAVEL_ORDER_CONFIRMATION",
+      "1a0e6fb2154e0029": "OUTSIDE_CAMPAIGN_RETAIL_PROMOTION",
+      "1a0e6e12c29e91ba": "OUTSIDE_CAMPAIGN_TECH_NEWSLETTER"
     },
     "manual_actions_admissible": 0,
-    "result": "SEVEN_GMAIL_AND_ONE_OUTLOOK_OUTSIDE_CAMPAIGN_NO_SEND"
+    "result": "FOUR_GMAIL_OUTSIDE_CAMPAIGN_NO_SEND"
   },
   "outlook_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
