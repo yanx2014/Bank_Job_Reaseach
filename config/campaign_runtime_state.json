@@ -17170,6 +17170,189 @@
       "reply_sent": false,
       "manual_attention_required": false,
       "direction": "INBOUND"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_NEWSLETTER",
+      "classified_at": "2026-09-28T15:37:23+02:00",
+      "event_id": "gmail:reconciled:1a0e8043d7e87ad1:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e8043d7e87ad1|1a0e8043d7e87ad1",
+      "message_id": "1a0e8043d7e87ad1",
+      "thread_id": "1a0e8043d7e87ad1",
+      "observed_at": "2026-09-28T14:36:26+02:00",
+      "sender": "Nicolas Boucher <hello@nicolasboucher.online>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "I got ChatGPT to replace 1 day of finance work using just these 2 words",
+      "reason": "Newsletter marketing sur des usages de ChatGPT, sans lien avec la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "UNREAD",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false,
+      "direction": "INBOUND"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_TRANSPORT_PROMOTION",
+      "classified_at": "2026-09-28T15:37:23+02:00",
+      "event_id": "gmail:reconciled:1a0e8051b54ee7af:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e8051b54ee7af|1a0e8051b54ee7af",
+      "message_id": "1a0e8051b54ee7af",
+      "thread_id": "1a0e8051b54ee7af",
+      "observed_at": "2026-09-28T14:37:22+02:00",
+      "sender": "Uber <uber@uber.com>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "Get an extra 50 € when you complete 20 trips in Paris",
+      "reason": "Promotion Uber destinée aux chauffeurs, sans lien avec la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false,
+      "direction": "INBOUND"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_INVESTMENT_PROMOTION",
+      "classified_at": "2026-09-28T15:37:23+02:00",
+      "event_id": "gmail:reconciled:1a0e808a29dde5d7:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e808a29dde5d7|1a0e808a29dde5d7",
+      "message_id": "1a0e808a29dde5d7",
+      "thread_id": "1a0e808a29dde5d7",
+      "observed_at": "2026-09-28T14:39:55+02:00",
+      "sender": "Anik Singal - UgenticAI <support@ugenticai.com>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "UgenticAI grew 7X in 12 months. Now we're raising $5M.",
+      "reason": "Sollicitation promotionnelle d’investissement UgenticAI, sans lien avec la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "UNREAD",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false,
+      "direction": "INBOUND"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_SPORTS_NEWSLETTER",
+      "classified_at": "2026-09-28T15:37:23+02:00",
+      "event_id": "gmail:reconciled:1a0e828406edf8e0:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e828406edf8e0|1a0e828406edf8e0",
+      "message_id": "1a0e828406edf8e0",
+      "thread_id": "1a0e828406edf8e0",
+      "observed_at": "2026-09-28T15:12:30+02:00",
+      "sender": "CBS Sports Staff <contact@email.cbssports.com>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "NFL Week 3 delivers historic finishes | Final regular-season MLB Power Rankings and playoff bracket",
+      "reason": "Newsletter sportive CBS Sports, sans lien avec la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false,
+      "direction": "INBOUND"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_LEGAL_AID_UPDATE_MANUAL_ATTENTION",
+      "classified_at": "2026-09-28T15:37:23+02:00",
+      "event_id": "gmail:reconciled:1a0e82c38d54fce2:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e82c38d54fce2|1a0e82c38d54fce2",
+      "message_id": "1a0e82c38d54fce2",
+      "thread_id": "1a0e82c38d54fce2",
+      "observed_at": "2026-09-28T15:20:06+02:00",
+      "sender": "Ministère de la Justice <ne-pas-repondre@justice.gouv.fr>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "Une nouvelle information liée à votre demande d’aide juridictionnelle est disponible",
+      "reason": "Notification officielle indiquant qu’une nouvelle information sur la demande d’aide juridictionnelle est disponible dans l’espace personnel.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": true,
+      "direction": "INBOUND",
+      "source_history_id": "9189638",
+      "provider_history_id": "9189638"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_TRAINING_PROMOTION",
+      "classified_at": "2026-09-28T15:37:23+02:00",
+      "event_id": "gmail:reconciled:1a0e83494d4c69a8:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e83494d4c69a8|1a0e83494d4c69a8",
+      "message_id": "1a0e83494d4c69a8",
+      "thread_id": "1a0e83494d4c69a8",
+      "observed_at": "2026-09-28T15:29:14+02:00",
+      "sender": "Coursera <Coursera@m.learn.coursera.org>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "Prêt pour IBM Data Science ?",
+      "reason": "Promotion Coursera pour une formation IBM Data Science, sans lien avec la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "UNREAD",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false,
+      "direction": "INBOUND"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_FITNESS_PROMOTION",
+      "classified_at": "2026-09-28T15:37:23+02:00",
+      "event_id": "gmail:reconciled:1a0e836a9b7b818a:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e836a9b7b818a|1a0e836a9b7b818a",
+      "message_id": "1a0e836a9b7b818a",
+      "thread_id": "1a0e836a9b7b818a",
+      "observed_at": "2026-09-28T15:31:30+02:00",
+      "sender": "Fitness Park <no-reply@news.fitnesspark.fr>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "Heroes Paris : inscriptions ouvertes 🔥",
+      "reason": "Promotion Fitness Park pour un événement sportif, sans lien avec la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "UNREAD",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false,
+      "direction": "INBOUND"
     }
   ],
   "gmail_webhook_last_action": {
@@ -34796,15 +34979,15 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-28T14:19:16+02:00",
+    "checked_at": "2026-09-28T15:37:23+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
-    "incoming_messages_after_cursor": 2,
+    "incoming_messages_after_cursor": 0,
     "sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 1,
-    "classified": 2,
-    "outside_campaign": 2,
+    "classified": 0,
+    "outside_campaign": 0,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "application_forwarded": 0,
@@ -34820,31 +35003,32 @@
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 21,
     "recipient_guard_blocked_actions": 95,
-    "outlook_outside_campaign_message_ids": [
-      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj_AAAA",
-      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj-AAAA"
-    ],
-    "gmail_cross_box_provider_rows_examined": 5,
+    "outlook_outside_campaign_message_ids": [],
+    "gmail_cross_box_provider_rows_examined": 7,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_outside_campaign_messages": 5,
+    "gmail_cross_box_outside_campaign_messages": 7,
     "gmail_cross_box_outside_campaign_message_ids": [
-      "1a0e7e311844ec00",
-      "1a0e7d9039f79f97",
-      "1a0e7d82a1d84116",
-      "1a0e7be5d6d4be29",
-      "1a0e7bcda8a3a205"
+      "1a0e8043d7e87ad1",
+      "1a0e8051b54ee7af",
+      "1a0e808a29dde5d7",
+      "1a0e828406edf8e0",
+      "1a0e82c38d54fce2",
+      "1a0e83494d4c69a8",
+      "1a0e836a9b7b818a"
     ],
     "gmail_cross_box_sent_manual_request_candidates": 0,
-    "gmail_cross_box_check_reason": "FIVE_NEW_GMAIL_OUTSIDE_CAMPAIGN_NO_COURTESY_OR_MANUAL_REQUEST_CANDIDATE",
-    "manual_actions_admissible": 0,
-    "manual_attention_actions_already_persisted": 2,
-    "inbox_cursor_advanced": true,
+    "gmail_cross_box_check_reason": "SEVEN_NEW_GMAIL_OUTSIDE_CAMPAIGN_ONE_MANUAL_ATTENTION",
+    "manual_actions_admissible": 1,
+    "manual_attention_message_ids": [
+      "1a0e82c38d54fce2"
+    ],
+    "inbox_cursor_advanced": false,
     "sent_cursor_advanced": false,
     "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj-AAAA",
     "inbox_cursor_received_at": "2026-09-28T11:43:23Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "TWO_OUTLOOK_OUTSIDE_CAMPAIGN_ALREADY_NOTIFIED_CURSOR_ADVANCED_NO_ACTION_QUEUED"
+    "result": "NO_OUTLOOK_DELTA_ONE_GMAIL_MANUAL_ATTENTION_NO_ACTION_QUEUED"
   },
   "outlook_delivery_review_required": [
     {
@@ -36733,17 +36917,16 @@
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-28T14:19:16+02:00",
+    "checked_at": "2026-09-28T15:37:23+02:00",
     "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj-AAAA",
     "cursor_received_at": "2026-09-28T11:43:23Z",
     "provider_pages_examined": 1,
-    "messages_returned_inclusive": 3,
+    "messages_returned_inclusive": 1,
     "inclusive_cursor_duplicates_ignored": 1,
-    "messages_after_cursor": 2,
-    "cursor_advanced": true,
-    "classified_outside_campaign": 2,
-    "manual_attention_actions_already_persisted": 2,
-    "result": "TWO_OUTSIDE_CAMPAIGN_MESSAGES_CLASSIFIED_CURSOR_ADVANCED_NO_CAMPAIGN_ACTION"
+    "messages_after_cursor": 0,
+    "cursor_advanced": false,
+    "classified_outside_campaign": 0,
+    "result": "NO_NEW_OUTLOOK_MESSAGE_AFTER_DURABLE_CURSOR"
   },
   "outlook_returns_processed": [
     {
@@ -37748,7 +37931,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-28T14:19:16+02:00",
+    "checked_at": "2026-09-28T15:37:23+02:00",
     "distinct_sent_cursor_initialized": true,
     "latest_sent_cursor": {
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
@@ -62773,35 +62956,26 @@
   },
   "gmail_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
-    "secondary_classification": "MANUAL_ATTENTION_REQUIRED_BATCH",
-    "classified_at": "2026-09-28T12:34:46+02:00",
-    "action_count": 2,
+    "secondary_classification": "MANUAL_ATTENTION_REQUIRED",
+    "classified_at": "2026-09-28T15:37:23+02:00",
+    "action_count": 1,
     "actions": [
       {
-        "message_id": "1a0e7452a831c32f",
-        "thread_id": "1a0e7452a831c32f",
-        "sender": "Pauline RODRIGUES DA SILVA <pauline.rodrigues-da-silva@cyu.fr>",
-        "subject": "Retard prêt d'objets",
-        "observed_at": "2026-09-28T11:07:43+02:00",
-        "deadline_at": "2026-09-30T11:07:43+02:00",
-        "manual_action": "Restituer le casque audio 18 dans une BU du réseau CYU ou régler 7,83 € ; répondre à l’expéditrice en cas de difficulté.",
-        "campaign_sequence_effect": "NONE"
-      },
-      {
-        "message_id": "1a0e75a1f243ea15",
-        "thread_id": "1a0e75a1f243ea15",
-        "sender": "Alibaba Cloud <system-sg@notice.alibabacloud.com>",
-        "subject": "【Model Studio】Legacy Long-tail Models Decommissioning: Follow-up Notice",
-        "observed_at": "2026-09-28T11:30:36+02:00",
-        "deadline_at": "2026-10-10T00:00:00+08:00",
-        "manual_action": "Si des modèles concernés sont utilisés, migrer et valider avant l’arrêt du 10 octobre 2026 ; demander un remboursement des packs inutilisés si nécessaire.",
+        "message_id": "1a0e82c38d54fce2",
+        "thread_id": "1a0e82c38d54fce2",
+        "sender": "Ministère de la Justice <ne-pas-repondre@justice.gouv.fr>",
+        "subject": "Une nouvelle information liée à votre demande d’aide juridictionnelle est disponible",
+        "observed_at": "2026-09-28T15:20:06+02:00",
+        "deadline_at": null,
+        "manual_action": "Consulter l’espace personnel officiel d’aide juridictionnelle afin de prendre connaissance de la nouvelle information liée à la demande.",
         "campaign_sequence_effect": "NONE"
       }
     ],
     "automatic_links_clicked": false,
     "replies_sent": 0,
+    "campaign_sequence_effect": "NONE",
     "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
-    "notification_prepared_at": "2026-09-28T12:34:46+02:00"
+    "notification_prepared_at": "2026-09-28T15:37:23+02:00"
   },
   "last_updated_at": "2026-09-28T14:11:59+02:00",
   "email_followup_daily_totals": {
@@ -64195,44 +64369,36 @@
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-28T12:34:46+02:00",
-    "gmail_messages_after_cursor": 12,
+    "run_at": "2026-09-28T15:37:23+02:00",
+    "gmail_messages_after_cursor": 7,
     "campaign_related_messages_after_cursor": 0,
-    "outside_campaign_messages": 12,
+    "outside_campaign_messages": 7,
     "outside_campaign_message_ids": [
-      "1a0e7401523f5531",
-      "1a0e7452a831c32f",
-      "1a0e74c4746e6750",
-      "1a0e75982548d399",
-      "1a0e75a1f243ea15",
-      "1a0e75d5b96e1a00",
-      "1a0e775e3c729e75",
-      "1a0e77888c50317a",
-      "1a0e779964752cb0",
-      "1a0e77fda52eb30c",
-      "1a0e78014f640496",
-      "1a0e781f2aa7e63b"
+      "1a0e8043d7e87ad1",
+      "1a0e8051b54ee7af",
+      "1a0e808a29dde5d7",
+      "1a0e828406edf8e0",
+      "1a0e82c38d54fce2",
+      "1a0e83494d4c69a8",
+      "1a0e836a9b7b818a"
     ],
-    "gmail_sent_messages_after_cursor": 1,
-    "gmail_sent_message_ids": [
-      "1a0e779a243333eb"
-    ],
+    "gmail_sent_messages_after_cursor": 0,
+    "gmail_sent_message_ids": [],
     "sent_manual_request_candidates": 0,
     "outlook_incoming_messages_after_cursor": 0,
     "outlook_sent_messages_after_cursor": 0,
-    "classifications_created": 13,
+    "classifications_created": 7,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_basis": "AFTER_PREVIOUS_DURABLE_CROSS_BOX_CHECK_2026-09-28T10:58:02+02:00",
-    "provider_rows_returned": 14,
-    "duplicate_already_processed_rows_ignored": 1,
+    "cursor_basis": "AFTER_PREVIOUS_CROSS_BOX_CHECK_2026-09-28T14:19:16+02:00",
+    "provider_rows_returned": 7,
+    "duplicate_already_processed_rows_ignored": 0,
     "cross_box_duplicate_pairs": [],
-    "manual_actions_admissible": 2,
+    "manual_actions_admissible": 1,
     "manual_attention_message_ids": [
-      "1a0e7452a831c32f",
-      "1a0e75a1f243ea15"
+      "1a0e82c38d54fce2"
     ],
-    "result": "TWELVE_GMAIL_OUTSIDE_CAMPAIGN_ONE_AUTOMATED_SENT_TWO_MANUAL_ATTENTION_NO_SEND"
+    "result": "SEVEN_GMAIL_OUTSIDE_CAMPAIGN_ONE_MANUAL_ATTENTION_NO_SEND"
   },
   "outlook_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
@@ -65107,5 +65273,62 @@
       ]
     },
     "next_authorized_batch": "2026-09-28T14:30:00+02:00"
-  }
+  },
+  "gmail_manual_attention_history": [
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "MANUAL_ATTENTION_REQUIRED_BATCH",
+      "classified_at": "2026-09-28T12:34:46+02:00",
+      "action_count": 2,
+      "actions": [
+        {
+          "message_id": "1a0e7452a831c32f",
+          "thread_id": "1a0e7452a831c32f",
+          "sender": "Pauline RODRIGUES DA SILVA <pauline.rodrigues-da-silva@cyu.fr>",
+          "subject": "Retard prêt d'objets",
+          "observed_at": "2026-09-28T11:07:43+02:00",
+          "deadline_at": "2026-09-30T11:07:43+02:00",
+          "manual_action": "Restituer le casque audio 18 dans une BU du réseau CYU ou régler 7,83 € ; répondre à l’expéditrice en cas de difficulté.",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0e75a1f243ea15",
+          "thread_id": "1a0e75a1f243ea15",
+          "sender": "Alibaba Cloud <system-sg@notice.alibabacloud.com>",
+          "subject": "【Model Studio】Legacy Long-tail Models Decommissioning: Follow-up Notice",
+          "observed_at": "2026-09-28T11:30:36+02:00",
+          "deadline_at": "2026-10-10T00:00:00+08:00",
+          "manual_action": "Si des modèles concernés sont utilisés, migrer et valider avant l’arrêt du 10 octobre 2026 ; demander un remboursement des packs inutilisés si nécessaire.",
+          "campaign_sequence_effect": "NONE"
+        }
+      ],
+      "automatic_links_clicked": false,
+      "replies_sent": 0,
+      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+      "notification_prepared_at": "2026-09-28T12:34:46+02:00"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "MANUAL_ATTENTION_REQUIRED",
+      "classified_at": "2026-09-28T15:37:23+02:00",
+      "action_count": 1,
+      "actions": [
+        {
+          "message_id": "1a0e82c38d54fce2",
+          "thread_id": "1a0e82c38d54fce2",
+          "sender": "Ministère de la Justice <ne-pas-repondre@justice.gouv.fr>",
+          "subject": "Une nouvelle information liée à votre demande d’aide juridictionnelle est disponible",
+          "observed_at": "2026-09-28T15:20:06+02:00",
+          "deadline_at": null,
+          "manual_action": "Consulter l’espace personnel officiel d’aide juridictionnelle afin de prendre connaissance de la nouvelle information liée à la demande.",
+          "campaign_sequence_effect": "NONE"
+        }
+      ],
+      "automatic_links_clicked": false,
+      "replies_sent": 0,
+      "campaign_sequence_effect": "NONE",
+      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+      "notification_prepared_at": "2026-09-28T15:37:23+02:00"
+    }
+  ]
 }
