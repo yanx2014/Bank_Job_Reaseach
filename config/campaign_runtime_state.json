@@ -59187,7 +59187,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-28T12:37:01+02:00",
+  "updated_at": "2026-09-28T14:11:59+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -62745,7 +62745,7 @@
     "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
     "notification_prepared_at": "2026-09-28T12:34:46+02:00"
   },
-  "last_updated_at": "2026-09-28T12:37:01+02:00",
+  "last_updated_at": "2026-09-28T14:11:59+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -64178,44 +64178,35 @@
   },
   "outlook_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
-    "secondary_classification": "MANUAL_APPLICATION_EMAIL_CONFIRMATION_REQUIRED",
-    "classified_at": "2026-09-22T16:13:58+02:00",
-    "sender": "noreply@recruitmail.com",
-    "action_count": 3,
+    "secondary_classification": "MANUAL_ATTENTION_REQUIRED_BATCH",
+    "classified_at": "2026-09-28T14:11:59+02:00",
+    "action_count": 2,
     "actions": [
       {
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiqAAAA",
-        "classification": "OUTSIDE_CAMPAIGN_MANUAL_APPLICATION_EMAIL_CONFIRMATION_REQUIRED",
-        "subject": "Candidature spontanée 2026",
-        "received_at": "2026-09-22T13:51:15Z",
-        "deadline_at": "2026-09-23T13:51:15Z",
-        "status": "PENDING_MANUAL_CONFIRMATION",
-        "sequence_effect": "NONE"
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj_AAAA",
+        "sender": "Service de facturation IONOS <noreply@ionos.fr>",
+        "subject": "Rappel de paiement pour le contrat 300207922",
+        "received_at": "2026-09-28T11:39:20Z",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "manual_action": "Vérifier et régulariser l’impayé du contrat IONOS 300207922 afin d’éviter une limitation, un blocage ou une résiliation de service.",
+        "campaign_sequence_effect": "NONE"
       },
       {
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FipAAAA",
-        "classification": "OUTSIDE_CAMPAIGN_MANUAL_APPLICATION_EMAIL_CONFIRMATION_REQUIRED",
-        "subject": "CDD ANALYSTE SURVEILLANCE RISQUES DE CREDITS H/F",
-        "received_at": "2026-09-22T13:50:12Z",
-        "deadline_at": "2026-09-23T13:50:12Z",
-        "status": "PENDING_MANUAL_CONFIRMATION",
-        "sequence_effect": "NONE"
-      },
-      {
-        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FioAAAA",
-        "classification": "OUTSIDE_CAMPAIGN_MANUAL_APPLICATION_EMAIL_CONFIRMATION_REQUIRED",
-        "subject": "Data Analyst (F/H) - CDD 6 mois - Paris",
-        "received_at": "2026-09-22T13:27:04Z",
-        "deadline_at": "2026-09-23T13:27:04Z",
-        "status": "PENDING_MANUAL_CONFIRMATION",
-        "sequence_effect": "NONE"
+        "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj-AAAA",
+        "sender": "Service comptabilité De Vallière Gestion <compta@de-valliere.com>",
+        "subject": "APPEL LOYER 10-2026",
+        "received_at": "2026-09-28T11:43:23Z",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "manual_action": "Consulter la pièce jointe relative à l’appel de loyer d’octobre 2026 et vérifier le paiement attendu.",
+        "campaign_sequence_effect": "NONE"
       }
     ],
     "automatic_links_clicked": false,
+    "attachments_opened": false,
     "replies_sent": 0,
     "campaign_sequence_effect": "NONE",
     "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
-    "notification_prepared_at": "2026-09-22T16:13:58+02:00"
+    "notification_prepared_at": "2026-09-28T14:11:59+02:00"
   },
   "outlook_security_attention_last": {
     "classified_at": "2026-09-22T18:47:15+02:00",
@@ -64941,5 +64932,122 @@
       "linkedin_pending_sent_invitations_displayed": 257,
       "projection_as_of": "2026-09-27T14:37:47+02:00"
     }
+  },
+  "outlook_manual_attention_history": [
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "MANUAL_APPLICATION_EMAIL_CONFIRMATION_REQUIRED",
+      "classified_at": "2026-09-22T16:13:58+02:00",
+      "sender": "noreply@recruitmail.com",
+      "action_count": 3,
+      "actions": [
+        {
+          "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FiqAAAA",
+          "classification": "OUTSIDE_CAMPAIGN_MANUAL_APPLICATION_EMAIL_CONFIRMATION_REQUIRED",
+          "subject": "Candidature spontanée 2026",
+          "received_at": "2026-09-22T13:51:15Z",
+          "deadline_at": "2026-09-23T13:51:15Z",
+          "status": "PENDING_MANUAL_CONFIRMATION",
+          "sequence_effect": "NONE"
+        },
+        {
+          "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FipAAAA",
+          "classification": "OUTSIDE_CAMPAIGN_MANUAL_APPLICATION_EMAIL_CONFIRMATION_REQUIRED",
+          "subject": "CDD ANALYSTE SURVEILLANCE RISQUES DE CREDITS H/F",
+          "received_at": "2026-09-22T13:50:12Z",
+          "deadline_at": "2026-09-23T13:50:12Z",
+          "status": "PENDING_MANUAL_CONFIRMATION",
+          "sequence_effect": "NONE"
+        },
+        {
+          "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1FioAAAA",
+          "classification": "OUTSIDE_CAMPAIGN_MANUAL_APPLICATION_EMAIL_CONFIRMATION_REQUIRED",
+          "subject": "Data Analyst (F/H) - CDD 6 mois - Paris",
+          "received_at": "2026-09-22T13:27:04Z",
+          "deadline_at": "2026-09-23T13:27:04Z",
+          "status": "PENDING_MANUAL_CONFIRMATION",
+          "sequence_effect": "NONE"
+        }
+      ],
+      "automatic_links_clicked": false,
+      "replies_sent": 0,
+      "campaign_sequence_effect": "NONE",
+      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+      "notification_prepared_at": "2026-09-22T16:13:58+02:00"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "MANUAL_ATTENTION_REQUIRED_BATCH",
+      "classified_at": "2026-09-28T14:11:59+02:00",
+      "action_count": 2,
+      "actions": [
+        {
+          "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj_AAAA",
+          "sender": "Service de facturation IONOS <noreply@ionos.fr>",
+          "subject": "Rappel de paiement pour le contrat 300207922",
+          "received_at": "2026-09-28T11:39:20Z",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "manual_action": "Vérifier et régulariser l’impayé du contrat IONOS 300207922 afin d’éviter une limitation, un blocage ou une résiliation de service.",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj-AAAA",
+          "sender": "Service comptabilité De Vallière Gestion <compta@de-valliere.com>",
+          "subject": "APPEL LOYER 10-2026",
+          "received_at": "2026-09-28T11:43:23Z",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "manual_action": "Consulter la pièce jointe relative à l’appel de loyer d’octobre 2026 et vérifier le paiement attendu.",
+          "campaign_sequence_effect": "NONE"
+        }
+      ],
+      "automatic_links_clicked": false,
+      "attachments_opened": false,
+      "replies_sent": 0,
+      "campaign_sequence_effect": "NONE",
+      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+      "notification_prepared_at": "2026-09-28T14:11:59+02:00"
+    }
+  ],
+  "email_followup_preflight_last": {
+    "checked_at": "2026-09-28T14:11:59+02:00",
+    "intended_slot": "14:30",
+    "status": "DEFERRED_BEFORE_AUTHORIZED_FINAL_SLOT_NO_ELIGIBLE_STOCK",
+    "eligible_due_stock": 0,
+    "missing_from_projection_due_fu1": 0,
+    "candidate_keys": [],
+    "reservations_created": 0,
+    "external_messages_sent": 0,
+    "recipient_guard_send_attempts": 0,
+    "self_recipient_send_attempts": 0,
+    "provider_delta": {
+      "gmail_inbox_messages_after_previous_batch": 5,
+      "gmail_campaign_related": 0,
+      "gmail_outside_campaign_message_ids": [
+        "1a0e7e311844ec00",
+        "1a0e7d9039f79f97",
+        "1a0e7d82a1d84116",
+        "1a0e7be5d6d4be29",
+        "1a0e7bcda8a3a205"
+      ],
+      "gmail_sent_messages_after_previous_batch": 0,
+      "outlook_inbox_messages_after_cursor": 2,
+      "outlook_campaign_related": 0,
+      "outlook_outside_campaign_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj_AAAA",
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQj-AAAA"
+      ],
+      "outlook_sent_messages_after_cursor": 0,
+      "pagination_complete": true
+    },
+    "blockers_preserved": {
+      "outlook_reply_routing_incident": 74,
+      "outlook_self_recipient_guard": 21,
+      "linkedin_thread_inaccessible": 2,
+      "refusal_recipient_mismatch_review_required": 1,
+      "dated_ooo_beyond_campaign_monitoring_end": [
+        "BANK-071"
+      ]
+    },
+    "next_authorized_batch": "2026-09-28T14:30:00+02:00"
   }
 }
