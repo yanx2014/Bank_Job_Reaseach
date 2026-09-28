@@ -16358,6 +16358,111 @@
       ],
       "links_opened": false,
       "reply_sent": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_TECH_NEWSLETTER",
+      "classified_at": "2026-09-28T07:01:13+02:00",
+      "event_id": "gmail:reconciled:1a0e663f10c62668:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e663f10c62668|1a0e663f10c62668",
+      "message_id": "1a0e663f10c62668",
+      "thread_id": "1a0e663f10c62668",
+      "observed_at": "2026-09-28T07:01:00+02:00",
+      "source_history_id": "9186532",
+      "provider_history_id": "9186532",
+      "sender": "L'Usine Digitale <usine-digitale@b2b.infopro-digital.com>",
+      "subject": "Microsoft veut faire de Copilot l’OS du travail - Le Japon songe aux robots soldats",
+      "reason": "Newsletter technologique L’Usine Digitale sans lien avec la campagne bancaire ni un fil de prospect.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_JOB_ALERT",
+      "classified_at": "2026-09-28T07:01:13+02:00",
+      "event_id": "gmail:reconciled:1a0e66352aa410a5:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0e66352aa410a5|1a0e66352aa410a5",
+      "message_id": "1a0e66352aa410a5",
+      "thread_id": "1a0e66352aa410a5",
+      "observed_at": "2026-09-28T07:00:33+02:00",
+      "source_history_id": "9186464",
+      "provider_history_id": "9186464",
+      "sender": "eFinancialCareers <emails@efinancialcareers.com>",
+      "subject": "The latest jobs picked for you!",
+      "reason": "Alerte d’offres eFinancialCareers sans lien avec une réponse, une absence ou un rebond de la campagne d’outreach.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "MANUAL_ATTENTION_REQUIRED_TRAVEL_EMAIL_VERIFICATION",
+      "classified_at": "2026-09-28T07:01:13+02:00",
+      "event_id": "gmail:reconciled:1a0e65b6f48f34e1:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign_manual_attention|1a0e65b6f48f34e1|1a0e65b6f48f34e1",
+      "message_id": "1a0e65b6f48f34e1",
+      "thread_id": "1a0e65b6f48f34e1",
+      "observed_at": "2026-09-28T06:52:26+02:00",
+      "source_history_id": "9186408",
+      "provider_history_id": "9186408",
+      "sender": "Mytrip <no-reply@support.fr.mytrip.com>",
+      "subject": "Mesure requise : Vérifiez votre adresse e-mail",
+      "reason": "Demande Mytrip de vérification de l’adresse e-mail, lien à usage unique valable dix minutes, sans lien avec la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "IMPORTANT",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": true
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "MANUAL_ATTENTION_REQUIRED_FLIGHT_CANCELLATION",
+      "classified_at": "2026-09-28T07:01:13+02:00",
+      "event_id": "gmail:reconciled:1a0e65b3c881dcda:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign_manual_attention|1a0e65b3c881dcda|1a0e65b3c881dcda",
+      "message_id": "1a0e65b3c881dcda",
+      "thread_id": "1a0e65b3c881dcda",
+      "observed_at": "2026-09-28T06:52:13+02:00",
+      "source_history_id": "9186407",
+      "provider_history_id": "9186407",
+      "sender": "Mytrip <schedulechange@support.mytrip.com>",
+      "subject": "1140-993-433 Urgent: Flight Change Options for Order 1140-993-433",
+      "reason": "Mytrip signale l’annulation des segments HU752 Dublin–Pékin et HU7803 Pékin–Guangzhou des 12–13 octobre 2026 et demande un choix de remboursement sous cinq jours.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "IMPORTANT",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": true
     }
   ],
   "gmail_webhook_last_action": {
@@ -33984,15 +34089,15 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-28T06:29:00+02:00",
+    "checked_at": "2026-09-28T07:01:13+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 2,
-    "incoming_messages_after_cursor": 0,
+    "incoming_messages_after_cursor": 1,
     "sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 1,
-    "classified": 0,
-    "outside_campaign": 0,
+    "classified": 1,
+    "outside_campaign": 1,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "application_forwarded": 0,
@@ -34008,25 +34113,30 @@
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 21,
     "recipient_guard_blocked_actions": 95,
-    "outlook_outside_campaign_message_ids": [],
-    "gmail_cross_box_provider_rows_examined": 1,
-    "gmail_cross_box_messages_examined_after_previous_check": 1,
+    "outlook_outside_campaign_message_ids": [
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtPtPAAAA"
+    ],
+    "gmail_cross_box_provider_rows_examined": 4,
+    "gmail_cross_box_messages_examined_after_previous_check": 4,
     "gmail_cross_box_duplicate_rows_ignored": 0,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_outside_campaign_messages": 1,
+    "gmail_cross_box_outside_campaign_messages": 4,
     "gmail_cross_box_outside_campaign_message_ids": [
-      "1a0e602507eba005"
+      "1a0e663f10c62668",
+      "1a0e66352aa410a5",
+      "1a0e65b6f48f34e1",
+      "1a0e65b3c881dcda"
     ],
     "gmail_cross_box_sent_messages_after_previous_check": 0,
-    "gmail_cross_box_check_reason": "ONE_NEW_GMAIL_LANGUAGE_COURSE_PROMOTION_OUTSIDE_BANKING_OUTREACH_CAMPAIGN",
-    "manual_actions_admissible": 0,
-    "inbox_cursor_advanced": false,
+    "gmail_cross_box_check_reason": "FOUR_NEW_GMAIL_OUTSIDE_CAMPAIGN_TWO_MANUAL_TRAVEL_ACTIONS",
+    "manual_actions_admissible": 2,
+    "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEo-EYAAAA",
-    "inbox_cursor_received_at": "2026-09-27T18:57:08Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtPtPAAAA",
+    "inbox_cursor_received_at": "2026-09-28T04:56:36Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_NEW_OUTLOOK_ONE_GMAIL_OUTSIDE_CAMPAIGN_NO_ACTION_QUEUED"
+    "result": "ONE_OUTLOOK_AND_FOUR_GMAIL_OUTSIDE_CAMPAIGN_TWO_MANUAL_TRAVEL_ACTIONS_NO_ACTION_QUEUED"
   },
   "outlook_delivery_review_required": [
     {
@@ -35842,19 +35952,33 @@
       "source_folder": "Boîte de réception",
       "reason": "Newsletter éditoriale/marketing automatisée Entrepreneurs.com sur les dirigeants français, sans lien avec un contact, un fil, une réponse, une absence ou un rebond de la campagne bancaire.",
       "sequence_effect": "NONE"
+    },
+    {
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtPtPAAAA",
+      "received_at": "2026-09-28T04:56:36Z",
+      "sender": "France Travail <nepasrepondre@email.francetravail.fr>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "Accusé de réception de votre demande d'actualisation",
+      "classification": "HORS_CAMPAGNE",
+      "classified_at": "2026-09-28T07:01:13+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Accusé automatique France Travail confirmant l’enregistrement de l’actualisation de septembre 2026, sans lien avec la campagne bancaire.",
+      "sequence_effect": "NONE"
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-28T06:29:00+02:00",
-    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEo-EYAAAA",
-    "cursor_received_at": "2026-09-27T18:57:08Z",
+    "checked_at": "2026-09-28T07:01:13+02:00",
+    "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtPtPAAAA",
+    "cursor_received_at": "2026-09-28T04:56:36Z",
     "provider_pages_examined": 1,
-    "messages_returned_inclusive": 1,
+    "messages_returned_inclusive": 2,
     "inclusive_cursor_duplicates_ignored": 1,
-    "messages_after_cursor": 0,
-    "cursor_advanced": false,
-    "classified_outside_campaign": 0,
-    "result": "NO_NEW_OUTLOOK_MESSAGE_AFTER_DURABLE_CURSOR"
+    "messages_after_cursor": 1,
+    "cursor_advanced": true,
+    "classified_outside_campaign": 1,
+    "result": "ONE_NEW_OUTLOOK_OUTSIDE_CAMPAIGN_CURSOR_ADVANCED"
   },
   "outlook_returns_processed": [
     {
@@ -36833,7 +36957,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-28T06:29:00+02:00",
+    "checked_at": "2026-09-28T07:01:13+02:00",
     "distinct_sent_cursor_initialized": true,
     "latest_sent_cursor": {
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
@@ -61860,21 +61984,20 @@
   },
   "gmail_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
-    "secondary_classification": "MANUAL_ATTENTION_REQUIRED_FLIGHT_CHANGE",
-    "classified_at": "2026-09-28T03:18:45+02:00",
-    "event_id": "gmail:reconciled:1a0e58d6cbb32465:message_added",
+    "secondary_classification": "MANUAL_ATTENTION_REQUIRED_FLIGHT_CANCELLATION",
+    "classified_at": "2026-09-28T07:01:13+02:00",
+    "event_id": "gmail:reconciled:1a0e65b3c881dcda:message_added",
     "external_action": "NONE_CLASSIFICATION_ONLY",
-    "idempotency_key": "gmail|outside_campaign_manual_attention|1a0e58d6cbb32465|1a0e58d6cbb32465",
-    "message_id": "1a0e58d6cbb32465",
-    "thread_id": "1a0e58d6cbb32465",
-    "observed_at": "2026-09-28T03:07:05+02:00",
-    "source_history_id": "9185646",
-    "provider_history_id": "9185646",
-    "sender": "service_info@airchina.com",
-    "subject": "【中国国航】航班变更通知 [Air China] Notice of Flight Change",
-    "reason": "Notification Air China sans lien avec la campagne bancaire : le vol CA1386 Guangzhou–Beijing du 9 novembre 2026 à 06:30 est remplacé par CA1310 à 08:00, arrivée annoncée à 11:10.",
+    "idempotency_key": "gmail|outside_campaign_manual_attention|1a0e65b3c881dcda|1a0e65b3c881dcda",
+    "message_id": "1a0e65b3c881dcda",
+    "thread_id": "1a0e65b3c881dcda",
+    "observed_at": "2026-09-28T06:52:13+02:00",
+    "source_history_id": "9186407",
+    "provider_history_id": "9186407",
+    "sender": "Mytrip <schedulechange@support.mytrip.com>",
+    "subject": "1140-993-433 Urgent: Flight Change Options for Order 1140-993-433",
+    "reason": "Deux segments du trajet Paris–Guangzhou des 12–13 octobre 2026 sont annulés ; Mytrip demande un choix de remboursement.",
     "sequence_effect": "NONE",
-    "gmail_label_applied": false,
     "marked_read": false,
     "provider_labels": [
       "UNREAD",
@@ -61884,9 +62007,13 @@
     ],
     "links_opened": false,
     "reply_sent": false,
-    "manual_action": "Vérifier la réservation auprès d’Air China ou du canal d’achat et décider si le nouvel horaire convient ; un remboursement des segments non utilisés est indiqué comme possible via le canal d’achat.",
+    "manual_action": "Répondre à Mytrip avec l’option choisie au plus tard le 3 octobre 2026 vers 06:52 Europe/Paris. Le trajet aller AF1616 Paris–Dublin reste annoncé à l’heure, mais HU752 Dublin–Pékin et HU7803 Pékin–Guangzhou sont annulés. Vérifier aussi les effets sur la garantie d’auto-transfert.",
+    "related_message_ids": [
+      "1a0e65b6f48f34e1"
+    ],
+    "related_message_note": "Mytrip a envoyé séparément une vérification d’adresse valable dix minutes ; si cette vérification était attendue et le lien a expiré, demander un nouveau lien depuis le site ou l’application officiels.",
     "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
-    "notification_prepared_at": "2026-09-28T03:18:45+02:00"
+    "notification_prepared_at": "2026-09-28T07:01:13+02:00"
   },
   "last_updated_at": "2026-09-27T16:08:42+02:00",
   "email_followup_daily_totals": {
@@ -62629,23 +62756,23 @@
     "prospect_sequences_advanced": 0
   },
   "outlook_recipient_guard_last": {
-    "checked_at": "2026-09-28T06:29:00+02:00",
+    "checked_at": "2026-09-28T07:01:13+02:00",
     "policy_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
     "incident_key": "OUTLOOK_SELF_RECIPIENT_INCIDENT_2026_09_21",
     "quarantined_self_recipient_messages": 21,
     "recipient_self_address_guard_actions": 21,
     "routing_incident_blocked_actions": 74,
     "total_blocked_actions": 95,
-    "new_inbox_messages_after_cursor": 0,
+    "new_inbox_messages_after_cursor": 1,
     "new_sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 1,
-    "cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEo-EYAAAA",
-    "inbox_cursor_received_at": "2026-09-27T18:57:08Z",
+    "cursor_advanced": true,
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACARMAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtPtPAAAA",
+    "inbox_cursor_received_at": "2026-09-28T04:56:36Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
     "external_action_taken": false,
-    "result": "NO_NEW_OUTLOOK_MESSAGE_GUARD_STANDING"
+    "result": "ONE_NEW_OUTLOOK_OUTSIDE_CAMPAIGN_GUARD_STANDING"
   },
   "linkedin_control_last": {
     "checked_at": "2026-09-27T16:47:19+02:00",
@@ -63265,26 +63392,34 @@
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-28T06:29:00+02:00",
-    "gmail_messages_after_cursor": 1,
+    "run_at": "2026-09-28T07:01:13+02:00",
+    "gmail_messages_after_cursor": 4,
     "campaign_related_messages_after_cursor": 0,
-    "outside_campaign_messages": 1,
+    "outside_campaign_messages": 4,
     "outside_campaign_message_ids": [
-      "1a0e602507eba005"
+      "1a0e663f10c62668",
+      "1a0e66352aa410a5",
+      "1a0e65b6f48f34e1",
+      "1a0e65b3c881dcda"
     ],
     "gmail_sent_messages_after_cursor": 0,
-    "outlook_incoming_messages_after_cursor": 0,
+    "outlook_incoming_messages_after_cursor": 1,
     "outlook_sent_messages_after_cursor": 0,
-    "classifications_created": 1,
+    "classifications_created": 5,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_basis": "AFTER_PREVIOUS_DURABLE_CROSS_BOX_CHECK_2026-09-28T03:40:14+02:00",
-    "provider_rows_returned": 1,
+    "cursor_basis": "AFTER_PREVIOUS_DURABLE_CROSS_BOX_CHECK_2026-09-28T06:29:00+02:00",
+    "provider_rows_returned": 4,
     "duplicate_already_processed_rows_ignored": 0,
     "cross_box_duplicate_pairs": [],
-    "outside_campaign_reason": "E2LANGUAGE_PROMOTIONAL_EMAIL_OUTSIDE_BANKING_OUTREACH_CLASSIFIER",
-    "manual_actions_admissible": 0,
-    "result": "ONE_GMAIL_OUTSIDE_CAMPAIGN_NO_OUTLOOK_DELTA_NO_ACTION"
+    "outside_campaign_reasons": {
+      "1a0e663f10c62668": "OUTSIDE_CAMPAIGN_TECH_NEWSLETTER",
+      "1a0e66352aa410a5": "OUTSIDE_CAMPAIGN_JOB_ALERT",
+      "1a0e65b6f48f34e1": "MANUAL_ATTENTION_REQUIRED_TRAVEL_EMAIL_VERIFICATION",
+      "1a0e65b3c881dcda": "MANUAL_ATTENTION_REQUIRED_FLIGHT_CANCELLATION"
+    },
+    "manual_actions_admissible": 2,
+    "result": "FOUR_GMAIL_OUTSIDE_CAMPAIGN_TWO_MANUAL_TRAVEL_ACTIONS_ONE_OUTLOOK_OUTSIDE_CAMPAIGN_NO_SEND"
   },
   "outlook_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
