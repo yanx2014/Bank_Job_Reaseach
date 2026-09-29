@@ -40,7 +40,15 @@ ALLOWED_TRANSITIONS: dict[ApplicationState, frozenset[ApplicationState]] = {
         {ApplicationState.SUBMITTING, ApplicationState.PREPARED, ApplicationState.WITHDRAWN}
     ),
     ApplicationState.SUBMITTING: frozenset(
-        {ApplicationState.SUBMITTED, ApplicationState.BLOCKED, ApplicationState.FAILED}
+        {
+            ApplicationState.SUBMITTED,
+            ApplicationState.SUBMISSION_UNKNOWN,
+            ApplicationState.BLOCKED,
+            ApplicationState.FAILED,
+        }
+    ),
+    ApplicationState.SUBMISSION_UNKNOWN: frozenset(
+        {ApplicationState.SUBMITTED, ApplicationState.WITHDRAWN}
     ),
     ApplicationState.BLOCKED: frozenset(
         {ApplicationState.PREPARING, ApplicationState.WITHDRAWN}
