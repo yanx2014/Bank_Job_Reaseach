@@ -2,11 +2,13 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import urllib.parse
 import urllib.request
 from collections.abc import Callable
 from datetime import UTC, datetime
+from pathlib import Path
 from typing import Any, Protocol
 from urllib.parse import urlparse
 
@@ -30,7 +32,7 @@ class AccessTokenProvider(Protocol):
 
 
 class MsalKeyringTokenProvider:
-    """Delegated Microsoft token provider with an OS-keyring-backed MSAL cache."""
+    """Delegated Microsoft token provider with a DPAPI-encrypted MSAL cache."""
 
     def __init__(
         self,
@@ -40,6 +42,7 @@ class MsalKeyringTokenProvider:
         authority: str = "https://login.microsoftonline.com/consumers",
         scopes: tuple[str, ...] = ("Mail.Read",),
         keyring_service: str = "ats-automation-msal-cache",
+        cache_path: str | Path | None = None,
         device_prompt: Callable[[str], None] = print,
     ) -> None:
         self.client_id = client_id
@@ -47,22 +50,38 @@ class MsalKeyringTokenProvider:
         self.authority = authority
         self.scopes = scopes
         self.keyring_service = keyring_service
+        self.cache_path = Path(cache_path) if cache_path is not None else None
         self.device_prompt = device_prompt
 
     def acquire_token(self) -> str:
         try:
-            import keyring
             import msal
+            from msal_extensions import build_encrypted_persistence
         except ImportError as exc:
             raise OutlookGraphError(
                 "install the auth extra to use Microsoft Graph verification"
             ) from exc
 
+        cache_location = self._cache_location()
+        try:
+            cache_location.parent.mkdir(parents=True, exist_ok=True)
+            persistence = build_encrypted_persistence(str(cache_location))
+            if not bool(getattr(persistence, "is_encrypted", False)):
+                raise OutlookGraphError("Microsoft token-cache encryption is unavailable")
+        except OutlookGraphError:
+            raise
+        except Exception as exc:
+            raise OutlookGraphError(
+                "the encrypted Microsoft token cache could not be initialized"
+            ) from exc
+
         cache = msal.SerializableTokenCache()
         try:
-            serialized = keyring.get_password(self.keyring_service, self.mailbox_account)
+            serialized = persistence.load() if persistence.exists() else ""
         except Exception as exc:
-            raise OutlookGraphError("the OS keyring is unavailable") from exc
+            raise OutlookGraphError(
+                "the encrypted Microsoft token cache could not be read"
+            ) from exc
         if serialized:
             cache.deserialize(serialized)
         app = msal.PublicClientApplication(
@@ -97,14 +116,26 @@ class MsalKeyringTokenProvider:
             )
         if cache.has_state_changed:
             try:
-                keyring.set_password(
-                    self.keyring_service,
-                    self.mailbox_account,
-                    cache.serialize(),
-                )
+                persistence.save(cache.serialize())
             except Exception as exc:
-                raise OutlookGraphError("the OS keyring could not store the token cache") from exc
+                raise OutlookGraphError(
+                    "the encrypted Microsoft token cache could not be stored"
+                ) from exc
         return str(result["access_token"])
+
+    def _cache_location(self) -> Path:
+        if self.cache_path is not None:
+            return self.cache_path
+        base = os.environ.get("LOCALAPPDATA")
+        if base:
+            root = Path(base)
+        else:
+            root = Path.home() / ".local" / "share"
+        identity = (
+            f"{self.keyring_service}|{self.client_id}|{self.mailbox_account.casefold()}"
+        )
+        suffix = hashlib.sha256(identity.encode()).hexdigest()[:16]
+        return root / "ATSAutomation" / f"msal-token-cache-{suffix}.bin"
 
     @staticmethod
     def _authorized_account(result: dict[str, Any]) -> str:
