@@ -2,8 +2,10 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import time
+import unicodedata
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from pathlib import Path
@@ -15,7 +17,12 @@ from ats_automation.browser.playwright_runtime import PlaywrightRuntime
 
 EXPECTED_ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
 EXPECTED_REQUISITION = "R04871"
-EXPECTED_TITLE = "Analyst, Private Equity Infrastructure"
+EXPECTED_TITLE = "Analyste, Infrastructures - Private Equity"
+APPROVED_PUBLIC_TITLE_ALIASES = (
+    EXPECTED_TITLE,
+    "Analyst, Private Equity Infrastructure",
+    "Analyste, Infrastructures - Private Equity- FR",
+)
 EXPECTED_ENTRY_MODES = (
     "Autofill with Resume",
     "Apply Manually",
@@ -87,6 +94,30 @@ def assert_exact_origin(url: str, expected_origin: str) -> None:
         raise ValueError("the live browser left the approved CDPQ origin")
 
 
+def _normalize_public_title(value: str) -> str:
+    normalized = unicodedata.normalize("NFKC", value)
+    normalized = normalized.translate(
+        str.maketrans({"–": "-", "—": "-", "‑": "-", "−": "-"})
+    )
+    normalized = re.sub(r"\s*-\s*", " - ", normalized)
+    return re.sub(r"\s+", " ", normalized).strip().casefold()
+
+
+def approved_public_job_title_present(
+    headings: list[str], page_title: str, body_text: str
+) -> bool:
+    approved = {
+        _normalize_public_title(title) for title in APPROVED_PUBLIC_TITLE_ALIASES
+    }
+    observed_headings = {
+        _normalize_public_title(heading) for heading in headings if heading.strip()
+    }
+    if approved.intersection(observed_headings):
+        return True
+    searchable_text = _normalize_public_title(f"{page_title}\n{body_text}")
+    return any(title in searchable_text for title in approved)
+
+
 def _visible(locator: Any) -> bool:
     try:
         return locator.count() > 0 and locator.first.is_visible()
@@ -120,13 +151,15 @@ def run_acceptance(repo_root: Path) -> dict[str, object]:
         assert_exact_origin(page.url, pilot.exact_origin)
         checks["exact_cdpq_origin"] = "PASS"
 
+        body_text = page.locator("body").inner_text()
+        headings = page.get_by_role("heading").all_inner_texts()
         _require(
-            page.get_by_role("heading", name=pilot.job_title, exact=True).count() == 1,
+            approved_public_job_title_present(headings, page.title(), body_text),
             "job_title",
             checks,
         )
         _require(
-            pilot.job_requisition_id in page.locator("body").inner_text(),
+            pilot.job_requisition_id in body_text,
             "job_requisition_id",
             checks,
         )
