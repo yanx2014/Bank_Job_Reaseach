@@ -1,4 +1,4 @@
-version: 4
+version: 5
 updated_at: "2026-09-29"
 owner: "Yann-Emmanuel BROU"
 scope: "international_linkedin_job_search"
@@ -50,19 +50,40 @@ search:
       fr: "Banques d’investissement"
       en: "Investment Banking"
   distance_km: 25
+  company_size:
+    minimum_employees: 501
+    rule_type: "hard_eligibility_gate"
+    linkedin_ranges:
+      - "501-1000"
+      - "1001-5000"
+      - "5001-10000"
+      - "10001+"
+    below_minimum_action: "reject_without_application"
+    unknown_action: "NEEDS_COMPANY_SIZE_VERIFICATION"
+    preferred_evidence: "official_linkedin_company_page"
+    fallback_evidence: "official_company_source"
+    forbidden_inference_sources:
+      - "company_reputation"
+      - "revenue"
+      - "linkedin_follower_count"
 
 search_versions:
   v1:
     mode: "native_linkedin_filters"
-    rule: "Use the native LinkedIn Jobs filters defined in search whenever every filter can be applied exactly."
+    rule: "Use the native LinkedIn Jobs filters defined in search whenever every filter can be applied exactly, including company-size ranges representing at least 501 employees."
   v2:
     mode: "search_bar_fallback"
-    exact_query_fr: "Premier emploi analyst Contrat ou Temps plein publié la semaine écoulée secteur Services financiers Banques d’investissement ou Services bancaires."
+    exact_query_fr: "Premier emploi analyst Contrat ou Temps plein publié la semaine écoulée secteur Services financiers Banques d’investissement ou Services bancaires dans une entreprise de 501 employés minimum."
     use_when: "Use only when LinkedIn Jobs cannot apply every V1 native filter exactly."
     native_filters_allowed:
       - "country"
     country_execution: "Run the exact same query separately for FR, GB, US, LU and CH, applying only the corresponding country filter."
-    forbidden_native_filters: "Do not add date, experience, job type, industry, distance or any other LinkedIn filter in V2."
+    forbidden_native_filters: "Do not add date, experience, job type, industry, company size, distance or any other LinkedIn filter in V2."
+    post_collection_company_size_gate:
+      minimum_employees: 501
+      below_minimum_action: "reject_without_application"
+      unknown_action: "NEEDS_COMPANY_SIZE_VERIFICATION"
+      rule: "Verify company size before any application; the V2 phrase is not proof of employee count."
 
 countries:
   - code: "FR"
@@ -146,6 +167,7 @@ qualification:
     - "target_country"
     - "recency"
     - "allowed_contract"
+    - "company_size_minimum_501"
     - "not_internship"
     - "mandatory_language"
     - "explicitly_missing_indispensable_requirement"
@@ -177,6 +199,7 @@ recruiter_invitation:
     - "linkedin_match_medium_or_high"
     - "or_legacy_full_qualification_passed"
   low_match_action: "Do not apply and do not invite the recruiter for that job."
+  undersized_company_action: "If verified employee count is below 501, do not apply and do not invite the recruiter for that job."
   send_after: "confirmed_application_submission"
   send_before_confirmed_application: false
   waiting_status: "WAITING_FOR_CONFIRMED_APPLICATION"
