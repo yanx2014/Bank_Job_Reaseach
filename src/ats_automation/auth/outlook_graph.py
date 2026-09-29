@@ -79,9 +79,14 @@ class MsalKeyringTokenProvider:
         try:
             serialized = persistence.load() if persistence.exists() else ""
         except Exception as exc:
-            raise OutlookGraphError(
-                "the encrypted Microsoft token cache could not be read"
-            ) from exc
+            self._quarantine_unreadable_cache(cache_location, exc)
+            try:
+                persistence = build_encrypted_persistence(str(cache_location))
+            except Exception as rebuild_exc:
+                raise OutlookGraphError(
+                    "the encrypted Microsoft token cache could not be rebuilt"
+                ) from rebuild_exc
+            serialized = ""
         if serialized:
             cache.deserialize(serialized)
         app = msal.PublicClientApplication(
@@ -136,6 +141,22 @@ class MsalKeyringTokenProvider:
         )
         suffix = hashlib.sha256(identity.encode()).hexdigest()[:16]
         return root / "ATSAutomation" / f"msal-token-cache-{suffix}.bin"
+
+    @staticmethod
+    def _quarantine_unreadable_cache(cache_location: Path, cause: Exception) -> None:
+        del cause
+        if not cache_location.exists():
+            return
+        timestamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
+        backup = cache_location.with_name(
+            f"{cache_location.name}.unreadable-{timestamp}"
+        )
+        try:
+            cache_location.replace(backup)
+        except Exception as exc:
+            raise OutlookGraphError(
+                "the unreadable encrypted Microsoft token cache could not be quarantined"
+            ) from exc
 
     @staticmethod
     def _authorized_account(result: dict[str, Any]) -> str:
