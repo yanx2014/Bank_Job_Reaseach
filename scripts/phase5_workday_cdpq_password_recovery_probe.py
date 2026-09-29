@@ -4,6 +4,7 @@ import json
 import os
 import sys
 import time
+import webbrowser
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
@@ -18,11 +19,18 @@ from ats_automation.auth import (
 )
 from ats_automation.browser.playwright_runtime import PlaywrightRuntime
 
-from phase5_workday_cdpq_acceptance import (
-    assert_exact_origin,
-    load_pilot,
-    wait_for_public_job_identity,
-)
+try:
+    from .phase5_workday_cdpq_acceptance import (
+        assert_exact_origin,
+        load_pilot,
+        wait_for_public_job_identity,
+    )
+except ImportError:  # Direct script execution from the repository root.
+    from phase5_workday_cdpq_acceptance import (
+        assert_exact_origin,
+        load_pilot,
+        wait_for_public_job_identity,
+    )
 
 
 APPROVAL_PHRASE = "APPROVE CDPQ PASSWORD RECOVERY CHECK"
@@ -36,6 +44,23 @@ SUBJECT_MARKERS = (
     "account recovery",
     "récupération",
 )
+
+
+def _open_microsoft_device_authorization(message: str) -> None:
+    print("")
+    print("------------------------------------------------------------")
+    print("MICROSOFT GRAPH AUTHORIZATION REQUIRED")
+    print("------------------------------------------------------------")
+    print("This is NOT a Workday password-recovery email or code.")
+    print("Microsoft will not send this device code to Outlook.")
+    print("The Microsoft authorization page is opening in your browser.")
+    print("Enter the code shown below directly on that page.")
+    print("Do not copy the code into ChatGPT, a log, or any other message.")
+    print("")
+    print(message)
+    print("------------------------------------------------------------")
+    print("")
+    webbrowser.open("https://www.microsoft.com/link", new=2)
 
 
 def _require(condition: bool, code: str, checks: dict[str, str]) -> None:
@@ -165,8 +190,12 @@ def run_probe(repo_root: Path) -> dict[str, object]:
         mailbox_account=policy.mailbox_account,
         authority=policy.graph_authority,
         scopes=policy.graph_scopes,
+        device_prompt=_open_microsoft_device_authorization,
     )
+    print("Checking the saved Microsoft Graph authorization...")
     token_provider.acquire_token()
+    print("Microsoft Graph authorization: PASS")
+    print("No Workday password-recovery request has been sent yet.")
     checks["outlook_provider_available"] = "PASS"
     probe = GraphOutlookPasswordRecoveryProbe(token_provider)
 
@@ -195,6 +224,8 @@ def run_probe(repo_root: Path) -> dict[str, object]:
             "single_recovery_submit",
         )
         reset_requested = True
+        print("Workday password-recovery request: SENT ONCE")
+        print("Waiting for authenticated Outlook message metadata...")
         checks["single_recovery_request_sent"] = "PASS"
         assert_exact_origin(page.url, pilot.exact_origin)
         checks["post_request_origin"] = "PASS"
