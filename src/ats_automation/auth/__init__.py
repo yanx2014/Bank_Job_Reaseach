@@ -6,11 +6,14 @@ from .account_flow import (
     AccountLifecycleStatus,
 )
 from .contracts import (
+    AccountExistenceStatus,
     AuthOperationResult,
     AuthOperationStatus,
     CredentialInjector,
     CredentialProvisioner,
     GeneratedCredentialSink,
+    PasswordRecoveryObservation,
+    PasswordRecoveryProbeRequest,
     SecretInputSink,
     VerificationRequest,
     VerificationResolver,
@@ -23,6 +26,7 @@ from .onepassword import (
 )
 from .outlook_graph import (
     AccessTokenProvider,
+    GraphOutlookPasswordRecoveryProbe,
     GraphOutlookVerificationResolver,
     MsalKeyringTokenProvider,
     OutlookGraphError,
@@ -33,6 +37,7 @@ from .username_policy import UsernamePolicy
 
 __all__ = [
     "AccessTokenProvider",
+    "AccountExistenceStatus",
     "AccountActionPage",
     "AccountLifecycleCoordinator",
     "AccountLifecycleResult",
@@ -45,11 +50,14 @@ __all__ = [
     "CredentialLookupStatus",
     "CredentialProvisioner",
     "GeneratedCredentialSink",
+    "GraphOutlookPasswordRecoveryProbe",
     "GraphOutlookVerificationResolver",
     "MsalKeyringTokenProvider",
     "OnePasswordCliInjector",
     "OnePasswordError",
     "OutlookGraphError",
+    "PasswordRecoveryObservation",
+    "PasswordRecoveryProbeRequest",
     "PlaywrightSecretInputSink",
     "SecretInputSink",
     "SecureAuthError",
