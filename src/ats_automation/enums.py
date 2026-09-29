@@ -34,6 +34,19 @@ class AuthAction(StrEnum):
     RESET_PASSWORD = "reset_password"
 
 
+class CampaignAction(StrEnum):
+    CREATE_ACCOUNT = "create_account"
+    RESET_PASSWORD = "reset_password"
+    SUBMIT_APPLICATION = "submit_application"
+
+
+class CampaignAuthorizationStatus(StrEnum):
+    PENDING = "pending"
+    ACTIVE = "active"
+    REVOKED = "revoked"
+    EXPIRED = "expired"
+
+
 class VerificationState(StrEnum):
     PENDING = "pending"
     COMPLETED = "completed"
@@ -68,6 +81,7 @@ class EventType(StrEnum):
     ACCOUNT_ACTION_COMPLETED = "account_action_completed"
     ACCOUNT_ACTION_AMBIGUOUS = "account_action_ambiguous"
     USERNAME_SELECTION_BLOCKED = "username_selection_blocked"
+    CAMPAIGN_ACTION_DELEGATED = "campaign_action_delegated"
 
 
 class ApprovalStatus(StrEnum):
