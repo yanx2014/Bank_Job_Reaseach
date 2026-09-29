@@ -14,10 +14,19 @@ from .username_policy import UsernamePolicy
 
 class AccountLifecycleStatus(StrEnum):
     COMPLETED = "completed"
+    EXISTING_ACCOUNT = "existing_account"
     VERIFICATION_REQUIRED = "verification_required"
     USER_ACTION_REQUIRED = "user_action_required"
     PROVIDER_UNAVAILABLE = "provider_unavailable"
     AMBIGUOUS = "ambiguous"
+
+
+class AccountAlreadyExistsError(RuntimeError):
+    """Raised only after the live ATS explicitly rejects an already-used email."""
+
+    def __init__(self, evidence_hash: str) -> None:
+        super().__init__("the approved email is already registered for this ATS origin")
+        self.evidence_hash = evidence_hash
 
 
 @dataclass(frozen=True, slots=True)
@@ -124,6 +133,31 @@ class AccountLifecycleCoordinator:
                 sink=page,
             )
             evidence_hash = page.submit_account_action(AuthAction.CREATE_ACCOUNT)
+        except AccountAlreadyExistsError as error:
+            try:
+                assert_no_secrets(error.evidence_hash)
+                provisioner.discard_created_credential(
+                    credential_alias=account.credential_alias,
+                )
+            except Exception as cleanup_error:
+                return self._ambiguous(job_key, account_key, cleanup_error)
+            self.database.update_account_state(account_key, AccountState.RESET_REQUESTED)
+            self.database.record_job_event(
+                job_key,
+                EventType.ACCOUNT_ACTION_COMPLETED,
+                {
+                    "account_key": account_key,
+                    "action": AuthAction.CREATE_ACCOUNT.value,
+                    "result": "existing_account_detected",
+                    "evidence_hash": error.evidence_hash,
+                },
+            )
+            return AccountLifecycleResult(
+                AccountLifecycleStatus.EXISTING_ACCOUNT,
+                False,
+                "Workday confirmed that the approved Outlook address is already registered",
+                evidence_hash=error.evidence_hash,
+            )
         except Exception as error:
             return self._ambiguous(job_key, account_key, error)
         if not evidence_hash:
@@ -131,6 +165,13 @@ class AccountLifecycleCoordinator:
         evidence_hash = evidence_hash.strip()
         try:
             assert_no_secrets(evidence_hash)
+            provisioner.finalize_created_credential(
+                credential_alias=account.credential_alias,
+                exact_origin=self.auth._https_origin(
+                    account.exact_origin,
+                    error_message="ATS account origin must use HTTPS",
+                ),
+            )
         except Exception as error:
             return self._ambiguous(job_key, account_key, error)
 
