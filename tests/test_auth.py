@@ -618,6 +618,18 @@ class MsalMailboxIdentityTests(unittest.TestCase):
 
     @staticmethod
     def modules(username: str, writes: list[tuple[str, str, str]]):
+        class FakePersistence:
+            is_encrypted = True
+
+            def exists(self) -> bool:
+                return False
+
+            def load(self) -> str:
+                return ""
+
+            def save(self, value: str) -> None:
+                writes.append(("encrypted-cache", "local", value))
+
         class FakeApp:
             def __init__(self, *args, **kwargs) -> None:
                 del args, kwargs
@@ -641,23 +653,21 @@ class MsalMailboxIdentityTests(unittest.TestCase):
                     "id_token_claims": {"preferred_username": username},
                 }
 
-        keyring = SimpleNamespace(
-            get_password=lambda *args: None,
-            set_password=lambda service, account, value: writes.append(
-                (service, account, value)
-            ),
-        )
         msal = SimpleNamespace(
             SerializableTokenCache=MsalMailboxIdentityTests.FakeCache,
             PublicClientApplication=FakeApp,
         )
-        return {"keyring": keyring, "msal": msal}
+        msal_extensions = SimpleNamespace(
+            build_encrypted_persistence=lambda location: FakePersistence()
+        )
+        return {"msal": msal, "msal_extensions": msal_extensions}
 
     def test_wrong_microsoft_account_is_rejected_before_cache_write(self) -> None:
         writes: list[tuple[str, str, str]] = []
         provider = MsalKeyringTokenProvider(
             client_id="test-client",
             mailbox_account=EMAIL,
+            cache_path="test-token-cache.bin",
             device_prompt=lambda message: None,
         )
         with patch.dict(
@@ -675,6 +685,7 @@ class MsalMailboxIdentityTests(unittest.TestCase):
         provider = MsalKeyringTokenProvider(
             client_id="test-client",
             mailbox_account=EMAIL,
+            cache_path="test-token-cache.bin",
             device_prompt=lambda message: None,
         )
         with patch.dict(sys.modules, self.modules(EMAIL, writes)):
