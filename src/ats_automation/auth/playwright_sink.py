@@ -34,6 +34,29 @@ class PlaywrightSecretInputSink:
         username_fields.first.fill(username)
         password_fields.first.fill(password)
 
+    def enter_generated_credentials(
+        self,
+        login_identifier: str,
+        password: str,
+        *,
+        identifier_required: bool,
+    ) -> None:
+        """Fill account-creation/reset controls without returning generated material."""
+        self._origin_policy.assert_allowed(self.url)
+        password_fields = self._page.locator('input[type="password"]:visible')
+        password_count = password_fields.count()
+        if password_count not in {1, 2}:
+            raise SecureInputError("expected one or two visible new-password fields")
+        identifier_fields = self._page.locator(
+            'input[autocomplete="username"]:visible, input[type="email"]:visible'
+        )
+        if identifier_required and identifier_fields.count() != 1:
+            raise SecureInputError("expected exactly one visible account identifier field")
+        if identifier_fields.count() == 1:
+            identifier_fields.first.fill(login_identifier)
+        for index in range(password_count):
+            password_fields.nth(index).fill(password)
+
     def enter_verification_code(self, code: str) -> None:
         self._origin_policy.assert_allowed(self.url)
         fields = self._page.locator(
