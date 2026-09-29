@@ -78,5 +78,61 @@ def approve_auth_action(approval_id: str) -> dict[str, object]:
     return facade.approve_auth_action(approval_id).as_dict()
 
 
+@mcp.tool()
+def request_campaign_authorization(
+    label: str,
+    actions: list[str],
+    countries: list[str],
+    platforms: list[str],
+    ttl_days: int = 30,
+) -> dict[str, object]:
+    """Request one explicit, scope-limited campaign mandate."""
+    return facade.request_campaign_authorization(
+        label=label,
+        actions=actions,
+        countries=countries,
+        platforms=platforms,
+        ttl_days=ttl_days,
+    ).as_dict()
+
+
+@mcp.tool()
+def approve_campaign_authorization(authorization_id: str) -> dict[str, object]:
+    """Activate one pending campaign mandate after explicit user approval."""
+    return facade.approve_campaign_authorization(authorization_id).as_dict()
+
+
+@mcp.tool()
+def authorize_auth_action(
+    authorization_id: str,
+    job_key: str,
+    account_key: str,
+    action: str,
+    ttl_minutes: int = 30,
+) -> dict[str, object]:
+    """Derive an audited one-use auth approval from an active campaign mandate."""
+    return facade.authorize_auth_action(
+        authorization_id=authorization_id,
+        job_key=job_key,
+        account_key=account_key,
+        action=action,
+        ttl_minutes=ttl_minutes,
+    ).as_dict()
+
+
+@mcp.tool()
+def authorize_submission_action(
+    authorization_id: str,
+    job_key: str,
+    ttl_minutes: int = 30,
+) -> dict[str, object]:
+    """Derive an audited one-use submission approval from an active mandate."""
+    return facade.authorize_submission_action(
+        authorization_id=authorization_id,
+        job_key=job_key,
+        ttl_minutes=ttl_minutes,
+    ).as_dict()
+
+
 if __name__ == "__main__":
     mcp.run(transport=os.environ.get("ATS_MCP_TRANSPORT", "stdio"))
