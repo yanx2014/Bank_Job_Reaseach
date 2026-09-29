@@ -171,11 +171,11 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9197467",
-    "gmail_last_processed_message_id": "1a0edb6ace49116c",
+    "gmail_last_processed_history_id": "9198112",
+    "gmail_last_processed_message_id": "1a0edec0a00aa8a0",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkFAAAA",
-    "outlook_last_processed_received_at": "2026-09-29T09:03:43Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkHAAAA",
+    "outlook_last_processed_received_at": "2026-09-29T16:21:52Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z",
     "gmail_sent_last_processed_history_id": "9188720",
@@ -35961,15 +35961,15 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-29T17:28:50.414+02:00",
+    "checked_at": "2026-09-29T18:24:09.708+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 4,
-    "incoming_messages_after_cursor": 0,
+    "incoming_messages_after_cursor": 2,
     "sent_messages_after_cursor": 0,
-    "inclusive_cursor_duplicates_ignored": 2,
-    "classified": 3,
-    "outside_campaign": 3,
+    "inclusive_cursor_duplicates_ignored": 3,
+    "classified": 13,
+    "outside_campaign": 13,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "application_forwarded": 0,
@@ -35985,30 +35985,45 @@
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 21,
     "recipient_guard_blocked_actions": 95,
-    "outlook_outside_campaign_message_ids": [],
-    "gmail_cross_box_provider_rows_examined": 4,
+    "outlook_outside_campaign_message_ids": [
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkGAAAA",
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkHAAAA"
+    ],
+    "gmail_cross_box_provider_rows_examined": 12,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_outside_campaign_messages": 3,
+    "gmail_cross_box_outside_campaign_messages": 11,
     "gmail_cross_box_outside_campaign_message_ids": [
-      "1a0edb098df7dd9f",
-      "1a0edb25fbd8a87d",
-      "1a0edb6ace49116c"
+      "1a0edec0a00aa8a0",
+      "1a0ede71e3db5036",
+      "1a0ede64f6d344f7",
+      "1a0ede5282d5bcf7",
+      "1a0ede4ff8a961f4",
+      "1a0ede4ce05d74bb",
+      "1a0ede4bca6e37c1",
+      "1a0ede4b5ee6ceb3",
+      "1a0ede4898fbcd1b",
+      "1a0ede476f7335f1",
+      "1a0edd97d0de8438"
     ],
     "gmail_cross_box_sent_manual_request_candidates": 0,
-    "gmail_cross_box_check_reason": "THREE_NEW_GITHUB_ACTIONS_FAILURE_NOTIFICATIONS_OUTSIDE_CAMPAIGN",
-    "manual_actions_admissible": 3,
+    "gmail_cross_box_check_reason": "ELEVEN_NEW_GMAIL_MESSAGES_ALL_OUTSIDE_CAMPAIGN_SEVEN_NEW_GITHUB_ACTIONS_FAILURE_NOTIFICATIONS",
+    "manual_actions_admissible": 7,
     "manual_attention_message_ids": [
-      "1a0edb098df7dd9f",
-      "1a0edb25fbd8a87d",
-      "1a0edb6ace49116c"
+      "1a0ede5282d5bcf7",
+      "1a0ede4ff8a961f4",
+      "1a0ede4ce05d74bb",
+      "1a0ede4bca6e37c1",
+      "1a0ede4b5ee6ceb3",
+      "1a0ede4898fbcd1b",
+      "1a0ede476f7335f1"
     ],
-    "inbox_cursor_advanced": false,
+    "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkFAAAA",
-    "inbox_cursor_received_at": "2026-09-29T09:03:43Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkHAAAA",
+    "inbox_cursor_received_at": "2026-09-29T16:21:52Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_NEW_OUTLOOK_THREE_NEW_GITHUB_ACTIONS_FAILURE_NOTIFICATIONS_OUTSIDE_CAMPAIGN_MANUAL_ATTENTION_REQUIRED_NO_ACTION_QUEUED_NO_SEND"
+    "result": "TWO_NEW_OUTLOOK_INFORMATIONAL_ELEVEN_NEW_GMAIL_OUTSIDE_CAMPAIGN_SEVEN_GITHUB_ACTIONS_FAILURE_NOTIFICATIONS_MANUAL_ATTENTION_REQUIRED_NO_ACTION_QUEUED_NO_SEND"
   },
   "outlook_delivery_review_required": [
     {
@@ -38002,6 +38017,42 @@
       "counts_as_human_reply": false,
       "counts_as_prospect_delivery": false,
       "action_created": false
+    },
+    {
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkGAAAA",
+      "received_at": "2026-09-29T16:20:33Z",
+      "sender": "Scott from Target Test Prep <scott@targettestprep.com>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "The Real Cost of Waiting Another Month",
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_MARKETING",
+      "classified_at": "2026-09-29T18:24:09.708+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Message promotionnel automatisé Target Test Prep sur une remise GRE, sans lien avec un contact, une réponse, une absence, un rebond ou un fil d’outreach de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "action_created": false
+    },
+    {
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkHAAAA",
+      "received_at": "2026-09-29T16:21:52Z",
+      "sender": "edX Team <news@sfmc.edx.org>",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "Industry-leading AI training, powered by IBM",
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_EDUCATION_MARKETING",
+      "classified_at": "2026-09-29T18:24:09.708+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Newsletter automatisée edX/IBM sur des formations IA, sans lien avec un contact, une réponse, une absence, un rebond ou un fil d’outreach de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "action_created": false
     }
   ],
   "outlook_returns_last_poll": {
@@ -39031,7 +39082,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-29T17:28:50.414+02:00",
+    "checked_at": "2026-09-29T18:24:09.708+02:00",
     "distinct_sent_cursor_initialized": true,
     "latest_sent_cursor": {
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
@@ -60528,7 +60579,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-29T17:28:50.414+02:00",
+  "updated_at": "2026-09-29T18:24:09.708+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -64092,33 +64143,69 @@
   "gmail_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
     "secondary_classification": "GITHUB_ACTIONS_PHASE5_CI_FAILURE_BATCH_CONTINUATION",
-    "classified_at": "2026-09-29T17:28:50.414+02:00",
-    "action_count": 3,
+    "classified_at": "2026-09-29T18:24:09.708+02:00",
+    "action_count": 7,
     "actions": [
       {
-        "message_id": "1a0edb098df7dd9f",
-        "thread_id": "1a0edb098df7dd9f",
-        "sender": "yanx2014 notifications@github.com",
-        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (8ed80b1)",
-        "observed_at": "2026-09-29T17:02:47+02:00",
+        "message_id": "1a0ede5282d5bcf7",
+        "thread_id": "1a0ede4b5ee6ceb3",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (d5a5ad4)",
+        "observed_at": "2026-09-29T18:00:12+02:00",
         "status": "MANUAL_REVIEW_REQUIRED",
         "campaign_sequence_effect": "NONE"
       },
       {
-        "message_id": "1a0edb25fbd8a87d",
-        "thread_id": "1a0edb25fbd8a87d",
-        "sender": "yanx2014 notifications@github.com",
-        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (98e10ad)",
-        "observed_at": "2026-09-29T17:04:43+02:00",
+        "message_id": "1a0ede4ff8a961f4",
+        "thread_id": "1a0ede4bca6e37c1",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (9a84216)",
+        "observed_at": "2026-09-29T18:00:01+02:00",
         "status": "MANUAL_REVIEW_REQUIRED",
         "campaign_sequence_effect": "NONE"
       },
       {
-        "message_id": "1a0edb6ace49116c",
-        "thread_id": "1a0edb6ace49116c",
-        "sender": "yanx2014 notifications@github.com",
-        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (f52a766)",
-        "observed_at": "2026-09-29T17:09:26+02:00",
+        "message_id": "1a0ede4ce05d74bb",
+        "thread_id": "1a0ede4ce05d74bb",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (eebb06a)",
+        "observed_at": "2026-09-29T17:59:49+02:00",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "campaign_sequence_effect": "NONE"
+      },
+      {
+        "message_id": "1a0ede4bca6e37c1",
+        "thread_id": "1a0ede4bca6e37c1",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (9a84216)",
+        "observed_at": "2026-09-29T17:59:44+02:00",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "campaign_sequence_effect": "NONE"
+      },
+      {
+        "message_id": "1a0ede4b5ee6ceb3",
+        "thread_id": "1a0ede4b5ee6ceb3",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (d5a5ad4)",
+        "observed_at": "2026-09-29T17:59:41+02:00",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "campaign_sequence_effect": "NONE"
+      },
+      {
+        "message_id": "1a0ede4898fbcd1b",
+        "thread_id": "1a0ede4898fbcd1b",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (3faffa2)",
+        "observed_at": "2026-09-29T17:59:30+02:00",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "campaign_sequence_effect": "NONE"
+      },
+      {
+        "message_id": "1a0ede476f7335f1",
+        "thread_id": "1a0ede476f7335f1",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (fb15ba0)",
+        "observed_at": "2026-09-29T17:59:27+02:00",
         "status": "MANUAL_REVIEW_REQUIRED",
         "campaign_sequence_effect": "NONE"
       }
@@ -64126,9 +64213,9 @@
     "github_evidence": {
       "repository": "yanx2014/Bank_Job_Reaseach",
       "branch": "phase5-playwright-acceptance-gates",
-      "newest_commit_sha": "f52a76679d342c66ade2379aca6aa1b41e36a8ad",
-      "newest_workflow_run_id": 36587880927,
-      "newest_workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/36587880927",
+      "newest_commit_sha": "d5a5ad4571caafc345ee400310a98476c702a195",
+      "newest_workflow_run_id": 36594319699,
+      "newest_workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/36594319699",
       "newest_run_conclusion": "failure",
       "failing_jobs": [
         {
@@ -64136,26 +64223,23 @@
           "failed_step": "Test"
         },
         {
-          "job": "auth-dependencies-smoke",
-          "failed_step": "Import provider integrations"
-        },
-        {
           "job": "mcp-smoke",
           "failed_step": "Import safe MCP server"
         }
       ],
       "passing_jobs": [
+        "auth-dependencies-smoke",
         "browser-smoke"
       ]
     },
-    "manual_action": "Inspecter et corriger les échecs CI persistants de la branche Phase 5 avant de considérer les tests d’acceptation comme validés.",
+    "manual_action": "Inspecter et corriger les échecs persistants des tests et de l’import du serveur MCP sur la branche Phase 5 ; les contrôles navigateur et dépendances d’authentification passent désormais.",
     "automatic_links_clicked": false,
     "replies_sent": 0,
     "campaign_sequence_effect": "NONE",
     "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
-    "notification_prepared_at": "2026-09-29T17:28:50.414+02:00"
+    "notification_prepared_at": "2026-09-29T18:24:09.708+02:00"
   },
-  "last_updated_at": "2026-09-29T17:28:50.414+02:00",
+  "last_updated_at": "2026-09-29T18:24:09.708+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -65617,60 +65701,128 @@
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-29T17:28:50.414+02:00",
-    "gmail_messages_after_cursor": 3,
+    "run_at": "2026-09-29T18:24:09.708+02:00",
+    "gmail_messages_after_cursor": 11,
     "campaign_related_messages_after_cursor": 0,
-    "outside_campaign_messages": 3,
+    "outside_campaign_messages": 11,
     "outside_campaign_message_ids": [
-      "1a0edb098df7dd9f",
-      "1a0edb25fbd8a87d",
-      "1a0edb6ace49116c"
+      "1a0edec0a00aa8a0",
+      "1a0ede71e3db5036",
+      "1a0ede64f6d344f7",
+      "1a0ede5282d5bcf7",
+      "1a0ede4ff8a961f4",
+      "1a0ede4ce05d74bb",
+      "1a0ede4bca6e37c1",
+      "1a0ede4b5ee6ceb3",
+      "1a0ede4898fbcd1b",
+      "1a0ede476f7335f1",
+      "1a0edd97d0de8438"
     ],
     "outside_campaign_details": [
       {
-        "message_id": "1a0edb098df7dd9f",
-        "received_at": "2026-09-29T17:02:47+02:00",
-        "sender": "yanx2014 notifications@github.com",
-        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (8ed80b1)",
+        "message_id": "1a0edec0a00aa8a0",
+        "received_at": "2026-09-29T18:07:39+02:00",
+        "sender": "Les investisseurs <newsletter@mail1.les-investisseurs.com>",
+        "subject": "Ne ratez SURTOUT PAS cette annonce",
+        "classification": "HORS_CAMPAGNE_INFORMATIONAL"
+      },
+      {
+        "message_id": "1a0ede71e3db5036",
+        "received_at": "2026-09-29T18:00:15+02:00",
+        "sender": "Sarah Butcher <emails@efinancialcareers.com>",
+        "subject": "☕ Today's top news you might have missed...",
+        "classification": "HORS_CAMPAGNE_INFORMATIONAL"
+      },
+      {
+        "message_id": "1a0ede64f6d344f7",
+        "received_at": "2026-09-29T18:00:56+02:00",
+        "sender": "\"Le Débrief de L'Usine Nouvelle\" <usine-nouvelle@b2b.infopro-digital.com>",
+        "subject": "Stellantis met trois de ses usines en pause",
+        "classification": "HORS_CAMPAGNE_INFORMATIONAL"
+      },
+      {
+        "message_id": "1a0ede5282d5bcf7",
+        "received_at": "2026-09-29T18:00:12+02:00",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (d5a5ad4)",
         "classification": "HORS_CAMPAGNE_MANUAL_ATTENTION_REQUIRED"
       },
       {
-        "message_id": "1a0edb25fbd8a87d",
-        "received_at": "2026-09-29T17:04:43+02:00",
-        "sender": "yanx2014 notifications@github.com",
-        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (98e10ad)",
+        "message_id": "1a0ede4ff8a961f4",
+        "received_at": "2026-09-29T18:00:01+02:00",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (9a84216)",
         "classification": "HORS_CAMPAGNE_MANUAL_ATTENTION_REQUIRED"
       },
       {
-        "message_id": "1a0edb6ace49116c",
-        "received_at": "2026-09-29T17:09:26+02:00",
-        "sender": "yanx2014 notifications@github.com",
-        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (f52a766)",
+        "message_id": "1a0ede4ce05d74bb",
+        "received_at": "2026-09-29T17:59:49+02:00",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (eebb06a)",
         "classification": "HORS_CAMPAGNE_MANUAL_ATTENTION_REQUIRED"
+      },
+      {
+        "message_id": "1a0ede4bca6e37c1",
+        "received_at": "2026-09-29T17:59:44+02:00",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (9a84216)",
+        "classification": "HORS_CAMPAGNE_MANUAL_ATTENTION_REQUIRED"
+      },
+      {
+        "message_id": "1a0ede4b5ee6ceb3",
+        "received_at": "2026-09-29T17:59:41+02:00",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (d5a5ad4)",
+        "classification": "HORS_CAMPAGNE_MANUAL_ATTENTION_REQUIRED"
+      },
+      {
+        "message_id": "1a0ede4898fbcd1b",
+        "received_at": "2026-09-29T17:59:30+02:00",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (3faffa2)",
+        "classification": "HORS_CAMPAGNE_MANUAL_ATTENTION_REQUIRED"
+      },
+      {
+        "message_id": "1a0ede476f7335f1",
+        "received_at": "2026-09-29T17:59:27+02:00",
+        "sender": "yanx2014 <notifications@github.com>",
+        "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (fb15ba0)",
+        "classification": "HORS_CAMPAGNE_MANUAL_ATTENTION_REQUIRED"
+      },
+      {
+        "message_id": "1a0edd97d0de8438",
+        "received_at": "2026-09-29T16:38:49+02:00",
+        "sender": "Base44 <team@mail.base44.com>",
+        "subject": "Turn your next idea into something playable",
+        "classification": "HORS_CAMPAGNE_INFORMATIONAL"
       }
     ],
     "gmail_sent_messages_after_cursor": 0,
     "gmail_sent_message_ids": [],
     "sent_manual_request_candidates": 0,
-    "outlook_incoming_messages_after_cursor": 0,
+    "outlook_incoming_messages_after_cursor": 2,
     "outlook_sent_messages_after_cursor": 0,
-    "classifications_created": 3,
+    "classifications_created": 13,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_basis": "AFTER_PREVIOUS_CLASSIFIER_CHECK_2026-09-29T16:59:16.543+02:00",
-    "latest_processed_message_id": "1a0edb6ace49116c",
-    "latest_processed_message_at": "2026-09-29T17:09:26+02:00",
-    "latest_processed_history_id": "9197467",
-    "provider_rows_returned": 4,
+    "cursor_basis": "AFTER_PREVIOUS_CLASSIFIER_CHECK_2026-09-29T17:28:50.414+02:00",
+    "latest_processed_message_id": "1a0edec0a00aa8a0",
+    "latest_processed_message_at": "2026-09-29T18:07:39+02:00",
+    "latest_processed_history_id": "9198112",
+    "provider_rows_returned": 12,
     "duplicate_already_processed_rows_ignored": 1,
     "cross_box_duplicate_pairs": [],
-    "manual_actions_admissible": 3,
+    "manual_actions_admissible": 7,
     "manual_attention_message_ids": [
-      "1a0edb098df7dd9f",
-      "1a0edb25fbd8a87d",
-      "1a0edb6ace49116c"
+      "1a0ede5282d5bcf7",
+      "1a0ede4ff8a961f4",
+      "1a0ede4ce05d74bb",
+      "1a0ede4bca6e37c1",
+      "1a0ede4b5ee6ceb3",
+      "1a0ede4898fbcd1b",
+      "1a0ede476f7335f1"
     ],
-    "result": "THREE_NEW_GITHUB_ACTIONS_FAILURE_NOTIFICATIONS_OUTSIDE_CAMPAIGN_MANUAL_ATTENTION_REQUIRED_NO_ACTION_QUEUED_NO_SEND"
+    "result": "TWO_NEW_OUTLOOK_INFORMATIONAL_ELEVEN_NEW_GMAIL_OUTSIDE_CAMPAIGN_SEVEN_GITHUB_ACTIONS_FAILURE_NOTIFICATIONS_MANUAL_ATTENTION_REQUIRED_NO_ACTION_QUEUED_NO_SEND"
   },
   "outlook_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
@@ -66940,6 +67092,105 @@
       "campaign_sequence_effect": "NONE",
       "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
       "notification_prepared_at": "2026-09-29T17:28:50.414+02:00"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "GITHUB_ACTIONS_PHASE5_CI_FAILURE_BATCH_CONTINUATION",
+      "classified_at": "2026-09-29T18:24:09.708+02:00",
+      "action_count": 7,
+      "actions": [
+        {
+          "message_id": "1a0ede5282d5bcf7",
+          "thread_id": "1a0ede4b5ee6ceb3",
+          "sender": "yanx2014 <notifications@github.com>",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (d5a5ad4)",
+          "observed_at": "2026-09-29T18:00:12+02:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ede4ff8a961f4",
+          "thread_id": "1a0ede4bca6e37c1",
+          "sender": "yanx2014 <notifications@github.com>",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (9a84216)",
+          "observed_at": "2026-09-29T18:00:01+02:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ede4ce05d74bb",
+          "thread_id": "1a0ede4ce05d74bb",
+          "sender": "yanx2014 <notifications@github.com>",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (eebb06a)",
+          "observed_at": "2026-09-29T17:59:49+02:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ede4bca6e37c1",
+          "thread_id": "1a0ede4bca6e37c1",
+          "sender": "yanx2014 <notifications@github.com>",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (9a84216)",
+          "observed_at": "2026-09-29T17:59:44+02:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ede4b5ee6ceb3",
+          "thread_id": "1a0ede4b5ee6ceb3",
+          "sender": "yanx2014 <notifications@github.com>",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (d5a5ad4)",
+          "observed_at": "2026-09-29T17:59:41+02:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ede4898fbcd1b",
+          "thread_id": "1a0ede4898fbcd1b",
+          "sender": "yanx2014 <notifications@github.com>",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (3faffa2)",
+          "observed_at": "2026-09-29T17:59:30+02:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ede476f7335f1",
+          "thread_id": "1a0ede476f7335f1",
+          "sender": "yanx2014 <notifications@github.com>",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (fb15ba0)",
+          "observed_at": "2026-09-29T17:59:27+02:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        }
+      ],
+      "github_evidence": {
+        "repository": "yanx2014/Bank_Job_Reaseach",
+        "branch": "phase5-playwright-acceptance-gates",
+        "newest_commit_sha": "d5a5ad4571caafc345ee400310a98476c702a195",
+        "newest_workflow_run_id": 36594319699,
+        "newest_workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/36594319699",
+        "newest_run_conclusion": "failure",
+        "failing_jobs": [
+          {
+            "job": "test",
+            "failed_step": "Test"
+          },
+          {
+            "job": "mcp-smoke",
+            "failed_step": "Import safe MCP server"
+          }
+        ],
+        "passing_jobs": [
+          "auth-dependencies-smoke",
+          "browser-smoke"
+        ]
+      },
+      "manual_action": "Inspecter et corriger les échecs persistants des tests et de l’import du serveur MCP sur la branche Phase 5 ; les contrôles navigateur et dépendances d’authentification passent désormais.",
+      "automatic_links_clicked": false,
+      "replies_sent": 0,
+      "campaign_sequence_effect": "NONE",
+      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+      "notification_prepared_at": "2026-09-29T18:24:09.708+02:00"
     }
   ],
   "daily_closure_2026_09_29": {
