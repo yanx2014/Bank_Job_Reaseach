@@ -153,6 +153,20 @@ def _account_email_field(page):
     return visible[0]
 
 
+def _click_workday_forgot_password(page) -> None:
+    main = page.get_by_role("main")
+    control = main.get_by_role(
+        "button",
+        name="Forgot your password?",
+        exact=True,
+    )
+    if control.count() != 1 or not control.is_visible():
+        raise RuntimeError(
+            "expected one visible CDPQ Workday Forgot your password? button"
+        )
+    control.click()
+
+
 def _open_recovery_form(page, pilot, checks: dict[str, str]) -> None:
     page.goto(pilot.url, wait_until="domcontentloaded")
     assert_exact_origin(page.url, pilot.exact_origin)
@@ -176,26 +190,12 @@ def _open_recovery_form(page, pilot, checks: dict[str, str]) -> None:
     assert_exact_origin(page.url, pilot.exact_origin)
     checks["create_account_page_origin"] = "PASS"
 
-    _click_one(
-        page,
-        (("button", "Sign In"), ("link", "Sign In")),
-        "sign_in_path",
-    )
+    _click_workday_forgot_password(page)
     assert_exact_origin(page.url, pilot.exact_origin)
-    page.get_by_role("heading", name="Sign In", exact=True).wait_for(state="visible")
-    checks["sign_in_page"] = "PASS"
-
-    _click_one(
-        page,
-        (
-            ("link", "Forgot Password?"),
-            ("button", "Forgot Password?"),
-            ("link", "Forgot Password"),
-            ("button", "Forgot Password"),
-        ),
-        "forgot_password_path",
+    page.get_by_role("heading", name="Forgot Password", exact=True).wait_for(
+        state="visible"
     )
-    assert_exact_origin(page.url, pilot.exact_origin)
+    checks["forgot_password_path"] = "PASS"
     checks["recovery_page_origin"] = "PASS"
 
 
