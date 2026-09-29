@@ -503,7 +503,7 @@ class GraphResolverTests(unittest.TestCase):
 
 
 class SchemaMigrationTests(unittest.TestCase):
-    def test_schema_two_database_migrates_to_schema_three(self) -> None:
+    def test_schema_three_database_migrates_to_schema_four(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "workflow.db"
             connection = sqlite3.connect(path)
@@ -511,7 +511,7 @@ class SchemaMigrationTests(unittest.TestCase):
                 "CREATE TABLE schema_metadata(schema_version INTEGER, applied_at TEXT)"
             )
             connection.execute(
-                "INSERT INTO schema_metadata(schema_version, applied_at) VALUES (2, 'earlier')"
+                "INSERT INTO schema_metadata(schema_version, applied_at) VALUES (3, 'earlier')"
             )
             connection.commit()
             connection.close()
@@ -522,7 +522,7 @@ class SchemaMigrationTests(unittest.TestCase):
                     "SELECT MAX(schema_version) FROM schema_metadata"
                 ).fetchone()[0]
                 table = migrated.execute(
-                    "SELECT name FROM sqlite_master WHERE name = 'auth_action_approvals'"
+                    "SELECT name FROM sqlite_master WHERE name = 'campaign_authorizations'"
                 ).fetchone()
             self.assertEqual(version, SCHEMA_VERSION)
             self.assertIsNotNone(table)
