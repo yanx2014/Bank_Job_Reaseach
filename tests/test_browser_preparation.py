@@ -38,6 +38,7 @@ class FakePage:
         self.challenge = challenge
         self.text = page_text
         self.values: dict[str, object] = {}
+        self.fill_calls: list[str] = []
         self.mismatch_field = mismatch_field
         self.is_closed = False
 
@@ -103,6 +104,7 @@ class FakePage:
         if field_id == "submit":
             raise AssertionError("submit must never be called")
         self.values[field_id] = value
+        self.fill_calls.append(field_id)
 
     def read_field(self, field_id: str) -> object:
         if field_id == self.mismatch_field:
@@ -210,6 +212,63 @@ class BrowserPreparationTests(unittest.TestCase):
         self.assertEqual(result.issues[0].code, "readback_mismatch")
         checkpoint = self.database.get_browser_checkpoint("linkedin:browser-001")
         self.assertEqual(checkpoint.last_error_category, "readback_mismatch")
+
+    def test_restart_reuses_only_matching_readback_fields(self) -> None:
+        self.database.transition_job(
+            "linkedin:browser-001",
+            ApplicationState.ELIGIBLE,
+            ApplicationState.PREPARING,
+        )
+        self.database.save_browser_checkpoint(
+            job_key="linkedin:browser-001",
+            adapter="Greenhouse",
+            origin="https://boards.greenhouse.io",
+            page_url="https://boards.greenhouse.io/example/jobs/123",
+            phase="fill",
+            form_fingerprint="safe-form-hash",
+            completed_fields=("email",),
+            answer_fingerprints={
+                "email": self.service._answer_fingerprint(EMAIL),
+            },
+            state="in_progress",
+        )
+        page = FakePage()
+        page.values["email"] = EMAIL
+
+        result = self.prepare(page)
+
+        self.assertEqual(result.status, BrowserPreparationStatus.PREPARED)
+        self.assertNotIn("email", page.fill_calls)
+        self.assertEqual(
+            page.fill_calls,
+            ["country", "resume", "alerts"],
+        )
+
+    def test_restart_refills_checkpointed_field_when_readback_is_missing(self) -> None:
+        self.database.transition_job(
+            "linkedin:browser-001",
+            ApplicationState.ELIGIBLE,
+            ApplicationState.PREPARING,
+        )
+        self.database.save_browser_checkpoint(
+            job_key="linkedin:browser-001",
+            adapter="Greenhouse",
+            origin="https://boards.greenhouse.io",
+            page_url="https://boards.greenhouse.io/example/jobs/123",
+            phase="fill",
+            form_fingerprint="safe-form-hash",
+            completed_fields=("email",),
+            answer_fingerprints={
+                "email": self.service._answer_fingerprint(EMAIL),
+            },
+            state="in_progress",
+        )
+        page = FakePage()
+
+        result = self.prepare(page)
+
+        self.assertEqual(result.status, BrowserPreparationStatus.PREPARED)
+        self.assertEqual(page.fill_calls[0], "email")
 
 
 class ReconciliationAndTabTests(unittest.TestCase):
