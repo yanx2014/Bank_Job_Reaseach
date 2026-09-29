@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -8,6 +9,7 @@ from urllib.parse import urlparse
 
 from ..adapters.base import FieldInspection, FormSnapshot
 from ..adapters.structured import AdapterError
+from .reconcile import BrowserPageState, reconcile_page
 from .tabs import close_completed_tabs
 
 
@@ -33,6 +35,7 @@ class PlaywrightPagePort:
     def __init__(self, page: Any) -> None:
         self._page = page
         self._field_refs: dict[str, _FieldReference] = {}
+        self._final_submit_field_ids: list[str] = []
 
     @property
     def url(self) -> str:
@@ -50,6 +53,7 @@ class PlaywrightPagePort:
         candidate_email: str,
     ) -> FormSnapshot:
         self._field_refs.clear()
+        self._final_submit_field_ids.clear()
         raw_controls = self._scan_controls()
         fields: list[FieldInspection] = []
         grouped_indexes: set[int] = set()
@@ -118,6 +122,7 @@ class PlaywrightPagePort:
             )
             if semantic == "final_submit":
                 final_action_label = inspection.label
+                self._final_submit_field_ids.append(field_id)
 
         return FormSnapshot(
             origin=self._origin(),
@@ -221,6 +226,23 @@ class PlaywrightPagePort:
             return self._page.locator("body").inner_text(timeout=5000)[:100000]
         except Exception:
             return ""
+
+    def submit_final_action(self) -> None:
+        if len(self._final_submit_field_ids) != 1:
+            raise AdapterError("exactly one final submit action must be inspected")
+        field_id = self._final_submit_field_ids[0]
+        reference = self._field_refs.get(field_id)
+        if reference is None or reference.kind != "button":
+            raise AdapterError("inspected final submit action is unavailable")
+        reference.locator.click()
+
+    def submission_evidence(self) -> str | None:
+        reconciliation = reconcile_page(self)
+        if reconciliation.state is not BrowserPageState.CONFIRMATION:
+            return None
+        material = f"{reconciliation.page_url}\n{reconciliation.reason}".encode()
+        digest = hashlib.sha256(material).hexdigest()
+        return f"confirmation-page:sha256:{digest}"
 
     def close(self) -> None:
         self._page.close()
