@@ -65,6 +65,9 @@ class EventType(StrEnum):
     VERIFICATION_REQUESTED = "verification_requested"
     VERIFICATION_COMPLETED = "verification_completed"
     VERIFICATION_PAUSED = "verification_paused"
+    ACCOUNT_ACTION_COMPLETED = "account_action_completed"
+    ACCOUNT_ACTION_AMBIGUOUS = "account_action_ambiguous"
+    USERNAME_SELECTION_BLOCKED = "username_selection_blocked"
 
 
 class ApprovalStatus(StrEnum):
