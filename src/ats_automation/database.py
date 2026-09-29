@@ -14,6 +14,8 @@ from .enums import (
     ApplicationState,
     ApprovalStatus,
     AuthAction,
+    CampaignAction,
+    CampaignAuthorizationStatus,
     EventType,
     VerificationState,
 )
@@ -21,6 +23,7 @@ from .models import (
     AccountMetadata,
     AuthActionApproval,
     BrowserCheckpoint,
+    CampaignAuthorization,
     FieldPattern,
     JobOffer,
     JobRecord,
@@ -30,7 +33,7 @@ from .models import (
 from .security import assert_no_secrets
 
 
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 
 
 def utc_now() -> str:
@@ -192,6 +195,38 @@ class WorkflowDatabase:
                     FOREIGN KEY(job_key) REFERENCES jobs(job_key),
                     FOREIGN KEY(account_key) REFERENCES ats_accounts(account_key)
                 );
+
+                CREATE TABLE IF NOT EXISTS campaign_authorizations (
+                    authorization_id TEXT PRIMARY KEY,
+                    label TEXT NOT NULL,
+                    status TEXT NOT NULL,
+                    allowed_actions_json TEXT NOT NULL,
+                    allowed_countries_json TEXT NOT NULL,
+                    allowed_platforms_json TEXT NOT NULL,
+                    created_at TEXT NOT NULL,
+                    expires_at TEXT NOT NULL,
+                    approved_at TEXT,
+                    revoked_at TEXT
+                );
+
+                CREATE TABLE IF NOT EXISTS delegated_action_approvals (
+                    approval_id TEXT PRIMARY KEY,
+                    authorization_id TEXT NOT NULL,
+                    job_key TEXT NOT NULL,
+                    account_key TEXT NOT NULL DEFAULT '',
+                    exact_origin TEXT NOT NULL,
+                    action TEXT NOT NULL,
+                    created_at TEXT NOT NULL,
+                    FOREIGN KEY(authorization_id)
+                        REFERENCES campaign_authorizations(authorization_id),
+                    FOREIGN KEY(job_key) REFERENCES jobs(job_key)
+                );
+
+                CREATE INDEX IF NOT EXISTS idx_campaign_authorizations_status
+                    ON campaign_authorizations(status, expires_at);
+
+                CREATE INDEX IF NOT EXISTS idx_delegated_approvals_authorization
+                    ON delegated_action_approvals(authorization_id, created_at);
                 """
             )
             row = connection.execute(
@@ -203,7 +238,7 @@ class WorkflowDatabase:
                     "INSERT INTO schema_metadata(schema_version, applied_at) VALUES (?, ?)",
                     (SCHEMA_VERSION, utc_now()),
                 )
-            elif current in {1, 2}:
+            elif current in {1, 2, 3}:
                 connection.execute(
                     "INSERT INTO schema_metadata(schema_version, applied_at) VALUES (?, ?)",
                     (SCHEMA_VERSION, utc_now()),
@@ -709,6 +744,177 @@ class WorkflowDatabase:
             approved_at=row["approved_at"] or "",
             consumed_at=row["consumed_at"] or "",
         )
+
+    def create_campaign_authorization(
+        self,
+        *,
+        label: str,
+        allowed_actions: tuple[CampaignAction, ...],
+        allowed_countries: tuple[str, ...],
+        allowed_platforms: tuple[str, ...],
+        expires_at: str,
+    ) -> str:
+        authorization_id = str(uuid4())
+        payload = {
+            "label": label,
+            "allowed_actions": [action.value for action in allowed_actions],
+            "allowed_countries": list(allowed_countries),
+            "allowed_platforms": list(allowed_platforms),
+        }
+        assert_no_secrets(payload)
+        with self.connection() as connection:
+            connection.execute(
+                """
+                INSERT INTO campaign_authorizations(
+                    authorization_id, label, status, allowed_actions_json,
+                    allowed_countries_json, allowed_platforms_json,
+                    created_at, expires_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    authorization_id,
+                    label,
+                    CampaignAuthorizationStatus.PENDING.value,
+                    json.dumps(payload["allowed_actions"], sort_keys=True),
+                    json.dumps(payload["allowed_countries"], sort_keys=True),
+                    json.dumps(payload["allowed_platforms"], sort_keys=True),
+                    utc_now(),
+                    expires_at,
+                ),
+            )
+        return authorization_id
+
+    def approve_campaign_authorization(self, authorization_id: str) -> None:
+        now = utc_now()
+        with self.connection() as connection:
+            row = connection.execute(
+                "SELECT * FROM campaign_authorizations WHERE authorization_id = ?",
+                (authorization_id,),
+            ).fetchone()
+            if row is None:
+                raise DatabaseError(f"campaign authorization not found: {authorization_id}")
+            if row["status"] != CampaignAuthorizationStatus.PENDING.value:
+                raise DatabaseError("campaign authorization is not pending")
+            if row["expires_at"] <= now:
+                connection.execute(
+                    "UPDATE campaign_authorizations SET status = ? WHERE authorization_id = ?",
+                    (CampaignAuthorizationStatus.EXPIRED.value, authorization_id),
+                )
+                raise DatabaseError("campaign authorization expired before approval")
+            connection.execute(
+                """
+                UPDATE campaign_authorizations
+                SET status = ?, approved_at = ?
+                WHERE authorization_id = ?
+                """,
+                (
+                    CampaignAuthorizationStatus.ACTIVE.value,
+                    now,
+                    authorization_id,
+                ),
+            )
+
+    def revoke_campaign_authorization(self, authorization_id: str) -> None:
+        now = utc_now()
+        with self.connection() as connection:
+            cursor = connection.execute(
+                """
+                UPDATE campaign_authorizations
+                SET status = ?, revoked_at = ?
+                WHERE authorization_id = ? AND status IN (?, ?)
+                """,
+                (
+                    CampaignAuthorizationStatus.REVOKED.value,
+                    now,
+                    authorization_id,
+                    CampaignAuthorizationStatus.PENDING.value,
+                    CampaignAuthorizationStatus.ACTIVE.value,
+                ),
+            )
+            if cursor.rowcount != 1:
+                raise DatabaseError("campaign authorization cannot be revoked")
+
+    def get_campaign_authorization(
+        self, authorization_id: str
+    ) -> CampaignAuthorization | None:
+        with self.connection() as connection:
+            row = connection.execute(
+                "SELECT * FROM campaign_authorizations WHERE authorization_id = ?",
+                (authorization_id,),
+            ).fetchone()
+        if row is None:
+            return None
+        return CampaignAuthorization(
+            authorization_id=row["authorization_id"],
+            label=row["label"],
+            status=CampaignAuthorizationStatus(row["status"]),
+            allowed_actions=tuple(
+                CampaignAction(value) for value in json.loads(row["allowed_actions_json"])
+            ),
+            allowed_countries=tuple(json.loads(row["allowed_countries_json"])),
+            allowed_platforms=tuple(json.loads(row["allowed_platforms_json"])),
+            created_at=row["created_at"],
+            expires_at=row["expires_at"],
+            approved_at=row["approved_at"] or "",
+            revoked_at=row["revoked_at"] or "",
+        )
+
+    def record_delegated_approval(
+        self,
+        *,
+        approval_id: str,
+        authorization_id: str,
+        job_key: str,
+        account_key: str,
+        exact_origin: str,
+        action: CampaignAction,
+    ) -> None:
+        payload = {
+            "approval_id": approval_id,
+            "authorization_id": authorization_id,
+            "account_key": account_key,
+            "exact_origin": exact_origin,
+            "action": action.value,
+        }
+        assert_no_secrets(payload)
+        with self.connection() as connection:
+            connection.execute(
+                """
+                INSERT INTO delegated_action_approvals(
+                    approval_id, authorization_id, job_key, account_key,
+                    exact_origin, action, created_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    approval_id,
+                    authorization_id,
+                    job_key,
+                    account_key,
+                    exact_origin,
+                    action.value,
+                    utc_now(),
+                ),
+            )
+            current = self._job_state(connection, job_key)
+            self._insert_event(
+                connection,
+                job_key=job_key,
+                event_type=EventType.CAMPAIGN_ACTION_DELEGATED,
+                from_state=current,
+                to_state=current,
+                payload=payload,
+            )
+
+    def delegated_approval_authorization(self, approval_id: str) -> str | None:
+        with self.connection() as connection:
+            row = connection.execute(
+                """
+                SELECT authorization_id FROM delegated_action_approvals
+                WHERE approval_id = ?
+                """,
+                (approval_id,),
+            ).fetchone()
+        return row["authorization_id"] if row else None
 
     def save_verification_checkpoint(
         self,
