@@ -17930,6 +17930,93 @@
       "manual_attention_required": false,
       "direction": "INBOUND",
       "source_history_id": "9194401"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_SERVICE_ONBOARDING",
+      "classified_at": "2026-09-29T11:47:33+02:00",
+      "event_id": "gmail:reconciled:1a0ec7b32292e1e6:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0ec7b32292e1e6|1a0ec7b32292e1e6",
+      "message_id": "1a0ec7b32292e1e6",
+      "thread_id": "1a0ec7b32292e1e6",
+      "observed_at": "2026-09-29T11:24:51+02:00",
+      "sender": "Supabase <welcome@supabase.com>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "Welcome to Supabase",
+      "reason": "Message automatisé d’accueil et d’onboarding Supabase. Sans lien avec un contact, une réponse, une absence, un rebond ou un fil d’outreach de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false,
+      "direction": "INBOUND",
+      "source_history_id": "9194659"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_SECURITY_ALERT",
+      "classified_at": "2026-09-29T11:47:33+02:00",
+      "event_id": "gmail:reconciled:1a0ec7c51881e73c:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0ec7c51881e73c|1a0ec7c51881e73c",
+      "message_id": "1a0ec7c51881e73c",
+      "thread_id": "1a0ec7c51881e73c",
+      "observed_at": "2026-09-29T11:26:05+02:00",
+      "sender": "Supabase <noreply@supabase.com>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "OAuth Application Approval",
+      "reason": "Alerte de sécurité Supabase confirmant l’autorisation d’une application OAuth ChatGPT pour accéder aux paramètres et projets de l’organisation. Vérification manuelle requise si l’autorisation n’a pas été initiée par Yann.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": true,
+      "direction": "INBOUND",
+      "source_history_id": "9194661",
+      "security_evidence": {
+        "authorized_by": "yannebrou@gmail.com",
+        "organization": "yannebrou@gmail.com's Org",
+        "application_name": "ChatGPT",
+        "oauth_application_id": "a3ff2237-4e0a-41de-982f-079176f54599"
+      }
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_SOCIAL_RECOMMENDATION",
+      "classified_at": "2026-09-29T11:47:33+02:00",
+      "event_id": "gmail:reconciled:1a0ec7d2d6987f67:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0ec7d2d6987f67|1a0ec7d2d6987f67",
+      "message_id": "1a0ec7d2d6987f67",
+      "thread_id": "1a0ec7d2d6987f67",
+      "observed_at": "2026-09-29T11:27:00+02:00",
+      "sender": "Meetup <info@meetup.com>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "A group you might like",
+      "reason": "Recommandation automatisée Meetup sans rapport avec la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_SOCIAL",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false,
+      "direction": "INBOUND",
+      "source_history_id": "9194585"
     }
   ],
   "gmail_webhook_last_action": {
@@ -35556,15 +35643,15 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-29T11:11:11+02:00",
+    "checked_at": "2026-09-29T11:47:33+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 4,
-    "incoming_messages_after_cursor": 2,
+    "incoming_messages_after_cursor": 0,
     "sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 3,
-    "classified": 7,
-    "outside_campaign": 7,
+    "classified": 3,
+    "outside_campaign": 3,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "application_forwarded": 0,
@@ -35580,30 +35667,28 @@
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 21,
     "recipient_guard_blocked_actions": 95,
-    "outlook_outside_campaign_message_ids": [
-      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkEAAAA",
-      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkFAAAA"
-    ],
-    "gmail_cross_box_provider_rows_examined": 6,
+    "outlook_outside_campaign_message_ids": [],
+    "gmail_cross_box_provider_rows_examined": 5,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_outside_campaign_messages": 5,
+    "gmail_cross_box_outside_campaign_messages": 3,
     "gmail_cross_box_outside_campaign_message_ids": [
-      "1a0ec58372c9231c",
-      "1a0ec584383bfa04",
-      "1a0ec5865d7e75d7",
-      "1a0ec5dd8d328be8",
-      "1a0ec67a600ac49d"
+      "1a0ec7b32292e1e6",
+      "1a0ec7c51881e73c",
+      "1a0ec7d2d6987f67"
     ],
     "gmail_cross_box_sent_manual_request_candidates": 0,
-    "gmail_cross_box_check_reason": "FIVE_NEW_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN",
-    "manual_actions_admissible": 0,
-    "inbox_cursor_advanced": true,
+    "gmail_cross_box_check_reason": "THREE_NEW_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN",
+    "manual_actions_admissible": 1,
+    "manual_attention_message_ids": [
+      "1a0ec7c51881e73c"
+    ],
+    "inbox_cursor_advanced": false,
     "sent_cursor_advanced": false,
     "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkFAAAA",
     "inbox_cursor_received_at": "2026-09-29T09:03:43Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "TWO_OUTLOOK_AND_FIVE_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN_NO_ACTION_QUEUED_NO_SEND"
+    "result": "NO_NEW_OUTLOOK_THREE_GMAIL_OUTSIDE_CAMPAIGN_ONE_SECURITY_REVIEW_REQUIRED_NO_ACTION_QUEUED_NO_SEND"
   },
   "outlook_delivery_review_required": [
     {
@@ -37600,16 +37685,16 @@
     }
   ],
   "outlook_returns_last_poll": {
-    "checked_at": "2026-09-29T11:11:11+02:00",
+    "checked_at": "2026-09-29T11:47:33+02:00",
     "cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkFAAAA",
     "cursor_received_at": "2026-09-29T09:03:43Z",
     "provider_pages_examined": 1,
-    "messages_returned_inclusive": 3,
+    "messages_returned_inclusive": 1,
     "inclusive_cursor_duplicates_ignored": 1,
-    "messages_after_cursor": 2,
-    "cursor_advanced": true,
-    "classified_outside_campaign": 2,
-    "result": "TWO_OUTSIDE_CAMPAIGN_MESSAGES_CLASSIFIED_CURSOR_ADVANCED_NO_CAMPAIGN_ACTION"
+    "messages_after_cursor": 0,
+    "cursor_advanced": false,
+    "classified_outside_campaign": 0,
+    "result": "NO_NEW_OUTLOOK_INBOX_MESSAGE_AFTER_DURABLE_CURSOR"
   },
   "outlook_returns_processed": [
     {
@@ -38626,7 +38711,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-29T11:11:11+02:00",
+    "checked_at": "2026-09-29T11:47:33+02:00",
     "distinct_sent_cursor_initialized": true,
     "latest_sent_cursor": {
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
@@ -60123,7 +60208,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-29T11:11:11+02:00",
+  "updated_at": "2026-09-29T11:47:33+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -63656,19 +63741,25 @@
   },
   "gmail_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
-    "secondary_classification": "MANUAL_EMAIL_VERIFICATION_REQUIRED",
-    "classified_at": "2026-09-29T01:26:29+02:00",
+    "secondary_classification": "SECURITY_OAUTH_AUTHORIZATION_REVIEW_REQUIRED",
+    "classified_at": "2026-09-29T11:47:33+02:00",
     "action_count": 1,
     "actions": [
       {
-        "message_id": "1a0ea501c1617005",
-        "thread_id": "1a0ea501c1617005",
-        "sender": "NQT <onboarding@nqt.fr>",
-        "subject": "Vérification de l'adresse email",
-        "observed_at": "2026-09-29T01:18:33+02:00",
-        "deadline_at": "2026-10-06T01:18:33+02:00",
+        "message_id": "1a0ec7c51881e73c",
+        "thread_id": "1a0ec7c51881e73c",
+        "sender": "Supabase <noreply@supabase.com>",
+        "subject": "OAuth Application Approval",
+        "observed_at": "2026-09-29T11:26:05+02:00",
+        "deadline_at": null,
         "status": "MANUAL_REVIEW_REQUIRED",
-        "manual_action": "Si l’inscription NQT a bien été initiée, vérifier l’adresse email depuis le message authentifié ; sinon ignorer le message.",
+        "manual_action": "Si l’autorisation OAuth ChatGPT sur l’organisation Supabase a été initiée par Yann, aucune action ; sinon révoquer immédiatement l’accès depuis le tableau de bord officiel Supabase et examiner l’activité du compte.",
+        "evidence": {
+          "authorized_by": "yannebrou@gmail.com",
+          "organization": "yannebrou@gmail.com's Org",
+          "application_name": "ChatGPT",
+          "oauth_application_id": "a3ff2237-4e0a-41de-982f-079176f54599"
+        },
         "campaign_sequence_effect": "NONE"
       }
     ],
@@ -63676,7 +63767,7 @@
     "replies_sent": 0,
     "campaign_sequence_effect": "NONE",
     "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
-    "notification_prepared_at": "2026-09-29T01:26:29+02:00"
+    "notification_prepared_at": "2026-09-29T11:47:33+02:00"
   },
   "last_updated_at": "2026-09-29T08:49:43+02:00",
   "email_followup_daily_totals": {
@@ -64448,23 +64539,23 @@
     "prospect_sequences_advanced": 0
   },
   "outlook_recipient_guard_last": {
-    "checked_at": "2026-09-29T11:11:11+02:00",
+    "checked_at": "2026-09-29T11:47:33+02:00",
     "policy_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
     "incident_key": "OUTLOOK_SELF_RECIPIENT_INCIDENT_2026_09_21",
     "quarantined_self_recipient_messages": 21,
     "recipient_self_address_guard_actions": 21,
     "routing_incident_blocked_actions": 74,
     "total_blocked_actions": 95,
-    "new_inbox_messages_after_cursor": 2,
+    "new_inbox_messages_after_cursor": 0,
     "new_sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 1,
-    "cursor_advanced": true,
+    "cursor_advanced": false,
     "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkFAAAA",
     "inbox_cursor_received_at": "2026-09-29T09:03:43Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
     "external_action_taken": false,
-    "result": "TWO_NEW_OUTLOOK_MESSAGES_OUTSIDE_CAMPAIGN_GUARD_STANDING"
+    "result": "NO_NEW_OUTLOOK_MESSAGE_GUARD_STANDING"
   },
   "linkedin_control_last": {
     "checked_at": "2026-09-27T16:47:19+02:00",
@@ -65080,32 +65171,35 @@
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-29T11:11:11+02:00",
-    "gmail_messages_after_cursor": 5,
+    "run_at": "2026-09-29T11:47:33+02:00",
+    "gmail_messages_after_cursor": 3,
     "campaign_related_messages_after_cursor": 0,
-    "outside_campaign_messages": 5,
+    "outside_campaign_messages": 3,
     "outside_campaign_message_ids": [
-      "1a0ec58372c9231c",
-      "1a0ec584383bfa04",
-      "1a0ec5865d7e75d7",
-      "1a0ec5dd8d328be8",
-      "1a0ec67a600ac49d"
+      "1a0ec7b32292e1e6",
+      "1a0ec7c51881e73c",
+      "1a0ec7d2d6987f67"
     ],
     "gmail_sent_messages_after_cursor": 0,
     "gmail_sent_message_ids": [],
     "sent_manual_request_candidates": 0,
-    "outlook_incoming_messages_after_cursor": 2,
+    "outlook_incoming_messages_after_cursor": 0,
     "outlook_sent_messages_after_cursor": 0,
-    "classifications_created": 7,
+    "classifications_created": 3,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_basis": "AFTER_PREVIOUS_CLASSIFIER_CHECK_2026-09-29T10:27:11+02:00",
-    "provider_rows_returned": 10,
+    "cursor_basis": "AFTER_PREVIOUS_CLASSIFIER_CHECK_2026-09-29T11:11:11+02:00",
+    "latest_processed_message_id": "1a0ec7d2d6987f67",
+    "latest_processed_message_at": "2026-09-29T11:27:00+02:00",
+    "latest_processed_history_id": "9194661",
+    "provider_rows_returned": 6,
     "duplicate_already_processed_rows_ignored": 3,
     "cross_box_duplicate_pairs": [],
-    "manual_actions_admissible": 0,
-    "manual_attention_message_ids": [],
-    "result": "TWO_OUTLOOK_AND_FIVE_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN_NO_ACTION_NO_SEND"
+    "manual_actions_admissible": 1,
+    "manual_attention_message_ids": [
+      "1a0ec7c51881e73c"
+    ],
+    "result": "THREE_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN_ONE_SECURITY_REVIEW_REQUIRED_NO_ACTION_QUEUED_NO_SEND"
   },
   "outlook_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
@@ -66060,6 +66154,36 @@
       "campaign_sequence_effect": "NONE",
       "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
       "notification_prepared_at": "2026-09-29T01:26:29+02:00"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "SECURITY_OAUTH_AUTHORIZATION_REVIEW_REQUIRED",
+      "classified_at": "2026-09-29T11:47:33+02:00",
+      "action_count": 1,
+      "actions": [
+        {
+          "message_id": "1a0ec7c51881e73c",
+          "thread_id": "1a0ec7c51881e73c",
+          "sender": "Supabase <noreply@supabase.com>",
+          "subject": "OAuth Application Approval",
+          "observed_at": "2026-09-29T11:26:05+02:00",
+          "deadline_at": null,
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "manual_action": "Si l’autorisation OAuth ChatGPT sur l’organisation Supabase a été initiée par Yann, aucune action ; sinon révoquer immédiatement l’accès depuis le tableau de bord officiel Supabase et examiner l’activité du compte.",
+          "evidence": {
+            "authorized_by": "yannebrou@gmail.com",
+            "organization": "yannebrou@gmail.com's Org",
+            "application_name": "ChatGPT",
+            "oauth_application_id": "a3ff2237-4e0a-41de-982f-079176f54599"
+          },
+          "campaign_sequence_effect": "NONE"
+        }
+      ],
+      "automatic_links_clicked": false,
+      "replies_sent": 0,
+      "campaign_sequence_effect": "NONE",
+      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+      "notification_prepared_at": "2026-09-29T11:47:33+02:00"
     }
   ]
 }
