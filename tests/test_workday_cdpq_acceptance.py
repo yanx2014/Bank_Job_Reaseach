@@ -8,6 +8,8 @@ from pathlib import Path
 from scripts.phase5_workday_cdpq_acceptance import (
     EXPECTED_ORIGIN,
     EXPECTED_REQUISITION,
+    EXPECTED_TITLE,
+    approved_public_job_title_present,
     assert_exact_origin,
     load_pilot,
 )
@@ -19,8 +21,30 @@ class WorkdayCdpqAcceptanceConfigurationTests(unittest.TestCase):
         pilot = load_pilot(root / "config" / "workday_pilots.json")
         self.assertEqual(pilot.exact_origin, EXPECTED_ORIGIN)
         self.assertEqual(pilot.job_requisition_id, EXPECTED_REQUISITION)
+        self.assertEqual(pilot.job_title, EXPECTED_TITLE)
         self.assertEqual(pilot.approved_entry_mode, "Apply Manually")
         self.assertEqual(len(pilot.workflow_stages), 5)
+
+    def test_public_title_accepts_only_approved_workday_and_linkedin_variants(self) -> None:
+        self.assertTrue(
+            approved_public_job_title_present(
+                ["Analyste, Infrastructures – Private Equity"], "", ""
+            )
+        )
+        self.assertTrue(
+            approved_public_job_title_present(
+                [],
+                "Analyst, Private Equity Infrastructure | La Caisse Careers",
+                "",
+            )
+        )
+        self.assertFalse(
+            approved_public_job_title_present(
+                ["Analyste, Immobilier"],
+                "La Caisse Careers",
+                "R04871",
+            )
+        )
 
     def test_cross_tenant_url_is_rejected(self) -> None:
         with self.assertRaisesRegex(ValueError, "approved CDPQ origin"):
@@ -34,7 +58,7 @@ class WorkdayCdpqAcceptanceConfigurationTests(unittest.TestCase):
             "exact_origin": EXPECTED_ORIGIN,
             "job_path": "/en-US/CDPQ/job/R04871",
             "job_requisition_id": EXPECTED_REQUISITION,
-            "job_title": "Analyst, Private Equity Infrastructure",
+            "job_title": EXPECTED_TITLE,
             "approved_entry_mode": "Apply Manually",
             "workflow_stages": [
                 "account",
