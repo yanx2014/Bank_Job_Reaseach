@@ -10,7 +10,6 @@ from urllib.parse import urlparse
 from ..adapters.base import FieldInspection, FormSnapshot
 from ..adapters.structured import AdapterError
 from ..adapters.workday import WorkdayAdapter, WorkdayStage
-from .challenges import detect_playwright_challenge
 from .reconcile import BrowserPageState, reconcile_page
 from .tabs import close_completed_tabs
 
@@ -165,7 +164,32 @@ class PlaywrightPagePort:
         )
 
     def challenge_category(self) -> str | None:
-        return detect_playwright_challenge(self._page)
+        if self._page.locator('input[type="password"]:visible').count() > 0:
+            return "authentication_required"
+        text = self.page_text().casefold()
+        if any(
+            marker in text
+            for marker in (
+                "captcha",
+                "verify you are human",
+                "i am not a robot",
+                "je ne suis pas un robot",
+            )
+        ):
+            return "captcha"
+        if self._page.locator('[autocomplete="one-time-code"]:visible').count() > 0:
+            return "mfa_or_verification_code"
+        if any(
+            marker in text
+            for marker in (
+                "verification code",
+                "two-factor authentication",
+                "multi-factor authentication",
+                "code de vérification",
+            )
+        ):
+            return "mfa_or_verification_code"
+        return None
 
     def fill_field(self, field_id: str, value: object) -> None:
         reference = self._field_refs.get(field_id)
@@ -496,18 +520,9 @@ class PlaywrightTab:
 
 
 class PlaywrightRuntime:
-    def __init__(
-        self,
-        manager: Any,
-        context: Any,
-        *,
-        browser: Any = None,
-        seleniumbase_session: Any = None,
-    ) -> None:
+    def __init__(self, manager: Any, context: Any) -> None:
         self._manager = manager
         self.context = context
-        self._browser = browser
-        self._seleniumbase_session = seleniumbase_session
 
     @classmethod
     def launch(
@@ -516,7 +531,6 @@ class PlaywrightRuntime:
         user_data_dir: str | Path,
         headless: bool = True,
         timeout_ms: int = 30000,
-        runtime_engine: str = "playwright",
     ) -> PlaywrightRuntime:
         try:
             from playwright.sync_api import sync_playwright
@@ -528,44 +542,7 @@ class PlaywrightRuntime:
         profile = Path(user_data_dir)
         profile.mkdir(parents=True, exist_ok=True)
         manager = sync_playwright().start()
-        browser = None
-        seleniumbase_session = None
         try:
-            if runtime_engine == "seleniumbase_playwright":
-                try:
-                    from seleniumbase import sb_cdp
-                except ImportError as exc:
-                    raise PlaywrightUnavailableError(
-                        "install the Phase 5 browser extra: pip install -e '.[browser]'"
-                    ) from exc
-                seleniumbase_session = sb_cdp.Chrome(
-                    user_data_dir=str(profile),
-                    headless=headless,
-                    headed=not headless,
-                    incognito=False,
-                    guest=False,
-                )
-                browser = manager.chromium.connect_over_cdp(
-                    seleniumbase_session.get_endpoint_url()
-                )
-                if not browser.contexts:
-                    browser.close()
-                    seleniumbase_session.quit()
-                    raise PlaywrightUnavailableError(
-                        "SeleniumBase browser exposed no Playwright context"
-                    )
-                context = browser.contexts[0]
-                context.set_default_timeout(timeout_ms)
-                return cls(
-                    manager,
-                    context,
-                    browser=browser,
-                    seleniumbase_session=seleniumbase_session,
-                )
-            if runtime_engine != "playwright":
-                raise PlaywrightUnavailableError(
-                    f"unsupported browser runtime engine: {runtime_engine}"
-                )
             context = manager.chromium.launch_persistent_context(
                 user_data_dir=str(profile),
                 headless=headless,
@@ -574,15 +551,7 @@ class PlaywrightRuntime:
             context.set_default_timeout(timeout_ms)
             return cls(manager, context)
         except Exception:
-            try:
-                if browser is not None:
-                    browser.close()
-            finally:
-                try:
-                    if seleniumbase_session is not None:
-                        seleniumbase_session.quit()
-                finally:
-                    manager.stop()
+            manager.stop()
             raise
 
     def active_page(self) -> PlaywrightPagePort:
@@ -605,13 +574,7 @@ class PlaywrightRuntime:
 
     def close(self) -> None:
         try:
-            if self._browser is not None:
-                self._browser.close()
-            else:
-                self.context.close()
+            self.context.close()
         finally:
-            try:
-                if self._seleniumbase_session is not None:
-                    self._seleniumbase_session.quit()
-            finally:
-                self._manager.stop()
+            self._manager.stop()
+
