@@ -177,7 +177,12 @@ class OnePasswordCliInjector:
         login_identifier: str,
         sink: GeneratedCredentialSink,
     ) -> None:
-        """Create a Login item with a 1Password-generated password and fill the form."""
+        """Create a provisional Login without a website and fill the live form.
+
+        The exact ATS origin is attached only after the browser proves that the
+        account was created. This prevents an unconfirmed credential from being
+        discovered later as a valid exact-origin login.
+        """
         self._ensure_ready()
         vault, item = self._alias_parts(credential_alias)
         parsed_origin = urlparse(exact_origin)
@@ -201,7 +206,6 @@ class OnePasswordCliInjector:
                 "--category=Login",
                 f"--title={item}",
                 f"--vault={vault}",
-                f"--url={exact_origin}",
                 f"username={login_identifier}",
                 "--generate-password=letters,digits,symbols,32",
             ],
@@ -211,6 +215,48 @@ class OnePasswordCliInjector:
             credential_alias,
             sink,
             identifier_required=True,
+        )
+
+    def finalize_created_credential(
+        self,
+        *,
+        credential_alias: str,
+        exact_origin: str,
+    ) -> None:
+        """Attach the exact website only after confirmed ATS account creation."""
+        self._ensure_ready()
+        vault, item = self._alias_parts(credential_alias)
+        origin = self._validated_origin(exact_origin)
+        self._run_command(
+            [
+                "op",
+                "item",
+                "edit",
+                item,
+                f"--vault={vault}",
+                f"url={origin}",
+            ],
+            failure="1Password could not finalize the credential website",
+        )
+
+    def discard_created_credential(
+        self,
+        *,
+        credential_alias: str,
+    ) -> None:
+        """Archive the provisional Login when the ATS proves an account exists."""
+        self._ensure_ready()
+        vault, item = self._alias_parts(credential_alias)
+        self._run_command(
+            [
+                "op",
+                "item",
+                "delete",
+                item,
+                f"--vault={vault}",
+                "--archive",
+            ],
+            failure="1Password could not archive the provisional credential",
         )
 
     def rotate_and_inject(
