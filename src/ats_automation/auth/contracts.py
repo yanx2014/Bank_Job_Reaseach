@@ -118,6 +118,19 @@ class CredentialProvisioner(Protocol):
         sink: GeneratedCredentialSink,
     ) -> None: ...
 
+    def finalize_created_credential(
+        self,
+        *,
+        credential_alias: str,
+        exact_origin: str,
+    ) -> None: ...
+
+    def discard_created_credential(
+        self,
+        *,
+        credential_alias: str,
+    ) -> None: ...
+
     def rotate_and_inject(
         self,
         *,
