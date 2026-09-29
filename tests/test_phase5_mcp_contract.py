@@ -111,6 +111,10 @@ class Phase5McpContractTests(unittest.TestCase):
                 "auth_status",
                 "request_auth_action",
                 "approve_auth_action",
+                "request_campaign_authorization",
+                "approve_campaign_authorization",
+                "authorize_auth_action",
+                "authorize_submission_action",
             },
         )
         forbidden = {"password", "token", "cookie", "code", "reset_link", "secret"}
