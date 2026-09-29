@@ -1,0 +1,86 @@
+# Phase 5 — live ATS application and acceptance gates
+
+## Goal in plain English
+
+Phase 5 turns a prepared, eligible application into one controlled live ATS
+submission. It may inspect and fill the form, manage an origin-bound ATS account,
+pause for user action, and click the final action exactly once. It must never submit
+without a short-lived approval and must never retry when the result is uncertain.
+
+The first live pilot supports Greenhouse and SuccessFactors. Workday remains out of
+scope until a dedicated adapter and its acceptance evidence are approved.
+
+## Non-negotiable boundaries
+
+- The live page, stored job, browser checkpoint and account must share the exact
+  HTTPS origin.
+- 1Password remains the credential store. Passwords are generated and injected
+  locally and are never returned through MCP, ChatGPT, GitHub, logs or SQLite.
+- Outlook verification uses `yann.brou222@outlook.com`; message contents, reset
+  links and verification codes remain local.
+- New accounts try `yannebrou`, `yannebrou_`, `yannebrou__`, then
+  `yannebrou___`. If all four are unavailable, the workflow stops for a user
+  decision.
+- CAPTCHA and MFA pause the affected application while preserving the browser
+  state. The user completes the challenge in the visible browser, then the same
+  application resumes.
+- A final submission requires one approved, unexpired, job-bound authorization.
+  That authorization is consumed atomically before the click.
+- The final action is invoked once. Missing or contradictory confirmation creates
+  `submission_unknown`, which forbids automatic retry and requires manual
+  reconciliation.
+
+## Implementation order
+
+1. **Submission safety core** — exact-origin checks, prepared checkpoint,
+   supported-ATS check, challenge pause, one-use approval, one final action,
+   confirmation evidence and terminal ambiguous state.
+2. **Live Playwright bridge** — expose only the inspected final action and derive a
+   hashed confirmation reference without storing page text.
+3. **Account orchestration** — connect Phase 4 sign-in, approved account creation,
+   approved password reset and Outlook verification to the live browser flow.
+4. **Restart and recovery** — resume prepared or challenge-paused applications,
+   while never resubmitting `submission_unknown` or `submitted` jobs.
+5. **MCP/prompt contract tests** — prove the plugin exposes status and controlled
+   actions without exposing secret-bearing tools or values.
+6. **Controlled pilots** — one Greenhouse and one SuccessFactors application,
+   followed by database, event, log and repository secret scans.
+
+## Acceptance gates
+
+No later implementation stage or live pilot may start until the preceding gates
+pass. Each gate needs automated test output plus controlled end-to-end evidence
+when it involves a live browser or external provider.
+
+| Gate | Required proof |
+|---|---|
+| 1. Regression | All Phase 1–4 tests still pass. |
+| 2. ATS origin | Job, checkpoint, account and live page use the exact approved HTTPS origin. |
+| 3. Real inspection | The live form inventory identifies required fields and one final action without clicking it. |
+| 4. Fill/readback | Every non-secret value is read back and matches the plan. |
+| 5. CV language | The selected CV language matches the application language. |
+| 6. Required fields | Missing or uncertain required answers block preparation. |
+| 7. Complete options | Select/combobox choices are used only after complete option inspection. |
+| 8. Existing account | An exact-origin 1Password credential can be injected locally without disclosure. |
+| 9. Account creation | A missing account is created only after origin-bound approval and saved in 1Password. |
+| 10. Password reset | An existing account reset uses an origin-bound, one-use approval and a 1Password-generated password. |
+| 11. Email verification | Only a strictly matched, authenticated Outlook message can complete verification. |
+| 12. CAPTCHA/MFA | The browser pauses before submission, preserves state and resumes after user completion. |
+| 13. Process restart | A prepared or paused application resumes from its safe checkpoint without repeating completed actions. |
+| 14. Authorization required | No final browser action occurs without an approved, unexpired job-bound authorization. |
+| 15. One-use approval | The authorization is consumed once and cannot authorize another action or job. |
+| 16. One submit action | The browser invokes the inspected final action exactly once. |
+| 17. Confirmation evidence | `submitted` requires a secret-free technical confirmation reference. |
+| 18. Ambiguous result | Missing/contradictory confirmation creates `submission_unknown`; no automatic retry is possible. |
+| 19. Deduplication | A previously submitted source job cannot create a second application. |
+| 20. Provider unavailable | 1Password or Outlook unavailability fails closed before secret lookup or submission. |
+| 21. Secret audit | Git, SQLite, checkpoints, events, MCP responses and logs contain no credentials, codes, links, cookies or tokens. |
+| 22. Live pilots | One Greenhouse and one SuccessFactors pilot pass every applicable gate and receive explicit review. |
+
+## First implementation slice
+
+The `phase5-playwright-acceptance-gates` branch implements the submission safety
+core and its unit tests. It adds `submission_unknown`, records a single attempted
+action, preserves the last prepared checkpoint for manual reconciliation, and
+prevents Workday from entering the first pilot. Live pilots remain disabled until
+the remaining account, recovery and MCP acceptance tests pass.
