@@ -118,6 +118,29 @@ def approved_public_job_title_present(
     return any(title in searchable_text for title in approved)
 
 
+def wait_for_public_job_identity(
+    page: Any, *, timeout_ms: int = 20000
+) -> tuple[bool, list[str], str, str]:
+    deadline = time.monotonic() + (timeout_ms / 1000)
+    headings: list[str] = []
+    page_title = ""
+    body_text = ""
+    while True:
+        page_title = page.title()
+        headings = page.get_by_role("heading").all_inner_texts()
+        body_text = page.locator("body").inner_text()
+        if approved_public_job_title_present(headings, page_title, body_text):
+            return True, headings, page_title, body_text
+        remaining_ms = int((deadline - time.monotonic()) * 1000)
+        if remaining_ms <= 0:
+            return False, headings, page_title, body_text
+        page.wait_for_timeout(min(500, remaining_ms))
+
+
+def _safe_public_heading_summary(headings: list[str]) -> list[str]:
+    return [re.sub(r"\s+", " ", heading).strip()[:160] for heading in headings[:8]]
+
+
 def _visible(locator: Any) -> bool:
     try:
         return locator.count() > 0 and locator.first.is_visible()
@@ -147,17 +170,20 @@ def run_acceptance(repo_root: Path) -> dict[str, object]:
     try:
         page = runtime.active_native_page()
         page.goto(pilot.url, wait_until="domcontentloaded")
-        page.wait_for_timeout(1500)
         assert_exact_origin(page.url, pilot.exact_origin)
         checks["exact_cdpq_origin"] = "PASS"
 
-        body_text = page.locator("body").inner_text()
-        headings = page.get_by_role("heading").all_inner_texts()
-        _require(
-            approved_public_job_title_present(headings, page.title(), body_text),
-            "job_title",
-            checks,
-        )
+        title_ok, headings, page_title, body_text = wait_for_public_job_identity(page)
+        checks["job_title"] = "PASS" if title_ok else "FAIL"
+        if not title_ok:
+            safe_headings = _safe_public_heading_summary(headings)
+            has_requisition = pilot.job_requisition_id in body_text
+            raise RuntimeError(
+                "acceptance check failed: job_title; "
+                f"public_page_title={page_title[:160]!r}; "
+                f"public_headings={safe_headings!r}; "
+                f"body_has_requisition={has_requisition}"
+            )
         _require(
             pilot.job_requisition_id in body_text,
             "job_requisition_id",
