@@ -171,8 +171,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9195361",
-    "gmail_last_processed_message_id": "1a0ecd9cd9a96144",
+    "gmail_last_processed_history_id": "9196704",
+    "gmail_last_processed_message_id": "1a0ed3605d26ea7c",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkFAAAA",
     "outlook_last_processed_received_at": "2026-09-29T09:03:43Z",
@@ -60451,7 +60451,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-29T13:46:31+02:00",
+  "updated_at": "2026-09-29T14:50:19+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -63872,16 +63872,28 @@
       "terminal_sequence_closed": true,
       "creates_followup": false,
       "ooo_gate": "DATED_ABSENCE_UNTIL_2026_09_22_RETURN_2026_09_23_PLUS_2_BUSINESS_DAYS_PASSED"
+    },
+    {
+      "batch_id": "EMAIL_FOLLOWUPS_20260929_1430",
+      "checked_at": "2026-09-29T14:50:19+02:00",
+      "slot": "14:30_FINAL",
+      "eligible_due_stock": 0,
+      "reservations_created": 0,
+      "external_messages_sent": 0,
+      "result": "ELIGIBLE_STOCK_EXHAUSTED",
+      "functional_deficit": 100,
+      "new_manual_blocker": "GITHUB_ACTIONS_PHASE5_CI_FAILURE_BATCH"
     }
   ],
   "email_followup_batch_last_run": {
-    "batch_id": "EMAIL_FOLLOWUPS_20260929_1230",
-    "started_at": "2026-09-29T12:42:19+02:00",
-    "completed_at": "2026-09-29T12:42:19+02:00",
-    "slot": "12:30",
+    "batch_id": "EMAIL_FOLLOWUPS_20260929_1430",
+    "started_at": "2026-09-29T14:50:19+02:00",
+    "completed_at": "2026-09-29T14:50:19+02:00",
+    "slot": "14:30_FINAL",
     "timezone": "Europe/Paris",
     "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED_NO_SEND",
-    "batch_capacity": 50,
+    "final_batch_exceptional": true,
+    "batch_capacity": 100,
     "reserved_count": 0,
     "confirmed_count": 0,
     "candidate_keys": [],
@@ -63898,7 +63910,7 @@
     "outlook_confirmed": 0,
     "initial_emails_sent": 0,
     "eligible_due_stock_remaining": 0,
-    "batch_capacity_deficit": 50,
+    "batch_capacity_deficit": 100,
     "daily_functional_confirmed": 0,
     "daily_capacity_remaining": 100,
     "recipient_guard_passed_count": 0,
@@ -63909,20 +63921,34 @@
     "provider_revalidation": {
       "gmail_inbox_delta_complete": true,
       "gmail_sent_delta_complete": true,
-      "gmail_inbox_messages_after_previous_check": 7,
+      "gmail_inbox_messages_after_previous_check": 21,
       "gmail_campaign_matches": 0,
-      "gmail_outside_campaign_messages": 7,
+      "gmail_outside_campaign_messages": 21,
       "gmail_outside_campaign_message_ids": [
-        "1a0ec93346b79ed6",
-        "1a0ec95b072515d3",
-        "1a0ec97b73436437",
-        "1a0ec9fd401af197",
-        "1a0eca56056ecf36",
-        "1a0ecb3dddc883ea",
-        "1a0ecba3f574df6e"
+        "1a0ed3605d26ea7c",
+        "1a0ed330f59db680",
+        "1a0ed32feb0929ee",
+        "1a0ed32fa98f4669",
+        "1a0ed32d21dfb05a",
+        "1a0ed32c7c857d40",
+        "1a0ed32becc4888c",
+        "1a0ed32ac6c1ad90",
+        "1a0ed32ab2e54398",
+        "1a0ed2f46b89c292",
+        "1a0ed2f312179848",
+        "1a0ed2f2850ccfd1",
+        "1a0ed2f240507ad5",
+        "1a0ed2f0b1f246b9",
+        "1a0ed2eea322f6ef",
+        "1a0ed2eb3aa035f3",
+        "1a0ed2ea73c0460e",
+        "1a0ed2e9a5b3df89",
+        "1a0ed2c474c3fca7",
+        "1a0ed24667965362",
+        "1a0ed10122b4156f"
       ],
       "gmail_sent_messages_after_previous_check": 0,
-      "gmail_inclusive_duplicate_ignored": 3,
+      "gmail_inclusive_duplicate_ignored": 1,
       "outlook_inbox_delta_complete": true,
       "outlook_sent_delta_complete": true,
       "outlook_inbox_messages_after_previous_cursor": 0,
@@ -63931,16 +63957,18 @@
       "outlook_outside_campaign_message_ids": [],
       "outlook_sent_messages_after_previous_cursor": 0,
       "outlook_inclusive_duplicate_ignored": 1,
-      "checked_at": "2026-09-29T12:42:19+02:00"
+      "checked_at": "2026-09-29T14:50:19+02:00"
     },
     "policy_amendment": "FOLLOWUP_TERMINAL_REPLY_VARIANTS_2026_09_24_OVER_FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21",
-    "next_authorized_batch": "2026-09-29T14:30:00+02:00",
+    "next_authorized_batch": "2026-09-30T08:30:00+02:00",
     "blockers_preserved": {
       "outlook_reply_routing_incident": 74,
       "outlook_self_recipient_guard": 21,
       "linkedin_thread_inaccessible": 2,
       "refusal_recipient_mismatch_review_required": 1
-    }
+    },
+    "new_manual_blockers_detected": 1,
+    "github_actions_failure_notifications": 17
   },
   "campaign_deadline_scope": "INITIAL_EMAIL_ONLY",
   "linkedin_invitation_deadline": null,
@@ -65449,30 +65477,70 @@
     "result": "SEVEN_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN_ELIGIBLE_STOCK_EXHAUSTED_NO_SEND"
   },
   "gmail_delta_classification_last": {
-    "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-29T13:46:31+02:00",
-    "gmail_messages_after_cursor": 0,
+    "automation": "EXECUTER_RELANCES_EMAIL",
+    "run_at": "2026-09-29T14:50:19+02:00",
+    "gmail_messages_after_cursor": 21,
     "campaign_related_messages_after_cursor": 0,
-    "outside_campaign_messages": 0,
-    "outside_campaign_message_ids": [],
+    "outside_campaign_messages": 21,
+    "outside_campaign_message_ids": [
+      "1a0ed3605d26ea7c",
+      "1a0ed330f59db680",
+      "1a0ed32feb0929ee",
+      "1a0ed32fa98f4669",
+      "1a0ed32d21dfb05a",
+      "1a0ed32c7c857d40",
+      "1a0ed32becc4888c",
+      "1a0ed32ac6c1ad90",
+      "1a0ed32ab2e54398",
+      "1a0ed2f46b89c292",
+      "1a0ed2f312179848",
+      "1a0ed2f2850ccfd1",
+      "1a0ed2f240507ad5",
+      "1a0ed2f0b1f246b9",
+      "1a0ed2eea322f6ef",
+      "1a0ed2eb3aa035f3",
+      "1a0ed2ea73c0460e",
+      "1a0ed2e9a5b3df89",
+      "1a0ed2c474c3fca7",
+      "1a0ed24667965362",
+      "1a0ed10122b4156f"
+    ],
     "gmail_sent_messages_after_cursor": 0,
     "gmail_sent_message_ids": [],
     "sent_manual_request_candidates": 0,
     "outlook_incoming_messages_after_cursor": 0,
     "outlook_sent_messages_after_cursor": 0,
-    "classifications_created": 0,
+    "classifications_created": 21,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_basis": "AFTER_PREVIOUS_CLASSIFIER_CHECK_2026-09-29T13:31:24+02:00",
-    "latest_processed_message_id": "1a0ecd9cd9a96144",
-    "latest_processed_message_at": "2026-09-29T13:08:10+02:00",
-    "latest_processed_history_id": "9195361",
-    "provider_rows_returned": 2,
+    "cursor_basis": "AFTER_PREVIOUS_CLASSIFIER_CHECK_2026-09-29T13:46:31+02:00",
+    "latest_processed_message_id": "1a0ed3605d26ea7c",
+    "latest_processed_message_at": "2026-09-29T14:46:49+02:00",
+    "latest_processed_history_id": "9196704",
+    "provider_rows_returned": 23,
     "duplicate_already_processed_rows_ignored": 2,
     "cross_box_duplicate_pairs": [],
-    "manual_actions_admissible": 0,
-    "manual_attention_message_ids": [],
-    "result": "NO_NEW_GMAIL_OR_OUTLOOK_EVENT_NO_ACTION_QUEUED_NO_SEND"
+    "manual_actions_admissible": 1,
+    "manual_attention_message_ids": [
+      "1a0ed330f59db680",
+      "1a0ed32feb0929ee",
+      "1a0ed32fa98f4669",
+      "1a0ed32d21dfb05a",
+      "1a0ed32c7c857d40",
+      "1a0ed32becc4888c",
+      "1a0ed32ac6c1ad90",
+      "1a0ed32ab2e54398",
+      "1a0ed2f46b89c292",
+      "1a0ed2f312179848",
+      "1a0ed2f2850ccfd1",
+      "1a0ed2f240507ad5",
+      "1a0ed2f0b1f246b9",
+      "1a0ed2eea322f6ef",
+      "1a0ed2eb3aa035f3",
+      "1a0ed2ea73c0460e",
+      "1a0ed2e9a5b3df89"
+    ],
+    "result": "TWENTY_ONE_GMAIL_OUTSIDE_CAMPAIGN_ONE_GITHUB_ACTIONS_BLOCKER_BATCH_NO_CAMPAIGN_ACTION_NO_SEND"
   },
   "outlook_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
@@ -66307,8 +66375,8 @@
     }
   ],
   "email_followup_preflight_last": {
-    "checked_at": "2026-09-29T12:42:19+02:00",
-    "intended_slot": "12:30",
+    "checked_at": "2026-09-29T14:50:19+02:00",
+    "intended_slot": "14:30",
     "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED_NO_SEND",
     "eligible_due_stock": 0,
     "missing_from_projection_due_fu1": 0,
@@ -66318,16 +66386,30 @@
     "recipient_guard_send_attempts": 0,
     "self_recipient_send_attempts": 0,
     "provider_delta": {
-      "gmail_inbox_messages_after_previous_batch": 7,
+      "gmail_inbox_messages_after_previous_batch": 21,
       "gmail_campaign_related": 0,
       "gmail_outside_campaign_message_ids": [
-        "1a0ec93346b79ed6",
-        "1a0ec95b072515d3",
-        "1a0ec97b73436437",
-        "1a0ec9fd401af197",
-        "1a0eca56056ecf36",
-        "1a0ecb3dddc883ea",
-        "1a0ecba3f574df6e"
+        "1a0ed3605d26ea7c",
+        "1a0ed330f59db680",
+        "1a0ed32feb0929ee",
+        "1a0ed32fa98f4669",
+        "1a0ed32d21dfb05a",
+        "1a0ed32c7c857d40",
+        "1a0ed32becc4888c",
+        "1a0ed32ac6c1ad90",
+        "1a0ed32ab2e54398",
+        "1a0ed2f46b89c292",
+        "1a0ed2f312179848",
+        "1a0ed2f2850ccfd1",
+        "1a0ed2f240507ad5",
+        "1a0ed2f0b1f246b9",
+        "1a0ed2eea322f6ef",
+        "1a0ed2eb3aa035f3",
+        "1a0ed2ea73c0460e",
+        "1a0ed2e9a5b3df89",
+        "1a0ed2c474c3fca7",
+        "1a0ed24667965362",
+        "1a0ed10122b4156f"
       ],
       "gmail_sent_messages_after_previous_batch": 0,
       "outlook_inbox_messages_after_cursor": 0,
@@ -66336,13 +66418,30 @@
       "outlook_sent_messages_after_cursor": 0,
       "pagination_complete": true
     },
+    "new_manual_blockers": [
+      {
+        "type": "GITHUB_ACTIONS_PHASE5_CI_FAILURE_BATCH",
+        "branch": "phase5-playwright-acceptance-gates",
+        "notification_count": 17,
+        "newest_commit_sha": "df9055f22a43f816992afdb39794607ef49b1b7d",
+        "newest_workflow_run_id": 36570135498,
+        "failing_jobs": [
+          "test",
+          "mcp-smoke",
+          "auth-dependencies-smoke"
+        ],
+        "passing_jobs": [
+          "browser-smoke"
+        ]
+      }
+    ],
     "blockers_preserved": {
       "outlook_reply_routing_incident": 74,
       "outlook_self_recipient_guard": 21,
       "linkedin_thread_inaccessible": 2,
       "refusal_recipient_mismatch_review_required": 1
     },
-    "next_authorized_batch": "2026-09-29T14:30:00+02:00"
+    "next_authorized_batch": "2026-09-30T08:30:00+02:00"
   },
   "gmail_manual_attention_history": [
     {
@@ -66453,6 +66552,198 @@
       "campaign_sequence_effect": "NONE",
       "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
       "notification_prepared_at": "2026-09-29T11:47:33+02:00"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "GITHUB_ACTIONS_PHASE5_CI_FAILURE_BATCH",
+      "classified_at": "2026-09-29T14:50:19+02:00",
+      "action_count": 17,
+      "actions": [
+        {
+          "message_id": "1a0ed330f59db680",
+          "thread_id": "1a0ed330f59db680",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (df9055f)",
+          "observed_at": "2026-09-29T05:45:40-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed32feb0929ee",
+          "thread_id": "1a0ed32feb0929ee",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (27de6c7)",
+          "observed_at": "2026-09-29T05:45:35-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed32fa98f4669",
+          "thread_id": "1a0ed32fa98f4669",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (d691e22)",
+          "observed_at": "2026-09-29T05:45:35-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed32d21dfb05a",
+          "thread_id": "1a0ed32d21dfb05a",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (de2c609)",
+          "observed_at": "2026-09-29T05:45:25-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed32c7c857d40",
+          "thread_id": "1a0ed32c7c857d40",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (240db50)",
+          "observed_at": "2026-09-29T05:45:22-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed32becc4888c",
+          "thread_id": "1a0ed32becc4888c",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (33ca511)",
+          "observed_at": "2026-09-29T05:45:20-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed32ac6c1ad90",
+          "thread_id": "1a0ed32ac6c1ad90",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (ce82fa5)",
+          "observed_at": "2026-09-29T05:45:15-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed32ab2e54398",
+          "thread_id": "1a0ed32ab2e54398",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (e63eae0)",
+          "observed_at": "2026-09-29T05:45:15-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed2f46b89c292",
+          "thread_id": "1a0ed2f46b89c292",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (9eeaa34)",
+          "observed_at": "2026-09-29T05:41:33-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed2f312179848",
+          "thread_id": "1a0ed2f312179848",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (832e89d)",
+          "observed_at": "2026-09-29T05:41:26-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed2f2850ccfd1",
+          "thread_id": "1a0ed2f2850ccfd1",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (ebeee33)",
+          "observed_at": "2026-09-29T05:41:24-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed2f240507ad5",
+          "thread_id": "1a0ed2f240507ad5",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (8c4fe2d)",
+          "observed_at": "2026-09-29T05:41:23-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed2f0b1f246b9",
+          "thread_id": "1a0ed2f0b1f246b9",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (2ebe333)",
+          "observed_at": "2026-09-29T05:41:17-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed2eea322f6ef",
+          "thread_id": "1a0ed2eea322f6ef",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (6c690f9)",
+          "observed_at": "2026-09-29T05:41:09-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed2eb3aa035f3",
+          "thread_id": "1a0ed2eb3aa035f3",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (77f85b1)",
+          "observed_at": "2026-09-29T05:40:54-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed2ea73c0460e",
+          "thread_id": "1a0ed2ea73c0460e",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (7115845)",
+          "observed_at": "2026-09-29T05:40:51-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        },
+        {
+          "message_id": "1a0ed2e9a5b3df89",
+          "thread_id": "1a0ed2e9a5b3df89",
+          "sender": "yanx2014 notifications@github.com",
+          "subject": "[yanx2014/Bank_Job_Reaseach] Run failed: ATS automation core - phase5-playwright-acceptance-gates (c395eb6)",
+          "observed_at": "2026-09-29T05:40:48-07:00",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "campaign_sequence_effect": "NONE"
+        }
+      ],
+      "github_evidence": {
+        "repository": "yanx2014/Bank_Job_Reaseach",
+        "branch": "phase5-playwright-acceptance-gates",
+        "newest_commit_sha": "df9055f22a43f816992afdb39794607ef49b1b7d",
+        "newest_workflow_run_id": 36570135498,
+        "newest_workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/36570135498",
+        "newest_run_conclusion": "failure",
+        "failing_jobs": [
+          {
+            "job": "test",
+            "failed_step": "Test"
+          },
+          {
+            "job": "mcp-smoke",
+            "failed_step": "Import safe MCP server"
+          },
+          {
+            "job": "auth-dependencies-smoke",
+            "failed_step": "Import provider integrations"
+          }
+        ],
+        "passing_jobs": [
+          "browser-smoke"
+        ]
+      },
+      "manual_action": "Inspecter et corriger les échecs CI de la branche Phase 5 avant de considérer les tests d’acceptation comme validés.",
+      "automatic_links_clicked": false,
+      "replies_sent": 0,
+      "campaign_sequence_effect": "NONE",
+      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+      "notification_prepared_at": "2026-09-29T14:50:19+02:00"
     }
   ]
 }
