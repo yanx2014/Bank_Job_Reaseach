@@ -24,6 +24,7 @@ from .models import (
     FieldPattern,
     JobOffer,
     JobRecord,
+    SubmissionApproval,
     VerificationCheckpoint,
 )
 from .security import assert_no_secrets
@@ -391,6 +392,24 @@ class WorkflowDatabase:
                 to_state=ApplicationState.APPROVAL_PENDING,
                 payload={"approval_id": approval_id},
             )
+
+    def get_submission_approval(self, approval_id: str) -> SubmissionApproval | None:
+        with self.connection() as connection:
+            row = connection.execute(
+                "SELECT * FROM approvals WHERE approval_id = ?", (approval_id,)
+            ).fetchone()
+        if row is None:
+            return None
+        return SubmissionApproval(
+            approval_id=row["approval_id"],
+            job_key=row["job_key"],
+            action=row["action"],
+            status=ApprovalStatus(row["status"]),
+            created_at=row["created_at"],
+            expires_at=row["expires_at"],
+            approved_at=row["approved_at"] or "",
+            consumed_at=row["consumed_at"] or "",
+        )
 
     def consume_approval(self, approval_id: str, job_key: str) -> None:
         now = utc_now()
