@@ -88,11 +88,31 @@ Une invitation personnalisée ne peut être préparée que si les éléments sui
 4. l’offre a une compatibilité **Medium / Moyen** ou **High / Élevé**, ou a passé le fallback complet ;
 5. aucune invitation identique, invitation en attente ou prise de contact initiale n’existe déjà pour cette personne et cette offre.
 
-L’invitation doit être personnalisée dans la langue de l’offre et faire référence à l’offre exacte. Le message d’introduction doit utiliser uniquement des informations vérifiées : prénom du recruteur, entreprise, intitulé ou référence de l’offre et une raison concise et réelle de la prise de contact.
+L’invitation doit faire référence à l’offre exacte et utiliser uniquement des informations vérifiées : prénom du recruteur, entreprise et intitulé court ou référence de l’offre.
 
-Le modèle définitif du message d’introduction doit être défini et validé avec Yann-Emmanuel avant le premier envoi. Jusqu’à cette validation, enregistrer l’action avec le statut `PENDING_MESSAGE_VALIDATION` et ne rien envoyer.
+### Langue du message
 
-Après validation du modèle :
+1. utiliser en priorité la langue principale officielle du profil LinkedIn du recruteur ;
+2. si cette langue est absente ou ambiguë, utiliser la langue de l’offre ;
+3. si le profil utilise une autre langue, traduire fidèlement le sens du modèle validé dans cette langue ;
+4. conserver l’intitulé officiel de l’offre dans sa langue originale ;
+5. ne jamais mélanger deux langues dans la même invitation.
+
+### Modèle validé
+
+Version française :
+
+> Bonjour [Prénom], je viens de candidater au poste de [Intitulé court]. En découvrant votre rôle chez [Entreprise], j’ai eu envie de vous contacter. Au plaisir d’échanger avec vous !
+
+Version anglaise :
+
+> Hello [First name], I have just applied for the [Short title] role. After learning about your role at [Company], I wanted to reach out. I would be glad to connect!
+
+Le modèle est validé le 29 septembre 2026. La note finale doit rester dans une limite de 200 caractères. Si l’intitulé complet dépasse cette limite, utiliser un intitulé court non ambigu ou la référence vérifiée de l’offre.
+
+Parce que le message affirme que Yann-Emmanuel vient de candidater, aucune invitation ne peut être envoyée avant la confirmation technique de la candidature. Avant cette confirmation, enregistrer l’action avec le statut `WAITING_FOR_CONFIRMED_APPLICATION`.
+
+Règles d’envoi :
 
 - respecter le quota LinkedIn actif et les fenêtres horaires applicables ;
 - revalider le profil exact immédiatement avant l’action ;
