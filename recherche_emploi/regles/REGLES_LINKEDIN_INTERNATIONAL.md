@@ -43,18 +43,65 @@ Règles d’exécution de la V2 :
 4. conserver la phrase exacte, avec les mêmes mots et le même ordre ;
 5. après collecte des résultats, appliquer toutes les règles habituelles de qualification, de vérification et de déduplication. La V2 résout uniquement l’impossibilité de configurer les filtres de recherche V1 ; elle ne contourne aucune règle d’éligibilité.
 
+## Compatibilité de l’offre fournie par LinkedIn
+
+Lorsque LinkedIn affiche une évaluation native de compatibilité pour une offre et que cette évaluation est lisible, non ambiguë et rattachée à l’offre en cours, elle devient la source principale pour l’analyse de compatibilité entre le profil de Yann-Emmanuel et l’offre.
+
+Normalisation bilingue obligatoire :
+
+| Valeur LinkedIn | Décision de compatibilité |
+|---|---|
+| **Low / Faible** | Rejeter l’offre et ne pas candidater |
+| **Medium / Moyen** | Compatibilité acceptée ; poursuivre le workflow |
+| **High / Élevé** | Compatibilité acceptée ; poursuivre le workflow |
+
+Avec une valeur **Medium / Moyen** ou **High / Élevé**, ne pas recalculer l’adéquation détaillée à partir du nombre de compétences correspondantes ou des années d’expérience. L’objectif est d’utiliser l’évaluation déjà fournie par LinkedIn et d’éviter une seconde analyse coûteuse.
+
+Cette simplification ne supprime pas les contrôles objectifs indépendants de la compatibilité : offre active, pays et période autorisés, type de contrat autorisé, exclusion des stages, langue obligatoire maîtrisée, exigences indispensables explicitement absentes, droit au travail ou sponsoring, informations obligatoires disponibles et absence de doublon.
+
+Fallback obligatoire : si la fonctionnalité LinkedIn disparaît, n’est pas affichée, ne peut pas être lue, renvoie une valeur inconnue ou ne peut pas être reliée avec certitude à l’offre en cours, appliquer l’intégralité des anciennes règles de qualification, notamment l’analyse des compétences, de l’expérience et des exigences indispensables. Ne jamais déduire ou inventer une note de compatibilité.
+
+Pour chaque décision, journaliser uniquement les métadonnées non sensibles : valeur brute affichée, valeur normalisée, source LinkedIn, date de lecture et choix entre `linkedin_native_match` et `legacy_full_qualification_fallback`.
+
 ## Méthode hybride / Hybrid method
 
 1. Collecter les résultats des alertes LinkedIn et ceux de recherches LinkedIn relancées périodiquement.
 2. Fusionner les deux flux et dédupliquer par identifiant LinkedIn de l’offre.
 3. Rejeter les offres hors pays, hors période, hors niveau, hors contrats ou hors secteurs.
-4. Rejeter tout stage, toute offre exigeant plus d'années d'expérience que l'expérience pertinente démontrable, et toute offre présentant moins de deux compétences explicitement requises que Yann possède. Si aucune durée d'expérience n'est indiquée, l'offre peut rester éligible.
-5. Vérifier l’offre complète, son statut actif, les compétences indispensables et le droit au travail avant de candidater.
+4. Appliquer d’abord la règle de compatibilité LinkedIn ci-dessus. Utiliser les anciennes règles détaillées de compétences et d’expérience uniquement lorsque le fallback est déclenché.
+5. Vérifier l’offre complète, son statut actif, les contrôles objectifs obligatoires et le droit au travail avant de candidater.
 6. Prioriser les offres les plus récentes, puis celles qui exposent Yann-Emmanuel à des problèmes métier concrets.
 7. Enregistrer chaque offre et son statut dans le dépôt avant candidature.
 8. Ne jamais candidater deux fois à la même offre.
 
 La cadence d’une heure est recommandée pour la réactivité. La cadence de quatre heures reste l’option plus légère. Le choix final sera arrêté après la candidature pilote et l’observation du volume/bruit.
+
+## Invitation LinkedIn au recruteur d’une offre
+
+Après validation de l’éligibilité d’une offre, rechercher si l’offre ou LinkedIn identifie explicitement une personne chargée du recrutement ou membre de l’équipe de recrutement pour cette offre.
+
+Une invitation personnalisée ne peut être préparée que si les éléments suivants sont vérifiés :
+
+1. le profil LinkedIn exact de la personne est accessible ;
+2. son identité et son employeur concordent ;
+3. son lien avec le recrutement ou avec l’offre est explicite ;
+4. l’offre a une compatibilité **Medium / Moyen** ou **High / Élevé**, ou a passé le fallback complet ;
+5. aucune invitation identique, invitation en attente ou prise de contact initiale n’existe déjà pour cette personne et cette offre.
+
+L’invitation doit être personnalisée dans la langue de l’offre et faire référence à l’offre exacte. Le message d’introduction doit utiliser uniquement des informations vérifiées : prénom du recruteur, entreprise, intitulé ou référence de l’offre et une raison concise et réelle de la prise de contact.
+
+Le modèle définitif du message d’introduction doit être défini et validé avec Yann-Emmanuel avant le premier envoi. Jusqu’à cette validation, enregistrer l’action avec le statut `PENDING_MESSAGE_VALIDATION` et ne rien envoyer.
+
+Après validation du modèle :
+
+- respecter le quota LinkedIn actif et les fenêtres horaires applicables ;
+- revalider le profil exact immédiatement avant l’action ;
+- empêcher tout doublon par personne et par offre ;
+- confirmer techniquement l’envoi réel ; un statut « prêt » ou « préparé » ne constitue jamais une preuve d’envoi ;
+- enregistrer uniquement des métadonnées non sensibles et la preuve technique de résultat ;
+- si la personne est déjà connectée, ne pas envoyer une nouvelle invitation et appliquer la règle de contact existante.
+
+Une offre **Low / Faible** ne déclenche ni candidature ni invitation au recruteur pour cette offre.
 
 ## Candidature autonome / Autonomous application
 
