@@ -22,28 +22,9 @@ La configuration exploitable par l’automatisation est dans `../config/linkedin
 
 Une seule alerte doit exister par pays, soit cinq alertes au total.
 
-## Versions V1 et V2 des filtres LinkedIn
-
-### V1 — filtres natifs
+## Filtres LinkedIn V1
 
 La V1 est la méthode normale. Elle utilise les filtres natifs LinkedIn Jobs pour appliquer exactement tous les critères du tableau ci-dessus, y compris la distance de 25 km et les tranches de taille d’entreprise correspondant à 501 employés ou plus : 501–1 000, 1 001–5 000, 5 001–10 000 et 10 001 employés ou plus.
-
-### V2 — phrase de recherche de secours
-
-Utiliser la V2 uniquement lorsque LinkedIn Jobs ne permet pas d’appliquer exactement tous les filtres natifs de la V1.
-
-La phrase suivante doit être saisie dans la barre de recherche LinkedIn Jobs, exactement et sans reformulation :
-
-> Premier emploi analyst Contrat ou Temps plein publié la semaine écoulée secteur Services financiers Banques d’investissement ou Services bancaires dans une entreprise de 501 employés minimum.
-
-Règles d’exécution de la V2 :
-
-1. lancer séparément la même recherche pour chacun des cinq pays : France, Royaume-Uni, États-Unis, Luxembourg et Suisse ;
-2. appliquer un seul filtre natif LinkedIn : le pays correspondant à la recherche en cours ;
-3. ne pas ajouter de filtre natif de date, d’expérience, de type de contrat, de secteur, de taille d’entreprise, de distance ou tout autre filtre ;
-4. conserver la phrase exacte, avec les mêmes mots et le même ordre ;
-5. après collecte des résultats, vérifier l’effectif réel de l’entreprise avant toute candidature : une entreprise de moins de 501 employés est rejetée ; un effectif inconnu bloque la candidature avec le statut `NEEDS_COMPANY_SIZE_VERIFICATION` jusqu’à vérification ; 
-6. appliquer ensuite toutes les règles habituelles de qualification, de vérification et de déduplication. La V2 résout uniquement l’impossibilité de configurer les filtres de recherche V1 ; elle ne contourne aucune règle d’éligibilité.
 
 ## Compatibilité de l’offre fournie par LinkedIn
 
@@ -63,7 +44,7 @@ Cette simplification ne supprime pas les contrôles objectifs indépendants de l
 
 ### Règle éliminatoire de taille d’entreprise
 
-Cette règle s’applique à la V1 et à la V2 :
+Cette règle s’applique à la V1 :
 
 - **501 employés ou plus** : le contrôle de taille est réussi ;
 - **moins de 501 employés** : rejeter l’offre, ne pas candidater et ne pas inviter le recruteur pour cette offre ;
