@@ -6,6 +6,7 @@ import unittest
 from pathlib import Path
 
 from ats_automation.auth import (
+    AccountAlreadyExistsError,
     AccountLifecycleCoordinator,
     AccountLifecycleStatus,
     SecureAuthError,
@@ -33,13 +34,19 @@ class FakeProvisioner:
         *,
         ready: bool = True,
         fail: bool = False,
+        fail_finalize: bool = False,
+        fail_discard: bool = False,
         state_observer=None,
     ) -> None:
         self.ready = ready
         self.fail = fail
+        self.fail_finalize = fail_finalize
+        self.fail_discard = fail_discard
         self.state_observer = state_observer
         self.observed_creation_state = None
         self.create_calls = 0
+        self.finalize_calls = 0
+        self.discard_calls = 0
         self.rotate_calls = 0
 
     def readiness(self) -> tuple[bool, str]:
@@ -65,6 +72,23 @@ class FakeProvisioner:
             identifier_required=True,
         )
 
+    def finalize_created_credential(
+        self,
+        *,
+        credential_alias: str,
+        exact_origin: str,
+    ) -> None:
+        del credential_alias, exact_origin
+        self.finalize_calls += 1
+        if self.fail_finalize:
+            raise RuntimeError("simulated credential finalization failure")
+
+    def discard_created_credential(self, *, credential_alias: str) -> None:
+        del credential_alias
+        self.discard_calls += 1
+        if self.fail_discard:
+            raise RuntimeError("simulated credential discard failure")
+
     def rotate_and_inject(self, *, credential_alias: str, sink) -> None:
         del credential_alias
         self.rotate_calls += 1
@@ -86,12 +110,14 @@ class FakeAccountPage:
         available: tuple[str, ...] = ("yannebrou",),
         challenge: str | None = None,
         evidence: str | None = "sha256:safe-account-evidence",
+        existing_account: bool = False,
     ) -> None:
         self._url = url
         self.require_username = require_username
         self.available = available
         self.challenge = challenge
         self.evidence = evidence
+        self.existing_account = existing_account
         self.checked: list[str] = []
         self.selected_username = ""
         self.login_identifier = ""
@@ -128,6 +154,8 @@ class FakeAccountPage:
 
     def submit_account_action(self, action: AuthAction) -> str | None:
         self.actions.append(action)
+        if self.existing_account:
+            raise AccountAlreadyExistsError("sha256:existing-account-evidence")
         return self.evidence
 
 
@@ -214,12 +242,62 @@ class Phase5AccountLifecycleTests(unittest.TestCase):
         self.assertEqual(page.selected_username, "yannebrou__")
         self.assertEqual(page.actions, [AuthAction.CREATE_ACCOUNT])
         self.assertEqual(provisioner.create_calls, 1)
+        self.assertEqual(provisioner.finalize_calls, 1)
+        self.assertEqual(provisioner.discard_calls, 0)
         self.assertEqual(
             self.database.get_account(self.account_key).state,
             AccountState.SECURE_HANDOFF,
         )
         persisted = json.dumps(self.database.events_for(self.job_key))
         self.assertNotIn(SECRET, persisted)
+
+    def test_existing_account_archives_provisional_credential_and_requests_reset(self) -> None:
+        approval_id = self._approval(AuthAction.CREATE_ACCOUNT)
+        provisioner = FakeProvisioner()
+        page = FakeAccountPage(require_username=False, existing_account=True)
+
+        result = self.coordinator.create_account(
+            job_key=self.job_key,
+            account_key=self.account_key,
+            approval_id=approval_id,
+            login_identifier=EMAIL,
+            provisioner=provisioner,
+            page=page,
+        )
+
+        self.assertEqual(result.status, AccountLifecycleStatus.EXISTING_ACCOUNT)
+        self.assertEqual(provisioner.create_calls, 1)
+        self.assertEqual(provisioner.finalize_calls, 0)
+        self.assertEqual(provisioner.discard_calls, 1)
+        self.assertEqual(
+            self.database.get_account(self.account_key).state,
+            AccountState.RESET_REQUESTED,
+        )
+        self.assertEqual(
+            self.database.get_auth_action_approval(approval_id).status,
+            ApprovalStatus.CONSUMED.value,
+        )
+        persisted = json.dumps(self.database.events_for(self.job_key))
+        self.assertNotIn(SECRET, persisted)
+
+    def test_existing_account_cleanup_failure_locks_without_retry(self) -> None:
+        approval_id = self._approval(AuthAction.CREATE_ACCOUNT)
+        provisioner = FakeProvisioner(fail_discard=True)
+
+        result = self.coordinator.create_account(
+            job_key=self.job_key,
+            account_key=self.account_key,
+            approval_id=approval_id,
+            login_identifier=EMAIL,
+            provisioner=provisioner,
+            page=FakeAccountPage(require_username=False, existing_account=True),
+        )
+
+        self.assertEqual(result.status, AccountLifecycleStatus.AMBIGUOUS)
+        self.assertEqual(
+            self.database.get_account(self.account_key).state,
+            AccountState.LOCKED_OR_MFA_REQUIRED,
+        )
 
     def test_create_marks_account_pending_before_credential_creation(self) -> None:
         approval_id = self._approval(AuthAction.CREATE_ACCOUNT)
