@@ -10,12 +10,15 @@ from pathlib import Path
 from unittest.mock import patch
 
 from ats_automation.auth import (
+    AccountExistenceStatus,
     AuthOperationResult,
     AuthOperationStatus,
     CredentialLookupStatus,
     GraphOutlookVerificationResolver,
+    GraphOutlookPasswordRecoveryProbe,
     OnePasswordCliInjector,
     OnePasswordError,
+    PasswordRecoveryProbeRequest,
     SecureAuthError,
     SecureAuthService,
 )
@@ -597,6 +600,71 @@ class GraphResolverTests(unittest.TestCase):
         )
         result = resolver.resolve(request, FakeSink(ORIGIN + "/verify"))
         self.assertEqual(result.status, AuthOperationStatus.PENDING)
+
+
+class PasswordRecoveryProbeTests(unittest.TestCase):
+    def request(self) -> PasswordRecoveryProbeRequest:
+        now = datetime.now(UTC).replace(microsecond=0)
+        return PasswordRecoveryProbeRequest(
+            mailbox_account=EMAIL,
+            exact_origin="https://cdpq.wd10.myworkdayjobs.com",
+            sender_domains=("myworkday.com", "workday.com", "cdpq.com"),
+            subject_markers=("password", "mot de passe", "workday"),
+            requested_after=(now - timedelta(minutes=1)).isoformat().replace("+00:00", "Z"),
+            expires_at=(now + timedelta(minutes=5)).isoformat().replace("+00:00", "Z"),
+        )
+
+    @staticmethod
+    def message(
+        message_id: str = "reset-1",
+        *,
+        sender: str = "no-reply@myworkday.com",
+        subject: str = "Reset your Workday password",
+        authenticated: str = "dmarc=pass",
+    ) -> dict[str, object]:
+        return {
+            "id": message_id,
+            "subject": subject,
+            "receivedDateTime": datetime.now(UTC)
+            .replace(microsecond=0)
+            .isoformat()
+            .replace("+00:00", "Z"),
+            "from": {"emailAddress": {"address": sender}},
+            "internetMessageHeaders": [
+                {"name": "Authentication-Results", "value": authenticated}
+            ],
+        }
+
+    def probe(self, messages: list[dict[str, object]]) -> GraphOutlookPasswordRecoveryProbe:
+        return GraphOutlookPasswordRecoveryProbe(
+            FakeTokenProvider(),
+            opener=lambda *args, **kwargs: FakeHttpResponse({"value": messages}),
+        )
+
+    def test_one_authenticated_reset_message_proves_existing_account(self) -> None:
+        result = self.probe([self.message()]).observe(self.request())
+        self.assertEqual(result.status, AccountExistenceStatus.EXISTING_ACCOUNT)
+        self.assertTrue(result.evidence_hash)
+        self.assertNotIn("yann.brou222", str(result.as_dict()))
+
+    def test_no_matching_message_is_not_treated_as_account_absence(self) -> None:
+        result = self.probe(
+            [self.message(sender="no-reply@evil.example")]
+        ).observe(self.request())
+        self.assertEqual(result.status, AccountExistenceStatus.NOT_PROVEN)
+
+    def test_multiple_matching_messages_are_ambiguous(self) -> None:
+        result = self.probe(
+            [self.message("reset-1"), self.message("reset-2")]
+        ).observe(self.request())
+        self.assertEqual(result.status, AccountExistenceStatus.AMBIGUOUS)
+        self.assertTrue(result.requires_user_action)
+
+    def test_unauthenticated_message_does_not_prove_account(self) -> None:
+        result = self.probe(
+            [self.message(authenticated="dmarc=fail")]
+        ).observe(self.request())
+        self.assertEqual(result.status, AccountExistenceStatus.NOT_PROVEN)
 
 
 class SchemaMigrationTests(unittest.TestCase):
