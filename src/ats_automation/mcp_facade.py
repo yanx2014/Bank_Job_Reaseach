@@ -43,10 +43,7 @@ class SafeMcpFacade:
         self.database.initialize()
 
     def auth_status(self, job_key: str, account_key: str) -> SafeToolEnvelope:
-        job = self.database.get_job(job_key)
-        account = self.database.get_account(account_key)
-        if job is None or account is None:
-            raise DatabaseError("job or ATS account metadata was not found")
+        job, account = self.auth.require_matching_job_account(job_key, account_key)
         return SafeToolEnvelope(
             ok=True,
             operation="auth_status",
