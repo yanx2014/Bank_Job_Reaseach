@@ -1,16 +1,41 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "credential_provider": "1password_cli",
   "credential_alias_prefix": "op://Job Applications/",
   "service_account_env": "OP_SERVICE_ACCOUNT_TOKEN",
   "mailbox_provider": "microsoft_graph_delegated",
   "mailbox_account": "yann.brou222@outlook.com",
+  "candidate_email": "yann.brou222@outlook.com",
+  "username_base": "yannebrou",
+  "username_fallback_suffix": "_",
+  "username_fallback_attempts": 3,
+  "username_exhausted_action": "stop_and_notify",
+  "password_generator": "1password",
+  "password_storage": "1password_only",
   "graph_client_id_env": "ATS_GRAPH_CLIENT_ID",
   "graph_authority": "https://login.microsoftonline.com/consumers",
   "graph_scopes": ["Mail.Read"],
   "verification_lookback_minutes": 15,
   "verification_ttl_minutes": 15,
   "action_approval_ttl_minutes": 30,
+  "campaign_authorization": {
+    "pilot_requires_explicit_approval": true,
+    "maximum_ttl_days": 90,
+    "target_countries": [
+      "France",
+      "United Kingdom",
+      "United States",
+      "Luxembourg",
+      "Switzerland"
+    ],
+    "permitted_actions": [
+      "create_account",
+      "reset_password",
+      "submit_application"
+    ],
+    "requires_eligible_job": true,
+    "derives_origin_bound_one_use_approvals": true
+  },
   "store_verification_material": false,
   "model_visible_verification_material": false
 }
