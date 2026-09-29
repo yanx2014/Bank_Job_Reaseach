@@ -45,6 +45,17 @@ class FakeSink:
         self.username = username
         self.password = password
 
+    def enter_generated_credentials(
+        self,
+        login_identifier: str,
+        password: str,
+        *,
+        identifier_required: bool,
+    ) -> None:
+        del identifier_required
+        self.username = login_identifier
+        self.password = password
+
     def enter_verification_code(self, code: str) -> None:
         self.code = code
 
@@ -112,6 +123,60 @@ class OnePasswordTests(unittest.TestCase):
         with self.assertRaises(OnePasswordError):
             injector.inject("op://Personal/Example", FakeSink())
 
+    def test_creates_strong_generated_credential_without_password_argument(self) -> None:
+        commands: list[list[str]] = []
+
+        def runner(command, **kwargs):
+            del kwargs
+            commands.append(command)
+            stdout = ""
+            if command[:2] == ["op", "read"]:
+                stdout = EMAIL if command[-1].endswith("/username") else "test-only-password"
+            return type("Result", (), {"returncode": 0, "stdout": stdout})()
+
+        injector = OnePasswordCliInjector(runner=runner)
+        sink = FakeSink()
+        with patch("shutil.which", return_value="/usr/bin/op"), patch.dict(
+            os.environ, {"OP_SERVICE_ACCOUNT_TOKEN": "test-only-token"}
+        ):
+            injector.create_and_inject(
+                credential_alias="op://Job Applications/Example ATS",
+                exact_origin=ORIGIN,
+                login_identifier=EMAIL,
+                sink=sink,
+            )
+
+        create = commands[0]
+        self.assertEqual(create[:3], ["op", "item", "create"])
+        self.assertIn("--generate-password=letters,digits,symbols,32", create)
+        self.assertNotIn("test-only-password", str(create))
+        self.assertEqual(sink.password, "test-only-password")
+
+    def test_rotates_credential_without_password_argument(self) -> None:
+        commands: list[list[str]] = []
+
+        def runner(command, **kwargs):
+            del kwargs
+            commands.append(command)
+            stdout = ""
+            if command[:2] == ["op", "read"]:
+                stdout = EMAIL if command[-1].endswith("/username") else "test-only-password"
+            return type("Result", (), {"returncode": 0, "stdout": stdout})()
+
+        injector = OnePasswordCliInjector(runner=runner)
+        with patch("shutil.which", return_value="/usr/bin/op"), patch.dict(
+            os.environ, {"OP_SERVICE_ACCOUNT_TOKEN": "test-only-token"}
+        ):
+            injector.rotate_and_inject(
+                credential_alias="op://Job Applications/Example ATS",
+                sink=FakeSink(),
+            )
+
+        edit = commands[0]
+        self.assertEqual(edit[:3], ["op", "item", "edit"])
+        self.assertIn("--generate-password=letters,digits,symbols,32", edit)
+        self.assertNotIn("test-only-password", str(edit))
+
 
 class SecureAuthServiceTests(unittest.TestCase):
     def setUp(self) -> None:
@@ -128,6 +193,7 @@ class SecureAuthServiceTests(unittest.TestCase):
                 employer="Example",
                 title="Analyst",
                 country="France",
+                application_url=ORIGIN + "/apply",
             ),
             initial_state=ApplicationState.AUTH_PENDING,
         )
@@ -233,6 +299,116 @@ class SecureAuthServiceTests(unittest.TestCase):
         self.assertNotIn("credential_alias", serialized)
         self.assertNotIn("test-only-password", serialized)
         self.assertNotIn("verification_code", serialized.casefold())
+
+    def test_mcp_facade_rejects_cross_origin_status_without_exposing_secrets(self) -> None:
+        mismatched_job_key = "linkedin:auth-origin-mismatch"
+        self.database.insert_job(
+            mismatched_job_key,
+            JobOffer(
+                source="LinkedIn",
+                source_job_id="auth-origin-mismatch",
+                employer="Different ATS",
+                title="Analyst",
+                country="France",
+                application_url="https://example.wd3.myworkdayjobs.com/job/123",
+            ),
+            initial_state=ApplicationState.AUTH_PENDING,
+        )
+
+        with self.assertRaisesRegex(
+            SecureAuthError, "job origin does not match ATS account origin"
+        ) as raised:
+            SafeMcpFacade(self.database).auth_status(
+                mismatched_job_key, self.account_key
+            )
+
+        message = str(raised.exception)
+        self.assertNotIn("credential_alias", message)
+        self.assertNotIn("test-only-password", message)
+        self.assertNotIn("op://", message)
+
+    def test_request_action_rejects_cross_origin_before_state_change(self) -> None:
+        mismatched_job_key = "linkedin:auth-request-origin-mismatch"
+        self.database.insert_job(
+            mismatched_job_key,
+            JobOffer(
+                source="LinkedIn",
+                source_job_id="auth-request-origin-mismatch",
+                employer="Different ATS",
+                title="Analyst",
+                country="France",
+                application_url="https://example.wd3.myworkdayjobs.com/job/456",
+            ),
+            initial_state=ApplicationState.AUTH_PENDING,
+        )
+        before_state = self.database.get_account(self.account_key).state
+        with self.database.connection() as connection:
+            before_count = connection.execute(
+                "SELECT COUNT(*) FROM auth_action_approvals"
+            ).fetchone()[0]
+
+        with self.assertRaisesRegex(
+            SecureAuthError, "job origin does not match ATS account origin"
+        ):
+            self.service.request_action(
+                job_key=mismatched_job_key,
+                account_key=self.account_key,
+                action=AuthAction.CREATE_ACCOUNT,
+            )
+
+        self.assertEqual(self.database.get_account(self.account_key).state, before_state)
+        with self.database.connection() as connection:
+            after_count = connection.execute(
+                "SELECT COUNT(*) FROM auth_action_approvals"
+            ).fetchone()[0]
+        self.assertEqual(after_count, before_count)
+
+    def test_origin_comparison_accepts_paths_case_and_default_https_port(self) -> None:
+        normalized_job_key = "linkedin:auth-normalized-origin"
+        self.database.insert_job(
+            normalized_job_key,
+            JobOffer(
+                source="LinkedIn",
+                source_job_id="auth-normalized-origin",
+                employer="Example",
+                title="Analyst",
+                country="France",
+                application_url="HTTPS://JOBS.EXAMPLE.COM:443/company/job/789?source=test",
+            ),
+            initial_state=ApplicationState.AUTH_PENDING,
+        )
+
+        payload = SafeMcpFacade(self.database).auth_status(
+            normalized_job_key, self.account_key
+        ).as_dict()
+        self.assertTrue(payload["ok"])
+
+    def test_origin_comparison_rejects_missing_or_non_https_job_url(self) -> None:
+        for suffix, application_url in (
+            ("missing", ""),
+            ("http", "http://jobs.example.com/apply"),
+            ("malformed-port", "https://jobs.example.com:not-a-port/apply"),
+        ):
+            with self.subTest(application_url=application_url):
+                job_key = f"linkedin:auth-{suffix}-origin"
+                self.database.insert_job(
+                    job_key,
+                    JobOffer(
+                        source="LinkedIn",
+                        source_job_id=f"auth-{suffix}-origin",
+                        employer="Example",
+                        title="Analyst",
+                        country="France",
+                        application_url=application_url,
+                    ),
+                    initial_state=ApplicationState.AUTH_PENDING,
+                )
+                with self.assertRaisesRegex(
+                    SecureAuthError, "job application URL must use HTTPS"
+                ):
+                    SafeMcpFacade(self.database).auth_status(
+                        job_key, self.account_key
+                    )
 
 
 class GraphResolverTests(unittest.TestCase):
