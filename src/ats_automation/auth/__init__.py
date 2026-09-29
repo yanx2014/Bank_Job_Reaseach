@@ -15,7 +15,12 @@ from .contracts import (
     VerificationRequest,
     VerificationResolver,
 )
-from .onepassword import OnePasswordCliInjector, OnePasswordError
+from .onepassword import (
+    CredentialLookupResult,
+    CredentialLookupStatus,
+    OnePasswordCliInjector,
+    OnePasswordError,
+)
 from .outlook_graph import (
     AccessTokenProvider,
     GraphOutlookVerificationResolver,
@@ -36,6 +41,8 @@ __all__ = [
     "AuthOperationStatus",
     "AuthPolicy",
     "CredentialInjector",
+    "CredentialLookupResult",
+    "CredentialLookupStatus",
     "CredentialProvisioner",
     "GeneratedCredentialSink",
     "GraphOutlookVerificationResolver",
