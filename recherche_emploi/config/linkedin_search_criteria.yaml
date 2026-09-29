@@ -1,4 +1,4 @@
-version: 5
+version: 6
 updated_at: "2026-09-29"
 owner: "Yann-Emmanuel BROU"
 scope: "international_linkedin_job_search"
@@ -71,20 +71,6 @@ search_versions:
   v1:
     mode: "native_linkedin_filters"
     rule: "Use the native LinkedIn Jobs filters defined in search whenever every filter can be applied exactly, including company-size ranges representing at least 501 employees."
-  v2:
-    mode: "search_bar_fallback"
-    exact_query_fr: "Premier emploi analyst Contrat ou Temps plein publié la semaine écoulée secteur Services financiers Banques d’investissement ou Services bancaires dans une entreprise de 501 employés minimum."
-    use_when: "Use only when LinkedIn Jobs cannot apply every V1 native filter exactly."
-    native_filters_allowed:
-      - "country"
-    country_execution: "Run the exact same query separately for FR, GB, US, LU and CH, applying only the corresponding country filter."
-    forbidden_native_filters: "Do not add date, experience, job type, industry, company size, distance or any other LinkedIn filter in V2."
-    post_collection_company_size_gate:
-      minimum_employees: 501
-      below_minimum_action: "reject_without_application"
-      unknown_action: "NEEDS_COMPANY_SIZE_VERIFICATION"
-      rule: "Verify company size before any application; the V2 phrase is not proof of employee count."
-
 countries:
   - code: "FR"
     fr: "France"
