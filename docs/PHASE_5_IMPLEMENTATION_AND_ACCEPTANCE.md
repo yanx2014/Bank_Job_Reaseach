@@ -109,6 +109,15 @@ The `phase5-playwright-acceptance-gates` branch now contains five reviewed slice
    then stops at Create Account with every credential and consent field untouched.
    Its report explicitly records that no account was created and no application
    was submitted.
+7. **CDPQ controlled account resolution** requires the successful recovery-probe
+   report and an explicit one-time approval. It creates a provisional 1Password
+   Login without an ATS website, submits the Workday Create Account action once,
+   and then commits the exact origin only after a definitive creation signal. If
+   Workday definitively reports that the email is already registered, the
+   provisional Login is archived and the account enters `reset_requested`.
+   Unknown outcomes enter the locked reconciliation state and cannot be retried.
+   This slice is implemented but remains unvalidated until its live Windows Gate
+   completes successfully.
 
 The 1Password CLI integration uses the documented Login item commands and
 `--generate-password=letters,digits,symbols,32`. Password values are read only in
