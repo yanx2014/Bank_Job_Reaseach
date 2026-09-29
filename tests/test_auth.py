@@ -12,6 +12,7 @@ from unittest.mock import patch
 from ats_automation.auth import (
     AuthOperationResult,
     AuthOperationStatus,
+    CredentialLookupStatus,
     GraphOutlookVerificationResolver,
     OnePasswordCliInjector,
     OnePasswordError,
@@ -176,6 +177,102 @@ class OnePasswordTests(unittest.TestCase):
         self.assertEqual(edit[:3], ["op", "item", "edit"])
         self.assertIn("--generate-password=letters,digits,symbols,32", edit)
         self.assertNotIn("test-only-password", str(edit))
+
+    def test_exact_origin_lookup_reads_metadata_without_secret_fields(self) -> None:
+        commands: list[list[str]] = []
+
+        def runner(command, **kwargs):
+            del kwargs
+            commands.append(command)
+            if command[:3] == ["op", "item", "list"]:
+                payload = [{"id": "item-cdpq", "title": "CDPQ Workday"}]
+            elif command[:3] == ["op", "item", "get"]:
+                payload = {
+                    "id": "item-cdpq",
+                    "title": "CDPQ Workday",
+                    "urls": [
+                        {
+                            "href": "https://cdpq.wd10.myworkdayjobs.com/en-US/CDPQ",
+                            "primary": True,
+                        }
+                    ],
+                }
+            else:
+                raise AssertionError(command)
+            return type(
+                "Result",
+                (),
+                {"returncode": 0, "stdout": json.dumps(payload)},
+            )()
+
+        injector = OnePasswordCliInjector(runner=runner)
+        with patch("shutil.which", return_value="/usr/bin/op"), patch.dict(
+            os.environ, {"OP_SERVICE_ACCOUNT_TOKEN": "test-only-token"}
+        ):
+            result = injector.find_login_for_origin(
+                "https://cdpq.wd10.myworkdayjobs.com"
+            )
+
+        self.assertEqual(result.status, CredentialLookupStatus.FOUND)
+        self.assertEqual(
+            result.credential_alias,
+            "op://Job Applications/item-cdpq",
+        )
+        flattened = " ".join(part for command in commands for part in command)
+        self.assertNotIn("--reveal", flattened)
+        self.assertNotIn("label=password", flattened)
+        self.assertNotIn("label=username", flattened)
+
+    def test_exact_origin_lookup_reports_missing_and_ignores_other_origins(self) -> None:
+        def runner(command, **kwargs):
+            del kwargs
+            payload = (
+                [{"id": "item-other", "title": "Other"}]
+                if command[:3] == ["op", "item", "list"]
+                else {
+                    "id": "item-other",
+                    "urls": [{"href": "https://other.example.com/login"}],
+                }
+            )
+            return type(
+                "Result",
+                (),
+                {"returncode": 0, "stdout": json.dumps(payload)},
+            )()
+
+        injector = OnePasswordCliInjector(runner=runner)
+        with patch("shutil.which", return_value="/usr/bin/op"), patch.dict(
+            os.environ, {"OP_SERVICE_ACCOUNT_TOKEN": "test-only-token"}
+        ):
+            result = injector.find_login_for_origin(
+                "https://cdpq.wd10.myworkdayjobs.com"
+            )
+        self.assertEqual(result.status, CredentialLookupStatus.NOT_FOUND)
+
+    def test_exact_origin_lookup_reports_multiple_matches_as_ambiguous(self) -> None:
+        def runner(command, **kwargs):
+            del kwargs
+            if command[:3] == ["op", "item", "list"]:
+                payload = [{"id": "first"}, {"id": "second"}]
+            else:
+                payload = {
+                    "urls": [{"href": "https://cdpq.wd10.myworkdayjobs.com"}]
+                }
+            return type(
+                "Result",
+                (),
+                {"returncode": 0, "stdout": json.dumps(payload)},
+            )()
+
+        injector = OnePasswordCliInjector(runner=runner)
+        with patch("shutil.which", return_value="/usr/bin/op"), patch.dict(
+            os.environ, {"OP_SERVICE_ACCOUNT_TOKEN": "test-only-token"}
+        ):
+            result = injector.find_login_for_origin(
+                "https://cdpq.wd10.myworkdayjobs.com"
+            )
+        self.assertEqual(result.status, CredentialLookupStatus.AMBIGUOUS)
+        self.assertEqual(result.match_count, 2)
 
 
 class SecureAuthServiceTests(unittest.TestCase):
