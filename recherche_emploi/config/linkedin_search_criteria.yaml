@@ -1,4 +1,4 @@
-version: 2
+version: 3
 updated_at: "2026-09-29"
 owner: "Yann-Emmanuel BROU"
 scope: "international_linkedin_job_search"
@@ -108,11 +108,91 @@ search_architecture:
   final_cadence_status: "to_validate_after_pilot"
 
 qualification:
-  exclude_internships: true
-  minimum_explicit_skill_matches: 2
-  mandatory_experience_years:
-    rule: "Apply only when verified relevant experience meets the stated mandatory years."
-    if_not_stated: "eligible"
+  source_priority:
+    primary: "linkedin_native_match"
+    fallback: "legacy_full_qualification"
+  linkedin_native_match:
+    accepted_values:
+      - raw:
+          - "Medium"
+          - "Moyen"
+        normalized: "medium"
+        decision: "continue"
+      - raw:
+          - "High"
+          - "Élevé"
+          - "Eleve"
+        normalized: "high"
+        decision: "continue"
+    rejected_values:
+      - raw:
+          - "Low"
+          - "Faible"
+        normalized: "low"
+        decision: "reject"
+    do_not_recompute_when_accepted:
+      - "minimum_explicit_skill_matches"
+      - "mandatory_experience_years"
+    fallback_when:
+      - "feature_absent"
+      - "value_missing"
+      - "value_unreadable"
+      - "value_ambiguous"
+      - "value_unrecognized"
+      - "value_not_bound_to_current_job"
+    fallback_action: "Apply the complete legacy qualification rules without inferring a LinkedIn match value."
+  objective_gates_always_required:
+    - "active_job"
+    - "target_country"
+    - "recency"
+    - "allowed_contract"
+    - "not_internship"
+    - "mandatory_language"
+    - "explicitly_missing_indispensable_requirement"
+    - "work_authorization_or_sponsorship"
+    - "required_information_available"
+    - "not_duplicate"
+  legacy_full_qualification:
+    exclude_internships: true
+    minimum_explicit_skill_matches: 2
+    mandatory_experience_years:
+      rule: "Apply only when verified relevant experience meets the stated mandatory years."
+      if_not_stated: "eligible"
+  audit_fields:
+    - "raw_match_value"
+    - "normalized_match_value"
+    - "match_source"
+    - "observed_at"
+    - "qualification_mode"
+
+recruiter_invitation:
+  enabled: true
+  trigger: "Run only after the job remains eligible and the recruiter is explicitly identified on LinkedIn or in the official posting."
+  identity_requirements:
+    - "exact_linkedin_profile"
+    - "verified_name"
+    - "verified_employer"
+    - "explicit_recruiting_or_job_relationship"
+  eligibility_requirements:
+    - "linkedin_match_medium_or_high"
+    - "or_legacy_full_qualification_passed"
+  low_match_action: "Do not apply and do not invite the recruiter for that job."
+  language: "job_posting"
+  personalization_fields:
+    - "verified_recruiter_first_name"
+    - "verified_company"
+    - "verified_job_title_or_reference"
+    - "verified_offer_specific_reason"
+  message_template_status: "pending_user_validation"
+  send_before_template_validation: false
+  pending_status: "PENDING_MESSAGE_VALIDATION"
+  safeguards:
+    - "revalidate_exact_profile_before_send"
+    - "respect_active_linkedin_quota_and_time_windows"
+    - "deduplicate_by_recruiter_and_job"
+    - "do_not_send_duplicate_invitation_to_existing_connection"
+    - "confirm_actual_send_technically"
+    - "prepared_or_ready_is_not_send_evidence"
 
 application:
   pilot_first: true
