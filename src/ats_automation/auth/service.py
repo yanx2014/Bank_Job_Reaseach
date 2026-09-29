@@ -35,7 +35,7 @@ class SecureAuthService:
     ) -> str:
         if ttl_minutes < 1 or ttl_minutes > 120:
             raise SecureAuthError("auth approval lifetime must be between 1 and 120 minutes")
-        account = self._account(account_key)
+        _, account = self.require_matching_job_account(job_key, account_key)
         expires_at = self._after(ttl_minutes)
         return self.database.create_auth_action_approval(
             job_key=job_key,
@@ -57,7 +57,7 @@ class SecureAuthService:
         action: AuthAction,
         page_url: str,
     ) -> None:
-        account = self._account(account_key)
+        _, account = self.require_matching_job_account(job_key, account_key)
         self._assert_exact_origin(page_url, account.exact_origin)
         self.database.consume_auth_action(
             approval_id=approval_id,
@@ -76,12 +76,9 @@ class SecureAuthService:
         injector: CredentialInjector,
         sink: SecretInputSink,
     ) -> AuthOperationResult:
-        job = self.database.get_job(job_key)
-        if job is None:
-            raise DatabaseError(f"job not found: {job_key}")
+        job, account = self.require_matching_job_account(job_key, account_key)
         if job.state not in {ApplicationState.AUTH_PENDING, ApplicationState.PREPARING}:
             raise SecureAuthError("job is not waiting for authentication")
-        account = self._account(account_key)
         self._assert_exact_origin(page_url, account.exact_origin)
         self._assert_exact_origin(sink.url, account.exact_origin)
         injector.inject(account.credential_alias, sink)
@@ -119,7 +116,7 @@ class SecureAuthService:
     ) -> tuple[str, AuthOperationResult]:
         if not reference_token.strip():
             raise SecureAuthError("a non-empty job or employer reference is required")
-        account = self._account(account_key)
+        _, account = self.require_matching_job_account(job_key, account_key)
         self._assert_exact_origin(page_url, account.exact_origin)
         self._assert_exact_origin(sink.url, account.exact_origin)
         now = datetime.now(UTC).replace(microsecond=0)
@@ -180,14 +177,57 @@ class SecureAuthService:
             raise DatabaseError(f"account not found: {account_key}")
         return account
 
+    def require_matching_job_account(self, job_key: str, account_key: str):
+        """Return metadata only when the job and account share one HTTPS origin."""
+        job = self.database.get_job(job_key)
+        account = self.database.get_account(account_key)
+        if job is None or account is None:
+            raise DatabaseError("job or ATS account metadata was not found")
+        job_origin = self._https_origin(
+            job.offer.application_url,
+            error_message="job application URL must use HTTPS",
+        )
+        account_origin = self._https_origin(
+            account.exact_origin,
+            error_message="ATS account origin must use HTTPS",
+        )
+        if job_origin != account_origin:
+            raise SecureAuthError("job origin does not match ATS account origin")
+        return job, account
+
     @staticmethod
     def _assert_exact_origin(url: str, expected_origin: str) -> None:
-        parsed = urlparse(url)
-        if parsed.scheme != "https" or not parsed.hostname:
-            raise SecureAuthError("authentication URL must use HTTPS")
-        actual = f"{parsed.scheme}://{parsed.netloc}"
-        if actual != expected_origin:
+        actual = SecureAuthService._https_origin(
+            url,
+            error_message="authentication URL must use HTTPS",
+        )
+        expected = SecureAuthService._https_origin(
+            expected_origin,
+            error_message="ATS account origin must use HTTPS",
+        )
+        if actual != expected:
             raise SecureAuthError("authentication origin does not exactly match account metadata")
+
+    @staticmethod
+    def _https_origin(url: str, *, error_message: str) -> str:
+        parsed = urlparse(url)
+        if (
+            parsed.scheme.casefold() != "https"
+            or not parsed.hostname
+            or parsed.username is not None
+            or parsed.password is not None
+        ):
+            raise SecureAuthError(error_message)
+        try:
+            port = parsed.port
+        except ValueError as error:
+            raise SecureAuthError(error_message) from error
+        host = parsed.hostname.casefold()
+        if ":" in host:
+            host = f"[{host}]"
+        if port not in {None, 443}:
+            host = f"{host}:{port}"
+        return f"https://{host}"
 
     @staticmethod
     def _verification_state(status: AuthOperationStatus) -> VerificationState:
