@@ -3,9 +3,10 @@ from __future__ import annotations
 import io
 import unittest
 from contextlib import redirect_stdout
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 from scripts.phase5_workday_cdpq_password_recovery_probe import (
+    _click_workday_forgot_password,
     _open_private_browser,
     _open_microsoft_device_authorization,
 )
@@ -36,6 +37,25 @@ class WorkdayCdpqRecoveryProbeGuidanceTests(unittest.TestCase):
         popen.assert_called_once_with(
             ["C:/chrome.exe", "--incognito", "https://www.microsoft.com/link"]
         )
+
+    def test_recovery_uses_the_observed_cdpq_workday_control(self) -> None:
+        page = MagicMock()
+        main = MagicMock()
+        control = MagicMock()
+        page.get_by_role.return_value = main
+        main.get_by_role.return_value = control
+        control.count.return_value = 1
+        control.is_visible.return_value = True
+
+        _click_workday_forgot_password(page)
+
+        page.get_by_role.assert_called_once_with("main")
+        main.get_by_role.assert_called_once_with(
+            "button",
+            name="Forgot your password?",
+            exact=True,
+        )
+        control.click.assert_called_once_with()
 
 
 if __name__ == "__main__":
