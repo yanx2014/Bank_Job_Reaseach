@@ -29,6 +29,17 @@ class StateMachineTests(unittest.TestCase):
         with self.assertRaises(InvalidTransitionError):
             validate_transition(ApplicationState.PREPARED, ApplicationState.SUBMITTING)
 
+    def test_unknown_submission_cannot_be_retried_automatically(self) -> None:
+        with self.assertRaises(InvalidTransitionError):
+            validate_transition(
+                ApplicationState.SUBMISSION_UNKNOWN,
+                ApplicationState.SUBMITTING,
+            )
+        validate_transition(
+            ApplicationState.SUBMISSION_UNKNOWN,
+            ApplicationState.SUBMITTED,
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
