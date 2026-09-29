@@ -41,6 +41,7 @@ An ATS account registry may contain only:
 
 - For each exact ATS origin, first search 1Password for an existing credential associated with that origin.
 - If no credential exists, check whether an account already uses `yann.brou222@outlook.com`.
+- For the initial existence check, request at most one password-recovery message and inspect only authenticated Outlook message metadata in a narrow time window. A unique matching message proves that the account exists. No matching message does not prove that the account is absent and must be recorded as `not_proven`.
 - If the account exists, request an origin-bound password-reset approval, retrieve the expected reset link or code through the restricted Outlook broker, generate a unique strong password with 1Password, complete the reset and update the 1Password item.
 - If no account exists, request account-creation approval, register with `yann.brou222@outlook.com`, generate a unique strong password with 1Password, save the exact ATS website address and credential in 1Password, and complete email verification through the same mailbox.
 - When a username is required, try exactly `yannebrou`, `yannebrou_`, `yannebrou__`, then `yannebrou___`, in that order. If all four are unavailable, stop and notify the user. Never invent another username.
