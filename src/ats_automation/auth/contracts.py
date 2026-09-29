@@ -15,6 +15,13 @@ class AuthOperationStatus(StrEnum):
     BLOCKED = "blocked"
 
 
+class AccountExistenceStatus(StrEnum):
+    EXISTING_ACCOUNT = "existing_account"
+    NOT_PROVEN = "not_proven"
+    AMBIGUOUS = "ambiguous"
+    BLOCKED = "blocked"
+
+
 @dataclass(frozen=True, slots=True)
 class AuthOperationResult:
     status: AuthOperationStatus
@@ -43,6 +50,32 @@ class VerificationRequest:
     requested_after: str
     expires_at: str
     allowed_link_hosts: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True, slots=True)
+class PasswordRecoveryProbeRequest:
+    mailbox_account: str
+    exact_origin: str
+    sender_domains: tuple[str, ...]
+    subject_markers: tuple[str, ...]
+    requested_after: str
+    expires_at: str
+
+
+@dataclass(frozen=True, slots=True)
+class PasswordRecoveryObservation:
+    status: AccountExistenceStatus
+    requires_user_action: bool
+    safe_reason: str
+    evidence_hash: str = ""
+
+    def as_dict(self) -> dict[str, object]:
+        return {
+            "status": self.status.value,
+            "requires_user_action": self.requires_user_action,
+            "safe_reason": self.safe_reason,
+            "evidence_hash": self.evidence_hash,
+        }
 
 
 class SecretInputSink(Protocol):
