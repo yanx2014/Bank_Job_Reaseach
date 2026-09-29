@@ -64,6 +64,7 @@ when it involves a live browser or external provider.
 | 6. Required fields | Missing or uncertain required answers block preparation. |
 | 7. Complete options | Select/combobox choices are used only after complete option inspection. |
 | 8. Existing account | An exact-origin 1Password credential can be injected locally without disclosure. |
+| 8a. Missing credential | A missing exact-origin 1Password item triggers one approved recovery probe; one authenticated Outlook reset message proves the account exists, while no message is recorded as `not_proven`, never as account absence. |
 | 9. Account creation | A missing account is created only after origin-bound approval and saved in 1Password. |
 | 10. Password reset | An existing account reset uses an origin-bound, one-use approval and a 1Password-generated password. |
 | 11. Email verification | Only a strictly matched, authenticated Outlook message can complete verification. |
