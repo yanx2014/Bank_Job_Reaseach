@@ -9,6 +9,8 @@ from urllib.parse import urlparse
 
 from ..adapters.base import FieldInspection, FormSnapshot
 from ..adapters.structured import AdapterError
+from ..adapters.workday import WorkdayAdapter, WorkdayStage
+from .challenges import detect_playwright_challenge
 from .reconcile import BrowserPageState, reconcile_page
 from .tabs import close_completed_tabs
 
@@ -36,6 +38,7 @@ class PlaywrightPagePort:
         self._page = page
         self._field_refs: dict[str, _FieldReference] = {}
         self._final_submit_field_ids: list[str] = []
+        self._continue_field_ids: list[str] = []
 
     @property
     def url(self) -> str:
@@ -54,6 +57,7 @@ class PlaywrightPagePort:
     ) -> FormSnapshot:
         self._field_refs.clear()
         self._final_submit_field_ids.clear()
+        self._continue_field_ids.clear()
         raw_controls = self._scan_controls()
         fields: list[FieldInspection] = []
         grouped_indexes: set[int] = set()
@@ -92,6 +96,7 @@ class PlaywrightPagePort:
                 )
 
         final_action_label = ""
+        continue_action_label = ""
         for control in raw_controls:
             if control["index"] in grouped_indexes:
                 continue
@@ -101,7 +106,10 @@ class PlaywrightPagePort:
                 control["autocomplete"],
                 control["input_type"],
             )
-            if control["input_type"] == "button" and semantic != "final_submit":
+            if control["input_type"] == "button" and semantic not in {
+                "final_submit",
+                "stage_continue",
+            }:
                 continue
             field_id = self._unique_id(
                 control["field_id"] or control["name"] or f"field_{control['index']}"
@@ -123,6 +131,24 @@ class PlaywrightPagePort:
             if semantic == "final_submit":
                 final_action_label = inspection.label
                 self._final_submit_field_ids.append(field_id)
+            elif semantic == "stage_continue":
+                continue_action_label = inspection.label
+                self._continue_field_ids.append(field_id)
+
+        workflow_stage = "single_page"
+        workflow_step = 1
+        workflow_step_count = 1
+        if "workday" in platform.casefold():
+            workday_stage = self._workday_stage()
+            workflow_stage = workday_stage.value
+            workflow_step_count = 5
+            workflow_step = {
+                WorkdayStage.ACCOUNT: 1,
+                WorkdayStage.MY_INFORMATION: 2,
+                WorkdayStage.MY_EXPERIENCE: 3,
+                WorkdayStage.APPLICATION_QUESTIONS: 4,
+                WorkdayStage.REVIEW: 5,
+            }.get(workday_stage, 0)
 
         return FormSnapshot(
             origin=self._origin(),
@@ -132,35 +158,14 @@ class PlaywrightPagePort:
             application_language=application_language,
             cv_path=cv_path,
             candidate_email=candidate_email,
+            workflow_stage=workflow_stage,
+            workflow_step=workflow_step,
+            workflow_step_count=workflow_step_count,
+            continue_action_label=continue_action_label,
         )
 
     def challenge_category(self) -> str | None:
-        if self._page.locator('input[type="password"]:visible').count() > 0:
-            return "authentication_required"
-        text = self.page_text().casefold()
-        if any(
-            marker in text
-            for marker in (
-                "captcha",
-                "verify you are human",
-                "i am not a robot",
-                "je ne suis pas un robot",
-            )
-        ):
-            return "captcha"
-        if self._page.locator('[autocomplete="one-time-code"]:visible').count() > 0:
-            return "mfa_or_verification_code"
-        if any(
-            marker in text
-            for marker in (
-                "verification code",
-                "two-factor authentication",
-                "multi-factor authentication",
-                "code de vérification",
-            )
-        ):
-            return "mfa_or_verification_code"
-        return None
+        return detect_playwright_challenge(self._page)
 
     def fill_field(self, field_id: str, value: object) -> None:
         reference = self._field_refs.get(field_id)
@@ -234,6 +239,15 @@ class PlaywrightPagePort:
         reference = self._field_refs.get(field_id)
         if reference is None or reference.kind != "button":
             raise AdapterError("inspected final submit action is unavailable")
+        reference.locator.click()
+
+    def advance_workflow_stage(self) -> None:
+        if len(self._continue_field_ids) != 1:
+            raise AdapterError("exactly one intermediate continue action must be inspected")
+        field_id = self._continue_field_ids[0]
+        reference = self._field_refs.get(field_id)
+        if reference is None or reference.kind != "button":
+            raise AdapterError("inspected intermediate continue action is unavailable")
         reference.locator.click()
 
     def submission_evidence(self) -> str | None:
@@ -378,6 +392,17 @@ class PlaywrightPagePort:
         parsed = urlparse(self.url)
         return f"{parsed.scheme}://{parsed.netloc}"
 
+    def _workday_stage(self) -> WorkdayStage:
+        try:
+            headings = self._page.locator("main h2, main h3").all_text_contents()
+        except Exception:
+            return WorkdayStage.UNKNOWN
+        for heading in reversed(headings):
+            stage = WorkdayAdapter.classify_stage(str(heading))
+            if stage is not WorkdayStage.UNKNOWN:
+                return stage
+        return WorkdayStage.UNKNOWN
+
     def _unique_id(self, candidate: str) -> str:
         normalized = re.sub(r"[^a-zA-Z0-9_.-]+", "_", candidate).strip("_") or "field"
         result = normalized
@@ -402,6 +427,7 @@ class PlaywrightPagePort:
     @staticmethod
     def _semantic(label: str, name: str, autocomplete: str, input_type: str) -> str:
         haystack = " ".join((label, name, autocomplete)).casefold()
+        normalized_label = " ".join(label.casefold().split())
         if input_type == "password":
             return "credential"
         if "one-time-code" in autocomplete or any(
@@ -418,11 +444,17 @@ class PlaywrightPagePort:
             return "marketing_opt_in"
         if any(marker in haystack for marker in ("privacy", "terms", "data consent")):
             return "required_consent"
-        if input_type == "button" and any(
-            marker in haystack
-            for marker in ("submit application", "send application", "apply", "postuler")
-        ):
-            return "final_submit"
+        if input_type == "button":
+            if normalized_label in {
+                "submit",
+                "submit application",
+                "send application",
+                "apply",
+                "postuler",
+            }:
+                return "final_submit"
+            if normalized_label in {"next", "save and continue", "continue"}:
+                return "stage_continue"
         return ""
 
     @staticmethod
@@ -464,9 +496,18 @@ class PlaywrightTab:
 
 
 class PlaywrightRuntime:
-    def __init__(self, manager: Any, context: Any) -> None:
+    def __init__(
+        self,
+        manager: Any,
+        context: Any,
+        *,
+        browser: Any = None,
+        seleniumbase_session: Any = None,
+    ) -> None:
         self._manager = manager
         self.context = context
+        self._browser = browser
+        self._seleniumbase_session = seleniumbase_session
 
     @classmethod
     def launch(
@@ -475,6 +516,7 @@ class PlaywrightRuntime:
         user_data_dir: str | Path,
         headless: bool = True,
         timeout_ms: int = 30000,
+        runtime_engine: str = "playwright",
     ) -> PlaywrightRuntime:
         try:
             from playwright.sync_api import sync_playwright
@@ -486,7 +528,44 @@ class PlaywrightRuntime:
         profile = Path(user_data_dir)
         profile.mkdir(parents=True, exist_ok=True)
         manager = sync_playwright().start()
+        browser = None
+        seleniumbase_session = None
         try:
+            if runtime_engine == "seleniumbase_playwright":
+                try:
+                    from seleniumbase import sb_cdp
+                except ImportError as exc:
+                    raise PlaywrightUnavailableError(
+                        "install the Phase 5 browser extra: pip install -e '.[browser]'"
+                    ) from exc
+                seleniumbase_session = sb_cdp.Chrome(
+                    user_data_dir=str(profile),
+                    headless=headless,
+                    headed=not headless,
+                    incognito=False,
+                    guest=False,
+                )
+                browser = manager.chromium.connect_over_cdp(
+                    seleniumbase_session.get_endpoint_url()
+                )
+                if not browser.contexts:
+                    browser.close()
+                    seleniumbase_session.quit()
+                    raise PlaywrightUnavailableError(
+                        "SeleniumBase browser exposed no Playwright context"
+                    )
+                context = browser.contexts[0]
+                context.set_default_timeout(timeout_ms)
+                return cls(
+                    manager,
+                    context,
+                    browser=browser,
+                    seleniumbase_session=seleniumbase_session,
+                )
+            if runtime_engine != "playwright":
+                raise PlaywrightUnavailableError(
+                    f"unsupported browser runtime engine: {runtime_engine}"
+                )
             context = manager.chromium.launch_persistent_context(
                 user_data_dir=str(profile),
                 headless=headless,
@@ -495,7 +574,15 @@ class PlaywrightRuntime:
             context.set_default_timeout(timeout_ms)
             return cls(manager, context)
         except Exception:
-            manager.stop()
+            try:
+                if browser is not None:
+                    browser.close()
+            finally:
+                try:
+                    if seleniumbase_session is not None:
+                        seleniumbase_session.quit()
+                finally:
+                    manager.stop()
             raise
 
     def active_page(self) -> PlaywrightPagePort:
@@ -518,6 +605,13 @@ class PlaywrightRuntime:
 
     def close(self) -> None:
         try:
-            self.context.close()
+            if self._browser is not None:
+                self._browser.close()
+            else:
+                self.context.close()
         finally:
-            self._manager.stop()
+            try:
+                if self._seleniumbase_session is not None:
+                    self._seleniumbase_session.quit()
+            finally:
+                self._manager.stop()

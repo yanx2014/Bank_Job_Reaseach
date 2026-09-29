@@ -1,9 +1,15 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "user_data_dir": "runtime/browser-profile",
+  "runtime_engine": "seleniumbase_playwright",
+  "headed_by_default": true,
+  "manual_captcha_timeout_seconds": 1800,
+  "captcha_poll_interval_seconds": 2,
+  "notify_on_captcha": true,
   "allowed_origins": [
     "https://boards.greenhouse.io",
-    "https://job-boards.greenhouse.io"
+    "https://job-boards.greenhouse.io",
+    "https://cdpq.wd10.myworkdayjobs.com"
   ],
   "allowed_host_suffixes": [
     "greenhouse.io",
@@ -17,6 +23,7 @@
     "captcha",
     "mfa_or_verification_code"
   ],
+  "captcha_resolution": "manual_only",
+  "automated_captcha_bypass_enabled": false,
   "final_submit_enabled": false
 }
-

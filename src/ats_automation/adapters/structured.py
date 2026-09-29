@@ -54,6 +54,10 @@ class StructuredFormAdapter:
             application_language=str(payload.get("application_language", "unknown")),
             cv_path=str(payload.get("cv_path", "")),
             candidate_email=str(payload.get("candidate_email", "")),
+            workflow_stage=str(payload.get("workflow_stage", "single_page")),
+            workflow_step=int(payload.get("workflow_step", 1)),
+            workflow_step_count=int(payload.get("workflow_step_count", 1)),
+            continue_action_label=str(payload.get("continue_action_label", "")),
         )
         return cls(snapshot, str(payload.get("page_text", "")))
 

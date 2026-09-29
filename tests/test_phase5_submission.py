@@ -108,6 +108,24 @@ class PlaywrightSubmissionBridgeTests(unittest.TestCase):
             port.submit_final_action()
         self.assertEqual(first.clicks + second.clicks, 0)
 
+    def test_bridge_distinguishes_workday_continue_from_final_submit(self) -> None:
+        self.assertEqual(
+            PlaywrightPagePort._semantic("Save and Continue", "", "", "button"),
+            "stage_continue",
+        )
+        self.assertEqual(
+            PlaywrightPagePort._semantic("Submit", "", "", "button"),
+            "final_submit",
+        )
+        port = PlaywrightPagePort(FakeNativePage())
+        button = FakeLocator()
+        port._field_refs["next"] = _FieldReference(kind="button", locator=button)
+        port._continue_field_ids.append("next")
+
+        port.advance_workflow_stage()
+
+        self.assertEqual(button.clicks, 1)
+
 
 class Phase5SubmissionTests(unittest.TestCase):
     def setUp(self) -> None:
@@ -317,27 +335,66 @@ class Phase5SubmissionTests(unittest.TestCase):
         self.assertEqual(result.status, SubmissionStatus.MANUAL_REVIEW_REQUIRED)
         self.assertEqual(result.issue, "unexpected_post_submit_origin")
 
-    def test_workday_is_not_enabled_in_the_first_live_pilot(self) -> None:
+    def test_workday_review_can_submit_once_for_the_exact_cdpq_origin(self) -> None:
         self.database = WorkflowDatabase(Path(self.temporary_directory.name) / "workday.db")
         self.database.initialize()
         self.job_key = "linkedin:phase5-workday"
         self._insert_prepared_job(
             platform="Workday",
-            application_url="https://example.wd10.myworkdayjobs.com/job/123",
-            origin="https://example.wd10.myworkdayjobs.com",
+            application_url=(
+                "https://cdpq.wd10.myworkdayjobs.com/en-US/CDPQ/job/Paris/"
+                "Analyste--Infrastructures---Private-Equity_R04871"
+            ),
+            origin="https://cdpq.wd10.myworkdayjobs.com",
         )
         coordinator = Phase5SubmissionCoordinator(
             self.database,
             OriginPolicy(
-                allowed_origins=("https://example.wd10.myworkdayjobs.com",),
+                allowed_origins=("https://cdpq.wd10.myworkdayjobs.com",),
             ),
         )
         approval_id = self._approve()
-        page = FakeSubmissionPage(url="https://example.wd10.myworkdayjobs.com/job/123")
+        page = FakeSubmissionPage(
+            url=(
+                "https://cdpq.wd10.myworkdayjobs.com/en-US/CDPQ/job/Paris/"
+                "Analyste--Infrastructures---Private-Equity_R04871/apply/applyManually"
+            )
+        )
+
+        result = coordinator.submit(
+            job_key=self.job_key,
+            approval_id=approval_id,
+            page=page,
+        )
+
+        self.assertEqual(result.status, SubmissionStatus.CONFIRMED)
+        self.assertEqual(page.submit_calls, 1)
+
+    def test_workday_rejects_another_tenant_before_consuming_approval(self) -> None:
+        self.database = WorkflowDatabase(Path(self.temporary_directory.name) / "workday-origin.db")
+        self.database.initialize()
+        self.job_key = "linkedin:phase5-workday-origin"
+        self._insert_prepared_job(
+            platform="Workday",
+            application_url="https://cdpq.wd10.myworkdayjobs.com/en-US/CDPQ/job/R04871",
+            origin="https://cdpq.wd10.myworkdayjobs.com",
+        )
+        coordinator = Phase5SubmissionCoordinator(
+            self.database,
+            OriginPolicy(allowed_origins=("https://cdpq.wd10.myworkdayjobs.com",)),
+        )
+        approval_id = self._approve()
+        page = FakeSubmissionPage(
+            url="https://another.wd10.myworkdayjobs.com/en-US/OTHER/job/R04871"
+        )
 
         with self.assertRaises(Phase5SubmissionError):
             coordinator.submit(job_key=self.job_key, approval_id=approval_id, page=page)
         self.assertEqual(page.submit_calls, 0)
+        self.assertEqual(
+            self.database.get_job(self.job_key).state,
+            ApplicationState.APPROVAL_PENDING,
+        )
 
 
 if __name__ == "__main__":

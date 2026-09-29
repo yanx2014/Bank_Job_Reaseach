@@ -25,6 +25,10 @@ class FormSnapshot:
     application_language: str = "unknown"
     cv_path: str = ""
     candidate_email: str = ""
+    workflow_stage: str = "single_page"
+    workflow_step: int = 1
+    workflow_step_count: int = 1
+    continue_action_label: str = ""
 
 
 @dataclass(frozen=True, slots=True)

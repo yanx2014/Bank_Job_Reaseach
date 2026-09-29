@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "pilots": [
+    {
+      "employer": "La Caisse",
+      "tenant": "CDPQ",
+      "platform": "Workday",
+      "exact_origin": "https://cdpq.wd10.myworkdayjobs.com",
+      "locale": "en-US",
+      "job_requisition_id": "R04871",
+      "job_title": "Analyst, Private Equity Infrastructure",
+      "job_path": "/en-US/CDPQ/job/Paris/Analyste--Infrastructures---Private-Equity_R04871",
+      "entry_modes": [
+        "Autofill with Resume",
+        "Apply Manually",
+        "Use My Last Application"
+      ],
+      "approved_entry_mode": "Apply Manually",
+      "workflow_stages": [
+        "account",
+        "my_information",
+        "my_experience",
+        "application_questions",
+        "review"
+      ],
+      "live_submission_requires_explicit_approval": true
+    }
+  ]
+}

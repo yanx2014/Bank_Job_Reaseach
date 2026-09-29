@@ -118,6 +118,68 @@ class FakePage:
         self.is_closed = True
 
 
+class FakeWorkdayPage(FakePage):
+    ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
+
+    def __init__(self, stage: str = "my_information") -> None:
+        super().__init__(url=self.ORIGIN + "/en-US/CDPQ/job/R04871/apply/applyManually")
+        self.stage = stage
+
+    def inventory(
+        self,
+        *,
+        platform: str,
+        application_language: str,
+        cv_path: str,
+        candidate_email: str,
+    ) -> FormSnapshot:
+        if self.stage == "review":
+            fields = (
+                FieldInspection(
+                    "submit",
+                    "Submit",
+                    "button",
+                    False,
+                    semantic="final_submit",
+                ),
+            )
+            return FormSnapshot(
+                origin=self.ORIGIN,
+                platform=platform,
+                fields=fields,
+                final_action_label="Submit",
+                application_language=application_language,
+                cv_path=cv_path,
+                candidate_email=candidate_email,
+                workflow_stage="review",
+                workflow_step=5,
+                workflow_step_count=5,
+            )
+        fields = (
+            FieldInspection("first_name", "First Name", "text", True),
+            FieldInspection(
+                "next",
+                "Save and Continue",
+                "button",
+                False,
+                semantic="stage_continue",
+            ),
+        )
+        return FormSnapshot(
+            origin=self.ORIGIN,
+            platform=platform,
+            fields=fields,
+            final_action_label="",
+            application_language=application_language,
+            cv_path=cv_path,
+            candidate_email=candidate_email,
+            workflow_stage="my_information",
+            workflow_step=2,
+            workflow_step_count=5,
+            continue_action_label="Save and Continue",
+        )
+
+
 class BrowserPreparationTests(unittest.TestCase):
     def setUp(self) -> None:
         self.temporary_directory = tempfile.TemporaryDirectory()
@@ -269,6 +331,93 @@ class BrowserPreparationTests(unittest.TestCase):
 
         self.assertEqual(result.status, BrowserPreparationStatus.PREPARED)
         self.assertEqual(page.fill_calls[0], "email")
+
+
+class WorkdayBrowserPreparationTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.temporary_directory = tempfile.TemporaryDirectory()
+        self.database = WorkflowDatabase(Path(self.temporary_directory.name) / "workday.db")
+        self.database.initialize()
+        self.job_key = "linkedin:cdpq-r04871"
+        self.database.insert_job(
+            self.job_key,
+            JobOffer(
+                source="LinkedIn",
+                source_job_id="R04871",
+                employer="La Caisse",
+                title="Analyst, Private Equity Infrastructure",
+                country="France",
+                application_url=(
+                    "https://cdpq.wd10.myworkdayjobs.com/en-US/CDPQ/job/Paris/"
+                    "Analyste--Infrastructures---Private-Equity_R04871"
+                ),
+                ats_platform="Workday",
+                language="en",
+            ),
+            initial_state=ApplicationState.ELIGIBLE,
+        )
+        self.service = BrowserPreparationService(
+            self.database,
+            OriginPolicy(allowed_origins=(FakeWorkdayPage.ORIGIN,)),
+        )
+
+    def tearDown(self) -> None:
+        self.temporary_directory.cleanup()
+
+    def test_intermediate_workday_stage_cannot_mark_application_prepared(self) -> None:
+        page = FakeWorkdayPage()
+        result = self.service.prepare(
+            job_key=self.job_key,
+            page=page,
+            platform="Workday",
+            answers={"first_name": "Yann-Emmanuel"},
+            application_language="en",
+            cv_path=CV,
+            candidate_email=EMAIL,
+        )
+
+        self.assertEqual(result.status, BrowserPreparationStatus.STAGE_READY)
+        self.assertEqual(result.workflow_stage, "my_information")
+        self.assertEqual(result.continue_action_label, "Save and Continue")
+        self.assertEqual(
+            self.database.get_job(self.job_key).state,
+            ApplicationState.PREPARING,
+        )
+        checkpoint = self.database.get_browser_checkpoint(self.job_key)
+        self.assertEqual(checkpoint.phase, "workday:my_information:ready")
+
+    def test_only_workday_review_can_create_final_prepared_checkpoint(self) -> None:
+        page = FakeWorkdayPage()
+        first = self.service.prepare(
+            job_key=self.job_key,
+            page=page,
+            platform="Workday",
+            answers={"first_name": "Yann-Emmanuel"},
+            application_language="en",
+            cv_path=CV,
+            candidate_email=EMAIL,
+        )
+        self.assertEqual(first.status, BrowserPreparationStatus.STAGE_READY)
+
+        page.stage = "review"
+        reviewed = self.service.prepare(
+            job_key=self.job_key,
+            page=page,
+            platform="Workday",
+            answers={},
+            application_language="en",
+            cv_path=CV,
+            candidate_email=EMAIL,
+        )
+
+        self.assertEqual(reviewed.status, BrowserPreparationStatus.PREPARED)
+        self.assertEqual(
+            self.database.get_job(self.job_key).state,
+            ApplicationState.PREPARED,
+        )
+        checkpoint = self.database.get_browser_checkpoint(self.job_key)
+        self.assertEqual(checkpoint.phase, "prepared")
+        self.assertEqual(checkpoint.adapter, "Workday")
 
 
 class ReconciliationAndTabTests(unittest.TestCase):

@@ -7,8 +7,9 @@ submission. It may inspect and fill the form, manage an origin-bound ATS account
 pause for user action, and click the final action exactly once. It must never submit
 without a short-lived approval and must never retry when the result is uncertain.
 
-The first live pilot supports Greenhouse and SuccessFactors. Workday remains out of
-scope until a dedicated adapter and its acceptance evidence are approved.
+The live-pilot code path supports Greenhouse, SuccessFactors and Workday. Workday
+is restricted to the exact CDPQ tenant origin until its controlled browser gates
+pass; registration in the codebase is not evidence of a completed live pilot.
 
 ## Non-negotiable boundaries
 
@@ -43,8 +44,9 @@ scope until a dedicated adapter and its acceptance evidence are approved.
    while never resubmitting `submission_unknown` or `submitted` jobs.
 5. **MCP/prompt contract tests** — prove the plugin exposes status and controlled
    actions without exposing secret-bearing tools or values.
-6. **Controlled pilots** — one Greenhouse and one SuccessFactors application,
-   followed by database, event, log and repository secret scans.
+6. **Controlled pilots** — one Greenhouse, one SuccessFactors and the approved
+   CDPQ Workday application, followed by database, event, log and repository
+   secret scans.
 
 ## Acceptance gates
 
@@ -75,15 +77,15 @@ when it involves a live browser or external provider.
 | 19. Deduplication | A previously submitted source job cannot create a second application. |
 | 20. Provider unavailable | 1Password or Outlook unavailability fails closed before secret lookup or submission. |
 | 21. Secret audit | Git, SQLite, checkpoints, events, MCP responses and logs contain no credentials, codes, links, cookies or tokens. |
-| 22. Live pilots | One Greenhouse and one SuccessFactors pilot pass every applicable gate and receive explicit review. |
+| 22. Live pilots | Greenhouse, SuccessFactors and CDPQ Workday pilots pass every applicable gate and receive explicit review. |
 
 ## Implemented slices
 
-The `phase5-playwright-acceptance-gates` branch now contains four reviewed slices:
+The `phase5-playwright-acceptance-gates` branch now contains five reviewed slices:
 
 1. **Submission safety** adds `submission_unknown`, records a single attempted
    action, preserves the last prepared checkpoint for manual reconciliation, and
-   prevents Workday from entering the first pilot.
+   originally prevented unsupported ATS platforms from entering the first pilot.
 2. **Account lifecycle safety** imports the validated Phase 4 exact-origin
    isolation, keeps the existing-account handoff, creates or rotates 1Password
    Login items only after one-use approval, requires the approved Outlook address,
@@ -97,6 +99,10 @@ The `phase5-playwright-acceptance-gates` branch now contains four reviewed slice
    operations for job-bound submission authorization. MCP cannot enter credentials,
    read verification material, click the final ATS action, or retry an ambiguous
    submission.
+5. **Workday staged adapter** registers Workday, restricts the initial tenant to
+   `https://cdpq.wd10.myworkdayjobs.com`, models the observed five-stage CDPQ
+   application flow, prevents intermediate stages from producing a final prepared
+   checkpoint, and permits a final action only from the inspected Review stage.
 
 The 1Password CLI integration uses the documented Login item commands and
 `--generate-password=letters,digits,symbols,32`. Password values are read only in
@@ -104,6 +110,7 @@ the local process long enough to fill browser controls and are not returned by t
 account coordinator.
 
 The account, restart and MCP behaviors have automated acceptance tests. Live
-pilots remain disabled until the real Greenhouse and SuccessFactors browser
-adapters, provider end-to-end tests, process-restart test, secret audit and two
-controlled pilots pass their gates.
+pilots remain disabled until the real browser adapters, provider end-to-end tests,
+process-restart test, secret audit and controlled pilots pass their gates. The
+CDPQ Workday pilot additionally requires a successful stage-by-stage validation
+in the visible Windows browser before any submission approval may be issued.

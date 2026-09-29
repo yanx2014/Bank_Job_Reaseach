@@ -7,7 +7,13 @@ from enum import StrEnum
 from pathlib import Path
 from urllib.parse import urlparse
 
-from ..adapters import GreenhouseAdapter, StructuredFormAdapter, SuccessFactorsAdapter
+from ..adapters import (
+    GreenhouseAdapter,
+    StructuredFormAdapter,
+    SuccessFactorsAdapter,
+    WorkdayAdapter,
+    WorkdayStage,
+)
 from ..adapters.base import FormSnapshot, ValidationIssue
 from ..database import DatabaseError, WorkflowDatabase
 from ..enums import ApplicationState, EventType
@@ -26,6 +32,7 @@ class BrowserPreparationStatus(StrEnum):
     ALREADY_PREPARED = "already_prepared"
     AUTHENTICATION_REQUIRED = "authentication_required"
     CHALLENGE_REQUIRED = "challenge_required"
+    STAGE_READY = "stage_ready"
     BLOCKED = "blocked"
 
 
@@ -59,6 +66,8 @@ class BrowserPreparationResult:
     completed_fields: tuple[str, ...]
     issues: tuple[ValidationIssue, ...]
     challenge_category: str = ""
+    workflow_stage: str = ""
+    continue_action_label: str = ""
 
     def as_dict(self) -> dict[str, object]:
         return {
@@ -76,6 +85,8 @@ class BrowserPreparationResult:
                 for issue in self.issues
             ],
             "challenge_category": self.challenge_category,
+            "workflow_stage": self.workflow_stage,
+            "continue_action_label": self.continue_action_label,
         }
 
 
@@ -237,6 +248,31 @@ class BrowserPreparationService:
                 state="in_progress",
             )
 
+        if (
+            isinstance(adapter, WorkdayAdapter)
+            and snapshot.workflow_stage != WorkdayStage.REVIEW.value
+        ):
+            self._save_checkpoint(
+                job_key=job_key,
+                platform=platform,
+                origin=origin,
+                page_url=page.url,
+                phase=f"workday:{snapshot.workflow_stage}:ready",
+                snapshot=snapshot,
+                completed_fields=tuple(completed),
+                answers=answers,
+                state="in_progress",
+            )
+            return BrowserPreparationResult(
+                job_key=job_key,
+                status=BrowserPreparationStatus.STAGE_READY,
+                page_url=page.url,
+                completed_fields=tuple(completed),
+                issues=(),
+                workflow_stage=snapshot.workflow_stage,
+                continue_action_label=snapshot.continue_action_label,
+            )
+
         current = self.database.get_job(job_key)
         if current is None:
             raise DatabaseError(f"job disappeared during preparation: {job_key}")
@@ -374,22 +410,30 @@ class BrowserPreparationService:
             return GreenhouseAdapter(snapshot)
         if "successfactors" in normalized:
             return SuccessFactorsAdapter(snapshot)
+        if "workday" in normalized:
+            return WorkdayAdapter(snapshot)
         raise BrowserPreparationError(f"unsupported live ATS platform: {platform}")
 
     @staticmethod
     def _form_fingerprint(snapshot: FormSnapshot) -> str:
-        payload = [
-            {
-                "field_id": field.field_id,
-                "label": field.label,
-                "input_type": field.input_type,
-                "required": field.required,
-                "options": list(field.options),
-                "options_complete": field.options_complete,
-                "semantic": field.semantic,
-            }
-            for field in snapshot.fields
-        ]
+        payload = {
+            "workflow_stage": snapshot.workflow_stage,
+            "workflow_step": snapshot.workflow_step,
+            "workflow_step_count": snapshot.workflow_step_count,
+            "continue_action_label": snapshot.continue_action_label,
+            "fields": [
+                {
+                    "field_id": field.field_id,
+                    "label": field.label,
+                    "input_type": field.input_type,
+                    "required": field.required,
+                    "options": list(field.options),
+                    "options_complete": field.options_complete,
+                    "semantic": field.semantic,
+                }
+                for field in snapshot.fields
+            ],
+        }
         return hashlib.sha256(
             json.dumps(payload, ensure_ascii=False, sort_keys=True).encode()
         ).hexdigest()

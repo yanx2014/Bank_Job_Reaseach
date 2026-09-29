@@ -53,7 +53,7 @@ class SubmissionResult:
 class Phase5SubmissionCoordinator:
     """Runs one approval-gated final action and never retries an ambiguous result."""
 
-    SUPPORTED_PLATFORMS = frozenset({"greenhouse", "successfactors"})
+    SUPPORTED_PLATFORMS = frozenset({"greenhouse", "successfactors", "workday"})
 
     def __init__(self, database: WorkflowDatabase, origin_policy: OriginPolicy) -> None:
         self.database = database
@@ -81,7 +81,7 @@ class Phase5SubmissionCoordinator:
         platform = self._platform_key(job.offer.ats_platform)
         if platform not in self.SUPPORTED_PLATFORMS:
             raise Phase5SubmissionError(
-                "Phase 5 live submission currently supports Greenhouse and SuccessFactors"
+                "Phase 5 live submission supports Greenhouse, SuccessFactors, and Workday"
             )
 
         expected_origin = self._canonical_https_origin(job.offer.application_url)
