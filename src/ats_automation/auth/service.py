@@ -79,6 +79,14 @@ class SecureAuthService:
         job, account = self.require_matching_job_account(job_key, account_key)
         if job.state not in {ApplicationState.AUTH_PENDING, ApplicationState.PREPARING}:
             raise SecureAuthError("job is not waiting for authentication")
+        if account.state in {
+            AccountState.ACCOUNT_CREATION_PENDING,
+            AccountState.RESET_REQUESTED,
+            AccountState.LOCKED_OR_MFA_REQUIRED,
+        }:
+            raise SecureAuthError(
+                "ATS account state requires reconciliation before sign-in"
+            )
         self._assert_exact_origin(page_url, account.exact_origin)
         self._assert_exact_origin(sink.url, account.exact_origin)
         injector.inject(account.credential_alias, sink)
