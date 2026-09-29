@@ -167,7 +167,7 @@ class OnePasswordCliInjector:
         )
         return result.stdout.rstrip("\r\n")
 
-    def _run_command(self, command: list[str], *, failure: str):
+    def _run_command(self, command: list[str], *, failure: str) -> Any:
         token = self._service_token()
         if not token:
             raise OnePasswordError("1Password service-account token is unavailable")
