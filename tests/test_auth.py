@@ -157,8 +157,48 @@ class OnePasswordTests(unittest.TestCase):
         create = commands[0]
         self.assertEqual(create[:3], ["op", "item", "create"])
         self.assertIn("--generate-password=letters,digits,symbols,32", create)
+        self.assertFalse(any(part.startswith("--url=") for part in create))
         self.assertNotIn("test-only-password", str(create))
         self.assertEqual(sink.password, "test-only-password")
+
+    def test_finalizes_confirmed_credential_with_exact_origin(self) -> None:
+        commands: list[list[str]] = []
+
+        def runner(command, **kwargs):
+            del kwargs
+            commands.append(command)
+            return type("Result", (), {"returncode": 0, "stdout": ""})()
+
+        injector = OnePasswordCliInjector(runner=runner)
+        with patch("shutil.which", return_value="/usr/bin/op"), patch.dict(
+            os.environ, {"OP_SERVICE_ACCOUNT_TOKEN": "test-only-token"}
+        ):
+            injector.finalize_created_credential(
+                credential_alias="op://Job Applications/Example ATS",
+                exact_origin=ORIGIN,
+            )
+
+        self.assertEqual(commands[0][:3], ["op", "item", "edit"])
+        self.assertIn(f"url={ORIGIN}", commands[0])
+
+    def test_archives_provisional_credential_when_account_exists(self) -> None:
+        commands: list[list[str]] = []
+
+        def runner(command, **kwargs):
+            del kwargs
+            commands.append(command)
+            return type("Result", (), {"returncode": 0, "stdout": ""})()
+
+        injector = OnePasswordCliInjector(runner=runner)
+        with patch("shutil.which", return_value="/usr/bin/op"), patch.dict(
+            os.environ, {"OP_SERVICE_ACCOUNT_TOKEN": "test-only-token"}
+        ):
+            injector.discard_created_credential(
+                credential_alias="op://Job Applications/Example ATS",
+            )
+
+        self.assertEqual(commands[0][:3], ["op", "item", "delete"])
+        self.assertIn("--archive", commands[0])
 
     def test_rotates_credential_without_password_argument(self) -> None:
         commands: list[list[str]] = []
@@ -334,6 +374,22 @@ class SecureAuthServiceTests(unittest.TestCase):
             self.database.get_account(self.account_key).state,
             AccountState.SECURE_HANDOFF,
         )
+
+    def test_sign_in_blocks_unreconciled_account_state_before_vault_access(self) -> None:
+        self.database.update_account_state(
+            self.account_key,
+            AccountState.ACCOUNT_CREATION_PENDING,
+        )
+        injector = FakeInjector()
+        with self.assertRaisesRegex(SecureAuthError, "requires reconciliation"):
+            self.service.secure_sign_in(
+                job_key=self.job_key,
+                account_key=self.account_key,
+                page_url=ORIGIN + "/login",
+                injector=injector,
+                sink=FakeSink(ORIGIN + "/login"),
+            )
+        self.assertEqual(injector.calls, [])
 
     def test_sign_in_blocks_origin_mismatch_before_vault_access(self) -> None:
         injector = FakeInjector()
