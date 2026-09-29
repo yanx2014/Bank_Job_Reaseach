@@ -5,8 +5,9 @@ import shutil
 import subprocess
 from collections.abc import Callable
 from typing import Any
+from urllib.parse import urlparse
 
-from .contracts import SecretInputSink
+from .contracts import GeneratedCredentialSink, SecretInputSink
 
 
 class OnePasswordError(RuntimeError):
@@ -67,7 +68,106 @@ class OnePasswordCliInjector:
             username = ""
             password = ""
 
+    def create_and_inject(
+        self,
+        *,
+        credential_alias: str,
+        exact_origin: str,
+        login_identifier: str,
+        sink: GeneratedCredentialSink,
+    ) -> None:
+        """Create a Login item with a 1Password-generated password and fill the form."""
+        self._ensure_ready()
+        vault, item = self._alias_parts(credential_alias)
+        parsed_origin = urlparse(exact_origin)
+        if (
+            parsed_origin.scheme.casefold() != "https"
+            or not parsed_origin.hostname
+            or parsed_origin.username is not None
+            or parsed_origin.password is not None
+            or parsed_origin.path not in {"", "/"}
+            or parsed_origin.query
+            or parsed_origin.fragment
+        ):
+            raise OnePasswordError("credential website must use HTTPS")
+        if not login_identifier.strip():
+            raise OnePasswordError("login identifier cannot be empty")
+        self._run_command(
+            [
+                "op",
+                "item",
+                "create",
+                "--category=Login",
+                f"--title={item}",
+                f"--vault={vault}",
+                f"--url={exact_origin}",
+                f"username={login_identifier}",
+                "--generate-password=letters,digits,symbols,32",
+            ],
+            failure="1Password could not create the credential item",
+        )
+        self._inject_generated(
+            credential_alias,
+            sink,
+            identifier_required=True,
+        )
+
+    def rotate_and_inject(
+        self,
+        *,
+        credential_alias: str,
+        sink: GeneratedCredentialSink,
+    ) -> None:
+        """Rotate a Login password in 1Password and fill the reset form directly."""
+        self._ensure_ready()
+        vault, item = self._alias_parts(credential_alias)
+        self._run_command(
+            [
+                "op",
+                "item",
+                "edit",
+                item,
+                f"--vault={vault}",
+                "--generate-password=letters,digits,symbols,32",
+            ],
+            failure="1Password could not rotate the credential password",
+        )
+        self._inject_generated(
+            credential_alias,
+            sink,
+            identifier_required=False,
+        )
+
+    def _inject_generated(
+        self,
+        credential_alias: str,
+        sink: GeneratedCredentialSink,
+        *,
+        identifier_required: bool,
+    ) -> None:
+        self._assert_alias(credential_alias)
+        username = self._read(f"{credential_alias.rstrip('/')}/username")
+        password = self._read(f"{credential_alias.rstrip('/')}/password")
+        try:
+            if not username or not password:
+                raise OnePasswordError("credential item has an empty username or password")
+            sink.enter_generated_credentials(
+                username,
+                password,
+                identifier_required=identifier_required,
+            )
+        finally:
+            username = ""
+            password = ""
+
     def _read(self, reference: str) -> str:
+        result = self._run_command(
+            ["op", "read", reference],
+            failure="1Password could not resolve the credential reference",
+        )
+        return result.stdout.rstrip("\r\n")
+
+    def _run_command(self, command: list[str], *, failure: str):
         token = self._service_token()
         if not token:
             raise OnePasswordError("1Password service-account token is unavailable")
@@ -75,7 +175,7 @@ class OnePasswordCliInjector:
         process_environment[self.service_account_env] = token
         try:
             result = self._runner(
-                ["op", "read", reference],
+                command,
                 capture_output=True,
                 text=True,
                 timeout=self.command_timeout_seconds,
@@ -85,8 +185,8 @@ class OnePasswordCliInjector:
         except (OSError, subprocess.SubprocessError) as exc:
             raise OnePasswordError("1Password CLI invocation failed") from exc
         if result.returncode != 0:
-            raise OnePasswordError("1Password could not resolve the credential reference")
-        return result.stdout.rstrip("\r\n")
+            raise OnePasswordError(failure)
+        return result
 
     def _service_token(self) -> str:
         environment_token = os.environ.get(self.service_account_env, "")
@@ -101,9 +201,20 @@ class OnePasswordCliInjector:
         except Exception:
             return ""
 
+    def _ensure_ready(self) -> None:
+        ready, reason = self.readiness()
+        if not ready:
+            raise OnePasswordError(reason)
+
     def _assert_alias(self, alias: str) -> None:
         if not alias.startswith(self.allowed_alias_prefix):
             raise OnePasswordError("credential alias is outside the dedicated vault")
         remainder = alias[len(self.allowed_alias_prefix) :].strip("/")
         if not remainder or "/" in remainder or "?" in remainder or "#" in remainder:
             raise OnePasswordError("credential alias must identify one vault item")
+
+    def _alias_parts(self, alias: str) -> tuple[str, str]:
+        self._assert_alias(alias)
+        reference = alias.removeprefix("op://")
+        vault, item = reference.split("/", 1)
+        return vault, item
