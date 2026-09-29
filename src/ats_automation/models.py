@@ -3,7 +3,13 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Any
 
-from .enums import AccountState, ApplicationState, AuthAction, VerificationState
+from .enums import (
+    AccountState,
+    ApplicationState,
+    ApprovalStatus,
+    AuthAction,
+    VerificationState,
+)
 
 
 @dataclass(frozen=True, slots=True)
@@ -75,6 +81,18 @@ class AuthActionApproval:
     exact_origin: str
     action: AuthAction
     status: str
+    created_at: str
+    expires_at: str
+    approved_at: str = ""
+    consumed_at: str = ""
+
+
+@dataclass(frozen=True, slots=True)
+class SubmissionApproval:
+    approval_id: str
+    job_key: str
+    action: str
+    status: ApprovalStatus
     created_at: str
     expires_at: str
     approved_at: str = ""
