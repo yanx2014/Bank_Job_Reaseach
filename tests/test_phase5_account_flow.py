@@ -28,9 +28,17 @@ SECRET = "test-only-generated-secret"
 
 
 class FakeProvisioner:
-    def __init__(self, *, ready: bool = True, fail: bool = False) -> None:
+    def __init__(
+        self,
+        *,
+        ready: bool = True,
+        fail: bool = False,
+        state_observer=None,
+    ) -> None:
         self.ready = ready
         self.fail = fail
+        self.state_observer = state_observer
+        self.observed_creation_state = None
         self.create_calls = 0
         self.rotate_calls = 0
 
@@ -47,6 +55,8 @@ class FakeProvisioner:
     ) -> None:
         del credential_alias, exact_origin
         self.create_calls += 1
+        if self.state_observer is not None:
+            self.observed_creation_state = self.state_observer()
         if self.fail:
             raise RuntimeError("simulated provider failure")
         sink.enter_generated_credentials(
@@ -204,8 +214,37 @@ class Phase5AccountLifecycleTests(unittest.TestCase):
         self.assertEqual(page.selected_username, "yannebrou__")
         self.assertEqual(page.actions, [AuthAction.CREATE_ACCOUNT])
         self.assertEqual(provisioner.create_calls, 1)
+        self.assertEqual(
+            self.database.get_account(self.account_key).state,
+            AccountState.SECURE_HANDOFF,
+        )
         persisted = json.dumps(self.database.events_for(self.job_key))
         self.assertNotIn(SECRET, persisted)
+
+    def test_create_marks_account_pending_before_credential_creation(self) -> None:
+        approval_id = self._approval(AuthAction.CREATE_ACCOUNT)
+        provisioner = FakeProvisioner(
+            state_observer=lambda: self.database.get_account(self.account_key).state
+        )
+
+        result = self.coordinator.create_account(
+            job_key=self.job_key,
+            account_key=self.account_key,
+            approval_id=approval_id,
+            login_identifier=EMAIL,
+            provisioner=provisioner,
+            page=FakeAccountPage(),
+        )
+
+        self.assertEqual(
+            provisioner.observed_creation_state,
+            AccountState.ACCOUNT_CREATION_PENDING,
+        )
+        self.assertEqual(result.status, AccountLifecycleStatus.VERIFICATION_REQUIRED)
+        self.assertEqual(
+            self.database.get_account(self.account_key).state,
+            AccountState.SECURE_HANDOFF,
+        )
 
     def test_create_rejects_any_unapproved_email_before_consuming_approval(self) -> None:
         approval_id = self._approval(AuthAction.CREATE_ACCOUNT)
@@ -326,7 +365,10 @@ class Phase5AccountLifecycleTests(unittest.TestCase):
 
     def test_ambiguous_account_action_is_not_retried_automatically(self) -> None:
         approval_id = self._approval(AuthAction.CREATE_ACCOUNT)
-        provisioner = FakeProvisioner(fail=True)
+        provisioner = FakeProvisioner(
+            fail=True,
+            state_observer=lambda: self.database.get_account(self.account_key).state,
+        )
         result = self.coordinator.create_account(
             job_key=self.job_key,
             account_key=self.account_key,
@@ -336,6 +378,10 @@ class Phase5AccountLifecycleTests(unittest.TestCase):
             page=FakeAccountPage(),
         )
         self.assertEqual(result.status, AccountLifecycleStatus.AMBIGUOUS)
+        self.assertEqual(
+            provisioner.observed_creation_state,
+            AccountState.ACCOUNT_CREATION_PENDING,
+        )
         self.assertEqual(
             self.database.get_account(self.account_key).state,
             AccountState.LOCKED_OR_MFA_REQUIRED,
