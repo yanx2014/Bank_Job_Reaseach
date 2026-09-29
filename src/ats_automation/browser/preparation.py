@@ -11,6 +11,7 @@ from ..adapters import GreenhouseAdapter, StructuredFormAdapter, SuccessFactorsA
 from ..adapters.base import FormSnapshot, ValidationIssue
 from ..database import DatabaseError, WorkflowDatabase
 from ..enums import ApplicationState, EventType
+from ..models import BrowserCheckpoint
 from ..security import assert_no_secrets
 from ..service import WorkflowService
 from .contracts import BrowserPagePort
@@ -112,6 +113,13 @@ class BrowserPreparationService:
                 completed_fields=checkpoint.completed_fields if checkpoint else (),
                 issues=(),
             )
+        checkpoint = self.database.get_browser_checkpoint(job_key)
+        resumable_completed = self._resumable_completed_fields(
+            checkpoint=checkpoint,
+            platform=platform,
+            origin=origin,
+            answers=answers,
+        )
         self._enter_preparing(job_key, job.state)
 
         challenge = page.challenge_category()
@@ -182,6 +190,13 @@ class BrowserPreparationService:
 
         completed: list[str] = []
         for field_id, value in answers.items():
+            if field_id in resumable_completed:
+                try:
+                    if self._readback_matches(page.read_field(field_id), value):
+                        completed.append(field_id)
+                        continue
+                except Exception:
+                    pass
             page.fill_field(field_id, value)
             if not self._readback_matches(page.read_field(field_id), value):
                 issue = ValidationIssue(
@@ -395,3 +410,26 @@ class BrowserPreparationService:
                 return False
             return sorted(str(item) for item in expected) == sorted(str(item) for item in actual)
         return actual == expected
+
+    @classmethod
+    def _resumable_completed_fields(
+        cls,
+        *,
+        checkpoint: BrowserCheckpoint | None,
+        platform: str,
+        origin: str,
+        answers: dict[str, object],
+    ) -> frozenset[str]:
+        if checkpoint is None:
+            return frozenset()
+        if checkpoint.state not in {"in_progress", "paused", "blocked"}:
+            return frozenset()
+        if checkpoint.origin != origin or checkpoint.adapter.casefold() != platform.casefold():
+            return frozenset()
+        return frozenset(
+            field_id
+            for field_id in checkpoint.completed_fields
+            if field_id in answers
+            and checkpoint.answer_fingerprints.get(field_id)
+            == cls._answer_fingerprint(answers[field_id])
+        )
