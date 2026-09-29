@@ -11,8 +11,11 @@ from typing import Any, Protocol
 from urllib.parse import urlparse
 
 from .contracts import (
+    AccountExistenceStatus,
     AuthOperationResult,
     AuthOperationStatus,
+    PasswordRecoveryObservation,
+    PasswordRecoveryProbeRequest,
     SecretInputSink,
     VerificationRequest,
 )
@@ -290,3 +293,134 @@ class GraphOutlookVerificationResolver:
     @staticmethod
     def _blocked(reason: str) -> AuthOperationResult:
         return AuthOperationResult(AuthOperationStatus.BLOCKED, True, reason)
+
+
+class GraphOutlookPasswordRecoveryProbe:
+    """Observe authenticated reset-message metadata without reading its body."""
+
+    def __init__(
+        self,
+        token_provider: AccessTokenProvider,
+        *,
+        graph_base_url: str = "https://graph.microsoft.com/v1.0",
+        timeout_seconds: int = 20,
+        opener: Callable[..., Any] = urllib.request.urlopen,
+    ) -> None:
+        self.token_provider = token_provider
+        self.graph_base_url = graph_base_url.rstrip("/")
+        self.timeout_seconds = timeout_seconds
+        self._opener = opener
+
+    def observe(
+        self, request: PasswordRecoveryProbeRequest
+    ) -> PasswordRecoveryObservation:
+        if request.mailbox_account.casefold() != "yann.brou222@outlook.com":
+            return PasswordRecoveryObservation(
+                AccountExistenceStatus.BLOCKED,
+                True,
+                "mailbox account is not the approved Outlook address",
+            )
+        requested_after = GraphOutlookVerificationResolver._parse_datetime(
+            request.requested_after
+        )
+        expires_at = GraphOutlookVerificationResolver._parse_datetime(
+            request.expires_at
+        )
+        if requested_after is None or expires_at is None:
+            return PasswordRecoveryObservation(
+                AccountExistenceStatus.BLOCKED,
+                True,
+                "password-recovery observation window is invalid",
+            )
+
+        matches = [
+            message
+            for message in self._messages()
+            if self._matches(
+                message,
+                request,
+                requested_after=requested_after,
+                expires_at=expires_at,
+            )
+        ]
+        if not matches:
+            return PasswordRecoveryObservation(
+                AccountExistenceStatus.NOT_PROVEN,
+                False,
+                "no unique authenticated recovery message was observed in the allowed window",
+            )
+        if len(matches) != 1:
+            return PasswordRecoveryObservation(
+                AccountExistenceStatus.AMBIGUOUS,
+                True,
+                "multiple authenticated recovery messages matched the allowed window",
+            )
+        return PasswordRecoveryObservation(
+            AccountExistenceStatus.EXISTING_ACCOUNT,
+            False,
+            "one authenticated recovery message proves that the ATS account exists",
+            GraphOutlookVerificationResolver._evidence_hash(
+                str(matches[0].get("id", ""))
+            ),
+        )
+
+    def _messages(self) -> list[dict[str, Any]]:
+        token = self.token_provider.acquire_token()
+        query = urllib.parse.urlencode(
+            {
+                "$select": "id,subject,receivedDateTime,from,internetMessageHeaders",
+                "$orderby": "receivedDateTime desc",
+                "$top": "50",
+            }
+        )
+        url = f"{self.graph_base_url}/me/mailFolders/inbox/messages?{query}"
+        http_request = urllib.request.Request(
+            url,
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Accept": "application/json",
+            },
+        )
+        try:
+            with self._opener(http_request, timeout=self.timeout_seconds) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+        except Exception as exc:
+            raise OutlookGraphError("Microsoft Graph mailbox request failed") from exc
+        values = payload.get("value") if isinstance(payload, dict) else None
+        if not isinstance(values, list):
+            raise OutlookGraphError("Microsoft Graph returned an unexpected response")
+        return [item for item in values if isinstance(item, dict)]
+
+    @staticmethod
+    def _matches(
+        message: dict[str, Any],
+        request: PasswordRecoveryProbeRequest,
+        *,
+        requested_after: datetime,
+        expires_at: datetime,
+    ) -> bool:
+        sender = (
+            message.get("from", {}).get("emailAddress", {}).get("address", "")
+            if isinstance(message.get("from"), dict)
+            else ""
+        )
+        sender_domain = sender.rsplit("@", 1)[-1].casefold() if "@" in sender else ""
+        allowed_domains = tuple(
+            domain.casefold().lstrip(".") for domain in request.sender_domains
+        )
+        if not any(
+            sender_domain == domain or sender_domain.endswith("." + domain)
+            for domain in allowed_domains
+            if domain
+        ):
+            return False
+        if not GraphOutlookVerificationResolver._sender_authenticated(message):
+            return False
+        received = GraphOutlookVerificationResolver._parse_datetime(
+            str(message.get("receivedDateTime", ""))
+        )
+        if received is None or received < requested_after or received > expires_at:
+            return False
+        subject = str(message.get("subject", "")).casefold()
+        markers = tuple(marker.casefold() for marker in request.subject_markers if marker)
+        return any(marker in subject for marker in markers)
