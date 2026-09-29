@@ -3,10 +3,12 @@ from __future__ import annotations
 import json
 import os
 import sqlite3
+import sys
 import tempfile
 import unittest
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 from ats_automation.auth import (
@@ -18,6 +20,8 @@ from ats_automation.auth import (
     GraphOutlookPasswordRecoveryProbe,
     OnePasswordCliInjector,
     OnePasswordError,
+    MsalKeyringTokenProvider,
+    OutlookGraphError,
     PasswordRecoveryProbeRequest,
     SecureAuthError,
     SecureAuthService,
@@ -601,6 +605,82 @@ class GraphResolverTests(unittest.TestCase):
         result = resolver.resolve(request, FakeSink(ORIGIN + "/verify"))
         self.assertEqual(result.status, AuthOperationStatus.PENDING)
 
+
+class MsalMailboxIdentityTests(unittest.TestCase):
+    class FakeCache:
+        has_state_changed = True
+
+        def deserialize(self, serialized: str) -> None:
+            del serialized
+
+        def serialize(self) -> str:
+            return "test-cache"
+
+    @staticmethod
+    def modules(username: str, writes: list[tuple[str, str, str]]):
+        class FakeApp:
+            def __init__(self, *args, **kwargs) -> None:
+                del args, kwargs
+
+            def get_accounts(self, username=None):
+                del username
+                return []
+
+            def acquire_token_silent(self, scopes, account=None):
+                del scopes, account
+                return None
+
+            def initiate_device_flow(self, scopes):
+                del scopes
+                return {"user_code": "local-only", "message": "local prompt"}
+
+            def acquire_token_by_device_flow(self, flow):
+                del flow
+                return {
+                    "access_token": "test-access-token",
+                    "id_token_claims": {"preferred_username": username},
+                }
+
+        keyring = SimpleNamespace(
+            get_password=lambda *args: None,
+            set_password=lambda service, account, value: writes.append(
+                (service, account, value)
+            ),
+        )
+        msal = SimpleNamespace(
+            SerializableTokenCache=MsalMailboxIdentityTests.FakeCache,
+            PublicClientApplication=FakeApp,
+        )
+        return {"keyring": keyring, "msal": msal}
+
+    def test_wrong_microsoft_account_is_rejected_before_cache_write(self) -> None:
+        writes: list[tuple[str, str, str]] = []
+        provider = MsalKeyringTokenProvider(
+            client_id="test-client",
+            mailbox_account=EMAIL,
+            device_prompt=lambda message: None,
+        )
+        with patch.dict(
+            sys.modules,
+            self.modules("different-person@outlook.com", writes),
+        ):
+            with self.assertRaisesRegex(
+                OutlookGraphError, "different mailbox; token was rejected"
+            ):
+                provider.acquire_token()
+        self.assertEqual(writes, [])
+
+    def test_exact_microsoft_account_is_accepted_and_cached(self) -> None:
+        writes: list[tuple[str, str, str]] = []
+        provider = MsalKeyringTokenProvider(
+            client_id="test-client",
+            mailbox_account=EMAIL,
+            device_prompt=lambda message: None,
+        )
+        with patch.dict(sys.modules, self.modules(EMAIL, writes)):
+            token = provider.acquire_token()
+        self.assertEqual(token, "test-access-token")
+        self.assertEqual(len(writes), 1)
 
 class PasswordRecoveryProbeTests(unittest.TestCase):
     def request(self) -> PasswordRecoveryProbeRequest:
