@@ -79,7 +79,7 @@ when it involves a live browser or external provider.
 
 ## Implemented slices
 
-The `phase5-playwright-acceptance-gates` branch now contains two reviewed slices:
+The `phase5-playwright-acceptance-gates` branch now contains four reviewed slices:
 
 1. **Submission safety** adds `submission_unknown`, records a single attempted
    action, preserves the last prepared checkpoint for manual reconciliation, and
@@ -90,11 +90,20 @@ The `phase5-playwright-acceptance-gates` branch now contains two reviewed slices
    applies the four approved username variants, requires completed matching
    Outlook verification before reset, pauses before CAPTCHA/MFA, and forbids an
    automatic retry after an ambiguous account mutation.
+3. **Restart-safe browser preparation** trusts a checkpointed field only when its
+   answer fingerprint still matches and the live browser readback is identical.
+   Missing or changed values are filled again; confirmed values are not repeated.
+4. **Safe MCP control plane** exposes application status plus request/approve
+   operations for job-bound submission authorization. MCP cannot enter credentials,
+   read verification material, click the final ATS action, or retry an ambiguous
+   submission.
 
 The 1Password CLI integration uses the documented Login item commands and
 `--generate-password=letters,digits,symbols,32`. Password values are read only in
 the local process long enough to fill browser controls and are not returned by the
 account coordinator.
 
-Live pilots remain disabled until restart/recovery, MCP contract, real browser
-adapter and controlled-pilot evidence pass their gates.
+The account, restart and MCP behaviors have automated acceptance tests. Live
+pilots remain disabled until the real Greenhouse and SuccessFactors browser
+adapters, provider end-to-end tests, process-restart test, secret audit and two
+controlled pilots pass their gates.
