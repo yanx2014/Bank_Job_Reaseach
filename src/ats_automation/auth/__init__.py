@@ -1,6 +1,7 @@
 from .config import AuthPolicy
 from .account_flow import (
     AccountActionPage,
+    AccountAlreadyExistsError,
     AccountLifecycleCoordinator,
     AccountLifecycleResult,
     AccountLifecycleStatus,
@@ -39,6 +40,7 @@ __all__ = [
     "AccessTokenProvider",
     "AccountExistenceStatus",
     "AccountActionPage",
+    "AccountAlreadyExistsError",
     "AccountLifecycleCoordinator",
     "AccountLifecycleResult",
     "AccountLifecycleStatus",
