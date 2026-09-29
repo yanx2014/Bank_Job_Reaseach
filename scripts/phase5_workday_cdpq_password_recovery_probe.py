@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
+import subprocess
 import sys
 import time
 import webbrowser
@@ -53,14 +55,66 @@ def _open_microsoft_device_authorization(message: str) -> None:
     print("------------------------------------------------------------")
     print("This is NOT a Workday password-recovery email or code.")
     print("Microsoft will not send this device code to Outlook.")
-    print("The Microsoft authorization page is opening in your browser.")
+    print("The Microsoft authorization page is opening in a PRIVATE browser window.")
     print("Enter the code shown below directly on that page.")
+    print("Sign in ONLY as yann.brou222@outlook.com.")
+    print("If Microsoft displays any other account, close the page and press Ctrl+C.")
     print("Do not copy the code into ChatGPT, a log, or any other message.")
     print("")
     print(message)
     print("------------------------------------------------------------")
     print("")
-    webbrowser.open("https://www.microsoft.com/link", new=2)
+    _open_private_browser("https://www.microsoft.com/link")
+
+
+def _open_private_browser(url: str) -> None:
+    candidates: list[tuple[str, str]] = []
+    for executable, private_flag in (
+        ("msedge", "--inprivate"),
+        ("chrome", "--incognito"),
+    ):
+        resolved = shutil.which(executable)
+        if resolved:
+            candidates.append((resolved, private_flag))
+
+    known_locations = (
+        (
+            Path(os.environ.get("PROGRAMFILES(X86)", ""))
+            / "Microsoft/Edge/Application/msedge.exe",
+            "--inprivate",
+        ),
+        (
+            Path(os.environ.get("PROGRAMFILES", ""))
+            / "Microsoft/Edge/Application/msedge.exe",
+            "--inprivate",
+        ),
+        (
+            Path(os.environ.get("PROGRAMFILES", ""))
+            / "Google/Chrome/Application/chrome.exe",
+            "--incognito",
+        ),
+        (
+            Path(os.environ.get("PROGRAMFILES(X86)", ""))
+            / "Google/Chrome/Application/chrome.exe",
+            "--incognito",
+        ),
+        (
+            Path(os.environ.get("LOCALAPPDATA", ""))
+            / "Google/Chrome/Application/chrome.exe",
+            "--incognito",
+        ),
+    )
+    for path, private_flag in known_locations:
+        if str(path) and path.is_file():
+            candidates.append((str(path), private_flag))
+
+    if candidates:
+        executable, private_flag = candidates[0]
+        subprocess.Popen([executable, private_flag, url])
+        return
+    print("WARNING: A private browser could not be started automatically.")
+    print("Open a private/incognito window manually before authorizing Microsoft.")
+    webbrowser.open(url, new=2)
 
 
 def _require(condition: bool, code: str, checks: dict[str, str]) -> None:
