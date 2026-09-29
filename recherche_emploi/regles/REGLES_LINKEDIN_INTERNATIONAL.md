@@ -17,6 +17,7 @@ La configuration exploitable par l’automatisation est dans `../config/linkedin
 | Expérience | Premier emploi | Entry level |
 | Type de contrat | Temps plein + Contrat | Full-time + Contract |
 | Secteurs | Services financiers + Services bancaires + Banques d’investissement | Financial Services + Banking + Investment Banking |
+| Taille de l’entreprise | 501 employés minimum | Minimum 501 employees |
 | Pays | France, Royaume-Uni, États-Unis, Luxembourg, Suisse | France, United Kingdom, United States, Luxembourg, Switzerland |
 
 Une seule alerte doit exister par pays, soit cinq alertes au total.
@@ -25,7 +26,7 @@ Une seule alerte doit exister par pays, soit cinq alertes au total.
 
 ### V1 — filtres natifs
 
-La V1 est la méthode normale. Elle utilise les filtres natifs LinkedIn Jobs pour appliquer exactement tous les critères du tableau ci-dessus, y compris la distance de 25 km configurée pour l’automatisation.
+La V1 est la méthode normale. Elle utilise les filtres natifs LinkedIn Jobs pour appliquer exactement tous les critères du tableau ci-dessus, y compris la distance de 25 km et les tranches de taille d’entreprise correspondant à 501 employés ou plus : 501–1 000, 1 001–5 000, 5 001–10 000 et 10 001 employés ou plus.
 
 ### V2 — phrase de recherche de secours
 
@@ -33,15 +34,16 @@ Utiliser la V2 uniquement lorsque LinkedIn Jobs ne permet pas d’appliquer exac
 
 La phrase suivante doit être saisie dans la barre de recherche LinkedIn Jobs, exactement et sans reformulation :
 
-> Premier emploi analyst Contrat ou Temps plein publié la semaine écoulée secteur Services financiers Banques d’investissement ou Services bancaires.
+> Premier emploi analyst Contrat ou Temps plein publié la semaine écoulée secteur Services financiers Banques d’investissement ou Services bancaires dans une entreprise de 501 employés minimum.
 
 Règles d’exécution de la V2 :
 
 1. lancer séparément la même recherche pour chacun des cinq pays : France, Royaume-Uni, États-Unis, Luxembourg et Suisse ;
 2. appliquer un seul filtre natif LinkedIn : le pays correspondant à la recherche en cours ;
-3. ne pas ajouter de filtre natif de date, d’expérience, de type de contrat, de secteur, de distance ou tout autre filtre ;
+3. ne pas ajouter de filtre natif de date, d’expérience, de type de contrat, de secteur, de taille d’entreprise, de distance ou tout autre filtre ;
 4. conserver la phrase exacte, avec les mêmes mots et le même ordre ;
-5. après collecte des résultats, appliquer toutes les règles habituelles de qualification, de vérification et de déduplication. La V2 résout uniquement l’impossibilité de configurer les filtres de recherche V1 ; elle ne contourne aucune règle d’éligibilité.
+5. après collecte des résultats, vérifier l’effectif réel de l’entreprise avant toute candidature : une entreprise de moins de 501 employés est rejetée ; un effectif inconnu bloque la candidature avec le statut `NEEDS_COMPANY_SIZE_VERIFICATION` jusqu’à vérification ; 
+6. appliquer ensuite toutes les règles habituelles de qualification, de vérification et de déduplication. La V2 résout uniquement l’impossibilité de configurer les filtres de recherche V1 ; elle ne contourne aucune règle d’éligibilité.
 
 ## Compatibilité de l’offre fournie par LinkedIn
 
@@ -57,7 +59,17 @@ Normalisation bilingue obligatoire :
 
 Avec une valeur **Medium / Moyen** ou **High / Élevé**, ne pas recalculer l’adéquation détaillée à partir du nombre de compétences correspondantes ou des années d’expérience. L’objectif est d’utiliser l’évaluation déjà fournie par LinkedIn et d’éviter une seconde analyse coûteuse.
 
-Cette simplification ne supprime pas les contrôles objectifs indépendants de la compatibilité : offre active, pays et période autorisés, type de contrat autorisé, exclusion des stages, langue obligatoire maîtrisée, exigences indispensables explicitement absentes, droit au travail ou sponsoring, informations obligatoires disponibles et absence de doublon.
+Cette simplification ne supprime pas les contrôles objectifs indépendants de la compatibilité : offre active, pays et période autorisés, type de contrat autorisé, entreprise comptant au moins 501 employés, exclusion des stages, langue obligatoire maîtrisée, exigences indispensables explicitement absentes, droit au travail ou sponsoring, informations obligatoires disponibles et absence de doublon.
+
+### Règle éliminatoire de taille d’entreprise
+
+Cette règle s’applique à la V1 et à la V2 :
+
+- **501 employés ou plus** : le contrôle de taille est réussi ;
+- **moins de 501 employés** : rejeter l’offre, ne pas candidater et ne pas inviter le recruteur pour cette offre ;
+- **effectif inconnu ou non vérifiable** : ne pas supposer que l’entreprise est admissible. Enregistrer `NEEDS_COMPANY_SIZE_VERIFICATION` et suspendre la candidature jusqu’à obtention d’une preuve fiable.
+
+Utiliser en priorité la taille affichée sur la page LinkedIn officielle de l’entreprise. Si elle est absente, utiliser une source officielle de l’entreprise. Ne jamais déduire l’effectif à partir de la notoriété, du chiffre d’affaires ou du nombre d’abonnés.
 
 Fallback obligatoire : si la fonctionnalité LinkedIn disparaît, n’est pas affichée, ne peut pas être lue, renvoie une valeur inconnue ou ne peut pas être reliée avec certitude à l’offre en cours, appliquer l’intégralité des anciennes règles de qualification, notamment l’analyse des compétences, de l’expérience et des exigences indispensables. Ne jamais déduire ou inventer une note de compatibilité.
 
@@ -67,7 +79,7 @@ Pour chaque décision, journaliser uniquement les métadonnées non sensibles : 
 
 1. Collecter les résultats des alertes LinkedIn et ceux de recherches LinkedIn relancées périodiquement.
 2. Fusionner les deux flux et dédupliquer par identifiant LinkedIn de l’offre.
-3. Rejeter les offres hors pays, hors période, hors niveau, hors contrats ou hors secteurs.
+3. Rejeter les offres hors pays, hors période, hors niveau, hors contrats, hors secteurs ou provenant d’une entreprise vérifiée à moins de 501 employés.
 4. Appliquer d’abord la règle de compatibilité LinkedIn ci-dessus. Utiliser les anciennes règles détaillées de compétences et d’expérience uniquement lorsque le fallback est déclenché.
 5. Vérifier l’offre complète, son statut actif, les contrôles objectifs obligatoires et le droit au travail avant de candidater.
 6. Prioriser les offres les plus récentes, puis celles qui exposent Yann-Emmanuel à des problèmes métier concrets.
@@ -121,7 +133,7 @@ Règles d’envoi :
 - enregistrer uniquement des métadonnées non sensibles et la preuve technique de résultat ;
 - si la personne est déjà connectée, ne pas envoyer une nouvelle invitation et appliquer la règle de contact existante.
 
-Une offre **Low / Faible** ne déclenche ni candidature ni invitation au recruteur pour cette offre.
+Une offre **Low / Faible**, ou une entreprise vérifiée à moins de 501 employés, ne déclenche ni candidature ni invitation au recruteur pour cette offre.
 
 ## Candidature autonome / Autonomous application
 
