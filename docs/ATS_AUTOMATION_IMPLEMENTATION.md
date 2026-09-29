@@ -164,7 +164,9 @@ and [Locator documentation](https://playwright.dev/python/docs/api/class-locator
 
 ## Next milestone
 
-Complete the one-time provider enrollment in
-[`PHASE_4_SETUP.md`](PHASE_4_SETUP.md). Phase 5 must then run live Greenhouse and
-SuccessFactors pilots and a security review before one-use submission can be
-enabled. CAPTCHA and MFA will continue to require user handoff.
+Phase 5 is specified in
+[`PHASE_5_IMPLEMENTATION_AND_ACCEPTANCE.md`](PHASE_5_IMPLEMENTATION_AND_ACCEPTANCE.md).
+Its first slice implements the approval-gated, exact-origin, single-action
+submission core. Account orchestration, restart recovery, MCP contract tests and
+the controlled Greenhouse and SuccessFactors pilots must pass their ordered gates
+before live use is enabled. CAPTCHA and MFA continue to require user handoff.
