@@ -56,8 +56,41 @@ class SecretInputSink(Protocol):
     def navigate_verification_link(self, url: str) -> None: ...
 
 
+class GeneratedCredentialSink(Protocol):
+    @property
+    def url(self) -> str: ...
+
+    def enter_generated_credentials(
+        self,
+        login_identifier: str,
+        password: str,
+        *,
+        identifier_required: bool,
+    ) -> None: ...
+
+
 class CredentialInjector(Protocol):
     def inject(self, credential_alias: str, sink: SecretInputSink) -> None: ...
+
+
+class CredentialProvisioner(Protocol):
+    def readiness(self) -> tuple[bool, str]: ...
+
+    def create_and_inject(
+        self,
+        *,
+        credential_alias: str,
+        exact_origin: str,
+        login_identifier: str,
+        sink: GeneratedCredentialSink,
+    ) -> None: ...
+
+    def rotate_and_inject(
+        self,
+        *,
+        credential_alias: str,
+        sink: GeneratedCredentialSink,
+    ) -> None: ...
 
 
 class VerificationResolver(Protocol):
