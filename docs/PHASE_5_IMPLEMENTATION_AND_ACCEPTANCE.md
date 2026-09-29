@@ -77,10 +77,24 @@ when it involves a live browser or external provider.
 | 21. Secret audit | Git, SQLite, checkpoints, events, MCP responses and logs contain no credentials, codes, links, cookies or tokens. |
 | 22. Live pilots | One Greenhouse and one SuccessFactors pilot pass every applicable gate and receive explicit review. |
 
-## First implementation slice
+## Implemented slices
 
-The `phase5-playwright-acceptance-gates` branch implements the submission safety
-core and its unit tests. It adds `submission_unknown`, records a single attempted
-action, preserves the last prepared checkpoint for manual reconciliation, and
-prevents Workday from entering the first pilot. Live pilots remain disabled until
-the remaining account, recovery and MCP acceptance tests pass.
+The `phase5-playwright-acceptance-gates` branch now contains two reviewed slices:
+
+1. **Submission safety** adds `submission_unknown`, records a single attempted
+   action, preserves the last prepared checkpoint for manual reconciliation, and
+   prevents Workday from entering the first pilot.
+2. **Account lifecycle safety** imports the validated Phase 4 exact-origin
+   isolation, keeps the existing-account handoff, creates or rotates 1Password
+   Login items only after one-use approval, requires the approved Outlook address,
+   applies the four approved username variants, requires completed matching
+   Outlook verification before reset, pauses before CAPTCHA/MFA, and forbids an
+   automatic retry after an ambiguous account mutation.
+
+The 1Password CLI integration uses the documented Login item commands and
+`--generate-password=letters,digits,symbols,32`. Password values are read only in
+the local process long enough to fill browser controls and are not returned by the
+account coordinator.
+
+Live pilots remain disabled until restart/recovery, MCP contract, real browser
+adapter and controlled-pilot evidence pass their gates.
