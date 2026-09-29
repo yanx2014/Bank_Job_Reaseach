@@ -16,11 +16,38 @@ facade = SafeMcpFacade(WorkflowDatabase(database_path))
 mcp = FastMCP(
     "ATS secure control plane",
     instructions=(
-        "Expose only non-secret ATS authentication status and approval controls. "
+        "Expose only non-secret ATS status and approval controls. "
         "Never request or return passwords, verification codes, reset links, cookies, "
         "mailbox bodies, service-account tokens, or Microsoft access tokens."
     ),
 )
+
+
+@mcp.tool()
+def application_status(job_key: str) -> dict[str, object]:
+    """Read safe application/checkpoint state; never resumes browser actions."""
+    return facade.application_status(job_key).as_dict()
+
+
+@mcp.tool()
+def request_submission_action(
+    job_key: str,
+    ttl_minutes: int = 30,
+) -> dict[str, object]:
+    """Request a short-lived approval; never clicks the ATS submit action."""
+    return facade.request_submission_action(
+        job_key=job_key,
+        ttl_minutes=ttl_minutes,
+    ).as_dict()
+
+
+@mcp.tool()
+def approve_submission_action(job_key: str, approval_id: str) -> dict[str, object]:
+    """Approve one job-bound submission action; never executes it through MCP."""
+    return facade.approve_submission_action(
+        job_key=job_key,
+        approval_id=approval_id,
+    ).as_dict()
 
 
 @mcp.tool()
