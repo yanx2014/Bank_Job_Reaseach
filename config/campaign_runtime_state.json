@@ -171,11 +171,11 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9199857",
-    "gmail_last_processed_message_id": "1a0ef0c9db1de83d",
+    "gmail_last_processed_history_id": "9200181",
+    "gmail_last_processed_message_id": "1a0ef85812773a6b",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
-    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkQAAAA",
-    "outlook_last_processed_received_at": "2026-09-29T19:53:27Z",
+    "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkRAAAA",
+    "outlook_last_processed_received_at": "2026-09-29T22:41:05Z",
     "outlook_sent_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "outlook_sent_last_processed_sent_at": "2026-09-21T10:47:30Z",
     "gmail_sent_last_processed_history_id": "9188720",
@@ -35961,15 +35961,15 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-29T23:55:30.000+02:00",
+    "checked_at": "2026-09-30T01:37:12.384+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 4,
-    "incoming_messages_after_cursor": 0,
+    "incoming_messages_after_cursor": 1,
     "sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 4,
-    "classified": 2,
-    "outside_campaign": 2,
+    "classified": 4,
+    "outside_campaign": 4,
     "human_replies": 0,
     "unfavorable_replies": 0,
     "application_forwarded": 0,
@@ -35985,26 +35985,29 @@
     "self_recipient_quarantine_reclassified": 0,
     "self_recipient_quarantine_matches_already_persisted": 21,
     "recipient_guard_blocked_actions": 95,
-    "outlook_outside_campaign_message_ids": [],
-    "gmail_cross_box_provider_rows_examined": 3,
+    "outlook_outside_campaign_message_ids": [
+      "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkRAAAA"
+    ],
+    "gmail_cross_box_provider_rows_examined": 4,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_outside_campaign_messages": 2,
+    "gmail_cross_box_outside_campaign_messages": 3,
     "gmail_cross_box_outside_campaign_message_ids": [
-      "1a0ef0c9db1de83d",
-      "1a0ef00320826fb0"
+      "1a0ef85812773a6b",
+      "1a0ef6d8c299d1a0",
+      "1a0ef4f682d5cf47"
     ],
     "gmail_cross_box_sent_manual_request_candidates": 0,
-    "gmail_cross_box_check_reason": "TWO_NEW_GMAIL_OUTSIDE_CAMPAIGN_NEWSLETTER_AND_PROMOTIONAL",
+    "gmail_cross_box_check_reason": "THREE_NEW_GMAIL_OUTSIDE_CAMPAIGN_AUTOMATED_NOTIFICATIONS_AND_JOB_ALERT",
     "cross_box_duplicate_pairs": [],
     "manual_actions_admissible": 0,
     "manual_attention_message_ids": [],
-    "inbox_cursor_advanced": false,
+    "inbox_cursor_advanced": true,
     "sent_cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkQAAAA",
-    "inbox_cursor_received_at": "2026-09-29T19:53:27Z",
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkRAAAA",
+    "inbox_cursor_received_at": "2026-09-29T22:41:05Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "NO_CAMPAIGN_MESSAGES_INFORMATIONAL_AND_PROMOTIONAL_ONLY_NO_ACTION_QUEUED_NO_SEND"
+    "result": "NO_CAMPAIGN_MESSAGES_AUTOMATED_NOTIFICATIONS_AND_JOB_ALERTS_ONLY_NO_ACTION_QUEUED_NO_SEND"
   },
   "outlook_delivery_review_required": [
     {
@@ -38196,6 +38199,24 @@
       "counts_as_human_reply": false,
       "counts_as_prospect_delivery": false,
       "action_created": false
+    },
+    {
+      "source_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkRAAAA",
+      "received_at": "2026-09-29T22:41:05Z",
+      "sender": "groupecreditagricole@profils.org",
+      "recipient": "yann.brou222@outlook.com",
+      "subject": "A new job matches your search criteria.",
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_JOB_ALERT",
+      "classified_at": "2026-09-30T01:37:12.384+02:00",
+      "external_action_taken": false,
+      "outlook_category_applied": false,
+      "source_folder": "Boîte de réception",
+      "reason": "Alerte automatisée du site de recrutement Crédit Agricole, sans lien avec un contact, une réponse, une absence, un rebond ou un fil d’outreach de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "counts_as_human_reply": false,
+      "counts_as_prospect_delivery": false,
+      "action_created": false
     }
   ],
   "outlook_returns_last_poll": {
@@ -39225,7 +39246,7 @@
     }
   ],
   "outlook_sent_reconciliation_last": {
-    "checked_at": "2026-09-29T23:55:30.000+02:00",
+    "checked_at": "2026-09-30T01:37:12.384+02:00",
     "distinct_sent_cursor_initialized": true,
     "latest_sent_cursor": {
       "message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
@@ -60722,7 +60743,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-29T23:55:30.000+02:00",
+  "updated_at": "2026-09-30T01:37:12.384+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -64340,7 +64361,7 @@
     "notification_status": "PREPARED_FOR_CHATGPT_STATUS_UPDATE",
     "notification_prepared_at": "2026-09-29T21:26:24.000+02:00"
   },
-  "last_updated_at": "2026-09-29T23:55:30.000+02:00",
+  "last_updated_at": "2026-09-30T01:37:12.384+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -65133,23 +65154,23 @@
     "prospect_sequences_advanced": 0
   },
   "outlook_recipient_guard_last": {
-    "checked_at": "2026-09-29T23:55:30.000+02:00",
+    "checked_at": "2026-09-30T01:37:12.384+02:00",
     "policy_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
     "incident_key": "OUTLOOK_SELF_RECIPIENT_INCIDENT_2026_09_21",
     "quarantined_self_recipient_messages": 21,
     "recipient_self_address_guard_actions": 21,
     "routing_incident_blocked_actions": 74,
     "total_blocked_actions": 95,
-    "new_inbox_messages_after_cursor": 0,
+    "new_inbox_messages_after_cursor": 1,
     "new_sent_messages_after_cursor": 0,
     "inclusive_cursor_duplicates_ignored": 2,
-    "cursor_advanced": false,
-    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkQAAAA",
-    "inbox_cursor_received_at": "2026-09-29T19:53:27Z",
+    "cursor_advanced": true,
+    "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkRAAAA",
+    "inbox_cursor_received_at": "2026-09-29T22:41:05Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
     "external_action_taken": false,
-    "result": "NO_NEW_OUTLOOK_MESSAGE_GUARD_STANDING"
+    "result": "ONE_NEW_OUTLOOK_OUTSIDE_CAMPAIGN_JOB_ALERT_GUARD_STANDING"
   },
   "linkedin_control_last": {
     "checked_at": "2026-09-29T16:59:16.543+02:00",
@@ -65802,48 +65823,56 @@
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-29T23:55:30.000+02:00",
-    "gmail_messages_after_cursor": 2,
+    "run_at": "2026-09-30T01:37:12.384+02:00",
+    "gmail_messages_after_cursor": 3,
     "campaign_related_messages_after_cursor": 0,
-    "outside_campaign_messages": 2,
+    "outside_campaign_messages": 3,
     "outside_campaign_message_ids": [
-      "1a0ef0c9db1de83d",
-      "1a0ef00320826fb0"
+      "1a0ef85812773a6b",
+      "1a0ef6d8c299d1a0",
+      "1a0ef4f682d5cf47"
     ],
     "outside_campaign_details": [
       {
-        "message_id": "1a0ef0c9db1de83d",
-        "received_at": "2026-09-29T23:19:00+02:00",
-        "sender": "Indie Hackers <channing@indiehackers.com>",
-        "subject": "🗞️ What's New: $1M MRR from short-form distribution, lock in early pricing, automating mistakes at scale",
-        "classification": "HORS_CAMPAGNE_INFORMATIONAL_NEWSLETTER"
+        "message_id": "1a0ef85812773a6b",
+        "received_at": "2026-09-30T01:34:57+02:00",
+        "sender": "Bitget <notification@promo.bitget.com>",
+        "subject": "Bitget Latest PoR Update: Reserve Ratio at 131%",
+        "classification": "HORS_CAMPAGNE_INFORMATIONAL_CRYPTO_MARKETING"
       },
       {
-        "message_id": "1a0ef00320826fb0",
-        "received_at": "2026-09-29T23:09:22+02:00",
-        "sender": "Marni (Your Wing Girl) <winggirl@winggirlmethod.com>",
-        "subject": "Last call: discover how to please her",
-        "classification": "HORS_CAMPAGNE_PROMOTIONAL"
+        "message_id": "1a0ef6d8c299d1a0",
+        "received_at": "2026-09-30T01:08:47+02:00",
+        "sender": "Paris Travel Meetup Group - Urbanature Travel (UNT) <info@email.meetup.com>",
+        "subject": "📅 Programmé à l'instant: Forest Escape from Paris-Maisons Laffitte & Saint-Germain-En-Laye",
+        "classification": "HORS_CAMPAGNE_EVENT_NOTIFICATION"
+      },
+      {
+        "message_id": "1a0ef4f682d5cf47",
+        "received_at": "2026-09-30T00:35:52+02:00",
+        "sender": "Indeed <donotreply@jobalert.indeed.com>",
+        "subject": "Data Analyst (H/F) Marketing Santé - alternance à Cegedim Group. 12 offres d'emploi supplémentaires réseau (Île-de-France)",
+        "classification": "HORS_CAMPAGNE_JOB_ALERT"
       }
     ],
     "gmail_sent_messages_after_cursor": 0,
     "gmail_sent_message_ids": [],
     "sent_manual_request_candidates": 0,
-    "outlook_incoming_messages_after_cursor": 0,
+    "outlook_incoming_messages_after_cursor": 1,
     "outlook_sent_messages_after_cursor": 0,
-    "classifications_created": 2,
+    "classifications_created": 4,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_basis": "AFTER_PREVIOUS_CLASSIFIER_CHECK_2026-09-29T23:07:56.000+02:00",
-    "latest_processed_message_id": "1a0ef0c9db1de83d",
-    "latest_processed_message_at": "2026-09-29T23:19:00+02:00",
-    "latest_processed_history_id": "9199857",
-    "provider_rows_returned": 3,
+    "cursor_basis": "AFTER_PREVIOUS_CLASSIFIER_CHECK_2026-09-29T23:55:30.000+02:00",
+    "latest_processed_message_id": "1a0ef85812773a6b",
+    "latest_processed_message_at": "2026-09-30T01:34:57+02:00",
+    "latest_processed_history_id": "9200181",
+    "provider_rows_returned": 4,
     "duplicate_already_processed_rows_ignored": 1,
     "cross_box_duplicate_pairs": [],
     "manual_actions_admissible": 0,
     "manual_attention_message_ids": [],
-    "result": "NO_CAMPAIGN_MESSAGES_INFORMATIONAL_AND_PROMOTIONAL_ONLY_NO_ACTION_QUEUED_NO_SEND"
+    "result": "NO_CAMPAIGN_MESSAGES_AUTOMATED_NOTIFICATIONS_AND_JOB_ALERTS_ONLY_NO_ACTION_QUEUED_NO_SEND"
   },
   "outlook_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
