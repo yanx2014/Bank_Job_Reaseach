@@ -107,6 +107,10 @@ class AccountLifecycleCoordinator:
             action=AuthAction.CREATE_ACCOUNT,
             page_url=page.url,
         )
+        self.database.update_account_state(
+            account_key,
+            AccountState.ACCOUNT_CREATION_PENDING,
+        )
         try:
             if selected_username:
                 page.enter_account_username(selected_username)
