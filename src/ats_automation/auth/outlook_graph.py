@@ -71,13 +71,30 @@ class MsalKeyringTokenProvider:
             token_cache=cache,
         )
         accounts = app.get_accounts(username=self.mailbox_account)
-        result = app.acquire_token_silent(self.scopes, account=accounts[0] if accounts else None)
+        selected_account = accounts[0] if accounts else None
+        result = app.acquire_token_silent(self.scopes, account=selected_account)
+        interactive_result = False
         if not result:
             flow = app.initiate_device_flow(scopes=list(self.scopes))
             if "user_code" not in flow or "message" not in flow:
                 raise OutlookGraphError("Microsoft device authorization could not start")
             self.device_prompt(str(flow["message"]))
             result = app.acquire_token_by_device_flow(flow)
+            interactive_result = True
+        if not isinstance(result, dict) or not result.get("access_token"):
+            raise OutlookGraphError("Microsoft delegated authorization failed")
+        if interactive_result:
+            authorized_account = self._authorized_account(result)
+            if authorized_account.casefold() != self.mailbox_account.casefold():
+                raise OutlookGraphError(
+                    "Microsoft authorized a different mailbox; token was rejected"
+                )
+        elif selected_account is None or str(
+            selected_account.get("username", "")
+        ).casefold() != self.mailbox_account.casefold():
+            raise OutlookGraphError(
+                "cached Microsoft authorization does not match the approved mailbox"
+            )
         if cache.has_state_changed:
             try:
                 keyring.set_password(
@@ -87,10 +104,20 @@ class MsalKeyringTokenProvider:
                 )
             except Exception as exc:
                 raise OutlookGraphError("the OS keyring could not store the token cache") from exc
-        token = result.get("access_token") if isinstance(result, dict) else None
-        if not token:
-            raise OutlookGraphError("Microsoft delegated authorization failed")
-        return str(token)
+        return str(result["access_token"])
+
+    @staticmethod
+    def _authorized_account(result: dict[str, Any]) -> str:
+        claims = result.get("id_token_claims")
+        if not isinstance(claims, dict):
+            raise OutlookGraphError(
+                "Microsoft authorization identity could not be verified"
+            )
+        for claim in ("preferred_username", "email", "upn"):
+            value = str(claims.get(claim, "")).strip()
+            if value:
+                return value
+        raise OutlookGraphError("Microsoft authorization identity could not be verified")
 
 
 class GraphOutlookVerificationResolver:
