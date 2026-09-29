@@ -8,6 +8,8 @@ from .enums import (
     ApplicationState,
     ApprovalStatus,
     AuthAction,
+    CampaignAction,
+    CampaignAuthorizationStatus,
     VerificationState,
 )
 
@@ -85,6 +87,20 @@ class AuthActionApproval:
     expires_at: str
     approved_at: str = ""
     consumed_at: str = ""
+
+
+@dataclass(frozen=True, slots=True)
+class CampaignAuthorization:
+    authorization_id: str
+    label: str
+    status: CampaignAuthorizationStatus
+    allowed_actions: tuple[CampaignAction, ...]
+    allowed_countries: tuple[str, ...]
+    allowed_platforms: tuple[str, ...]
+    created_at: str
+    expires_at: str
+    approved_at: str = ""
+    revoked_at: str = ""
 
 
 @dataclass(frozen=True, slots=True)
