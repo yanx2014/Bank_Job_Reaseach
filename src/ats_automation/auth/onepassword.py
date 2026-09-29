@@ -1,9 +1,12 @@
 from __future__ import annotations
 
 import os
+import json
 import shutil
 import subprocess
 from collections.abc import Callable
+from dataclasses import dataclass
+from enum import StrEnum
 from typing import Any
 from urllib.parse import urlparse
 
@@ -12,6 +15,21 @@ from .contracts import GeneratedCredentialSink, SecretInputSink
 
 class OnePasswordError(RuntimeError):
     pass
+
+
+class CredentialLookupStatus(StrEnum):
+    FOUND = "found"
+    NOT_FOUND = "not_found"
+    PROVIDER_UNAVAILABLE = "provider_unavailable"
+    AMBIGUOUS = "ambiguous"
+
+
+@dataclass(frozen=True, slots=True)
+class CredentialLookupResult:
+    status: CredentialLookupStatus
+    safe_reason: str
+    credential_alias: str = ""
+    match_count: int = 0
 
 
 class OnePasswordCliInjector:
@@ -67,6 +85,89 @@ class OnePasswordCliInjector:
         finally:
             username = ""
             password = ""
+
+    def find_login_for_origin(
+        self,
+        exact_origin: str,
+        *,
+        vault: str = "Job Applications",
+    ) -> CredentialLookupResult:
+        """Find one Login by website origin without requesting secret fields."""
+        ready, reason = self.readiness()
+        if not ready:
+            return CredentialLookupResult(
+                CredentialLookupStatus.PROVIDER_UNAVAILABLE,
+                reason,
+            )
+        expected_origin = self._validated_origin(exact_origin)
+        listing = self._run_command(
+            [
+                "op",
+                "item",
+                "list",
+                "--categories=Login",
+                f"--vault={vault}",
+                "--format=json",
+            ],
+            failure="1Password could not list credential metadata",
+        )
+        try:
+            items = json.loads(listing.stdout)
+        except (TypeError, json.JSONDecodeError) as exc:
+            raise OnePasswordError("1Password returned invalid item metadata") from exc
+        if not isinstance(items, list):
+            raise OnePasswordError("1Password item metadata must be a list")
+
+        matches: list[str] = []
+        for item in items:
+            if not isinstance(item, dict) or not str(item.get("id", "")).strip():
+                continue
+            item_id = str(item["id"]).strip()
+            details = self._run_command(
+                [
+                    "op",
+                    "item",
+                    "get",
+                    item_id,
+                    f"--vault={vault}",
+                    "--format=json",
+                ],
+                failure="1Password could not read credential metadata",
+            )
+            try:
+                metadata = json.loads(details.stdout)
+            except (TypeError, json.JSONDecodeError) as exc:
+                raise OnePasswordError("1Password returned invalid login metadata") from exc
+            urls = metadata.get("urls", []) if isinstance(metadata, dict) else []
+            for entry in urls if isinstance(urls, list) else []:
+                href = str(entry.get("href", "")) if isinstance(entry, dict) else ""
+                try:
+                    candidate_origin = self._validated_origin(href)
+                except OnePasswordError:
+                    continue
+                if candidate_origin == expected_origin:
+                    matches.append(item_id)
+                    break
+
+        if not matches:
+            return CredentialLookupResult(
+                CredentialLookupStatus.NOT_FOUND,
+                "no exact-origin credential is registered in the dedicated vault",
+            )
+        if len(matches) > 1:
+            return CredentialLookupResult(
+                CredentialLookupStatus.AMBIGUOUS,
+                "multiple exact-origin credentials require reconciliation",
+                match_count=len(matches),
+            )
+        alias = f"op://{vault}/{matches[0]}"
+        self._assert_alias(alias)
+        return CredentialLookupResult(
+            CredentialLookupStatus.FOUND,
+            "one exact-origin credential is registered in the dedicated vault",
+            credential_alias=alias,
+            match_count=1,
+        )
 
     def create_and_inject(
         self,
@@ -218,3 +319,24 @@ class OnePasswordCliInjector:
         reference = alias.removeprefix("op://")
         vault, item = reference.split("/", 1)
         return vault, item
+
+    @staticmethod
+    def _validated_origin(url: str) -> str:
+        parsed = urlparse(url)
+        if (
+            parsed.scheme.casefold() != "https"
+            or not parsed.hostname
+            or parsed.username is not None
+            or parsed.password is not None
+        ):
+            raise OnePasswordError("credential website must use HTTPS")
+        try:
+            port = parsed.port
+        except ValueError as exc:
+            raise OnePasswordError("credential website must use HTTPS") from exc
+        host = parsed.hostname.casefold()
+        if ":" in host:
+            host = f"[{host}]"
+        if port not in {None, 443}:
+            host = f"{host}:{port}"
+        return f"https://{host}"
