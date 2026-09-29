@@ -1,8 +1,16 @@
 from .config import AuthPolicy
+from .account_flow import (
+    AccountActionPage,
+    AccountLifecycleCoordinator,
+    AccountLifecycleResult,
+    AccountLifecycleStatus,
+)
 from .contracts import (
     AuthOperationResult,
     AuthOperationStatus,
     CredentialInjector,
+    CredentialProvisioner,
+    GeneratedCredentialSink,
     SecretInputSink,
     VerificationRequest,
     VerificationResolver,
@@ -16,13 +24,20 @@ from .outlook_graph import (
 )
 from .playwright_sink import PlaywrightSecretInputSink, SecureInputError
 from .service import SecureAuthError, SecureAuthService
+from .username_policy import UsernamePolicy
 
 __all__ = [
     "AccessTokenProvider",
+    "AccountActionPage",
+    "AccountLifecycleCoordinator",
+    "AccountLifecycleResult",
+    "AccountLifecycleStatus",
     "AuthOperationResult",
     "AuthOperationStatus",
     "AuthPolicy",
     "CredentialInjector",
+    "CredentialProvisioner",
+    "GeneratedCredentialSink",
     "GraphOutlookVerificationResolver",
     "MsalKeyringTokenProvider",
     "OnePasswordCliInjector",
@@ -35,4 +50,5 @@ __all__ = [
     "SecureInputError",
     "VerificationRequest",
     "VerificationResolver",
+    "UsernamePolicy",
 ]
