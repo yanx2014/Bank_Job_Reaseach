@@ -1,4 +1,4 @@
-version: 3
+version: 4
 updated_at: "2026-09-29"
 owner: "Yann-Emmanuel BROU"
 scope: "international_linkedin_job_search"
@@ -167,7 +167,7 @@ qualification:
 
 recruiter_invitation:
   enabled: true
-  trigger: "Run only after the job remains eligible and the recruiter is explicitly identified on LinkedIn or in the official posting."
+  trigger: "Run only after the job remains eligible, the application submission is technically confirmed, and the recruiter is explicitly identified on LinkedIn or in the official posting."
   identity_requirements:
     - "exact_linkedin_profile"
     - "verified_name"
@@ -177,15 +177,26 @@ recruiter_invitation:
     - "linkedin_match_medium_or_high"
     - "or_legacy_full_qualification_passed"
   low_match_action: "Do not apply and do not invite the recruiter for that job."
-  language: "job_posting"
+  send_after: "confirmed_application_submission"
+  send_before_confirmed_application: false
+  waiting_status: "WAITING_FOR_CONFIRMED_APPLICATION"
+  character_limit: 200
+  language_selection:
+    primary: "recruiter_linkedin_profile_primary_language"
+    fallback: "job_posting_language"
+    other_language: "faithful_translation_of_validated_semantic_template"
+    keep_official_job_title_in_original_language: true
+    prohibit_mixed_languages: true
   personalization_fields:
     - "verified_recruiter_first_name"
     - "verified_company"
-    - "verified_job_title_or_reference"
-    - "verified_offer_specific_reason"
-  message_template_status: "pending_user_validation"
-  send_before_template_validation: false
-  pending_status: "PENDING_MESSAGE_VALIDATION"
+    - "verified_short_job_title_or_reference"
+  title_overflow_policy: "Use a short unambiguous title or the verified job reference."
+  message_template_status: "validated"
+  validated_at: "2026-09-29"
+  templates:
+    fr: "Bonjour [Prénom], je viens de candidater au poste de [Intitulé court]. En découvrant votre rôle chez [Entreprise], j’ai eu envie de vous contacter. Au plaisir d’échanger avec vous !"
+    en: "Hello [First name], I have just applied for the [Short title] role. After learning about your role at [Company], I wanted to reach out. I would be glad to connect!"
   safeguards:
     - "revalidate_exact_profile_before_send"
     - "respect_active_linkedin_quota_and_time_windows"
@@ -193,6 +204,7 @@ recruiter_invitation:
     - "do_not_send_duplicate_invitation_to_existing_connection"
     - "confirm_actual_send_technically"
     - "prepared_or_ready_is_not_send_evidence"
+    - "enforce_final_rendered_message_character_limit"
 
 application:
   pilot_first: true
