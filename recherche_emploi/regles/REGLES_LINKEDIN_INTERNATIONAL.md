@@ -1,6 +1,6 @@
 # Règles LinkedIn internationales / International LinkedIn rules
 
-Validation : 21 septembre 2026  
+Validation : 29 septembre 2026  
 Propriétaire : Yann-Emmanuel BROU
 
 ## Périmètre canonique / Canonical scope
@@ -20,6 +20,28 @@ La configuration exploitable par l’automatisation est dans `../config/linkedin
 | Pays | France, Royaume-Uni, États-Unis, Luxembourg, Suisse | France, United Kingdom, United States, Luxembourg, Switzerland |
 
 Une seule alerte doit exister par pays, soit cinq alertes au total.
+
+## Versions V1 et V2 des filtres LinkedIn
+
+### V1 — filtres natifs
+
+La V1 est la méthode normale. Elle utilise les filtres natifs LinkedIn Jobs pour appliquer exactement tous les critères du tableau ci-dessus, y compris la distance de 25 km configurée pour l’automatisation.
+
+### V2 — phrase de recherche de secours
+
+Utiliser la V2 uniquement lorsque LinkedIn Jobs ne permet pas d’appliquer exactement tous les filtres natifs de la V1.
+
+La phrase suivante doit être saisie dans la barre de recherche LinkedIn Jobs, exactement et sans reformulation :
+
+> Premier emploi analyst Contrat ou Temps plein publié la semaine écoulée secteur Services financiers Banques d’investissement ou Services bancaires.
+
+Règles d’exécution de la V2 :
+
+1. lancer séparément la même recherche pour chacun des cinq pays : France, Royaume-Uni, États-Unis, Luxembourg et Suisse ;
+2. appliquer un seul filtre natif LinkedIn : le pays correspondant à la recherche en cours ;
+3. ne pas ajouter de filtre natif de date, d’expérience, de type de contrat, de secteur, de distance ou tout autre filtre ;
+4. conserver la phrase exacte, avec les mêmes mots et le même ordre ;
+5. après collecte des résultats, appliquer toutes les règles habituelles de qualification, de vérification et de déduplication. La V2 résout uniquement l’impossibilité de configurer les filtres de recherche V1 ; elle ne contourne aucune règle d’éligibilité.
 
 ## Méthode hybride / Hybrid method
 
