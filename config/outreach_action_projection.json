@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-29T12:42:19+02:00",
+  "as_of": "2026-09-29T14:50:19+02:00",
   "reconciliation_status": "CURRENT_PROVIDER_DELTAS_COMPLETE_NO_ELIGIBLE_DUE_ACTION",
   "linkedin": {
     "due_fu1": [
@@ -7087,6 +7087,23 @@
       },
       "next_authorized_batch": "2026-09-29T14:30:00+02:00",
       "state_commit_sha": "e34d8be92d25761b379ef1c5e0888e0506ec0fa8"
+    },
+    "last_incremental_reconciliation": {
+      "checked_at": "2026-09-29T14:50:19+02:00",
+      "slot": "14:30_FINAL",
+      "gmail_inbox_new": 21,
+      "gmail_campaign_related": 0,
+      "gmail_outside_campaign": 21,
+      "gmail_sent_new": 0,
+      "outlook_inbox_new": 0,
+      "outlook_sent_new": 0,
+      "eligible_due_actions": 0,
+      "missing_due_actions": 0,
+      "external_messages_sent": 0,
+      "manual_blockers_detected": 1,
+      "manual_blocker_type": "GITHUB_ACTIONS_PHASE5_CI_FAILURE_BATCH",
+      "manual_blocker_message_count": 17,
+      "pagination_complete": true
     }
   },
   "daily_closure_2026_09_26": {
