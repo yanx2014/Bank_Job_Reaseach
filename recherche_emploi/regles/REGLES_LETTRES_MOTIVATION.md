@@ -1,6 +1,7 @@
 # Règles canoniques — lettres de motivation
 
 Validation : 22 septembre 2026  
+Dernière mise à jour de la mise en forme : 29 septembre 2026  
 Propriétaire : Yann-Emmanuel BROU
 
 ## Fonction
@@ -15,6 +16,27 @@ La lettre complète le CV par une argumentation formelle. Elle ne doit ni répé
 - Quatre paragraphes : **Vous — Moi — Nous — Rencontre**.
 - Langue identique à celle de l'offre.
 - Formule d'appel neutre si le destinataire n'est pas vérifié.
+
+## Mise en forme visuelle du PDF
+
+La lettre doit reprendre le style classique des lettres rédigées et validées par Yann-Emmanuel. Elle ne doit pas utiliser la présentation décorative générée par défaut par ChatGPT.
+
+- Format A4 sur une seule page.
+- Fond blanc et texte noir uniquement.
+- Une seule police de la famille **Roman avec empattements**, par exemple Times New Roman ou DejaVu Serif.
+- Corps principal lisible, compris entre 11 et 12 points.
+- Nom et coordonnées de Yann-Emmanuel placés en haut à gauche.
+- Nom de l'entreprise, service ou destinataire et adresse placés en haut à droite.
+- Lieu et date placés à droite, sous le bloc du destinataire.
+- Ligne d'objet simple, placée à gauche et mise en évidence en gras.
+- Formule d'appel placée sous l'objet.
+- Paragraphes clairement séparés, aérés et alignés de manière régulière.
+- Formule de politesse formelle après le dernier paragraphe.
+- Signature textuelle « Yann-Emmanuel BROU » en bas de la lettre.
+- Marges régulières et suffisamment larges pour conserver une présentation sobre.
+- Aucun bandeau, encadré, pictogramme, colonne décorative, couleur, arrière-plan, pied de page graphique ou autre élément visuel non classique.
+- Aucun changement du contenu validé ne doit être effectué lors d'une simple modification de police ou de mise en page.
+- Le PDF final doit être rendu en image et vérifié visuellement avant livraison : absence de texte coupé, de chevauchement, de mauvais crénage ou de débordement sur une seconde page.
 
 ## 1. Vous — l'entreprise et la raison de la rejoindre
 
@@ -74,4 +96,5 @@ Inviter directement à un entretien pour discuter des priorités de l'équipe et
 - cohérence avec le CV ;
 - aucun fait inventé ni placeholder ;
 - orthographe et rendu visuel contrôlés ;
+- mise en forme classique conforme aux règles visuelles ci-dessus ;
 - une page et PDF final.
