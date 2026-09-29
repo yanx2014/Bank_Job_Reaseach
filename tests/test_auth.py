@@ -617,14 +617,21 @@ class MsalMailboxIdentityTests(unittest.TestCase):
             return "test-cache"
 
     @staticmethod
-    def modules(username: str, writes: list[tuple[str, str, str]]):
+    def modules(
+        username: str,
+        writes: list[tuple[str, str, str]],
+        *,
+        load_error: bool = False,
+    ):
         class FakePersistence:
             is_encrypted = True
 
             def exists(self) -> bool:
-                return False
+                return load_error
 
             def load(self) -> str:
+                if load_error:
+                    raise RuntimeError("test-only unreadable cache")
                 return ""
 
             def save(self, value: str) -> None:
@@ -692,6 +699,30 @@ class MsalMailboxIdentityTests(unittest.TestCase):
             token = provider.acquire_token()
         self.assertEqual(token, "test-access-token")
         self.assertEqual(len(writes), 1)
+
+    def test_unreadable_encrypted_cache_is_quarantined_before_reauthorization(self) -> None:
+        writes: list[tuple[str, str, str]] = []
+        with tempfile.TemporaryDirectory() as directory:
+            cache_path = Path(directory) / "token-cache.bin"
+            cache_path.write_bytes(b"test-only-unreadable-cache")
+            provider = MsalKeyringTokenProvider(
+                client_id="test-client",
+                mailbox_account=EMAIL,
+                cache_path=cache_path,
+                device_prompt=lambda message: None,
+            )
+            with patch.dict(
+                sys.modules,
+                self.modules(EMAIL, writes, load_error=True),
+            ):
+                token = provider.acquire_token()
+
+            backups = list(cache_path.parent.glob("token-cache.bin.unreadable-*"))
+            self.assertEqual(token, "test-access-token")
+            self.assertFalse(cache_path.exists())
+            self.assertEqual(len(backups), 1)
+            self.assertEqual(backups[0].read_bytes(), b"test-only-unreadable-cache")
+            self.assertEqual(len(writes), 1)
 
 class PasswordRecoveryProbeTests(unittest.TestCase):
     def request(self) -> PasswordRecoveryProbeRequest:
