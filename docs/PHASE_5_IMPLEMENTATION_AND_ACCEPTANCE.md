@@ -103,6 +103,11 @@ The `phase5-playwright-acceptance-gates` branch now contains five reviewed slice
    `https://cdpq.wd10.myworkdayjobs.com`, models the observed five-stage CDPQ
    application flow, prevents intermediate stages from producing a final prepared
    checkpoint, and permits a final action only from the inspected Review stage.
+6. **CDPQ controlled browser acceptance** opens requisition `R04871` in headed
+   Playwright, verifies the exact origin, title, entry modes and five-stage flow,
+   then stops at Create Account with every credential and consent field untouched.
+   Its report explicitly records that no account was created and no application
+   was submitted.
 
 The 1Password CLI integration uses the documented Login item commands and
 `--generate-password=letters,digits,symbols,32`. Password values are read only in

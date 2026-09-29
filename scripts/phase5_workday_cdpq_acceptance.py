@@ -1,0 +1,261 @@
+from __future__ import annotations
+
+import json
+import os
+import sys
+import time
+from dataclasses import dataclass
+from datetime import UTC, datetime
+from pathlib import Path
+from typing import Any
+from urllib.parse import urlsplit
+
+from ats_automation.browser.playwright_runtime import PlaywrightRuntime
+
+
+EXPECTED_ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
+EXPECTED_REQUISITION = "R04871"
+EXPECTED_TITLE = "Analyst, Private Equity Infrastructure"
+EXPECTED_ENTRY_MODES = (
+    "Autofill with Resume",
+    "Apply Manually",
+    "Use My Last Application",
+)
+EXPECTED_STAGES = (
+    "Create Account/Sign In",
+    "My Information",
+    "My Experience",
+    "Application Questions",
+    "Review",
+)
+
+
+@dataclass(frozen=True, slots=True)
+class Pilot:
+    exact_origin: str
+    job_path: str
+    job_requisition_id: str
+    job_title: str
+    approved_entry_mode: str
+    workflow_stages: tuple[str, ...]
+
+    @property
+    def url(self) -> str:
+        return f"{self.exact_origin}{self.job_path}?source=LinkedIn"
+
+
+def load_pilot(path: str | Path) -> Pilot:
+    payload = json.loads(Path(path).read_text(encoding="utf-8"))
+    pilots = payload.get("pilots", [])
+    matches = [
+        item
+        for item in pilots
+        if item.get("job_requisition_id") == EXPECTED_REQUISITION
+        and item.get("exact_origin") == EXPECTED_ORIGIN
+    ]
+    if len(matches) != 1:
+        raise ValueError("the CDPQ R04871 pilot configuration must be unique")
+    item = matches[0]
+    pilot = Pilot(
+        exact_origin=str(item["exact_origin"]),
+        job_path=str(item["job_path"]),
+        job_requisition_id=str(item["job_requisition_id"]),
+        job_title=str(item["job_title"]),
+        approved_entry_mode=str(item["approved_entry_mode"]),
+        workflow_stages=tuple(str(stage) for stage in item["workflow_stages"]),
+    )
+    if pilot.job_title != EXPECTED_TITLE:
+        raise ValueError("the CDPQ pilot title does not match the approved offer")
+    if pilot.approved_entry_mode != "Apply Manually":
+        raise ValueError("the CDPQ pilot must use Apply Manually")
+    if pilot.workflow_stages != (
+        "account",
+        "my_information",
+        "my_experience",
+        "application_questions",
+        "review",
+    ):
+        raise ValueError("the CDPQ pilot must declare the observed five-stage flow")
+    assert_exact_origin(pilot.url, pilot.exact_origin)
+    return pilot
+
+
+def assert_exact_origin(url: str, expected_origin: str) -> None:
+    parsed = urlsplit(url)
+    actual_origin = f"{parsed.scheme}://{parsed.netloc}"
+    if actual_origin != expected_origin:
+        raise ValueError("the live browser left the approved CDPQ origin")
+
+
+def _visible(locator: Any) -> bool:
+    try:
+        return locator.count() > 0 and locator.first.is_visible()
+    except Exception:
+        return False
+
+
+def _require(condition: bool, code: str, checks: dict[str, str]) -> None:
+    checks[code] = "PASS" if condition else "FAIL"
+    if not condition:
+        raise RuntimeError(f"acceptance check failed: {code}")
+
+
+def run_acceptance(repo_root: Path) -> dict[str, object]:
+    pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
+    profile = repo_root / "runtime" / "workday-cdpq-acceptance-profile"
+    report_path = repo_root / "runtime" / "phase5_workday_cdpq_acceptance.json"
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    checks: dict[str, str] = {}
+    runtime = PlaywrightRuntime.launch(
+        user_data_dir=profile,
+        headless=False,
+        timeout_ms=30000,
+    )
+    status = "FAIL"
+    failure = ""
+    try:
+        page = runtime.active_native_page()
+        page.goto(pilot.url, wait_until="domcontentloaded")
+        page.wait_for_timeout(1500)
+        assert_exact_origin(page.url, pilot.exact_origin)
+        checks["exact_cdpq_origin"] = "PASS"
+
+        _require(
+            page.get_by_role("heading", name=pilot.job_title, exact=True).count() == 1,
+            "job_title",
+            checks,
+        )
+        _require(
+            pilot.job_requisition_id in page.locator("body").inner_text(),
+            "job_requisition_id",
+            checks,
+        )
+
+        decline = page.get_by_role("button", name="Decline", exact=True)
+        if _visible(decline):
+            decline.click()
+
+        apply_button = page.get_by_role("button", name="Apply", exact=True)
+        _require(apply_button.count() == 1, "single_apply_entry", checks)
+        apply_button.click()
+
+        dialog = page.get_by_role("dialog", name="Start Your Application")
+        dialog.wait_for(state="visible")
+        for label in EXPECTED_ENTRY_MODES:
+            _require(
+                dialog.get_by_role("button", name=label, exact=True).count() == 1,
+                f"entry_mode_{label.casefold().replace(' ', '_')}",
+                checks,
+            )
+
+        dialog.get_by_role(
+            "button", name=pilot.approved_entry_mode, exact=True
+        ).click()
+        page.get_by_role("heading", name="Create Account", exact=True).wait_for(
+            state="visible"
+        )
+        assert_exact_origin(page.url, pilot.exact_origin)
+        checks["manual_entry_stayed_on_origin"] = "PASS"
+
+        body_text = page.locator("body").inner_text()
+        for label in EXPECTED_STAGES:
+            _require(label in body_text, f"stage_{label.casefold().replace(' ', '_')}", checks)
+
+        _require(
+            page.get_by_role("textbox", name="Email Address", exact=True).count() == 1,
+            "email_field_present",
+            checks,
+        )
+        _require(
+            page.locator('input[type="password"]').count() == 2,
+            "password_fields_present",
+            checks,
+        )
+        _require(
+            page.get_by_role(
+                "checkbox",
+                name="Yes, I have read and consent to the terms and conditions",
+                exact=True,
+            ).count()
+            == 1,
+            "consent_control_present",
+            checks,
+        )
+        _require(
+            page.get_by_role("button", name="Create Account", exact=True).count() >= 1,
+            "create_account_control_present",
+            checks,
+        )
+        _require(
+            all(
+                page.locator('input[type="password"]').nth(index).input_value() == ""
+                for index in range(page.locator('input[type="password"]').count())
+            ),
+            "password_fields_untouched",
+            checks,
+        )
+        _require(
+            page.get_by_role("textbox", name="Email Address", exact=True).input_value()
+            == "",
+            "email_field_untouched",
+            checks,
+        )
+        _require(
+            not page.get_by_role(
+                "checkbox",
+                name="Yes, I have read and consent to the terms and conditions",
+                exact=True,
+            ).is_checked(),
+            "consent_untouched",
+            checks,
+        )
+
+        status = "PASS"
+        hold_seconds = max(0, min(int(os.environ.get("ATS_ACCEPTANCE_HOLD_SECONDS", "5")), 30))
+        time.sleep(hold_seconds)
+    except Exception as exc:
+        failure = str(exc)
+        raise
+    finally:
+        runtime.close()
+        report = {
+            "schema_version": "1.0.0",
+            "checked_at_utc": datetime.now(UTC).isoformat(),
+            "status": status,
+            "platform": "Workday",
+            "exact_origin": pilot.exact_origin,
+            "job_requisition_id": pilot.job_requisition_id,
+            "checks": checks,
+            "failure": failure,
+            "account_created": False,
+            "application_submitted": False,
+        }
+        report_path.write_text(
+            json.dumps(report, indent=2, sort_keys=True) + "\n",
+            encoding="utf-8",
+        )
+    return report
+
+
+def main() -> int:
+    repo_root = Path(__file__).resolve().parents[1]
+    print("============================================================")
+    print("Phase 5 Workday CDPQ controlled acceptance")
+    print("============================================================")
+    print("No account will be created and no application will be submitted.")
+    print("")
+    try:
+        report = run_acceptance(repo_root)
+    except Exception as exc:
+        print(f"FAILED: {exc}")
+        print("The browser was closed safely.")
+        return 1
+    print("SUCCESS: Workday CDPQ public flow passed the controlled checks.")
+    print(f"Checks passed: {len(report['checks'])}")
+    print("Account created: no")
+    print("Application submitted: no")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
