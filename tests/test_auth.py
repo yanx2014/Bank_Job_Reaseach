@@ -225,6 +225,44 @@ class OnePasswordTests(unittest.TestCase):
         self.assertIn("--generate-password=letters,digits,symbols,32", edit)
         self.assertNotIn("test-only-password", str(edit))
 
+    def test_write_probe_creates_and_archives_without_returning_generated_output(self) -> None:
+        commands: list[list[str]] = []
+        kwargs_seen: list[dict[str, object]] = []
+
+        def runner(command, **kwargs):
+            commands.append(command)
+            kwargs_seen.append(kwargs)
+            return type("Result", (), {"returncode": 0})()
+
+        injector = OnePasswordCliInjector(runner=runner)
+        with patch("shutil.which", return_value="/usr/bin/op"), patch.dict(
+            os.environ, {"OP_SERVICE_ACCOUNT_TOKEN": "test-only-token"}
+        ):
+            status = injector.probe_write_and_archive()
+
+        self.assertEqual(status, "passed")
+        self.assertEqual(commands[0][:3], ["op", "item", "create"])
+        self.assertEqual(commands[1][:3], ["op", "item", "delete"])
+        self.assertIn("--archive", commands[1])
+        self.assertTrue(all(call["stdout"] is subprocess.DEVNULL for call in kwargs_seen))
+
+    def test_write_probe_reports_create_failure_without_archive_attempt(self) -> None:
+        commands: list[list[str]] = []
+
+        def runner(command, **kwargs):
+            del kwargs
+            commands.append(command)
+            return type("Result", (), {"returncode": 1})()
+
+        injector = OnePasswordCliInjector(runner=runner)
+        with patch("shutil.which", return_value="/usr/bin/op"), patch.dict(
+            os.environ, {"OP_SERVICE_ACCOUNT_TOKEN": "test-only-token"}
+        ):
+            status = injector.probe_write_and_archive()
+
+        self.assertEqual(status, "create_failed")
+        self.assertEqual(len(commands), 1)
+
     def test_counts_provisional_login_by_title_without_reading_fields(self) -> None:
         commands: list[list[str]] = []
 
