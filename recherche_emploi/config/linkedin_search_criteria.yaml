@@ -1,4 +1,4 @@
-version: 7
+version: 8
 updated_at: "2026-09-30"
 owner: "Yann-Emmanuel BROU"
 scope: "international_linkedin_job_search"
@@ -51,7 +51,6 @@ search:
       en: "Investment Banking"
   industries_native_filter_enabled: false
   easy_apply_filter_default: false
-  distance_km: 25
   company_size:
     minimum_employees: 501
     rule_type: "hard_eligibility_gate"
@@ -76,9 +75,9 @@ search_versions:
   v2:
     mode: "semantic_search_string"
     language: "fr"
-    query: "analyst contrat ou Temps plein ou CDI ou CDD au sein d'entreprise de 501 employés ou plus publié au cours de la semaine écoulée secteur service financiers ou banques d'investissement ou banques"
+    query: "premier emploi analyst contrat ou Temps plein ou CDI ou CDD au sein d'entreprise de 501 employés ou plus publié au cours de la semaine écoulée secteur service financiers ou banques d'investissement ou banques"
     combination_rule: "Always use this exact V2 string in addition to the V1 native filters."
-    rationale: "V1 already adds Premier emploi. V2 starts with analyst to prevent the duplicated beginning premier emploi Premier empli analyst."
+    rationale: "The semantic string must begin with premier emploi. The previous wording Premier empli was a spelling error."
 countries:
   - code: "FR"
     fr: "France"
