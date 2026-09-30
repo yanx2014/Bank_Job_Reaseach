@@ -169,6 +169,38 @@ class OnePasswordCliInjector:
             match_count=1,
         )
 
+    def count_login_items_by_alias(
+        self,
+        credential_alias: str,
+    ) -> int:
+        """Count active Login items by exact vault/title using list metadata only."""
+        self._assert_alias(credential_alias)
+        self._ensure_ready()
+        vault, item = self._alias_parts(credential_alias)
+        listing = self._run_command(
+            [
+                "op",
+                "item",
+                "list",
+                "--categories=Login",
+                f"--vault={vault}",
+                "--format=json",
+            ],
+            failure="1Password could not list credential metadata",
+        )
+        try:
+            items = json.loads(listing.stdout)
+        except (TypeError, json.JSONDecodeError) as exc:
+            raise OnePasswordError("1Password returned invalid item metadata") from exc
+        if not isinstance(items, list):
+            raise OnePasswordError("1Password item metadata must be a list")
+        return sum(
+            1
+            for entry in items
+            if isinstance(entry, dict)
+            and str(entry.get("title", "")).strip() == item
+        )
+
     def create_and_inject(
         self,
         *,
