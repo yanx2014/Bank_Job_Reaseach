@@ -171,8 +171,8 @@
     "window_start": "2026-09-15T08:20:00+02:00"
   },
   "cursors": {
-    "gmail_last_processed_history_id": "9201366",
-    "gmail_last_processed_message_id": "1a0f123b76649afa",
+    "gmail_last_processed_history_id": "9201617",
+    "gmail_last_processed_message_id": "1a0f1549d6f6aef0",
     "linkedin_last_reconciled_at": "2026-09-18T14:55:22+02:00",
     "outlook_last_processed_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkTAAAA",
     "outlook_last_processed_received_at": "2026-09-30T06:22:51Z",
@@ -18609,6 +18609,88 @@
       "manual_attention_required": false,
       "direction": "INBOUND",
       "source_history_id": "9201296"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_EDUCATIONAL_MARKETING",
+      "classified_at": "2026-09-30T10:15:46+02:00",
+      "event_id": "gmail:reconciled:1a0f1549d6f6aef0:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0f1549d6f6aef0|1a0f1549d6f6aef0",
+      "message_id": "1a0f1549d6f6aef0",
+      "thread_id": "1a0f1549d6f6aef0",
+      "observed_at": "2026-09-30T09:59:06.000+02:00",
+      "sender": "E2Language <hello@e2language.com>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "Only 6 hours left: 25% OFF with PEAK25",
+      "reason": "Message automatisé sans lien avec un contact, une réponse, une absence, un rebond ou un fil d’outreach de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false,
+      "direction": "INBOUND",
+      "source_history_id": "9201617"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_TRAVEL_CHANGE_MANUAL_ATTENTION",
+      "classified_at": "2026-09-30T10:15:46+02:00",
+      "event_id": "gmail:reconciled:1a0f15321c19129f:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0f15321c19129f|1a0f15321c19129f",
+      "message_id": "1a0f15321c19129f",
+      "thread_id": "1a0f15321c19129f",
+      "observed_at": "2026-09-30T09:52:39.000+02:00",
+      "sender": "\"海南航空不正常航班系统通知\" <irr-service@hnair.com>",
+      "recipient": "\"YANNEBROU@GMAIL.COM\" <YANNEBROU@gmail.com>",
+      "subject": "来自海南航空的邮件/Mail From Hainan Airlines",
+      "reason": "Notification authentifiée de Hainan Airlines relative à un changement de vol HU7803, sans lien avec la campagne bancaire. Le détail complet de l’horaire révisé n’est pas exploitable dans le corps fournisseur décodé ; vérification manuelle requise sur le canal officiel.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "UNREAD",
+        "IMPORTANT",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": true,
+      "direction": "INBOUND",
+      "source_history_id": "9201540"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "OUTSIDE_CAMPAIGN_INDUSTRY_NEWSLETTER",
+      "classified_at": "2026-09-30T10:15:46+02:00",
+      "event_id": "gmail:reconciled:1a0f133a795ca08a:message_added",
+      "external_action": "NONE_CLASSIFICATION_ONLY",
+      "idempotency_key": "gmail|outside_campaign|1a0f133a795ca08a|1a0f133a795ca08a",
+      "message_id": "1a0f133a795ca08a",
+      "thread_id": "1a0f133a795ca08a",
+      "observed_at": "2026-09-30T09:24:49.000+02:00",
+      "sender": "Journal du Net <actualite@ga.journaldunet.com>",
+      "recipient": "yannebrou@gmail.com",
+      "subject": "Darkweb épisode 3, IPO Anthropic, Brian O'Kelley & Apostra, ChatGPT Ads & consommateur, SEO / GEO...",
+      "reason": "Message automatisé sans lien avec un contact, une réponse, une absence, un rebond ou un fil d’outreach de la campagne bancaire.",
+      "sequence_effect": "NONE",
+      "marked_read": false,
+      "provider_labels": [
+        "CATEGORY_PROMOTIONS",
+        "UNREAD",
+        "INBOX"
+      ],
+      "links_opened": false,
+      "reply_sent": false,
+      "manual_attention_required": false,
+      "direction": "INBOUND",
+      "source_history_id": "9201472"
     }
   ],
   "gmail_webhook_last_action": {
@@ -36258,7 +36340,7 @@
   ],
   "minimum_inter_email_delay_seconds": 12,
   "outlook_classification_last": {
-    "checked_at": "2026-09-30T09:11:34+02:00",
+    "checked_at": "2026-09-30T10:15:46+02:00",
     "classification_and_queue_only": true,
     "policy_amendment": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21_OVER_OOO_NO_RETURN_DATE_STOP_2026_09_21_OVER_FOLLOWUP_EXECUTION_2026_09_17",
     "provider_pages_examined": 4,
@@ -36283,25 +36365,28 @@
     "self_recipient_quarantine_matches_already_persisted": 21,
     "recipient_guard_blocked_actions": 95,
     "outlook_outside_campaign_message_ids": [],
-    "gmail_cross_box_provider_rows_examined": 3,
+    "gmail_cross_box_provider_rows_examined": 4,
     "gmail_cross_box_campaign_matches_after_cursor": 0,
-    "gmail_cross_box_outside_campaign_messages": 2,
+    "gmail_cross_box_outside_campaign_messages": 3,
     "gmail_cross_box_outside_campaign_message_ids": [
-      "1a0f123b76649afa",
-      "1a0f10da6c7809fb"
+      "1a0f1549d6f6aef0",
+      "1a0f15321c19129f",
+      "1a0f133a795ca08a"
     ],
     "gmail_cross_box_sent_manual_request_candidates": 0,
-    "gmail_cross_box_check_reason": "TWO_NEW_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN",
+    "gmail_cross_box_check_reason": "THREE_NEW_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN_ONE_TRAVEL_CHANGE_MANUAL_ATTENTION",
     "cross_box_duplicate_pairs": [],
-    "manual_actions_admissible": 0,
-    "manual_attention_message_ids": [],
+    "manual_actions_admissible": 1,
+    "manual_attention_message_ids": [
+      "1a0f15321c19129f"
+    ],
     "inbox_cursor_advanced": false,
     "sent_cursor_advanced": false,
     "inbox_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkTAAAA",
     "inbox_cursor_received_at": "2026-09-30T06:22:51Z",
     "sent_cursor_message_id": "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQkAAAAKgGIAO5KxSIw3Hyrzl9l0AAH-1LphAAAA",
     "sent_cursor_sent_at": "2026-09-21T10:47:30Z",
-    "result": "TWO_NEW_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN_NO_ACTION_QUEUED_NO_SEND"
+    "result": "THREE_NEW_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN_ONE_MANUAL_ATTENTION_NO_ACTION_QUEUED_NO_SEND"
   },
   "outlook_delivery_review_required": [
     {
@@ -61073,7 +61158,7 @@
     "reserved_orphan_locks": 0,
     "duplicate_active_action_keys": 0
   },
-  "updated_at": "2026-09-30T09:11:34+02:00",
+  "updated_at": "2026-09-30T10:15:46+02:00",
   "version": "2.0",
   "email_followup_schedule_recalculation_last": {
     "checked_at": "2026-09-18T10:31:55+02:00",
@@ -64635,62 +64720,36 @@
   },
   "gmail_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
-    "secondary_classification": "GITHUB_ACTIONS_PHASE5_TRANSIENT_FAILURES_RECOVERED",
-    "classified_at": "2026-09-29T21:26:24.000+02:00",
-    "action_count": 0,
+    "secondary_classification": "TRAVEL_CHANGE_MANUAL_ATTENTION",
+    "classified_at": "2026-09-30T10:15:46+02:00",
+    "action_count": 1,
     "actions": [
       {
-        "message_id": "1a0ee6c5b7352c08",
-        "thread_id": "1a0ee6c5b7352c08",
-        "commit_sha": "501ecd53138ba1631300361f14998e93b681479d",
-        "workflow_run_id": 36612077086,
-        "workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/36612077086",
-        "observed_at": "2026-09-29T20:27:52+02:00",
-        "failure": {
-          "job": "test",
-          "failed_step": "Test"
-        },
-        "status": "RESOLVED_BY_LATER_SUCCESS",
-        "campaign_sequence_effect": "NONE"
-      },
-      {
-        "message_id": "1a0ee6c8e6dc9d5b",
-        "thread_id": "1a0ee6c8e6dc9d5b",
-        "commit_sha": "521e45d0d6552a63287d22ae0f6c1ba6f3bececf",
-        "workflow_run_id": 36612078700,
-        "workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/36612078700",
-        "observed_at": "2026-09-29T20:28:06+02:00",
-        "failure": {
-          "job": "test",
-          "failed_step": "Test"
-        },
-        "status": "RESOLVED_BY_LATER_SUCCESS",
+        "action_type": "HAINAN_AIRLINES_HU7803_SCHEDULE_CHANGE_REVIEW",
+        "message_id": "1a0f15321c19129f",
+        "thread_id": "1a0f15321c19129f",
+        "sender": "\"海南航空不正常航班系统通知\" <irr-service@hnair.com>",
+        "subject": "来自海南航空的邮件/Mail From Hainan Airlines",
+        "observed_at": "2026-09-30T09:52:39.000+02:00",
+        "flight": "HU7803",
+        "travel_date": "2026-10-13",
+        "route": "Beijing Capital International Airport to Guangzhou Baiyun International Airport",
+        "old_departure_local": "2026-10-13T09:30:00+08:00",
+        "old_arrival_local": "2026-10-13T12:50:00+08:00",
+        "new_departure_local_visible_in_preview": "2026-10-13T09:30:00+08:00",
+        "new_arrival_local": "NOT_AVAILABLE_FROM_CONNECTOR_PREVIEW",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "manual_action": "Vérifier l’horaire révisé complet dans l’email Hainan ou dans l’application/site officiel, puis le rapprocher de l’avis Mytrip annonçant l’annulation de HU7803 avant de choisir remboursement ou maintien du trajet.",
         "campaign_sequence_effect": "NONE"
       }
     ],
-    "github_recovery_evidence": {
-      "repository": "yanx2014/Bank_Job_Reaseach",
-      "branch": "phase5-playwright-acceptance-gates",
-      "newest_successful_commit_sha": "101caef426c01fdac3e653a174c09fe527312321",
-      "newest_successful_workflow_run_id": 36612424381,
-      "newest_successful_workflow_run_url": "https://github.com/yanx2014/Bank_Job_Reaseach/actions/runs/36612424381",
-      "conclusion": "success",
-      "passing_jobs": [
-        "test",
-        "browser-smoke",
-        "mcp-smoke",
-        "auth-dependencies-smoke"
-      ],
-      "observed_at_utc": "2026-09-29T18:30:40Z"
-    },
-    "manual_action": "Aucune action requise pour ces deux alertes : des exécutions ultérieures confirment que tous les jobs Phase 5 passent.",
     "automatic_links_clicked": false,
     "replies_sent": 0,
     "campaign_sequence_effect": "NONE",
-    "notification_status": "PREPARED_FOR_CHATGPT_STATUS_UPDATE",
-    "notification_prepared_at": "2026-09-29T21:26:24.000+02:00"
+    "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+    "notification_prepared_at": "2026-09-30T10:15:46+02:00"
   },
-  "last_updated_at": "2026-09-30T09:11:34+02:00",
+  "last_updated_at": "2026-09-30T10:15:46+02:00",
   "email_followup_daily_totals": {
     "2026-09-21": {
       "batch_id": "EMAIL_FOLLOWUPS_20260921_1230",
@@ -65489,7 +65548,7 @@
     "prospect_sequences_advanced": 0
   },
   "outlook_recipient_guard_last": {
-    "checked_at": "2026-09-30T09:11:34+02:00",
+    "checked_at": "2026-09-30T10:15:46+02:00",
     "policy_key": "FOLLOWUP_EXTERNAL_RECIPIENT_GUARD_2026_09_21",
     "incident_key": "OUTLOOK_SELF_RECIPIENT_INCIDENT_2026_09_21",
     "quarantined_self_recipient_messages": 21,
@@ -66162,25 +66221,26 @@
   },
   "gmail_delta_classification_last": {
     "automation": "CLASSER_OUTLOOK_CAMPAGNE",
-    "run_at": "2026-09-30T09:11:34+02:00",
-    "gmail_messages_after_cursor": 2,
+    "run_at": "2026-09-30T10:15:46+02:00",
+    "gmail_messages_after_cursor": 3,
     "campaign_related_messages_after_cursor": 0,
-    "outside_campaign_messages": 2,
+    "outside_campaign_messages": 3,
     "outside_campaign_message_ids": [
-      "1a0f123b76649afa",
-      "1a0f10da6c7809fb"
+      "1a0f1549d6f6aef0",
+      "1a0f15321c19129f",
+      "1a0f133a795ca08a"
     ],
     "outside_campaign_details": [
       {
-        "message_id": "1a0f123b76649afa",
-        "thread_id": "1a0f123b76649afa",
-        "history_id": "9201366",
-        "observed_at": "2026-09-30T09:07:24.000+02:00",
-        "sender": "Malt <hello@malt.com>",
+        "message_id": "1a0f1549d6f6aef0",
+        "thread_id": "1a0f1549d6f6aef0",
+        "history_id": "9201617",
+        "observed_at": "2026-09-30T09:59:06.000+02:00",
+        "sender": "E2Language <hello@e2language.com>",
         "recipient": "yannebrou@gmail.com",
-        "subject": "Nous avons sélectionné des profils pour vous, Yann Emmanuel",
+        "subject": "Only 6 hours left: 25% OFF with PEAK25",
         "classification": "HORS_CAMPAGNE",
-        "secondary_classification": "OUTSIDE_CAMPAIGN_PLATFORM_MARKETING",
+        "secondary_classification": "OUTSIDE_CAMPAIGN_EDUCATIONAL_MARKETING",
         "provider_labels": [
           "UNREAD",
           "CATEGORY_UPDATES",
@@ -66188,18 +66248,35 @@
         ]
       },
       {
-        "message_id": "1a0f10da6c7809fb",
-        "thread_id": "1a0f10da6c7809fb",
-        "history_id": "9201296",
-        "observed_at": "2026-09-30T08:43:11.000+02:00",
-        "sender": "Alexandre Roth <contact@alexandreroth.com>",
-        "recipient": "Yann emmanuel <yannebrou@gmail.com>",
-        "subject": "Parlez-vous le banquier ?",
+        "message_id": "1a0f15321c19129f",
+        "thread_id": "1a0f15321c19129f",
+        "history_id": "9201540",
+        "observed_at": "2026-09-30T09:52:39.000+02:00",
+        "sender": "\"海南航空不正常航班系统通知\" <irr-service@hnair.com>",
+        "recipient": "\"YANNEBROU@GMAIL.COM\" <YANNEBROU@gmail.com>",
+        "subject": "来自海南航空的邮件/Mail From Hainan Airlines",
         "classification": "HORS_CAMPAGNE",
-        "secondary_classification": "OUTSIDE_CAMPAIGN_FINANCIAL_NEWSLETTER",
+        "secondary_classification": "OUTSIDE_CAMPAIGN_TRAVEL_CHANGE_MANUAL_ATTENTION",
         "provider_labels": [
           "UNREAD",
+          "IMPORTANT",
           "CATEGORY_UPDATES",
+          "INBOX"
+        ]
+      },
+      {
+        "message_id": "1a0f133a795ca08a",
+        "thread_id": "1a0f133a795ca08a",
+        "history_id": "9201472",
+        "observed_at": "2026-09-30T09:24:49.000+02:00",
+        "sender": "Journal du Net <actualite@ga.journaldunet.com>",
+        "recipient": "yannebrou@gmail.com",
+        "subject": "Darkweb épisode 3, IPO Anthropic, Brian O'Kelley & Apostra, ChatGPT Ads & consommateur, SEO / GEO...",
+        "classification": "HORS_CAMPAGNE",
+        "secondary_classification": "OUTSIDE_CAMPAIGN_INDUSTRY_NEWSLETTER",
+        "provider_labels": [
+          "CATEGORY_PROMOTIONS",
+          "UNREAD",
           "INBOX"
         ]
       }
@@ -66209,19 +66286,21 @@
     "sent_manual_request_candidates": 0,
     "outlook_incoming_messages_after_cursor": 0,
     "outlook_sent_messages_after_cursor": 0,
-    "classifications_created": 2,
+    "classifications_created": 3,
     "actions_queued": 0,
     "external_action_taken": false,
-    "cursor_basis": "AFTER_PREVIOUS_CHECK_2026-09-30T08:30:55+02:00",
-    "latest_processed_message_id": "1a0f123b76649afa",
-    "latest_processed_message_at": "2026-09-30T09:07:24.000+02:00",
-    "latest_processed_history_id": "9201366",
-    "provider_rows_returned": 4,
+    "cursor_basis": "AFTER_PREVIOUS_CHECK_2026-09-30T09:11:34+02:00",
+    "latest_processed_message_id": "1a0f1549d6f6aef0",
+    "latest_processed_message_at": "2026-09-30T09:59:06.000+02:00",
+    "latest_processed_history_id": "9201617",
+    "provider_rows_returned": 5,
     "duplicate_already_processed_rows_ignored": 2,
     "cross_box_duplicate_pairs": [],
-    "manual_actions_admissible": 0,
-    "manual_attention_message_ids": [],
-    "result": "TWO_NEW_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN_NO_ACTION_QUEUED_NO_SEND"
+    "manual_actions_admissible": 1,
+    "manual_attention_message_ids": [
+      "1a0f15321c19129f"
+    ],
+    "result": "THREE_NEW_GMAIL_MESSAGES_OUTSIDE_CAMPAIGN_ONE_TRAVEL_CHANGE_MANUAL_ATTENTION_NO_ACTION_QUEUED_NO_SEND"
   },
   "outlook_manual_attention_last": {
     "classification": "HORS_CAMPAGNE",
@@ -67900,6 +67979,37 @@
       "campaign_sequence_effect": "NONE",
       "notification_status": "PREPARED_FOR_CHATGPT_STATUS_UPDATE",
       "notification_prepared_at": "2026-09-29T21:26:24.000+02:00"
+    },
+    {
+      "classification": "HORS_CAMPAGNE",
+      "secondary_classification": "TRAVEL_CHANGE_MANUAL_ATTENTION",
+      "classified_at": "2026-09-30T10:15:46+02:00",
+      "action_count": 1,
+      "actions": [
+        {
+          "action_type": "HAINAN_AIRLINES_HU7803_SCHEDULE_CHANGE_REVIEW",
+          "message_id": "1a0f15321c19129f",
+          "thread_id": "1a0f15321c19129f",
+          "sender": "\"海南航空不正常航班系统通知\" <irr-service@hnair.com>",
+          "subject": "来自海南航空的邮件/Mail From Hainan Airlines",
+          "observed_at": "2026-09-30T09:52:39.000+02:00",
+          "flight": "HU7803",
+          "travel_date": "2026-10-13",
+          "route": "Beijing Capital International Airport to Guangzhou Baiyun International Airport",
+          "old_departure_local": "2026-10-13T09:30:00+08:00",
+          "old_arrival_local": "2026-10-13T12:50:00+08:00",
+          "new_departure_local_visible_in_preview": "2026-10-13T09:30:00+08:00",
+          "new_arrival_local": "NOT_AVAILABLE_FROM_CONNECTOR_PREVIEW",
+          "status": "MANUAL_REVIEW_REQUIRED",
+          "manual_action": "Vérifier l’horaire révisé complet dans l’email Hainan ou dans l’application/site officiel, puis le rapprocher de l’avis Mytrip annonçant l’annulation de HU7803 avant de choisir remboursement ou maintien du trajet.",
+          "campaign_sequence_effect": "NONE"
+        }
+      ],
+      "automatic_links_clicked": false,
+      "replies_sent": 0,
+      "campaign_sequence_effect": "NONE",
+      "notification_status": "PREPARED_FOR_CHATGPT_RESPONSE_NOT_ASSUMED_RECEIVED",
+      "notification_prepared_at": "2026-09-30T10:15:46+02:00"
     }
   ],
   "daily_closure_2026_09_29": {
