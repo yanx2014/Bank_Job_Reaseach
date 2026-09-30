@@ -19,6 +19,7 @@ class WorkdayCdpqAcceptanceConfigurationTests(unittest.TestCase):
     def test_repository_pilot_configuration_is_exact_and_non_secret(self) -> None:
         root = Path(__file__).resolve().parents[1]
         pilot = load_pilot(root / "config" / "workday_pilots.json")
+        self.assertEqual(pilot.employer, "La Caisse")
         self.assertEqual(pilot.exact_origin, EXPECTED_ORIGIN)
         self.assertEqual(pilot.job_requisition_id, EXPECTED_REQUISITION)
         self.assertEqual(pilot.job_title, EXPECTED_TITLE)
