@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-09-30T12:53:46+02:00",
-  "reconciliation_status": "FULL_500_BANK_ID_PROVIDER_DELTAS_COMPLETE_NO_ELIGIBLE_DUE_ACTION",
+  "as_of": "2026-09-30T14:25:21+02:00",
+  "reconciliation_status": "FULL_500_BANK_ID_PROVIDER_DELTAS_COMPLETE_FINAL_BATCH_NO_ELIGIBLE_DUE_ACTION",
   "linkedin": {
     "due_fu1": [
       {
@@ -5950,8 +5950,8 @@
     "persisted_sent_confirmed_count": 227,
     "persisted_overdue_deferred_count": 0,
     "unresolved_count": 0,
-    "reconciliation_status": "NO_ELIGIBLE_DUE_ACTION_AFTER_PROVIDER_DELTA_REVALIDATION",
-    "next_authorized_batch": "2026-09-30T14:30:00+02:00",
+    "reconciliation_status": "FULL_500_BANK_ID_PROVIDER_DELTAS_COMPLETE_NO_ELIGIBLE_DUE_ACTION",
+    "next_authorized_batch": null,
     "reply_events": [
       {
         "contact_id": "BANK-042",
@@ -7089,17 +7089,17 @@
       "state_commit_sha": "e34d8be92d25761b379ef1c5e0888e0506ec0fa8"
     },
     "last_incremental_reconciliation": {
-      "checked_at": "2026-09-30T12:53:46+02:00",
-      "gmail_inbox_new": 4,
+      "checked_at": "2026-09-30T14:25:21+02:00",
+      "gmail_inbox_new": 1,
       "gmail_sent_new": 0,
       "outlook_inbox_new": 1,
       "outlook_sent_new": 0,
       "campaign_related_new": 0,
-      "outside_campaign_new": 5,
-      "cross_box_duplicate_pairs": 1,
+      "outside_campaign_new": 2,
+      "cross_box_duplicate_pairs": 0,
       "eligible_due_actions": 0,
       "external_messages_sent": 0,
-      "result": "ELIGIBLE_STOCK_EXHAUSTED_NO_SEND"
+      "result": "FINAL_ELIGIBLE_STOCK_EXHAUSTED_NO_SEND"
     },
     "batch_0830_2026_09_30": {
       "batch_id": "EMAIL_FOLLOWUPS_20260930_0830",
@@ -7173,6 +7173,34 @@
       "orphan_reserved_locks": 0,
       "duplicate_active_action_keys": 0,
       "next_authorized_batch": "2026-09-30T14:30:00+02:00"
+    },
+    "batch_1430_2026_09_30": {
+      "batch_id": "EMAIL_FOLLOWUPS_20260930_FINAL_1430",
+      "checked_at": "2026-09-30T14:25:21+02:00",
+      "status": "COMPLETED_ELIGIBLE_STOCK_EXHAUSTED_NO_SEND",
+      "eligible_due_actions": 0,
+      "reserved": 0,
+      "sent_confirmed": 0,
+      "gmail_confirmed": 0,
+      "outlook_confirmed": 0,
+      "functional_outreach_confirmed": 0,
+      "courtesy_outside_quota_confirmed": 0,
+      "daily_capacity_remaining": 100,
+      "outlook_blocked_actions": 95,
+      "recipient_self_address_guard_actions": 21,
+      "outlook_reply_routing_incident_actions": 74,
+      "linkedin_thread_inaccessible": 2,
+      "refusal_recipient_mismatch_review_required": 1,
+      "orphan_reserved_locks": 0,
+      "duplicate_active_action_keys": 0,
+      "next_authorized_batch": null,
+      "final_campaign_day": true,
+      "gmail_outside_campaign_message_ids": [
+        "1a0f22fde564cd26"
+      ],
+      "outlook_outside_campaign_message_ids": [
+        "AQMkADAwATM3ZmYBLTgxZGUtOGVmZS0wMAItMDAKAEYAAAN_a3C3nA4MQp3cOS7wcPvlBwAKgGIAO5KxSIw3Hyrzl9l0AAACAQwAAAAKgGIAO5KxSIw3Hyrzl9l0AAIEtQkVAAAA"
+      ]
     }
   },
   "daily_closure_2026_09_26": {
