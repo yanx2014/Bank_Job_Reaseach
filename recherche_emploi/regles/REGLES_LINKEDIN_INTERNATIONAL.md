@@ -1,6 +1,6 @@
 # Règles LinkedIn internationales / International LinkedIn rules
 
-Validation : 29 septembre 2026  
+Validation : 30 septembre 2026  
 Propriétaire : Yann-Emmanuel BROU
 
 ## Périmètre canonique / Canonical scope
@@ -16,15 +16,35 @@ La configuration exploitable par l’automatisation est dans `../config/linkedin
 | Date | La semaine dernière | Past week |
 | Expérience | Premier emploi | Entry level |
 | Type de contrat | Temps plein + Contrat | Full-time + Contract |
-| Secteurs | Services financiers + Services bancaires + Banques d’investissement | Financial Services + Banking + Investment Banking |
-| Taille de l’entreprise | 501 employés minimum | Minimum 501 employees |
+| Secteurs | Dans la chaîne V2 uniquement ; aucun filtre graphique de secteur | In the V2 string only; no native industry filter |
+| Taille de l’entreprise | 501 employés minimum, imposé par V2 puis vérifié avant candidature | Minimum 501 employees, required by V2 then verified before application |
+| Candidature simplifiée | Désactivée par défaut | Disabled by default |
 | Pays | France, Royaume-Uni, États-Unis, Luxembourg, Suisse | France, United Kingdom, United States, Luxembourg, Switzerland |
 
 Une seule alerte doit exister par pays, soit cinq alertes au total.
 
 ## Filtres LinkedIn V1
 
-La V1 est la méthode normale. Elle utilise les filtres natifs LinkedIn Jobs pour appliquer exactement tous les critères du tableau ci-dessus, y compris la distance de 25 km et les tranches de taille d’entreprise correspondant à 501 employés ou plus : 501–1 000, 1 001–5 000, 5 001–10 000 et 10 001 employés ou plus.
+La V1 utilise uniquement les filtres natifs LinkedIn Jobs suivants :
+
+- type de résultats : **Emplois** ;
+- date : **La semaine passée** ;
+- niveau d’expérience : **Premier emploi** ;
+- types d’emploi : **Temps plein** et **Contrat**.
+
+Ne pas activer les filtres graphiques de secteur, notamment **Finance**, **Services bancaires**, **Services d’investissement**, **Fintech** ou **Capital-investissement**. Les secteurs restent exclusivement dans la chaîne V2.
+
+Le filtre **Candidature simplifiée** est désactivé par défaut et ne fait pas partie de la configuration canonique enregistrée dans GitHub.
+
+## Chaîne de recherche V2
+
+Toujours utiliser cette chaîne exacte en plus des filtres V1 :
+
+> analyst contrat ou Temps plein ou CDI ou CDD au sein d'entreprise de 501 employés ou plus publié au cours de la semaine écoulée secteur service financiers ou banques d'investissement ou banques
+
+La chaîne commence par **analyst**, car le filtre V1 ajoute déjà **Premier emploi**. Cela évite le début dupliqué et incorrect « premier emploi Premier empli analyst ».
+
+La taille minimale de 501 employés et les secteurs présents dans V2 restent des critères obligatoires à vérifier sur chaque offre : la recherche sémantique LinkedIn n’est pas un filtre dur.
 
 ## Compatibilité de l’offre fournie par LinkedIn
 
