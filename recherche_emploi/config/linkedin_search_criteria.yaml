@@ -1,5 +1,5 @@
-version: 6
-updated_at: "2026-09-29"
+version: 7
+updated_at: "2026-09-30"
 owner: "Yann-Emmanuel BROU"
 scope: "international_linkedin_job_search"
 
@@ -49,6 +49,8 @@ search:
       linkedin_code: "45"
       fr: "Banques d’investissement"
       en: "Investment Banking"
+  industries_native_filter_enabled: false
+  easy_apply_filter_default: false
   distance_km: 25
   company_size:
     minimum_employees: 501
@@ -70,7 +72,13 @@ search:
 search_versions:
   v1:
     mode: "native_linkedin_filters"
-    rule: "Use the native LinkedIn Jobs filters defined in search whenever every filter can be applied exactly, including company-size ranges representing at least 501 employees."
+    rule: "Apply only the native filters for result type, past week, entry level, full-time and contract. Do not enable native industry filters. Do not enable Easy Apply by default."
+  v2:
+    mode: "semantic_search_string"
+    language: "fr"
+    query: "analyst contrat ou Temps plein ou CDI ou CDD au sein d'entreprise de 501 employés ou plus publié au cours de la semaine écoulée secteur service financiers ou banques d'investissement ou banques"
+    combination_rule: "Always use this exact V2 string in addition to the V1 native filters."
+    rationale: "V1 already adds Premier emploi. V2 starts with analyst to prevent the duplicated beginning premier emploi Premier empli analyst."
 countries:
   - code: "FR"
     fr: "France"
