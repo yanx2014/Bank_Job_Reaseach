@@ -225,6 +225,38 @@ class OnePasswordTests(unittest.TestCase):
         self.assertIn("--generate-password=letters,digits,symbols,32", edit)
         self.assertNotIn("test-only-password", str(edit))
 
+    def test_counts_provisional_login_by_title_without_reading_fields(self) -> None:
+        commands: list[list[str]] = []
+
+        def runner(command, **kwargs):
+            del kwargs
+            commands.append(command)
+            payload = [
+                {"id": "item-cdpq", "title": "CDPQ Workday"},
+                {"id": "item-other", "title": "Other ATS"},
+            ]
+            return type(
+                "Result",
+                (),
+                {"returncode": 0, "stdout": json.dumps(payload)},
+            )()
+
+        injector = OnePasswordCliInjector(runner=runner)
+        with patch("shutil.which", return_value="/usr/bin/op"), patch.dict(
+            os.environ, {"OP_SERVICE_ACCOUNT_TOKEN": "test-only-token"}
+        ):
+            count = injector.count_login_items_by_alias(
+                "op://Job Applications/CDPQ Workday"
+            )
+
+        self.assertEqual(count, 1)
+        self.assertEqual(commands[0][:3], ["op", "item", "list"])
+        flattened = " ".join(part for command in commands for part in command)
+        self.assertNotIn("item get", flattened)
+        self.assertNotIn("--reveal", flattened)
+        self.assertNotIn("password", flattened.casefold())
+        self.assertNotIn("username", flattened.casefold())
+
     def test_exact_origin_lookup_reads_metadata_without_secret_fields(self) -> None:
         commands: list[list[str]] = []
 
