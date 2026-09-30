@@ -39,6 +39,7 @@ EXPECTED_STAGES = (
 
 @dataclass(frozen=True, slots=True)
 class Pilot:
+    employer: str
     exact_origin: str
     job_path: str
     job_requisition_id: str
@@ -64,6 +65,7 @@ def load_pilot(path: str | Path) -> Pilot:
         raise ValueError("the CDPQ R04871 pilot configuration must be unique")
     item = matches[0]
     pilot = Pilot(
+        employer=str(item["employer"]),
         exact_origin=str(item["exact_origin"]),
         job_path=str(item["job_path"]),
         job_requisition_id=str(item["job_requisition_id"]),
@@ -71,6 +73,8 @@ def load_pilot(path: str | Path) -> Pilot:
         approved_entry_mode=str(item["approved_entry_mode"]),
         workflow_stages=tuple(str(stage) for stage in item["workflow_stages"]),
     )
+    if pilot.employer != "La Caisse":
+        raise ValueError("the CDPQ pilot employer does not match the approved offer")
     if pilot.job_title != EXPECTED_TITLE:
         raise ValueError("the CDPQ pilot title does not match the approved offer")
     if pilot.approved_entry_mode != "Apply Manually":
