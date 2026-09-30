@@ -8,6 +8,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from enum import StrEnum
 from typing import Any
+from uuid import uuid4
 from urllib.parse import urlparse
 
 from .contracts import GeneratedCredentialSink, SecretInputSink
@@ -201,6 +202,49 @@ class OnePasswordCliInjector:
             and str(entry.get("title", "")).strip() == item
         )
 
+    def probe_write_and_archive(
+        self,
+        *,
+        vault: str = "Job Applications",
+    ) -> str:
+        """Create and archive a uniquely named test Login without exposing its fields."""
+        self._ensure_ready()
+        allowed_vault = self.allowed_alias_prefix.removeprefix("op://").rstrip("/")
+        if vault != allowed_vault:
+            raise OnePasswordError("write probe is restricted to the dedicated vault")
+        title = f"ATS Automation Write Probe {uuid4().hex}"
+        try:
+            self._run_command_quiet(
+                [
+                    "op",
+                    "item",
+                    "create",
+                    "--category=Login",
+                    f"--title={title}",
+                    f"--vault={vault}",
+                    "username=permission-probe@example.invalid",
+                    "--generate-password=letters,digits,symbols,32",
+                ],
+                failure="1Password write probe could not create a temporary Login",
+            )
+        except OnePasswordError:
+            return "create_failed"
+        try:
+            self._run_command_quiet(
+                [
+                    "op",
+                    "item",
+                    "delete",
+                    title,
+                    f"--vault={vault}",
+                    "--archive",
+                ],
+                failure="1Password write probe could not archive its temporary Login",
+            )
+        except OnePasswordError:
+            return "archive_failed"
+        return "passed"
+
     def create_and_inject(
         self,
         *,
@@ -356,6 +400,28 @@ class OnePasswordCliInjector:
             result = self._runner(
                 command,
                 capture_output=True,
+                text=True,
+                timeout=self.command_timeout_seconds,
+                check=False,
+                env=process_environment,
+            )
+        except (OSError, subprocess.SubprocessError) as exc:
+            raise OnePasswordError("1Password CLI invocation failed") from exc
+        if result.returncode != 0:
+            raise OnePasswordError(failure)
+        return result
+
+    def _run_command_quiet(self, command: list[str], *, failure: str) -> Any:
+        token = self._service_token()
+        if not token:
+            raise OnePasswordError("1Password service-account token is unavailable")
+        process_environment = dict(os.environ)
+        process_environment[self.service_account_env] = token
+        try:
+            result = self._runner(
+                command,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.PIPE,
                 text=True,
                 timeout=self.command_timeout_seconds,
                 check=False,
