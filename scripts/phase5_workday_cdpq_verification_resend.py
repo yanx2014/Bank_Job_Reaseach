@@ -103,22 +103,27 @@ def _challenge_present(page) -> bool:
     )
 
 
-def _unique_interactive(page, labels: tuple[str, ...]):
+def _unique_interactive(
+    scope,
+    labels: tuple[str, ...],
+    *,
+    missing_category: str = "interactive_control_missing",
+    ambiguous_category: str = "interactive_control_ambiguous",
+):
+    """Return the only visible matching control inside an explicit page region."""
     matches = []
     for role in ("button", "link"):
         for label in labels:
-            locator = page.get_by_role(role, name=label, exact=True)
+            locator = scope.get_by_role(role, name=label, exact=True)
             try:
-                if locator.count() == 1 and locator.is_visible():
-                    matches.append(locator)
-                elif locator.count() > 1:
-                    raise ResendGateError("interactive_control_ambiguous")
-            except ResendGateError:
-                raise
+                for index in range(locator.count()):
+                    candidate = locator.nth(index)
+                    if candidate.is_visible():
+                        matches.append(candidate)
             except Exception:
                 continue
     if len(matches) != 1:
-        category = "interactive_control_missing" if not matches else "interactive_control_ambiguous"
+        category = missing_category if not matches else ambiguous_category
         raise ResendGateError(category)
     return matches[0]
 
@@ -224,13 +229,29 @@ def run_resend(repo_root: Path) -> dict[str, object]:
         page = runtime.active_native_page()
         checks: dict[str, str] = {}
         _open_create_account_page(page, pilot, checks)
-        sign_in = _unique_interactive(page, ("Sign In", "Se connecter"))
+        application_main = page.get_by_role("main")
+        if application_main.count() != 1 or not application_main.is_visible():
+            raise ResendGateError("application_main_missing")
+
+        sign_in = _unique_interactive(
+            application_main,
+            ("Sign In", "Se connecter"),
+            missing_category="create_account_sign_in_control_missing",
+            ambiguous_category="create_account_sign_in_control_ambiguous",
+        )
         sign_in.click()
-        page.get_by_role("heading", name="Sign In", exact=True).wait_for(state="visible")
+        application_main.get_by_role(
+            "heading", name="Sign In", exact=True
+        ).wait_for(state="visible")
         assert_exact_origin(page.url, pilot.exact_origin)
 
         injector.inject(lookup.credential_alias, WorkdaySignInSink(page, pilot.exact_origin))
-        submit = _unique_interactive(page, ("Sign In", "Se connecter"))
+        submit = _unique_interactive(
+            application_main,
+            ("Sign In", "Se connecter"),
+            missing_category="sign_in_submit_control_missing",
+            ambiguous_category="sign_in_submit_control_ambiguous",
+        )
         submit.click()
 
         deadline = time.monotonic() + WAIT_SECONDS
