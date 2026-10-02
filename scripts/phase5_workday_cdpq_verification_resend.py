@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 import time
@@ -14,7 +15,7 @@ from ats_automation.auth import (
 )
 from ats_automation.browser.playwright_runtime import PlaywrightRuntime
 from ats_automation.database import WorkflowDatabase
-from ats_automation.enums import AccountState
+from ats_automation.enums import AccountState, EventType
 
 try:
     from .phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
@@ -25,6 +26,7 @@ except ImportError:
 
 
 APPROVAL_PHRASE = "APPROVE CDPQ VERIFICATION EMAIL RESEND"
+JOB_KEY = "workday:cdpq:R04871"
 ACCOUNT_KEY = "workday:cdpq"
 REPORT_NAME = "phase5_workday_cdpq_verification_resend.json"
 WAIT_SECONDS = 45
@@ -176,6 +178,69 @@ def _write_report(path: Path, report: dict[str, object]) -> None:
     path.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
 
+def _load_completed_already_verified(
+    path: Path,
+    *,
+    exact_origin: str,
+    job_requisition_id: str,
+) -> dict[str, object] | None:
+    if not path.is_file():
+        return None
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        raise ResendGateError("previous_resend_report_unreadable") from exc
+    if payload.get("status") != "PASS" or payload.get("resolution") != "already_verified":
+        return None
+    if (
+        payload.get("exact_origin") != exact_origin
+        or payload.get("job_requisition_id") != job_requisition_id
+        or payload.get("resend_attempted") is not False
+        or payload.get("application_submitted") is not False
+    ):
+        raise ResendGateError("completed_resend_report_invalid")
+    return payload
+
+
+def _reconcile_already_verified(
+    database: WorkflowDatabase,
+    report: dict[str, object],
+) -> dict[str, object]:
+    account = database.get_account(ACCOUNT_KEY)
+    if account is None:
+        raise ResendGateError("account_metadata_missing")
+    if account.exact_origin != report["exact_origin"]:
+        raise ResendGateError("account_origin_changed")
+    if account.state not in {AccountState.SECURE_HANDOFF, AccountState.AUTHENTICATED}:
+        raise ResendGateError("account_state_not_reconcilable")
+
+    evidence_hash = hashlib.sha256(
+        (
+            f"{report['exact_origin']}\n"
+            f"{report['job_requisition_id']}\n"
+            "successful_exact_origin_sign_in"
+        ).encode()
+    ).hexdigest()
+    if account.state is AccountState.SECURE_HANDOFF:
+        database.update_account_state(ACCOUNT_KEY, AccountState.AUTHENTICATED)
+        database.record_job_event(
+            JOB_KEY,
+            EventType.VERIFICATION_COMPLETED,
+            {
+                "account_key": ACCOUNT_KEY,
+                "method": "successful_exact_origin_sign_in",
+                "evidence_hash": evidence_hash,
+            },
+        )
+
+    reconciled = dict(report)
+    reconciled["checked_at_utc"] = datetime.now(UTC).isoformat()
+    reconciled["account_state_reconciled"] = True
+    reconciled["account_state"] = AccountState.AUTHENTICATED.value
+    reconciled["reconciliation_evidence_hash"] = evidence_hash
+    return reconciled
+
+
 def run_resend(repo_root: Path) -> dict[str, object]:
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     policy = AuthPolicy.from_file(repo_root / "config" / "auth_policy.json")
@@ -184,15 +249,32 @@ def run_resend(repo_root: Path) -> dict[str, object]:
         repo_root / "runtime" / "phase5_workday_cdpq_account_resolution.json",
         pilot.exact_origin,
     )
-    _assert_no_previous_attempt(report_path)
+    completed_report = _load_completed_already_verified(
+        report_path,
+        exact_origin=pilot.exact_origin,
+        job_requisition_id=pilot.job_requisition_id,
+    )
 
     database = WorkflowDatabase(repo_root / "runtime" / "ats_automation.db")
     database.initialize()
     account = database.get_account(ACCOUNT_KEY)
-    if account is None or account.state is not AccountState.SECURE_HANDOFF:
-        raise ResendGateError("account_state_not_awaiting_verification")
+    if account is None:
+        raise ResendGateError("account_metadata_missing")
     if account.exact_origin != pilot.exact_origin:
         raise ResendGateError("account_origin_changed")
+
+    if completed_report is not None:
+        print(
+            "Existing successful exact-origin sign-in detected; "
+            "reconciling the local account state only."
+        )
+        reconciled = _reconcile_already_verified(database, completed_report)
+        _write_report(report_path, reconciled)
+        return reconciled
+
+    _assert_no_previous_attempt(report_path)
+    if account.state is not AccountState.SECURE_HANDOFF:
+        raise ResendGateError("account_state_not_awaiting_verification")
 
     injector = OnePasswordCliInjector(
         allowed_alias_prefix=policy.credential_alias_prefix,
