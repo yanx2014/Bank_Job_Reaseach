@@ -22,6 +22,13 @@ Cette règle s'applique uniquement aux formulaires LinkedIn « Candidature simpl
 - Si un formulaire impose une autre formation ou ne permet pas de conserver uniquement l'ECE, enregistrer la candidature comme brouillon et signaler le blocage.
 - Ne jamais transformer la PCSI d'ESIGELEC en diplôme.
 
+## Déduplication par entreprise
+
+- Ne conserver qu'une seule candidature active par entreprise, même lorsque plusieurs postes sont disponibles.
+- Avant d'ouvrir un nouveau formulaire, vérifier les candidatures envoyées et les brouillons par nom d'entreprise.
+- Si l'entreprise a déjà une candidature active ou envoyée, ignorer les autres offres de cette entreprise.
+- Pour une nouvelle entreprise, retenir la première offre qui satisfait les critères et présente la meilleure adéquation disponible.
+
 ## Hygiène des onglets
 
 Pendant une session de candidature :
@@ -34,4 +41,5 @@ Pendant une session de candidature :
 
 ## Données sensibles
 
-Ne pas persister dans GitHub les réponses de santé, les secrets, les identifiants d'authentification ni les réponses personnelles propres à une candidature.
+- Ne jamais persister dans GitHub les mots de passe, codes, liens de vérification, cookies, jetons ou secrets d'authentification.
+- Les préférences de réponse personnelles ne peuvent être enregistrées que dans le dépôt privé et sur demande explicite du propriétaire.
