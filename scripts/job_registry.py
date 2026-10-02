@@ -6,8 +6,10 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import re
 import sys
+import tempfile
 import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
@@ -16,7 +18,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = REPO_ROOT / "data" / "job_application_registry.csv"
 JSON_PATH = REPO_ROOT / "data" / "job_application_registry.json"
-SCHEMA_VERSION = "1.0.0"
+SCHEMA_VERSION = "2.0.0"
 
 FIELDS = [
     "record_id", "canonical_key", "source", "source_job_id", "source_url",
@@ -28,8 +30,26 @@ FIELDS = [
     "external_application_url", "cv_used", "submitted_at_utc",
     "confirmation_evidence", "notes",
 ]
+LEGACY_FIELDS = FIELDS.copy()
+EXTENSIONS = {
+    "analysis_status": "imported", "decision_reason_code": "",
+    "criteria_version": "legacy", "native_match": "unknown",
+    "company_size_range": "", "company_size_evidence_url": "",
+    "employer_entity_key": "", "duplicate_of_key": "",
+    "location": "", "contract_type": "", "easy_apply": "unknown",
+    "last_seen_at_utc": "", "submitted_at_raw": "", "batch_id": "",
+    "search_page": "", "search_position": "", "job_content_hash": "",
+    "next_action": "", "verification_source": "", "reanalysis_reason": "",
+    "application_method": "unknown", "application_site": "",
+    "application_email": "", "application_url": "", "submitted_timezone": "",
+}
+FIELDS += list(EXTENSIONS)
 
 ENUMS = {
+    "analysis_status": {"observed", "imported", "completed", "needs_review"},
+    "native_match": {"low", "medium", "high", "unknown"},
+    "easy_apply": {"yes", "no", "unknown"},
+    "application_method": {"linkedin_easy_apply", "external_ats", "company_site", "email", "unknown"},
     "screening_status": {"eligible", "ineligible", "blocked", "out_of_scope"},
     "application_status": {
         "not_started", "form_in_progress", "awaiting_approval", "submitted",
@@ -71,6 +91,7 @@ def parse_bool(value: object) -> bool:
 
 
 def normalize_record(raw: dict[str, object]) -> dict[str, object]:
+    raw = {**EXTENSIONS, **raw}
     unknown = set(raw) - set(FIELDS)
     missing = set(FIELDS) - set(raw)
     if unknown or missing:
@@ -103,15 +124,20 @@ def normalize_record(raw: dict[str, object]) -> dict[str, object]:
     for field, allowed in ENUMS.items():
         if record[field] not in allowed:
             raise RegistryError(f"invalid {field}={record[field]!r}; expected one of {sorted(allowed)}")
-    if record["application_status"] == "submitted" and not record["submitted_at_utc"]:
-        raise RegistryError(f"submitted record {record['record_id']} requires submitted_at_utc")
+    if record["duplicate_of_key"] == record["canonical_key"]:
+        raise RegistryError("an offer cannot be a duplicate of itself")
+    if record["application_status"] == "submitted" and not (
+        record["submitted_at_utc"] or
+        (record["submitted_at_raw"] and record["confirmation_evidence"])
+    ):
+        raise RegistryError("submitted record needs an exact timestamp or raw tracker date with evidence")
     return record
 
 
 def load_csv() -> list[dict[str, object]]:
     with CSV_PATH.open(newline="", encoding="utf-8") as handle:
         reader = csv.DictReader(handle)
-        if reader.fieldnames != FIELDS:
+        if reader.fieldnames not in (FIELDS, LEGACY_FIELDS):
             raise RegistryError("CSV header does not match the registry schema")
         return [normalize_record(dict(row)) for row in reader]
 
@@ -139,14 +165,30 @@ def json_ready(record: dict[str, object]) -> dict[str, object]:
     return {field: record[field] for field in FIELDS}
 
 
+def atomic_text(path: Path, content: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, name = tempfile.mkstemp(prefix=path.name + ".", dir=path.parent)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="") as handle:
+            handle.write(content)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(name, path)
+    finally:
+        if os.path.exists(name):
+            os.unlink(name)
+
+
 def write_csv(records: list[dict[str, object]]) -> None:
-    with CSV_PATH.open("w", newline="", encoding="utf-8") as handle:
+    import io
+    with io.StringIO(newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=FIELDS, lineterminator="\n")
         writer.writeheader()
         for record in records:
             row = dict(record)
             row["internship_flag"] = str(record["internship_flag"]).lower()
             writer.writerow(row)
+        atomic_text(CSV_PATH, handle.getvalue())
 
 
 def write_json(records: list[dict[str, object]]) -> None:
@@ -156,12 +198,13 @@ def write_json(records: list[dict[str, object]]) -> None:
         "primary_key": "canonical_key",
         "records": [json_ready(record) for record in records],
     }
-    JSON_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    atomic_text(JSON_PATH, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
 
 
 def command_sync(_: argparse.Namespace) -> int:
     records = load_csv()
     assert_unique(records)
+    write_csv(records)
     write_json(records)
     print(f"Synchronized {len(records)} records to {JSON_PATH.relative_to(REPO_ROOT)}")
     return 0
@@ -180,15 +223,25 @@ def command_validate(_: argparse.Namespace) -> int:
     return 0
 
 
+def resume_action(record: dict[str, object]) -> str:
+    if record["application_status"] == "submitted":
+        return "BLOCK_ALREADY_SUBMITTED"
+    if record["duplicate_of_key"]:
+        return "SKIP_DUPLICATE"
+    if record["application_status"] in {"form_in_progress", "awaiting_approval"}:
+        return "RESUME_APPLICATION_NO_REANALYSIS"
+    if record["analysis_status"] == "needs_review":
+        return "RESOLVE_MISSING_EVIDENCE"
+    if record["analysis_status"] in {"completed", "imported"}:
+        return "SKIP_ALREADY_ANALYSED"
+    return "ANALYSE_OBSERVED"
+
+
 def command_check(args: argparse.Namespace) -> int:
     key = canonical_key(args.source, args.source_job_id or "", args.company or "", args.title or "", args.country or "")
     for record in load_csv():
         if record["canonical_key"] == key:
-            verdict = (
-                "BLOCK_ALREADY_SUBMITTED"
-                if record["application_status"] == "submitted"
-                else "MATCH_EXISTING"
-            )
+            verdict = resume_action(record)
             print(
                 f"{verdict} {key} | screening={record['screening_status']} | "
                 f"application={record['application_status']} | {record['company']} | {record['title']}"
@@ -211,8 +264,17 @@ def command_upsert(args: argparse.Namespace) -> int:
         action = "Inserted"
     else:
         old = records[existing_index]
+        record = normalize_record({**old, **raw})
         if old["application_status"] == "submitted" and record["application_status"] != "submitted":
             raise RegistryError("refusing to downgrade a submitted application")
+        if old["analysis_status"] in {"completed", "imported"} and (
+            old["screening_status"] != record["screening_status"] or
+            old["decision_reason"] != record["decision_reason"] or
+            old["last_reviewed_at_utc"] != record["last_reviewed_at_utc"]
+        ) and not record["reanalysis_reason"] and record["application_status"] != "submitted":
+            raise RegistryError("changing an existing analysis requires reanalysis_reason")
+        record["record_id"] = old["record_id"]
+        record["first_seen_date"] = old["first_seen_date"]
         records[existing_index] = record
         action = "Updated"
     assert_unique(records)

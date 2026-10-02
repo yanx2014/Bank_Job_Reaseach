@@ -4,14 +4,28 @@
   "title": "Job application registry",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "updated_at_utc", "primary_key", "records"],
+  "required": [
+    "schema_version",
+    "updated_at_utc",
+    "primary_key",
+    "records"
+  ],
   "properties": {
-    "schema_version": {"const": "1.0.0"},
-    "updated_at_utc": {"type": "string", "format": "date-time"},
-    "primary_key": {"const": "canonical_key"},
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "updated_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "primary_key": {
+      "const": "canonical_key"
+    },
     "records": {
       "type": "array",
-      "items": {"$ref": "#/$defs/record"}
+      "items": {
+        "$ref": "#/$defs/record"
+      }
     }
   },
   "$defs": {
@@ -19,46 +33,329 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
-        "record_id", "canonical_key", "source", "source_job_id", "source_url",
-        "company", "title", "country", "offer_language", "first_seen_date",
-        "last_reviewed_at_utc", "screening_status", "application_status",
-        "decision_reason", "internship_flag", "skill_match_count", "matched_skills",
-        "required_experience", "experience_gate", "mandatory_languages", "language_gate",
-        "work_authorization", "sponsorship_required", "ats_platform",
-        "external_application_url", "cv_used", "submitted_at_utc",
-        "confirmation_evidence", "notes"
+        "record_id",
+        "canonical_key",
+        "source",
+        "source_job_id",
+        "source_url",
+        "company",
+        "title",
+        "country",
+        "offer_language",
+        "first_seen_date",
+        "last_reviewed_at_utc",
+        "screening_status",
+        "application_status",
+        "decision_reason",
+        "internship_flag",
+        "skill_match_count",
+        "matched_skills",
+        "required_experience",
+        "experience_gate",
+        "mandatory_languages",
+        "language_gate",
+        "work_authorization",
+        "sponsorship_required",
+        "ats_platform",
+        "external_application_url",
+        "cv_used",
+        "submitted_at_utc",
+        "confirmation_evidence",
+        "notes",
+        "analysis_status",
+        "decision_reason_code",
+        "criteria_version",
+        "native_match",
+        "company_size_range",
+        "company_size_evidence_url",
+        "employer_entity_key",
+        "duplicate_of_key",
+        "location",
+        "contract_type",
+        "easy_apply",
+        "last_seen_at_utc",
+        "submitted_at_raw",
+        "batch_id",
+        "search_page",
+        "search_position",
+        "job_content_hash",
+        "next_action",
+        "verification_source",
+        "reanalysis_reason",
+        "application_method",
+        "application_site",
+        "application_email",
+        "application_url",
+        "submitted_timezone"
       ],
       "properties": {
-        "record_id": {"type": "string", "minLength": 1},
-        "canonical_key": {"type": "string", "pattern": "^([a-z0-9-]+:[A-Za-z0-9._-]+|fingerprint:[a-z0-9-]+\\|[a-z0-9-]+\\|[a-z0-9-]+)$"},
-        "source": {"type": "string", "minLength": 1},
-        "source_job_id": {"type": "string"},
-        "source_url": {"type": "string"},
-        "company": {"type": "string", "minLength": 1},
-        "title": {"type": "string", "minLength": 1},
-        "country": {"type": "string", "minLength": 1},
-        "offer_language": {"type": "string"},
-        "first_seen_date": {"type": "string", "format": "date"},
-        "last_reviewed_at_utc": {"type": "string", "format": "date-time"},
-        "screening_status": {"enum": ["eligible", "ineligible", "blocked", "out_of_scope"]},
-        "application_status": {"enum": ["not_started", "form_in_progress", "awaiting_approval", "submitted", "blocked", "skipped", "out_of_scope"]},
-        "decision_reason": {"type": "string"},
-        "internship_flag": {"type": "boolean"},
-        "skill_match_count": {"type": "integer", "minimum": 0},
-        "matched_skills": {"type": "string"},
-        "required_experience": {"type": "string"},
-        "experience_gate": {"enum": ["passed", "failed", "not_assessed"]},
-        "mandatory_languages": {"type": "string"},
-        "language_gate": {"enum": ["passed", "failed", "not_assessed"]},
-        "work_authorization": {"enum": ["authorized", "not_authorized", "unknown"]},
-        "sponsorship_required": {"enum": ["yes", "no", "unknown"]},
-        "ats_platform": {"type": "string"},
-        "external_application_url": {"type": "string"},
-        "cv_used": {"type": "string"},
-        "submitted_at_utc": {"type": "string"},
-        "confirmation_evidence": {"type": "string"},
-        "notes": {"type": "string"}
-      }
+        "record_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_key": {
+          "type": "string",
+          "pattern": "^([a-z0-9-]+:[A-Za-z0-9._-]+|fingerprint:[a-z0-9-]+\\|[a-z0-9-]+\\|[a-z0-9-]+)$"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_job_id": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "company": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "country": {
+          "type": "string",
+          "minLength": 1
+        },
+        "offer_language": {
+          "type": "string"
+        },
+        "first_seen_date": {
+          "anyOf": [
+            {
+              "const": ""
+            },
+            {
+              "type": "string",
+              "format": "date"
+            }
+          ]
+        },
+        "last_reviewed_at_utc": {
+          "anyOf": [
+            {
+              "const": ""
+            },
+            {
+              "type": "string",
+              "format": "date-time"
+            }
+          ]
+        },
+        "screening_status": {
+          "enum": [
+            "blocked",
+            "eligible",
+            "ineligible",
+            "out_of_scope"
+          ]
+        },
+        "application_status": {
+          "enum": [
+            "awaiting_approval",
+            "blocked",
+            "form_in_progress",
+            "not_started",
+            "out_of_scope",
+            "skipped",
+            "submitted"
+          ]
+        },
+        "decision_reason": {
+          "type": "string"
+        },
+        "internship_flag": {
+          "type": "boolean"
+        },
+        "skill_match_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "matched_skills": {
+          "type": "string"
+        },
+        "required_experience": {
+          "type": "string"
+        },
+        "experience_gate": {
+          "enum": [
+            "failed",
+            "not_assessed",
+            "passed"
+          ]
+        },
+        "mandatory_languages": {
+          "type": "string"
+        },
+        "language_gate": {
+          "enum": [
+            "failed",
+            "not_assessed",
+            "passed"
+          ]
+        },
+        "work_authorization": {
+          "enum": [
+            "authorized",
+            "not_authorized",
+            "unknown"
+          ]
+        },
+        "sponsorship_required": {
+          "enum": [
+            "no",
+            "unknown",
+            "yes"
+          ]
+        },
+        "ats_platform": {
+          "type": "string"
+        },
+        "external_application_url": {
+          "type": "string"
+        },
+        "cv_used": {
+          "type": "string"
+        },
+        "submitted_at_utc": {
+          "type": "string"
+        },
+        "confirmation_evidence": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "analysis_status": {
+          "enum": [
+            "completed",
+            "imported",
+            "needs_review",
+            "observed"
+          ]
+        },
+        "decision_reason_code": {
+          "type": "string"
+        },
+        "criteria_version": {
+          "type": "string"
+        },
+        "native_match": {
+          "enum": [
+            "high",
+            "low",
+            "medium",
+            "unknown"
+          ]
+        },
+        "company_size_range": {
+          "type": "string"
+        },
+        "company_size_evidence_url": {
+          "type": "string"
+        },
+        "employer_entity_key": {
+          "type": "string"
+        },
+        "duplicate_of_key": {
+          "type": "string"
+        },
+        "location": {
+          "type": "string"
+        },
+        "contract_type": {
+          "type": "string"
+        },
+        "easy_apply": {
+          "enum": [
+            "no",
+            "unknown",
+            "yes"
+          ]
+        },
+        "last_seen_at_utc": {
+          "type": "string"
+        },
+        "submitted_at_raw": {
+          "type": "string"
+        },
+        "batch_id": {
+          "type": "string"
+        },
+        "search_page": {
+          "type": "string"
+        },
+        "search_position": {
+          "type": "string"
+        },
+        "job_content_hash": {
+          "type": "string"
+        },
+        "next_action": {
+          "type": "string"
+        },
+        "verification_source": {
+          "type": "string"
+        },
+        "reanalysis_reason": {
+          "type": "string"
+        },
+        "application_method": {
+          "enum": [
+            "company_site",
+            "email",
+            "external_ats",
+            "linkedin_easy_apply",
+            "unknown"
+          ]
+        },
+        "application_site": {
+          "type": "string"
+        },
+        "application_email": {
+          "type": "string"
+        },
+        "application_url": {
+          "type": "string"
+        },
+        "submitted_timezone": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "application_status": {
+                "const": "submitted"
+              }
+            }
+          },
+          "then": {
+            "anyOf": [
+              {
+                "properties": {
+                  "submitted_at_utc": {
+                    "minLength": 1
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "submitted_at_raw": {
+                    "minLength": 1
+                  },
+                  "confirmation_evidence": {
+                    "minLength": 1
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
     }
   }
 }
