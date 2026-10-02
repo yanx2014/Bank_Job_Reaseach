@@ -11,6 +11,7 @@ Toute la veille, la qualification, les alertes, les CV, les lettres, les message
 Sources canoniques :
 
 - [règles de candidature](recherche_emploi/regles/REGLES_CANDIDATURES.md) ;
+- [règles de navigation Cloud Browser](recherche_emploi/regles/REGLES_NAVIGATION_CLOUD_BROWSER.md) ;
 - [règles de CV](recherche_emploi/regles/REGLES_CV.md) ;
 - [règles de lettre](recherche_emploi/regles/REGLES_LETTRES_MOTIVATION.md) ;
 - [règles du message pour une offre](recherche_emploi/regles/REGLES_MESSAGES_MOTIVATION_OFFRE.md) ;
