@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at_utc": "2026-10-02T18:40:18Z",
+  "updated_at_utc": "2026-10-02T18:41:11Z",
   "primary_key": "canonical_key",
   "records": [
     {
@@ -550,9 +550,9 @@
       "easy_apply": "yes",
       "last_seen_at_utc": "2026-10-02T18:30:53.390Z",
       "submitted_at_raw": "il y a 7 h",
-      "batch_id": "",
-      "search_page": "",
-      "search_position": "",
+      "batch_id": "FR-20261002-001",
+      "search_page": "1",
+      "search_position": "9",
       "job_content_hash": "",
       "next_action": "none_already_submitted",
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
@@ -614,7 +614,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4471343220/",
       "submitted_timezone": ""
@@ -670,7 +670,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4473737428/",
       "submitted_timezone": ""
@@ -726,7 +726,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4472699979/",
       "submitted_timezone": ""
@@ -782,7 +782,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4417386570/",
       "submitted_timezone": ""
@@ -838,7 +838,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4467710193/",
       "submitted_timezone": ""
@@ -894,7 +894,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4358891579/",
       "submitted_timezone": ""
@@ -950,7 +950,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4462934153/",
       "submitted_timezone": ""
@@ -1006,7 +1006,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4471391285/",
       "submitted_timezone": ""
@@ -1062,7 +1062,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4345319646/",
       "submitted_timezone": ""
@@ -1118,7 +1118,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4433947018/",
       "submitted_timezone": ""
@@ -1174,7 +1174,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4461692052/",
       "submitted_timezone": ""
@@ -1230,7 +1230,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4473102789/",
       "submitted_timezone": ""
@@ -1286,7 +1286,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4437796496/",
       "submitted_timezone": ""
@@ -1342,7 +1342,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4461773162/",
       "submitted_timezone": ""
@@ -1398,7 +1398,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4469729042/",
       "submitted_timezone": ""
@@ -1454,7 +1454,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4369486123/",
       "submitted_timezone": ""
@@ -1510,7 +1510,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4339008586/",
       "submitted_timezone": ""
@@ -1566,7 +1566,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4347762783/",
       "submitted_timezone": ""
@@ -1622,7 +1622,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4357880134/",
       "submitted_timezone": ""
@@ -1670,15 +1670,15 @@
       "easy_apply": "unknown",
       "last_seen_at_utc": "2026-10-02T18:30:53.390Z",
       "submitted_at_raw": "il y a 2 j",
-      "batch_id": "",
-      "search_page": "",
-      "search_position": "",
+      "batch_id": "FR-20261002-001",
+      "search_page": "1",
+      "search_position": "10",
       "job_content_hash": "",
       "next_action": "none_already_submitted",
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4467399556/",
       "submitted_timezone": ""
@@ -1734,7 +1734,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4453706092/",
       "submitted_timezone": ""
@@ -1790,7 +1790,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4473207059/",
       "submitted_timezone": ""
@@ -1846,7 +1846,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4418148540/",
       "submitted_timezone": ""
@@ -1902,7 +1902,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4471517057/",
       "submitted_timezone": ""
@@ -1958,7 +1958,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4469324626/",
       "submitted_timezone": ""
@@ -2014,7 +2014,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4468600180/",
       "submitted_timezone": ""
@@ -2070,7 +2070,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4469206198/",
       "submitted_timezone": ""
@@ -2126,7 +2126,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4154798197/",
       "submitted_timezone": ""
@@ -2182,7 +2182,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4406501366/",
       "submitted_timezone": ""
@@ -2238,7 +2238,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4407825219/",
       "submitted_timezone": ""
@@ -2294,7 +2294,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4398387151/",
       "submitted_timezone": ""
@@ -2350,7 +2350,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4405519174/",
       "submitted_timezone": ""
@@ -2406,7 +2406,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4407880502/",
       "submitted_timezone": ""
@@ -2462,7 +2462,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4405533733/",
       "submitted_timezone": ""
@@ -2518,7 +2518,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4407811835/",
       "submitted_timezone": ""
@@ -2574,7 +2574,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4384496456/",
       "submitted_timezone": ""
@@ -2630,7 +2630,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4388453775/",
       "submitted_timezone": ""
@@ -2686,7 +2686,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4359540573/",
       "submitted_timezone": ""
@@ -2742,7 +2742,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4370689167/",
       "submitted_timezone": ""
@@ -2798,7 +2798,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4388372845/",
       "submitted_timezone": ""
@@ -2854,7 +2854,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4378355514/",
       "submitted_timezone": ""
@@ -2910,7 +2910,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4373937647/",
       "submitted_timezone": ""
@@ -2966,7 +2966,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4378805220/",
       "submitted_timezone": ""
@@ -3022,7 +3022,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4391166242/",
       "submitted_timezone": ""
@@ -3078,7 +3078,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4372776733/",
       "submitted_timezone": ""
@@ -3134,7 +3134,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/3852113363/",
       "submitted_timezone": ""
@@ -3190,7 +3190,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4387942850/",
       "submitted_timezone": ""
@@ -3246,7 +3246,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4389073039/",
       "submitted_timezone": ""
@@ -3302,7 +3302,7 @@
       "verification_source": "LinkedIn jobs tracker: submitted, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4389065172/",
       "submitted_timezone": ""
@@ -3358,7 +3358,7 @@
       "verification_source": "LinkedIn jobs tracker: draft, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4472496302/",
       "submitted_timezone": ""
@@ -3414,7 +3414,7 @@
       "verification_source": "LinkedIn jobs tracker: draft, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4472729510/",
       "submitted_timezone": ""
@@ -3470,7 +3470,7 @@
       "verification_source": "LinkedIn jobs tracker: draft, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4471892747/",
       "submitted_timezone": ""
@@ -3526,7 +3526,7 @@
       "verification_source": "LinkedIn jobs tracker: draft, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4470300145/",
       "submitted_timezone": ""
@@ -3582,7 +3582,7 @@
       "verification_source": "LinkedIn jobs tracker: draft, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4466049637/",
       "submitted_timezone": ""
@@ -3638,7 +3638,7 @@
       "verification_source": "LinkedIn jobs tracker: draft, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4472706389/",
       "submitted_timezone": ""
@@ -3694,7 +3694,7 @@
       "verification_source": "LinkedIn jobs tracker: draft, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4383720254/",
       "submitted_timezone": ""
@@ -3750,7 +3750,7 @@
       "verification_source": "LinkedIn jobs tracker: draft, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4278331694/",
       "submitted_timezone": ""
@@ -3806,7 +3806,7 @@
       "verification_source": "LinkedIn jobs tracker: draft, observed 2026-10-02",
       "reanalysis_reason": "",
       "application_method": "unknown",
-      "application_site": "www.linkedin.com",
+      "application_site": "",
       "application_email": "",
       "application_url": "https://www.linkedin.com/jobs/view/4280164855/",
       "submitted_timezone": ""
