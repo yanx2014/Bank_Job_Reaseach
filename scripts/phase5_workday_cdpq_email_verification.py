@@ -89,6 +89,13 @@ class WorkdayVerificationMessageReader:
         self._graph_base_url = graph_base_url.rstrip("/")
         self._timeout_seconds = timeout_seconds
         self._access_token: str | None = None
+        self._last_scan_summary: dict[str, int] = {
+            "messages_checked": 0,
+            "allowed_sender": 0,
+            "authenticated_sender": 0,
+            "within_time_window": 0,
+            "subject_match": 0,
+        }
 
     def find_link(
         self,
@@ -96,9 +103,11 @@ class WorkdayVerificationMessageReader:
         requested_after: datetime,
         exact_origin: str,
     ) -> tuple[str, str, str]:
+        messages = self._message_metadata()
+        self._last_scan_summary = self._scan_summary(messages, requested_after)
         candidates = [
             message
-            for message in self._message_metadata()
+            for message in messages
             if self._matches_metadata(message, requested_after)
         ]
         if not candidates:
@@ -122,6 +131,9 @@ class WorkdayVerificationMessageReader:
     def authorize(self) -> None:
         if self._access_token is None:
             self._access_token = self._token_provider.acquire_token()
+
+    def safe_scan_summary(self) -> dict[str, int]:
+        return dict(self._last_scan_summary)
 
     def _request_json(self, url: str) -> dict[str, Any]:
         if self._access_token is None:
@@ -148,11 +160,11 @@ class WorkdayVerificationMessageReader:
             {
                 "$select": "id,subject,receivedDateTime,from,internetMessageHeaders",
                 "$orderby": "receivedDateTime desc",
-                "$top": "50",
+                "$top": "100",
             }
         )
         payload = self._request_json(
-            f"{self._graph_base_url}/me/mailFolders/inbox/messages?{query}"
+            f"{self._graph_base_url}/me/messages?{query}"
         )
         values = payload.get("value")
         if not isinstance(values, list):
@@ -169,6 +181,41 @@ class WorkdayVerificationMessageReader:
         if not isinstance(body, dict):
             raise VerificationGateError("verification_message_body_invalid")
         return str(body.get("content", ""))
+
+    @classmethod
+    def _scan_summary(
+        cls, messages: list[dict[str, Any]], requested_after: datetime
+    ) -> dict[str, int]:
+        summary = {
+            "messages_checked": len(messages),
+            "allowed_sender": 0,
+            "authenticated_sender": 0,
+            "within_time_window": 0,
+            "subject_match": 0,
+        }
+        for message in messages:
+            sender_domain = cls._sender_domain(message)
+            if not any(
+                sender_domain == allowed or sender_domain.endswith("." + allowed)
+                for allowed in ALLOWED_SENDER_DOMAINS
+            ):
+                continue
+            summary["allowed_sender"] += 1
+            if not cls._sender_authenticated(message):
+                continue
+            summary["authenticated_sender"] += 1
+            received = cls._parse_datetime(str(message.get("receivedDateTime", "")))
+            if (
+                received is None
+                or received < requested_after
+                or received > datetime.now(UTC) + timedelta(minutes=2)
+            ):
+                continue
+            summary["within_time_window"] += 1
+            subject = " ".join(str(message.get("subject", "")).casefold().split())
+            if any(marker in subject for marker in SUBJECT_MARKERS):
+                summary["subject_match"] += 1
+        return summary
 
     @classmethod
     def _matches_metadata(
@@ -408,7 +455,18 @@ def run_verification(repo_root: Path) -> dict[str, object]:
             )
             break
         except VerificationGateError as exc:
-            if str(exc) != "verification_message_pending" or time.monotonic() >= deadline:
+            if str(exc) != "verification_message_pending":
+                raise
+            if time.monotonic() >= deadline:
+                summary = reader.safe_scan_summary()
+                print(
+                    "Mailbox metadata scan (secret-free): "
+                    f"checked={summary['messages_checked']}, "
+                    f"allowed_sender={summary['allowed_sender']}, "
+                    f"authenticated_sender={summary['authenticated_sender']}, "
+                    f"within_time_window={summary['within_time_window']}, "
+                    f"subject_match={summary['subject_match']}."
+                )
                 raise
             pending_checks += 1
             print(
