@@ -174,6 +174,20 @@ Use the complete filter set below for each of the five country searches. Do not 
 - Record every screened offer immediately, including eligible, ineligible, blocked and out-of-scope decisions. Update the same record after each application-state change.
 - Run `python scripts/job_registry.py validate` before committing registry changes.
 
+## Clearwater Analytics LinkedIn mappings
+
+Verified on 2026-10-02 for the Implementation Associate application:
+
+- Notice period: `Available immediately`.
+- Legally permitted to work in France: `Yes`; proof of eligibility: `Yes`; sponsorship now or in the future: `No`.
+- Relatives employed at Clearwater Analytics: `No`; referred by a Clearwater Analytics employee: `No`.
+- Desired annual salary: Yann provided a range of EUR 42,000–47,000. The LinkedIn field accepted only one numeric value, so `45000` was submitted as the midpoint.
+- GDPR notice: accepted for this application.
+- Optional company-follow checkbox: disabled before submission.
+- Resume: corrected English reference CV, with TechNfirms agents described as designed rather than delivered or deployed.
+- Education: ECE only, September 2022 to June 2026, `Masters`, `Information Systems`.
+- Status: submitted successfully on 2026-10-02 at 10:51 UTC. LinkedIn displayed `Candidature envoyée à l’instant`.
+
 ## KPMG SuccessFactors mappings
 
 Verified on 2026-09-22 for KPMG Luxembourg application 1966:
