@@ -1,15 +1,38 @@
 {
   "session_id": "2026-10-02-fr-uk-easy-apply",
-  "country_order": ["France", "Royaume-Uni"],
+  "country_order": [
+    "France",
+    "Royaume-Uni"
+  ],
   "current_country": "France",
   "batch_size": 10,
   "batch_id": "FR-20261002-001",
   "criteria_version": "linkedin-v8-fr-easy-apply-2026-10-02",
-  "filters": {"past_days": 7, "experience": "entry_level", "contract_types": ["full_time", "contract"], "easy_apply_exception": true, "minimum_company_employees": 501},
+  "filters": {
+    "past_days": 7,
+    "experience": "entry_level",
+    "contract_types": [
+      "full_time",
+      "contract"
+    ],
+    "easy_apply_exception": true,
+    "minimum_company_employees": 501
+  },
   "search_page": 1,
-  "last_saved_position": 6,
-  "next_action": "Record Talan retail banking observation, then inspect Alteca Strasbourg; check IDs before every detail opening",
-  "tracker_reconciliation": {"submitted_counter": 54, "submitted_rows_captured": 51, "draft_counter": 10, "draft_rows_captured": 9, "complete": false},
-  "pending_offer_keys": ["linkedin:4243319595"],
-  "notes": "Search recommendations may not meet filters. France before UK. Save each decision to GitHub before opening the next new offer. This checkpoint is authoritative only when committed with the registry."
+  "last_saved_position": 7,
+  "next_action": "Continue France batch; check registry IDs first. Resolve pending offers without full reanalysis.",
+  "tracker_reconciliation": {
+    "submitted_counter": 54,
+    "submitted_rows_captured": 51,
+    "draft_counter": 10,
+    "draft_rows_captured": 9,
+    "complete": false
+  },
+  "pending_offer_keys": [
+    "linkedin:4243319595",
+    "linkedin:4471343099"
+  ],
+  "notes": "Search recommendations may not meet filters. France before UK. Save each decision to GitHub before opening the next new offer. This checkpoint is authoritative only when committed with the registry.",
+  "last_saved_key": "linkedin:4471343099",
+  "updated_at_utc": "2026-10-02T18:39:03.558231Z"
 }
