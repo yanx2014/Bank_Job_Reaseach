@@ -22,12 +22,13 @@ Cette règle s'applique uniquement aux formulaires LinkedIn « Candidature simpl
 - Si un formulaire impose une autre formation ou ne permet pas de conserver uniquement l'ECE, enregistrer la candidature comme brouillon et signaler le blocage.
 - Ne jamais transformer la PCSI d'ESIGELEC en diplôme.
 
-## Déduplication par entreprise
+## Plafond de candidatures par entité
 
-- Ne conserver qu'une seule candidature active par entreprise, même lorsque plusieurs postes sont disponibles.
-- Avant d'ouvrir un nouveau formulaire, vérifier les candidatures envoyées et les brouillons par nom d'entreprise.
-- Si l'entreprise a déjà une candidature active ou envoyée, ignorer les autres offres de cette entreprise.
-- Pour une nouvelle entreprise, retenir la première offre qui satisfait les critères et présente la meilleure adéquation disponible.
+- Autoriser au maximum deux candidatures actives ou envoyées par entité juridique d'un groupe d'entreprises.
+- Tenir un compteur séparé pour chaque entité distincte d'un même groupe.
+- Avant d'ouvrir un nouveau formulaire, vérifier les candidatures envoyées et les brouillons par nom d'entité.
+- Si l'entité a déjà deux candidatures actives ou envoyées, ignorer ses autres offres.
+- Lorsque plus de deux offres sont admissibles pour la même entité, retenir les deux qui présentent la meilleure adéquation.
 
 ## Hygiène des onglets
 
