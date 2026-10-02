@@ -25,7 +25,7 @@ Cette règle s'applique uniquement aux formulaires LinkedIn « Candidature simpl
 ## Plafond de candidatures par entité
 
 - Autoriser au maximum deux candidatures actives ou envoyées par entité juridique d'un groupe d'entreprises.
-- Tenir un compteur séparé pour chaque entité distincte d'un même groupe.
+- Tenir un compteur séparé pour chaque entité distincte d'un même groupe : un groupe de dix entités peut donc recevoir jusqu'à vingt candidatures.
 - Avant d'ouvrir un nouveau formulaire, vérifier les candidatures envoyées et les brouillons par nom d'entité.
 - Si l'entité a déjà deux candidatures actives ou envoyées, ignorer ses autres offres.
 - Lorsque plus de deux offres sont admissibles pour la même entité, retenir les deux qui présentent la meilleure adéquation.
@@ -37,6 +37,7 @@ Pendant une session de candidature :
 - conserver l'onglet de candidature actif ;
 - conserver au maximum un onglet de recherche LinkedIn utile ;
 - conserver le suivi des brouillons lorsqu'il est nécessaire à la session ;
+- après chaque candidature envoyée, fermer la fenêtre du formulaire ou de confirmation avant de passer à l'emploi suivant ;
 - fermer les onglets vides, les doublons, les candidatures terminées et les sites externes abandonnés ;
 - ne jamais fermer un onglet contenant un formulaire non enregistré, un brouillon en cours ou un blocage nécessitant une décision de l'utilisateur.
 
