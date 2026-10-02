@@ -433,6 +433,8 @@ def main() -> int:
     print("")
     print("SUCCESS: CDPQ Workday verification-email Gate completed.")
     print(f"Resolution: {report['resolution']}")
+    if report.get("account_state_reconciled") is True:
+        print("Local account state: authenticated")
     print(f"Resend attempted: {'yes' if report['resend_attempted'] else 'no'}")
     print(f"Resend confirmed: {'yes' if report['resend_confirmed'] else 'no'}")
     print("Credential secret returned: no")
