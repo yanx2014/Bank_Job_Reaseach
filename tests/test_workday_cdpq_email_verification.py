@@ -1,18 +1,22 @@
 from __future__ import annotations
 
 import json
+import tempfile
 import unittest
 from datetime import UTC, datetime, timedelta
+from pathlib import Path
 
 try:
     from scripts.phase5_workday_cdpq_email_verification import (
         VerificationGateError,
         WorkdayVerificationMessageReader,
+        _verification_search_start,
     )
 except ImportError:
     from phase5_workday_cdpq_email_verification import (
         VerificationGateError,
         WorkdayVerificationMessageReader,
+        _verification_search_start,
     )
 
 
@@ -147,6 +151,28 @@ class WorkdayVerificationMessageReaderTests(unittest.TestCase):
                 "subject_match": 1,
             },
         )
+
+    def test_successful_resend_report_narrows_the_message_window(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            observed = datetime.now(UTC).replace(microsecond=0)
+            runtime = root / "runtime"
+            runtime.mkdir()
+            (runtime / "phase5_workday_cdpq_verification_resend.json").write_text(
+                json.dumps(
+                    {
+                        "status": "PASS",
+                        "resolution": "verification_email_resent",
+                        "request_observed_at_utc": observed.isoformat(),
+                    }
+                ),
+                encoding="utf-8",
+            )
+            selected, used = _verification_search_start(
+                root, observed - timedelta(days=1)
+            )
+            self.assertTrue(used)
+            self.assertEqual(selected, observed - timedelta(minutes=2))
 
     def test_rejects_unauthenticated_message(self):
         reader, _ = self.reader(
