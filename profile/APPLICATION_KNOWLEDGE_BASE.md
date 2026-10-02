@@ -10,7 +10,7 @@ This file stores only verified, reusable answers and evidence from completed or 
 - Postal code: 92000
 - Date of birth: 7 December 2002 (application format: `07/12/2002` when DD/MM/YYYY is requested)
 - Email: yann.brou222@outlook.com
-- Application email policy: use only the verified candidate email listed above. Enter it once in the designated email field; repeat it only when the form explicitly provides an email-confirmation field. Never repeat it in cover messages, notes, or unrelated fields.
+- Application email policy: prefer the verified Outlook candidate email listed above. Yann explicitly approved on 2026-10-02 using the Gmail address offered by LinkedIn when the form does not allow Outlook. Enter it once in the designated email field; repeat it only when the form explicitly provides an email-confirmation field. Never repeat it in cover messages, notes, or unrelated fields.
 - Phone: +33 7 63 74 88 36
 - LinkedIn: https://www.linkedin.com/in/yann-emmanuel-brou/
 - French citizen: Yes
@@ -19,9 +19,11 @@ This file stores only verified, reusable answers and evidence from completed or 
 
 - ECE Paris, Engineering Degree in Computer Science - Information Systems & Cybersecurity
 - Verified undergraduate disciplines for application checkboxes: Cybersecurity and Entrepreneurship
-- Attendance: September 2022 to June 2025
+- Attendance: September 2022 to June 2026
 - OMNES Education London School, international semester in Computer Engineering, 2023
-- ESIGELEC, integrated preparatory programme, 2020 to 2022
+- ESIGELEC, integrated preparatory programme (PCSI), September 2020 to June 2022; no diploma obtained.
+- LinkedIn school-form policy, explicitly approved on 2026-10-02: include only ECE in application education fields. Remove imported ESIGELEC and OMNES education entries from the application form. This rule concerns application forms only, not the LinkedIn profile or CV.
+- French school attendance months: September start and June end, as explicitly confirmed by Yann.
 
 ## Reusable application-form mappings
 
@@ -30,7 +32,8 @@ This file stores only verified, reusable answers and evidence from completed or 
 - Greenhouse primary education discipline: `Information Systems` when the form allows only one choice, because it is the closest exact predefined match to the verified degree specialization in Information Systems & Cybersecurity.
 - Verified undergrad disciplines for multi-select or checkbox fields: `Cybersecurity` and `Entrepreneurship`. Use those exact predefined choices only and leave `Computer Science`, `Information Systems`, and `Other` unchecked unless Yann later changes this fact.
 - Graduation status: `I've already graduated`.
-- Education form dates: September 2022 to June 2025.
+- Education form dates: September 2022 to June 2026.
+- LinkedIn / Clearwater education mapping: `ECE. Ecole d'ingénieurs. Engineering School.`, `Masters` (engineering degree, Master level), `Information Systems`. Keep only this school in the form.
 - Relevant internship experience at a proprietary trading firm: No.
 - Job discovery source when found through LinkedIn: `LinkedIn`.
 
