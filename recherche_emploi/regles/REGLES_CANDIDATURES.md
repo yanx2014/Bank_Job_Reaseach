@@ -1,6 +1,6 @@
 # Règles canoniques — recherche et candidature aux offres
 
-Validation : 21 septembre 2026  
+Validation : 2 octobre 2026  
 Propriétaire : Yann-Emmanuel BROU
 
 ## Cible
@@ -33,18 +33,21 @@ Après qualification, classer avec le **Problem Exposure Score** : incidents, pr
 2. Archiver l'URL, la référence, l'entité, la date, le contrat et la localisation.
 3. Appliquer les cinq portes.
 4. Documenter verdict, preuves, écarts et Problem Exposure Score.
-5. Détecter la langue de l'offre et joindre exclusivement le document canonique correspondant : le CV `cv/pdf/CV_Yann-Emmanuel_BROU.pdf` en français ou le Resume `cv/pdf/Resume_Yann-Emmanuel_BROU.pdf` en anglais, sans adaptation à l'offre.
-6. Rédiger le message de motivation dans la langue de l'offre.
-7. Rédiger la lettre dans la langue de l'offre seulement lorsqu'elle est demandée ou utile.
-8. Contrôler ensemble offre, CV canonique, message et lettre.
-9. Conserver le dossier sous `candidatures/[groupe]/[reference]/`.
-10. Enregistrer le statut et la prochaine action.
+5. Détecter la langue de l'offre.
+6. Pour toute candidature simplifiée LinkedIn ou candidature ATS, vérifier que le document à joindre correspond à la dernière version mise à jour sur LinkedIn dans cette langue, conformément à `REGLES_CV.md`.
+7. Si la version LinkedIn et le fichier canonique diffèrent, synchroniser d'abord la référence canonique avec la version LinkedIn validée. Si la correspondance ne peut pas être prouvée, bloquer la candidature avant envoi.
+8. Joindre exclusivement le document canonique synchronisé : le CV `cv/pdf/CV_Yann-Emmanuel_BROU.pdf` en français ou le Resume `cv/pdf/Resume_Yann-Emmanuel_BROU.pdf` en anglais, sans adaptation à l'offre.
+9. Rédiger le message de motivation dans la langue de l'offre.
+10. Rédiger la lettre dans la langue de l'offre seulement lorsqu'elle est demandée ou utile.
+11. Contrôler ensemble offre, document canonique synchronisé, message et lettre.
+12. Conserver le dossier sous `candidatures/[groupe]/[reference]/`.
+13. Enregistrer le statut, la prochaine action et l'empreinte SHA-256 du document effectivement envoyé.
 
 ## Sources
 
 - site carrière officiel pour l'offre et son statut ;
-- site officiel du groupe pour le contexte ;
-- CV canonique correspondant à la langue et preuves validées pour toute affirmation sur Yann-Emmanuel.
+- LinkedIn pour la dernière version du CV français ou du Resume anglais ;
+- fichier canonique synchronisé correspondant à la langue et preuves validées pour toute affirmation sur Yann-Emmanuel.
 
 ## Séparation
 
