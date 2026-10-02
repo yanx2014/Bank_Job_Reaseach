@@ -62,7 +62,8 @@ popd
 echo.
 echo ============================================================
 echo SUCCESS: Phase 5 Gate 11A completed.
-echo Review the reported resolution before rerunning Gate 11.
+echo If the resolution is already_verified, do not run Gate 11.
+echo The local account state is reconciled as authenticated.
 echo No application was submitted.
 echo Keep the MCP tunnel stopped until ChatGPT gives the next step.
 echo ============================================================
