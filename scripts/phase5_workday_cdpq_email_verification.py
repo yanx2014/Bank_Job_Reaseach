@@ -88,6 +88,7 @@ class WorkdayVerificationMessageReader:
         self._opener = opener
         self._graph_base_url = graph_base_url.rstrip("/")
         self._timeout_seconds = timeout_seconds
+        self._access_token: str | None = None
 
     def find_link(
         self,
@@ -119,11 +120,12 @@ class WorkdayVerificationMessageReader:
         return links[0], evidence_hash, sender_domain
 
     def _request_json(self, url: str) -> dict[str, Any]:
-        token = self._token_provider.acquire_token()
+        if self._access_token is None:
+            self._access_token = self._token_provider.acquire_token()
         request = urllib.request.Request(
             url,
             headers={
-                "Authorization": f"Bearer {token}",
+                "Authorization": f"Bearer {self._access_token}",
                 "Accept": "application/json",
                 "Prefer": 'outlook.body-content-type="text"',
             },
