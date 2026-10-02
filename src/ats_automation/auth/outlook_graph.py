@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 import re
+import time
 import urllib.parse
 import urllib.request
 from collections.abc import Callable
@@ -44,6 +45,7 @@ class MsalKeyringTokenProvider:
         keyring_service: str = "ats-automation-msal-cache",
         cache_path: str | Path | None = None,
         device_prompt: Callable[[str], None] = print,
+        device_flow_timeout_seconds: int = 300,
     ) -> None:
         self.client_id = client_id
         self.mailbox_account = mailbox_account
@@ -52,6 +54,7 @@ class MsalKeyringTokenProvider:
         self.keyring_service = keyring_service
         self.cache_path = Path(cache_path) if cache_path is not None else None
         self.device_prompt = device_prompt
+        self.device_flow_timeout_seconds = device_flow_timeout_seconds
 
     def acquire_token(self) -> str:
         try:
@@ -103,8 +106,17 @@ class MsalKeyringTokenProvider:
             if "user_code" not in flow or "message" not in flow:
                 raise OutlookGraphError("Microsoft device authorization could not start")
             self.device_prompt(str(flow["message"]))
-            result = app.acquire_token_by_device_flow(flow)
+            deadline = time.monotonic() + self.device_flow_timeout_seconds
+            result = app.acquire_token_by_device_flow(
+                flow,
+                exit_condition=lambda _flow: time.monotonic() >= deadline,
+            )
             interactive_result = True
+            if (
+                isinstance(result, dict)
+                and result.get("error") == "authorization_pending"
+            ):
+                raise OutlookGraphError("Microsoft device authorization timed out")
         if not isinstance(result, dict) or not result.get("access_token"):
             raise OutlookGraphError("Microsoft delegated authorization failed")
         if interactive_result:
