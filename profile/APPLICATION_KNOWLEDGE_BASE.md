@@ -55,6 +55,7 @@ Official basis checked on 2026-09-21: EU nationals generally do not need a work 
 
 - Safran Transmission Systems - Data Analyst Apprentice, Sales Division: October 2023 to November 2025 in the current reference CV.
 - Technfirms - Founder, Automation & AI Agents: October 2025 to September 2026.
+- TechNfirms wording rule, confirmed on 2026-10-02: describe the AI agents as designed/developed, never as delivered or deployed. Verified CV evidence: designed AI agents with the OpenAI API and Claude Code to structure information, generate websites and automate business tasks; developed Vapi voice assistants to qualify incoming requests and feed a CRM; conducted market research and defined commercial offers across AI, website generation and international sourcing.
 - ECE Paris - Student Ambassador: October 2023 to July 2024.
 - OMNES Education - Sales Assistant, Student Guidance: July 2023 to September 2023.
 
