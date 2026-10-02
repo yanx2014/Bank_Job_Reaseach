@@ -20,7 +20,11 @@ ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
 
 
 class FakeTokenProvider:
+    def __init__(self) -> None:
+        self.calls = 0
+
     def acquire_token(self) -> str:
+        self.calls += 1
         return "test-only-access-token"
 
 
@@ -58,6 +62,8 @@ def message(
 
 class WorkdayVerificationMessageReaderTests(unittest.TestCase):
     def reader(self, messages, body):
+        token_provider = FakeTokenProvider()
+
         def opener(request, **kwargs):
             del kwargs
             url = request.full_url
@@ -65,11 +71,13 @@ class WorkdayVerificationMessageReaderTests(unittest.TestCase):
                 return FakeResponse({"value": messages})
             return FakeResponse({"id": "verification-1", "body": {"content": body}})
 
-        return WorkdayVerificationMessageReader(FakeTokenProvider(), opener=opener)
+        return WorkdayVerificationMessageReader(token_provider, opener=opener), token_provider
 
     def test_selects_one_authenticated_message_and_one_allowlisted_link(self):
         secret_link = ORIGIN + "/verify?token=test-only-secret"
-        reader = self.reader([message()], f"Use <a href='{secret_link}'>Verify</a>")
+        reader, token_provider = self.reader(
+            [message()], f"Use <a href='{secret_link}'>Verify</a>"
+        )
         link, evidence_hash, sender_domain = reader.find_link(
             requested_after=datetime.now(UTC) - timedelta(minutes=2),
             exact_origin=ORIGIN,
@@ -78,9 +86,10 @@ class WorkdayVerificationMessageReaderTests(unittest.TestCase):
         self.assertEqual(sender_domain, "myworkday.com")
         self.assertEqual(len(evidence_hash), 64)
         self.assertNotIn("test-only-secret", evidence_hash)
+        self.assertEqual(token_provider.calls, 1)
 
     def test_rejects_unauthenticated_message(self):
-        reader = self.reader(
+        reader, _ = self.reader(
             [message(auth="dmarc=fail; spf=pass; dkim=fail")],
             ORIGIN + "/verify?token=test",
         )
@@ -91,7 +100,7 @@ class WorkdayVerificationMessageReaderTests(unittest.TestCase):
             )
 
     def test_rejects_wrong_sender_domain(self):
-        reader = self.reader(
+        reader, _ = self.reader(
             [message(sender="no-reply@evil.example")],
             ORIGIN + "/verify?token=test",
         )
@@ -102,7 +111,7 @@ class WorkdayVerificationMessageReaderTests(unittest.TestCase):
             )
 
     def test_rejects_multiple_matching_messages(self):
-        reader = self.reader(
+        reader, _ = self.reader(
             [message("verification-1"), message("verification-2")],
             ORIGIN + "/verify?token=test",
         )
@@ -113,7 +122,7 @@ class WorkdayVerificationMessageReaderTests(unittest.TestCase):
             )
 
     def test_rejects_non_workday_verification_link(self):
-        reader = self.reader(
+        reader, _ = self.reader(
             [message()],
             "https://evil.example/verify?token=test-only-secret",
         )
