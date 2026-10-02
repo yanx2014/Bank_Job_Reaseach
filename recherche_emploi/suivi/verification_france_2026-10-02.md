@@ -68,3 +68,16 @@ Priorité aux cinq offres ci-dessus et aux deux brouillons français. La quatri�
 Au Royaume-Uni, le précédent suivi montre Hays IT Analyst Data Analysis (4469729042) et deux offres Lockton (4437796496, 4461773162) déposées. Les brouillons Very, Frasers, Harvey Nash, Insight et Taylor restent le point de reprise connu après la France.
 
 Ce document est un journal de vérification. Il ne remplace pas le registre structuré et n'ajoute aucun statut « envoyé » sans preuve de dépôt.
+
+## Blocages des brouillons français vérifiés le 2 octobre 2026
+
+Clearwater Analytics (4426624181) et Smile (4469499445) ont été ouverts sans envoyer de candidature ni saisir de nouvelle réponse.
+
+- Les deux formulaires restent bloqués à l'étape 5/7, formation ESIGELEC : mois et année de début, mois et année de fin obligatoires et non renseignés.
+- La fiche Smile indique déjà « Classe préparatoire intégrée » pour ESIGELEC : ne pas redemander la nature de cette formation.
+- Clearwater rend aussi obligatoires les champs Education Degree et Education Field of Study pour ESIGELEC. Le premier doit décrire la classe préparatoire sans lui attribuer un diplôme non obtenu ; la filière exacte reste à obtenir auprès de Yann.
+- Les dates ECE sont préremplies (09/2022 à 04/2026) et OMNES Londres (01/2023 à 04/2023) ; elles ne constituent pas le blocage observé.
+- Les pages 6 et 7 ne sont pas encore accessibles tant que la validation de la formation ESIGELEC échoue. Ne pas annoncer que toute autre question est déjà résolue.
+- Dans Clearwater, la description préremplie TechNfirms mentionne « conception et déploiement » d'agents IA. Avant soumission, corriger la partie agents IA conformément à la précision déjà donnée par Yann : conçus, sans prétendre livrés ou déployés.
+
+Réponses à demander : début ESIGELEC au format MM/AAAA ; fin ESIGELEC au format MM/AAAA ; filière exacte de la classe préparatoire.
