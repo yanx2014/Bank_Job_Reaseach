@@ -88,6 +88,18 @@ class WorkdayVerificationMessageReaderTests(unittest.TestCase):
         self.assertNotIn("test-only-secret", evidence_hash)
         self.assertEqual(token_provider.calls, 1)
 
+    def test_explicit_authorization_is_reused_by_all_graph_requests(self):
+        secret_link = ORIGIN + "/verify?token=test-only-secret"
+        reader, token_provider = self.reader(
+            [message()], f"Use <a href='{secret_link}'>Verify</a>"
+        )
+        reader.authorize()
+        reader.find_link(
+            requested_after=datetime.now(UTC) - timedelta(minutes=2),
+            exact_origin=ORIGIN,
+        )
+        self.assertEqual(token_provider.calls, 1)
+
     def test_rejects_unauthenticated_message(self):
         reader, _ = self.reader(
             [message(auth="dmarc=fail; spf=pass; dkim=fail")],
