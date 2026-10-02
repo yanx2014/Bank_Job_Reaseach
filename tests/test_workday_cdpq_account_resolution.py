@@ -9,12 +9,75 @@ from scripts.phase5_workday_cdpq_acceptance import load_pilot
 from scripts.phase5_workday_cdpq_account_resolution import (
     ACCOUNT_KEY,
     JOB_KEY,
+    WorkdayAccountCreationPage,
     _ensure_metadata,
     classify_account_result_text,
 )
 
 
+
+class FakeField:
+    def __init__(self) -> None:
+        self.value = ""
+
+    def count(self) -> int:
+        return 1
+
+    def fill(self, value: str) -> None:
+        self.value = value
+
+
+class FakePasswordFields:
+    def __init__(self) -> None:
+        self.fields = (FakeField(), FakeField())
+
+    def count(self) -> int:
+        return len(self.fields)
+
+    def nth(self, index: int) -> FakeField:
+        return self.fields[index]
+
+
+class FakeWorkdayAccountPage:
+    def __init__(self) -> None:
+        self.url = "https://cdpq.wd10.myworkdayjobs.com/en-US/CDPQ/createAccount"
+        self.email = FakeField()
+        self.passwords = FakePasswordFields()
+
+    def get_by_role(self, role: str, *, name: str, exact: bool):
+        if (role, name, exact) != ("textbox", "Email Address", True):
+            raise AssertionError((role, name, exact))
+        return self.email
+
+    def locator(self, selector: str):
+        if selector != 'input[type="password"]:visible':
+            raise AssertionError(selector)
+        return self.passwords
+
+
 class WorkdayCdpqAccountResolutionTests(unittest.TestCase):
+
+    def test_workday_secure_injection_uses_the_exact_accessible_email_control(self) -> None:
+        page = FakeWorkdayAccountPage()
+        action_page = WorkdayAccountCreationPage(
+            page,
+            "https://cdpq.wd10.myworkdayjobs.com",
+        )
+
+        action_page.enter_generated_credentials(
+            "candidate@example.test",
+            "test-only-generated-password",
+            identifier_required=True,
+        )
+
+        self.assertEqual(page.email.value, "candidate@example.test")
+        self.assertTrue(
+            all(
+                field.value == "test-only-generated-password"
+                for field in page.passwords.fields
+            )
+        )
+
     def test_repository_pilot_can_register_account_resolution_metadata(self) -> None:
         root = Path(__file__).resolve().parents[1]
         pilot = load_pilot(root / "config" / "workday_pilots.json")
