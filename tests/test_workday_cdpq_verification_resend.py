@@ -5,10 +5,17 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from ats_automation.database import WorkflowDatabase
+from ats_automation.enums import AccountState, ApplicationState
+from ats_automation.models import AccountMetadata, JobOffer
 from scripts.phase5_workday_cdpq_verification_resend import (
+    ACCOUNT_KEY,
+    JOB_KEY,
     ResendGateError,
     _assert_no_previous_attempt,
+    _load_completed_already_verified,
     _load_resolution,
+    _reconcile_already_verified,
     _unique_interactive,
     classify_sign_in_text,
 )
@@ -113,6 +120,108 @@ class WorkdayCdpqVerificationResendTests(unittest.TestCase):
                 missing_category="form_sign_in_missing",
                 ambiguous_category="form_sign_in_ambiguous",
             )
+
+    def test_already_verified_report_reconciles_secure_handoff_once(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            report_path = root / "resend.json"
+            report_path.write_text(
+                json.dumps(
+                    {
+                        "status": "PASS",
+                        "resolution": "already_verified",
+                        "exact_origin": ORIGIN,
+                        "job_requisition_id": "R04871",
+                        "resend_attempted": False,
+                        "application_submitted": False,
+                    }
+                ),
+                encoding="utf-8",
+            )
+            report = _load_completed_already_verified(
+                report_path,
+                exact_origin=ORIGIN,
+                job_requisition_id="R04871",
+            )
+            self.assertIsNotNone(report)
+
+            database = WorkflowDatabase(root / "workflow.db")
+            database.initialize()
+            database.insert_job(
+                JOB_KEY,
+                JobOffer(
+                    source="LinkedIn",
+                    source_job_id="R04871",
+                    employer="CDPQ",
+                    title="Analyst",
+                    country="France",
+                    application_url=ORIGIN + "/job/R04871",
+                    ats_platform="Workday",
+                ),
+                initial_state=ApplicationState.AUTH_PENDING,
+            )
+            database.upsert_account(
+                ACCOUNT_KEY,
+                AccountMetadata(
+                    ats_platform="Workday",
+                    exact_origin=ORIGIN,
+                    employer="CDPQ",
+                    account_identifier_hint="approved-outlook-account",
+                    credential_alias="op://Job Applications/CDPQ Workday",
+                    state=AccountState.SECURE_HANDOFF,
+                ),
+            )
+
+            reconciled = _reconcile_already_verified(database, report)
+            self.assertTrue(reconciled["account_state_reconciled"])
+            self.assertEqual(reconciled["account_state"], "authenticated")
+            self.assertEqual(
+                database.get_account(ACCOUNT_KEY).state,
+                AccountState.AUTHENTICATED,
+            )
+            event_count = len(
+                [
+                    event
+                    for event in database.events_for(JOB_KEY)
+                    if event["event_type"] == "verification_completed"
+                ]
+            )
+            self.assertEqual(event_count, 1)
+
+            _reconcile_already_verified(database, reconciled)
+            repeated_event_count = len(
+                [
+                    event
+                    for event in database.events_for(JOB_KEY)
+                    if event["event_type"] == "verification_completed"
+                ]
+            )
+            self.assertEqual(repeated_event_count, 1)
+
+    def test_already_verified_report_must_match_exact_origin(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "resend.json"
+            path.write_text(
+                json.dumps(
+                    {
+                        "status": "PASS",
+                        "resolution": "already_verified",
+                        "exact_origin": "https://different.example",
+                        "job_requisition_id": "R04871",
+                        "resend_attempted": False,
+                        "application_submitted": False,
+                    }
+                ),
+                encoding="utf-8",
+            )
+            with self.assertRaisesRegex(
+                ResendGateError, "completed_resend_report_invalid"
+            ):
+                _load_completed_already_verified(
+                    path,
+                    exact_origin=ORIGIN,
+                    job_requisition_id="R04871",
+                )
 
     def test_previous_attempt_blocks_every_automatic_retry(self):
         with tempfile.TemporaryDirectory() as directory:
