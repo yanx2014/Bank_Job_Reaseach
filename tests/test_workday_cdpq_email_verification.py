@@ -67,7 +67,7 @@ class WorkdayVerificationMessageReaderTests(unittest.TestCase):
         def opener(request, **kwargs):
             del kwargs
             url = request.full_url
-            if "mailFolders/inbox/messages" in url:
+            if "/me/messages?" in url:
                 return FakeResponse({"value": messages})
             return FakeResponse({"id": "verification-1", "body": {"content": body}})
 
@@ -99,6 +99,54 @@ class WorkdayVerificationMessageReaderTests(unittest.TestCase):
             exact_origin=ORIGIN,
         )
         self.assertEqual(token_provider.calls, 1)
+
+    def test_scans_all_mailbox_folders_and_reports_only_safe_counts(self):
+        seen_urls = []
+        token_provider = FakeTokenProvider()
+
+        def opener(request, **kwargs):
+            del kwargs
+            seen_urls.append(request.full_url)
+            if "/me/messages?" in request.full_url:
+                return FakeResponse(
+                    {
+                        "value": [
+                            message(),
+                            message(
+                                "wrong-sender",
+                                sender="someone@example.com",
+                                subject="Unrelated",
+                            ),
+                        ]
+                    }
+                )
+            return FakeResponse(
+                {
+                    "id": "verification-1",
+                    "body": {
+                        "content": ORIGIN + "/verify?token=test-only-secret"
+                    },
+                }
+            )
+
+        reader = WorkdayVerificationMessageReader(token_provider, opener=opener)
+        reader.find_link(
+            requested_after=datetime.now(UTC) - timedelta(minutes=2),
+            exact_origin=ORIGIN,
+        )
+
+        self.assertTrue(any("/me/messages?" in url for url in seen_urls))
+        self.assertFalse(any("/mailFolders/inbox/" in url for url in seen_urls))
+        self.assertEqual(
+            reader.safe_scan_summary(),
+            {
+                "messages_checked": 2,
+                "allowed_sender": 1,
+                "authenticated_sender": 1,
+                "within_time_window": 1,
+                "subject_match": 1,
+            },
+        )
 
     def test_rejects_unauthenticated_message(self):
         reader, _ = self.reader(
