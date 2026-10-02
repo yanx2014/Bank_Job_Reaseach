@@ -20,8 +20,28 @@
       "document_type": "resume"
     }
   },
+  "linkedin_source_of_truth": {
+    "enabled": true,
+    "scope": [
+      "linkedin_easy_apply",
+      "external_ats"
+    ],
+    "selection": "latest_updated_document_for_offer_language",
+    "comparison": "sha256",
+    "sync_canonical_on_mismatch": true,
+    "cross_language_replacement": false,
+    "fail_closed_when_unverifiable": true,
+    "safe_audit_fields": [
+      "language",
+      "canonical_filename",
+      "sha256",
+      "checked_at_utc",
+      "source",
+      "application_channel"
+    ]
+  },
   "language_source": "config/APPLICATION_LANGUAGE_POLICY.md",
-  "selection_principle": "La langue de l'offre détermine le document canonique à utiliser : CV en français, Resume en anglais. Ne jamais adapter le contenu à une offre particulière.",
+  "selection_principle": "La langue de l'offre détermine le document canonique à utiliser : CV en français, Resume en anglais. Avant toute candidature LinkedIn ou ATS, le fichier canonique doit être identique à la dernière version LinkedIn validée dans cette langue.",
   "offer_specific_cv_generation": false,
   "legacy_variants": {
     "status": "archives_only",
