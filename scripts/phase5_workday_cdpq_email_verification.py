@@ -322,6 +322,30 @@ def _load_resolution(path: Path, exact_origin: str) -> tuple[dict[str, object], 
     return payload, checked_at.astimezone(UTC)
 
 
+def _verification_search_start(
+    repo_root: Path, account_created_at: datetime
+) -> tuple[datetime, bool]:
+    default_start = account_created_at - timedelta(minutes=2)
+    path = repo_root / "runtime" / "phase5_workday_cdpq_verification_resend.json"
+    if not path.is_file():
+        return default_start, False
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        observed = datetime.fromisoformat(
+            str(payload["request_observed_at_utc"]).replace("Z", "+00:00")
+        )
+    except (KeyError, TypeError, ValueError, json.JSONDecodeError):
+        return default_start, False
+    if observed.tzinfo is None:
+        return default_start, False
+    if payload.get("status") != "PASS" or payload.get("resolution") not in {
+        "verification_email_resent",
+        "automatic_verification_request_detected",
+    }:
+        return default_start, False
+    return observed.astimezone(UTC) - timedelta(minutes=2), True
+
+
 def _challenge_present(page) -> bool:
     frames = page.locator(
         'iframe[src*="captcha" i], iframe[src*="recaptcha" i], '
@@ -405,6 +429,9 @@ def run_verification(repo_root: Path) -> dict[str, object]:
         repo_root / "runtime" / "phase5_workday_cdpq_account_resolution.json",
         pilot.exact_origin,
     )
+    message_search_start, used_resend_window = _verification_search_start(
+        repo_root, account_created_at
+    )
 
     database = WorkflowDatabase(repo_root / "runtime" / "ats_automation.db")
     database.initialize()
@@ -418,6 +445,8 @@ def run_verification(repo_root: Path) -> dict[str, object]:
         "account_resolution_precondition": "PASS",
         "database_secure_handoff": "PASS",
     }
+    if used_resend_window:
+        checks["verification_resend_window"] = "PASS"
     injector = OnePasswordCliInjector(
         allowed_alias_prefix=policy.credential_alias_prefix,
         service_account_env=policy.service_account_env,
@@ -450,7 +479,7 @@ def run_verification(repo_root: Path) -> dict[str, object]:
     while True:
         try:
             link, evidence_hash, sender_domain = reader.find_link(
-                requested_after=account_created_at - timedelta(minutes=2),
+                requested_after=message_search_start,
                 exact_origin=pilot.exact_origin,
             )
             break
@@ -501,9 +530,7 @@ def run_verification(repo_root: Path) -> dict[str, object]:
         reference_hash=hashlib.sha256(
             f"workday-account-verification:{pilot.job_requisition_id}".encode()
         ).hexdigest(),
-        requested_after=(account_created_at - timedelta(minutes=2)).isoformat().replace(
-            "+00:00", "Z"
-        ),
+        requested_after=message_search_start.isoformat().replace("+00:00", "Z"),
         expires_at=(now + timedelta(minutes=policy.verification_ttl_minutes))
         .isoformat()
         .replace("+00:00", "Z"),
