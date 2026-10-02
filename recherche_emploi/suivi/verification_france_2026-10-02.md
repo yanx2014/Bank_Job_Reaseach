@@ -4,7 +4,7 @@
 
 Il reste des offres pertinentes en France. La recherche française n'est pas épuisée : 75 identifiants d'offres ont été examinés sur les trois premières pages ; LinkedIn affiche plus de 99 résultats et une quatrième page est disponible. Cette vérification est une sélection prioritaire, pas une déclaration d'exhaustivité.
 
-Aucune candidature nouvelle n'a été envoyée pendant ce contrôle. Le Royaume-Uni n'a pas été repris.
+Le contrôle initial n'avait envoyé aucune nouvelle candidature. Après traitement des brouillons, Smile a été envoyée le 2 octobre 2026 ; Clearwater reste en brouillon. Le Royaume-Uni n'a pas été repris.
 
 ## Règles reprises de « Filtrer les offres LinkedIn »
 
@@ -49,7 +49,7 @@ Dix candidatures françaises récentes sont présentes :
 
 L'offre ManpowerGroup est désormais fermée. Sa candidature reste déjà déposée.
 
-Deux brouillons français récents sont toujours visibles :
+Au contrôle initial, deux brouillons français récents étaient visibles :
 - Clearwater : Implementation Associate — Paris, identifiant 4426624181.
 - Smile : Business Analyst Conseil Banque — Asnières-sur-Seine, identifiant 4469499445.
 
@@ -69,15 +69,39 @@ Au Royaume-Uni, le précédent suivi montre Hays IT Analyst Data Analysis (44697
 
 Ce document est un journal de vérification. Il ne remplace pas le registre structuré et n'ajoute aucun statut « envoyé » sans preuve de dépôt.
 
-## Blocages des brouillons français vérifiés le 2 octobre 2026
+## Traitement des brouillons — état final du 2 octobre 2026
 
-Clearwater Analytics (4426624181) et Smile (4469499445) ont été ouverts sans envoyer de candidature ni saisir de nouvelle réponse.
+### Informations scolaires confirmées
 
-- Les deux formulaires restent bloqués à l'étape 5/7, formation ESIGELEC : mois et année de début, mois et année de fin obligatoires et non renseignés.
-- La fiche Smile indique déjà « Classe préparatoire intégrée » pour ESIGELEC : ne pas redemander la nature de cette formation.
-- Clearwater rend aussi obligatoires les champs Education Degree et Education Field of Study pour ESIGELEC. Le premier doit décrire la classe préparatoire sans lui attribuer un diplôme non obtenu ; la filière exacte reste à obtenir auprès de Yann.
-- Les dates ECE sont préremplies (09/2022 à 04/2026) et OMNES Londres (01/2023 à 04/2023) ; elles ne constituent pas le blocage observé.
-- Les pages 6 et 7 ne sont pas encore accessibles tant que la validation de la formation ESIGELEC échoue. Ne pas annoncer que toute autre question est déjà résolue.
-- Dans Clearwater, la description préremplie TechNfirms mentionne « conception et déploiement » d'agents IA. Avant soumission, corriger la partie agents IA conformément à la précision déjà donnée par Yann : conçus, sans prétendre livrés ou déployés.
+Yann confirme une rentrée en septembre et une fin des cours en juin pour toutes ses scolarités françaises. Les années viennent du CV canonique enregistré ; la filière ESIGELEC PCSI est confirmée directement par Yann.
 
-Réponses à demander : début ESIGELEC au format MM/AAAA ; fin ESIGELEC au format MM/AAAA ; filière exacte de la classe préparatoire.
+| École | Début | Fin | Filière |
+| --- | --- | --- | --- |
+| ESIGELEC | 09/2020 | 06/2022 | Classe préparatoire intégrée, PCSI (Physique, Chimie et Sciences de l’Ingénieur) |
+| ECE | 09/2022 | 06/2026 | Diplôme d’ingénieur, systèmes d’information / cybersécurité |
+
+La période OMNES à Londres reste 01/2023–04/2023 : elle ne relève pas de la consigne sur les scolarités françaises.
+
+### Smile — candidature envoyée
+
+- Offre 4469499445, Business Analyst Conseil Banque.
+- ESIGELEC et ECE corrigés avec les dates ci-dessus ; PCSI saisie et récapitulatif vérifié.
+- Téléphone prérempli en double corrigé avec les coordonnées déjà connues ; aucune coordonnée privée reproduite ici.
+- CV canonique français déjà sélectionné : CV_Yann-Emmanuel_BROU_.pdf, téléversé le 30 septembre 2026.
+- Question des prétentions salariales facultative à l’étape 6/7, laissée vide. Vérification 7/7 accessible sans erreur.
+- Soumission effectuée selon l’autorisation antérieure de postuler automatiquement aux offres admissibles.
+- Preuve LinkedIn : « Candidature envoyée », « à l’instant », et confirmation « Votre candidature a été envoyée à Smile ! ».
+- Capture de confirmation : smile-candidature-envoyee-1790933943768.jpg.
+- Ne pas soumettre de nouveau cette offre.
+
+### Clearwater — brouillon conservé
+
+- Offre 4426624181, Implementation Associate.
+- La filière et les dates ESIGELEC sont désormais connues : ce ne sont plus des informations à redemander.
+- Le menu obligatoire Education Degree propose AA, JD, BA, GED, BS, MA, MS, High School, PhD, MBA, AS, Associates, Bachelors, Masters et Doctorate. Aucun choix « classe préparatoire », « autre » ou équivalent adapté n’a été observé.
+- Yann confirme explicitement que PCSI était une prépa sans diplôme obtenu. Aucun diplôme artificiel n’a été sélectionné. Le formulaire reste à l’étape 5/7, et les pages 6/7 et 7/7 ne sont pas encore vérifiées.
+- Des dates ont été saisies dans l’édition ESIGELEC, mais la section n’a pas été validée faute de choix de diplôme ; ne pas annoncer qu’elles sont enregistrées dans Clearwater.
+- Le formulaire a été quitté via Enregistrer cette candidature. Aucune soumission Clearwater n’a été effectuée.
+- Avant toute soumission : corriger le texte TechNfirms sur les agents IA (conçus, sans prétendre livrés ou déployés), puis vérifier le CV canonique anglais.
+
+Le registre CSV et son miroir JSON sont mis à jour pour Smile (submitted) et Clearwater (blocked). Ce registre n’a pas encore intégré exhaustivement toutes les candidatures anciennes.
