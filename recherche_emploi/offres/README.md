@@ -43,6 +43,8 @@ python -m unittest discover -s scripts/tests -v
 
 `check` retourne 0 pour une offre nouvelle, 10 pour un ID enregistré. `upsert` conserve l'identifiant interne et la première date d'observation, protège `submitted` et exige un motif pour changer une analyse existante. Chaque fichier local est remplacé atomiquement ; un seul rédacteur doit intervenir. CSV et JSON locaux ne constituent pas à eux seuls une transaction : la publication du commit commun fait foi.
 
+Les réponses de chaque formulaire LinkedIn Candidature simplifiée sont enregistrées dans [`data/linkedin_easy_apply_answers.csv`](../../data/linkedin_easy_apply_answers.csv), avec l'ID d'offre, la question, la valeur, le statut, la provenance et la clé du fait réutilisable. Valider ce journal avec `python scripts/easy_apply_answers.py validate` et le publier dans le même commit que le registre après la candidature ou le brouillon.
+
 ## Historique et reprise
 
 [`reviewed_offers.csv`](reviewed_offers.csv) est une archive importée une seule fois dans le CSV canonique. Ne plus y ajouter de nouvelles analyses. [`data/linkedin_search_checkpoint.json`](../../data/linkedin_search_checkpoint.json) contient le pays, le lot, les offres en attente et les écarts de rapprochement LinkedIn.

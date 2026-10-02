@@ -18,7 +18,7 @@ Ce fichier centralise les réponses explicitement confirmées afin d'éviter de 
 - Établissement unique à renseigner : ECE. Ecole d'ingénieurs. Engineering School.
 - Diplôme : Master.
 - Domaine d'études : Information Systems.
-- Dates : septembre 2022 à juin 2025.
+- Dates : septembre 2022 à juin 2026, conformément à la correction du candidat et à la dernière année de diplôme confirmée. La date d'avril 2026 préremplie sur LinkedIn était inexacte.
 - Ne pas renseigner OMNES Education, La Providence ou ESIGELEC.
 - La PCSI d'ESIGELEC est une classe préparatoire et non un diplôme.
 
@@ -71,3 +71,11 @@ Ce fichier centralise les réponses explicitement confirmées afin d'éviter de 
 - Ne pas accepter les communications marketing facultatives.
 - Accepter l'avis de confidentialité obligatoire uniquement lorsqu'il est nécessaire au traitement de la candidature.
 - Si une question obligatoire n'a pas de réponse vérifiée ici ou dans le CV canonique, enregistrer la candidature comme brouillon et signaler le blocage.
+
+## Journal des réponses de candidature simplifiée
+
+Pour chaque offre et chaque champ effectivement rempli, sélectionné, exclu ou laissé en attente, tenir à jour `../../data/linkedin_easy_apply_answers.csv`. Clé : `canonical_key` + `field_key`. Enregistrer la question et sa réponse exacte, son statut (`submitted`, `entered`, `selected`, `omitted`, `pending`, `rejected`, `redacted`), la source et la date d'observation. La réponse n'est réutilisable automatiquement que si `reusable_fact_key` identifie un fait confirmé et stable ; une réponse propre à l'offre reste rattachée à son ID.
+
+Ne pas enregistrer de mot de passe, code, numéro d'identité, adresse privée, date de naissance ou numéro de téléphone en clair dans ce journal. Pour un numéro prérempli par LinkedIn, consigner `phone_number` avec une valeur vide et indiquer que la plateforme détient la valeur, sans la recopier. Un e-mail utilisé pour une candidature est conservé dans le registre de l'offre comme demandé.
+
+Sauvegarder le journal des réponses avec le registre et le point de reprise dans le même commit GitHub après chaque candidature ou brouillon significatif, avant de passer à l'offre suivante. Mettre à jour ce fichier de réponses canoniques lorsqu'une réponse générale est corrigée par Yann. Ne pas transformer les réponses spécifiques en préférences universelles.

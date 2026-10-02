@@ -20,7 +20,7 @@
   },
   "search_page": 1,
   "last_saved_position": 10,
-  "next_action": "Continue France batch; check registry IDs first. Resolve pending offers without full reanalysis.",
+  "next_action": "France batch 2 while Talan privacy attestation is pending; skip known IDs before opening new offers",
   "tracker_reconciliation": {
     "submitted_counter": 54,
     "submitted_rows_captured": 51,
@@ -33,6 +33,7 @@
   ],
   "notes": "Search recommendations may not meet filters. France before UK. Save each decision to GitHub before opening the next new offer. This checkpoint is authoritative only when committed with the registry.",
   "last_saved_key": "linkedin:4243319595",
-  "updated_at_utc": "2026-10-02T18:53:07.055598Z",
-  "batch_review_complete": true
+  "updated_at_utc": "2026-10-02T19:01:19.507Z",
+  "batch_review_complete": true,
+  "talan_form_page": "7/8"
 }

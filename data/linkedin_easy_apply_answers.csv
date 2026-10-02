@@ -1,0 +1,32 @@
+canonical_key,section,field_key,question_text,answer_value,answer_status,reusable_fact_key,source,observed_at_utc,correction_reason,notes
+linkedin:4243319595,Contact,email,Email*,yanx2014@gmail.com,submitted,fallback_email,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4243319595,Contact,country_code,Code pays*,France (+33),submitted,fr_phone_country_code,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4243319595,Contact,phone_number,Phone*,,redacted,linkedin_profile_phone,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,Prérempli par LinkedIn et transmis; chiffre non recopié dans Git.
+linkedin:4243319595,Preferences,preferred_job,Indiquer qu’une offre d’emploi est un choix préférentiel,false,submitted,do_not_mark_preferred,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4243319595,CV,resume,Resume,CV_Yann-Emmanuel_BROU_.pdf,submitted,fr_cv,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Contact,first_name,First name*,Yann-Emmanuel,entered,first_name,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Contact,last_name,Last name*,Brou,entered,last_name,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Contact,email,Email address*,yanx2014@gmail.com,entered,fallback_email,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Contact,country_code,Code pays*,France (+33),entered,fr_phone_country_code,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Contact,city,Location (city)*,"Nanterre, Île-de-France, France",entered,candidate_city,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Contact,phone_number,Mobile phone number*,,redacted,linkedin_profile_phone,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,"Prérempli par LinkedIn; conserver auprès du fournisseur, pas en clair dans Git."
+linkedin:4471343099,CV,resume,Resume,CV_Yann-Emmanuel_BROU_.pdf,selected,fr_cv,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,CV,cover_letter,Cover letter,,omitted,,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,Étape passée sans pièce jointe; non obligatoire dans le formulaire.
+linkedin:4471343099,Preferences,preferred_job,Indiquer qu’une offre d’emploi est un choix préférentiel,false,selected,do_not_mark_preferred,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Work experience,technfirms_title,Your title,Entrepreneur,entered,technfirms_title,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Work experience,technfirms_company,Company,TechNfirms,entered,technfirms_company,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Work experience,technfirms_dates,Dates of employment,10/2025–09/2026,entered,technfirms_dates,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Work experience,technfirms_description,Description,"Conception d’agents IA avec OpenAI et Claude Code, création d’assistants Vapi alimentant le CRM, études de marché et élaboration d’offres commerciales.",entered,technfirms_verified_description,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Work experience,safran_title,Your title,Data Analyst Apprentice,entered,safran_title,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Work experience,safran_company,Company,Safran,entered,safran_company,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Work experience,safran_dates,Dates of employment,10/2023–09/2025,entered,safran_dates,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Work experience,student_ambassador,Your title,"Student Ambassador (ECE), 10/2023–07/2024",selected,,LinkedIn prefilled form; not contradicted by canonical answers,2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Work experience,omnes_experience,OMNES Education sales assistant,,omitted,exclude_omnes_easy_apply,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,"Supprimé de cette candidature, le profil LinkedIn reste intact."
+linkedin:4471343099,Education,ece_school,School,ECE. Ecole d’ingénieurs. Engineering School.,entered,ece_school,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Education,ece_degree,Degree,Master,entered,ece_degree,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Education,ece_field,Major / Field of study,Information Systems,entered,ece_field,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Education,ece_dates,Dates attended,09/2022–06/2026,entered,ece_dates,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,
+linkedin:4471343099,Education,omnes_education,OMNES Education London School,,omitted,exclude_omnes_easy_apply,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,Supprimé de cette candidature.
+linkedin:4471343099,Education,esigelec_education,ESIGELEC,,omitted,exclude_esigelec_easy_apply,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,Supprimé de cette candidature.
+linkedin:4471343099,Education,la_providence_education,La Providence,,omitted,exclude_providence_easy_apply,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,Absent du formulaire; ne pas ajouter.
+linkedin:4471343099,Privacy,privacy_ack,Vous déclarez avoir lu et accepté l’avis de confidentialité de Talan.*,,pending,,"LinkedIn Easy Apply form, visually verified",2026-10-02T19:01:19.507Z,,Avis lu; case non cochée car revue automatique requiert une validation spécifique de cette attestation.
