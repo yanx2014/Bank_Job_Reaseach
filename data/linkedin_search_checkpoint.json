@@ -19,7 +19,7 @@
     "minimum_company_employees": 501
   },
   "search_page": 1,
-  "last_saved_position": 1,
+  "last_saved_position": 2,
   "next_action": "Continue France batch; check registry IDs first. Resolve pending offers without full reanalysis.",
   "tracker_reconciliation": {
     "submitted_counter": 54,
@@ -30,8 +30,8 @@
   },
   "pending_offer_keys": [],
   "notes": "Search recommendations may not meet filters. France before UK. Save each decision to GitHub before opening the next new offer. This checkpoint is authoritative only when committed with the registry.",
-  "last_saved_key": "linkedin:4472929936",
-  "updated_at_utc": "2026-10-02T19:08:11.433886Z",
+  "last_saved_key": "linkedin:4243321242",
+  "updated_at_utc": "2026-10-02T19:08:33.858164Z",
   "batch_review_complete": false,
   "talan_form_page": "7/8"
 }
