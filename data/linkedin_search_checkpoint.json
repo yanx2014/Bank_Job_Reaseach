@@ -20,7 +20,7 @@
   },
   "search_page": 1,
   "last_saved_position": 10,
-  "next_action": "Prepare Talan application and compare Astek possible repost; then France batch 2 before UK",
+  "next_action": "Continue France batch; check registry IDs first. Resolve pending offers without full reanalysis.",
   "tracker_reconciliation": {
     "submitted_counter": 54,
     "submitted_rows_captured": 51,
@@ -33,7 +33,7 @@
     "linkedin:4471343099"
   ],
   "notes": "Search recommendations may not meet filters. France before UK. Save each decision to GitHub before opening the next new offer. This checkpoint is authoritative only when committed with the registry.",
-  "last_saved_key": "linkedin:4458885339",
-  "updated_at_utc": "2026-10-02T18:40:18.372403Z",
+  "last_saved_key": "linkedin:4471343099",
+  "updated_at_utc": "2026-10-02T18:46:22.441220Z",
   "batch_review_complete": true
 }
