@@ -14,7 +14,6 @@ from ats_automation.auth import (
     AuthPolicy,
     CredentialLookupStatus,
     OnePasswordCliInjector,
-    PlaywrightSecretInputSink,
     SecureAuthService,
 )
 from ats_automation.browser.playwright_runtime import PlaywrightRuntime
@@ -134,10 +133,6 @@ class WorkdayAccountCreationPage:
     def __init__(self, page, exact_origin: str) -> None:
         self._page = page
         self._exact_origin = exact_origin
-        self._sink = PlaywrightSecretInputSink(
-            page,
-            OriginPolicy(allowed_origins=(exact_origin,)),
-        )
 
     @property
     def url(self) -> str:
@@ -179,11 +174,18 @@ class WorkdayAccountCreationPage:
         *,
         identifier_required: bool,
     ) -> None:
-        self._sink.enter_generated_credentials(
-            login_identifier,
-            password,
-            identifier_required=identifier_required,
+        if not identifier_required:
+            raise RuntimeError("CDPQ Workday account creation requires an identifier")
+        assert_exact_origin(self.url, self._exact_origin)
+        email = self._page.get_by_role(
+            "textbox", name="Email Address", exact=True
         )
+        passwords = self._page.locator('input[type="password"]:visible')
+        if email.count() != 1 or passwords.count() != 2:
+            raise RuntimeError("the exact Workday credential controls changed")
+        email.fill(login_identifier)
+        for index in range(2):
+            passwords.nth(index).fill(password)
 
     def submit_account_action(self, action: AuthAction) -> str | None:
         if action is not AuthAction.CREATE_ACCOUNT:
