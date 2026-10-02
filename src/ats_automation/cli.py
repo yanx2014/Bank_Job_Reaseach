@@ -251,7 +251,7 @@ def _cv_path(application_language: str, explicit_path: str | None) -> str:
     if explicit_path:
         return explicit_path
     return {
-        "en": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf",
+        "en": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf",
         "fr": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
     }[application_language]
 

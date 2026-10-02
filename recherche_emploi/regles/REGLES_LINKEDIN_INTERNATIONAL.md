@@ -126,6 +126,6 @@ Ordre d’accès aux candidatures externes :
 4. création d’un nouveau compte employeur seulement si aucun compte réutilisable n’existe et si la candidature par email seul est impossible ;
 5. récupération du code de vérification dans Gmail ou Outlook, puis reprise de la candidature.
 
-Pour une offre en français, utiliser `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf`. Pour une offre en anglais, utiliser `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`. Tous les documents, réponses de formulaire, messages et questions posées à Yann doivent suivre la langue de l'offre.
+Pour une offre en français, utiliser le CV `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf`. Pour une offre en anglais, utiliser le Resume `recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf`. Tous les documents, réponses de formulaire, messages et questions posées à Yann doivent suivre la langue de l'offre.
 
 Ne jamais inventer une compétence, une expérience, un résultat, un droit au travail ou une information personnelle. Une candidature nécessitant une information inconnue reste bloquée jusqu’à obtention de cette information.

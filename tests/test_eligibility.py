@@ -52,7 +52,7 @@ class EligibilityTests(unittest.TestCase):
         decision = self.evaluate(self.posting())
         self.assertEqual(decision.status, EligibilityStatus.ELIGIBLE)
         self.assertEqual(decision.application_language, "en")
-        self.assertTrue(decision.cv_path.endswith("CV_Yann-Emmanuel_BROU_EN.pdf"))
+        self.assertTrue(decision.cv_path.endswith("Resume_Yann-Emmanuel_BROU.pdf"))
         self.assertEqual(decision.matched_skills, ("Python", "SQL", "reporting"))
 
     def test_internship_in_title_or_description_is_rejected(self) -> None:

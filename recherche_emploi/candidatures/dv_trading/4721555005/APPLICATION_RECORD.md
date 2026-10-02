@@ -16,7 +16,7 @@
 
 ## Document used
 
-- Resume: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`
+- Resume: `recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf`
 - Cover letter: Not requested; left blank.
 
 ## Exact verified answers

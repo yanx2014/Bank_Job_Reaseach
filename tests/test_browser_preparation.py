@@ -22,7 +22,7 @@ from ats_automation.security import SecretDetectedError
 
 
 EMAIL = "yann.brou222@outlook.com"
-CV = "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf"
+CV = "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
 
 
 class FakePage:

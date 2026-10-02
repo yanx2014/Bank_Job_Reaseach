@@ -230,6 +230,6 @@ application:
     - "Outlook"
   canonical_cv_by_language:
     fr: "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf"
-    en: "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf"
+    en: "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
   no_duplicate_application: true
   no_duplicate_employer_account: true

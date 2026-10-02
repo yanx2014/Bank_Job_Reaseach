@@ -18,7 +18,7 @@ def main() -> int:
             snapshot = port.inventory(
                 platform="Greenhouse",
                 application_language="en",
-                cv_path="recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf",
+                cv_path="recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf",
                 candidate_email="yann.brou222@outlook.com",
             )
             fields = {field.field_id: field for field in snapshot.fields}

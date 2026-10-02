@@ -1,11 +1,11 @@
-# CV à utiliser
+# Documents de candidature à utiliser
 
 ## Références actives par langue
 
 - Français : `CV_Yann-Emmanuel_BROU.pdf`
-- English: `CV_Yann-Emmanuel_BROU_EN.pdf`
+- English Resume: `Resume_Yann-Emmanuel_BROU.pdf`
 
-La langue de l'offre détermine le CV à joindre : français pour une offre en français, anglais pour une offre en anglais. Ces deux fichiers sont les seules références actives pour la recherche d'emploi.
+La langue de l'offre détermine le document à joindre : le CV pour une offre en français et le Resume pour une offre en anglais. Ces deux fichiers sont les seules références actives pour la recherche d'emploi.
 
 ## Archives
 

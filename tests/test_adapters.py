@@ -43,7 +43,7 @@ class GreenhouseAdapterTests(unittest.TestCase):
                 "email": EMAIL,
                 "school": "Other",
                 "undergraduate_disciplines": ["Cybersecurity", "Entrepreneurship"],
-                "resume": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf",
+                "resume": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf",
                 "job_alerts": False,
             }
         )
@@ -79,7 +79,7 @@ class SuccessFactorsAdapterTests(unittest.TestCase):
                 "work_authorization": "Yes",
                 "privacy": True,
                 "talent_community": False,
-                "resume": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf",
+                "resume": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf",
             }
         )
         self.assertIn(
@@ -96,7 +96,7 @@ class SuccessFactorsAdapterTests(unittest.TestCase):
                 "work_authorization": "Yes",
                 "privacy": True,
                 "talent_community": False,
-                "resume": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf",
+                "resume": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf",
             }
         )
         self.assertEqual(self.adapter.validate(), ())

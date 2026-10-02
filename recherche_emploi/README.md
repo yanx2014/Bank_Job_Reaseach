@@ -7,7 +7,7 @@ Ce dossier est la source de vérité pour toute la recherche d'emploi **hors pro
 Les deux seuls CV à utiliser pour postuler sont :
 
 - français : `cv/pdf/CV_Yann-Emmanuel_BROU.pdf` ;
-- anglais : `cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`.
+- anglais : `cv/pdf/Resume_Yann-Emmanuel_BROU.pdf` (Resume).
 
 La langue de l'offre détermine automatiquement lequel joindre. Les anciens PDF sont rangés dans `cv/pdf/archive/` et ne doivent pas être joints à une candidature. La personnalisation par offre concerne le message et, si nécessaire, la lettre de motivation — jamais le CV.
 
