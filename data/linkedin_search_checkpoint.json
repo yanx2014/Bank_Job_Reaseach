@@ -6,7 +6,7 @@
   ],
   "current_country": "France",
   "batch_size": 10,
-  "batch_id": "FR-20261002-001",
+  "batch_id": "FR-20261002-002",
   "criteria_version": "linkedin-v8-fr-easy-apply-2026-10-02",
   "filters": {
     "past_days": 7,
@@ -19,8 +19,8 @@
     "minimum_company_employees": 501
   },
   "search_page": 1,
-  "last_saved_position": 10,
-  "next_action": "France batch 2 while Talan privacy attestation is pending; skip known IDs before opening new offers",
+  "last_saved_position": 1,
+  "next_action": "Continue France batch; check registry IDs first. Resolve pending offers without full reanalysis.",
   "tracker_reconciliation": {
     "submitted_counter": 54,
     "submitted_rows_captured": 51,
@@ -28,12 +28,10 @@
     "draft_rows_captured": 9,
     "complete": false
   },
-  "pending_offer_keys": [
-    "linkedin:4471343099"
-  ],
+  "pending_offer_keys": [],
   "notes": "Search recommendations may not meet filters. France before UK. Save each decision to GitHub before opening the next new offer. This checkpoint is authoritative only when committed with the registry.",
-  "last_saved_key": "linkedin:4243319595",
-  "updated_at_utc": "2026-10-02T19:01:19.507Z",
-  "batch_review_complete": true,
+  "last_saved_key": "linkedin:4472929936",
+  "updated_at_utc": "2026-10-02T19:08:11.433886Z",
+  "batch_review_complete": false,
   "talan_form_page": "7/8"
 }
