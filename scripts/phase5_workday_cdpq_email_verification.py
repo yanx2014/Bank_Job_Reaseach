@@ -119,6 +119,10 @@ class WorkdayVerificationMessageReader:
         evidence_hash = hashlib.sha256(message_id.encode()).hexdigest()
         return links[0], evidence_hash, sender_domain
 
+    def authorize(self) -> None:
+        if self._access_token is None:
+            self._access_token = self._token_provider.acquire_token()
+
     def _request_json(self, url: str) -> dict[str, Any]:
         if self._access_token is None:
             self._access_token = self._token_provider.acquire_token()
@@ -388,8 +392,14 @@ def run_verification(repo_root: Path) -> dict[str, object]:
     )
     reader = WorkdayVerificationMessageReader(token_provider)
 
+    print("Waiting for Microsoft Graph authorization to complete...")
+    reader.authorize()
+    print("Microsoft Graph authorization: PASS")
+    print("Searching for the authenticated CDPQ Workday verification message...")
+
     link = evidence_hash = sender_domain = ""
     deadline = time.monotonic() + WAIT_SECONDS
+    pending_checks = 0
     while True:
         try:
             link, evidence_hash, sender_domain = reader.find_link(
@@ -400,6 +410,11 @@ def run_verification(repo_root: Path) -> dict[str, object]:
         except VerificationGateError as exc:
             if str(exc) != "verification_message_pending" or time.monotonic() >= deadline:
                 raise
+            pending_checks += 1
+            print(
+                "Verification message not visible yet; checking again "
+                f"({pending_checks}, maximum wait {WAIT_SECONDS} seconds)."
+            )
             time.sleep(POLL_SECONDS)
     checks["one_authenticated_message"] = "PASS"
     checks["one_allowlisted_verification_link"] = "PASS"
