@@ -1,0 +1,140 @@
+from __future__ import annotations
+
+import json
+import unittest
+from datetime import UTC, datetime, timedelta
+
+try:
+    from scripts.phase5_workday_cdpq_email_verification import (
+        VerificationGateError,
+        WorkdayVerificationMessageReader,
+    )
+except ImportError:
+    from phase5_workday_cdpq_email_verification import (
+        VerificationGateError,
+        WorkdayVerificationMessageReader,
+    )
+
+
+ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
+
+
+class FakeTokenProvider:
+    def acquire_token(self) -> str:
+        return "test-only-access-token"
+
+
+class FakeResponse:
+    def __init__(self, payload):
+        self._payload = payload
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, exc_type, exc, traceback):
+        return None
+
+    def read(self) -> bytes:
+        return json.dumps(self._payload).encode()
+
+
+def message(
+    message_id: str = "verification-1",
+    *,
+    sender: str = "no-reply@myworkday.com",
+    subject: str = "Verify your Workday email address",
+    auth: str = "dmarc=pass",
+):
+    return {
+        "id": message_id,
+        "subject": subject,
+        "receivedDateTime": datetime.now(UTC).isoformat().replace("+00:00", "Z"),
+        "from": {"emailAddress": {"address": sender}},
+        "internetMessageHeaders": [
+            {"name": "Authentication-Results", "value": auth}
+        ],
+    }
+
+
+class WorkdayVerificationMessageReaderTests(unittest.TestCase):
+    def reader(self, messages, body):
+        def opener(request, **kwargs):
+            del kwargs
+            url = request.full_url
+            if "mailFolders/inbox/messages" in url:
+                return FakeResponse({"value": messages})
+            return FakeResponse({"id": "verification-1", "body": {"content": body}})
+
+        return WorkdayVerificationMessageReader(FakeTokenProvider(), opener=opener)
+
+    def test_selects_one_authenticated_message_and_one_allowlisted_link(self):
+        secret_link = ORIGIN + "/verify?token=test-only-secret"
+        reader = self.reader([message()], f"Use <a href='{secret_link}'>Verify</a>")
+        link, evidence_hash, sender_domain = reader.find_link(
+            requested_after=datetime.now(UTC) - timedelta(minutes=2),
+            exact_origin=ORIGIN,
+        )
+        self.assertEqual(link, secret_link)
+        self.assertEqual(sender_domain, "myworkday.com")
+        self.assertEqual(len(evidence_hash), 64)
+        self.assertNotIn("test-only-secret", evidence_hash)
+
+    def test_rejects_unauthenticated_message(self):
+        reader = self.reader(
+            [message(auth="dmarc=fail; spf=pass; dkim=fail")],
+            ORIGIN + "/verify?token=test",
+        )
+        with self.assertRaisesRegex(VerificationGateError, "pending"):
+            reader.find_link(
+                requested_after=datetime.now(UTC) - timedelta(minutes=2),
+                exact_origin=ORIGIN,
+            )
+
+    def test_rejects_wrong_sender_domain(self):
+        reader = self.reader(
+            [message(sender="no-reply@evil.example")],
+            ORIGIN + "/verify?token=test",
+        )
+        with self.assertRaisesRegex(VerificationGateError, "pending"):
+            reader.find_link(
+                requested_after=datetime.now(UTC) - timedelta(minutes=2),
+                exact_origin=ORIGIN,
+            )
+
+    def test_rejects_multiple_matching_messages(self):
+        reader = self.reader(
+            [message("verification-1"), message("verification-2")],
+            ORIGIN + "/verify?token=test",
+        )
+        with self.assertRaisesRegex(VerificationGateError, "ambiguous"):
+            reader.find_link(
+                requested_after=datetime.now(UTC) - timedelta(minutes=2),
+                exact_origin=ORIGIN,
+            )
+
+    def test_rejects_non_workday_verification_link(self):
+        reader = self.reader(
+            [message()],
+            "https://evil.example/verify?token=test-only-secret",
+        )
+        with self.assertRaisesRegex(VerificationGateError, "missing"):
+            reader.find_link(
+                requested_after=datetime.now(UTC) - timedelta(minutes=2),
+                exact_origin=ORIGIN,
+            )
+
+    def test_link_allowlist_accepts_workday_hosts_only(self):
+        self.assertTrue(
+            WorkdayVerificationMessageReader._link_allowed(
+                "https://wd5.myworkday.com/verify?token=x", ORIGIN
+            )
+        )
+        self.assertFalse(
+            WorkdayVerificationMessageReader._link_allowed(
+                "https://myworkday.com.evil.example/verify?token=x", ORIGIN
+            )
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()
