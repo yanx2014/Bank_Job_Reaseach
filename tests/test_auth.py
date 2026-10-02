@@ -780,8 +780,8 @@ class MsalMailboxIdentityTests(unittest.TestCase):
                 del scopes
                 return {"user_code": "local-only", "message": "local prompt"}
 
-            def acquire_token_by_device_flow(self, flow):
-                del flow
+            def acquire_token_by_device_flow(self, flow, **kwargs):
+                del flow, kwargs
                 return {
                     "access_token": "test-access-token",
                     "id_token_claims": {"preferred_username": username},
@@ -850,6 +850,31 @@ class MsalMailboxIdentityTests(unittest.TestCase):
             self.assertEqual(len(backups), 1)
             self.assertEqual(backups[0].read_bytes(), b"test-only-unreadable-cache")
             self.assertEqual(len(writes), 1)
+
+    def test_device_flow_timeout_is_reported_without_hanging(self) -> None:
+        writes: list[tuple[str, str, str]] = []
+        modules = self.modules(EMAIL, writes)
+        base_app = modules["msal"].PublicClientApplication
+
+        class PendingApp(base_app):
+            def acquire_token_by_device_flow(self, flow, **kwargs):
+                del flow
+                self.exit_condition = kwargs.get("exit_condition")
+                return {"error": "authorization_pending"}
+
+        modules["msal"].PublicClientApplication = PendingApp
+        provider = MsalKeyringTokenProvider(
+            client_id="test-client",
+            mailbox_account=EMAIL,
+            cache_path="test-token-cache.bin",
+            device_prompt=lambda message: None,
+            device_flow_timeout_seconds=0,
+        )
+        with patch.dict(sys.modules, modules):
+            with self.assertRaisesRegex(OutlookGraphError, "timed out"):
+                provider.acquire_token()
+        self.assertEqual(writes, [])
+
 
 class PasswordRecoveryProbeTests(unittest.TestCase):
     def request(self) -> PasswordRecoveryProbeRequest:
