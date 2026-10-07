@@ -65,12 +65,15 @@ class WorkdayAdapter(StructuredFormAdapter):
                 )
             )
 
-        if self._snapshot.workflow_step_count != 5:
+        if self._snapshot.workflow_step_count not in {4, 5}:
             issues.append(
                 ValidationIssue(
                     code="unexpected_workday_progress",
                     field="form",
-                    message="the approved CDPQ Workday flow must contain five stages",
+                    message=(
+                        "the approved CDPQ Workday flow must expose four authenticated "
+                        "application stages or five stages including account access"
+                    ),
                 )
             )
 
