@@ -1,0 +1,51 @@
+# Phase 5: one session per application
+
+## Why this replaces one Gate per field
+
+The CDPQ pilot had six separate field definitions in `My Information`. The
+read-only drift diagnostic found all six present and unchanged after a previous
+instantaneous check had failed. A Workday form can render in stages; an
+immediate snapshot is not a reliable signal that its layout has changed.
+
+The pilot now waits briefly for three consecutive compatible metadata snapshots,
+then completes every approved field it can in the same headed Playwright session.
+Playwright locators are resolved again after a form re-render. A persistent new
+field, changed requirement, unexpected origin, CAPTCHA, conflicting prefilled
+value, or unverifiable readback stops the affected application.
+
+## Current implemented pilot
+
+`scripts/windows/Run_Phase5_CDPQ_One_Session_Pilot.bat` updates the dedicated
+Phase 5 branch, runs the tests, and invokes one browser process. The Python
+pilot authenticates at the exact CDPQ Workday origin, fills and reads back the
+five approved answers for `My Information`, omits the unknown optional street,
+and can resolve one conditional preferred-name field from the verified profile.
+It then clicks exactly one inspected intermediate Continue button and inventories
+`My Experience` in that same session. The report stores field definitions and
+status, not values. It cannot upload a CV or submit an application.
+
+The Continue attempt is recorded before clicking. An uncertain result cannot be
+retried automatically. A successful run ends at `My Experience` with one batch
+of safe field definitions for the next implementation step.
+
+## Build the production runner from this pilot
+
+1. Use one persistent browser context per job, with origin and requisition
+   checks at each stage. Resume from a safe checkpoint and reconcile the live
+   stage before any potentially repeated action.
+2. Map stable field fingerprints to the approved candidate profile and private
+   answer catalog. Resolve known conditional fields in memory. Collect all
+   genuinely missing answers as one batch instead of asking for each field.
+3. Complete `My Experience` and later stages in the same session after their
+   field definitions are validated. Choose the French CV or English resume from
+   the offer language and compare it with the latest approved LinkedIn version.
+   Generate the tailored cover letter from the repository rules.
+4. Inspect the final Review page, verify entered answers and documents, then
+   consume the scoped campaign authorization before exactly one final Submit.
+   Reconcile confirmation without an automatic second submission.
+5. Record the outcome in the job ledger and CSV, then move to the next eligible
+   job. The MCP server should expose safe status, batch questions, and controlled
+   start/resume rather than requiring a new BAT file for each field or stage.
+
+The current pilot is one verified slice of that runner. Its browser progress
+is not evidence that the complete application workflow is ready for production.
