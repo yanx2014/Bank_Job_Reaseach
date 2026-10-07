@@ -7,7 +7,7 @@ set "PYTHON=%REPO%\.venv\Scripts\python.exe"
 
 echo ============================================================
 echo Phase 5 CDPQ one-session pilot
-echo Launcher version: 1
+echo Launcher version: 2 - headless required
 echo ============================================================
 echo.
 echo This reusable launcher updates the Phase 5 code and runs the
