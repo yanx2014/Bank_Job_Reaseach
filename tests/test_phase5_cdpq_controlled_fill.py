@@ -1,11 +1,13 @@
 from __future__ import annotations
 
 import json
+import hashlib
 import unittest
 
 from scripts.phase5_cdpq_controlled_fill_core import (
     ControlledFillError, apply_plan, build_plan, match_live_metadata,
     metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
+    approved_phone_layout,
 )
 
 
@@ -194,6 +196,76 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
                 clock=lambda: ticks[0],
                 pause=lambda duration: ticks.__setitem__(0, ticks[0] + duration),
             )
+
+    def phone_fields(self):
+        return [
+            {"field_fingerprint": hashlib.sha256(f"{ORIGIN}\n{label}\n{kind}".encode()).hexdigest()[:16],
+             "normalized_label": label, "label": label.replace("_", " ").title(),
+             "input_type": kind, "required": required}
+            for label, kind, required in [
+                ("yes", "radio", False), ("phone_extension", "text", False),
+                ("no", "radio", False), ("country_phone_code", "text", True),
+                ("phone_number", "text", True),
+            ]
+        ]
+
+    def test_reviewed_phone_layout_uses_only_verified_number_and_omits_optional_choices(self):
+        self.answers["contact.phone"] = {
+            "value": "+33 6 00 00 00 00", "status": "verified", "scope": "application_form",
+        }
+        observed = self.fields + self.phone_fields()
+        layout, planned = approved_phone_layout(self.fields, observed, self.answers, exact_origin=ORIGIN)
+        self.assertEqual(len(layout), 11)
+        self.assertEqual([(item.answer_key, item.omit) for item in planned],
+                         [("", True), ("", True), ("", True),
+                          ("contact.phone", False), ("contact.phone", False)])
+        self.assertEqual([item.value for item in planned if not item.omit], ["+33", "600000000"])
+        controls = [FakeControl(False if field.input_type == "radio" else "") for field in planned]
+        self.assertEqual(apply_plan(planned, controls), (2, 2))
+        self.assertFalse(any(controls[i].fills for i in range(3)))
+        controls[0].value = True
+        with self.assertRaisesRegex(ControlledFillError, "omitted_field_already_populated"):
+            apply_plan(planned, controls)
+
+    def test_phone_layout_stops_on_missing_pair_unknown_fields_or_unverified_answer(self):
+        self.answers["contact.phone"] = {
+            "value": "+33 6 00 00 00 00", "status": "verified", "scope": "application_form",
+        }
+        observed = self.fields + self.phone_fields()
+        with self.assertRaisesRegex(ControlledFillError, "phone_layout_needs_classification"):
+            approved_phone_layout(self.fields, observed[:-1], self.answers, exact_origin=ORIGIN)
+        wrong = [dict(field) for field in observed]
+        wrong[-1]["required"] = False
+        with self.assertRaisesRegex(ControlledFillError, "phone_field_identity_changed"):
+            approved_phone_layout(self.fields, wrong, self.answers, exact_origin=ORIGIN)
+        self.answers["contact.phone"]["status"] = "unverified"
+        with self.assertRaisesRegex(ControlledFillError, "phone_answer_unverified"):
+            approved_phone_layout(self.fields, observed, self.answers, exact_origin=ORIGIN)
+
+    def test_stability_waits_for_reviewed_phone_section(self):
+        self.answers["contact.phone"] = {
+            "value": "+33 6 00 00 00 00", "status": "verified", "scope": "application_form",
+        }
+        full = self.fields + self.phone_fields()
+        sequence = [self.fields, self.fields, full, full, full]
+        ticks = [0.0]
+        reads = []
+        def read_fields():
+            result = sequence[len(reads)]
+            reads.append(result)
+            return result
+        def accept(fields):
+            try:
+                approved_phone_layout(self.fields, fields, self.answers, exact_origin=ORIGIN)
+                return True
+            except ControlledFillError:
+                return False
+        result = wait_for_stable_metadata(
+            read_fields, accept=accept, timeout_seconds=2, interval_seconds=0.2,
+            clock=lambda: ticks[0], pause=lambda duration: ticks.__setitem__(0, ticks[0] + duration),
+        )
+        self.assertIs(result, full)
+        self.assertEqual(len(reads), 5)
 
     def test_approved_preferred_name_conditional_field(self):
         observed = self.fields + [{
