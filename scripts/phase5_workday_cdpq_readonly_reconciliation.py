@@ -49,6 +49,8 @@ except ImportError:
 
 
 REPORT_NAME = "phase5_workday_cdpq_readonly_reconciliation.json"
+POST_RETRY_REPORT_NAME = "phase5_workday_cdpq_post_retry_reconciliation.json"
+REVIEWED_RETRY_REPORT_NAME = "phase5_workday_cdpq_reviewed_retry.json"
 
 
 def _json(path: Path) -> dict[str, object]:
@@ -120,9 +122,12 @@ def _write_report(path: Path, report: dict[str, object]) -> None:
     temporary.replace(path)
 
 
-def run_reconciliation(repo_root: Path) -> dict[str, object]:
+def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False) -> dict[str, object]:
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
-    previous = _json(repo_root / "runtime" / "phase5_workday_cdpq_one_session_pilot.json")
+    previous = _json(repo_root / "runtime" / (
+        REVIEWED_RETRY_REPORT_NAME if reviewed_retry else
+        "phase5_workday_cdpq_one_session_pilot.json"
+    ))
     require_ambiguous_pilot(previous, origin=pilot.exact_origin,
                             requisition=pilot.job_requisition_id)
     status = _json(repo_root / "runtime" / "phase5_cdpq_pilot_status.json")
@@ -152,7 +157,9 @@ def run_reconciliation(repo_root: Path) -> dict[str, object]:
         "continue_clicked": False, "application_submitted": False,
         "retry_authorized": False, "next_action": "manual_review",
     }
-    path = repo_root / "runtime" / REPORT_NAME
+    path = repo_root / "runtime" / (
+        POST_RETRY_REPORT_NAME if reviewed_retry else REPORT_NAME
+    )
     runtime = None
     try:
         runtime = PlaywrightRuntime.launch(
@@ -227,6 +234,29 @@ def run_reconciliation(repo_root: Path) -> dict[str, object]:
             return _LiveControl(page, main, field.fingerprint, field.input_type,
                                 pilot.exact_origin).read()
         report["counts"] = classify_values(full_plan, read_value)
+        text_fields = [field for field in full_plan
+                       if field.input_type in {"text", "email", "tel"}]
+        text_controls = [
+            _LiveControl(page, main, field.fingerprint, field.input_type,
+                         pilot.exact_origin)._locator()
+            for field in text_fields
+        ]
+        report["text_control_count"] = len(text_controls)
+        report["text_controls_visible"] = sum(control.is_visible() for control in text_controls)
+        report["text_controls_enabled"] = sum(control.is_enabled() for control in text_controls)
+        report["text_controls_editable"] = sum(control.is_editable() for control in text_controls)
+        report["first_text_control_editable"] = (
+            text_controls[0].is_editable() if text_controls else None
+        )
+        if text_controls:
+            try:
+                # Playwright's trial checks actionability without clicking.
+                text_controls[0].click(trial=True, timeout=5000)
+            except Exception as exc:
+                report["first_text_trial_actionable"] = False
+                report["first_text_trial_error_type"] = type(exc).__name__
+            else:
+                report["first_text_trial_actionable"] = True
         report["status"] = "PASS"
         counts = report["counts"]
         report["outcome"] = (
@@ -257,9 +287,15 @@ def run_reconciliation(repo_root: Path) -> dict[str, object]:
 
 
 def main() -> int:
+    if sys.argv[1:] not in ([], ["--reviewed-retry"]):
+        print("Mode non pris en charge.")
+        return 2
     print("Rapprochement CDPQ en lecture seule : aucune saisie ni changement d'étape.")
     try:
-        report = run_reconciliation(Path(__file__).resolve().parents[1])
+        report = run_reconciliation(
+            Path(__file__).resolve().parents[1],
+            reviewed_retry=sys.argv[1:] == ["--reviewed-retry"],
+        )
     except Exception as exc:
         print(f"ÉCHEC : {type(exc).__name__}. Rapport sûr conservé si le navigateur a démarré.")
         return 1

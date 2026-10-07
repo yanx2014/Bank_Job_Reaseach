@@ -52,6 +52,7 @@ except ImportError:
 APPROVAL_PHRASE = "APPROVE CDPQ CONTROLLED FILL"
 ONE_SESSION_APPROVAL_PHRASE = "APPROVE CDPQ ONE SESSION PILOT"
 REVIEWED_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ REVIEWED RETRY"
+SECOND_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ SECOND REVIEWED RETRY"
 REPORT_NAME = "phase5_workday_cdpq_controlled_fill.json"
 ORCHESTRATOR_NAME = "phase5_cdpq_pilot_status.json"
 METADATA_NAME = "phase5_workday_cdpq_field_metadata_inventory.json"
@@ -59,6 +60,8 @@ DRIFT_REPORT_NAME = "phase5_workday_cdpq_field_drift_diagnostic.json"
 ONE_SESSION_REPORT_NAME = "phase5_workday_cdpq_one_session_pilot.json"
 REVIEWED_RETRY_REPORT_NAME = "phase5_workday_cdpq_reviewed_retry.json"
 READONLY_RECONCILIATION_NAME = "phase5_workday_cdpq_readonly_reconciliation.json"
+POST_RETRY_RECONCILIATION_NAME = "phase5_workday_cdpq_post_retry_reconciliation.json"
+SECOND_RETRY_REPORT_NAME = "phase5_workday_cdpq_second_reviewed_retry.json"
 
 
 def _load_json(path: Path) -> dict[str, object]:
@@ -212,8 +215,10 @@ def _advance_to_my_experience(page, main, exact_origin: str,
 
 def run_gate(repo_root: Path, *, inspect_only: bool = False,
              advance_one_stage: bool = False, headless: bool = False,
-             reviewed_retry: bool = False) -> dict[str, object]:
-    if (inspect_only and advance_one_stage) or (reviewed_retry and not advance_one_stage):
+             reviewed_retry: bool = False, second_retry: bool = False) -> dict[str, object]:
+    if ((inspect_only and advance_one_stage)
+            or ((reviewed_retry or second_retry) and not advance_one_stage)
+            or (reviewed_retry and second_retry)):
         raise ControlledFillError("mode_conflict")
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     status = _load_json(repo_root / "runtime" / ORCHESTRATOR_NAME)
@@ -263,13 +268,21 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         previous_path = repo_root / "runtime" / (
             ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
         )
-        if reviewed_retry:
-            retry_path = repo_root / "runtime" / REVIEWED_RETRY_REPORT_NAME
+        if reviewed_retry or second_retry:
+            retry_path = repo_root / "runtime" / (
+                SECOND_RETRY_REPORT_NAME if second_retry else REVIEWED_RETRY_REPORT_NAME
+            )
             if retry_path.exists():
                 raise ControlledFillError("reviewed_retry_already_attempted")
-            previous = _load_json(previous_path)
+            previous = _load_json(
+                repo_root / "runtime" / REVIEWED_RETRY_REPORT_NAME
+                if second_retry else previous_path
+            )
             reconciliation = _load_json(
-                repo_root / "runtime" / READONLY_RECONCILIATION_NAME
+                repo_root / "runtime" / (
+                    POST_RETRY_RECONCILIATION_NAME if second_retry
+                    else READONLY_RECONCILIATION_NAME
+                )
             )
             require_reviewed_empty_retry(
                 previous, reconciliation, exact_origin=pilot.exact_origin,
@@ -311,6 +324,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         "browser_close_failed": False,
     }
     report_path = repo_root / "runtime" / (
+        SECOND_RETRY_REPORT_NAME if second_retry else
         REVIEWED_RETRY_REPORT_NAME if reviewed_retry else
         DRIFT_REPORT_NAME if inspect_only else
         ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
@@ -535,7 +549,8 @@ def main() -> int:
         print(json.dumps(summarize_ambiguous_fill_report(existing), sort_keys=True))
         return 0
     reviewed_retry = sys.argv[1:] == ["--reviewed-retry"]
-    if reviewed_retry:
+    second_retry = sys.argv[1:] == ["--second-reviewed-retry"]
+    if reviewed_retry or second_retry:
         inspect_only, advance_one_stage, headless_advance = False, True, False
     else:
         try:
@@ -560,7 +575,8 @@ def main() -> int:
                 print("Browser mode: headless. Challenges stop for a headed handoff.")
         else:
             print("It does not click Continue, upload a CV, or submit an application.")
-        phrase = (REVIEWED_RETRY_APPROVAL_PHRASE if reviewed_retry else
+        phrase = (SECOND_RETRY_APPROVAL_PHRASE if second_retry else
+                  REVIEWED_RETRY_APPROVAL_PHRASE if reviewed_retry else
                   ONE_SESSION_APPROVAL_PHRASE if advance_one_stage else APPROVAL_PHRASE)
         if input(f"Type {phrase} to continue: ").strip() != phrase:
             print("CANCELLED: no Workday action occurred.")
@@ -568,10 +584,12 @@ def main() -> int:
     try:
         report = run_gate(Path(__file__).resolve().parents[1],
                           inspect_only=inspect_only, advance_one_stage=advance_one_stage,
-                          headless=headless_advance, reviewed_retry=reviewed_retry)
+                          headless=headless_advance, reviewed_retry=reviewed_retry,
+                          second_retry=second_retry)
     except Exception as exc:
         print(f"FAILED: {type(exc).__name__}")
         safe_path = Path(__file__).resolve().parents[1] / "runtime" / (
+            SECOND_RETRY_REPORT_NAME if second_retry else
             REVIEWED_RETRY_REPORT_NAME if reviewed_retry else
             DRIFT_REPORT_NAME if inspect_only else
             ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
@@ -580,6 +598,8 @@ def main() -> int:
             safe = _load_json(safe_path)
             print(f"Failure step: {safe.get('failure_step', 'unknown')}")
             print(f"Browser page closed on failure: {safe.get('browser_page_closed_on_failure')}")
+            if safe.get("failure_cause_category"):
+                print(f"Safe failure cause: {safe['failure_cause_category']}")
             print(f"Personal data may have been entered: {safe.get('personal_data_entered')}")
             print(f"Continue may have been clicked: {safe.get('continue_clicked')}")
         except ControlledFillError:

@@ -5,6 +5,7 @@ import hashlib
 import unittest
 from contextlib import redirect_stdout
 from io import StringIO
+from pathlib import Path
 from unittest.mock import patch
 
 from scripts.phase5_cdpq_controlled_fill_core import (
@@ -14,6 +15,7 @@ from scripts.phase5_cdpq_controlled_fill_core import (
     require_safe_fill_retry, require_reviewed_empty_retry,
     summarize_ambiguous_fill_report,
 )
+from scripts.phase5_workday_cdpq_controlled_fill import run_gate
 
 
 ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
@@ -50,6 +52,13 @@ class FailingControl(FakeControl):
 
 
 class Phase5CdpqControlledFillTests(unittest.TestCase):
+    def test_second_reviewed_retry_cannot_run_as_unadvanced_or_inspection_mode(self):
+        with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
+            run_gate(Path("unused"), second_retry=True)
+        with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
+            run_gate(Path("unused"), inspect_only=True,
+                     advance_one_stage=True, second_retry=True)
+
     def test_reviewed_retry_requires_exact_empty_reconciliation_after_failure(self):
         previous = {
             "status": "FAIL", "exact_origin": ORIGIN,
@@ -394,6 +403,18 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
         })
         with self.assertRaisesRegex(ValueError, "unknown_failure_step"):
             mark_step(report, "secret-form-value-or-url")
+
+    def test_wrapped_browser_failure_records_only_allowlisted_cause(self):
+        try:
+            raise RuntimeError("Timeout while filling private-value@example.com")
+        except RuntimeError as cause:
+            try:
+                raise ControlledFillError("field_mutation_result_unknown") from cause
+            except ControlledFillError as failure:
+                report = {}
+                record_failure(report, failure, None)
+        self.assertEqual(report["failure_cause_category"], "browser_timeout")
+        self.assertNotIn("private-value", json.dumps(report))
 
     def test_old_and_new_one_session_launchers_both_run_headless(self):
         self.assertEqual(runner_mode(["--advance-one-stage"]), (False, True, True))

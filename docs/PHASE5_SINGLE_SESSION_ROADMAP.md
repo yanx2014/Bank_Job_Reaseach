@@ -83,3 +83,14 @@ repeat once that report exists. It can only fill `My Information`, inspect one
 intermediate Continue, and inventory `My Experience`. Later application pages,
 document upload, and final Review still require separately tested gates. The
 mode does not authorize final Submit.
+
+The user-entered one-use phrase launched the reviewed retry on 8 October. It
+stopped on the first field mutation with `field_mutation_result_unknown` before
+any verified field or Continue action. A separate post-retry read-only browser
+check found all 11 controls empty again. All eight text controls were visible,
+enabled and editable; the first passed a Playwright trial actionability check
+without a real click. These observations do not identify the original browser
+exception, so the mutation must not be repeated automatically. A second,
+separately approved retry mode now records only an allowlisted category for a
+wrapped browser error, preserving both prior reports. No CV was uploaded and
+no application was submitted.

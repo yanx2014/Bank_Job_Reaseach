@@ -138,10 +138,38 @@ def record_failure(report: dict[str, object], exc: Exception, page: object | Non
         else name if re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,79}", name)
         else "unexpected_exception"
     )
+    cause = exc.__cause__
+    if cause is not None:
+        if isinstance(cause, ControlledFillError) and str(cause) in SAFE_CAUSE_CODES:
+            report["failure_cause_category"] = str(cause)
+        else:
+            message = str(cause).casefold()
+            report["failure_cause_category"] = next(
+                (category for marker, category in SAFE_BROWSER_CAUSES
+                 if marker in message),
+                "unclassified_browser_error",
+            )
     try:
         report["browser_page_closed_on_failure"] = bool(page.is_closed()) if page is not None else None
     except Exception:
         report["browser_page_closed_on_failure"] = None
+
+
+SAFE_CAUSE_CODES = frozenset({
+    "live_field_identity_changed", "live_field_count_changed",
+    "profile_answer_type_invalid",
+})
+SAFE_BROWSER_CAUSES = (
+    ("target page, context or browser has been closed", "target_closed"),
+    ("execution context was destroyed", "context_destroyed"),
+    ("element is not editable", "element_not_editable"),
+    ("element is not visible", "element_not_visible"),
+    ("element is not enabled", "element_not_enabled"),
+    ("element is detached", "element_detached"),
+    ("strict mode violation", "locator_ambiguous"),
+    ("cannot fill input of type", "unsupported_input_type"),
+    ("timeout", "browser_timeout"),
+)
 
 
 def runner_mode(args: list[str]) -> tuple[bool, bool, bool]:
