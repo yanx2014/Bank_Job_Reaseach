@@ -42,6 +42,17 @@ def record_failure(report: dict[str, object], exc: Exception, page: object | Non
         report["browser_page_closed_on_failure"] = None
 
 
+def runner_mode(args: list[str]) -> tuple[bool, bool, bool]:
+    """Return (inspect, advance, headless); legacy advance is also headless."""
+    if not args:
+        return False, False, True
+    if args == ["--inspect-fields"]:
+        return True, False, True
+    if args in (["--advance-one-stage"], ["--advance-one-stage", "--headless"]):
+        return False, True, True
+    raise ControlledFillError("unsupported_mode")
+
+
 EXPECTED_BINDINGS = {
     "given_name_s": "identity.first_name",
     "family_name": "identity.last_name",
@@ -350,14 +361,20 @@ def build_plan(
     return plan
 
 
-def apply_plan(plan: list[PlannedField], controls: list[FieldControl]) -> tuple[int, int]:
+def apply_plan(
+    plan: list[PlannedField], controls: list[FieldControl],
+    *, before_mutation: Callable[[], None] | None = None,
+) -> tuple[int, int]:
     """Preflight all controls, fill text first, checkbox last, verify every readback.
 
     Returns (changed, verified). A failed operation is never retried here.
     """
     if len(plan) != len(controls):
         raise ControlledFillError("live_field_count_changed")
-    before = [control.read() for control in controls]
+    try:
+        before = [control.read() for control in controls]
+    except Exception as exc:
+        raise ControlledFillError("field_preflight_read_failed") from exc
     for field, current in zip(plan, before, strict=True):
         if field.omit:
             if current not in ("", False):
@@ -374,9 +391,18 @@ def apply_plan(plan: list[PlannedField], controls: list[FieldControl]) -> tuple[
             continue
         control = controls[index]
         if before[index] != field.value:
-            control.fill(field.value)  # type: ignore[arg-type]
+            if before_mutation is not None:
+                before_mutation()
+            try:
+                control.fill(field.value)  # type: ignore[arg-type]
+            except Exception as exc:
+                raise ControlledFillError("field_mutation_result_unknown") from exc
             changed += 1
-        if control.read() != field.value:
+        try:
+            readback = control.read()
+        except Exception as exc:
+            raise ControlledFillError("field_readback_unavailable") from exc
+        if readback != field.value:
             raise ControlledFillError("field_readback_mismatch")
         verified += 1
     return changed, verified
