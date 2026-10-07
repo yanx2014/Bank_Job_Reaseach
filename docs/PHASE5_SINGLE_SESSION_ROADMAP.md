@@ -8,7 +8,7 @@ instantaneous check had failed. A Workday form can render in stages; an
 immediate snapshot is not a reliable signal that its layout has changed.
 
 The pilot now waits briefly for three consecutive compatible metadata snapshots,
-then completes every approved field it can in the same headed Playwright session.
+then completes every approved field it can in the same Playwright session.
 Playwright locators are resolved again after a form re-render. A persistent new
 field, changed requirement, unexpected origin, CAPTCHA, conflicting prefilled
 value, or unverifiable readback stops the affected application.
@@ -16,13 +16,17 @@ value, or unverifiable readback stops the affected application.
 ## Current implemented pilot
 
 `scripts/windows/Run_Phase5_CDPQ_One_Session_Pilot.bat` updates the dedicated
-Phase 5 branch, runs the tests, and invokes one browser process. The Python
+Phase 5 branch, runs the tests, and invokes one headless Chromium process. The Python
 pilot authenticates at the exact CDPQ Workday origin, fills and reads back the
 five approved answers for `My Information`, omits the unknown optional street,
 and can resolve one conditional preferred-name field from the verified profile.
 It then clicks exactly one inspected intermediate Continue button and inventories
 `My Experience` in that same session. The report stores field definitions and
 status, not values. It cannot upload a CV or submit an application.
+
+Headless mode removes the visible window, not the browser process or the need
+to inspect the live form. If a CAPTCHA or verification challenge appears, the
+headless run stops; it must be reconciled and handed off to a headed session.
 
 The Continue attempt is recorded before clicking. An uncertain result cannot be
 retried automatically. A successful run ends at `My Experience` with one batch
