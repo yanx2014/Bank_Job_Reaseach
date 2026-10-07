@@ -19,7 +19,7 @@ try:
     from .phase5_cdpq_controlled_fill_core import (
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
         metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
-        approved_phone_layout, mark_step, record_failure,
+        approved_phone_layout, mark_step, record_failure, runner_mode,
     )
     from .phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from .phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -33,7 +33,7 @@ except ImportError:
     from phase5_cdpq_controlled_fill_core import (
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
         metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
-        approved_phone_layout, mark_step, record_failure,
+        approved_phone_layout, mark_step, record_failure, runner_mode,
     )
     from phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -403,12 +403,16 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
             raise ControlledFillError("live_field_count_changed")
         controls = [_LiveControl(page, main, field.fingerprint, field.input_type,
                                  pilot.exact_origin) for field in plan]
-        # Set conservatively before mutation: if the browser fails midway, the
-        # report cannot falsely claim that no personal information was entered.
-        report["personal_data_entered"] = True
-        _write_safe_report(report_path, report)
+        # Preflight all controls before marking a possible write. The callback
+        # persists the uncertainty immediately before each attempted mutation.
+        def checkpoint_before_mutation():
+            report["personal_data_entered"] = True
+            _write_safe_report(report_path, report)
+
         mark_step(report, "field_readback_and_fill")
-        changed, verified = apply_plan(plan, controls)
+        changed, verified = apply_plan(
+            plan, controls, before_mutation=checkpoint_before_mutation,
+        )
         report["fields_changed"] = changed
         report["fields_verified"] = verified
         mark_step(report, "post_fill_validation")
@@ -496,11 +500,9 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
 
 
 def main() -> int:
-    inspect_only = len(sys.argv) == 2 and sys.argv[1] == "--inspect-fields"
-    advance_one_stage = len(sys.argv) == 2 and sys.argv[1] == "--advance-one-stage"
-    headless_advance = len(sys.argv) == 3 and sys.argv[1:] == ["--advance-one-stage", "--headless"]
-    advance_one_stage = advance_one_stage or headless_advance
-    if len(sys.argv) > 1 and not (inspect_only or advance_one_stage):
+    try:
+        inspect_only, advance_one_stage, headless_advance = runner_mode(sys.argv[1:])
+    except ControlledFillError:
         print("FAILED: unsupported mode")
         return 2
     print("=" * 60)
