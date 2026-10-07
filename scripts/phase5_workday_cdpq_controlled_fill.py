@@ -18,10 +18,11 @@ from ats_automation.enums import AccountState
 try:
     from .phase5_cdpq_controlled_fill_core import (
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
-        metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
+        metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_names,
         approved_phone_layout, mark_step, record_failure, runner_mode,
         require_safe_fill_retry, require_reviewed_empty_retry,
         summarize_ambiguous_fill_report,
+        previous_employer_from_verified_history,
     )
     from .phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from .phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -36,10 +37,11 @@ try:
 except ImportError:
     from phase5_cdpq_controlled_fill_core import (
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
-        metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
+        metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_names,
         approved_phone_layout, mark_step, record_failure, runner_mode,
         require_safe_fill_retry, require_reviewed_empty_retry,
         summarize_ambiguous_fill_report,
+        previous_employer_from_verified_history,
     )
     from phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -95,7 +97,8 @@ def _load_json(path: Path) -> dict[str, object]:
 class _LiveControl:
     def __init__(self, page, main, fingerprint: str, input_type: str, exact_origin: str,
                  *, text_entry_method: str = "fill", position: int | None = None,
-                 expected_count: int | None = None):
+                 expected_count: int | None = None, element_id: str | None = None,
+                 field_context: str = ""):
         self.page = page
         self.main = main
         self.fingerprint = fingerprint
@@ -108,8 +111,20 @@ class _LiveControl:
             raise ValueError("bound_field_position_incomplete")
         self.position = position
         self.expected_count = expected_count
+        self.element_id = element_id
+        self.field_context = field_context
 
     def _locator(self):
+        if self.element_id:
+            assert_exact_origin(self.page.url, self.exact_origin)
+            locator = self.main.locator(f"[id={json.dumps(self.element_id)}]")
+            if locator.count() != 1:
+                raise ControlledFillError("live_field_identity_changed")
+            field = _safe_one_field_metadata(locator, exact_origin=self.exact_origin)
+            if (field["field_fingerprint"] != self.fingerprint
+                    or field["input_type"] != self.input_type):
+                raise ControlledFillError("live_field_identity_changed")
+            return locator
         if self.position is not None:
             # Workday can re-render between preflight and the first write. A
             # single-input check avoids another full-form evaluate_all scan.
@@ -152,18 +167,54 @@ class _LiveControl:
         return visible.nth(matches[0])
 
     def read(self) -> str | bool:
+        if self.field_context == "formField-countryPhoneCode":
+            self._locator()
+            selected = self.main.locator('[data-automation-id="formField-countryPhoneCode"] [data-automation-id="selectedItem"]')
+            if selected.count() == 0:
+                return ""
+            if selected.count() != 1:
+                raise ControlledFillError("phone_code_selection_ambiguous")
+            code = re.search(r"\+\d{1,4}", selected.inner_text())
+            if code is None:
+                raise ControlledFillError("phone_code_selection_unreadable")
+            return code.group()
         if self.input_type in {"checkbox", "radio"}:
             return bool(self._locator().is_checked())
         return str(self._locator().input_value())
 
     def fill(self, value: str | bool) -> None:
-        if self.input_type == "checkbox":
-            if value is True:
-                self._locator().check()
-            elif value is False:
-                self._locator().uncheck()
-            else:
+        if self.field_context == "formField-countryPhoneCode":
+            if value != "+33":
+                raise ControlledFillError("phone_code_requires_review")
+            self._locator().fill(value)
+            option = self.page.get_by_role("option", name=re.compile(r"^France\s*\(\+33\)$"))
+            option.wait_for(state="visible", timeout=5000)
+            assert_exact_origin(self.page.url, self.exact_origin)
+            if option.count() != 1:
+                raise ControlledFillError("phone_code_option_ambiguous")
+            option.click()
+            if self.read() != value:
+                raise ControlledFillError("phone_code_selection_not_verified")
+        elif self.input_type in {"checkbox", "radio"}:
+            if type(value) is not bool:
                 raise ControlledFillError("profile_answer_type_invalid")
+            if self.input_type == "radio" and value is not True:
+                raise ControlledFillError("radio_cannot_be_unchecked")
+            locator = self._locator()
+            action_error = None
+            try:
+                locator.check() if value else locator.uncheck()
+            except Exception as exc:
+                action_error = exc
+            # Playwright checks the native state immediately after clicking.
+            # A controlled checkbox may update asynchronously or be replaced.
+            # Re-read the bound control; never repeat an uncertain click.
+            for attempt in range(20):
+                if self.read() is value:
+                    return
+                if attempt < 19:
+                    time.sleep(0.1)
+            raise ControlledFillError("checkbox_state_not_verified") from action_error
         else:
             if not isinstance(value, str):
                 raise ControlledFillError("profile_answer_type_invalid")
@@ -216,6 +267,42 @@ def _pause_before_browser_close(*, requested: bool, runtime: object | None) -> N
         time.sleep(5)
 
 
+def _complete_required_button_choice(page, main, exact_origin, context, desired, checkpoint) -> int:
+    """Select one inspected option and verify its display; defaults are read first."""
+    assert_exact_origin(page.url, exact_origin)
+    group = main.locator(f'[data-automation-id={json.dumps(context)}]')
+    button = group.get_by_role("button")
+    if group.count() != 1 or button.count() != 1:
+        raise ControlledFillError("required_choice_control_ambiguous")
+    current = " ".join(button.inner_text().split())
+    if current == desired:
+        return 0
+    if current not in {"", "Select One", "Select one", "Sélectionnez une option", "Sélectionner"}:
+        raise ControlledFillError("existing_choice_value_conflict")
+    button.click()
+    option = page.get_by_role("option", name=desired, exact=True)
+    option.wait_for(state="visible", timeout=5000)
+    assert_exact_origin(page.url, exact_origin)
+    if option.count() != 1:
+        raise ControlledFillError("required_choice_option_ambiguous")
+    checkpoint()
+    option.click()
+    for attempt in range(20):
+        assert_exact_origin(page.url, exact_origin)
+        if " ".join(button.inner_text().split()) == desired:
+            return 1
+        time.sleep(0.1)
+    raise ControlledFillError("required_choice_readback_mismatch")
+
+
+def _safe_validation_state(main):
+    return main.locator('[data-automation-id^="formField-"]').evaluate_all(r"""roots => roots
+      .filter(root => Array.from(root.querySelectorAll('[aria-invalid="true"], [role="alert"], [data-automation-id="errorMessage"]'))
+        .some(el => el.getBoundingClientRect().width > 0 && el.getBoundingClientRect().height > 0 && getComputedStyle(el).visibility !== 'hidden'))
+      .map(root => root.getAttribute('data-automation-id'))
+      .filter(context => /^formField-[A-Za-z0-9_-]{1,100}$/.test(context || ''))""")
+
+
 def _advance_to_my_experience(page, main, exact_origin: str,
                               report: dict[str, object],
                               checkpoint: Callable[[], None],
@@ -263,6 +350,10 @@ def _advance_to_my_experience(page, main, exact_origin: str,
         heading = main.get_by_role("heading", name="My Experience", exact=True)
         if heading.count() == 1 and heading.is_visible():
             break
+        invalid = _safe_validation_state(main)
+        if invalid:
+            report["invalid_field_contexts"] = invalid
+            raise ControlledFillError("intermediate_validation_failed")
         if time.monotonic() >= deadline:
             raise ControlledFillError("continue_result_not_confirmed")
         time.sleep(0.5)
@@ -273,11 +364,11 @@ def _advance_to_my_experience(page, main, exact_origin: str,
         raise ControlledFillError("unexpected_final_submit_on_my_experience")
     report["workflow_stage"] = "my_experience"
     mark_step(report, "my_experience_inventory")
-    report["next_stage_field_inventory"] = _safe_field_inventory(main)
     report["next_stage_field_metadata"] = wait_for_stable_metadata(
         lambda: _safe_field_metadata(main, exact_origin=exact_origin),
         timeout_seconds=8, interval_seconds=0.35,
     )
+    report["next_stage_field_inventory"] = _safe_field_inventory(main)
     report["status"] = "PASS"
     report["failure_category"] = ""
     report["next_action"] = "classify_my_experience_from_safe_report"
@@ -287,13 +378,19 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
              advance_one_stage: bool = False, headless: bool = False,
              reviewed_retry: bool = False, second_retry: bool = False,
              keyboard_retry: bool = False, bound_retry: bool = False,
-             origin_retry: bool = False, trace_retry: bool = False) -> dict[str, object]:
+             origin_retry: bool = False, trace_retry: bool = False,
+             reviewed_resume: tuple[str, str, str] | None = None) -> dict[str, object]:
+    if reviewed_resume is not None:
+        if (len(reviewed_resume) != 3 or len(set(reviewed_resume)) != 3
+                or any(not re.fullmatch(r"phase5_workday_cdpq_[a-z0-9_]+\.json", name)
+                       for name in reviewed_resume)):
+            raise ControlledFillError("invalid_reviewed_report_names")
     if ((inspect_only and advance_one_stage)
             or ((reviewed_retry or second_retry or keyboard_retry or bound_retry
-                 or origin_retry or trace_retry)
+                 or origin_retry or trace_retry or reviewed_resume is not None)
                 and not advance_one_stage)
             or sum((reviewed_retry, second_retry, keyboard_retry,
-                    bound_retry, origin_retry, trace_retry)) > 1):
+                    bound_retry, origin_retry, trace_retry, reviewed_resume is not None)) > 1):
         raise ControlledFillError("mode_conflict")
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     status = _load_json(repo_root / "runtime" / ORCHESTRATOR_NAME)
@@ -328,6 +425,13 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         answers = candidate.get("answers")
         if not isinstance(answers, dict):
             raise ControlledFillError("candidate_profile_invalid")
+        if "employment.history_complete_to_cv_linkedin" in answers:
+            answers = dict(answers)
+            answers["employment.cdpq_previous_worker"] = {
+                "value": previous_employer_from_verified_history(
+                    answers, ("CDPQ", "La Caisse", "Caisse de dépôt et placement du Québec")),
+                "status": "verified", "scope": "application_form",
+            }
         plan = build_plan(status, metadata, answers, exact_origin=pilot.exact_origin,
                           job_requisition_id=pilot.job_requisition_id)
         if advance_one_stage:
@@ -343,8 +447,9 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         previous_path = repo_root / "runtime" / (
             ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
         )
-        if reviewed_retry or second_retry or keyboard_retry or bound_retry or origin_retry or trace_retry:
+        if reviewed_retry or second_retry or keyboard_retry or bound_retry or origin_retry or trace_retry or reviewed_resume is not None:
             retry_path = repo_root / "runtime" / (
+                reviewed_resume[2] if reviewed_resume is not None else
                 TRACE_RETRY_REPORT_NAME if trace_retry else
                 ORIGIN_RETRY_REPORT_NAME if origin_retry else
                 BOUND_RETRY_REPORT_NAME if bound_retry else
@@ -355,6 +460,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
                 raise ControlledFillError("reviewed_retry_already_attempted")
             previous = _load_json(
                 repo_root / "runtime" / (
+                    reviewed_resume[0] if reviewed_resume is not None else
                     ORIGIN_RETRY_REPORT_NAME if trace_retry else
                     BOUND_RETRY_REPORT_NAME if origin_retry else
                     KEYBOARD_RETRY_REPORT_NAME if bound_retry else
@@ -365,6 +471,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
             )
             reconciliation = _load_json(
                 repo_root / "runtime" / (
+                    reviewed_resume[1] if reviewed_resume is not None else
                     POST_ORIGIN_RETRY_RECONCILIATION_NAME if trace_retry else
                     POST_BOUND_RETRY_RECONCILIATION_NAME if origin_retry else
                     POST_KEYBOARD_RETRY_RECONCILIATION_NAME if bound_retry else
@@ -376,6 +483,8 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
             require_reviewed_empty_retry(
                 previous, reconciliation, exact_origin=pilot.exact_origin,
                 job_requisition_id=pilot.job_requisition_id,
+                allow_reconciled_continue=reviewed_resume is not None,
+                allow_approved_values=reviewed_resume is not None,
             )
         elif previous_path.is_file():
             previous = _load_json(previous_path)
@@ -413,6 +522,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         "browser_close_failed": False,
     }
     report_path = repo_root / "runtime" / (
+        reviewed_resume[2] if reviewed_resume is not None else
         TRACE_RETRY_REPORT_NAME if trace_retry else
         ORIGIN_RETRY_REPORT_NAME if origin_retry else
         BOUND_RETRY_REPORT_NAME if bound_retry else
@@ -425,6 +535,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
     runtime = None
     page = None
     main = None
+    controls = None
     try:
         runtime = PlaywrightRuntime.launch(
             user_data_dir=repo_root / "runtime" / "workday-cdpq-account-discovery-profile",
@@ -538,6 +649,8 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         controls = [_LiveControl(page, main, field.fingerprint, field.input_type,
                                  pilot.exact_origin, position=positions[field.fingerprint],
                                  expected_count=len(observed),
+                                 element_id=live_fields.nth(positions[field.fingerprint]).get_attribute("id"),
+                                 field_context=str(observed[positions[field.fingerprint]].get("field_context", "")),
                                  text_entry_method="keyboard" if keyboard_retry else "fill")
                     for field in plan]
         # Preflight all controls before marking a possible write. The callback
@@ -546,9 +659,36 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
             report["personal_data_entered"] = True
             _write_safe_report(report_path, report)
 
+        def record_active_field(field):
+            report["active_field_fingerprint"] = field.fingerprint
+            report["active_field_type"] = field.input_type
+
+        def record_progress(changed, verified):
+            report["fields_changed"] = changed
+            report["fields_verified"] = verified
+            _write_safe_report(report_path, report)
+
+        mark_step(report, "required_choices")
+        report["choice_controls_verified"] = 0
+        report["choice_controls_changed"] = 0
+        for context, key in (("formField-country", "contact.country"),
+                             ("formField-phoneType", "contact.phone_type")):
+            answer = answers.get(key, {})
+            if (answer.get("status") != "verified" or answer.get("scope") != "application_form"
+                    or not isinstance(answer.get("value"), str)):
+                raise ControlledFillError("required_choice_answer_unverified")
+            report["active_field_type"] = "choice"
+            report["active_field_context"] = context
+            report["choice_controls_changed"] += _complete_required_button_choice(
+                page, main, pilot.exact_origin, context, answer["value"], checkpoint_before_mutation,
+            )
+            report["choice_controls_verified"] += 1
+            _write_safe_report(report_path, report)
+
         mark_step(report, "field_readback_and_fill")
         changed, verified = apply_plan(
             plan, controls, before_mutation=checkpoint_before_mutation,
+            on_field=record_active_field, on_progress=record_progress,
         )
         report["fields_changed"] = changed
         report["fields_verified"] = verified
@@ -575,21 +715,34 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
                 return report
         if advance_one_stage:
             mark_step(report, "preferred_name")
-            conditional = approved_conditional_preferred_name(approved_layout, after, answers)
-            if conditional is not None:
+            conditional_fields = approved_conditional_preferred_names(approved_layout, after, answers)
+            report["field_count"] += len(conditional_fields)
+            for conditional in conditional_fields:
                 live_fields = _visible_fields(main)
                 if live_fields.count() != len(after):
                     raise ControlledFillError("dynamic_field_count_changed")
-                extra = _LiveControl(page, main, conditional.fingerprint, "text", pilot.exact_origin)
+                index = next(i for i, field in enumerate(after)
+                             if field["field_fingerprint"] == conditional.fingerprint)
+                extra = _LiveControl(page, main, conditional.fingerprint, "text", pilot.exact_origin,
+                                     element_id=live_fields.nth(index).get_attribute("id"))
+                record_active_field(conditional)
                 current = extra.read()
-                if current not in ("", conditional.value):
+                allowed = ["", conditional.value]
+                if conditional.answer_key == "identity.preferred_name":
+                    legal = answers.get("identity.first_name", {})
+                    if legal.get("status") == "verified" and legal.get("scope") == "application_form":
+                        allowed.append(legal.get("value"))
+                if current not in allowed:
                     raise ControlledFillError("existing_conditional_value_conflict")
                 if current != conditional.value:
+                    checkpoint_before_mutation()
                     extra.fill(conditional.value)
                     report["fields_changed"] += 1
                 if extra.read() != conditional.value:
                     raise ControlledFillError("conditional_readback_mismatch")
-                report["conditional_fields_resolved"] = 1
+                report["conditional_fields_resolved"] += 1
+                report["fields_verified"] += 1
+                _write_safe_report(report_path, report)
                 after_again = wait_for_stable_metadata(
                     current_metadata, timeout_seconds=5, interval_seconds=0.35,
                 )
@@ -607,6 +760,25 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
     except Exception as exc:
         if report["personal_data_entered"]:
             report["fields_changed"] = "unknown_after_failure"
+            if controls is not None and not report["continue_clicked"]:
+                # Closing an unsaved Workday page can discard values. Observe
+                # this same session before closing; retain counts, never values.
+                try:
+                    _require_stage(page, main, pilot.exact_origin)
+                    counts = {"approved_matches": 0, "empty": 0, "conflicts": 0,
+                              "omitted_empty": 0, "omitted_populated": 0}
+                    for field, control in zip(plan, controls, strict=True):
+                        current = control.read()
+                        empty = current is False if field.input_type in {"checkbox", "radio"} else current == ""
+                        if field.omit:
+                            counts["omitted_empty" if empty else "omitted_populated"] += 1
+                        elif current == field.value and type(current) is type(field.value):
+                            counts["approved_matches"] += 1
+                        else:
+                            counts["empty" if empty else "conflicts"] += 1
+                    report["same_session_reconciliation"] = {"status": "PASS", "counts": counts}
+                except Exception:
+                    report["same_session_reconciliation"] = {"status": "unavailable"}
             # If a checkbox revealed additional fields before a browser
             # readback failure, capture metadata only for review.
             try:
@@ -625,7 +797,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         try:
             if runtime is not None:
                 try:
-                    _pause_before_browser_close(requested=origin_retry or trace_retry,
+                    _pause_before_browser_close(requested=origin_retry or trace_retry or reviewed_resume is not None,
                                                 runtime=runtime)
                     runtime.close()
                 except Exception as close_exc:

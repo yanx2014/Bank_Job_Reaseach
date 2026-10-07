@@ -1,8 +1,11 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_at": "2026-10-07",
+  "reviewed_at": "2026-10-08",
   "source": "profile/APPLICATION_KNOWLEDGE_BASE.md",
   "answers": {
+    "contact.phone_type": {"value": "Mobile", "status": "verified", "scope": "application_form", "source": "user_confirmation_2026-10-08"},
+    "employment.history_complete_to_cv_linkedin": {"value": true, "status": "verified", "scope": "application_form", "source": "user_confirmation_2026-10-08"},
+    "employment.employers": {"value": ["Safran Transmission Systems", "Technfirms", "ECE Paris", "OMNES Education"], "status": "verified", "scope": "application_form", "source": "profile/APPLICATION_KNOWLEDGE_BASE.md; user_confirmation_2026-10-08"},
     "identity.first_name": {"value": "Yann-Emmanuel", "status": "verified", "scope": "application_form"},
     "identity.last_name": {"value": "BROU", "status": "verified", "scope": "application_form"},
     "identity.full_name": {"value": "Yann-Emmanuel BROU", "status": "verified", "scope": "application_form"},

@@ -9,10 +9,29 @@ from typing import Callable, Protocol
 import hashlib
 import re
 import time
+import unicodedata
 
 
 class ControlledFillError(RuntimeError):
     """An intentionally short, non-secret failure category."""
+
+
+def previous_employer_from_verified_history(answers: dict[str, object], aliases: tuple[str, ...]) -> bool:
+    complete = answers.get("employment.history_complete_to_cv_linkedin", {})
+    history = answers.get("employment.employers", {})
+    if any(not isinstance(item, dict) or item.get("status") != "verified"
+           or item.get("scope") != "application_form" for item in (complete, history)):
+        raise ControlledFillError("employment_history_unverified")
+    employers = history.get("value")
+    if complete.get("value") is not True or not isinstance(employers, list) or not employers:
+        raise ControlledFillError("employment_history_incomplete")
+    if not all(isinstance(employer, str) and employer.strip() for employer in employers):
+        raise ControlledFillError("employment_history_invalid")
+    def normalized(name):
+        name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().casefold()
+        return " ".join(re.sub(r"[^a-z0-9]+", " ", name).split())
+    targets = {normalized(alias) for alias in aliases}
+    return any(normalized(employer) in targets for employer in employers)
 
 
 def require_safe_fill_retry(
@@ -31,7 +50,8 @@ def require_safe_fill_retry(
 
 def require_reviewed_empty_retry(
     previous: dict[str, object], reconciliation: dict[str, object],
-    *, exact_origin: str, job_requisition_id: str,
+    *, exact_origin: str, job_requisition_id: str, allow_reconciled_continue: bool = False,
+    allow_approved_values: bool = False,
 ) -> None:
     """Permit one deliberate restart only from the reviewed empty live form.
 
@@ -45,28 +65,40 @@ def require_reviewed_empty_retry(
         or previous.get("workflow_stage") != "my_information"
         or previous.get("personal_data_entered") is not True
         or previous.get("fields_changed") != "unknown_after_failure"
-        or previous.get("continue_clicked") is not False
+        or not (previous.get("continue_clicked") is False or
+                (allow_reconciled_continue and previous.get("continue_clicked") is True
+                 and previous.get("failure_category") in {"continue_result_not_confirmed", "intermediate_validation_failed"}))
         or previous.get("application_submitted") is not False
     ):
         raise ControlledFillError("reviewed_retry_previous_report_changed")
     counts = reconciliation.get("counts")
+    safe_resume_counts = (
+        allow_approved_values and isinstance(counts, dict)
+        and set(counts) == {"approved_matches", "empty", "conflicts", "omitted_empty", "omitted_populated"}
+        and all(type(value) is int and value >= 0 for value in counts.values())
+        and counts["conflicts"] == counts["omitted_populated"] == 0
+        and reconciliation.get("field_count") in {11, 13}
+        and counts["omitted_empty"] in {3, 4}
+        and sum(counts.values()) == reconciliation["field_count"]
+        and reconciliation.get("outcome") in {"all_empty", "partial_approved", "all_approved_present"}
+    )
     if (
         reconciliation.get("status") != "PASS"
         or reconciliation.get("exact_origin") != exact_origin
         or reconciliation.get("job_requisition_id") != job_requisition_id
         or reconciliation.get("workflow_stage") != "my_information"
-        or reconciliation.get("outcome") != "all_empty"
-        or reconciliation.get("field_count") != 11
+        or (not safe_resume_counts and reconciliation.get("outcome") != "all_empty")
+        or (not safe_resume_counts and reconciliation.get("field_count") != 11)
         or reconciliation.get("personal_data_entered") is not False
         or reconciliation.get("resume_uploaded") is not False
         or reconciliation.get("continue_clicked") is not False
         or reconciliation.get("application_submitted") is not False
         or reconciliation.get("retry_authorized") is not False
         or not isinstance(counts, dict)
-        or counts != {
+        or (not safe_resume_counts and counts != {
             "approved_matches": 0, "empty": 7, "conflicts": 0,
             "omitted_empty": 4, "omitted_populated": 0,
-        }
+        })
     ):
         raise ControlledFillError("reviewed_retry_reconciliation_changed")
     try:
@@ -117,6 +149,7 @@ def summarize_ambiguous_fill_report(report: dict[str, object]) -> dict[str, obje
 
 
 SAFE_FAILURE_STEPS = frozenset({
+    "required_choices",
     "browser_launch", "job_entry", "sign_in_navigation", "credential_handoff",
     "sign_in_submit", "my_information_wait", "field_inventory", "field_binding",
     "field_readback_and_fill", "post_fill_validation", "preferred_name",
@@ -194,8 +227,10 @@ SAFE_CAUSE_CODES = frozenset({
     "live_field_identity_changed", "live_field_count_changed",
     "profile_answer_type_invalid", "keyboard_entry_failed",
     "playwright_fill_failed",
+    "checkbox_state_not_verified", "live_field_lookup_unavailable",
 })
 SAFE_BROWSER_CAUSES = (
+    ("clicking the checkbox did not change its state", "checkbox_state_unchanged"),
     ("target page, context or browser has been closed", "target_closed"),
     ("execution context was destroyed", "context_destroyed"),
     ("element is not editable", "element_not_editable"),
@@ -307,6 +342,7 @@ def approved_phone_layout(
     candidate_answers: dict[str, object],
     *,
     exact_origin: str,
+    allow_missing_group_answer: bool = False,
 ) -> tuple[list[dict[str, object]], list[PlannedField]]:
     """Approve only the observed Workday phone controls, without guessing radios.
 
@@ -354,6 +390,19 @@ def approved_phone_layout(
             planned.append(PlannedField(str(field["field_fingerprint"]), "contact.phone", "text", "+33"))
         elif label == "phone_number":
             planned.append(PlannedField(str(field["field_fingerprint"]), "contact.phone", "text", national))
+        elif (label in {"yes", "no"}
+              and field.get("field_context") == "formField-candidateIsPreviousWorker"
+              and field.get("group_required") is True):
+            previous = candidate_answers.get("employment.cdpq_previous_worker", {})
+            if not isinstance(previous, dict):
+                previous = {}
+            valid = (previous.get("status") == "verified" and previous.get("scope") == "application_form"
+                     and type(previous.get("value")) is bool)
+            if not valid and not allow_missing_group_answer:
+                raise ControlledFillError("previous_worker_answer_required")
+            chosen = valid and ((label == "yes") is previous["value"])
+            planned.append(PlannedField(str(field["field_fingerprint"]), "employment.cdpq_previous_worker",
+                                        "radio", True if chosen else None, not chosen))
         else:
             planned.append(PlannedField(str(field["field_fingerprint"]), "", str(field["input_type"]), None, True))
     return expected + additions, planned
@@ -401,12 +450,12 @@ def wait_for_stable_metadata(
         pause(interval_seconds)
 
 
-def approved_conditional_preferred_name(
+def approved_conditional_preferred_names(
     expected: list[dict[str, object]],
     observed: list[dict[str, object]],
     candidate_answers: dict[str, object],
-) -> PlannedField | None:
-    """Resolve the one known Workday field revealed by preferred-name consent."""
+) -> list[PlannedField]:
+    """Resolve a single preferred name or the scoped given/family-name pair."""
     known = {str(field.get("field_fingerprint")): field for field in expected}
     current = {str(field.get("field_fingerprint")): field for field in observed}
     if len(known) != len(expected) or len(current) != len(observed):
@@ -422,21 +471,43 @@ def approved_conditional_preferred_name(
         raise ControlledFillError("previous_field_semantics_changed")
     additions = [field for field in observed if str(field.get("field_fingerprint")) not in known]
     if not additions:
-        return None
-    if len(additions) != 1:
+        return []
+    if len(additions) > 2:
         raise ControlledFillError("dynamic_field_layout_ambiguous")
-    field = additions[0]
-    if field.get("normalized_label") not in {
-        "preferred_name", "preferred_first_name", "preferred_given_name",
-    } or field.get("input_type") != "text":
-        raise ControlledFillError("dynamic_field_needs_classification")
-    answer = candidate_answers.get("identity.preferred_name")
-    if not isinstance(answer, dict) or answer.get("status") != "verified" or answer.get("scope") != "application_form":
-        raise ControlledFillError("preferred_name_unverified")
-    value = answer.get("value")
-    if not isinstance(value, str) or not value.strip() or len(value) > 100:
-        raise ControlledFillError("preferred_name_invalid")
-    return PlannedField(str(field["field_fingerprint"]), "identity.preferred_name", "text", value)
+    planned = []
+    keys = set()
+    for field in additions:
+        label = field.get("normalized_label")
+        if label in {"preferred_name", "preferred_first_name", "preferred_given_name", "preferred_given_name_s"}:
+            key = "identity.preferred_name"
+        elif (label in {"preferred_family_name", "preferred_last_name"}
+              and field.get("semantic_scope") == "preferred_name"):
+            # The verified preferred given name does not replace the candidate's
+            # verified family name; no different preferred surname is invented.
+            key = "identity.last_name"
+        else:
+            raise ControlledFillError("dynamic_field_needs_classification")
+        if field.get("input_type") != "text" or key in keys:
+            raise ControlledFillError("dynamic_field_layout_ambiguous")
+        if len(additions) == 2 and field.get("semantic_scope") != "preferred_name":
+            raise ControlledFillError("dynamic_field_layout_ambiguous")
+        keys.add(key)
+        answer = candidate_answers.get(key)
+        if not isinstance(answer, dict) or answer.get("status") != "verified" or answer.get("scope") != "application_form":
+            raise ControlledFillError("preferred_name_unverified")
+        value = answer.get("value")
+        if not isinstance(value, str) or not value.strip() or len(value) > 100:
+            raise ControlledFillError("preferred_name_invalid")
+        planned.append(PlannedField(str(field["field_fingerprint"]), key, "text", value))
+    return planned
+
+
+def approved_conditional_preferred_name(expected, observed, candidate_answers) -> PlannedField | None:
+    """Compatibility for callers expecting only the historical single field."""
+    fields = approved_conditional_preferred_names(expected, observed, candidate_answers)
+    if len(fields) > 1:
+        raise ControlledFillError("dynamic_field_layout_ambiguous")
+    return fields[0] if fields else None
 
 
 def build_plan(
@@ -530,6 +601,8 @@ def build_plan(
 def apply_plan(
     plan: list[PlannedField], controls: list[FieldControl],
     *, before_mutation: Callable[[], None] | None = None,
+    on_field: Callable[[PlannedField], None] | None = None,
+    on_progress: Callable[[int, int], None] | None = None,
 ) -> tuple[int, int]:
     """Preflight all controls, fill text first, checkbox last, verify every readback.
 
@@ -556,6 +629,8 @@ def apply_plan(
         if field.omit:
             continue
         control = controls[index]
+        if on_field is not None:
+            on_field(field)
         if before[index] != field.value:
             if before_mutation is not None:
                 before_mutation()
@@ -571,4 +646,6 @@ def apply_plan(
         if readback != field.value:
             raise ControlledFillError("field_readback_mismatch")
         verified += 1
+        if on_progress is not None:
+            on_progress(changed, verified)
     return changed, verified

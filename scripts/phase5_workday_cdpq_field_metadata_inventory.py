@@ -125,6 +125,12 @@ def _normalize_field_metadata(
         label = " ".join(str(raw.get("label", "")).split())[:240]
         autocomplete = " ".join(str(raw.get("autocomplete", "")).split())[:80]
         normalized_label = _normalized_key(label)
+        field_context = str(raw.get("field_context", ""))
+        if not re.fullmatch(r"formField-[A-Za-z0-9_-]{1,100}", field_context):
+            field_context = ""
+        semantic_scope = "preferred_name" if field_context.startswith("formField-preferredName--") else ""
+        if semantic_scope:
+            normalized_label = "preferred_" + normalized_label
         if not normalized_label:
             normalized_label = f"unlabeled_{input_type or 'control'}_{index}"
             label = f"Unlabeled {input_type or 'control'} {index}"
@@ -145,6 +151,9 @@ def _normalize_field_metadata(
                 "autocomplete": autocomplete,
                 "mapping_status": mapping_status,
                 "answer_key": "",
+                "field_context": field_context,
+                "semantic_scope": semantic_scope,
+                "group_required": bool(raw.get("group_required", False)),
             }
         )
     return result
@@ -182,6 +191,8 @@ def _safe_field_metadata(main, *, exact_origin: str) -> list[dict[str, object]]:
               : el.tagName.toLowerCase();
             return {
               label,
+              field_context: el.closest('[data-automation-id^="formField-"]')?.getAttribute('data-automation-id') || '',
+              group_required: !!el.closest('[data-automation-id^="formField-"]')?.querySelector('label, legend')?.textContent.includes('*'),
               input_type: inputType,
               required: el.required || el.getAttribute('aria-required') === 'true',
               autocomplete: el.getAttribute('autocomplete') || ''
@@ -215,6 +226,8 @@ def _safe_one_field_metadata(locator, *, exact_origin: str) -> dict[str, object]
             el.getAttribute('placeholder') || '';
           return {
             label,
+            field_context: el.closest('[data-automation-id^="formField-"]')?.getAttribute('data-automation-id') || '',
+            group_required: !!el.closest('[data-automation-id^="formField-"]')?.querySelector('label, legend')?.textContent.includes('*'),
             input_type: el.tagName.toLowerCase() === 'input'
               ? (el.getAttribute('type') || 'text').toLowerCase()
               : el.tagName.toLowerCase(),

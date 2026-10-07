@@ -17,6 +17,17 @@ ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
 
 
 class WorkdayCdpqFieldMetadataInventoryTests(unittest.TestCase):
+    def test_preferred_section_disambiguates_repeated_legal_name_labels(self):
+        fields = _normalize_field_metadata([
+            {"label": "Given Name(s)", "input_type": "text",
+             "field_context": "formField-legalName--firstName"},
+            {"label": "Given Name(s)", "input_type": "text",
+             "field_context": "formField-preferredName--firstName"},
+        ], exact_origin=ORIGIN)
+        self.assertNotEqual(fields[0]["field_fingerprint"], fields[1]["field_fingerprint"])
+        self.assertEqual(fields[1]["normalized_label"], "preferred_given_name_s")
+        self.assertEqual(fields[1]["semantic_scope"], "preferred_name")
+
     def test_single_field_identity_never_carries_a_value(self):
         class Locator:
             def evaluate(self, script, **kwargs):

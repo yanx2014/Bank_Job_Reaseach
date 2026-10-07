@@ -6,6 +6,9 @@ explicites de Yann. Les valeurs du profil ne sont utilisables que dans la porté
 indiquée ; elles ne remplacent jamais la vérification du formulaire affiché.
 
 - `candidate_profile.json` : faits candidats et réponses de formulaire vérifiés.
+- `reusable_form_answers.csv` : règles de réponse non secrètes dont Yann a
+  explicitement demandé la conservation sur GitHub le 8 octobre 2026. Le type
+  de téléphone et la règle d'historique professionnel exhaustif y sont réutilisables.
 - `FORM_FILLING_LOGIC.md` : décisions AUTO, OMIT, ASK et BLOCK.
 - `COVER_LETTER_PIPELINE.md` : analyse de l'offre et génération de la lettre.
 

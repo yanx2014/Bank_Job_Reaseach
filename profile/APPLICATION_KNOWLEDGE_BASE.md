@@ -26,6 +26,8 @@ This file stores only verified, reusable answers and evidence from completed or 
 
 ## Reusable application-form mappings
 
+- User confirmation on 2026-10-08: the phone device type is always `Mobile`. Reuse this choice without asking again; the reusable answer is recorded in `profile/job_application/reusable_form_answers.csv`.
+
 - Greenhouse school and university mapping: search the available predefined choices for `ECE Paris` and close name variants first. Select `Other` only when no exact ECE Paris entry exists; never substitute `University of Paris`, which is a different institution. Retain ECE Paris as the verified school in the main education record.
 - Greenhouse degree mapping: `Engineer's Degree`.
 - Greenhouse primary education discipline: `Information Systems` when the form allows only one choice, because it is the closest exact predefined match to the verified degree specialization in Information Systems & Cybersecurity.
@@ -50,6 +52,8 @@ Answer work-authorization and sponsorship questions country by country; never as
 Official basis checked on 2026-09-21: EU nationals generally do not need a work permit elsewhere in the EU; Luxembourg confirms EU citizens' right to work; Switzerland applies the free-movement framework to French citizens; UK free movement for EU citizens ended on 31 December 2020.
 
 ## Verified professional experience
+
+- User confirmation on 2026-10-08: the CV and LinkedIn contain the complete employer history; no other company has employed Yann. Resolve previous-employer questions against that history and known employer aliases. Ask again only for an identity or group-affiliation ambiguity. The reusable rule is recorded in `profile/job_application/reusable_form_answers.csv`.
 
 - Safran Transmission Systems - Data Analyst Apprentice, Sales Division: October 2023 to November 2025 in the current reference CV.
 - Technfirms - Founder, Automation & AI Agents: October 2025 to September 2026.

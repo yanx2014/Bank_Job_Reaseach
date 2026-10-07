@@ -14,6 +14,7 @@ from scripts.phase5_cdpq_controlled_fill_core import (
     approved_phone_layout, mark_step, record_failure, runner_mode,
     require_safe_fill_retry, require_reviewed_empty_retry,
     summarize_ambiguous_fill_report, PlannedField,
+    previous_employer_from_verified_history,
 )
 from scripts.phase5_workday_cdpq_controlled_fill import (
     _LiveControl, _pause_before_browser_close, run_gate,
@@ -54,6 +55,40 @@ class FailingControl(FakeControl):
 
 
 class Phase5CdpqControlledFillTests(unittest.TestCase):
+    def test_exhaustive_employer_history_resolves_only_verified_employer_aliases(self):
+        answer = lambda value: {"value": value, "status": "verified", "scope": "application_form"}
+        answers = {"employment.history_complete_to_cv_linkedin": answer(True),
+                   "employment.employers": answer(["Example Company", "Autre entreprise"])}
+        self.assertFalse(previous_employer_from_verified_history(answers, ("CDPQ", "La Caisse")))
+        self.assertTrue(previous_employer_from_verified_history(answers, ("Example Company",)))
+        answers["employment.history_complete_to_cv_linkedin"] = answer(False)
+        with self.assertRaisesRegex(ControlledFillError, "employment_history_incomplete"):
+            previous_employer_from_verified_history(answers, ("CDPQ",))
+
+    def test_reviewed_continue_requires_safe_reconciliation_and_rejects_conflicts(self):
+        previous = {
+            "status": "FAIL", "exact_origin": ORIGIN, "job_requisition_id": "R04871",
+            "workflow_stage": "my_information", "personal_data_entered": True,
+            "fields_changed": "unknown_after_failure", "continue_clicked": True,
+            "application_submitted": False, "failure_category": "continue_result_not_confirmed",
+            "checked_at_utc": "2026-10-08T00:00:00+00:00",
+        }
+        reconciliation = {
+            "status": "PASS", "exact_origin": ORIGIN, "job_requisition_id": "R04871",
+            "workflow_stage": "my_information", "outcome": "partial_approved", "field_count": 13,
+            "personal_data_entered": False, "resume_uploaded": False, "continue_clicked": False,
+            "application_submitted": False, "retry_authorized": False,
+            "checked_at_utc": "2026-10-08T00:01:00+00:00",
+            "counts": {"approved_matches": 9, "empty": 1, "conflicts": 0,
+                       "omitted_empty": 3, "omitted_populated": 0},
+        }
+        kwargs = dict(exact_origin=ORIGIN, job_requisition_id="R04871",
+                      allow_reconciled_continue=True, allow_approved_values=True)
+        require_reviewed_empty_retry(previous, reconciliation, **kwargs)
+        reconciliation["counts"]["conflicts"] = 1
+        reconciliation["counts"]["empty"] = 0
+        with self.assertRaises(ControlledFillError):
+            require_reviewed_empty_retry(previous, reconciliation, **kwargs)
     def test_origin_retry_keeps_browser_open_five_seconds_before_close(self):
         with patch("scripts.phase5_workday_cdpq_controlled_fill.time.sleep") as sleep:
             with redirect_stdout(StringIO()):
@@ -178,6 +213,12 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
         with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
             run_gate(Path("unused"), advance_one_stage=True,
                      origin_retry=True, trace_retry=True)
+        with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
+            run_gate(Path("unused"), reviewed_resume=(
+                "phase5_workday_cdpq_a.json", "phase5_workday_cdpq_b.json", "phase5_workday_cdpq_c.json"))
+        with self.assertRaisesRegex(ControlledFillError, "invalid_reviewed_report_names"):
+            run_gate(Path("unused"), advance_one_stage=True,
+                     reviewed_resume=("../outside.json", "b.json", "c.json"))
 
     def test_reviewed_retry_requires_exact_empty_reconciliation_after_failure(self):
         previous = {
@@ -302,6 +343,18 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
             apply_plan(self.plan(), controls, before_mutation=lambda: checkpoints.append("write"))
         self.assertEqual(checkpoints, ["write"])
         self.assertFalse(any(control.fills for control in controls))
+
+    def test_progress_survives_late_checkbox_failure(self):
+        controls = [FakeControl(False if i == 2 else "") for i in range(6)]
+        controls[2] = FailingControl(False, fail_fill=True)
+        progress = []
+        fields = []
+        with self.assertRaisesRegex(ControlledFillError, "field_mutation_result_unknown"):
+            apply_plan(self.plan(), controls,
+                       on_progress=lambda c, v: progress.append((c, v)),
+                       on_field=lambda field: fields.append(field.input_type))
+        self.assertEqual(progress[-1], (4, 4))
+        self.assertEqual(fields[-1], "checkbox")
 
     def test_filled_street_cannot_be_silently_ignored(self):
         controls = [FakeControl(False if i == 2 else "") for i in range(6)]
@@ -434,6 +487,23 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
         controls[0].value = True
         with self.assertRaisesRegex(ControlledFillError, "omitted_field_already_populated"):
             apply_plan(planned, controls)
+
+    def test_required_radio_group_is_never_silently_omitted(self):
+        self.answers["contact.phone"] = {
+            "value": "+33 6 00 00 00 00", "status": "verified", "scope": "application_form",
+        }
+        additions = self.phone_fields()
+        for field in additions:
+            if field["input_type"] == "radio":
+                field.update(field_context="formField-candidateIsPreviousWorker", group_required=True)
+        with self.assertRaisesRegex(ControlledFillError, "previous_worker_answer_required"):
+            approved_phone_layout(self.fields, self.fields + additions, self.answers, exact_origin=ORIGIN)
+        self.answers["employment.cdpq_previous_worker"] = {
+            "value": False, "status": "verified", "scope": "application_form",
+        }
+        _, plan = approved_phone_layout(self.fields, self.fields + additions, self.answers, exact_origin=ORIGIN)
+        radio_plan = [field for field in plan if field.input_type == "radio"]
+        self.assertEqual([(field.value, field.omit) for field in radio_plan], [(None, True), (True, False)])
 
     def test_phone_layout_stops_on_missing_pair_unknown_fields_or_unverified_answer(self):
         self.answers["contact.phone"] = {

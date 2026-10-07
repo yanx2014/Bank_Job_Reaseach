@@ -95,15 +95,50 @@ separately approved retry mode now records only an allowlisted category for a
 wrapped browser error, preserving both prior reports. No CV was uploaded and
 no application was submitted.
 
-The following user-authorized keyboard attempt also stopped before typing.
-Its safe causal chain identifies a Playwright `Error` in the control-lookup
-phase, not in `press_sequentially`. This exposed a concrete flaw: after a full
-11-control read preflight, `_LiveControl` re-resolved the field by rescanning
-the whole dynamic Workday form at the mutation boundary. The precise failing
-substep within that lookup was not logged.
-The control binding now uses the validated position from the stable snapshot,
-checks only that input's label/type/fingerprint, and makes at most ten
-read-only lookup attempts with short pauses. It never retries a field write.
-The replacement binding passed offline tests and a live read-only observation
-of all 11 controls. A separately approved live bound retry is still required
-to verify that the actual field write and one Continue succeed.
+The initial lookup-based explanation was a hypothesis, not a verified cause.
+It is superseded by the 8 October diagnosis below.
+
+## Verified diagnosis and correction (2026-10-08)
+
+The old report updated `fields_verified` only after the whole batch succeeded.
+An error on the last checkbox therefore reported zero even after six text
+fields had been written. Reopening the unsaved form returned an empty page;
+that separate session did not prove the earlier session had never been filled.
+
+A real-Chromium offline regression reproduces that misleading signature.
+The instrumented live run then confirmed six verified text fields followed by
+the preferred-name checkbox. Checking it expands the form from 11 to 13
+controls, whereas the positional binding accepted at most 12. The two new
+inputs repeat the legal-name labels. Name-only fingerprints could not
+distinguish the legal and preferred sections.
+
+Controls now bind to their inspected DOM IDs, recheck their label/type identity,
+and qualify preferred-name fingerprints with the observed Workday field
+context. Both preferred-name inputs use verified profile answers. Checkbox
+actions are followed by bounded readback; an uncertain click is never repeated.
+Progress is checkpointed after each verified field, with same-session
+reconciliation where possible. The next live run verified all nine planned
+answers including both preferred-name inputs and attempted Continue once.
+
+The remaining My Information validation exposed controls omitted by the old
+input-only inventory: a required previous-worker radio group and the Phone
+Device Type dropdown. The phone-code component already held an approved
+selection; its empty search box was not its selected value. The runner now
+reads the selected item, handles required button choices, and requires a
+verified answer for a required radio group. User-confirmed reusable facts are
+stored in `profile/job_application/reusable_form_answers.csv` and the profile.
+
+For an already-authorized reviewed continuation, use
+`scripts/phase5_cdpq_reviewed_resume.py` with the preceding failure report, its
+read-only reconciliation, and a fresh output report. A consumed output path
+cannot be reused. This avoids inventing another approval phrase for each
+implementation fix while preserving reconciliation, origin binding, and the
+final-submission boundary. The visible browser pauses for five seconds before
+closing. A later stage is not accepted until its live outcome is confirmed.
+
+The corrected live attempt passed on 8 October: 10 input answers verified,
+two required button-choice controls verified, one Continue, and the
+`My Experience` heading and stable field metadata observed. No document was
+uploaded and no application submitted by this gate. The next implementation
+step is the experience/document stage; repeated Month/Year fields must be
+bound within their start/end-date groups rather than by labels alone.
