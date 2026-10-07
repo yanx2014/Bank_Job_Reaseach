@@ -136,11 +136,14 @@ def _write_safe_report(path: Path, report: dict[str, object]) -> None:
 
 def _advance_to_my_experience(page, main, exact_origin: str,
                               report: dict[str, object],
-                              checkpoint: Callable[[], None]) -> None:
+                              checkpoint: Callable[[], None],
+                              *, headless: bool = False) -> None:
     """Save this intermediate stage once and inventory the next stage."""
     _require_stage(page, main, exact_origin)
     if _challenge_present(page):
-        raise ControlledFillError("manual_challenge_required")
+        raise ControlledFillError(
+            "challenge_requires_headed_handoff" if headless else "manual_challenge_required"
+        )
     controls = []
     for label in CONTINUE_LABELS:
         locator = main.get_by_role("button", name=label, exact=True)
@@ -161,6 +164,8 @@ def _advance_to_my_experience(page, main, exact_origin: str,
     while True:
         assert_exact_origin(page.url, exact_origin)
         if _challenge_present(page):
+            if headless:
+                raise ControlledFillError("challenge_requires_headed_handoff")
             if challenge_deadline is None:
                 challenge_deadline = time.monotonic() + CHALLENGE_WAIT_SECONDS
                 print("HIGH PRIORITY: CAPTCHA detected. Solve it in the visible browser.")
@@ -194,7 +199,7 @@ def _advance_to_my_experience(page, main, exact_origin: str,
 
 
 def run_gate(repo_root: Path, *, inspect_only: bool = False,
-             advance_one_stage: bool = False) -> dict[str, object]:
+             advance_one_stage: bool = False, headless: bool = False) -> dict[str, object]:
     if inspect_only and advance_one_stage:
         raise ControlledFillError("mode_conflict")
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
@@ -263,6 +268,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         "schema_version": "1.0.0", "checked_at_utc": datetime.now(UTC).isoformat(),
         "status": "FAIL", "exact_origin": pilot.exact_origin,
         "job_requisition_id": pilot.job_requisition_id,
+        "browser_headless": headless,
         "workflow_stage": "not_observed", "field_count": len(metadata["field_metadata"]),
         "fields_changed": 0, "fields_verified": 0,
         "optional_fields_omitted": 0 if plan is None else sum(x.omit for x in plan),
@@ -279,7 +285,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
     )
     runtime = PlaywrightRuntime.launch(
         user_data_dir=repo_root / "runtime" / "workday-cdpq-account-discovery-profile",
-        headless=False, timeout_ms=30000,
+        headless=headless, timeout_ms=30000,
     )
     try:
         page = runtime.active_native_page()
@@ -301,6 +307,8 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         while True:
             assert_exact_origin(page.url, pilot.exact_origin)
             if _challenge_present(page):
+                if headless:
+                    raise ControlledFillError("challenge_requires_headed_handoff")
                 if challenge_deadline is None:
                     challenge_deadline = time.monotonic() + CHALLENGE_WAIT_SECONDS
                     print("HIGH PRIORITY: CAPTCHA detected. Solve it in the visible browser.")
@@ -338,7 +346,9 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         def current_metadata():
             assert_exact_origin(page.url, pilot.exact_origin)
             if _challenge_present(page):
-                raise ControlledFillError("manual_challenge_required")
+                raise ControlledFillError(
+                    "challenge_requires_headed_handoff" if headless else "manual_challenge_required"
+                )
             return _safe_field_metadata(main, exact_origin=pilot.exact_origin)
 
         # My Information can briefly show its shell before Workday has
@@ -368,6 +378,8 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         report["fields_verified"] = verified
         _require_stage(page, main, pilot.exact_origin)
         if _challenge_present(page):
+            if headless:
+                raise ControlledFillError("challenge_requires_headed_handoff")
             print("HIGH PRIORITY: CAPTCHA detected after field entry. Manual review required.")
             raise ControlledFillError("manual_challenge_required")
         after = wait_for_stable_metadata(
@@ -408,6 +420,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
             _advance_to_my_experience(
                 page, main, pilot.exact_origin, report,
                 checkpoint=lambda: _write_safe_report(report_path, report),
+                headless=headless,
             )
         else:
             report["status"] = "PASS"
@@ -440,6 +453,8 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
 def main() -> int:
     inspect_only = len(sys.argv) == 2 and sys.argv[1] == "--inspect-fields"
     advance_one_stage = len(sys.argv) == 2 and sys.argv[1] == "--advance-one-stage"
+    headless_advance = len(sys.argv) == 3 and sys.argv[1:] == ["--advance-one-stage", "--headless"]
+    advance_one_stage = advance_one_stage or headless_advance
     if len(sys.argv) > 1 and not (inspect_only or advance_one_stage):
         print("FAILED: unsupported mode")
         return 2
@@ -456,6 +471,8 @@ def main() -> int:
         if advance_one_stage:
             print("It saves My Information once, then inventories My Experience.")
             print("It does not upload a CV or submit an application.")
+            if headless_advance:
+                print("Browser mode: headless. Challenges stop for a headed handoff.")
         else:
             print("It does not click Continue, upload a CV, or submit an application.")
         phrase = ONE_SESSION_APPROVAL_PHRASE if advance_one_stage else APPROVAL_PHRASE
@@ -464,11 +481,29 @@ def main() -> int:
             return 2
     try:
         report = run_gate(Path(__file__).resolve().parents[1],
-                          inspect_only=inspect_only, advance_one_stage=advance_one_stage)
+                          inspect_only=inspect_only, advance_one_stage=advance_one_stage,
+                          headless=headless_advance)
     except Exception as exc:
         print(f"FAILED: {type(exc).__name__}")
         if isinstance(exc, ControlledFillError):
             print(f"Failure category: {exc}")
+            if str(exc) in {"stable_field_metadata_not_observed", "live_field_metadata_changed"}:
+                safe_path = Path(__file__).resolve().parents[1] / "runtime" / (
+                    ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
+                )
+                try:
+                    safe = _load_json(safe_path)
+                    if safe.get("personal_data_entered") is False:
+                        difference = safe.get("field_drift", {})
+                        if isinstance(difference, dict):
+                            print("Expected only (safe metadata):",
+                                  json.dumps(difference.get("expected_only", []), ensure_ascii=False))
+                            print("Observed only (safe metadata):",
+                                  json.dumps(difference.get("observed_only", []), ensure_ascii=False))
+                            print("Changed semantics (safe metadata):",
+                                  json.dumps(difference.get("changed_semantics", []), ensure_ascii=False))
+                except ControlledFillError:
+                    pass
         print("Do not retry automatically. No CV was uploaded and no application was submitted.")
         return 1
     if inspect_only:
