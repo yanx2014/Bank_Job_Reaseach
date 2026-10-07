@@ -1,0 +1,155 @@
+"""Value-safe planning and readback for the CDPQ My Information pilot."""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Protocol
+
+
+class ControlledFillError(RuntimeError):
+    """An intentionally short, non-secret failure category."""
+
+
+EXPECTED_BINDINGS = {
+    "given_name_s": "identity.first_name",
+    "family_name": "identity.last_name",
+    "i_have_a_preferred_name": "identity.has_preferred_name",
+    "street_name_and_type": "contact.address_line_1",
+    "city": "contact.city",
+    "postal_code": "contact.postal_code",
+}
+
+
+@dataclass(frozen=True)
+class PlannedField:
+    fingerprint: str
+    answer_key: str
+    input_type: str
+    value: str | bool | None
+    omit: bool = False
+
+
+class FieldControl(Protocol):
+    def read(self) -> str | bool: ...
+
+    def fill(self, value: str | bool) -> None: ...
+
+
+def build_plan(
+    status: dict[str, object],
+    metadata: dict[str, object],
+    candidate_answers: dict[str, object],
+    *,
+    exact_origin: str,
+    job_requisition_id: str,
+) -> list[PlannedField]:
+    if (
+        status.get("status") != "PASS"
+        or status.get("checkpoint") != "ready_for_controlled_fill"
+        or status.get("next_action") != "run_controlled_fill_gate"
+        or status.get("exact_origin") != exact_origin
+        or status.get("job_requisition_id") != job_requisition_id
+        or status.get("unresolved_field_count") != 0
+        or status.get("missing_required_count") != 0
+        or status.get("personal_data_entered") is not False
+        or status.get("application_submitted") is not False
+        or metadata.get("status") != "PASS"
+        or metadata.get("exact_origin") != exact_origin
+        or metadata.get("job_requisition_id") != job_requisition_id
+        or metadata.get("workflow_stage") != "my_information"
+        or metadata.get("field_values_read") is not False
+        or metadata.get("application_submitted") is not False
+    ):
+        raise ControlledFillError("checkpoint_precondition_failed")
+    fields = metadata.get("field_metadata")
+    decisions = status.get("field_decisions")
+    if not isinstance(fields, list) or not isinstance(decisions, list):
+        raise ControlledFillError("field_plan_invalid")
+    if not fields or len(fields) != len(decisions) or status.get("field_count") != len(fields):
+        raise ControlledFillError("field_plan_count_changed")
+    if len(fields) != len(EXPECTED_BINDINGS):
+        raise ControlledFillError("unexpected_pilot_field_layout")
+    plan: list[PlannedField] = []
+    seen: set[str] = set()
+    for field, decision in zip(fields, decisions, strict=True):
+        if not isinstance(field, dict) or not isinstance(decision, dict):
+            raise ControlledFillError("field_plan_invalid")
+        fingerprint = field.get("field_fingerprint")
+        field_type = field.get("input_type")
+        if (
+            not isinstance(fingerprint, str)
+            or not fingerprint
+            or fingerprint in seen
+            or fingerprint != decision.get("field_fingerprint")
+            or field_type != decision.get("input_type")
+            or field.get("label") != decision.get("label")
+            or field.get("required") != decision.get("required")
+        ):
+            raise ControlledFillError("field_plan_mismatch")
+        seen.add(fingerprint)
+        status_name = decision.get("status")
+        answer_key = decision.get("answer_key")
+        if EXPECTED_BINDINGS.get(field.get("normalized_label")) != answer_key:
+            raise ControlledFillError("field_answer_mapping_changed")
+        if status_name == "omit_optional" and field.get("required") is False:
+            plan.append(PlannedField(fingerprint, str(answer_key or ""), str(field_type), None, True))
+            continue
+        # The private answer catalog contains references, not values; resolving
+        # those is a separate gate. Never guess or expose them here.
+        if status_name != "ready_profile" or not isinstance(answer_key, str):
+            raise ControlledFillError("secure_answer_resolution_required")
+        answer = candidate_answers.get(answer_key)
+        if not isinstance(answer, dict) or answer.get("status") != "verified":
+            raise ControlledFillError("profile_answer_unverified")
+        if answer_key == "contact.location" and answer.get("scope") != "general_location_field_only":
+            raise ControlledFillError("profile_scope_mismatch")
+        if answer_key == "contact.address_line_1" and answer.get("scope") != "street_field_only":
+            raise ControlledFillError("profile_scope_mismatch")
+        value = answer.get("value")
+        if field_type in {"text", "email", "tel"}:
+            if not isinstance(value, str) or not value.strip() or len(value) > 500:
+                raise ControlledFillError("profile_answer_type_invalid")
+        elif field_type == "checkbox":
+            if not isinstance(value, bool):
+                raise ControlledFillError("profile_answer_type_invalid")
+        else:
+            raise ControlledFillError("unsupported_field_type")
+        plan.append(PlannedField(fingerprint, answer_key, field_type, value))
+    if (
+        status.get("ready_field_count") != sum(not item.omit for item in plan)
+        or status.get("omitted_optional_count") != sum(item.omit for item in plan)
+    ):
+        raise ControlledFillError("field_plan_count_changed")
+    return plan
+
+
+def apply_plan(plan: list[PlannedField], controls: list[FieldControl]) -> tuple[int, int]:
+    """Preflight all controls, fill text first, checkbox last, verify every readback.
+
+    Returns (changed, verified). A failed operation is never retried here.
+    """
+    if len(plan) != len(controls):
+        raise ControlledFillError("live_field_count_changed")
+    before = [control.read() for control in controls]
+    for field, current in zip(plan, before, strict=True):
+        if field.omit:
+            if current not in ("", False):
+                raise ControlledFillError("omitted_field_already_populated")
+        elif current != field.value and current not in ("", False):
+            raise ControlledFillError("existing_field_value_conflict")
+    changed = 0
+    verified = 0
+    # Checkboxes can reveal new Workday fields, so change them only after text.
+    order = sorted(range(len(plan)), key=lambda index: plan[index].input_type == "checkbox")
+    for index in order:
+        field = plan[index]
+        if field.omit:
+            continue
+        control = controls[index]
+        if before[index] != field.value:
+            control.fill(field.value)  # type: ignore[arg-type]
+            changed += 1
+        if control.read() != field.value:
+            raise ControlledFillError("field_readback_mismatch")
+        verified += 1
+    return changed, verified
