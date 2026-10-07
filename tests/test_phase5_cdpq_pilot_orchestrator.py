@@ -10,6 +10,7 @@ from scripts.phase5_cdpq_pilot_orchestrator import (
     AnswerReference,
     PilotOrchestratorError,
     _load_json,
+    _load_candidate_answers,
     _mapping_for_field,
     _validate_field_metadata,
     classify_fields,
@@ -82,8 +83,8 @@ class Phase5CdpqPilotOrchestratorTests(unittest.TestCase):
             ],
             exact_domain=ORIGIN,
         )
-        self.assertEqual(decisions[0]["status"], "ready")
-        self.assertEqual(decisions[1]["status"], "decision_required")
+        self.assertEqual(decisions[0]["status"], "ready_private")
+        self.assertEqual(decisions[1]["status"], "omit_optional")
         self.assertNotIn("value", json.dumps(decisions).casefold())
 
     def test_rejects_value_bearing_or_secret_field_metadata(self):
@@ -129,6 +130,7 @@ class Phase5CdpqPilotOrchestratorTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "config").mkdir()
+            (root / "profile" / "job_application").mkdir(parents=True)
             (root / "runtime").mkdir()
             config = {
                 "pilot": {
@@ -144,6 +146,7 @@ class Phase5CdpqPilotOrchestratorTests(unittest.TestCase):
                 },
                 "private_answer_catalog": "answers.csv",
                 "private_field_mappings": "private/field_mappings_private.csv",
+                "candidate_profile": "profile/job_application/candidate_profile.json",
                 "field_rules": [
                     {
                         "answer_key": "identity.first_name",
@@ -154,6 +157,9 @@ class Phase5CdpqPilotOrchestratorTests(unittest.TestCase):
             }
             (root / "config" / "cdpq_pilot_orchestrator.json").write_text(
                 json.dumps(config), encoding="utf-8"
+            )
+            (root / "profile" / "job_application" / "candidate_profile.json").write_text(
+                json.dumps({"answers": {}}), encoding="utf-8"
             )
             (root / "runtime" / "verified.json").write_text(
                 json.dumps(
@@ -222,12 +228,110 @@ class Phase5CdpqPilotOrchestratorTests(unittest.TestCase):
             first = run_orchestrator(root)
             second = run_orchestrator(root)
             self.assertEqual(first["checkpoint"], "ready_for_controlled_fill")
+            self.assertEqual(first["field_decisions"][0]["status"], "ready_private")
             self.assertEqual(second["field_decisions"], first["field_decisions"])
             safe_output = (
                 root / "runtime" / "phase5_cdpq_pilot_status.json"
             ).read_text(encoding="utf-8")
             self.assertNotIn("keyring:identity.first_name", safe_output)
             self.assertFalse(first["application_submitted"])
+
+    def test_observed_six_fields_use_profile_and_omit_optional_street(self):
+        root = Path(__file__).resolve().parents[1]
+        config = _load_json(
+            root / "config" / "cdpq_pilot_orchestrator.json",
+            "orchestrator_config",
+        )
+        answers = _load_candidate_answers(
+            root / config["candidate_profile"]
+        )
+        observed = [
+            ("given_name_s", True, "text"),
+            ("family_name", True, "text"),
+            ("i_have_a_preferred_name", False, "checkbox"),
+            ("street_name_and_type", False, "text"),
+            ("city", False, "text"),
+            ("postal_code", False, "text"),
+        ]
+        fields = [
+            {
+                "field_fingerprint": f"field-{index}",
+                "label": label,
+                "normalized_label": label,
+                "input_type": input_type,
+                "required": required,
+                "autocomplete": "",
+            }
+            for index, (label, required, input_type) in enumerate(observed)
+        ]
+        decisions = classify_fields(
+            fields,
+            rules=config["field_rules"],
+            references=[],
+            exact_domain=ORIGIN,
+            candidate_answers=answers,
+        )
+        self.assertEqual(
+            [item["status"] for item in decisions],
+            [
+                "ready_profile",
+                "ready_profile",
+                "ready_profile",
+                "omit_optional",
+                "ready_profile",
+                "ready_profile",
+            ],
+        )
+        self.assertNotIn("Yann-Emmanuel", json.dumps(decisions))
+        self.assertNotIn("92000", json.dumps(decisions))
+
+    def test_required_street_remains_unresolved(self):
+        root = Path(__file__).resolve().parents[1]
+        config = _load_json(
+            root / "config" / "cdpq_pilot_orchestrator.json",
+            "orchestrator_config",
+        )
+        decision = classify_fields(
+            [{
+                "field_fingerprint": "street",
+                "label": "Street Name and Type",
+                "normalized_label": "street_name_and_type",
+                "input_type": "text",
+                "required": True,
+                "autocomplete": "",
+            }],
+            rules=config["field_rules"],
+            references=[],
+            exact_domain=ORIGIN,
+            candidate_answers=_load_candidate_answers(
+                root / config["candidate_profile"]
+            ),
+        )[0]
+        self.assertEqual(decision["status"], "missing_private_answer")
+
+    def test_profile_and_private_reference_conflict_blocks(self):
+        root = Path(__file__).resolve().parents[1]
+        config = _load_json(
+            root / "config" / "cdpq_pilot_orchestrator.json",
+            "orchestrator_config",
+        )
+        decision = classify_fields(
+            [{
+                "field_fingerprint": "first",
+                "label": "Given Name(s)",
+                "normalized_label": "given_name_s",
+                "input_type": "text",
+                "required": True,
+                "autocomplete": "",
+            }],
+            rules=config["field_rules"],
+            references=[AnswerReference("identity.first_name", ORIGIN, True, True)],
+            exact_domain=ORIGIN,
+            candidate_answers=_load_candidate_answers(
+                root / config["candidate_profile"]
+            ),
+        )[0]
+        self.assertEqual(decision["status"], "candidate_source_conflict_review")
 
 
 if __name__ == "__main__":

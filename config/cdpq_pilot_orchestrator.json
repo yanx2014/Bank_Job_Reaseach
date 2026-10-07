@@ -13,6 +13,7 @@
   },
   "private_answer_catalog": "private/form_answers_private.csv",
   "private_field_mappings": "private/field_mappings_private.csv",
+  "candidate_profile": "profile/job_application/candidate_profile.json",
   "field_rules": [
     {
       "answer_key": "identity.first_name",
@@ -46,13 +47,17 @@
     {
       "answer_key": "contact.address_line_1",
       "aliases": [
-        "address",
         "address_line_1",
         "street_name_and_type",
         "adresse",
         "adresse_ligne_1"
       ],
       "autocomplete": ["address-line1", "street-address"]
+    },
+    {
+      "answer_key": "contact.location",
+      "aliases": ["address", "location", "current_location", "city_country"],
+      "autocomplete": []
     },
     {
       "answer_key": "contact.city",

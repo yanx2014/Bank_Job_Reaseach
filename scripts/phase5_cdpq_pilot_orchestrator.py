@@ -10,7 +10,6 @@ from typing import Iterable
 from urllib.parse import urlsplit
 
 
-APPROVAL_PHRASE = "APPROVE CDPQ PILOT ORCHESTRATOR"
 CONFIG_PATH = Path("config/cdpq_pilot_orchestrator.json")
 STATUS_REPORT_NAME = "phase5_cdpq_pilot_status.json"
 MISSING_FIELDS_NAME = "phase5_cdpq_missing_profile_fields.csv"
@@ -224,6 +223,33 @@ def _reference_status(
     return "ready"
 
 
+def _load_candidate_answers(path: Path) -> dict[str, object]:
+    profile = _load_json(path, "candidate_profile")
+    answers = profile.get("answers")
+    if not isinstance(answers, dict):
+        raise PilotOrchestratorError("candidate_profile_schema_invalid")
+    return answers
+
+
+def _profile_status(answers: dict[str, object], answer_key: str) -> str:
+    answer = answers.get(answer_key)
+    if answer is None:
+        return "missing_profile_answer"
+    if not isinstance(answer, dict):
+        raise PilotOrchestratorError("candidate_answer_schema_invalid")
+    if answer.get("status") == "missing" or answer.get("value") is None:
+        return "missing_profile_answer"
+    if answer.get("status") != "verified" or not isinstance(
+        answer.get("scope"), str
+    ):
+        return "unverified_profile_answer"
+    if answer_key == "contact.location" and answer["scope"] != "general_location_field_only":
+        return "profile_scope_mismatch"
+    if answer_key == "contact.address_line_1" and answer["scope"] != "street_field_only":
+        return "profile_scope_mismatch"
+    return "ready_profile"
+
+
 def classify_fields(
     fields: list[dict[str, object]],
     *,
@@ -231,25 +257,41 @@ def classify_fields(
     references: list[AnswerReference],
     exact_domain: str,
     private_mappings: dict[str, str] | None = None,
+    candidate_answers: dict[str, object] | None = None,
 ) -> list[dict[str, object]]:
     private_mappings = private_mappings or {}
+    candidate_answers = candidate_answers or {}
     decisions: list[dict[str, object]] = []
     for field in fields:
         answer_key = private_mappings.get(
             str(field["field_fingerprint"]), _mapping_for_field(field, rules)
         )
-        if not answer_key:
-            status = "decision_required"
-        else:
-            status = _reference_status(
+        required = bool(field.get("required", False))
+        if answer_key:
+            profile_status = _profile_status(candidate_answers, answer_key)
+            private_status = _reference_status(
                 references, answer_key=answer_key, exact_domain=exact_domain
             )
+            if profile_status == "ready_profile" and private_status != "missing_private_answer":
+                status = "candidate_source_conflict_review"
+            elif profile_status == "ready_profile":
+                status = profile_status
+            elif private_status == "ready":
+                status = "ready_private"
+            elif profile_status in {"unverified_profile_answer", "profile_scope_mismatch"}:
+                status = profile_status
+            else:
+                status = private_status
+        else:
+            status = "decision_required"
+        if not required and status in {"decision_required", "missing_private_answer"}:
+            status = "omit_optional"
         decisions.append(
             {
                 "field_fingerprint": field["field_fingerprint"],
                 "label": field["label"],
                 "input_type": field["input_type"],
-                "required": bool(field.get("required", False)),
+                "required": required,
                 "answer_key": answer_key,
                 "status": status,
             }
@@ -258,7 +300,8 @@ def classify_fields(
 
 
 def _write_missing_fields(path: Path, decisions: list[dict[str, object]]) -> None:
-    missing = [item for item in decisions if item["status"] != "ready"]
+    settled = {"ready_profile", "ready_private", "omit_optional"}
+    missing = [item for item in decisions if item["status"] not in settled]
     with path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(
             handle,
@@ -332,16 +375,24 @@ def run_orchestrator(repo_root: Path) -> dict[str, object]:
     private_mappings = _read_private_mappings(
         runtime / str(config["private_field_mappings"])
     )
+    candidate_answers = _load_candidate_answers(
+        repo_root / str(config["candidate_profile"])
+    )
     decisions = classify_fields(
         fields,
         rules=config["field_rules"],
         references=references,
         exact_domain=exact_origin.casefold(),
         private_mappings=private_mappings,
+        candidate_answers=candidate_answers,
     )
 
-    ready_count = sum(item["status"] == "ready" for item in decisions)
-    unresolved = [item for item in decisions if item["status"] != "ready"]
+    ready_count = sum(
+        item["status"] in {"ready_profile", "ready_private"} for item in decisions
+    )
+    omitted_count = sum(item["status"] == "omit_optional" for item in decisions)
+    settled = {"ready_profile", "ready_private", "omit_optional"}
+    unresolved = [item for item in decisions if item["status"] not in settled]
     missing_required = [item for item in unresolved if item["required"]]
     checkpoint = "ready_for_controlled_fill" if not unresolved else "profile_input_required"
     status = {
@@ -355,6 +406,7 @@ def run_orchestrator(repo_root: Path) -> dict[str, object]:
         "canonical_document_name": pilot["canonical_document_name"],
         "field_count": len(decisions),
         "ready_field_count": ready_count,
+        "omitted_optional_count": omitted_count,
         "unresolved_field_count": len(unresolved),
         "missing_required_count": len(missing_required),
         "field_decisions": decisions,
@@ -381,11 +433,6 @@ def main() -> int:
     print("=" * 60)
     print("This runner reuses successful local Gate reports and classifies fields.")
     print("It does not read field values, fill the form, upload a CV, or submit.")
-    print()
-    approval = input(f"Type {APPROVAL_PHRASE} to continue: ").strip()
-    if approval != APPROVAL_PHRASE:
-        print("CANCELLED: The exact orchestrator approval was not provided.")
-        return 2
     try:
         status = run_orchestrator(Path(__file__).resolve().parents[1])
     except PilotOrchestratorError as exc:
@@ -397,10 +444,12 @@ def main() -> int:
     print("SUCCESS: Existing Phase 5 checkpoints were consolidated.")
     print(f"Checkpoint: {status['checkpoint']}")
     print(f"Fields ready: {status['ready_field_count']}/{status['field_count']}")
+    print(f"Optional fields omitted: {status['omitted_optional_count']}")
     print(f"Unresolved fields: {status['unresolved_field_count']}")
     print(f"Missing required fields: {status['missing_required_count']}")
     unresolved = [
-        item for item in status["field_decisions"] if item["status"] != "ready"
+        item for item in status["field_decisions"]
+        if item["status"] not in {"ready_profile", "ready_private", "omit_optional"}
     ]
     for item in unresolved:
         print(

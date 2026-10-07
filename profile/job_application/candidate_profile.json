@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "reviewed_at": "2026-10-07",
+  "source": "profile/APPLICATION_KNOWLEDGE_BASE.md",
+  "answers": {
+    "identity.first_name": {"value": "Yann-Emmanuel", "status": "verified", "scope": "application_form"},
+    "identity.last_name": {"value": "BROU", "status": "verified", "scope": "application_form"},
+    "identity.full_name": {"value": "Yann-Emmanuel BROU", "status": "verified", "scope": "application_form"},
+    "identity.has_preferred_name": {"value": true, "status": "verified", "scope": "application_form"},
+    "identity.preferred_name": {"value": "Yann", "status": "verified", "scope": "application_form"},
+    "identity.pronouns": {"value": "He/Him", "status": "verified", "scope": "application_form"},
+    "identity.date_of_birth": {"value": "2002-12-07", "status": "verified", "scope": "application_form"},
+    "identity.citizenship": {"value": "French", "status": "verified", "scope": "application_form"},
+    "contact.email": {"value": "yann.brou222@outlook.com", "status": "verified", "scope": "application_form"},
+    "contact.phone": {"value": "+33 7 63 74 88 36", "status": "verified", "scope": "application_form"},
+    "contact.linkedin": {"value": "https://www.linkedin.com/in/yann-emmanuel-brou/", "status": "verified", "scope": "application_form"},
+    "contact.city": {"value": "Nanterre", "status": "verified", "scope": "application_form"},
+    "contact.country": {"value": "France", "status": "verified", "scope": "application_form"},
+    "contact.location": {"value": "Nanterre, France", "status": "verified", "scope": "general_location_field_only"},
+    "contact.postal_code": {"value": "92000", "status": "verified", "scope": "application_form"},
+    "contact.address_line_1": {"value": null, "status": "missing", "scope": "street_field_only"},
+    "language.french": {"value": "native", "status": "verified", "scope": "application_form"},
+    "language.english": {"value": "B2; TOEIC 800", "status": "verified", "scope": "application_form"},
+    "education.graduated": {"value": true, "status": "verified", "scope": "application_form"},
+    "application.proprietary_trading_internship": {"value": false, "status": "verified", "scope": "equivalent_question_only"}
+  },
+  "education": [
+    {"institution": "ECE Paris", "degree": "Engineering Degree in Computer Science", "specialization": "Information Systems & Cybersecurity", "start": "2022-09", "end": "2025-06", "undergraduate_disciplines": ["Cybersecurity", "Entrepreneurship"]},
+    {"institution": "OMNES Education London School", "programme": "International semester in Computer Engineering", "year": "2023"},
+    {"institution": "ESIGELEC", "programme": "Integrated preparatory programme", "start": "2020", "end": "2022"}
+  ],
+  "experience": [
+    {"employer": "Safran Transmission Systems", "role": "Data Analyst Apprentice, Sales Division", "start": "2023-10", "end": "2025-11"},
+    {"employer": "Technfirms", "role": "Founder, Automation & AI Agents", "start": "2025-10", "end": "2026-09"},
+    {"employer": "ECE Paris", "role": "Student Ambassador", "start": "2023-10", "end": "2024-07"},
+    {"employer": "OMNES Education", "role": "Sales Assistant, Student Guidance", "start": "2023-07", "end": "2023-09"}
+  ],
+  "skills": {
+    "data_bi": ["Python", "SQL", "Power BI", "DAX", "Power Query", "Excel", "VBA", "SAP", "OCR"],
+    "automation": ["Power Automate", "Power Apps", "SharePoint", "REST APIs", "OpenAI API", "Claude Code", "Vapi", "scheduled Linux tasks"],
+    "business_analysis": ["requirements gathering", "process analysis", "reporting", "data quality", "user enablement", "governance", "compliance", "workflow improvement"]
+  },
+  "work_authorization": {
+    "France": {"authorized": true, "sponsorship_required": false},
+    "Luxembourg": {"authorized": true, "sponsorship_required": false},
+    "Switzerland": {"authorized": true, "sponsorship_required": false, "qualification": "Read exact permit/notification wording."},
+    "United Kingdom": {"authorized": false, "sponsorship_required": true},
+    "United States": {"authorized": null, "sponsorship_required": null, "qualification": "Ask for exact form wording and current immigration status."}
+  },
+  "documents": {
+    "fr": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
+    "en": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
+  },
+  "missing_or_scoped": [
+    "Current street name and house number are not verified.",
+    "Salary expectation, availability, notice period and mobility require a scoped answer.",
+    "Voluntary diversity and disability data require separate private consent and scope.",
+    "An old Cergy address and AKE Chile experience must never be used."
+  ]
+}
