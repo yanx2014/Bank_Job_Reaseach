@@ -11,7 +11,8 @@ from scripts.phase5_cdpq_controlled_fill_core import (
     ControlledFillError, apply_plan, build_plan, match_live_metadata,
     metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
     approved_phone_layout, mark_step, record_failure, runner_mode,
-    require_safe_fill_retry, summarize_ambiguous_fill_report,
+    require_safe_fill_retry, require_reviewed_empty_retry,
+    summarize_ambiguous_fill_report,
 )
 
 
@@ -49,6 +50,44 @@ class FailingControl(FakeControl):
 
 
 class Phase5CdpqControlledFillTests(unittest.TestCase):
+    def test_reviewed_retry_requires_exact_empty_reconciliation_after_failure(self):
+        previous = {
+            "status": "FAIL", "exact_origin": ORIGIN,
+            "job_requisition_id": "R04871", "workflow_stage": "my_information",
+            "personal_data_entered": True, "fields_changed": "unknown_after_failure",
+            "continue_clicked": False, "application_submitted": False,
+            "checked_at_utc": "2026-10-07T16:54:00+00:00",
+        }
+        reconciliation = {
+            "status": "PASS", "exact_origin": ORIGIN,
+            "job_requisition_id": "R04871", "workflow_stage": "my_information",
+            "outcome": "all_empty", "field_count": 11,
+            "personal_data_entered": False, "resume_uploaded": False,
+            "continue_clicked": False, "application_submitted": False,
+            "retry_authorized": False,
+            "counts": {"approved_matches": 0, "empty": 7, "conflicts": 0,
+                       "omitted_empty": 4, "omitted_populated": 0},
+            "checked_at_utc": "2026-10-07T21:49:26+00:00",
+        }
+        require_reviewed_empty_retry(previous, reconciliation,
+                                     exact_origin=ORIGIN, job_requisition_id="R04871")
+        for changed in (
+            {**previous, "continue_clicked": True},
+            {**previous, "fields_changed": 1},
+            {**previous, "exact_origin": "https://other.example"},
+        ):
+            with self.assertRaises(ControlledFillError):
+                require_reviewed_empty_retry(changed, reconciliation,
+                                             exact_origin=ORIGIN, job_requisition_id="R04871")
+        for changed in (
+            {**reconciliation, "counts": {**reconciliation["counts"], "conflicts": 1}},
+            {**reconciliation, "checked_at_utc": previous["checked_at_utc"]},
+            {**reconciliation, "outcome": "partial_or_conflicting"},
+        ):
+            with self.assertRaises(ControlledFillError):
+                require_reviewed_empty_retry(previous, changed,
+                                             exact_origin=ORIGIN, job_requisition_id="R04871")
+
     def setUp(self):
         self.fields = [
             {"field_index": i, "field_fingerprint": f"fingerprint-{i}",

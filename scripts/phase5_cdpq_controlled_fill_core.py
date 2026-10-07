@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from datetime import datetime
 from typing import Callable, Protocol
 import hashlib
 import re
@@ -25,6 +26,56 @@ def require_safe_fill_retry(
     if (previous.get("personal_data_entered") is not False
             or previous.get("fields_changed") != 0):
         raise ControlledFillError("fill_attempt_requires_reconciliation")
+
+
+def require_reviewed_empty_retry(
+    previous: dict[str, object], reconciliation: dict[str, object],
+    *, exact_origin: str, job_requisition_id: str,
+) -> None:
+    """Permit one deliberate restart only from the reviewed empty live form.
+
+    Caller must also use a new one-use report path and checkpoint before each
+    attempted field mutation. This does not authorize a final submission.
+    """
+    if (
+        previous.get("status") != "FAIL"
+        or previous.get("exact_origin") != exact_origin
+        or previous.get("job_requisition_id") != job_requisition_id
+        or previous.get("workflow_stage") != "my_information"
+        or previous.get("personal_data_entered") is not True
+        or previous.get("fields_changed") != "unknown_after_failure"
+        or previous.get("continue_clicked") is not False
+        or previous.get("application_submitted") is not False
+    ):
+        raise ControlledFillError("reviewed_retry_previous_report_changed")
+    counts = reconciliation.get("counts")
+    if (
+        reconciliation.get("status") != "PASS"
+        or reconciliation.get("exact_origin") != exact_origin
+        or reconciliation.get("job_requisition_id") != job_requisition_id
+        or reconciliation.get("workflow_stage") != "my_information"
+        or reconciliation.get("outcome") != "all_empty"
+        or reconciliation.get("field_count") != 11
+        or reconciliation.get("personal_data_entered") is not False
+        or reconciliation.get("resume_uploaded") is not False
+        or reconciliation.get("continue_clicked") is not False
+        or reconciliation.get("application_submitted") is not False
+        or reconciliation.get("retry_authorized") is not False
+        or not isinstance(counts, dict)
+        or counts != {
+            "approved_matches": 0, "empty": 7, "conflicts": 0,
+            "omitted_empty": 4, "omitted_populated": 0,
+        }
+    ):
+        raise ControlledFillError("reviewed_retry_reconciliation_changed")
+    try:
+        previous_at = datetime.fromisoformat(str(previous["checked_at_utc"]))
+        reconciled_at = datetime.fromisoformat(str(reconciliation["checked_at_utc"]))
+        if (previous_at.tzinfo is None or reconciled_at.tzinfo is None
+                or reconciled_at <= previous_at):
+            raise ValueError("checkpoint order")
+    except (KeyError, TypeError, ValueError) as exc:
+        raise ControlledFillError("reviewed_retry_checkpoint_order_invalid") from exc
 
 
 def summarize_ambiguous_fill_report(report: dict[str, object]) -> dict[str, object]:

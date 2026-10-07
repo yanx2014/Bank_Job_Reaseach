@@ -20,7 +20,8 @@ try:
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
         metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
         approved_phone_layout, mark_step, record_failure, runner_mode,
-        require_safe_fill_retry, summarize_ambiguous_fill_report,
+        require_safe_fill_retry, require_reviewed_empty_retry,
+        summarize_ambiguous_fill_report,
     )
     from .phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from .phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -35,7 +36,8 @@ except ImportError:
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
         metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
         approved_phone_layout, mark_step, record_failure, runner_mode,
-        require_safe_fill_retry, summarize_ambiguous_fill_report,
+        require_safe_fill_retry, require_reviewed_empty_retry,
+        summarize_ambiguous_fill_report,
     )
     from phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -49,11 +51,14 @@ except ImportError:
 
 APPROVAL_PHRASE = "APPROVE CDPQ CONTROLLED FILL"
 ONE_SESSION_APPROVAL_PHRASE = "APPROVE CDPQ ONE SESSION PILOT"
+REVIEWED_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ REVIEWED RETRY"
 REPORT_NAME = "phase5_workday_cdpq_controlled_fill.json"
 ORCHESTRATOR_NAME = "phase5_cdpq_pilot_status.json"
 METADATA_NAME = "phase5_workday_cdpq_field_metadata_inventory.json"
 DRIFT_REPORT_NAME = "phase5_workday_cdpq_field_drift_diagnostic.json"
 ONE_SESSION_REPORT_NAME = "phase5_workday_cdpq_one_session_pilot.json"
+REVIEWED_RETRY_REPORT_NAME = "phase5_workday_cdpq_reviewed_retry.json"
+READONLY_RECONCILIATION_NAME = "phase5_workday_cdpq_readonly_reconciliation.json"
 
 
 def _load_json(path: Path) -> dict[str, object]:
@@ -206,8 +211,9 @@ def _advance_to_my_experience(page, main, exact_origin: str,
 
 
 def run_gate(repo_root: Path, *, inspect_only: bool = False,
-             advance_one_stage: bool = False, headless: bool = False) -> dict[str, object]:
-    if inspect_only and advance_one_stage:
+             advance_one_stage: bool = False, headless: bool = False,
+             reviewed_retry: bool = False) -> dict[str, object]:
+    if (inspect_only and advance_one_stage) or (reviewed_retry and not advance_one_stage):
         raise ControlledFillError("mode_conflict")
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     status = _load_json(repo_root / "runtime" / ORCHESTRATOR_NAME)
@@ -257,7 +263,19 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         previous_path = repo_root / "runtime" / (
             ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
         )
-        if previous_path.is_file():
+        if reviewed_retry:
+            retry_path = repo_root / "runtime" / REVIEWED_RETRY_REPORT_NAME
+            if retry_path.exists():
+                raise ControlledFillError("reviewed_retry_already_attempted")
+            previous = _load_json(previous_path)
+            reconciliation = _load_json(
+                repo_root / "runtime" / READONLY_RECONCILIATION_NAME
+            )
+            require_reviewed_empty_retry(
+                previous, reconciliation, exact_origin=pilot.exact_origin,
+                job_requisition_id=pilot.job_requisition_id,
+            )
+        elif previous_path.is_file():
             previous = _load_json(previous_path)
             require_safe_fill_retry(
                 previous, exact_origin=pilot.exact_origin,
@@ -293,6 +311,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         "browser_close_failed": False,
     }
     report_path = repo_root / "runtime" / (
+        REVIEWED_RETRY_REPORT_NAME if reviewed_retry else
         DRIFT_REPORT_NAME if inspect_only else
         ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
     )
@@ -515,11 +534,15 @@ def main() -> int:
             return 1
         print(json.dumps(summarize_ambiguous_fill_report(existing), sort_keys=True))
         return 0
-    try:
-        inspect_only, advance_one_stage, headless_advance = runner_mode(sys.argv[1:])
-    except ControlledFillError:
-        print("FAILED: unsupported mode")
-        return 2
+    reviewed_retry = sys.argv[1:] == ["--reviewed-retry"]
+    if reviewed_retry:
+        inspect_only, advance_one_stage, headless_advance = False, True, False
+    else:
+        try:
+            inspect_only, advance_one_stage, headless_advance = runner_mode(sys.argv[1:])
+        except ControlledFillError:
+            print("FAILED: unsupported mode")
+            return 2
     print("=" * 60)
     print("Phase 5 Workday CDPQ field drift diagnostic" if inspect_only
           else "Phase 5 Workday CDPQ one-session pilot" if advance_one_stage
@@ -537,17 +560,19 @@ def main() -> int:
                 print("Browser mode: headless. Challenges stop for a headed handoff.")
         else:
             print("It does not click Continue, upload a CV, or submit an application.")
-        phrase = ONE_SESSION_APPROVAL_PHRASE if advance_one_stage else APPROVAL_PHRASE
+        phrase = (REVIEWED_RETRY_APPROVAL_PHRASE if reviewed_retry else
+                  ONE_SESSION_APPROVAL_PHRASE if advance_one_stage else APPROVAL_PHRASE)
         if input(f"Type {phrase} to continue: ").strip() != phrase:
             print("CANCELLED: no Workday action occurred.")
             return 2
     try:
         report = run_gate(Path(__file__).resolve().parents[1],
                           inspect_only=inspect_only, advance_one_stage=advance_one_stage,
-                          headless=headless_advance)
+                          headless=headless_advance, reviewed_retry=reviewed_retry)
     except Exception as exc:
         print(f"FAILED: {type(exc).__name__}")
         safe_path = Path(__file__).resolve().parents[1] / "runtime" / (
+            REVIEWED_RETRY_REPORT_NAME if reviewed_retry else
             DRIFT_REPORT_NAME if inspect_only else
             ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
         )

@@ -68,3 +68,18 @@ controls were observed. The diagnostic entered no application data, uploaded
 nothing, clicked no Continue, and did not submit. This describes only the
 current form state; it cannot prove what the failed session did or authorize
 a retry. The pilot remains locked for manual review before any new fill.
+
+On 8 October, the user explicitly requested a renewed attempt up to (but not
+including) final submission. The live public ATS page for R04871 passed the
+identity/apply-entry checks and displayed an English job description. The CDPQ
+pilot configuration now selects the canonical English Resume. The user also
+confirmed that the GitHub Resume is the LinkedIn-validated English version;
+this is a user attestation, not an independently retrieved LinkedIn hash.
+
+The new `--reviewed-retry` mode requires the unchanged ambiguous failure and
+the subsequent 11-control, all-empty read-only report. It writes to a new
+one-use safe report, checkpoints before a possible field write, and cannot
+repeat once that report exists. It can only fill `My Information`, inspect one
+intermediate Continue, and inventory `My Experience`. Later application pages,
+document upload, and final Review still require separately tested gates. The
+mode does not authorize final Submit.

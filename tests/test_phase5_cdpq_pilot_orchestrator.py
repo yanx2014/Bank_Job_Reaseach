@@ -22,6 +22,20 @@ ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
 
 
 class Phase5CdpqPilotOrchestratorTests(unittest.TestCase):
+    def test_live_ats_english_pilot_selects_canonical_english_resume(self):
+        root = Path(__file__).resolve().parents[1]
+        config = _load_json(
+            root / "config" / "cdpq_pilot_orchestrator.json",
+            "orchestrator_config",
+        )
+        self.assertEqual(config["pilot"]["exact_origin"], ORIGIN)
+        self.assertEqual(config["pilot"]["job_requisition_id"], "R04871")
+        self.assertEqual(config["pilot"]["application_language"], "en")
+        self.assertEqual(
+            config["pilot"]["canonical_document_name"],
+            "Resume_Yann-Emmanuel_BROU.pdf",
+        )
+
     def test_observed_cdpq_labels_map_without_manual_classification(self):
         root = Path(__file__).resolve().parents[1]
         config = _load_json(

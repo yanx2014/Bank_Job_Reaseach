@@ -3,8 +3,8 @@
   "pilot": {
     "exact_origin": "https://cdpq.wd10.myworkdayjobs.com",
     "job_requisition_id": "R04871",
-    "application_language": "fr",
-    "canonical_document_name": "CV_Yann-Emmanuel_BROU.pdf"
+    "application_language": "en",
+    "canonical_document_name": "Resume_Yann-Emmanuel_BROU.pdf"
   },
   "reports": {
     "account_verification": "phase5_workday_cdpq_verification_resend.json",
