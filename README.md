@@ -16,6 +16,11 @@ Sources canoniques :
 - [règles du message pour une offre](recherche_emploi/regles/REGLES_MESSAGES_MOTIVATION_OFFRE.md) ;
 - [méthode France Travail](recherche_emploi/regles/METHODE_FRANCE_TRAVAIL.md).
 
+La [roadmap de production](docs/PRODUCTION_ROADMAP.md) distingue les capacités
+déjà testées, les Gates Phase 5 encore nécessaires, la mémoire des réponses,
+l'architecture Supabase, l'orchestration ATS, l'adaptateur LinkedIn Easy Apply et
+les travaux d'analytics prévus ultérieurement.
+
 Le socle d'automatisation ATS est documenté dans
 [`docs/ATS_AUTOMATION_IMPLEMENTATION.md`](docs/ATS_AUTOMATION_IMPLEMENTATION.md).
 Il fournit un état SQLite local, une déduplication déterministe, un journal
