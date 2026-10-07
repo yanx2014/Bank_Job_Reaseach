@@ -166,6 +166,30 @@ class WorkdayAdapterTests(unittest.TestCase):
         adapter.fill({"first_name": "Yann-Emmanuel"})
         self.assertEqual(adapter.validate(), ())
 
+    def test_authenticated_progress_may_hide_completed_account_stage(self) -> None:
+        snapshot = FormSnapshot(
+            origin=self.ORIGIN,
+            platform="Workday",
+            fields=(
+                FieldInspection("first_name", "First Name", "text", True),
+                FieldInspection(
+                    "next",
+                    "Save and Continue",
+                    "button",
+                    False,
+                    semantic="stage_continue",
+                ),
+            ),
+            final_action_label="",
+            workflow_stage="my_information",
+            workflow_step=1,
+            workflow_step_count=4,
+            continue_action_label="Save and Continue",
+        )
+        adapter = WorkdayAdapter(snapshot)
+        adapter.fill({"first_name": "Yann-Emmanuel"})
+        self.assertEqual(adapter.validate(), ())
+
     def test_review_requires_exactly_one_final_action(self) -> None:
         snapshot = FormSnapshot(
             origin=self.ORIGIN,
