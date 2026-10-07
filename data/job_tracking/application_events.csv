@@ -1,0 +1,1 @@
+schema_version,event_id,application_id,offer_id,event_type,event_at,actor_type,from_status,to_status,result,safe_error_category,metadata_json,correlation_id
