@@ -4,7 +4,8 @@ import json
 import unittest
 
 from scripts.phase5_cdpq_controlled_fill_core import (
-    ControlledFillError, apply_plan, build_plan, match_live_metadata, metadata_difference,
+    ControlledFillError, apply_plan, build_plan, match_live_metadata,
+    metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
 )
 
 
@@ -163,6 +164,60 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
         observed[1]["field_fingerprint"] = observed[0]["field_fingerprint"]
         with self.assertRaisesRegex(ControlledFillError, "live_field_metadata_changed"):
             match_live_metadata(self.fields, observed)
+
+    def test_transient_layout_waits_then_accepts_three_stable_snapshots(self):
+        ticks = [0.0]
+        sequence = [self.fields[:-1], self.fields + [{"field_fingerprint": "loading"}],
+                    self.fields, self.fields, self.fields]
+        reads = []
+
+        def read_fields():
+            value = sequence[len(reads)]
+            reads.append(value)
+            return value
+
+        result = wait_for_stable_metadata(
+            read_fields, expected=self.fields, timeout_seconds=2,
+            interval_seconds=0.2, clock=lambda: ticks[0],
+            pause=lambda duration: ticks.__setitem__(0, ticks[0] + duration),
+        )
+        self.assertIs(result, self.fields)
+        self.assertEqual(len(reads), 5)
+
+    def test_persistent_new_field_times_out_without_mutation(self):
+        ticks = [0.0]
+        unexpected = self.fields + [{"field_fingerprint": "new"}]
+        with self.assertRaisesRegex(ControlledFillError, "stable_field_metadata_not_observed"):
+            wait_for_stable_metadata(
+                lambda: unexpected, expected=self.fields,
+                timeout_seconds=0.4, interval_seconds=0.2,
+                clock=lambda: ticks[0],
+                pause=lambda duration: ticks.__setitem__(0, ticks[0] + duration),
+            )
+
+    def test_approved_preferred_name_conditional_field(self):
+        observed = self.fields + [{
+            "field_index": 7, "field_fingerprint": "preferred",
+            "normalized_label": "preferred_name", "input_type": "text", "required": True,
+        }]
+        self.answers["identity.preferred_name"] = {
+            "value": "Yann", "status": "verified", "scope": "application_form",
+        }
+        field = approved_conditional_preferred_name(self.fields, observed, self.answers)
+        self.assertEqual(field.answer_key, "identity.preferred_name")
+        self.assertEqual(field.value, "Yann")
+        self.assertIsNone(approved_conditional_preferred_name(self.fields, self.fields, self.answers))
+        observed.append({"field_fingerprint": "unexpected", "input_type": "text"})
+        with self.assertRaisesRegex(ControlledFillError, "dynamic_field_layout_ambiguous"):
+            approved_conditional_preferred_name(self.fields, observed, self.answers)
+
+    def test_unknown_conditional_field_stops_for_classification(self):
+        observed = self.fields + [{
+            "field_fingerprint": "other", "normalized_label": "preferred_last_name",
+            "input_type": "text", "required": True,
+        }]
+        with self.assertRaisesRegex(ControlledFillError, "dynamic_field_needs_classification"):
+            approved_conditional_preferred_name(self.fields, observed, self.answers)
 
     def test_failure_categories_do_not_include_values(self):
         secret = "do-not-print-user-value"
