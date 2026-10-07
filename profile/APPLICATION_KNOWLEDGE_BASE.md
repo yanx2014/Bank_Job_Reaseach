@@ -8,6 +8,7 @@ This file stores only verified, reusable answers and evidence from completed or 
 - Preferred pronouns: He/Him
 - Current residence: Nanterre, France
 - Postal code: 92000
+- General location when a free-text location is requested: Nanterre, France. Current street address is unknown; leave an optional street field blank and ask only if mandatory.
 - Date of birth: 7 December 2002 (application format: `07/12/2002` when DD/MM/YYYY is requested)
 - Email: yann.brou222@outlook.com
 - Application email policy: use only the verified candidate email listed above. Enter it once in the designated email field; repeat it only when the form explicitly provides an email-confirmation field. Never repeat it in cover messages, notes, or unrelated fields.
@@ -57,6 +58,8 @@ Official basis checked on 2026-09-21: EU nationals generally do not need a work 
 
 Do not total overlapping roles twice. For each offer, calculate only the relevant and defensible experience against the employer's stated requirement.
 
+- Explicit exclusion: AKE Chile and any Chile internship belong to another person and must never be attributed to Yann.
+
 ## Verified skills
 
 - Data and BI: Python, SQL, Power BI, DAX, Power Query, Excel, VBA, SAP, OCR.
@@ -82,7 +85,7 @@ Apply `config/APPLICATION_LANGUAGE_POLICY.md`. The job posting's language contro
 ## Reusable-document references
 
 - French reference CV: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf`
-- English reference CV: `recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`
+- English reference Resume: `recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf`
 - Archived variants: `recherche_emploi/cv/pdf/archive/` — never use for an application.
 
 ## Learning loop after every application
