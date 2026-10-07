@@ -77,10 +77,15 @@ Ces phases restent soumises aux tests de non-régression de chaque phase suivant
 - garde-fou provisoire racine `AGENTS.md` ajouté.
 - contrat de suivi CSV normalisé ajouté avec validation, déduplication,
   compatibilité avec le registre historique et tests de non-régression.
+- Gate 12A exécuté de nouveau le 7 octobre 2026 : `PASS` sur l'origine CDPQ
+  exacte et la réquisition `R04871`, étape `my_information`, huit contrôles
+  visibles inventoriés, aucune donnée personnelle saisie, aucun document
+  téléversé et aucune soumission. Le rapport précédent a été préservé localement.
+  Ce résultat ne résout pas l'incertitude du pilote de remplissage ultérieur.
 
-### Étapes restantes, dans cet ordre
+### Étapes Phase 5, dans cet ordre
 
-1. **Gate 12A — inventaire authentifié**
+1. **Gate 12A — inventaire authentifié : TERMINÉ**
    - ouvrir `My Information` avec le Login 1Password exact-origin ;
    - inventorier les contrôles visibles ;
    - ne saisir aucune donnée et ne pas avancer.
@@ -418,7 +423,8 @@ Indicateurs futurs :
 
 # Ordre d'exécution retenu
 
-1. exécuter et traiter le Gate 12A ;
+1. Gate 12A terminé ; réconcilier en lecture seule le pilote CDPQ ambigu avant
+   tout nouveau remplissage ;
 2. terminer tous les Gates Phase 5 ;
 3. construire l'enregistreur Power Automate Desktop et le profil candidat ;
 4. réconcilier les règles et finaliser les cinq AGENTS.md ;
