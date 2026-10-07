@@ -40,8 +40,10 @@ REPORT_NAME = "phase5_workday_cdpq_authenticated_inventory.json"
 WAIT_SECONDS = 45
 CHALLENGE_WAIT_SECONDS = 1800
 
-PROGRESS_LABELS = (
+ACCOUNT_PROGRESS_LABELS = (
     "Create Account/Sign In",
+)
+APPLICATION_PROGRESS_LABELS = (
     "My Information",
     "My Experience",
     "Application Questions",
@@ -130,6 +132,30 @@ def _safe_field_inventory(main) -> dict[str, int]:
     }
 
 
+def _validate_authenticated_progress(
+    body_text: str,
+    checks: dict[str, str],
+) -> str:
+    """Validate the application stages shown after a successful sign-in.
+
+    Workday may hide the completed account stage once the candidate reaches
+    My Information. The four application stages remain mandatory.
+    """
+    normalized = body_text.casefold()
+    for label in APPLICATION_PROGRESS_LABELS:
+        _require(
+            label.casefold() in normalized,
+            f"progress_{label.casefold().replace(' ', '_').replace('/', '_')}",
+            checks,
+        )
+
+    account_stage_visible = any(
+        label.casefold() in normalized for label in ACCOUNT_PROGRESS_LABELS
+    )
+    checks["authenticated_progress_layout"] = "PASS"
+    return "full_with_account" if account_stage_visible else "application_only"
+
+
 def run_inventory(repo_root: Path) -> dict[str, object]:
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     policy = AuthPolicy.from_file(repo_root / "config" / "auth_policy.json")
@@ -171,6 +197,7 @@ def run_inventory(repo_root: Path) -> dict[str, object]:
         "exact_origin": pilot.exact_origin,
         "job_requisition_id": pilot.job_requisition_id,
         "workflow_stage": "not_observed",
+        "progress_layout": "not_observed",
         "field_inventory": {},
         "checks": checks,
         "credential_secret_read_locally": False,
@@ -259,12 +286,7 @@ def run_inventory(repo_root: Path) -> dict[str, object]:
 
         checks["my_information_heading"] = "PASS"
         body_text = application_main.inner_text(timeout=5000)
-        for label in PROGRESS_LABELS:
-            _require(
-                label.casefold() in body_text.casefold(),
-                f"progress_{label.casefold().replace(' ', '_').replace('/', '_')}",
-                checks,
-            )
+        report["progress_layout"] = _validate_authenticated_progress(body_text, checks)
 
         continue_controls = []
         for label in CONTINUE_LABELS:
