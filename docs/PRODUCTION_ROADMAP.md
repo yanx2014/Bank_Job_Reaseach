@@ -75,6 +75,8 @@ Ces phases restent soumises aux tests de non-régression de chaque phase suivant
 - préflight d'écriture/archivage 1Password réussi ;
 - autorisation de campagne, approbations dérivées et révocation testées ;
 - garde-fou provisoire racine `AGENTS.md` ajouté.
+- contrat de suivi CSV normalisé ajouté avec validation, déduplication,
+  compatibilité avec le registre historique et tests de non-régression.
 
 ### Étapes restantes, dans cet ordre
 
@@ -220,6 +222,19 @@ Supabase remplace progressivement la dispersion entre SQLite local et registres
 CSV/JSON pour les métadonnées de production. SQLite reste utilisable comme cache
 local et journal de reprise tant que la synchronisation n'est pas prouvée.
 
+### Préparation du contrat de données — réalisée le 7 octobre 2026
+
+- sept tables CSV publiques et normalisées : offres, évaluations, candidatures,
+  recherches, événements, documents et actions recruteur ;
+- modèle privé séparé pour les réponses de formulaires, sans valeur personnelle
+  versionnée dans GitHub ;
+- schéma JSON, règles de collecte par étape et validateur exécutable ;
+- déduplication rétrocompatible avec `data/job_application_registry.csv` ;
+- colonnes conçues pour une migration directe vers des tables Supabase.
+
+Cette préparation ne vaut pas démarrage de la Phase 8 : le schéma Postgres, les
+migrations, la RLS et la synchronisation restent à construire et à accepter.
+
 ### Données candidates
 
 - entreprises et groupes ;
@@ -269,9 +284,25 @@ Références de mise en œuvre :
 
 ## Phase 9 — Recherche automatisée et orchestration de production
 
-**État : À SPÉCIFIER APRÈS LES PHASES 6 À 8**
+**État : PARTIELLEMENT SPÉCIFIÉ — exécution de masse après les Phases 6 à 8**
 
-### Paramètres à définir explicitement
+### Paramètres désormais verrouillés
+
+- requête LinkedIn canonique exacte : `analyst secteur services bancaires banque
+  d'investissement services financiers entreprises de 501 employés ou plus` ;
+- filtres communs : mois écoulé, premier emploi, temps plein et contrat ;
+- deux modes : classique et Candidature simplifiée, cette dernière ajoutant
+  uniquement le filtre Easy Apply ;
+- ordre des marchés : New York, Londres, Suisse, Île-de-France ;
+- finir les résultats exacts d'un marché avant de passer au suivant ;
+- arrêter au message LinkedIn signalant les résultats approximatifs et consigner
+  la frontière dans `search_runs.csv` sans enregistrer les offres situées après ;
+- compatibilité faible : enregistrer le rejet, ne pas postuler ni inviter, puis
+  masquer l'offre ; compatibilité moyenne/élevée : appliquer toutes les règles
+  d'éligibilité ; compatibilité absente ou ambiguë : qualification complète ;
+- minimum 501 employés et maximum deux candidatures confirmées par entité légale.
+
+### Paramètres restant à définir explicitement
 
 - méthodes de recherche : LinkedIn, alertes, sites carrière et autres sources
   approuvées ;
