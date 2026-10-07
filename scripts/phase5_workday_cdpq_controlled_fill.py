@@ -59,6 +59,7 @@ REVIEWED_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ REVIEWED RETRY"
 SECOND_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ SECOND REVIEWED RETRY"
 KEYBOARD_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ KEYBOARD REVIEWED RETRY"
 BOUND_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ BOUND REVIEWED RETRY"
+ORIGIN_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ ORIGIN REVIEWED RETRY"
 REPORT_NAME = "phase5_workday_cdpq_controlled_fill.json"
 ORCHESTRATOR_NAME = "phase5_cdpq_pilot_status.json"
 METADATA_NAME = "phase5_workday_cdpq_field_metadata_inventory.json"
@@ -72,6 +73,8 @@ POST_SECOND_RETRY_RECONCILIATION_NAME = "phase5_workday_cdpq_post_second_retry_r
 KEYBOARD_RETRY_REPORT_NAME = "phase5_workday_cdpq_keyboard_reviewed_retry.json"
 POST_KEYBOARD_RETRY_RECONCILIATION_NAME = "phase5_workday_cdpq_post_keyboard_retry_reconciliation.json"
 BOUND_RETRY_REPORT_NAME = "phase5_workday_cdpq_bound_reviewed_retry.json"
+POST_BOUND_RETRY_RECONCILIATION_NAME = "phase5_workday_cdpq_post_bound_retry_reconciliation.json"
+ORIGIN_RETRY_REPORT_NAME = "phase5_workday_cdpq_origin_reviewed_retry.json"
 
 
 def _load_json(path: Path) -> dict[str, object]:
@@ -104,14 +107,13 @@ class _LiveControl:
         self.expected_count = expected_count
 
     def _locator(self):
-        assert_exact_origin(self.page.url, self.exact_origin)
         if self.position is not None:
             # Workday can re-render between preflight and the first write. A
             # single-input check avoids another full-form evaluate_all scan.
             last_error = None
             for attempt in range(10):
-                assert_exact_origin(self.page.url, self.exact_origin)
                 try:
+                    assert_exact_origin(self.page.url, self.exact_origin)
                     visible = _visible_fields(self.main)
                     if visible.count() not in {self.expected_count, self.expected_count + 1}:
                         raise ControlledFillError("live_field_count_changed")
@@ -123,6 +125,10 @@ class _LiveControl:
                             or field["input_type"] != self.input_type):
                         raise ControlledFillError("live_field_identity_changed")
                     return locator
+                except ValueError:
+                    # An origin mismatch is a hard stop, never a retryable
+                    # transient browser error.
+                    raise
                 except Exception as exc:
                     last_error = exc
                     if attempt < 9:
@@ -130,6 +136,7 @@ class _LiveControl:
             if isinstance(last_error, ControlledFillError):
                 raise last_error
             raise ControlledFillError("live_field_lookup_unavailable") from last_error
+        assert_exact_origin(self.page.url, self.exact_origin)
         fields = _safe_field_metadata(self.main, exact_origin=self.exact_origin)
         matches = [index for index, field in enumerate(fields)
                    if field["field_fingerprint"] == self.fingerprint
@@ -270,11 +277,12 @@ def _advance_to_my_experience(page, main, exact_origin: str,
 def run_gate(repo_root: Path, *, inspect_only: bool = False,
              advance_one_stage: bool = False, headless: bool = False,
              reviewed_retry: bool = False, second_retry: bool = False,
-             keyboard_retry: bool = False, bound_retry: bool = False) -> dict[str, object]:
+             keyboard_retry: bool = False, bound_retry: bool = False,
+             origin_retry: bool = False) -> dict[str, object]:
     if ((inspect_only and advance_one_stage)
-            or ((reviewed_retry or second_retry or keyboard_retry or bound_retry)
+            or ((reviewed_retry or second_retry or keyboard_retry or bound_retry or origin_retry)
                 and not advance_one_stage)
-            or sum((reviewed_retry, second_retry, keyboard_retry, bound_retry)) > 1):
+            or sum((reviewed_retry, second_retry, keyboard_retry, bound_retry, origin_retry)) > 1):
         raise ControlledFillError("mode_conflict")
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     status = _load_json(repo_root / "runtime" / ORCHESTRATOR_NAME)
@@ -324,8 +332,9 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         previous_path = repo_root / "runtime" / (
             ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
         )
-        if reviewed_retry or second_retry or keyboard_retry or bound_retry:
+        if reviewed_retry or second_retry or keyboard_retry or bound_retry or origin_retry:
             retry_path = repo_root / "runtime" / (
+                ORIGIN_RETRY_REPORT_NAME if origin_retry else
                 BOUND_RETRY_REPORT_NAME if bound_retry else
                 KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else
                 SECOND_RETRY_REPORT_NAME if second_retry else REVIEWED_RETRY_REPORT_NAME
@@ -334,6 +343,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
                 raise ControlledFillError("reviewed_retry_already_attempted")
             previous = _load_json(
                 repo_root / "runtime" / (
+                    BOUND_RETRY_REPORT_NAME if origin_retry else
                     KEYBOARD_RETRY_REPORT_NAME if bound_retry else
                     SECOND_RETRY_REPORT_NAME if keyboard_retry else
                     REVIEWED_RETRY_REPORT_NAME if second_retry else
@@ -342,6 +352,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
             )
             reconciliation = _load_json(
                 repo_root / "runtime" / (
+                    POST_BOUND_RETRY_RECONCILIATION_NAME if origin_retry else
                     POST_KEYBOARD_RETRY_RECONCILIATION_NAME if bound_retry else
                     POST_SECOND_RETRY_RECONCILIATION_NAME if keyboard_retry else
                     POST_RETRY_RECONCILIATION_NAME if second_retry
@@ -388,6 +399,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         "browser_close_failed": False,
     }
     report_path = repo_root / "runtime" / (
+        ORIGIN_RETRY_REPORT_NAME if origin_retry else
         BOUND_RETRY_REPORT_NAME if bound_retry else
         KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else
         SECOND_RETRY_REPORT_NAME if second_retry else
@@ -623,7 +635,8 @@ def main() -> int:
     second_retry = sys.argv[1:] == ["--second-reviewed-retry"]
     keyboard_retry = sys.argv[1:] == ["--keyboard-reviewed-retry"]
     bound_retry = sys.argv[1:] == ["--bound-reviewed-retry"]
-    if reviewed_retry or second_retry or keyboard_retry or bound_retry:
+    origin_retry = sys.argv[1:] == ["--origin-reviewed-retry"]
+    if reviewed_retry or second_retry or keyboard_retry or bound_retry or origin_retry:
         inspect_only, advance_one_stage, headless_advance = False, True, False
     else:
         try:
@@ -648,7 +661,8 @@ def main() -> int:
                 print("Browser mode: headless. Challenges stop for a headed handoff.")
         else:
             print("It does not click Continue, upload a CV, or submit an application.")
-        phrase = (BOUND_RETRY_APPROVAL_PHRASE if bound_retry else
+        phrase = (ORIGIN_RETRY_APPROVAL_PHRASE if origin_retry else
+                  BOUND_RETRY_APPROVAL_PHRASE if bound_retry else
                   KEYBOARD_RETRY_APPROVAL_PHRASE if keyboard_retry else
                   SECOND_RETRY_APPROVAL_PHRASE if second_retry else
                   REVIEWED_RETRY_APPROVAL_PHRASE if reviewed_retry else
@@ -661,10 +675,11 @@ def main() -> int:
                           inspect_only=inspect_only, advance_one_stage=advance_one_stage,
                           headless=headless_advance, reviewed_retry=reviewed_retry,
                           second_retry=second_retry, keyboard_retry=keyboard_retry,
-                          bound_retry=bound_retry)
+                          bound_retry=bound_retry, origin_retry=origin_retry)
     except Exception as exc:
         print(f"FAILED: {type(exc).__name__}")
         safe_path = Path(__file__).resolve().parents[1] / "runtime" / (
+            ORIGIN_RETRY_REPORT_NAME if origin_retry else
             BOUND_RETRY_REPORT_NAME if bound_retry else
             KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else
             SECOND_RETRY_REPORT_NAME if second_retry else

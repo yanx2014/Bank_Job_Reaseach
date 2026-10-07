@@ -18,14 +18,16 @@ try:
     from .phase5_cdpq_controlled_fill_core import (
         ControlledFillError, approved_conditional_preferred_name,
         approved_phone_layout, build_plan, match_live_metadata,
-        wait_for_stable_metadata,
+        wait_for_stable_metadata, SAFE_BROWSER_CAUSES,
     )
     from .phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from .phase5_workday_cdpq_account_resolution import _open_create_account_page
     from .phase5_workday_cdpq_authenticated_inventory import (
         CHALLENGE_WAIT_SECONDS, SIGN_IN_FAILURE_MARKERS, WAIT_SECONDS,
     )
-    from .phase5_workday_cdpq_controlled_fill import _LiveControl, _require_stage
+    from .phase5_workday_cdpq_controlled_fill import (
+        _LiveControl, _require_stage, _write_safe_report,
+    )
     from .phase5_workday_cdpq_field_metadata_inventory import _safe_field_metadata
     from .phase5_workday_cdpq_verification_resend import (
         WorkdaySignInSink, _challenge_present, _unique_interactive,
@@ -34,14 +36,16 @@ except ImportError:
     from phase5_cdpq_controlled_fill_core import (
         ControlledFillError, approved_conditional_preferred_name,
         approved_phone_layout, build_plan, match_live_metadata,
-        wait_for_stable_metadata,
+        wait_for_stable_metadata, SAFE_BROWSER_CAUSES,
     )
     from phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from phase5_workday_cdpq_account_resolution import _open_create_account_page
     from phase5_workday_cdpq_authenticated_inventory import (
         CHALLENGE_WAIT_SECONDS, SIGN_IN_FAILURE_MARKERS, WAIT_SECONDS,
     )
-    from phase5_workday_cdpq_controlled_fill import _LiveControl, _require_stage
+    from phase5_workday_cdpq_controlled_fill import (
+        _LiveControl, _require_stage, _write_safe_report,
+    )
     from phase5_workday_cdpq_field_metadata_inventory import _safe_field_metadata
     from phase5_workday_cdpq_verification_resend import (
         WorkdaySignInSink, _challenge_present, _unique_interactive,
@@ -55,6 +59,8 @@ POST_SECOND_RETRY_REPORT_NAME = "phase5_workday_cdpq_post_second_retry_reconcili
 SECOND_RETRY_REPORT_NAME = "phase5_workday_cdpq_second_reviewed_retry.json"
 POST_KEYBOARD_RETRY_REPORT_NAME = "phase5_workday_cdpq_post_keyboard_retry_reconciliation.json"
 KEYBOARD_RETRY_REPORT_NAME = "phase5_workday_cdpq_keyboard_reviewed_retry.json"
+POST_BOUND_RETRY_REPORT_NAME = "phase5_workday_cdpq_post_bound_retry_reconciliation.json"
+BOUND_RETRY_REPORT_NAME = "phase5_workday_cdpq_bound_reviewed_retry.json"
 
 
 def _json(path: Path) -> dict[str, object]:
@@ -128,11 +134,13 @@ def _write_report(path: Path, report: dict[str, object]) -> None:
 
 def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
                        second_retry: bool = False,
-                       keyboard_retry: bool = False) -> dict[str, object]:
-    if sum((reviewed_retry, second_retry, keyboard_retry)) > 1:
+                       keyboard_retry: bool = False,
+                       bound_retry: bool = False) -> dict[str, object]:
+    if sum((reviewed_retry, second_retry, keyboard_retry, bound_retry)) > 1:
         raise ControlledFillError("mode_conflict")
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     previous = _json(repo_root / "runtime" / (
+        BOUND_RETRY_REPORT_NAME if bound_retry else
         KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else
         SECOND_RETRY_REPORT_NAME if second_retry else
         REVIEWED_RETRY_REPORT_NAME if reviewed_retry else
@@ -168,6 +176,7 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
         "retry_authorized": False, "next_action": "manual_review",
     }
     path = repo_root / "runtime" / (
+        POST_BOUND_RETRY_REPORT_NAME if bound_retry else
         POST_KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else
         POST_SECOND_RETRY_REPORT_NAME if second_retry else
         POST_RETRY_REPORT_NAME if reviewed_retry else REPORT_NAME
@@ -277,6 +286,53 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
                 report["first_text_trial_error_type"] = type(exc).__name__
             else:
                 report["first_text_trial_actionable"] = True
+        if bound_retry:
+            # Reproduce the last read-only boundary before a proposed write:
+            # persist a separate safe checkpoint, then re-resolve and read the
+            # first input. This never invokes fill or clicks Continue.
+            _write_safe_report(
+                repo_root / "runtime" / "phase5_workday_cdpq_readonly_checkpoint_probe.json",
+                report.copy(),
+            )
+            report["post_checkpoint_read_status"] = "not_started"
+            try:
+                read_value(full_plan[0])
+            except Exception as exc:
+                message = str(exc).casefold()
+                report["post_checkpoint_read_status"] = "FAIL"
+                report["post_checkpoint_read_error_type"] = type(exc).__name__
+                report["post_checkpoint_read_error_category"] = next(
+                    (category for marker, category in SAFE_BROWSER_CAUSES
+                     if marker in message),
+                    "unclassified_browser_error",
+                )
+            else:
+                report["post_checkpoint_read_status"] = "PASS"
+            report["repeat_read_completed"] = 0
+            for index in range(20):
+                try:
+                    read_value(full_plan[0])
+                except Exception as exc:
+                    message = str(exc).casefold()
+                    report["repeat_read_status"] = "FAIL"
+                    report["repeat_read_error_type"] = type(exc).__name__
+                    report["repeat_read_error_category"] = next(
+                        (category for marker, category in SAFE_BROWSER_CAUSES
+                         if marker in message),
+                        "unclassified_browser_error",
+                    )
+                    report["repeat_read_error_markers"] = [
+                        marker for marker in (
+                            "locator", "frame", "context", "closed", "destroyed",
+                            "element", "detached", "timeout", "evaluate", "page",
+                            "browser", "undefined", "null", "strict", "protocol",
+                            "cannot",
+                        ) if marker in message
+                    ]
+                    break
+                report["repeat_read_completed"] = index + 1
+            else:
+                report["repeat_read_status"] = "PASS"
         report["status"] = "PASS"
         counts = report["counts"]
         report["outcome"] = (
@@ -309,7 +365,7 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
 def main() -> int:
     if sys.argv[1:] not in (
         [], ["--reviewed-retry"], ["--second-reviewed-retry"],
-        ["--keyboard-reviewed-retry"],
+        ["--keyboard-reviewed-retry"], ["--bound-reviewed-retry"],
     ):
         print("Mode non pris en charge.")
         return 2
@@ -320,6 +376,7 @@ def main() -> int:
             reviewed_retry=sys.argv[1:] == ["--reviewed-retry"],
             second_retry=sys.argv[1:] == ["--second-reviewed-retry"],
             keyboard_retry=sys.argv[1:] == ["--keyboard-reviewed-retry"],
+            bound_retry=sys.argv[1:] == ["--bound-reviewed-retry"],
         )
     except Exception as exc:
         print(f"ÉCHEC : {type(exc).__name__}. Rapport sûr conservé si le navigateur a démarré.")

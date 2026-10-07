@@ -221,7 +221,8 @@ def _safe_one_field_metadata(locator, *, exact_origin: str) -> dict[str, object]
             required: el.required || el.getAttribute('aria-required') === 'true',
             autocomplete: el.getAttribute('autocomplete') || ''
           };
-        }"""
+        }""",
+        timeout=1500,
     )
     return _normalize_field_metadata([raw], exact_origin=exact_origin)[0]
 

@@ -92,6 +92,40 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
             self.assertEqual(control._locator(), 0)
             full_scan.assert_not_called()
 
+    def test_bound_live_control_retries_transient_url_read_but_not_origin_change(self):
+        class Page:
+            reads = 0
+
+            @property
+            def url(self):
+                self.reads += 1
+                if self.reads == 1:
+                    raise RuntimeError("transient browser read")
+                return ORIGIN
+
+        class Visible:
+            def count(self):
+                return 11
+
+            def nth(self, position):
+                return position
+
+        page = Page()
+        control = _LiveControl(page, object(), "fingerprint", "text", ORIGIN,
+                               position=0, expected_count=11)
+        with (patch("scripts.phase5_workday_cdpq_controlled_fill._visible_fields",
+                    return_value=Visible()),
+              patch("scripts.phase5_workday_cdpq_controlled_fill._safe_one_field_metadata",
+                    return_value={"field_fingerprint": "fingerprint", "input_type": "text"}),
+              patch("scripts.phase5_workday_cdpq_controlled_fill.time.sleep")):
+            self.assertEqual(control._locator(), 0)
+        self.assertEqual(page.reads, 2)
+        wrong_origin = type("Page", (), {"url": "https://other.example"})()
+        control = _LiveControl(wrong_origin, object(), "fingerprint", "text", ORIGIN,
+                               position=0, expected_count=11)
+        with self.assertRaisesRegex(ValueError, "approved CDPQ origin"):
+            control._locator()
+
     def test_bound_live_control_rejects_wrong_fingerprint(self):
         class Visible:
             def count(self):
@@ -120,8 +154,13 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
         with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
             run_gate(Path("unused"), bound_retry=True)
         with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
+            run_gate(Path("unused"), origin_retry=True)
+        with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
             run_gate(Path("unused"), advance_one_stage=True,
                      keyboard_retry=True, bound_retry=True)
+        with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
+            run_gate(Path("unused"), advance_one_stage=True,
+                     bound_retry=True, origin_retry=True)
 
     def test_reviewed_retry_requires_exact_empty_reconciliation_after_failure(self):
         previous = {

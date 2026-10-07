@@ -19,7 +19,7 @@ ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
 class WorkdayCdpqFieldMetadataInventoryTests(unittest.TestCase):
     def test_single_field_identity_never_carries_a_value(self):
         class Locator:
-            def evaluate(self, script):
+            def evaluate(self, script, **kwargs):
                 self.script = script
                 return {"label": "Given Name(s)", "input_type": "text",
                         "required": True, "autocomplete": "given-name",
