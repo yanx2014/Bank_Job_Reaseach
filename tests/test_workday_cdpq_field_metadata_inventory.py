@@ -9,6 +9,7 @@ from scripts.phase5_workday_cdpq_field_metadata_inventory import (
     FieldMetadataInventoryGateError,
     _load_inventory_precondition,
     _normalize_field_metadata,
+    _safe_one_field_metadata,
 )
 
 
@@ -16,6 +17,20 @@ ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
 
 
 class WorkdayCdpqFieldMetadataInventoryTests(unittest.TestCase):
+    def test_single_field_identity_never_carries_a_value(self):
+        class Locator:
+            def evaluate(self, script):
+                self.script = script
+                return {"label": "Given Name(s)", "input_type": "text",
+                        "required": True, "autocomplete": "given-name",
+                        "value": "private-value-must-be-discarded"}
+
+        locator = Locator()
+        field = _safe_one_field_metadata(locator, exact_origin=ORIGIN)
+        self.assertEqual(field["normalized_label"], "given_name_s")
+        self.assertNotIn("value", field)
+        self.assertNotIn(".value", locator.script)
+
     def test_requires_passed_secret_free_authenticated_inventory(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "inventory.json"

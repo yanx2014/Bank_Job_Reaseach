@@ -51,6 +51,10 @@ except ImportError:
 REPORT_NAME = "phase5_workday_cdpq_readonly_reconciliation.json"
 POST_RETRY_REPORT_NAME = "phase5_workday_cdpq_post_retry_reconciliation.json"
 REVIEWED_RETRY_REPORT_NAME = "phase5_workday_cdpq_reviewed_retry.json"
+POST_SECOND_RETRY_REPORT_NAME = "phase5_workday_cdpq_post_second_retry_reconciliation.json"
+SECOND_RETRY_REPORT_NAME = "phase5_workday_cdpq_second_reviewed_retry.json"
+POST_KEYBOARD_RETRY_REPORT_NAME = "phase5_workday_cdpq_post_keyboard_retry_reconciliation.json"
+KEYBOARD_RETRY_REPORT_NAME = "phase5_workday_cdpq_keyboard_reviewed_retry.json"
 
 
 def _json(path: Path) -> dict[str, object]:
@@ -122,9 +126,15 @@ def _write_report(path: Path, report: dict[str, object]) -> None:
     temporary.replace(path)
 
 
-def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False) -> dict[str, object]:
+def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
+                       second_retry: bool = False,
+                       keyboard_retry: bool = False) -> dict[str, object]:
+    if sum((reviewed_retry, second_retry, keyboard_retry)) > 1:
+        raise ControlledFillError("mode_conflict")
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     previous = _json(repo_root / "runtime" / (
+        KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else
+        SECOND_RETRY_REPORT_NAME if second_retry else
         REVIEWED_RETRY_REPORT_NAME if reviewed_retry else
         "phase5_workday_cdpq_one_session_pilot.json"
     ))
@@ -158,6 +168,8 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False) -> dict
         "retry_authorized": False, "next_action": "manual_review",
     }
     path = repo_root / "runtime" / (
+        POST_KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else
+        POST_SECOND_RETRY_REPORT_NAME if second_retry else
         POST_RETRY_REPORT_NAME if reviewed_retry else REPORT_NAME
     )
     runtime = None
@@ -226,19 +238,27 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False) -> dict
         if len(full_plan) != len(observed):
             raise ControlledFillError("field_plan_count_changed")
         report["field_count"] = len(full_plan)
+        positions = {str(field["field_fingerprint"]): index
+                     for index, field in enumerate(observed)}
+        if len(positions) != len(observed):
+            raise ControlledFillError("duplicate_live_field_fingerprint")
         # Every control read rechecks exact origin and its field fingerprint.
         def read_value(field):
             _require_stage(page, main, pilot.exact_origin)
             if _challenge_present(page):
                 raise ControlledFillError("manual_challenge_required")
             return _LiveControl(page, main, field.fingerprint, field.input_type,
-                                pilot.exact_origin).read()
+                                pilot.exact_origin,
+                                position=positions[field.fingerprint],
+                                expected_count=len(observed)).read()
         report["counts"] = classify_values(full_plan, read_value)
+        report["binding_strategy"] = "single_control_identity"
         text_fields = [field for field in full_plan
                        if field.input_type in {"text", "email", "tel"}]
         text_controls = [
             _LiveControl(page, main, field.fingerprint, field.input_type,
-                         pilot.exact_origin)._locator()
+                         pilot.exact_origin, position=positions[field.fingerprint],
+                         expected_count=len(observed))._locator()
             for field in text_fields
         ]
         report["text_control_count"] = len(text_controls)
@@ -287,7 +307,10 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False) -> dict
 
 
 def main() -> int:
-    if sys.argv[1:] not in ([], ["--reviewed-retry"]):
+    if sys.argv[1:] not in (
+        [], ["--reviewed-retry"], ["--second-reviewed-retry"],
+        ["--keyboard-reviewed-retry"],
+    ):
         print("Mode non pris en charge.")
         return 2
     print("Rapprochement CDPQ en lecture seule : aucune saisie ni changement d'étape.")
@@ -295,6 +318,8 @@ def main() -> int:
         report = run_reconciliation(
             Path(__file__).resolve().parents[1],
             reviewed_retry=sys.argv[1:] == ["--reviewed-retry"],
+            second_retry=sys.argv[1:] == ["--second-reviewed-retry"],
+            keyboard_retry=sys.argv[1:] == ["--keyboard-reviewed-retry"],
         )
     except Exception as exc:
         print(f"ÉCHEC : {type(exc).__name__}. Rapport sûr conservé si le navigateur a démarré.")

@@ -5,7 +5,9 @@ import unittest
 
 from scripts.phase5_cdpq_controlled_fill_core import ControlledFillError, PlannedField
 from scripts.phase5_workday_cdpq_readonly_reconciliation import (
-    POST_RETRY_REPORT_NAME, REPORT_NAME, REVIEWED_RETRY_REPORT_NAME,
+    POST_RETRY_REPORT_NAME, POST_SECOND_RETRY_REPORT_NAME, REPORT_NAME,
+    POST_KEYBOARD_RETRY_REPORT_NAME, KEYBOARD_RETRY_REPORT_NAME,
+    REVIEWED_RETRY_REPORT_NAME, SECOND_RETRY_REPORT_NAME,
     classify_values, require_ambiguous_pilot, run_reconciliation,
 )
 
@@ -18,6 +20,12 @@ class ReadonlyReconciliationTests(unittest.TestCase):
         self.assertNotEqual(POST_RETRY_REPORT_NAME, REPORT_NAME)
         self.assertNotEqual(REVIEWED_RETRY_REPORT_NAME, REPORT_NAME)
         self.assertNotEqual(POST_RETRY_REPORT_NAME, REVIEWED_RETRY_REPORT_NAME)
+        self.assertEqual(len({REPORT_NAME, POST_RETRY_REPORT_NAME,
+                              POST_SECOND_RETRY_REPORT_NAME,
+                              POST_KEYBOARD_RETRY_REPORT_NAME,
+                              KEYBOARD_RETRY_REPORT_NAME,
+                              REVIEWED_RETRY_REPORT_NAME,
+                              SECOND_RETRY_REPORT_NAME}), 7)
 
     def test_only_ambiguous_unadvanced_pilot_is_accepted(self):
         previous = {

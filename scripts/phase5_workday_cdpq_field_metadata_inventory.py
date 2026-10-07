@@ -192,6 +192,40 @@ def _safe_field_metadata(main, *, exact_origin: str) -> list[dict[str, object]]:
     return _normalize_field_metadata(raw_fields, exact_origin=exact_origin)
 
 
+def _safe_one_field_metadata(locator, *, exact_origin: str) -> dict[str, object]:
+    """Identify one already-bound input without rescanning the whole form.
+
+    This deliberately returns only label/type/requirement/autocomplete, never
+    the input's value or surrounding page text.
+    """
+    raw = locator.evaluate(
+        r"""el => {
+          const labelledBy = (el.getAttribute('aria-labelledby') || '')
+            .split(/\s+/).filter(Boolean)
+            .map(id => document.getElementById(id)).filter(Boolean)
+            .map(node => node.innerText || node.textContent || '').join(' ');
+          const explicit = el.id
+            ? Array.from(document.querySelectorAll('label[for]'))
+                .find(label => label.htmlFor === el.id)
+            : null;
+          const wrapping = el.closest('label');
+          const label = el.getAttribute('aria-label') || labelledBy ||
+            (explicit ? explicit.innerText || explicit.textContent : '') ||
+            (wrapping ? wrapping.innerText || wrapping.textContent : '') ||
+            el.getAttribute('placeholder') || '';
+          return {
+            label,
+            input_type: el.tagName.toLowerCase() === 'input'
+              ? (el.getAttribute('type') || 'text').toLowerCase()
+              : el.tagName.toLowerCase(),
+            required: el.required || el.getAttribute('aria-required') === 'true',
+            autocomplete: el.getAttribute('autocomplete') || ''
+          };
+        }"""
+    )
+    return _normalize_field_metadata([raw], exact_origin=exact_origin)[0]
+
+
 def run_inventory(repo_root: Path) -> dict[str, object]:
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     policy = AuthPolicy.from_file(repo_root / "config" / "auth_policy.json")

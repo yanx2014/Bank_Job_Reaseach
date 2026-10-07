@@ -94,3 +94,16 @@ exception, so the mutation must not be repeated automatically. A second,
 separately approved retry mode now records only an allowlisted category for a
 wrapped browser error, preserving both prior reports. No CV was uploaded and
 no application was submitted.
+
+The following user-authorized keyboard attempt also stopped before typing.
+Its safe causal chain identifies a Playwright `Error` in the control-lookup
+phase, not in `press_sequentially`. This exposed a concrete flaw: after a full
+11-control read preflight, `_LiveControl` re-resolved the field by rescanning
+the whole dynamic Workday form at the mutation boundary. The precise failing
+substep within that lookup was not logged.
+The control binding now uses the validated position from the stable snapshot,
+checks only that input's label/type/fingerprint, and makes at most ten
+read-only lookup attempts with short pauses. It never retries a field write.
+The replacement binding passed offline tests and a live read-only observation
+of all 11 controls. A separately approved live bound retry is still required
+to verify that the actual field write and one Continue succeed.

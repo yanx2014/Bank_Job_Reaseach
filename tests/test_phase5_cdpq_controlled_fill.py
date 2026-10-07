@@ -15,7 +15,7 @@ from scripts.phase5_cdpq_controlled_fill_core import (
     require_safe_fill_retry, require_reviewed_empty_retry,
     summarize_ambiguous_fill_report,
 )
-from scripts.phase5_workday_cdpq_controlled_fill import run_gate
+from scripts.phase5_workday_cdpq_controlled_fill import _LiveControl, run_gate
 
 
 ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
@@ -52,12 +52,76 @@ class FailingControl(FakeControl):
 
 
 class Phase5CdpqControlledFillTests(unittest.TestCase):
+    def test_keyboard_mode_types_sequentially_without_fill(self):
+        class FakeLocator:
+            def __init__(self):
+                self.typed = 0
+                self.filled = 0
+
+            def press_sequentially(self, value):
+                self.typed += 1
+
+            def fill(self, value):
+                self.filled += 1
+
+        locator = FakeLocator()
+        control = _LiveControl(None, None, "fingerprint", "text", ORIGIN,
+                               text_entry_method="keyboard")
+        with patch.object(_LiveControl, "_locator", return_value=locator):
+            control.fill("private-value")
+        self.assertEqual((locator.typed, locator.filled), (1, 0))
+
+    def test_bound_live_control_recovers_transient_single_field_scan(self):
+        class Visible:
+            def count(self):
+                return 11
+
+            def nth(self, position):
+                return position
+
+        page = type("Page", (), {"url": ORIGIN})()
+        control = _LiveControl(page, object(), "fingerprint", "text", ORIGIN,
+                               position=0, expected_count=11)
+        with (patch("scripts.phase5_workday_cdpq_controlled_fill._visible_fields",
+                    return_value=Visible()),
+              patch("scripts.phase5_workday_cdpq_controlled_fill._safe_one_field_metadata",
+                    side_effect=[RuntimeError("transient"),
+                                 {"field_fingerprint": "fingerprint", "input_type": "text"}]),
+              patch("scripts.phase5_workday_cdpq_controlled_fill._safe_field_metadata") as full_scan,
+              patch("scripts.phase5_workday_cdpq_controlled_fill.time.sleep")):
+            self.assertEqual(control._locator(), 0)
+            full_scan.assert_not_called()
+
+    def test_bound_live_control_rejects_wrong_fingerprint(self):
+        class Visible:
+            def count(self):
+                return 11
+
+            def nth(self, position):
+                return object()
+
+        page = type("Page", (), {"url": ORIGIN})()
+        control = _LiveControl(page, object(), "expected", "text", ORIGIN,
+                               position=0, expected_count=11)
+        with (patch("scripts.phase5_workday_cdpq_controlled_fill._visible_fields",
+                    return_value=Visible()),
+              patch("scripts.phase5_workday_cdpq_controlled_fill._safe_one_field_metadata",
+                    return_value={"field_fingerprint": "wrong", "input_type": "text"}),
+              patch("scripts.phase5_workday_cdpq_controlled_fill.time.sleep")):
+            with self.assertRaisesRegex(ControlledFillError, "live_field_identity_changed"):
+                control._locator()
+
     def test_second_reviewed_retry_cannot_run_as_unadvanced_or_inspection_mode(self):
         with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
             run_gate(Path("unused"), second_retry=True)
         with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
             run_gate(Path("unused"), inspect_only=True,
                      advance_one_stage=True, second_retry=True)
+        with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
+            run_gate(Path("unused"), bound_retry=True)
+        with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
+            run_gate(Path("unused"), advance_one_stage=True,
+                     keyboard_retry=True, bound_retry=True)
 
     def test_reviewed_retry_requires_exact_empty_reconciliation_after_failure(self):
         previous = {
@@ -414,6 +478,22 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
                 report = {}
                 record_failure(report, failure, None)
         self.assertEqual(report["failure_cause_category"], "browser_timeout")
+        self.assertNotIn("private-value", json.dumps(report))
+
+    def test_nested_keyboard_failure_keeps_only_safe_categories(self):
+        try:
+            raise RuntimeError("Element is detached; private-value@example.com")
+        except RuntimeError as root:
+            try:
+                raise ControlledFillError("keyboard_entry_failed") from root
+            except ControlledFillError as cause:
+                try:
+                    raise ControlledFillError("field_mutation_result_unknown") from cause
+                except ControlledFillError as failure:
+                    report = {}
+                    record_failure(report, failure, None)
+        self.assertEqual(report["failure_cause_category"], "keyboard_entry_failed")
+        self.assertEqual(report["failure_root_category"], "element_detached")
         self.assertNotIn("private-value", json.dumps(report))
 
     def test_old_and_new_one_session_launchers_both_run_headless(self):
