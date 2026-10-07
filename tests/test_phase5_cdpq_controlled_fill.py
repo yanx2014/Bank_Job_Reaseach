@@ -7,7 +7,7 @@ import unittest
 from scripts.phase5_cdpq_controlled_fill_core import (
     ControlledFillError, apply_plan, build_plan, match_live_metadata,
     metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
-    approved_phone_layout,
+    approved_phone_layout, mark_step, record_failure,
 )
 
 
@@ -299,6 +299,22 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
             self.plan()
         self.assertNotIn(secret, str(result.exception))
         self.assertNotIn(secret, json.dumps(self.status))
+
+    def test_browser_failure_diagnostic_excludes_exception_text_and_rejects_arbitrary_steps(self):
+        class FakePage:
+            def is_closed(self):
+                return True
+
+        report = {}
+        mark_step(report, "field_readback_and_fill")
+        record_failure(report, RuntimeError("secret-form-value-or-url"), FakePage())
+        self.assertEqual(report, {
+            "failure_step": "field_readback_and_fill",
+            "failure_category": "RuntimeError",
+            "browser_page_closed_on_failure": True,
+        })
+        with self.assertRaisesRegex(ValueError, "unknown_failure_step"):
+            mark_step(report, "secret-form-value-or-url")
 
 
 if __name__ == "__main__":
