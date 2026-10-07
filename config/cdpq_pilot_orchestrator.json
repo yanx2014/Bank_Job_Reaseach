@@ -16,7 +16,7 @@
   "field_rules": [
     {
       "answer_key": "identity.first_name",
-      "aliases": ["first_name", "given_name", "prenom"],
+      "aliases": ["first_name", "given_name", "given_name_s", "given_names", "prenom"],
       "autocomplete": ["given-name"]
     },
     {
@@ -45,7 +45,13 @@
     },
     {
       "answer_key": "contact.address_line_1",
-      "aliases": ["address", "address_line_1", "adresse", "adresse_ligne_1"],
+      "aliases": [
+        "address",
+        "address_line_1",
+        "street_name_and_type",
+        "adresse",
+        "adresse_ligne_1"
+      ],
       "autocomplete": ["address-line1", "street-address"]
     },
     {

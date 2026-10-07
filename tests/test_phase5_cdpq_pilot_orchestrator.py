@@ -9,6 +9,8 @@ from pathlib import Path
 from scripts.phase5_cdpq_pilot_orchestrator import (
     AnswerReference,
     PilotOrchestratorError,
+    _load_json,
+    _mapping_for_field,
     _validate_field_metadata,
     classify_fields,
     run_orchestrator,
@@ -19,6 +21,33 @@ ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
 
 
 class Phase5CdpqPilotOrchestratorTests(unittest.TestCase):
+    def test_observed_cdpq_labels_map_without_manual_classification(self):
+        root = Path(__file__).resolve().parents[1]
+        config = _load_json(
+            root / "config" / "cdpq_pilot_orchestrator.json",
+            "orchestrator_config",
+        )
+        observed = [
+            ("given_name_s", "identity.first_name"),
+            ("family_name", "identity.last_name"),
+            ("i_have_a_preferred_name", "identity.has_preferred_name"),
+            ("street_name_and_type", "contact.address_line_1"),
+            ("city", "contact.city"),
+            ("postal_code", "contact.postal_code"),
+        ]
+        for normalized_label, expected in observed:
+            with self.subTest(normalized_label=normalized_label):
+                self.assertEqual(
+                    _mapping_for_field(
+                        {
+                            "normalized_label": normalized_label,
+                            "autocomplete": "",
+                        },
+                        config["field_rules"],
+                    ),
+                    expected,
+                )
+
     def test_classifies_ready_missing_and_unknown_without_values(self):
         fields = [
             {
