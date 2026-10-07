@@ -55,6 +55,25 @@ class EligibilityTests(unittest.TestCase):
         self.assertTrue(decision.cv_path.endswith("Resume_Yann-Emmanuel_BROU.pdf"))
         self.assertEqual(decision.matched_skills, ("Python", "SQL", "reporting"))
 
+    def test_eligible_french_offer_selects_french_cv(self) -> None:
+        decision = self.evaluate(
+            self.posting(
+                posting_language="French",
+                language_requirements=(LanguageRequirement("French", True, "native"),),
+            )
+        )
+        self.assertEqual(decision.status, EligibilityStatus.ELIGIBLE)
+        self.assertEqual(decision.application_language, "fr")
+        self.assertTrue(decision.cv_path.endswith("CV_Yann-Emmanuel_BROU.pdf"))
+
+    def test_language_policy_contains_only_canonical_document_names(self) -> None:
+        policy = (ROOT / "config" / "APPLICATION_LANGUAGE_POLICY.md").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn("CV_Yann-Emmanuel_BROU.pdf", policy)
+        self.assertIn("Resume_Yann-Emmanuel_BROU.pdf", policy)
+        self.assertNotIn("CV_Yann-Emmanuel_BROU_EN.pdf", policy)
+
     def test_internship_in_title_or_description_is_rejected(self) -> None:
         title_offer = replace(self.posting().offer, title="Data Analyst Internship")
         self.assertEqual(
@@ -128,4 +147,3 @@ class EligibilityTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-
