@@ -4,7 +4,7 @@ import json
 import unittest
 
 from scripts.phase5_cdpq_controlled_fill_core import (
-    ControlledFillError, apply_plan, build_plan,
+    ControlledFillError, apply_plan, build_plan, match_live_metadata, metadata_difference,
 )
 
 
@@ -129,6 +129,40 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
         self.metadata["field_metadata"] = self.fields + [dict(self.fields[0])]
         with self.assertRaisesRegex(ControlledFillError, "field_plan_count_changed"):
             self.plan()
+
+    def test_safe_reordering_can_bind_exact_approved_fields(self):
+        observed = [self.fields[2], self.fields[0], self.fields[1], *self.fields[3:]]
+        positions = match_live_metadata(self.fields, observed)
+        self.assertEqual(positions, [1, 2, 0, 3, 4, 5])
+        controls = [FakeControl(False if field["input_type"] == "checkbox" else "")
+                    for field in observed]
+        approved_order = [controls[index] for index in positions]
+        self.assertEqual(apply_plan(self.plan(), approved_order), (5, 5))
+        self.assertEqual(controls[1].read(), "Yann-Emmanuel")
+        self.assertEqual(controls[0].read(), True)
+
+    def test_new_or_required_field_blocks_and_reports_only_metadata(self):
+        observed = self.fields + [{
+            "field_index": 7, "field_fingerprint": "new-field",
+            "label": "Preferred Name", "normalized_label": "preferred_name",
+            "input_type": "text", "required": True, "value": "must-stay-private",
+        }]
+        difference = metadata_difference(self.fields, observed)
+        self.assertEqual(difference["observed_count"], 7)
+        self.assertEqual(difference["observed_only"][0]["label"], "Preferred Name")
+        self.assertNotIn("must-stay-private", json.dumps(difference))
+        with self.assertRaisesRegex(ControlledFillError, "live_field_metadata_changed"):
+            match_live_metadata(self.fields, observed)
+        changed = [dict(field) for field in self.fields]
+        changed[0]["required"] = False
+        with self.assertRaisesRegex(ControlledFillError, "live_field_metadata_changed"):
+            match_live_metadata(self.fields, changed)
+
+    def test_duplicate_fingerprint_is_blocked(self):
+        observed = [dict(field) for field in self.fields]
+        observed[1]["field_fingerprint"] = observed[0]["field_fingerprint"]
+        with self.assertRaisesRegex(ControlledFillError, "live_field_metadata_changed"):
+            match_live_metadata(self.fields, observed)
 
     def test_failure_categories_do_not_include_values(self):
         secret = "do-not-print-user-value"
