@@ -35,6 +35,63 @@ class FieldControl(Protocol):
     def fill(self, value: str | bool) -> None: ...
 
 
+def _safe_descriptor(field: dict[str, object]) -> dict[str, object]:
+    """Return field definitions only; never copy arbitrary source keys."""
+    return {
+        "field_fingerprint": field.get("field_fingerprint"),
+        "label": field.get("label"),
+        "normalized_label": field.get("normalized_label"),
+        "input_type": field.get("input_type"),
+        "required": field.get("required"),
+    }
+
+
+def metadata_difference(
+    expected: list[dict[str, object]], observed: list[dict[str, object]]
+) -> dict[str, object]:
+    """Summarize a changed page using only safe control metadata."""
+    old = {str(item.get("field_fingerprint")): item for item in expected}
+    new = {str(item.get("field_fingerprint")): item for item in observed}
+    duplicate = len(old) != len(expected) or len(new) != len(observed)
+    old_keys, new_keys = set(old), set(new)
+    changed = sorted(
+        key for key in old_keys & new_keys
+        if any(old[key].get(name) != new[key].get(name)
+               for name in ("normalized_label", "input_type", "required"))
+    )
+    return {
+        "expected_count": len(expected),
+        "observed_count": len(observed),
+        "duplicate_fingerprints": duplicate,
+        "expected_only": [_safe_descriptor(old[key]) for key in sorted(old_keys - new_keys)],
+        "observed_only": [_safe_descriptor(new[key]) for key in sorted(new_keys - old_keys)],
+        "changed_semantics": [_safe_descriptor(new[key]) for key in changed],
+        "reordered": [f.get("field_fingerprint") for f in expected]
+        != [f.get("field_fingerprint") for f in observed],
+    }
+
+
+def match_live_metadata(
+    expected: list[dict[str, object]], observed: list[dict[str, object]]
+) -> list[int]:
+    """Bind approved fields to their current positions; tolerate only reordering.
+
+    Cosmetic label/autocomplete changes cannot redirect a value: each approved
+    fingerprint still binds exact origin + normalized label + input type.
+    """
+    difference = metadata_difference(expected, observed)
+    if (
+        difference["duplicate_fingerprints"]
+        or difference["expected_only"]
+        or difference["observed_only"]
+        or difference["changed_semantics"]
+        or len(expected) != len(observed)
+    ):
+        raise ControlledFillError("live_field_metadata_changed")
+    positions = {str(field["field_fingerprint"]): index for index, field in enumerate(observed)}
+    return [positions[str(field["field_fingerprint"])] for field in expected]
+
+
 def build_plan(
     status: dict[str, object],
     metadata: dict[str, object],
