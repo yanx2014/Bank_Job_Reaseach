@@ -8,6 +8,7 @@ from scripts.phase5_workday_cdpq_readonly_reconciliation import (
     POST_RETRY_REPORT_NAME, POST_SECOND_RETRY_REPORT_NAME, REPORT_NAME,
     POST_KEYBOARD_RETRY_REPORT_NAME, KEYBOARD_RETRY_REPORT_NAME,
     POST_BOUND_RETRY_REPORT_NAME, BOUND_RETRY_REPORT_NAME,
+    POST_ORIGIN_RETRY_REPORT_NAME, ORIGIN_RETRY_REPORT_NAME,
     REVIEWED_RETRY_REPORT_NAME, SECOND_RETRY_REPORT_NAME,
     classify_values, require_ambiguous_pilot, run_reconciliation,
 )
@@ -27,8 +28,10 @@ class ReadonlyReconciliationTests(unittest.TestCase):
                               KEYBOARD_RETRY_REPORT_NAME,
                               POST_BOUND_RETRY_REPORT_NAME,
                               BOUND_RETRY_REPORT_NAME,
+                              POST_ORIGIN_RETRY_REPORT_NAME,
+                              ORIGIN_RETRY_REPORT_NAME,
                               REVIEWED_RETRY_REPORT_NAME,
-                              SECOND_RETRY_REPORT_NAME}), 9)
+                              SECOND_RETRY_REPORT_NAME}), 11)
 
     def test_only_ambiguous_unadvanced_pilot_is_accepted(self):
         previous = {

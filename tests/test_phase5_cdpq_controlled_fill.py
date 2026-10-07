@@ -13,9 +13,11 @@ from scripts.phase5_cdpq_controlled_fill_core import (
     metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
     approved_phone_layout, mark_step, record_failure, runner_mode,
     require_safe_fill_retry, require_reviewed_empty_retry,
-    summarize_ambiguous_fill_report,
+    summarize_ambiguous_fill_report, PlannedField,
 )
-from scripts.phase5_workday_cdpq_controlled_fill import _LiveControl, run_gate
+from scripts.phase5_workday_cdpq_controlled_fill import (
+    _LiveControl, _pause_before_browser_close, run_gate,
+)
 
 
 ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
@@ -52,6 +54,16 @@ class FailingControl(FakeControl):
 
 
 class Phase5CdpqControlledFillTests(unittest.TestCase):
+    def test_origin_retry_keeps_browser_open_five_seconds_before_close(self):
+        with patch("scripts.phase5_workday_cdpq_controlled_fill.time.sleep") as sleep:
+            with redirect_stdout(StringIO()):
+                _pause_before_browser_close(requested=True, runtime=object())
+            sleep.assert_called_once_with(5)
+            sleep.reset_mock()
+            _pause_before_browser_close(requested=False, runtime=object())
+            _pause_before_browser_close(requested=True, runtime=None)
+            sleep.assert_not_called()
+
     def test_keyboard_mode_types_sequentially_without_fill(self):
         class FakeLocator:
             def __init__(self):
@@ -156,11 +168,16 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
         with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
             run_gate(Path("unused"), origin_retry=True)
         with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
+            run_gate(Path("unused"), trace_retry=True)
+        with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
             run_gate(Path("unused"), advance_one_stage=True,
                      keyboard_retry=True, bound_retry=True)
         with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
             run_gate(Path("unused"), advance_one_stage=True,
                      bound_retry=True, origin_retry=True)
+        with self.assertRaisesRegex(ControlledFillError, "mode_conflict"):
+            run_gate(Path("unused"), advance_one_stage=True,
+                     origin_retry=True, trace_retry=True)
 
     def test_reviewed_retry_requires_exact_empty_reconciliation_after_failure(self):
         previous = {
@@ -517,6 +534,16 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
                 report = {}
                 record_failure(report, failure, None)
         self.assertEqual(report["failure_cause_category"], "browser_timeout")
+        self.assertNotIn("private-value", json.dumps(report))
+
+    def test_failure_report_keeps_only_allowlisted_code_sites(self):
+        plan = [PlannedField("fingerprint", "identity.first_name", "text", "private-value")]
+        with self.assertRaises(ControlledFillError) as failure:
+            apply_plan(plan, [FailingControl("", fail_fill=True)])
+        report = {}
+        record_failure(report, failure.exception, None)
+        self.assertTrue(any(":apply_plan:" in site
+                            for site in report["failure_cause_code_sites"]))
         self.assertNotIn("private-value", json.dumps(report))
 
     def test_nested_keyboard_failure_keeps_only_safe_categories(self):

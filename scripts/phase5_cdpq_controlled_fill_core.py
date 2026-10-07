@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import datetime
+from pathlib import Path
 from typing import Callable, Protocol
 import hashlib
 import re
@@ -140,6 +141,22 @@ def record_failure(report: dict[str, object], exc: Exception, page: object | Non
     )
     cause = exc.__cause__
     if cause is not None:
+        # Only fixed repository code locations are retained. Never serialize
+        # traceback source lines, exception messages, browser URLs, or values.
+        safe_sites = []
+        trace = cause.__traceback__
+        while trace is not None:
+            code = trace.tb_frame.f_code
+            site = (Path(code.co_filename).name, code.co_name)
+            if site in {
+                ("phase5_workday_cdpq_controlled_fill.py", "_locator"),
+                ("phase5_workday_cdpq_controlled_fill.py", "fill"),
+                ("phase5_cdpq_controlled_fill_core.py", "apply_plan"),
+            }:
+                safe_sites.append(f"{site[0]}:{site[1]}:{trace.tb_lineno}")
+            trace = trace.tb_next
+        if safe_sites:
+            report["failure_cause_code_sites"] = safe_sites[-5:]
         report["failure_cause_type"] = (
             type(cause).__name__ if re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,79}",
                                                   type(cause).__name__)

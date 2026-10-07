@@ -60,6 +60,7 @@ SECOND_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ SECOND REVIEWED RETRY"
 KEYBOARD_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ KEYBOARD REVIEWED RETRY"
 BOUND_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ BOUND REVIEWED RETRY"
 ORIGIN_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ ORIGIN REVIEWED RETRY"
+TRACE_RETRY_APPROVAL_PHRASE = "APPROVE CDPQ TRACE REVIEWED RETRY"
 REPORT_NAME = "phase5_workday_cdpq_controlled_fill.json"
 ORCHESTRATOR_NAME = "phase5_cdpq_pilot_status.json"
 METADATA_NAME = "phase5_workday_cdpq_field_metadata_inventory.json"
@@ -75,6 +76,8 @@ POST_KEYBOARD_RETRY_RECONCILIATION_NAME = "phase5_workday_cdpq_post_keyboard_ret
 BOUND_RETRY_REPORT_NAME = "phase5_workday_cdpq_bound_reviewed_retry.json"
 POST_BOUND_RETRY_RECONCILIATION_NAME = "phase5_workday_cdpq_post_bound_retry_reconciliation.json"
 ORIGIN_RETRY_REPORT_NAME = "phase5_workday_cdpq_origin_reviewed_retry.json"
+POST_ORIGIN_RETRY_RECONCILIATION_NAME = "phase5_workday_cdpq_post_origin_retry_reconciliation.json"
+TRACE_RETRY_REPORT_NAME = "phase5_workday_cdpq_trace_reviewed_retry.json"
 
 
 def _load_json(path: Path) -> dict[str, object]:
@@ -207,6 +210,12 @@ def _write_safe_report(path: Path, report: dict[str, object]) -> None:
     temporary.replace(path)
 
 
+def _pause_before_browser_close(*, requested: bool, runtime: object | None) -> None:
+    if requested and runtime is not None:
+        print("Pause de 5 secondes dans le navigateur avant sa fermeture.")
+        time.sleep(5)
+
+
 def _advance_to_my_experience(page, main, exact_origin: str,
                               report: dict[str, object],
                               checkpoint: Callable[[], None],
@@ -278,11 +287,13 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
              advance_one_stage: bool = False, headless: bool = False,
              reviewed_retry: bool = False, second_retry: bool = False,
              keyboard_retry: bool = False, bound_retry: bool = False,
-             origin_retry: bool = False) -> dict[str, object]:
+             origin_retry: bool = False, trace_retry: bool = False) -> dict[str, object]:
     if ((inspect_only and advance_one_stage)
-            or ((reviewed_retry or second_retry or keyboard_retry or bound_retry or origin_retry)
+            or ((reviewed_retry or second_retry or keyboard_retry or bound_retry
+                 or origin_retry or trace_retry)
                 and not advance_one_stage)
-            or sum((reviewed_retry, second_retry, keyboard_retry, bound_retry, origin_retry)) > 1):
+            or sum((reviewed_retry, second_retry, keyboard_retry,
+                    bound_retry, origin_retry, trace_retry)) > 1):
         raise ControlledFillError("mode_conflict")
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     status = _load_json(repo_root / "runtime" / ORCHESTRATOR_NAME)
@@ -332,8 +343,9 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         previous_path = repo_root / "runtime" / (
             ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
         )
-        if reviewed_retry or second_retry or keyboard_retry or bound_retry or origin_retry:
+        if reviewed_retry or second_retry or keyboard_retry or bound_retry or origin_retry or trace_retry:
             retry_path = repo_root / "runtime" / (
+                TRACE_RETRY_REPORT_NAME if trace_retry else
                 ORIGIN_RETRY_REPORT_NAME if origin_retry else
                 BOUND_RETRY_REPORT_NAME if bound_retry else
                 KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else
@@ -343,6 +355,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
                 raise ControlledFillError("reviewed_retry_already_attempted")
             previous = _load_json(
                 repo_root / "runtime" / (
+                    ORIGIN_RETRY_REPORT_NAME if trace_retry else
                     BOUND_RETRY_REPORT_NAME if origin_retry else
                     KEYBOARD_RETRY_REPORT_NAME if bound_retry else
                     SECOND_RETRY_REPORT_NAME if keyboard_retry else
@@ -352,6 +365,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
             )
             reconciliation = _load_json(
                 repo_root / "runtime" / (
+                    POST_ORIGIN_RETRY_RECONCILIATION_NAME if trace_retry else
                     POST_BOUND_RETRY_RECONCILIATION_NAME if origin_retry else
                     POST_KEYBOARD_RETRY_RECONCILIATION_NAME if bound_retry else
                     POST_SECOND_RETRY_RECONCILIATION_NAME if keyboard_retry else
@@ -399,6 +413,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         "browser_close_failed": False,
     }
     report_path = repo_root / "runtime" / (
+        TRACE_RETRY_REPORT_NAME if trace_retry else
         ORIGIN_RETRY_REPORT_NAME if origin_retry else
         BOUND_RETRY_REPORT_NAME if bound_retry else
         KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else
@@ -610,6 +625,8 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         try:
             if runtime is not None:
                 try:
+                    _pause_before_browser_close(requested=origin_retry or trace_retry,
+                                                runtime=runtime)
                     runtime.close()
                 except Exception as close_exc:
                     report["browser_close_failed"] = True
@@ -636,7 +653,8 @@ def main() -> int:
     keyboard_retry = sys.argv[1:] == ["--keyboard-reviewed-retry"]
     bound_retry = sys.argv[1:] == ["--bound-reviewed-retry"]
     origin_retry = sys.argv[1:] == ["--origin-reviewed-retry"]
-    if reviewed_retry or second_retry or keyboard_retry or bound_retry or origin_retry:
+    trace_retry = sys.argv[1:] == ["--trace-reviewed-retry"]
+    if reviewed_retry or second_retry or keyboard_retry or bound_retry or origin_retry or trace_retry:
         inspect_only, advance_one_stage, headless_advance = False, True, False
     else:
         try:
@@ -661,7 +679,8 @@ def main() -> int:
                 print("Browser mode: headless. Challenges stop for a headed handoff.")
         else:
             print("It does not click Continue, upload a CV, or submit an application.")
-        phrase = (ORIGIN_RETRY_APPROVAL_PHRASE if origin_retry else
+        phrase = (TRACE_RETRY_APPROVAL_PHRASE if trace_retry else
+                  ORIGIN_RETRY_APPROVAL_PHRASE if origin_retry else
                   BOUND_RETRY_APPROVAL_PHRASE if bound_retry else
                   KEYBOARD_RETRY_APPROVAL_PHRASE if keyboard_retry else
                   SECOND_RETRY_APPROVAL_PHRASE if second_retry else
@@ -675,10 +694,12 @@ def main() -> int:
                           inspect_only=inspect_only, advance_one_stage=advance_one_stage,
                           headless=headless_advance, reviewed_retry=reviewed_retry,
                           second_retry=second_retry, keyboard_retry=keyboard_retry,
-                          bound_retry=bound_retry, origin_retry=origin_retry)
+                          bound_retry=bound_retry, origin_retry=origin_retry,
+                          trace_retry=trace_retry)
     except Exception as exc:
         print(f"FAILED: {type(exc).__name__}")
         safe_path = Path(__file__).resolve().parents[1] / "runtime" / (
+            TRACE_RETRY_REPORT_NAME if trace_retry else
             ORIGIN_RETRY_REPORT_NAME if origin_retry else
             BOUND_RETRY_REPORT_NAME if bound_retry else
             KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else

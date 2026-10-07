@@ -61,6 +61,8 @@ POST_KEYBOARD_RETRY_REPORT_NAME = "phase5_workday_cdpq_post_keyboard_retry_recon
 KEYBOARD_RETRY_REPORT_NAME = "phase5_workday_cdpq_keyboard_reviewed_retry.json"
 POST_BOUND_RETRY_REPORT_NAME = "phase5_workday_cdpq_post_bound_retry_reconciliation.json"
 BOUND_RETRY_REPORT_NAME = "phase5_workday_cdpq_bound_reviewed_retry.json"
+POST_ORIGIN_RETRY_REPORT_NAME = "phase5_workday_cdpq_post_origin_retry_reconciliation.json"
+ORIGIN_RETRY_REPORT_NAME = "phase5_workday_cdpq_origin_reviewed_retry.json"
 
 
 def _json(path: Path) -> dict[str, object]:
@@ -135,11 +137,13 @@ def _write_report(path: Path, report: dict[str, object]) -> None:
 def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
                        second_retry: bool = False,
                        keyboard_retry: bool = False,
-                       bound_retry: bool = False) -> dict[str, object]:
-    if sum((reviewed_retry, second_retry, keyboard_retry, bound_retry)) > 1:
+                       bound_retry: bool = False,
+                       origin_retry: bool = False) -> dict[str, object]:
+    if sum((reviewed_retry, second_retry, keyboard_retry, bound_retry, origin_retry)) > 1:
         raise ControlledFillError("mode_conflict")
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     previous = _json(repo_root / "runtime" / (
+        ORIGIN_RETRY_REPORT_NAME if origin_retry else
         BOUND_RETRY_REPORT_NAME if bound_retry else
         KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else
         SECOND_RETRY_REPORT_NAME if second_retry else
@@ -176,6 +180,7 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
         "retry_authorized": False, "next_action": "manual_review",
     }
     path = repo_root / "runtime" / (
+        POST_ORIGIN_RETRY_REPORT_NAME if origin_retry else
         POST_BOUND_RETRY_REPORT_NAME if bound_retry else
         POST_KEYBOARD_RETRY_REPORT_NAME if keyboard_retry else
         POST_SECOND_RETRY_REPORT_NAME if second_retry else
@@ -286,7 +291,7 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
                 report["first_text_trial_error_type"] = type(exc).__name__
             else:
                 report["first_text_trial_actionable"] = True
-        if bound_retry:
+        if bound_retry or origin_retry:
             # Reproduce the last read-only boundary before a proposed write:
             # persist a separate safe checkpoint, then re-resolve and read the
             # first input. This never invokes fill or clicks Continue.
@@ -366,6 +371,7 @@ def main() -> int:
     if sys.argv[1:] not in (
         [], ["--reviewed-retry"], ["--second-reviewed-retry"],
         ["--keyboard-reviewed-retry"], ["--bound-reviewed-retry"],
+        ["--origin-reviewed-retry"],
     ):
         print("Mode non pris en charge.")
         return 2
@@ -377,6 +383,7 @@ def main() -> int:
             second_retry=sys.argv[1:] == ["--second-reviewed-retry"],
             keyboard_retry=sys.argv[1:] == ["--keyboard-reviewed-retry"],
             bound_retry=sys.argv[1:] == ["--bound-reviewed-retry"],
+            origin_retry=sys.argv[1:] == ["--origin-reviewed-retry"],
         )
     except Exception as exc:
         print(f"ÉCHEC : {type(exc).__name__}. Rapport sûr conservé si le navigateur a démarré.")
