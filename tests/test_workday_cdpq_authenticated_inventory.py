@@ -9,6 +9,7 @@ from scripts.phase5_workday_cdpq_authenticated_inventory import (
     AuthenticatedInventoryGateError,
     _load_verified_precondition,
     _safe_field_inventory,
+    _validate_authenticated_progress,
 )
 
 
@@ -60,6 +61,28 @@ class _FakeMain:
 
 
 class WorkdayCdpqAuthenticatedInventoryTests(unittest.TestCase):
+    def test_authenticated_progress_accepts_hidden_completed_account_stage(self):
+        checks: dict[str, str] = {}
+
+        layout = _validate_authenticated_progress(
+            "My Information My Experience Application Questions Review",
+            checks,
+        )
+
+        self.assertEqual(layout, "application_only")
+        self.assertEqual(checks["authenticated_progress_layout"], "PASS")
+        self.assertNotIn("progress_create_account_sign_in", checks)
+
+    def test_authenticated_progress_still_requires_every_application_stage(self):
+        with self.assertRaisesRegex(
+            AuthenticatedInventoryGateError,
+            "progress_application_questions",
+        ):
+            _validate_authenticated_progress(
+                "My Information My Experience Review",
+                {},
+            )
+
     def test_requires_exact_reconciled_authenticated_report(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "resend.json"
