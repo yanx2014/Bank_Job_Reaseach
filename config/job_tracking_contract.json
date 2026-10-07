@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Secret-free CSV contracts for the job-search and application workflow.",
+  "files": {
+    "job_offers": {
+      "path": "data/job_tracking/job_offers.csv",
+      "primary_key": "offer_id",
+      "unique": ["offer_id", "dedup_key"],
+      "required_nonempty": [
+        "schema_version", "offer_id", "dedup_key", "identity_basis",
+        "source_platform", "canonical_job_url", "job_title", "company_name",
+        "location_country", "first_seen_at", "created_at", "updated_at"
+      ],
+      "headers": [
+        "schema_version", "offer_id", "dedup_key", "identity_basis",
+        "source_platform", "source_job_id", "ats_requisition_id",
+        "canonical_job_url", "application_url", "offer_content_hash",
+        "job_title", "company_name", "company_domain", "legal_entity",
+        "parent_group", "employee_band", "industry", "location_city",
+        "location_region", "location_country", "workplace_type",
+        "employment_type", "experience_level", "publication_date",
+        "posting_language", "salary_disclosed", "salary_min", "salary_max",
+        "salary_currency", "salary_period", "salary_raw", "listing_status",
+        "first_seen_at", "last_seen_at", "created_at", "updated_at"
+      ],
+      "enums": {
+        "identity_basis": ["source_job_id", "ats_requisition_id", "canonical_url", "content_fingerprint"],
+        "source_platform": ["linkedin", "company_site", "recruiter", "referral", "other"],
+        "employee_band": ["501_1000", "1001_5000", "5001_10000", "10001_plus", "below_501", "unknown"],
+        "workplace_type": ["on_site", "hybrid", "remote", "unknown"],
+        "employment_type": ["full_time", "contract", "part_time", "temporary", "other", "unknown"],
+        "experience_level": ["entry_level", "associate", "mid_senior", "director", "unknown"],
+        "posting_language": ["fr", "en", "other", "unknown"],
+        "salary_period": ["hour", "day", "month", "year", "unknown"],
+        "listing_status": ["active", "closed", "removed", "unknown"]
+      },
+      "booleans": ["salary_disclosed"]
+    },
+    "offer_evaluations": {
+      "path": "data/job_tracking/offer_evaluations.csv",
+      "primary_key": "evaluation_id",
+      "unique": ["evaluation_id"],
+      "foreign_keys": {
+        "offer_id": "job_offers.offer_id",
+        "search_run_id": "search_runs.search_run_id"
+      },
+      "required_nonempty": [
+        "schema_version", "evaluation_id", "offer_id", "evaluated_at",
+        "policy_version", "search_mode", "linkedin_fit_level", "fit_source",
+        "duplicate_gate", "decision", "evaluator_version"
+      ],
+      "headers": [
+        "schema_version", "evaluation_id", "offer_id", "search_run_id",
+        "evaluated_at", "policy_version", "search_mode", "linkedin_fit_level",
+        "fit_source", "matched_skills_count", "matched_skills",
+        "experience_gate", "language_gate", "sponsorship_gate",
+        "company_size_gate", "industry_gate", "consulting_exclusion_gate",
+        "internship_gate", "duplicate_gate", "decision",
+        "rejection_reason_code", "decision_detail", "evaluator_version"
+      ],
+      "enums": {
+        "search_mode": ["linkedin_easy_apply", "linkedin_classic", "direct_ats"],
+        "linkedin_fit_level": ["low", "medium", "high", "missing"],
+        "fit_source": ["linkedin", "internal_rules", "both"],
+        "experience_gate": ["pass", "fail", "review"],
+        "language_gate": ["pass", "fail", "review"],
+        "sponsorship_gate": ["pass", "fail", "review", "not_needed"],
+        "company_size_gate": ["pass", "fail", "unknown"],
+        "industry_gate": ["pass", "fail", "review"],
+        "consulting_exclusion_gate": ["pass", "fail", "review"],
+        "internship_gate": ["pass", "fail"],
+        "duplicate_gate": ["unique", "duplicate", "possible_duplicate"],
+        "decision": ["apply", "skip", "review"]
+      },
+      "nonnegative_integers": ["matched_skills_count"]
+    },
+    "applications": {
+      "path": "data/job_tracking/applications.csv",
+      "primary_key": "application_id",
+      "unique": ["application_id", "offer_id"],
+      "foreign_keys": {"offer_id": "job_offers.offer_id"},
+      "required_nonempty": [
+        "schema_version", "application_id", "offer_id", "is_applied",
+        "application_status", "pipeline_stage", "application_method",
+        "application_site", "human_input_required", "blocker_type",
+        "retry_allowed", "submission_confirmation_status", "updated_at"
+      ],
+      "headers": [
+        "schema_version", "application_id", "offer_id", "is_applied",
+        "application_status", "pipeline_stage", "application_method",
+        "application_site", "ats_origin", "ats_account_key",
+        "email_account_key", "account_state", "verification_status",
+        "form_profile_version", "form_status", "human_input_required",
+        "blocker_type", "retry_allowed", "checkpoint_stage",
+        "application_started_at", "ready_to_submit_at", "submitted_at",
+        "submission_confirmation_status", "submission_reference_hash",
+        "last_action_at", "next_action", "next_action_due_at",
+        "outcome_status", "response_received_at", "interview_count",
+        "last_error_category", "safe_notes", "updated_at"
+      ],
+      "enums": {
+        "application_status": ["NOT_STARTED", "ELIGIBLE_QUEUED", "IN_PROGRESS", "BLOCKED", "READY_TO_SUBMIT", "SUBMISSION_UNKNOWN", "SUBMITTED", "NOT_APPLIED", "WITHDRAWN", "OFFER_CLOSED"],
+        "pipeline_stage": ["DISCOVERED", "SCREENED", "APPLIED", "ASSESSMENT", "INTERVIEW", "OFFER", "HIRED", "REJECTED", "WITHDRAWN", "NO_RESPONSE"],
+        "application_method": ["linkedin_easy_apply", "company_ats", "email", "referral", "other"],
+        "account_state": ["unknown", "credential_found", "recovery_requested", "creation_pending", "verification_required", "authenticated", "locked", "manual_review"],
+        "verification_status": ["not_required", "pending", "completed", "failed"],
+        "form_status": ["not_started", "in_progress", "completed", "blocked"],
+        "blocker_type": ["none", "captcha", "mfa", "missing_information", "authentication", "provider_error", "ambiguous_state", "other"],
+        "submission_confirmation_status": ["not_attempted", "confirmed", "unknown", "failed"],
+        "outcome_status": ["not_applicable", "awaiting_response", "assessment", "interview", "offer", "hired", "rejected", "withdrawn", "no_response"]
+      },
+      "booleans": ["is_applied", "human_input_required", "retry_allowed"],
+      "nonnegative_integers": ["interview_count"]
+    },
+    "search_runs": {
+      "path": "data/job_tracking/search_runs.csv",
+      "primary_key": "search_run_id",
+      "unique": ["search_run_id"],
+      "required_nonempty": [
+        "schema_version", "search_run_id", "search_profile_version",
+        "search_mode", "query_text", "target_market", "market_priority",
+        "started_at", "boundary_detected", "run_status"
+      ],
+      "headers": [
+        "schema_version", "search_run_id", "search_profile_version",
+        "search_mode", "query_text", "target_market", "market_priority",
+        "filters_json", "started_at", "completed_at", "last_result_rank",
+        "boundary_detected", "boundary_detected_at_rank",
+        "boundary_message_variant", "run_status"
+      ],
+      "enums": {
+        "search_mode": ["linkedin_easy_apply", "linkedin_classic"],
+        "target_market": ["New York", "London", "Switzerland", "Ile-de-France"],
+        "run_status": ["running", "completed", "boundary_reached", "failed", "paused"]
+      },
+      "booleans": ["boundary_detected"],
+      "nonnegative_integers": ["market_priority", "last_result_rank", "boundary_detected_at_rank"]
+    },
+    "application_events": {
+      "path": "data/job_tracking/application_events.csv",
+      "primary_key": "event_id",
+      "unique": ["event_id"],
+      "foreign_keys": {
+        "application_id": "applications.application_id",
+        "offer_id": "job_offers.offer_id"
+      },
+      "required_nonempty": [
+        "schema_version", "event_id", "offer_id", "event_type",
+        "event_at", "actor_type", "result", "correlation_id"
+      ],
+      "headers": [
+        "schema_version", "event_id", "application_id", "offer_id",
+        "event_type", "event_at", "actor_type", "from_status", "to_status",
+        "result", "safe_error_category", "metadata_json", "correlation_id"
+      ],
+      "enums": {
+        "actor_type": ["agent", "user", "system", "provider"],
+        "result": ["success", "blocked", "failed", "unknown", "skipped"]
+      }
+    },
+    "application_documents": {
+      "path": "data/job_tracking/application_documents.csv",
+      "primary_key": "document_id",
+      "unique": ["document_id"],
+      "foreign_keys": {
+        "application_id": "applications.application_id",
+        "offer_id": "job_offers.offer_id"
+      },
+      "required_nonempty": [
+        "schema_version", "document_id", "application_id", "offer_id",
+        "document_type", "language", "filename", "sha256",
+        "linkedin_match_status", "document_status"
+      ],
+      "headers": [
+        "schema_version", "document_id", "application_id", "offer_id",
+        "document_type", "language", "filename", "sha256", "source_version",
+        "linkedin_match_status", "verified_at", "storage_reference",
+        "document_status"
+      ],
+      "enums": {
+        "document_type": ["resume", "cover_letter", "motivation_message", "supporting_document"],
+        "language": ["fr", "en", "other"],
+        "linkedin_match_status": ["matched", "mismatch", "unverified", "not_applicable"],
+        "document_status": ["planned", "generated", "verified", "uploaded", "rejected", "archived"]
+      }
+    },
+    "recruiter_actions": {
+      "path": "data/job_tracking/recruiter_actions.csv",
+      "primary_key": "recruiter_action_id",
+      "unique": ["recruiter_action_id"],
+      "foreign_keys": {
+        "offer_id": "job_offers.offer_id",
+        "application_id": "applications.application_id"
+      },
+      "required_nonempty": [
+        "schema_version", "recruiter_action_id", "offer_id", "action_type",
+        "template_version", "action_status", "response_status", "updated_at"
+      ],
+      "headers": [
+        "schema_version", "recruiter_action_id", "offer_id", "application_id",
+        "recruiter_name", "recruiter_linkedin_url", "profile_language",
+        "action_type", "template_version", "action_status", "sent_at",
+        "response_status", "response_at", "updated_at"
+      ],
+      "enums": {
+        "profile_language": ["fr", "en", "other", "unknown"],
+        "action_type": ["invitation", "message", "follow_up"],
+        "action_status": ["not_planned", "planned", "sent", "failed", "blocked"],
+        "response_status": ["none", "accepted", "replied", "declined", "unknown"]
+      }
+    }
+  },
+  "security": {
+    "forbidden_column_fragments": [
+      "password", "secret", "token", "cookie", "session", "verification_code",
+      "reset_link", "authorization_header", "email_body"
+    ],
+    "forbidden_value_patterns": [
+      "(?i)\\bbearer\\s+[A-Za-z0-9._~+\\-/]+=*",
+      "(?i)\\b(op|sk|ghp|github_pat)_[A-Za-z0-9_\\-]{12,}",
+      "(?i)https?://[^,\\s]*(reset|verify|verification)[^,\\s]*[?&](token|code|key)="
+    ]
+  },
+  "private_template": {
+    "path": "examples/form_answers_private.example.csv",
+    "runtime_path": "runtime/private/form_answers_private.csv",
+    "never_commit_runtime_file": true
+  }
+}
