@@ -114,6 +114,7 @@ class Phase5CdpqPilotOrchestratorTests(unittest.TestCase):
                     "field_metadata": "metadata.json",
                 },
                 "private_answer_catalog": "answers.csv",
+                "private_field_mappings": "private/field_mappings_private.csv",
                 "field_rules": [
                     {
                         "answer_key": "identity.first_name",

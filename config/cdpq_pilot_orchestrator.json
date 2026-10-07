@@ -12,6 +12,7 @@
     "field_metadata": "phase5_workday_cdpq_field_metadata_inventory.json"
   },
   "private_answer_catalog": "private/form_answers_private.csv",
+  "private_field_mappings": "private/field_mappings_private.csv",
   "field_rules": [
     {
       "answer_key": "identity.first_name",

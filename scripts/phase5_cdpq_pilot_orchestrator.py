@@ -20,6 +20,7 @@ PRIVATE_CATALOG_COLUMNS = {
     "secure_value_reference",
     "user_validated",
 }
+PRIVATE_MAPPING_COLUMNS = {"field_fingerprint", "answer_key"}
 FORBIDDEN_METADATA_TERMS = {
     "password",
     "passwd",
@@ -154,6 +155,27 @@ def _read_private_catalog(path: Path) -> list[AnswerReference]:
     return references
 
 
+def _read_private_mappings(path: Path) -> dict[str, str]:
+    if not path.is_file():
+        return {}
+    with path.open("r", encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        if reader.fieldnames is None or not PRIVATE_MAPPING_COLUMNS.issubset(
+            set(reader.fieldnames)
+        ):
+            raise PilotOrchestratorError("private_field_mapping_schema_invalid")
+        mappings: dict[str, str] = {}
+        for row in reader:
+            fingerprint = (row.get("field_fingerprint") or "").strip()
+            answer_key = (row.get("answer_key") or "").strip()
+            if not fingerprint or not answer_key:
+                raise PilotOrchestratorError("private_field_mapping_invalid")
+            if fingerprint in mappings and mappings[fingerprint] != answer_key:
+                raise PilotOrchestratorError("private_field_mapping_ambiguous")
+            mappings[fingerprint] = answer_key
+    return mappings
+
+
 def _mapping_for_field(
     field: dict[str, object], rules: Iterable[dict[str, object]]
 ) -> str:
@@ -208,10 +230,14 @@ def classify_fields(
     rules: list[dict[str, object]],
     references: list[AnswerReference],
     exact_domain: str,
+    private_mappings: dict[str, str] | None = None,
 ) -> list[dict[str, object]]:
+    private_mappings = private_mappings or {}
     decisions: list[dict[str, object]] = []
     for field in fields:
-        answer_key = _mapping_for_field(field, rules)
+        answer_key = private_mappings.get(
+            str(field["field_fingerprint"]), _mapping_for_field(field, rules)
+        )
         if not answer_key:
             status = "decision_required"
         else:
@@ -303,11 +329,15 @@ def run_orchestrator(repo_root: Path) -> dict[str, object]:
     references = _read_private_catalog(
         runtime / str(config["private_answer_catalog"])
     )
+    private_mappings = _read_private_mappings(
+        runtime / str(config["private_field_mappings"])
+    )
     decisions = classify_fields(
         fields,
         rules=config["field_rules"],
         references=references,
         exact_domain=exact_origin.casefold(),
+        private_mappings=private_mappings,
     )
 
     ready_count = sum(item["status"] == "ready" for item in decisions)
@@ -369,6 +399,15 @@ def main() -> int:
     print(f"Fields ready: {status['ready_field_count']}/{status['field_count']}")
     print(f"Unresolved fields: {status['unresolved_field_count']}")
     print(f"Missing required fields: {status['missing_required_count']}")
+    unresolved = [
+        item for item in status["field_decisions"] if item["status"] != "ready"
+    ]
+    for item in unresolved:
+        print(
+            "  - "
+            f"{item['label']} | required={str(item['required']).lower()} | "
+            f"reason={item['status']}"
+        )
     print(f"Document selected by offer language: {status['canonical_document_name']}")
     print(f"Next action: {status['next_action']}")
     print("No field value was read and no application was submitted.")
