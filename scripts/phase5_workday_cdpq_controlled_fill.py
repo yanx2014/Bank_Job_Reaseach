@@ -8,6 +8,7 @@ import sys
 import time
 from datetime import UTC, datetime
 from pathlib import Path
+from typing import Callable
 
 from ats_automation.auth import AuthPolicy, CredentialLookupStatus, OnePasswordCliInjector
 from ats_automation.browser.playwright_runtime import PlaywrightRuntime
@@ -16,35 +17,39 @@ from ats_automation.enums import AccountState
 
 try:
     from .phase5_cdpq_controlled_fill_core import (
-        ControlledFillError, apply_plan, build_plan, match_live_metadata, metadata_difference,
+        ControlledFillError, apply_plan, build_plan, match_live_metadata,
+        metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
     )
     from .phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from .phase5_workday_cdpq_account_resolution import _open_create_account_page
     from .phase5_workday_cdpq_authenticated_inventory import (
         CHALLENGE_WAIT_SECONDS, CONTINUE_LABELS, SIGN_IN_FAILURE_MARKERS,
-        WAIT_SECONDS, _validate_authenticated_progress, _visible_count,
+        WAIT_SECONDS, _safe_field_inventory, _validate_authenticated_progress, _visible_count,
     )
     from .phase5_workday_cdpq_field_metadata_inventory import FIELD_SELECTOR, _safe_field_metadata
     from .phase5_workday_cdpq_verification_resend import WorkdaySignInSink, _challenge_present, _unique_interactive
 except ImportError:
     from phase5_cdpq_controlled_fill_core import (
-        ControlledFillError, apply_plan, build_plan, match_live_metadata, metadata_difference,
+        ControlledFillError, apply_plan, build_plan, match_live_metadata,
+        metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
     )
     from phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from phase5_workday_cdpq_account_resolution import _open_create_account_page
     from phase5_workday_cdpq_authenticated_inventory import (
         CHALLENGE_WAIT_SECONDS, CONTINUE_LABELS, SIGN_IN_FAILURE_MARKERS,
-        WAIT_SECONDS, _validate_authenticated_progress, _visible_count,
+        WAIT_SECONDS, _safe_field_inventory, _validate_authenticated_progress, _visible_count,
     )
     from phase5_workday_cdpq_field_metadata_inventory import FIELD_SELECTOR, _safe_field_metadata
     from phase5_workday_cdpq_verification_resend import WorkdaySignInSink, _challenge_present, _unique_interactive
 
 
 APPROVAL_PHRASE = "APPROVE CDPQ CONTROLLED FILL"
+ONE_SESSION_APPROVAL_PHRASE = "APPROVE CDPQ ONE SESSION PILOT"
 REPORT_NAME = "phase5_workday_cdpq_controlled_fill.json"
 ORCHESTRATOR_NAME = "phase5_cdpq_pilot_status.json"
 METADATA_NAME = "phase5_workday_cdpq_field_metadata_inventory.json"
 DRIFT_REPORT_NAME = "phase5_workday_cdpq_field_drift_diagnostic.json"
+ONE_SESSION_REPORT_NAME = "phase5_workday_cdpq_one_session_pilot.json"
 
 
 def _load_json(path: Path) -> dict[str, object]:
@@ -60,43 +65,49 @@ def _load_json(path: Path) -> dict[str, object]:
 
 
 class _LiveControl:
-    def __init__(self, handle, input_type: str):
-        self.handle = handle
+    def __init__(self, page, main, fingerprint: str, input_type: str, exact_origin: str):
+        self.page = page
+        self.main = main
+        self.fingerprint = fingerprint
         self.input_type = input_type
+        self.exact_origin = exact_origin
+
+    def _locator(self):
+        assert_exact_origin(self.page.url, self.exact_origin)
+        fields = _safe_field_metadata(self.main, exact_origin=self.exact_origin)
+        matches = [index for index, field in enumerate(fields)
+                   if field["field_fingerprint"] == self.fingerprint
+                   and field["input_type"] == self.input_type]
+        if len(matches) != 1:
+            raise ControlledFillError("live_field_identity_changed")
+        visible = _visible_fields(self.main)
+        if visible.count() != len(fields):
+            raise ControlledFillError("live_field_count_changed")
+        return visible.nth(matches[0])
 
     def read(self) -> str | bool:
         if self.input_type == "checkbox":
-            return bool(self.handle.is_checked())
-        return str(self.handle.input_value())
+            return bool(self._locator().is_checked())
+        return str(self._locator().input_value())
 
     def fill(self, value: str | bool) -> None:
         if self.input_type == "checkbox":
             if value is True:
-                self.handle.check()
+                self._locator().check()
             elif value is False:
-                self.handle.uncheck()
+                self._locator().uncheck()
             else:
                 raise ControlledFillError("profile_answer_type_invalid")
         else:
             if not isinstance(value, str):
                 raise ControlledFillError("profile_answer_type_invalid")
-            self.handle.fill(value)
+            self._locator().fill(value)
 
 
-def _visible_field_handles(main) -> list[object]:
-    controls = main.locator(FIELD_SELECTOR)
-    result = []
-    for index in range(controls.count()):
-        handle = controls.nth(index).element_handle()
-        if handle is None:
-            raise ControlledFillError("live_field_detached")
-        visible = handle.evaluate(
-            "el => { const s=window.getComputedStyle(el), r=el.getBoundingClientRect(); "
-            "return s.visibility !== 'hidden' && s.display !== 'none' && r.width > 0 && r.height > 0; }"
-        )
-        if visible:
-            result.append(handle)
-    return result
+def _visible_fields(main):
+    # Locators re-resolve after Workday re-renders. ElementHandle references
+    # become stale when React replaces an input after the initial inventory.
+    return main.locator(f":is({FIELD_SELECTOR}):visible")
 
 
 def _require_stage(page, main, exact_origin: str) -> None:
@@ -115,7 +126,77 @@ def _require_stage(page, main, exact_origin: str) -> None:
         raise ControlledFillError("unexpected_action_controls")
 
 
-def run_gate(repo_root: Path, *, inspect_only: bool = False) -> dict[str, object]:
+def _write_safe_report(path: Path, report: dict[str, object]) -> None:
+    report["checked_at_utc"] = datetime.now(UTC).isoformat()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    temporary.replace(path)
+
+
+def _advance_to_my_experience(page, main, exact_origin: str,
+                              report: dict[str, object],
+                              checkpoint: Callable[[], None]) -> None:
+    """Save this intermediate stage once and inventory the next stage."""
+    _require_stage(page, main, exact_origin)
+    if _challenge_present(page):
+        raise ControlledFillError("manual_challenge_required")
+    controls = []
+    for label in CONTINUE_LABELS:
+        locator = main.get_by_role("button", name=label, exact=True)
+        for index in range(locator.count()):
+            candidate = locator.nth(index)
+            if candidate.is_visible():
+                controls.append(candidate)
+    if len(controls) != 1:
+        raise ControlledFillError("continue_control_ambiguous")
+    # If the click times out or the response is ambiguous, this persisted bit
+    # locks the pilot from attempting the same Continue action again.
+    report["continue_clicked"] = True
+    report["failure_category"] = "continue_result_unknown"
+    checkpoint()
+    controls[0].click()
+    deadline = time.monotonic() + WAIT_SECONDS
+    challenge_deadline = None
+    while True:
+        assert_exact_origin(page.url, exact_origin)
+        if _challenge_present(page):
+            if challenge_deadline is None:
+                challenge_deadline = time.monotonic() + CHALLENGE_WAIT_SECONDS
+                print("HIGH PRIORITY: CAPTCHA detected. Solve it in the visible browser.")
+            if time.monotonic() >= challenge_deadline:
+                raise ControlledFillError("manual_captcha_timeout")
+            time.sleep(1)
+            continue
+        if challenge_deadline is not None:
+            challenge_deadline = None
+            deadline = time.monotonic() + WAIT_SECONDS
+        heading = main.get_by_role("heading", name="My Experience", exact=True)
+        if heading.count() == 1 and heading.is_visible():
+            break
+        if time.monotonic() >= deadline:
+            raise ControlledFillError("continue_result_not_confirmed")
+        time.sleep(0.5)
+    assert_exact_origin(page.url, exact_origin)
+    if _visible_count(main.get_by_role(
+        "button", name=re.compile(r"^(Submit|Soumettre)$", re.IGNORECASE)
+    )):
+        raise ControlledFillError("unexpected_final_submit_on_my_experience")
+    report["workflow_stage"] = "my_experience"
+    report["next_stage_field_inventory"] = _safe_field_inventory(main)
+    report["next_stage_field_metadata"] = wait_for_stable_metadata(
+        lambda: _safe_field_metadata(main, exact_origin=exact_origin),
+        timeout_seconds=8, interval_seconds=0.35,
+    )
+    report["status"] = "PASS"
+    report["failure_category"] = ""
+    report["next_action"] = "classify_my_experience_from_safe_report"
+
+
+def run_gate(repo_root: Path, *, inspect_only: bool = False,
+             advance_one_stage: bool = False) -> dict[str, object]:
+    if inspect_only and advance_one_stage:
+        raise ControlledFillError("mode_conflict")
     pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
     status = _load_json(repo_root / "runtime" / ORCHESTRATOR_NAME)
     metadata = _load_json(repo_root / "runtime" / METADATA_NAME)
@@ -151,6 +232,21 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False) -> dict[str, object
             raise ControlledFillError("candidate_profile_invalid")
         plan = build_plan(status, metadata, answers, exact_origin=pilot.exact_origin,
                           job_requisition_id=pilot.job_requisition_id)
+        if advance_one_stage:
+            diagnostic = _load_json(repo_root / "runtime" / DRIFT_REPORT_NAME)
+            if (
+                diagnostic.get("status") != "COMPATIBLE"
+                or diagnostic.get("exact_origin") != pilot.exact_origin
+                or diagnostic.get("job_requisition_id") != pilot.job_requisition_id
+                or diagnostic.get("personal_data_entered") is not False
+                or diagnostic.get("application_submitted") is not False
+            ):
+                raise ControlledFillError("compatible_diagnostic_required")
+            previous_path = repo_root / "runtime" / ONE_SESSION_REPORT_NAME
+            if previous_path.is_file():
+                previous = _load_json(previous_path)
+                if previous.get("continue_clicked") is True:
+                    raise ControlledFillError("continue_attempt_requires_reconciliation")
     database = WorkflowDatabase(repo_root / "runtime" / "ats_automation.db")
     database.initialize()
     account = database.get_account("workday:cdpq")
@@ -173,8 +269,14 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False) -> dict[str, object
         "personal_data_entered": False, "credential_secret_returned": False,
         "resume_uploaded": False, "continue_clicked": False, "application_submitted": False,
         "new_field_metadata": [], "field_drift": {},
+        "conditional_fields_resolved": 0, "next_stage_field_inventory": {},
+        "next_stage_field_metadata": [],
         "next_action": "manual_review", "failure_category": "",
     }
+    report_path = repo_root / "runtime" / (
+        DRIFT_REPORT_NAME if inspect_only else
+        ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
+    )
     runtime = PlaywrightRuntime.launch(
         user_data_dir=repo_root / "runtime" / "workday-cdpq-account-discovery-profile",
         headless=False, timeout_ms=30000,
@@ -233,18 +335,34 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False) -> dict[str, object
                 report["status"] = "COMPATIBLE"
                 report["next_action"] = "review_before_fresh_fill"
             return report
-        positions = match_live_metadata(expected, observed)
-        handles = _visible_field_handles(main)
-        observed_again = _safe_field_metadata(main, exact_origin=pilot.exact_origin)
+        def current_metadata():
+            assert_exact_origin(page.url, pilot.exact_origin)
+            if _challenge_present(page):
+                raise ControlledFillError("manual_challenge_required")
+            return _safe_field_metadata(main, exact_origin=pilot.exact_origin)
+
+        # My Information can briefly show its shell before Workday has
+        # mounted every control. Three matching snapshots take under a
+        # second on a stable page and avoid a separate diagnostic run.
+        try:
+            observed = wait_for_stable_metadata(current_metadata, expected=expected)
+        except ControlledFillError as exc:
+            report["field_drift"] = metadata_difference(expected, current_metadata())
+            raise exc
+        report["field_drift"] = metadata_difference(expected, observed)
+        match_live_metadata(expected, observed)
+        live_fields = _visible_fields(main)
+        observed_again = current_metadata()
         if [f["field_fingerprint"] for f in observed_again] != [f["field_fingerprint"] for f in observed]:
             raise ControlledFillError("live_field_metadata_changed_during_binding")
-        if len(handles) != len(observed):
+        if live_fields.count() != len(observed):
             raise ControlledFillError("live_field_count_changed")
-        controls = [_LiveControl(handles[index], field.input_type)
-                    for index, field in zip(positions, plan, strict=True)]
+        controls = [_LiveControl(page, main, field.fingerprint, field.input_type,
+                                 pilot.exact_origin) for field in plan]
         # Set conservatively before mutation: if the browser fails midway, the
         # report cannot falsely claim that no personal information was entered.
         report["personal_data_entered"] = True
+        _write_safe_report(report_path, report)
         changed, verified = apply_plan(plan, controls)
         report["fields_changed"] = changed
         report["fields_verified"] = verified
@@ -252,7 +370,9 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False) -> dict[str, object
         if _challenge_present(page):
             print("HIGH PRIORITY: CAPTCHA detected after field entry. Manual review required.")
             raise ControlledFillError("manual_challenge_required")
-        after = _safe_field_metadata(main, exact_origin=pilot.exact_origin)
+        after = wait_for_stable_metadata(
+            current_metadata, timeout_seconds=8, interval_seconds=0.35,
+        )
         try:
             match_live_metadata(expected, after)
         except ControlledFillError:
@@ -260,8 +380,35 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False) -> dict[str, object
             new_fields = [field for field in after if field["field_fingerprint"] not in known]
             report["new_field_metadata"] = new_fields
             report["field_drift"] = metadata_difference(expected, after)
-            report["status"] = "NEEDS_RECLASSIFICATION"
-            report["next_action"] = "classify_new_fields"
+            if not advance_one_stage:
+                report["status"] = "NEEDS_RECLASSIFICATION"
+                report["next_action"] = "classify_new_fields"
+                return report
+        if advance_one_stage:
+            conditional = approved_conditional_preferred_name(expected, after, answers)
+            if conditional is not None:
+                live_fields = _visible_fields(main)
+                if live_fields.count() != len(after):
+                    raise ControlledFillError("dynamic_field_count_changed")
+                extra = _LiveControl(page, main, conditional.fingerprint, "text", pilot.exact_origin)
+                current = extra.read()
+                if current not in ("", conditional.value):
+                    raise ControlledFillError("existing_conditional_value_conflict")
+                if current != conditional.value:
+                    extra.fill(conditional.value)
+                    report["fields_changed"] += 1
+                if extra.read() != conditional.value:
+                    raise ControlledFillError("conditional_readback_mismatch")
+                report["conditional_fields_resolved"] = 1
+                after_again = wait_for_stable_metadata(
+                    current_metadata, timeout_seconds=5, interval_seconds=0.35,
+                )
+                if [f["field_fingerprint"] for f in after_again] != [f["field_fingerprint"] for f in after]:
+                    raise ControlledFillError("new_fields_after_conditional_answer")
+            _advance_to_my_experience(
+                page, main, pilot.exact_origin, report,
+                checkpoint=lambda: _write_safe_report(report_path, report),
+            )
         else:
             report["status"] = "PASS"
             report["next_action"] = "prepare_my_experience_gate"
@@ -284,20 +431,21 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False) -> dict[str, object
         report["failure_category"] = str(exc) if isinstance(exc, ControlledFillError) else type(exc).__name__
         raise
     finally:
-        runtime.close()
-        report["checked_at_utc"] = datetime.now(UTC).isoformat()
-        report_path = repo_root / "runtime" / (DRIFT_REPORT_NAME if inspect_only else REPORT_NAME)
-        report_path.parent.mkdir(parents=True, exist_ok=True)
-        report_path.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        try:
+            runtime.close()
+        finally:
+            _write_safe_report(report_path, report)
 
 
 def main() -> int:
     inspect_only = len(sys.argv) == 2 and sys.argv[1] == "--inspect-fields"
-    if len(sys.argv) > 1 and not inspect_only:
+    advance_one_stage = len(sys.argv) == 2 and sys.argv[1] == "--advance-one-stage"
+    if len(sys.argv) > 1 and not (inspect_only or advance_one_stage):
         print("FAILED: unsupported mode")
         return 2
     print("=" * 60)
     print("Phase 5 Workday CDPQ field drift diagnostic" if inspect_only
+          else "Phase 5 Workday CDPQ one-session pilot" if advance_one_stage
           else "Phase 5 Workday CDPQ controlled My Information fill")
     print("=" * 60)
     if inspect_only:
@@ -305,12 +453,18 @@ def main() -> int:
         print("It never reads form values or fills fields.")
     else:
         print("This Gate fills only verified profile fields and checks browser readback.")
-        print("It does not click Continue, upload a CV, or submit an application.")
-        if input(f"Type {APPROVAL_PHRASE} to continue: ").strip() != APPROVAL_PHRASE:
+        if advance_one_stage:
+            print("It saves My Information once, then inventories My Experience.")
+            print("It does not upload a CV or submit an application.")
+        else:
+            print("It does not click Continue, upload a CV, or submit an application.")
+        phrase = ONE_SESSION_APPROVAL_PHRASE if advance_one_stage else APPROVAL_PHRASE
+        if input(f"Type {phrase} to continue: ").strip() != phrase:
             print("CANCELLED: no Workday action occurred.")
             return 2
     try:
-        report = run_gate(Path(__file__).resolve().parents[1], inspect_only=inspect_only)
+        report = run_gate(Path(__file__).resolve().parents[1],
+                          inspect_only=inspect_only, advance_one_stage=advance_one_stage)
     except Exception as exc:
         print(f"FAILED: {type(exc).__name__}")
         if isinstance(exc, ControlledFillError):
@@ -330,10 +484,16 @@ def main() -> int:
         return 0
     print(f"Status: {report['status']}")
     print(f"Fields verified: {report['fields_verified']}/{report['field_count']}")
+    if advance_one_stage:
+        print(f"Conditional preferred name fields resolved: {report['conditional_fields_resolved']}")
+        print(f"Stage reached: {report['workflow_stage']}")
+        print(f"Next-stage visible fields inventoried: {len(report['next_stage_field_metadata'])}")
     print(f"New fields requiring classification: {len(report['new_field_metadata'])}")
     print(f"Next action: {report['next_action']}")
-    print("Continue clicked: no; CV uploaded: no; application submitted: no.")
-    print("Field changes on this page may not survive closing this browser session.")
+    print(f"Continue clicked: {'yes' if report['continue_clicked'] else 'no'}; "
+          "CV uploaded: no; application submitted: no.")
+    if not advance_one_stage:
+        print("Field changes on this page may not survive closing this browser session.")
     return 0
 
 
