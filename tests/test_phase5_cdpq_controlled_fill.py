@@ -1,0 +1,144 @@
+from __future__ import annotations
+
+import json
+import unittest
+
+from scripts.phase5_cdpq_controlled_fill_core import (
+    ControlledFillError, apply_plan, build_plan,
+)
+
+
+ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
+
+
+class FakeControl:
+    def __init__(self, value):
+        self.value = value
+        self.fills = []
+
+    def read(self):
+        return self.value
+
+    def fill(self, value):
+        self.fills.append(value)
+        self.value = value
+
+
+class Phase5CdpqControlledFillTests(unittest.TestCase):
+    def setUp(self):
+        self.fields = [
+            {"field_index": i, "field_fingerprint": f"fingerprint-{i}",
+             "label": label, "normalized_label": normalized_label,
+             "input_type": kind, "required": required, "autocomplete": ""}
+            for i, (label, normalized_label, kind, required) in enumerate([
+                ("Given Name(s)*", "given_name_s", "text", True),
+                ("Family Name*", "family_name", "text", True),
+                ("I have a preferred name", "i_have_a_preferred_name", "checkbox", False),
+                ("Street Name and Type", "street_name_and_type", "text", False),
+                ("City", "city", "text", False), ("Postal Code", "postal_code", "text", False),
+            ], 1)
+        ]
+        keys = ["identity.first_name", "identity.last_name", "identity.has_preferred_name",
+                "contact.address_line_1", "contact.city", "contact.postal_code"]
+        self.decisions = [
+            {"field_fingerprint": f["field_fingerprint"], "label": f["label"],
+             "input_type": f["input_type"], "required": f["required"],
+             "answer_key": key, "status": "omit_optional" if i == 3 else "ready_profile"}
+            for i, (f, key) in enumerate(zip(self.fields, keys, strict=True))
+        ]
+        self.status = {
+            "status": "PASS", "checkpoint": "ready_for_controlled_fill",
+            "next_action": "run_controlled_fill_gate", "exact_origin": ORIGIN,
+            "job_requisition_id": "R04871", "field_count": 6,
+            "ready_field_count": 5, "omitted_optional_count": 1,
+            "unresolved_field_count": 0, "missing_required_count": 0,
+            "personal_data_entered": False, "application_submitted": False,
+            "field_decisions": self.decisions,
+        }
+        self.metadata = {
+            "status": "PASS", "exact_origin": ORIGIN,
+            "job_requisition_id": "R04871", "workflow_stage": "my_information",
+            "field_values_read": False, "application_submitted": False,
+            "field_metadata": self.fields,
+        }
+        self.answers = {
+            key: {"value": value, "status": "verified", "scope": "application_form"}
+            for key, value in [
+                ("identity.first_name", "Yann-Emmanuel"),
+                ("identity.last_name", "BROU"),
+                ("identity.has_preferred_name", True),
+                ("contact.city", "Nanterre"),
+                ("contact.postal_code", "92000"),
+            ]
+        }
+
+    def plan(self):
+        return build_plan(self.status, self.metadata, self.answers,
+                          exact_origin=ORIGIN, job_requisition_id="R04871")
+
+    def test_five_verified_values_omit_street_and_check_readback(self):
+        plan = self.plan()
+        self.assertEqual((len(plan), sum(p.omit for p in plan)), (6, 1))
+        self.assertIsNone(plan[3].value)
+        controls = [FakeControl(False if i == 2 else "") for i in range(6)]
+        self.assertEqual(apply_plan(plan, controls), (5, 5))
+        self.assertEqual(controls[3].fills, [])
+        self.assertEqual(apply_plan(plan, controls), (0, 5))
+
+    def test_existing_conflict_blocks_all_mutations(self):
+        controls = [FakeControl(False if i == 2 else "") for i in range(6)]
+        controls[4].value = "Unknown city"
+        with self.assertRaisesRegex(ControlledFillError, "existing_field_value_conflict"):
+            apply_plan(self.plan(), controls)
+        self.assertFalse(any(control.fills for control in controls))
+
+    def test_filled_street_cannot_be_silently_ignored(self):
+        controls = [FakeControl(False if i == 2 else "") for i in range(6)]
+        controls[3].value = "Old street"
+        with self.assertRaisesRegex(ControlledFillError, "omitted_field_already_populated"):
+            apply_plan(self.plan(), controls)
+        self.assertFalse(any(control.fills for control in controls))
+
+    def test_changed_origin_or_mapping_blocks_before_values(self):
+        self.status["exact_origin"] = "https://another.wd10.myworkdayjobs.com"
+        with self.assertRaisesRegex(ControlledFillError, "checkpoint_precondition_failed"):
+            self.plan()
+        self.status["exact_origin"] = ORIGIN
+        self.decisions[0]["answer_key"] = "contact.city"
+        with self.assertRaisesRegex(ControlledFillError, "field_answer_mapping_changed"):
+            self.plan()
+        self.decisions[0]["answer_key"] = "identity.first_name"
+        self.decisions[0]["field_fingerprint"] = "wrong"
+        with self.assertRaisesRegex(ControlledFillError, "field_plan_mismatch"):
+            self.plan()
+
+    def test_no_private_reference_or_unverified_answer_is_filled(self):
+        self.decisions[0]["status"] = "ready_private"
+        with self.assertRaisesRegex(ControlledFillError, "secure_answer_resolution_required"):
+            self.plan()
+        self.decisions[0]["status"] = "ready_profile"
+        self.answers["identity.first_name"]["status"] = "unverified"
+        with self.assertRaisesRegex(ControlledFillError, "profile_answer_unverified"):
+            self.plan()
+
+    def test_wrong_type_and_extra_field_block(self):
+        self.answers["identity.has_preferred_name"]["value"] = "yes"
+        with self.assertRaisesRegex(ControlledFillError, "profile_answer_type_invalid"):
+            self.plan()
+        self.answers["identity.has_preferred_name"]["value"] = True
+        self.metadata["field_metadata"] = self.fields + [dict(self.fields[0])]
+        with self.assertRaisesRegex(ControlledFillError, "field_plan_count_changed"):
+            self.plan()
+
+    def test_failure_categories_do_not_include_values(self):
+        secret = "do-not-print-user-value"
+        self.answers["identity.first_name"]["value"] = secret
+        self.answers["identity.last_name"]["value"] = ""
+        with self.assertRaises(ControlledFillError) as result:
+            self.plan()
+        self.assertNotIn(secret, str(result.exception))
+        self.assertNotIn(secret, json.dumps(self.status))
+
+
+if __name__ == "__main__":
+    unittest.main()
