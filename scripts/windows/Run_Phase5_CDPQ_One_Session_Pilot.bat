@@ -11,9 +11,10 @@ echo Launcher version: 1
 echo ============================================================
 echo.
 echo This reusable launcher updates the Phase 5 code and runs the
-echo Workday pilot in one visible browser session. It may enter the
+echo Workday pilot in one headless browser session. It may enter the
 echo verified My Information answers, save that intermediate stage,
 echo and inventory My Experience. It never uploads a CV or submits.
+echo A CAPTCHA or verification challenge stops for headed handoff.
 echo Keep the MCP tunnel stopped.
 echo.
 
@@ -48,7 +49,7 @@ if errorlevel 1 (
 )
 
 echo [5/5] Running the controlled one-session pilot...
-"%PYTHON%" scripts\phase5_workday_cdpq_controlled_fill.py --advance-one-stage
+"%PYTHON%" scripts\phase5_workday_cdpq_controlled_fill.py --advance-one-stage --headless
 if errorlevel 1 (
   popd
   goto :pilot_failed
