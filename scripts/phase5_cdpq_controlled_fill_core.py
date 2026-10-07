@@ -3,7 +3,8 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Protocol
+from typing import Callable, Protocol
+import time
 
 
 class ControlledFillError(RuntimeError):
@@ -90,6 +91,85 @@ def match_live_metadata(
         raise ControlledFillError("live_field_metadata_changed")
     positions = {str(field["field_fingerprint"]): index for index, field in enumerate(observed)}
     return [positions[str(field["field_fingerprint"])] for field in expected]
+
+
+def wait_for_stable_metadata(
+    read_fields: Callable[[], list[dict[str, object]]],
+    *,
+    expected: list[dict[str, object]] | None = None,
+    timeout_seconds: float = 12,
+    interval_seconds: float = 0.2,
+    stable_samples: int = 3,
+    clock: Callable[[], float] = time.monotonic,
+    pause: Callable[[float], None] = time.sleep,
+) -> list[dict[str, object]]:
+    """Wait for a stable DOM definition, tolerating transient Workday renders.
+
+    The callback reads field definitions only. No form values are accessed.
+    Unknown persistent fields never qualify as the approved expected layout.
+    """
+    if timeout_seconds <= 0 or interval_seconds <= 0 or stable_samples < 2:
+        raise ValueError("invalid metadata stability configuration")
+    deadline = clock() + timeout_seconds
+    previous_signature: tuple[tuple[object, ...], ...] | None = None
+    consecutive = 0
+    while True:
+        observed = read_fields()
+        signature = tuple(
+            (item.get("field_fingerprint"), item.get("normalized_label"),
+             item.get("input_type"), item.get("required")) for item in observed
+        )
+        compatible = True
+        if expected is not None:
+            try:
+                match_live_metadata(expected, observed)
+            except ControlledFillError:
+                compatible = False
+        consecutive = consecutive + 1 if compatible and signature == previous_signature else (1 if compatible else 0)
+        if consecutive >= stable_samples:
+            return observed
+        if clock() >= deadline:
+            raise ControlledFillError("stable_field_metadata_not_observed")
+        previous_signature = signature
+        pause(interval_seconds)
+
+
+def approved_conditional_preferred_name(
+    expected: list[dict[str, object]],
+    observed: list[dict[str, object]],
+    candidate_answers: dict[str, object],
+) -> PlannedField | None:
+    """Resolve the one known Workday field revealed by preferred-name consent."""
+    known = {str(field.get("field_fingerprint")): field for field in expected}
+    current = {str(field.get("field_fingerprint")): field for field in observed}
+    if len(known) != len(expected) or len(current) != len(observed):
+        raise ControlledFillError("dynamic_field_layout_ambiguous")
+    if not set(known).issubset(current):
+        raise ControlledFillError("previous_field_disappeared")
+    if any(
+        old.get("normalized_label") != current[key].get("normalized_label")
+        or old.get("input_type") != current[key].get("input_type")
+        or old.get("required") != current[key].get("required")
+        for key, old in known.items()
+    ):
+        raise ControlledFillError("previous_field_semantics_changed")
+    additions = [field for field in observed if str(field.get("field_fingerprint")) not in known]
+    if not additions:
+        return None
+    if len(additions) != 1:
+        raise ControlledFillError("dynamic_field_layout_ambiguous")
+    field = additions[0]
+    if field.get("normalized_label") not in {
+        "preferred_name", "preferred_first_name", "preferred_given_name",
+    } or field.get("input_type") != "text":
+        raise ControlledFillError("dynamic_field_needs_classification")
+    answer = candidate_answers.get("identity.preferred_name")
+    if not isinstance(answer, dict) or answer.get("status") != "verified" or answer.get("scope") != "application_form":
+        raise ControlledFillError("preferred_name_unverified")
+    value = answer.get("value")
+    if not isinstance(value, str) or not value.strip() or len(value) > 100:
+        raise ControlledFillError("preferred_name_invalid")
+    return PlannedField(str(field["field_fingerprint"]), "identity.preferred_name", "text", value)
 
 
 def build_plan(
