@@ -13,6 +13,57 @@ class ControlledFillError(RuntimeError):
     """An intentionally short, non-secret failure category."""
 
 
+def require_safe_fill_retry(
+    previous: dict[str, object], *, exact_origin: str, job_requisition_id: str
+) -> None:
+    """Allow a fresh fill only when the prior report proves no action was attempted."""
+    if (previous.get("exact_origin") != exact_origin
+            or previous.get("job_requisition_id") != job_requisition_id):
+        raise ControlledFillError("previous_pilot_binding_mismatch")
+    if previous.get("continue_clicked") is not False:
+        raise ControlledFillError("continue_attempt_requires_reconciliation")
+    if (previous.get("personal_data_entered") is not False
+            or previous.get("fields_changed") != 0):
+        raise ControlledFillError("fill_attempt_requires_reconciliation")
+
+
+def summarize_ambiguous_fill_report(report: dict[str, object]) -> dict[str, object]:
+    """Return fixed categories and safe counters from an existing report."""
+    def flag(name: str) -> bool | str:
+        value = report.get(name)
+        return value if type(value) is bool else "unknown"
+
+    verified = report.get("fields_verified")
+    verified_count = verified if type(verified) is int and 0 <= verified <= 100 else "unknown"
+    changed = report.get("fields_changed")
+    changed_count = changed if type(changed) is int and 0 <= changed <= 100 else "unknown"
+    attempted = flag("personal_data_entered")
+    continued = flag("continue_clicked")
+    status = report.get("status")
+    failure = report.get("failure_category")
+    stage = report.get("workflow_stage")
+    step = report.get("failure_step")
+    return {
+        "status": status if isinstance(status, str) and status in {"PASS", "FAIL"} else "unknown",
+        "failure_category": "browser_error" if failure == "Error" else
+            "known_controlled_failure" if isinstance(failure, str) and failure in {
+                "live_field_metadata_changed", "stable_field_metadata_not_observed"
+            } else "unknown",
+        "failure_step": step if isinstance(step, str) and step in SAFE_FAILURE_STEPS else "unknown",
+        "workflow_stage": stage if isinstance(stage, str) and stage in {
+            "my_information", "my_experience", "not_observed"
+        } else "unknown",
+        "browser_headless": flag("browser_headless"),
+        "browser_page_closed_on_failure": flag("browser_page_closed_on_failure"),
+        "personal_data_entered_checkpoint": attempted,
+        "fields_changed_confirmed_count": changed_count,
+        "fields_verified_count": verified_count,
+        "continue_attempt_checkpoint": continued,
+        "mutation_outcome": "unknown" if attempted is not False or changed_count != 0
+            or continued is not False else "no_write_checkpoint",
+    }
+
+
 SAFE_FAILURE_STEPS = frozenset({
     "browser_launch", "job_entry", "sign_in_navigation", "credential_handoff",
     "sign_in_submit", "my_information_wait", "field_inventory", "field_binding",

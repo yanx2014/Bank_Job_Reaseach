@@ -20,6 +20,7 @@ try:
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
         metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
         approved_phone_layout, mark_step, record_failure, runner_mode,
+        require_safe_fill_retry, summarize_ambiguous_fill_report,
     )
     from .phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from .phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -34,6 +35,7 @@ except ImportError:
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
         metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
         approved_phone_layout, mark_step, record_failure, runner_mode,
+        require_safe_fill_retry, summarize_ambiguous_fill_report,
     )
     from phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -252,11 +254,15 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
                 or diagnostic.get("application_submitted") is not False
             ):
                 raise ControlledFillError("compatible_diagnostic_required")
-            previous_path = repo_root / "runtime" / ONE_SESSION_REPORT_NAME
-            if previous_path.is_file():
-                previous = _load_json(previous_path)
-                if previous.get("continue_clicked") is True:
-                    raise ControlledFillError("continue_attempt_requires_reconciliation")
+        previous_path = repo_root / "runtime" / (
+            ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
+        )
+        if previous_path.is_file():
+            previous = _load_json(previous_path)
+            require_safe_fill_retry(
+                previous, exact_origin=pilot.exact_origin,
+                job_requisition_id=pilot.job_requisition_id,
+            )
     database = WorkflowDatabase(repo_root / "runtime" / "ats_automation.db")
     database.initialize()
     account = database.get_account("workday:cdpq")
@@ -500,6 +506,15 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
 
 
 def main() -> int:
+    if sys.argv[1:] == ["--reconcile-report"]:
+        try:
+            existing = _load_json(Path(__file__).resolve().parents[1] / "runtime" /
+                                  ONE_SESSION_REPORT_NAME)
+        except ControlledFillError as exc:
+            print(f"FAILED: {exc}")
+            return 1
+        print(json.dumps(summarize_ambiguous_fill_report(existing), sort_keys=True))
+        return 0
     try:
         inspect_only, advance_one_stage, headless_advance = runner_mode(sys.argv[1:])
     except ControlledFillError:

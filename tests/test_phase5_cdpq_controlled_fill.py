@@ -3,11 +3,15 @@ from __future__ import annotations
 import json
 import hashlib
 import unittest
+from contextlib import redirect_stdout
+from io import StringIO
+from unittest.mock import patch
 
 from scripts.phase5_cdpq_controlled_fill_core import (
     ControlledFillError, apply_plan, build_plan, match_live_metadata,
     metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
     approved_phone_layout, mark_step, record_failure, runner_mode,
+    require_safe_fill_retry, summarize_ambiguous_fill_report,
 )
 
 
@@ -358,6 +362,58 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
         self.assertEqual(runner_mode(["--inspect-fields"]), (True, False, True))
         with self.assertRaisesRegex(ControlledFillError, "unsupported_mode"):
             runner_mode(["--headed"])
+
+    def test_prior_ambiguous_fill_blocks_another_attempt(self):
+        previous = {
+            "exact_origin": ORIGIN, "job_requisition_id": "R04871",
+            "continue_clicked": False, "personal_data_entered": False,
+            "fields_changed": 0,
+        }
+        def check(report):
+            require_safe_fill_retry(
+                report, exact_origin=ORIGIN, job_requisition_id="R04871"
+            )
+        check(previous)
+        for changes in (
+            {"personal_data_entered": True, "fields_changed": "unknown_after_failure"},
+            {"personal_data_entered": True, "fields_changed": 0},
+            {"personal_data_entered": False, "fields_changed": 1},
+            {"personal_data_entered": False, "fields_changed": "unknown_after_failure"},
+            {"personal_data_entered": None},
+        ):
+            with self.subTest(changes=changes), self.assertRaisesRegex(
+                ControlledFillError, "fill_attempt_requires_reconciliation"
+            ):
+                check(previous | changes)
+        with self.assertRaisesRegex(ControlledFillError, "continue_attempt_requires_reconciliation"):
+            check(previous | {"continue_clicked": True})
+        with self.assertRaisesRegex(ControlledFillError, "previous_pilot_binding_mismatch"):
+            check(previous | {"job_requisition_id": "different"})
+
+    def test_reconcile_report_cannot_run_live_or_emit_values(self):
+        from scripts import phase5_workday_cdpq_controlled_fill as runner
+
+        secret = "private-form-value-must-not-appear"
+        report = {
+            "status": "FAIL", "failure_category": secret,
+            "failure_step": secret, "workflow_stage": "my_information",
+            "browser_headless": False, "personal_data_entered": True,
+            "fields_changed": "unknown_after_failure", "fields_verified": 0,
+            "continue_clicked": False, "new_field_metadata": [{"value": secret}],
+        }
+        summary = summarize_ambiguous_fill_report(report)
+        self.assertEqual(summary["mutation_outcome"], "unknown")
+        self.assertNotIn(secret, json.dumps(summary))
+        output = StringIO()
+        with patch.object(runner, "_load_json", return_value=report), \
+                patch.object(runner, "run_gate") as live_runner, \
+                patch.object(runner, "_write_safe_report") as report_writer, \
+                patch.object(runner.sys, "argv", ["runner", "--reconcile-report"]), \
+                redirect_stdout(output):
+            self.assertEqual(runner.main(), 0)
+        live_runner.assert_not_called()
+        report_writer.assert_not_called()
+        self.assertNotIn(secret, output.getvalue())
 
 
 if __name__ == "__main__":
