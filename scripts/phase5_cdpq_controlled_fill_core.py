@@ -140,6 +140,11 @@ def record_failure(report: dict[str, object], exc: Exception, page: object | Non
     )
     cause = exc.__cause__
     if cause is not None:
+        report["failure_cause_type"] = (
+            type(cause).__name__ if re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,79}",
+                                                  type(cause).__name__)
+            else "unexpected_exception"
+        )
         if isinstance(cause, ControlledFillError) and str(cause) in SAFE_CAUSE_CODES:
             report["failure_cause_category"] = str(cause)
         else:
@@ -147,6 +152,19 @@ def record_failure(report: dict[str, object], exc: Exception, page: object | Non
             report["failure_cause_category"] = next(
                 (category for marker, category in SAFE_BROWSER_CAUSES
                  if marker in message),
+                "unclassified_browser_error",
+            )
+        root = cause.__cause__
+        if root is not None:
+            report["failure_root_type"] = (
+                type(root).__name__ if re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,79}",
+                                                   type(root).__name__)
+                else "unexpected_exception"
+            )
+            root_message = str(root).casefold()
+            report["failure_root_category"] = next(
+                (category for marker, category in SAFE_BROWSER_CAUSES
+                 if marker in root_message),
                 "unclassified_browser_error",
             )
     try:
@@ -157,7 +175,8 @@ def record_failure(report: dict[str, object], exc: Exception, page: object | Non
 
 SAFE_CAUSE_CODES = frozenset({
     "live_field_identity_changed", "live_field_count_changed",
-    "profile_answer_type_invalid",
+    "profile_answer_type_invalid", "keyboard_entry_failed",
+    "playwright_fill_failed",
 })
 SAFE_BROWSER_CAUSES = (
     ("target page, context or browser has been closed", "target_closed"),
