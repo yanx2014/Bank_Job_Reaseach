@@ -1,0 +1,1 @@
+schema_version,search_run_id,search_profile_version,search_mode,query_text,target_market,market_priority,filters_json,started_at,completed_at,last_result_rank,boundary_detected,boundary_detected_at_rank,boundary_message_variant,run_status
