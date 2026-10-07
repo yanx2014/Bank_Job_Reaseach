@@ -7,7 +7,7 @@ import unittest
 from scripts.phase5_cdpq_controlled_fill_core import (
     ControlledFillError, apply_plan, build_plan, match_live_metadata,
     metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
-    approved_phone_layout, mark_step, record_failure,
+    approved_phone_layout, mark_step, record_failure, runner_mode,
 )
 
 
@@ -25,6 +25,23 @@ class FakeControl:
     def fill(self, value):
         self.fills.append(value)
         self.value = value
+
+
+class FailingControl(FakeControl):
+    def __init__(self, value, *, fail_read=False, fail_fill=False):
+        super().__init__(value)
+        self.fail_read = fail_read
+        self.fail_fill = fail_fill
+
+    def read(self):
+        if self.fail_read:
+            raise RuntimeError("private value and browser URL must not appear")
+        return super().read()
+
+    def fill(self, value):
+        if self.fail_fill:
+            raise RuntimeError("private value and browser URL must not appear")
+        super().fill(value)
 
 
 class Phase5CdpqControlledFillTests(unittest.TestCase):
@@ -93,6 +110,25 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
         controls[4].value = "Unknown city"
         with self.assertRaisesRegex(ControlledFillError, "existing_field_value_conflict"):
             apply_plan(self.plan(), controls)
+        self.assertFalse(any(control.fills for control in controls))
+
+    def test_preflight_browser_error_leaves_no_mutation_checkpoint(self):
+        controls = [FakeControl(False if i == 2 else "") for i in range(6)]
+        controls[4] = FailingControl("", fail_read=True)
+        checkpoints = []
+        with self.assertRaisesRegex(ControlledFillError, "field_preflight_read_failed") as result:
+            apply_plan(self.plan(), controls, before_mutation=lambda: checkpoints.append("write"))
+        self.assertEqual(checkpoints, [])
+        self.assertFalse(any(control.fills for control in controls))
+        self.assertNotIn("private value", str(result.exception))
+
+    def test_mutation_checkpoint_precedes_uncertain_browser_fill(self):
+        controls = [FakeControl(False if i == 2 else "") for i in range(6)]
+        controls[0] = FailingControl("", fail_fill=True)
+        checkpoints = []
+        with self.assertRaisesRegex(ControlledFillError, "field_mutation_result_unknown"):
+            apply_plan(self.plan(), controls, before_mutation=lambda: checkpoints.append("write"))
+        self.assertEqual(checkpoints, ["write"])
         self.assertFalse(any(control.fills for control in controls))
 
     def test_filled_street_cannot_be_silently_ignored(self):
@@ -315,6 +351,13 @@ class Phase5CdpqControlledFillTests(unittest.TestCase):
         })
         with self.assertRaisesRegex(ValueError, "unknown_failure_step"):
             mark_step(report, "secret-form-value-or-url")
+
+    def test_old_and_new_one_session_launchers_both_run_headless(self):
+        self.assertEqual(runner_mode(["--advance-one-stage"]), (False, True, True))
+        self.assertEqual(runner_mode(["--advance-one-stage", "--headless"]), (False, True, True))
+        self.assertEqual(runner_mode(["--inspect-fields"]), (True, False, True))
+        with self.assertRaisesRegex(ControlledFillError, "unsupported_mode"):
+            runner_mode(["--headed"])
 
 
 if __name__ == "__main__":
