@@ -1,0 +1,110 @@
+from __future__ import annotations
+
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from scripts.phase5_workday_cdpq_field_metadata_inventory import (
+    FieldMetadataInventoryGateError,
+    _load_inventory_precondition,
+    _normalize_field_metadata,
+)
+
+
+ORIGIN = "https://cdpq.wd10.myworkdayjobs.com"
+
+
+class WorkdayCdpqFieldMetadataInventoryTests(unittest.TestCase):
+    def test_requires_passed_secret_free_authenticated_inventory(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "inventory.json"
+            payload = {
+                "status": "PASS",
+                "exact_origin": ORIGIN,
+                "job_requisition_id": "R04871",
+                "workflow_stage": "my_information",
+                "field_inventory": {"text_inputs": 5, "checkboxes": 1},
+                "personal_data_entered": False,
+                "resume_uploaded": False,
+                "application_submitted": False,
+            }
+            path.write_text(json.dumps(payload), encoding="utf-8")
+            loaded = _load_inventory_precondition(
+                path,
+                exact_origin=ORIGIN,
+                job_requisition_id="R04871",
+            )
+            self.assertEqual(loaded["workflow_stage"], "my_information")
+
+            payload["personal_data_entered"] = True
+            path.write_text(json.dumps(payload), encoding="utf-8")
+            with self.assertRaisesRegex(
+                FieldMetadataInventoryGateError,
+                "authenticated_inventory_precondition_failed",
+            ):
+                _load_inventory_precondition(
+                    path,
+                    exact_origin=ORIGIN,
+                    job_requisition_id="R04871",
+                )
+
+    def test_metadata_is_stable_and_never_returns_field_values(self):
+        fields = _normalize_field_metadata(
+            [
+                {
+                    "label": " First   Name ",
+                    "input_type": "text",
+                    "required": True,
+                    "autocomplete": "given-name",
+                    "value": "must-not-be-returned",
+                },
+                {
+                    "label": "I have a preferred name",
+                    "input_type": "checkbox",
+                    "required": False,
+                    "value": True,
+                },
+            ],
+            exact_origin=ORIGIN,
+        )
+
+        self.assertEqual(fields[0]["normalized_label"], "first_name")
+        self.assertEqual(fields[0]["autocomplete"], "given-name")
+        self.assertEqual(fields[1]["input_type"], "checkbox")
+        serialized = json.dumps(fields)
+        self.assertNotIn("must-not-be-returned", serialized)
+        self.assertNotIn('"value"', serialized)
+        self.assertEqual(
+            fields,
+            _normalize_field_metadata(
+                [
+                    {
+                        "label": " First   Name ",
+                        "input_type": "text",
+                        "required": True,
+                        "autocomplete": "given-name",
+                    },
+                    {
+                        "label": "I have a preferred name",
+                        "input_type": "checkbox",
+                        "required": False,
+                    },
+                ],
+                exact_origin=ORIGIN,
+            ),
+        )
+
+    def test_password_field_fails_closed(self):
+        with self.assertRaisesRegex(
+            FieldMetadataInventoryGateError,
+            "secret_bearing_field_unexpected",
+        ):
+            _normalize_field_metadata(
+                [{"label": "Password", "input_type": "password"}],
+                exact_origin=ORIGIN,
+            )
+
+
+if __name__ == "__main__":
+    unittest.main()
