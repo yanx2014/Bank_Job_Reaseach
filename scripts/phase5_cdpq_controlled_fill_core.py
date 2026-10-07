@@ -13,6 +13,35 @@ class ControlledFillError(RuntimeError):
     """An intentionally short, non-secret failure category."""
 
 
+SAFE_FAILURE_STEPS = frozenset({
+    "browser_launch", "job_entry", "sign_in_navigation", "credential_handoff",
+    "sign_in_submit", "my_information_wait", "field_inventory", "field_binding",
+    "field_readback_and_fill", "post_fill_validation", "preferred_name",
+    "continue_click", "my_experience_wait", "my_experience_inventory", "browser_close",
+})
+
+
+def mark_step(report: dict[str, object], step: str) -> None:
+    """Record a fixed, non-secret operation name before interacting with a page."""
+    if step not in SAFE_FAILURE_STEPS:
+        raise ValueError("unknown_failure_step")
+    report["failure_step"] = step
+
+
+def record_failure(report: dict[str, object], exc: Exception, page: object | None) -> None:
+    """Never serialize an exception message, browser URL, or form value."""
+    name = type(exc).__name__
+    report["failure_category"] = (
+        str(exc) if isinstance(exc, ControlledFillError)
+        else name if re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,79}", name)
+        else "unexpected_exception"
+    )
+    try:
+        report["browser_page_closed_on_failure"] = bool(page.is_closed()) if page is not None else None
+    except Exception:
+        report["browser_page_closed_on_failure"] = None
+
+
 EXPECTED_BINDINGS = {
     "given_name_s": "identity.first_name",
     "family_name": "identity.last_name",
