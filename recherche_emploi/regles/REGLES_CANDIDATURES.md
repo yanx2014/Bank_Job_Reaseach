@@ -1,54 +1,112 @@
 # Règles canoniques — recherche et candidature aux offres
 
-Validation : 2 octobre 2026  
-Propriétaire : Yann-Emmanuel BROU
+**Validation :** 7 octobre 2026  
+**Propriétaire :** Yann-Emmanuel BROU  
+**Configuration exécutable :** `recherche_emploi/config/linkedin_search_criteria.yaml`
 
-## Cible
+## Recherche LinkedIn
 
-- Contrat : **CDI uniquement**.
-- Localisation : **Île-de-France uniquement**.
-- Niveau : junior, jeune diplômé ou expérience compatible.
-- Domaines : data, risques, opérations, paiements, reporting, transformation métier–IT et audit pertinent.
-- Groupes suivis : BNP Paribas, Groupe BPCE / Natixis, Groupe Crédit Agricole, Société Générale et Crédit Mutuel Arkéa.
+Requête commune :
 
-## Cinq portes obligatoires
+```text
+analyst secteur services bancaires banque d'investissement services financiers entreprises de 501 employés ou plus
+```
 
-Une offre est retenue seulement si elle franchit toutes les portes :
+Filtres communs : `Le mois passé`, `Premier emploi`, `Temps plein` et `Contrat`.
 
-1. offre officielle active, publiée ou republiée depuis 14 jours maximum ;
-2. localisation en Île-de-France ;
-3. missions appartenant réellement aux domaines cibles ;
-4. niveau compatible ;
-5. aucune compétence indispensable absente.
+- Candidature simplifiée : ajouter le filtre `Candidature simplifiée`.
+- Candidature classique : utiliser les mêmes éléments sans ce filtre.
 
-Un CDD, stage ou contrat d'alternance est rejeté. Une compétence seulement souhaitée n'entraîne pas automatiquement le rejet mais doit être signalée.
+Ordre obligatoire : New York, Londres, Suisse, Île-de-France. Terminer les offres
+pertinentes d'une zone avant de passer à la suivante.
 
-## Classement
+La phrase LinkedIn indiquant que les résultats suivants peuvent ne plus correspondre
+exactement à la recherche marque la fin du marché courant. Ne pas analyser,
+enregistrer ou traiter les offres suivantes. Enregistrer seulement la frontière dans
+`search_runs.csv`, puis passer à la zone suivante.
 
-Après qualification, classer avec le **Problem Exposure Score** : incidents, processus inefficaces, pertes ou risques financiers, contraintes réglementaires, qualité et traçabilité des données, interactions IT–métier, transformation, contrôles et reporting critiques.
+## Qualification
 
-## Workflow
+- compatibilité faible : enregistrer le rejet, ne pas candidater, ne pas inviter le
+  recruteur, masquer l'offre ;
+- compatibilité moyenne ou élevée : appliquer toutes les portes obligatoires ;
+- compatibilité absente ou ambiguë : appliquer la qualification détaillée sans
+  inventer de score.
 
-1. Récupérer l'offre sur le site carrière officiel.
-2. Archiver l'URL, la référence, l'entité, la date, le contrat et la localisation.
-3. Appliquer les cinq portes.
-4. Documenter verdict, preuves, écarts et Problem Exposure Score.
-5. Détecter la langue de l'offre.
-6. Pour toute candidature simplifiée LinkedIn ou candidature ATS, vérifier que le document à joindre correspond à la dernière version mise à jour sur LinkedIn dans cette langue, conformément à `REGLES_CV.md`.
-7. Si la version LinkedIn et le fichier canonique diffèrent, synchroniser d'abord la référence canonique avec la version LinkedIn validée. Si la correspondance ne peut pas être prouvée, bloquer la candidature avant envoi.
-8. Joindre exclusivement le document canonique synchronisé : le CV `cv/pdf/CV_Yann-Emmanuel_BROU.pdf` en français ou le Resume `cv/pdf/Resume_Yann-Emmanuel_BROU.pdf` en anglais, sans adaptation à l'offre.
-9. Rédiger le message de motivation dans la langue de l'offre.
-10. Rédiger la lettre dans la langue de l'offre seulement lorsqu'elle est demandée ou utile.
-11. Contrôler ensemble offre, document canonique synchronisé, message et lettre.
-12. Conserver le dossier sous `candidatures/[groupe]/[reference]/`.
-13. Enregistrer le statut, la prochaine action et l'empreinte SHA-256 du document effectivement envoyé.
+Une offre est retenue seulement si elle respecte toutes les conditions :
 
-## Sources
+1. offre officielle active dans la partie exacte des résultats ;
+2. publication au cours du mois écoulé ;
+3. New York, Londres, Suisse ou Île-de-France selon le run actif ;
+4. Temps plein ou Contrat ;
+5. niveau Premier emploi compatible ;
+6. entreprise d'au moins 501 employés ;
+7. secteur Services financiers, Services bancaires ou Banque d'investissement ;
+8. entreprise hors conseil et services technologiques ;
+9. absence de stage et d'alternance ;
+10. au moins deux compétences vérifiées ;
+11. expérience obligatoire satisfaite lorsqu'elle est indiquée ;
+12. langue obligatoire maîtrisée ;
+13. autorisation de travail ou sponsoring compatible ;
+14. maximum deux candidatures confirmées par entité juridique ;
+15. aucune offre ou candidature déjà enregistrée.
 
-- site carrière officiel pour l'offre et son statut ;
-- LinkedIn pour la dernière version du CV français ou du Resume anglais ;
-- fichier canonique synchronisé correspondant à la langue et preuves validées pour toute affirmation sur Yann-Emmanuel.
+Une valeur indispensable inconnue produit une revue ou un blocage. Elle n'est jamais
+inventée.
 
-## Séparation
+## Déduplication et suivi
 
-Ces règles ne gouvernent pas la campagne de prospection directe. Les contacts, emails, messages LinkedIn, relances et quotas de campagne restent dans leur architecture propre. Lorsqu'un CV est joint, sa langue doit toujours correspondre à celle de l'offre ou du message.
+Avant toute analyse, calculer la clé définie dans
+`config/job_tracking_contract.json` et exécuter le contrôle de
+`scripts/job_tracking.py`. Le registre historique reste consulté en lecture.
+
+- une offre refusée exacte est conservée pour empêcher une nouvelle analyse ;
+- une offre déjà soumise est bloquée par `BLOCK_ALREADY_SUBMITTED` ;
+- une candidature inachevée reprend le checkpoint existant ;
+- une soumission ambiguë interdit toute nouvelle tentative automatique ;
+- une offre sous la frontière LinkedIn n'est pas créée dans `job_offers.csv`.
+
+Les règles complètes de collecte figurent dans
+`docs/JOB_TRACKING_COLLECTION_RULES.md`.
+
+## Documents
+
+1. Détecter la langue originale de l'offre.
+2. Vérifier avant chaque candidature la dernière version du CV/Resume sur LinkedIn.
+3. Exiger la concordance SHA-256 avec le fichier canonique.
+4. Utiliser `cv/pdf/CV_Yann-Emmanuel_BROU.pdf` en français ou
+   `cv/pdf/Resume_Yann-Emmanuel_BROU.pdf` en anglais.
+5. Bloquer si la concordance ne peut pas être prouvée.
+6. Rédiger le message et la lettre dans la langue de l'offre.
+7. Générer une lettre seulement lorsqu'elle est demandée ou utile.
+
+## Compte ATS et formulaire
+
+Chercher d'abord un Login exact-origin dans 1Password. S'il manque, effectuer le
+contrôle de récupération approuvé. Réinitialiser le compte existant ou créer un
+nouveau compte seulement lorsque l'absence est suffisamment établie. Utiliser la
+boîte Outlook approuvée pour les vérifications.
+
+Chaque saisie doit être relue dans le navigateur. CAPTCHA, MFA, contrôle ambigu,
+valeur obligatoire inconnue ou origine inattendue préservent le checkpoint et
+bloquent le retry automatique.
+
+## Soumission et suite
+
+Une candidature devient `SUBMITTED` et `is_applied=true` uniquement après une
+confirmation technique explicite. Sans confirmation, utiliser
+`SUBMISSION_UNKNOWN`, interdire le retry et effectuer une réconciliation en lecture
+seule.
+
+Après confirmation :
+
+1. enregistrer la candidature et l'événement ;
+2. envoyer l'invitation personnalisée seulement si le recruteur exact est identifié ;
+3. masquer l'offre LinkedIn afin qu'elle ne soit plus recommandée.
+
+## Sécurité
+
+Les CSV et GitHub ne doivent jamais contenir de mot de passe, token, cookie, code,
+lien de reset ou de vérification, corps d'email ou donnée de session. Les identifiants
+restent dans 1Password. Les réponses personnelles réutilisables restent dans le
+stockage privé prévu pour la Phase 6.
