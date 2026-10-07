@@ -19,7 +19,7 @@ try:
     from .phase5_cdpq_controlled_fill_core import (
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
         metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
-        approved_phone_layout,
+        approved_phone_layout, mark_step, record_failure,
     )
     from .phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from .phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -33,7 +33,7 @@ except ImportError:
     from phase5_cdpq_controlled_fill_core import (
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
         metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
-        approved_phone_layout,
+        approved_phone_layout, mark_step, record_failure,
     )
     from phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -160,7 +160,9 @@ def _advance_to_my_experience(page, main, exact_origin: str,
     report["continue_clicked"] = True
     report["failure_category"] = "continue_result_unknown"
     checkpoint()
+    mark_step(report, "continue_click")
     controls[0].click()
+    mark_step(report, "my_experience_wait")
     deadline = time.monotonic() + WAIT_SECONDS
     challenge_deadline = None
     while True:
@@ -190,6 +192,7 @@ def _advance_to_my_experience(page, main, exact_origin: str,
     )):
         raise ControlledFillError("unexpected_final_submit_on_my_experience")
     report["workflow_stage"] = "my_experience"
+    mark_step(report, "my_experience_inventory")
     report["next_stage_field_inventory"] = _safe_field_inventory(main)
     report["next_stage_field_metadata"] = wait_for_stable_metadata(
         lambda: _safe_field_metadata(main, exact_origin=exact_origin),
@@ -280,30 +283,40 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         "conditional_fields_resolved": 0, "next_stage_field_inventory": {},
         "next_stage_field_metadata": [],
         "next_action": "manual_review", "failure_category": "",
+        "failure_step": "browser_launch", "browser_page_closed_on_failure": None,
+        "browser_close_failed": False,
     }
     report_path = repo_root / "runtime" / (
         DRIFT_REPORT_NAME if inspect_only else
         ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
     )
-    runtime = PlaywrightRuntime.launch(
-        user_data_dir=repo_root / "runtime" / "workday-cdpq-account-discovery-profile",
-        headless=headless, timeout_ms=30000,
-    )
+    runtime = None
+    page = None
+    main = None
     try:
+        runtime = PlaywrightRuntime.launch(
+            user_data_dir=repo_root / "runtime" / "workday-cdpq-account-discovery-profile",
+            headless=headless, timeout_ms=30000,
+        )
         page = runtime.active_native_page()
+        mark_step(report, "job_entry")
         _open_create_account_page(page, pilot, {})
         main = page.get_by_role("main")
         if main.count() != 1 or not main.is_visible():
             raise ControlledFillError("application_main_changed")
+        mark_step(report, "sign_in_navigation")
         _unique_interactive(main, ("Sign In", "Se connecter"),
                             missing_category="sign_in_missing",
                             ambiguous_category="sign_in_ambiguous").click()
         main.get_by_role("heading", name=re.compile(r"^(Sign In|Se connecter)$", re.IGNORECASE)).wait_for(state="visible")
         assert_exact_origin(page.url, pilot.exact_origin)
+        mark_step(report, "credential_handoff")
         injector.inject(lookup.credential_alias, WorkdaySignInSink(page, pilot.exact_origin))
+        mark_step(report, "sign_in_submit")
         _unique_interactive(main, ("Sign In", "Se connecter"),
                             missing_category="sign_in_submit_missing",
                             ambiguous_category="sign_in_submit_ambiguous").click()
+        mark_step(report, "my_information_wait")
         deadline = time.monotonic() + WAIT_SECONDS
         challenge_deadline = None
         while True:
@@ -330,6 +343,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
                 raise ControlledFillError("my_information_stage_not_observed")
             time.sleep(1)
 
+        mark_step(report, "field_inventory")
         _require_stage(page, main, pilot.exact_origin)
         expected = metadata["field_metadata"]
         observed = _safe_field_metadata(main, exact_origin=pilot.exact_origin)
@@ -379,6 +393,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
             plan = plan + additions
             report["field_count"] = len(plan)
             report["optional_fields_omitted"] = sum(item.omit for item in plan)
+        mark_step(report, "field_binding")
         match_live_metadata(approved_layout, observed)
         live_fields = _visible_fields(main)
         observed_again = current_metadata()
@@ -392,9 +407,11 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
         # report cannot falsely claim that no personal information was entered.
         report["personal_data_entered"] = True
         _write_safe_report(report_path, report)
+        mark_step(report, "field_readback_and_fill")
         changed, verified = apply_plan(plan, controls)
         report["fields_changed"] = changed
         report["fields_verified"] = verified
+        mark_step(report, "post_fill_validation")
         _require_stage(page, main, pilot.exact_origin)
         if _challenge_present(page):
             if headless:
@@ -416,6 +433,7 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
                 report["next_action"] = "classify_new_fields"
                 return report
         if advance_one_stage:
+            mark_step(report, "preferred_name")
             conditional = approved_conditional_preferred_name(approved_layout, after, answers)
             if conditional is not None:
                 live_fields = _visible_fields(main)
@@ -460,11 +478,19 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
                     report["next_action"] = "classify_new_fields_before_retry"
             except Exception:
                 pass
-        report["failure_category"] = str(exc) if isinstance(exc, ControlledFillError) else type(exc).__name__
+        record_failure(report, exc, page)
         raise
     finally:
         try:
-            runtime.close()
+            if runtime is not None:
+                try:
+                    runtime.close()
+                except Exception as close_exc:
+                    report["browser_close_failed"] = True
+                    if not report["failure_category"]:
+                        mark_step(report, "browser_close")
+                        record_failure(report, close_exc, page)
+                        raise
         finally:
             _write_safe_report(report_path, report)
 
@@ -504,6 +530,18 @@ def main() -> int:
                           headless=headless_advance)
     except Exception as exc:
         print(f"FAILED: {type(exc).__name__}")
+        safe_path = Path(__file__).resolve().parents[1] / "runtime" / (
+            DRIFT_REPORT_NAME if inspect_only else
+            ONE_SESSION_REPORT_NAME if advance_one_stage else REPORT_NAME
+        )
+        try:
+            safe = _load_json(safe_path)
+            print(f"Failure step: {safe.get('failure_step', 'unknown')}")
+            print(f"Browser page closed on failure: {safe.get('browser_page_closed_on_failure')}")
+            print(f"Personal data may have been entered: {safe.get('personal_data_entered')}")
+            print(f"Continue may have been clicked: {safe.get('continue_clicked')}")
+        except ControlledFillError:
+            pass
         if isinstance(exc, ControlledFillError):
             print(f"Failure category: {exc}")
             if str(exc) in {"stable_field_metadata_not_observed", "live_field_metadata_changed"}:
