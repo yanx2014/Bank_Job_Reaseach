@@ -53,3 +53,18 @@ of safe field definitions for the next implementation step.
 
 The current pilot is one verified slice of that runner. Its browser progress
 is not evidence that the complete application workflow is ready for production.
+
+## CDPQ ambiguous-run reconciliation (2026-10-07)
+
+The prior one-session report failed on `my_information` before any confirmed
+readback (`fields_verified=0`, `fields_changed=unknown_after_failure`). Its
+`personal_data_entered=true` was a pre-write checkpoint, not proof of a write;
+`continue_clicked=false` excludes an attempted stage advance in that run.
+
+A separate headed, read-only observation of the authenticated form found 11
+approved controls: 0 currently match approved answers, 7 are empty, and 4
+omitted optional controls are empty. No conflicting or populated omitted
+controls were observed. The diagnostic entered no application data, uploaded
+nothing, clicked no Continue, and did not submit. This describes only the
+current form state; it cannot prove what the failed session did or authorize
+a retry. The pilot remains locked for manual review before any new fill.

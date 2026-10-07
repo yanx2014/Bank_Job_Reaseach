@@ -1,0 +1,272 @@
+"""Observe the ambiguous CDPQ fill without changing application fields or stages."""
+
+from __future__ import annotations
+
+import json
+import re
+import sqlite3
+import sys
+import time
+from datetime import UTC, datetime
+from pathlib import Path
+
+from ats_automation.auth import AuthPolicy, CredentialLookupStatus, OnePasswordCliInjector
+from ats_automation.browser.playwright_runtime import PlaywrightRuntime
+from ats_automation.enums import AccountState
+
+try:
+    from .phase5_cdpq_controlled_fill_core import (
+        ControlledFillError, approved_conditional_preferred_name,
+        approved_phone_layout, build_plan, match_live_metadata,
+        wait_for_stable_metadata,
+    )
+    from .phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
+    from .phase5_workday_cdpq_account_resolution import _open_create_account_page
+    from .phase5_workday_cdpq_authenticated_inventory import (
+        CHALLENGE_WAIT_SECONDS, SIGN_IN_FAILURE_MARKERS, WAIT_SECONDS,
+    )
+    from .phase5_workday_cdpq_controlled_fill import _LiveControl, _require_stage
+    from .phase5_workday_cdpq_field_metadata_inventory import _safe_field_metadata
+    from .phase5_workday_cdpq_verification_resend import (
+        WorkdaySignInSink, _challenge_present, _unique_interactive,
+    )
+except ImportError:
+    from phase5_cdpq_controlled_fill_core import (
+        ControlledFillError, approved_conditional_preferred_name,
+        approved_phone_layout, build_plan, match_live_metadata,
+        wait_for_stable_metadata,
+    )
+    from phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
+    from phase5_workday_cdpq_account_resolution import _open_create_account_page
+    from phase5_workday_cdpq_authenticated_inventory import (
+        CHALLENGE_WAIT_SECONDS, SIGN_IN_FAILURE_MARKERS, WAIT_SECONDS,
+    )
+    from phase5_workday_cdpq_controlled_fill import _LiveControl, _require_stage
+    from phase5_workday_cdpq_field_metadata_inventory import _safe_field_metadata
+    from phase5_workday_cdpq_verification_resend import (
+        WorkdaySignInSink, _challenge_present, _unique_interactive,
+    )
+
+
+REPORT_NAME = "phase5_workday_cdpq_readonly_reconciliation.json"
+
+
+def _json(path: Path) -> dict[str, object]:
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ControlledFillError("invalid_local_checkpoint")
+    return data
+
+
+def require_ambiguous_pilot(report: dict[str, object], *, origin: str, requisition: str) -> None:
+    if not (
+        report.get("status") == "FAIL"
+        and report.get("exact_origin") == origin
+        and report.get("job_requisition_id") == requisition
+        and report.get("workflow_stage") == "my_information"
+        and report.get("personal_data_entered") is True
+        and report.get("fields_changed") == "unknown_after_failure"
+        and report.get("continue_clicked") is False
+        and report.get("application_submitted") is False
+    ):
+        raise ControlledFillError("ambiguous_pilot_precondition_changed")
+
+
+def _account_authenticated(db_path: Path, origin: str) -> bool:
+    # A read-only SQLite URI prevents diagnostic preflight from modifying state.
+    with sqlite3.connect(db_path.resolve().as_uri() + "?mode=ro", uri=True) as db:
+        row = db.execute(
+            "SELECT exact_origin, state FROM ats_accounts WHERE account_key = ?",
+            ("workday:cdpq",),
+        ).fetchone()
+    return bool(row and row[0] == origin and row[1] == AccountState.AUTHENTICATED.value)
+
+
+def _approved_layout(expected, observed, answers, origin):
+    preferred = [f for f in observed if f.get("normalized_label") in {
+        "preferred_name", "preferred_first_name", "preferred_given_name",
+    }]
+    if len(preferred) > 1:
+        raise ControlledFillError("dynamic_field_layout_ambiguous")
+    base = [f for f in observed if f not in preferred]
+    approved, additions = approved_phone_layout(expected, base, answers, exact_origin=origin)
+    match_live_metadata(approved, base)
+    conditional = approved_conditional_preferred_name(approved, observed, answers)
+    return approved, additions, conditional
+
+
+def classify_values(plan, read_value) -> dict[str, int]:
+    """Only aggregate comparisons leave this function; values stay in memory."""
+    counts = {"approved_matches": 0, "empty": 0, "conflicts": 0,
+              "omitted_empty": 0, "omitted_populated": 0}
+    for field in plan:
+        current = read_value(field)
+        empty = current is False if field.input_type in {"checkbox", "radio"} else current == ""
+        if field.omit:
+            counts["omitted_empty" if empty else "omitted_populated"] += 1
+        elif current == field.value and type(current) is type(field.value):
+            counts["approved_matches"] += 1
+        elif empty:
+            counts["empty"] += 1
+        else:
+            counts["conflicts"] += 1
+    return counts
+
+
+def _write_report(path: Path, report: dict[str, object]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    temporary.replace(path)
+
+
+def run_reconciliation(repo_root: Path) -> dict[str, object]:
+    pilot = load_pilot(repo_root / "config" / "workday_pilots.json")
+    previous = _json(repo_root / "runtime" / "phase5_workday_cdpq_one_session_pilot.json")
+    require_ambiguous_pilot(previous, origin=pilot.exact_origin,
+                            requisition=pilot.job_requisition_id)
+    status = _json(repo_root / "runtime" / "phase5_cdpq_pilot_status.json")
+    metadata = _json(repo_root / "runtime" / "phase5_workday_cdpq_field_metadata_inventory.json")
+    candidate = _json(repo_root / "profile" / "job_application" / "candidate_profile.json")
+    answers = candidate.get("answers")
+    if not isinstance(answers, dict):
+        raise ControlledFillError("candidate_profile_invalid")
+    plan = build_plan(status, metadata, answers, exact_origin=pilot.exact_origin,
+                      job_requisition_id=pilot.job_requisition_id)
+    if not _account_authenticated(repo_root / "runtime" / "ats_automation.db", pilot.exact_origin):
+        raise ControlledFillError("account_not_authenticated")
+    policy = AuthPolicy.from_file(repo_root / "config" / "auth_policy.json")
+    injector = OnePasswordCliInjector(allowed_alias_prefix=policy.credential_alias_prefix,
+                                     service_account_env=policy.service_account_env)
+    lookup = injector.find_login_for_origin(pilot.exact_origin)
+    if lookup.status is not CredentialLookupStatus.FOUND:
+        raise ControlledFillError("exact_origin_credential_not_found")
+
+    report = {
+        "schema_version": "1.0.0", "checked_at_utc": datetime.now(UTC).isoformat(),
+        "status": "FAIL", "exact_origin": pilot.exact_origin,
+        "job_requisition_id": pilot.job_requisition_id,
+        "workflow_stage": "not_observed", "failure_category": "",
+        "field_count": 0, "counts": {}, "outcome": "not_observed",
+        "personal_data_entered": False, "resume_uploaded": False,
+        "continue_clicked": False, "application_submitted": False,
+        "retry_authorized": False, "next_action": "manual_review",
+    }
+    path = repo_root / "runtime" / REPORT_NAME
+    runtime = None
+    try:
+        runtime = PlaywrightRuntime.launch(
+            user_data_dir=repo_root / "runtime" / "workday-cdpq-account-discovery-profile",
+            headless=False, timeout_ms=30000,
+        )
+        page = runtime.active_native_page()
+        _open_create_account_page(page, pilot, {})
+        main = page.get_by_role("main")
+        if main.count() != 1 or not main.is_visible():
+            raise ControlledFillError("application_main_changed")
+        _unique_interactive(main, ("Sign In", "Se connecter"),
+                            missing_category="sign_in_missing",
+                            ambiguous_category="sign_in_ambiguous").click()
+        main.get_by_role("heading", name=re.compile(r"^(Sign In|Se connecter)$", re.IGNORECASE)).wait_for(state="visible")
+        assert_exact_origin(page.url, pilot.exact_origin)
+        injector.inject(lookup.credential_alias, WorkdaySignInSink(page, pilot.exact_origin))
+        _unique_interactive(main, ("Sign In", "Se connecter"),
+                            missing_category="sign_in_submit_missing",
+                            ambiguous_category="sign_in_submit_ambiguous").click()
+        deadline = time.monotonic() + WAIT_SECONDS
+        challenge_deadline = None
+        while True:
+            assert_exact_origin(page.url, pilot.exact_origin)
+            if _challenge_present(page):
+                if challenge_deadline is None:
+                    challenge_deadline = time.monotonic() + CHALLENGE_WAIT_SECONDS
+                    print("CAPTCHA détecté : résolution manuelle dans le navigateur visible.")
+                if time.monotonic() >= challenge_deadline:
+                    raise ControlledFillError("manual_captcha_timeout")
+                time.sleep(1)
+                continue
+            if challenge_deadline is not None:
+                challenge_deadline = None
+                deadline = time.monotonic() + WAIT_SECONDS
+            heading = main.get_by_role("heading", name="My Information", exact=True)
+            if heading.count() == 1 and heading.is_visible():
+                break
+            if any(marker in main.inner_text(timeout=5000).casefold() for marker in SIGN_IN_FAILURE_MARKERS):
+                raise ControlledFillError("sign_in_rejected")
+            if time.monotonic() >= deadline:
+                raise ControlledFillError("my_information_stage_not_observed")
+            time.sleep(1)
+
+        _require_stage(page, main, pilot.exact_origin)
+        report["workflow_stage"] = "my_information"
+        expected = metadata["field_metadata"]
+        def current_metadata():
+            assert_exact_origin(page.url, pilot.exact_origin)
+            if _challenge_present(page):
+                raise ControlledFillError("manual_challenge_required")
+            return _safe_field_metadata(main, exact_origin=pilot.exact_origin)
+        def approved_snapshot(fields):
+            try:
+                _approved_layout(expected, fields, answers, pilot.exact_origin)
+                return True
+            except ControlledFillError:
+                return False
+        observed = wait_for_stable_metadata(current_metadata, accept=approved_snapshot)
+        approved, additions, conditional = _approved_layout(
+            expected, observed, answers, pilot.exact_origin,
+        )
+        full_plan = plan + additions + ([conditional] if conditional is not None else [])
+        if len(full_plan) != len(observed):
+            raise ControlledFillError("field_plan_count_changed")
+        report["field_count"] = len(full_plan)
+        # Every control read rechecks exact origin and its field fingerprint.
+        def read_value(field):
+            _require_stage(page, main, pilot.exact_origin)
+            if _challenge_present(page):
+                raise ControlledFillError("manual_challenge_required")
+            return _LiveControl(page, main, field.fingerprint, field.input_type,
+                                pilot.exact_origin).read()
+        report["counts"] = classify_values(full_plan, read_value)
+        report["status"] = "PASS"
+        counts = report["counts"]
+        report["outcome"] = (
+            "all_approved_present" if counts["approved_matches"] ==
+            len([field for field in full_plan if not field.omit]) and
+            counts["omitted_populated"] == 0 else
+            "all_empty" if counts["approved_matches"] == 0 and
+            counts["conflicts"] == 0 and counts["omitted_populated"] == 0 else
+            "partial_or_conflicting"
+        )
+        return report
+    except Exception as exc:
+        report["failure_category"] = (
+            str(exc) if isinstance(exc, ControlledFillError) else type(exc).__name__
+        )
+        raise
+    finally:
+        if runtime is not None:
+            try:
+                runtime.close()
+            except Exception:
+                report["browser_close_failed"] = True
+                report["status"] = "FAIL"
+                report["failure_category"] = "browser_close_failed"
+                report["next_action"] = "manual_review"
+        report["checked_at_utc"] = datetime.now(UTC).isoformat()
+        _write_report(path, report)
+
+
+def main() -> int:
+    print("Rapprochement CDPQ en lecture seule : aucune saisie ni changement d'étape.")
+    try:
+        report = run_reconciliation(Path(__file__).resolve().parents[1])
+    except Exception as exc:
+        print(f"ÉCHEC : {type(exc).__name__}. Rapport sûr conservé si le navigateur a démarré.")
+        return 1
+    print(f"Résultat : {report['outcome']} ; contrôles observés : {report['field_count']}.")
+    print("Nouvelle saisie et soumission toujours interdites.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

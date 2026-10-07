@@ -423,8 +423,9 @@ Indicateurs futurs :
 
 # Ordre d'exécution retenu
 
-1. Gate 12A terminé ; réconcilier en lecture seule le pilote CDPQ ambigu avant
-   tout nouveau remplissage ;
+1. Gate 12A terminé ; rapprochement CDPQ en lecture seule effectué : les 11
+   contrôles sont actuellement vides/non sélectionnés, mais l'échec précédent
+   demeure ambigu. Examiner manuellement le verrou avant tout nouveau remplissage ;
 2. terminer tous les Gates Phase 5 ;
 3. construire l'enregistreur Power Automate Desktop et le profil candidat ;
 4. réconcilier les règles et finaliser les cinq AGENTS.md ;
