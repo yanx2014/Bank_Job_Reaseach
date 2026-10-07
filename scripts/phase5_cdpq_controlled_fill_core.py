@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from typing import Callable, Protocol
+import hashlib
+import re
 import time
 
 
@@ -93,10 +95,69 @@ def match_live_metadata(
     return [positions[str(field["field_fingerprint"])] for field in expected]
 
 
+def approved_phone_layout(
+    expected: list[dict[str, object]],
+    observed: list[dict[str, object]],
+    candidate_answers: dict[str, object],
+    *,
+    exact_origin: str,
+) -> tuple[list[dict[str, object]], list[PlannedField]]:
+    """Approve only the observed Workday phone controls, without guessing radios.
+
+    An older six-field inventory may have captured the form before the phone
+    section mounted. Both required phone fields must be present together.
+    """
+    old = {str(field.get("field_fingerprint")): field for field in expected}
+    current = {str(field.get("field_fingerprint")): field for field in observed}
+    if len(old) != len(expected) or len(current) != len(observed) or not set(old).issubset(current):
+        raise ControlledFillError("phone_layout_ambiguous")
+    for key, field in old.items():
+        if any(field.get(name) != current[key].get(name)
+               for name in ("normalized_label", "input_type", "required")):
+            raise ControlledFillError("existing_field_semantics_changed")
+    specs = {
+        "country_phone_code": ("text", True),
+        "phone_number": ("text", True),
+        "phone_extension": ("text", False),
+        "yes": ("radio", False),
+        "no": ("radio", False),
+    }
+    additions = [field for field in observed if str(field.get("field_fingerprint")) not in old]
+    if {field.get("normalized_label") for field in additions} != set(specs):
+        raise ControlledFillError("phone_layout_needs_classification")
+    for field in additions:
+        label = str(field.get("normalized_label"))
+        kind, required = specs[label]
+        fingerprint = hashlib.sha256(f"{exact_origin}\n{label}\n{kind}".encode()).hexdigest()[:16]
+        if (field.get("input_type") != kind or field.get("required") is not required
+                or field.get("field_fingerprint") != fingerprint):
+            raise ControlledFillError("phone_field_identity_changed")
+    answer = candidate_answers.get("contact.phone")
+    if not isinstance(answer, dict) or answer.get("status") != "verified" or answer.get("scope") != "application_form":
+        raise ControlledFillError("phone_answer_unverified")
+    value = answer.get("value")
+    if not isinstance(value, str) or not re.fullmatch(r"\+33\s*[1-9](?:\s*\d){8}", value):
+        raise ControlledFillError("phone_format_requires_review")
+    # The explicit +33 prefix and the nine significant national digits are
+    # separate fields on this observed form. No new number is invented.
+    national = re.sub(r"\s", "", value)[3:]
+    planned = []
+    for field in additions:
+        label = str(field["normalized_label"])
+        if label == "country_phone_code":
+            planned.append(PlannedField(str(field["field_fingerprint"]), "contact.phone", "text", "+33"))
+        elif label == "phone_number":
+            planned.append(PlannedField(str(field["field_fingerprint"]), "contact.phone", "text", national))
+        else:
+            planned.append(PlannedField(str(field["field_fingerprint"]), "", str(field["input_type"]), None, True))
+    return expected + additions, planned
+
+
 def wait_for_stable_metadata(
     read_fields: Callable[[], list[dict[str, object]]],
     *,
     expected: list[dict[str, object]] | None = None,
+    accept: Callable[[list[dict[str, object]]], bool] | None = None,
     timeout_seconds: float = 12,
     interval_seconds: float = 0.2,
     stable_samples: int = 3,
@@ -119,7 +180,7 @@ def wait_for_stable_metadata(
             (item.get("field_fingerprint"), item.get("normalized_label"),
              item.get("input_type"), item.get("required")) for item in observed
         )
-        compatible = True
+        compatible = accept(observed) if accept is not None else True
         if expected is not None:
             try:
                 match_live_metadata(expected, observed)
