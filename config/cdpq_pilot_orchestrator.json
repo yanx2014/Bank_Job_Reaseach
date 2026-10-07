@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "pilot": {
+    "exact_origin": "https://cdpq.wd10.myworkdayjobs.com",
+    "job_requisition_id": "R04871",
+    "application_language": "fr",
+    "canonical_document_name": "CV_Yann-Emmanuel_BROU.pdf"
+  },
+  "reports": {
+    "account_verification": "phase5_workday_cdpq_verification_resend.json",
+    "authenticated_inventory": "phase5_workday_cdpq_authenticated_inventory.json",
+    "field_metadata": "phase5_workday_cdpq_field_metadata_inventory.json"
+  },
+  "private_answer_catalog": "private/form_answers_private.csv",
+  "field_rules": [
+    {
+      "answer_key": "identity.first_name",
+      "aliases": ["first_name", "given_name", "prenom"],
+      "autocomplete": ["given-name"]
+    },
+    {
+      "answer_key": "identity.last_name",
+      "aliases": ["last_name", "family_name", "surname", "nom"],
+      "autocomplete": ["family-name"]
+    },
+    {
+      "answer_key": "identity.has_preferred_name",
+      "aliases": [
+        "i_have_a_preferred_name",
+        "j_ai_un_prenom_prefere",
+        "use_a_preferred_name"
+      ],
+      "autocomplete": []
+    },
+    {
+      "answer_key": "contact.email",
+      "aliases": ["email", "email_address", "adresse_e_mail", "adresse_email"],
+      "autocomplete": ["email"]
+    },
+    {
+      "answer_key": "contact.phone",
+      "aliases": ["phone", "phone_number", "telephone", "numero_de_telephone"],
+      "autocomplete": ["tel", "tel-national"]
+    },
+    {
+      "answer_key": "contact.address_line_1",
+      "aliases": ["address", "address_line_1", "adresse", "adresse_ligne_1"],
+      "autocomplete": ["address-line1", "street-address"]
+    },
+    {
+      "answer_key": "contact.city",
+      "aliases": ["city", "ville"],
+      "autocomplete": ["address-level2"]
+    },
+    {
+      "answer_key": "contact.postal_code",
+      "aliases": ["postal_code", "zip_code", "code_postal"],
+      "autocomplete": ["postal-code"]
+    },
+    {
+      "answer_key": "contact.country",
+      "aliases": ["country", "country_region", "pays", "pays_region"],
+      "autocomplete": ["country", "country-name"]
+    }
+  ]
+}
