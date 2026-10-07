@@ -19,6 +19,7 @@ try:
     from .phase5_cdpq_controlled_fill_core import (
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
         metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
+        approved_phone_layout,
     )
     from .phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from .phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -32,6 +33,7 @@ except ImportError:
     from phase5_cdpq_controlled_fill_core import (
         ControlledFillError, apply_plan, build_plan, match_live_metadata,
         metadata_difference, wait_for_stable_metadata, approved_conditional_preferred_name,
+        approved_phone_layout,
     )
     from phase5_workday_cdpq_acceptance import assert_exact_origin, load_pilot
     from phase5_workday_cdpq_account_resolution import _open_create_account_page
@@ -86,7 +88,7 @@ class _LiveControl:
         return visible.nth(matches[0])
 
     def read(self) -> str | bool:
-        if self.input_type == "checkbox":
+        if self.input_type in {"checkbox", "radio"}:
             return bool(self._locator().is_checked())
         return str(self._locator().input_value())
 
@@ -351,16 +353,33 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
                 )
             return _safe_field_metadata(main, exact_origin=pilot.exact_origin)
 
-        # My Information can briefly show its shell before Workday has
-        # mounted every control. Three matching snapshots take under a
-        # second on a stable page and avoid a separate diagnostic run.
+        # The old six-field inventory was captured before the phone section
+        # mounted. Require the exact reviewed five additions before mutation.
+        def approved_snapshot(fields):
+            try:
+                if advance_one_stage:
+                    approved_phone_layout(expected, fields, answers, exact_origin=pilot.exact_origin)
+                else:
+                    match_live_metadata(expected, fields)
+                return True
+            except ControlledFillError:
+                return False
+
         try:
-            observed = wait_for_stable_metadata(current_metadata, expected=expected)
+            observed = wait_for_stable_metadata(current_metadata, accept=approved_snapshot)
         except ControlledFillError as exc:
             report["field_drift"] = metadata_difference(expected, current_metadata())
             raise exc
         report["field_drift"] = metadata_difference(expected, observed)
-        match_live_metadata(expected, observed)
+        approved_layout = expected
+        if advance_one_stage:
+            approved_layout, additions = approved_phone_layout(
+                expected, observed, answers, exact_origin=pilot.exact_origin,
+            )
+            plan = plan + additions
+            report["field_count"] = len(plan)
+            report["optional_fields_omitted"] = sum(item.omit for item in plan)
+        match_live_metadata(approved_layout, observed)
         live_fields = _visible_fields(main)
         observed_again = current_metadata()
         if [f["field_fingerprint"] for f in observed_again] != [f["field_fingerprint"] for f in observed]:
@@ -386,18 +405,18 @@ def run_gate(repo_root: Path, *, inspect_only: bool = False,
             current_metadata, timeout_seconds=8, interval_seconds=0.35,
         )
         try:
-            match_live_metadata(expected, after)
+            match_live_metadata(approved_layout, after)
         except ControlledFillError:
-            known = {field["field_fingerprint"] for field in expected}
+            known = {field["field_fingerprint"] for field in approved_layout}
             new_fields = [field for field in after if field["field_fingerprint"] not in known]
             report["new_field_metadata"] = new_fields
-            report["field_drift"] = metadata_difference(expected, after)
+            report["field_drift"] = metadata_difference(approved_layout, after)
             if not advance_one_stage:
                 report["status"] = "NEEDS_RECLASSIFICATION"
                 report["next_action"] = "classify_new_fields"
                 return report
         if advance_one_stage:
-            conditional = approved_conditional_preferred_name(expected, after, answers)
+            conditional = approved_conditional_preferred_name(approved_layout, after, answers)
             if conditional is not None:
                 live_fields = _visible_fields(main)
                 if live_fields.count() != len(after):
