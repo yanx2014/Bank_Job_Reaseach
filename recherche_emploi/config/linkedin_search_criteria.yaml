@@ -1,27 +1,24 @@
-version: 6
-updated_at: "2026-09-29"
+version: 7
+updated_at: "2026-10-07"
 owner: "Yann-Emmanuel BROU"
-scope: "international_linkedin_job_search"
+scope: "linkedin_job_search_and_application_tracking"
 
 language:
   detection: "job_posting"
   supported:
     - fr
     - en
-  rule: "The original job posting language controls every application element and the canonical CV selection."
+  rule: "The original job-posting language controls the application language and canonical document selection."
 
 search:
-  keyword:
-    fr: "analyst"
-    en: "analyst"
+  common_query: "analyst secteur services bancaires banque d'investissement services financiers entreprises de 501 employés ou plus"
   result_type:
     fr: "Emplois"
     en: "Jobs"
   date_posted:
-    value: "past_week"
-    linkedin_code: "r604800"
-    fr: "La semaine dernière"
-    en: "Past week"
+    value: "past_month"
+    fr: "Le mois passé"
+    en: "Past month"
   experience_level:
     value: "entry_level"
     linkedin_code: "2"
@@ -36,24 +33,10 @@ search:
       linkedin_code: "C"
       fr: "Contrat"
       en: "Contract"
-  industries:
-    - value: "financial_services"
-      linkedin_code: "43"
-      fr: "Services financiers"
-      en: "Financial Services"
-    - value: "banking"
-      linkedin_code: "41"
-      fr: "Services bancaires"
-      en: "Banking"
-    - value: "investment_banking"
-      linkedin_code: "45"
-      fr: "Banques d’investissement"
-      en: "Investment Banking"
-  distance_km: 25
   company_size:
     minimum_employees: 501
     rule_type: "hard_eligibility_gate"
-    linkedin_ranges:
+    allowed_ranges:
       - "501-1000"
       - "1001-5000"
       - "5001-10000"
@@ -67,169 +50,154 @@ search:
       - "revenue"
       - "linkedin_follower_count"
 
-search_versions:
-  v1:
-    mode: "native_linkedin_filters"
-    rule: "Use the native LinkedIn Jobs filters defined in search whenever every filter can be applied exactly, including company-size ranges representing at least 501 employees."
-countries:
-  - code: "FR"
-    fr: "France"
-    en: "France"
-    linkedin_geo_id: "105015875"
-  - code: "GB"
-    fr: "Royaume-Uni"
-    en: "United Kingdom"
-    linkedin_geo_id: "101165590"
-  - code: "US"
-    fr: "États-Unis"
-    en: "United States"
-    linkedin_geo_id: "103644278"
-  - code: "LU"
-    fr: "Luxembourg"
-    en: "Luxembourg"
-    linkedin_geo_id: "104042105"
-  - code: "CH"
-    fr: "Suisse"
-    en: "Switzerland"
-    linkedin_geo_id: "106693272"
+active_profiles:
+  linkedin_easy_apply:
+    common_filters: true
+    easy_apply_filter: true
+    fr: "Candidature simplifiée"
+    en: "Easy Apply"
+  linkedin_classic:
+    common_filters: true
+    easy_apply_filter: false
+    rule: "Use the same query and filters, removing only the Easy Apply filter."
 
-alerts:
-  desired_count: 5
-  rule: "Exactly one alert per country, all using the same canonical filters."
-  delivery:
-    frequency: "daily"
-    channels:
-      - email
-      - linkedin_notification
+legacy_v2_phrase_only_fallback:
+  status: "retired"
+  rule: "Do not replace the active query-plus-native-filter method with the former long phrase."
 
-search_architecture:
-  model: "hybrid"
-  inputs:
-    - "linkedin_alert_results"
-    - "scheduled_linkedin_search_results"
-  deduplication_key: "linkedin_job_id"
-  supported_cadences:
-    - "PT1H"
-    - "PT4H"
-  recommended_cadence: "PT1H"
-  final_cadence_status: "to_validate_after_pilot"
+markets:
+  - priority: 1
+    key: "New York"
+    country_code: "US"
+    ui_label: "New York"
+  - priority: 2
+    key: "London"
+    country_code: "GB"
+    ui_label: "London"
+  - priority: 3
+    key: "Switzerland"
+    country_code: "CH"
+    ui_label: "Switzerland"
+  - priority: 4
+    key: "Ile-de-France"
+    country_code: "FR"
+    ui_label: "Île-de-France"
+
+market_progression:
+  rule: "Finish every pertinent exact result in the current market before starting the next priority."
+  preserve_filters_between_markets: true
+
+exact_results_boundary:
+  french_variants:
+    - "Nous avons trouvé plus de résultats qui ne correspondent peut-être pas exactement à votre recherche, mais qui pourraient tout de même convenir."
+    - "Nous avons eu du mal à trouver des correspondances exactes, mais voici des résultats qui partagent des critères semblables à votre recherche."
+  english_meaning: "LinkedIn has started showing broadened suggestions instead of exact matches."
+  actions:
+    - "Do not analyze, validate, save, or apply to any offer below the boundary."
+    - "Record the boundary only in search_runs.csv."
+    - "Complete the current run as boundary_reached."
+    - "Continue with the next market."
 
 qualification:
-  source_priority:
-    primary: "linkedin_native_match"
-    fallback: "legacy_full_qualification"
   linkedin_native_match:
-    accepted_values:
-      - raw:
-          - "Medium"
-          - "Moyen"
-        normalized: "medium"
-        decision: "continue"
-      - raw:
-          - "High"
-          - "Élevé"
-          - "Eleve"
-        normalized: "high"
-        decision: "continue"
-    rejected_values:
-      - raw:
-          - "Low"
-          - "Faible"
-        normalized: "low"
-        decision: "reject"
-    do_not_recompute_when_accepted:
-      - "minimum_explicit_skill_matches"
-      - "mandatory_experience_years"
-    fallback_when:
-      - "feature_absent"
-      - "value_missing"
-      - "value_unreadable"
-      - "value_ambiguous"
-      - "value_unrecognized"
-      - "value_not_bound_to_current_job"
-    fallback_action: "Apply the complete legacy qualification rules without inferring a LinkedIn match value."
+    low:
+      raw_values: ["Low", "Faible"]
+      decision: "skip"
+      reason_code: "LOW_LINKEDIN_FIT"
+      actions:
+        - "Do not apply."
+        - "Do not invite the recruiter."
+        - "Record the rejected offer to prevent reanalysis."
+        - "Dismiss the offer on LinkedIn."
+    medium:
+      raw_values: ["Medium", "Moyen"]
+      decision: "run_full_qualification"
+    high:
+      raw_values: ["High", "Élevé", "Eleve"]
+      decision: "run_full_qualification"
+    missing_or_ambiguous:
+      decision: "run_full_qualification"
+      rule: "Never infer a LinkedIn compatibility value."
   objective_gates_always_required:
     - "active_job"
-    - "target_country"
-    - "recency"
-    - "allowed_contract"
+    - "exact_result_segment"
+    - "target_market"
+    - "past_month"
+    - "full_time_or_contract"
     - "company_size_minimum_501"
-    - "not_internship"
+    - "not_consulting_or_technology_services"
+    - "not_internship_or_apprenticeship"
+    - "minimum_two_verified_skills"
+    - "mandatory_experience"
     - "mandatory_language"
-    - "explicitly_missing_indispensable_requirement"
     - "work_authorization_or_sponsorship"
     - "required_information_available"
+    - "legal_entity_application_limit"
     - "not_duplicate"
-  legacy_full_qualification:
-    exclude_internships: true
-    minimum_explicit_skill_matches: 2
-    mandatory_experience_years:
-      rule: "Apply only when verified relevant experience meets the stated mandatory years."
-      if_not_stated: "eligible"
-  audit_fields:
-    - "raw_match_value"
-    - "normalized_match_value"
-    - "match_source"
-    - "observed_at"
-    - "qualification_mode"
+  minimum_explicit_skill_matches: 2
+  maximum_confirmed_applications_per_legal_entity: 2
+  company_count_source: "applications.csv joined to job_offers.csv by offer_id and legal_entity"
+
+tracking:
+  contract: "config/job_tracking_contract.json"
+  collection_rules: "docs/JOB_TRACKING_COLLECTION_RULES.md"
+  validate_command: "python scripts/job_tracking.py validate"
+  check_before_analysis: true
+  record_rejected_exact_offers: true
+  record_approximate_results: false
+  legacy_registry_read_compatibility: true
+
+documents:
+  verify_latest_linkedin_version_before_every_application: true
+  require_sha256_match: true
+  block_when_match_unprovable: true
+  canonical_by_language:
+    fr: "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf"
+    en: "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
 
 recruiter_invitation:
   enabled: true
-  trigger: "Run only after the job remains eligible, the application submission is technically confirmed, and the recruiter is explicitly identified on LinkedIn or in the official posting."
+  trigger: "confirmed_application_submission"
   identity_requirements:
     - "exact_linkedin_profile"
     - "verified_name"
     - "verified_employer"
     - "explicit_recruiting_or_job_relationship"
-  eligibility_requirements:
-    - "linkedin_match_medium_or_high"
-    - "or_legacy_full_qualification_passed"
-  low_match_action: "Do not apply and do not invite the recruiter for that job."
-  undersized_company_action: "If verified employee count is below 501, do not apply and do not invite the recruiter for that job."
-  send_after: "confirmed_application_submission"
-  send_before_confirmed_application: false
-  waiting_status: "WAITING_FOR_CONFIRMED_APPLICATION"
+  low_match_action: "Do not apply and do not invite the recruiter."
   character_limit: 200
   language_selection:
     primary: "recruiter_linkedin_profile_primary_language"
     fallback: "job_posting_language"
-    other_language: "faithful_translation_of_validated_semantic_template"
     keep_official_job_title_in_original_language: true
     prohibit_mixed_languages: true
-  personalization_fields:
-    - "verified_recruiter_first_name"
-    - "verified_company"
-    - "verified_short_job_title_or_reference"
-  title_overflow_policy: "Use a short unambiguous title or the verified job reference."
-  message_template_status: "validated"
-  validated_at: "2026-09-29"
   templates:
     fr: "Bonjour [Prénom], je viens de candidater au poste de [Intitulé court]. En découvrant votre rôle chez [Entreprise], j’ai eu envie de vous contacter. Au plaisir d’échanger avec vous !"
-    en: "Hello [First name], I have just applied for the [Short title] role. After learning about your role at [Company], I wanted to reach out. I would be glad to connect!"
+    en: "Hello [First name], I have just applied for the [Short title] role. After discovering your journey at [Company], I wanted to reach out. I would be glad to connect!"
   safeguards:
     - "revalidate_exact_profile_before_send"
-    - "respect_active_linkedin_quota_and_time_windows"
     - "deduplicate_by_recruiter_and_job"
     - "do_not_send_duplicate_invitation_to_existing_connection"
     - "confirm_actual_send_technically"
-    - "prepared_or_ready_is_not_send_evidence"
-    - "enforce_final_rendered_message_character_limit"
 
 application:
-  pilot_first: true
-  preferred_route:
-    - "LinkedIn Easy Apply when complete and suitable"
-    - "Employer career site when LinkedIn redirects externally"
   account_access_order:
-    - "Use email-only application when available"
-    - "Reuse an existing employer account"
-    - "Reset the existing account password through Gmail or Outlook when required"
-    - "Create a new employer account only when email-only application is unavailable and no reusable account exists"
+    - "Look up an exact-origin credential in 1Password."
+    - "Use the existing credential when found."
+    - "When absent, perform the approved password-recovery existence check."
+    - "If the account exists, reset with a 1Password-generated password and save it."
+    - "If no authenticated recovery message arrives, create the account with the approved identity."
+    - "Complete verification through the approved Outlook mailbox."
   verification_mailboxes:
-    - "Gmail"
     - "Outlook"
-  canonical_cv_by_language:
-    fr: "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf"
-    en: "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
+  submission_confirmation_required: true
+  ambiguous_submission:
+    status: "SUBMISSION_UNKNOWN"
+    is_applied: false
+    retry_allowed: false
+    next_action: "read_only_reconciliation"
+  post_confirmed_submission:
+    - "Persist the application and append the confirmation event."
+    - "Prepare or send the validated recruiter invitation when applicable."
+    - "Dismiss the LinkedIn offer so it is not recommended again."
   no_duplicate_application: true
   no_duplicate_employer_account: true
