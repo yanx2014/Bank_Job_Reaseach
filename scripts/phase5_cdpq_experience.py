@@ -1,7 +1,7 @@
 """Canonical-PDF-only CDPQ experience facts; never emit candidate values."""
 from __future__ import annotations
 
-import json
+import csv
 import hashlib
 import re
 import time
@@ -12,18 +12,39 @@ from scripts.phase5_cdpq_resume_source import TITLE_POLICY, job_title_before_com
 
 def load_experience(repo_root):
     resume = repo_root / "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
-    payload = json.loads((repo_root / "runtime/private/cdpq_resume_experience.json").read_text(encoding="utf-8"))
-    if (payload.get("source_kind") != "canonical_resume_pdf"
-            or payload.get("title_policy") != TITLE_POLICY
-            or payload.get("source_sha256") != hashlib.sha256(resume.read_bytes()).hexdigest()):
-        raise ControlledFillError("resume_extraction_source_changed")
-    records = payload.get("records", [])
-    if len(records) != 4:
+    csv_path = repo_root / "profile/job_application/canonical_experience_records.csv"
+    with csv_path.open(encoding="utf-8", newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    source_hash = hashlib.sha256(resume.read_bytes()).hexdigest()
+    if len(rows) != 2 or [row.get("position") for row in rows] != ["1", "2"]:
         raise ControlledFillError("resume_experience_count_changed")
+    records = []
+    for row in rows:
+        if (row.get("source_kind") != "canonical_resume_pdf"
+                or row.get("source_path") != "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
+                or row.get("source_sha256") != source_hash
+                or row.get("title_policy") != TITLE_POLICY
+                or row.get("user_validated", "").casefold() != "true"):
+            raise ControlledFillError("resume_extraction_source_changed")
+        description_parts = [row.get(f"description_{index}", "").strip() for index in range(1, 6)]
+        if any(not part and any(description_parts[later] for later in range(index + 1, 5))
+               for index, part in enumerate(description_parts)):
+            raise ControlledFillError("resume_description_sequence_invalid")
+        records.append({
+            "company": row.get("company", "").strip(),
+            "title": row.get("title", "").strip(),
+            "location": row.get("location", "").strip(),
+            "description": "\n".join(f"– {part}" for part in description_parts if part),
+            "start": [row.get("start_month", ""), row.get("start_year", "")],
+            "end": [row.get("end_month", ""), row.get("end_year", "")],
+        })
     for record in records:
         if any(not isinstance(record.get(key), str) or not record[key].strip()
                for key in ("company", "title", "location")) or not isinstance(record.get("description"), str):
             raise ControlledFillError("resume_experience_record_incomplete")
+        location_parts = [part.strip() for part in record["location"].rsplit(",", 1)]
+        if len(location_parts) != 2 or not all(location_parts):
+            raise ControlledFillError("experience_location_country_missing")
         if record["title"] != job_title_before_comma(record["title"]):
             raise ControlledFillError("resume_title_policy_mismatch")
         for key in ("start", "end"):
@@ -40,6 +61,68 @@ def experience_block(main, index):
     if block.count() != 1 or block.locator('[data-automation-id="formField-companyName"]').count() != 1:
         raise ControlledFillError("experience_block_ambiguous")
     return block
+
+
+def experience_section(main, visible):
+    headings = visible(main.get_by_role("heading", name="Work Experience", exact=True))
+    if len(headings) != 1:
+        raise ControlledFillError("experience_heading_ambiguous")
+    section = headings[0].locator(
+        "xpath=ancestor::*[.//button[contains(normalize-space(), 'Add')]][1]"
+    )
+    if section.count() != 1:
+        raise ControlledFillError("experience_section_ambiguous")
+    return section
+
+
+def remove_existing_experiences(page, main, origin, section, report, checkpoint):
+    """Remove inherited draft rows so excluded roles cannot survive a new iteration."""
+    from scripts.phase5_cdpq_fresh_iteration import guard, visible
+
+    groups = section.locator('[data-automation-id="formField-companyName"]')
+    report["previous_experience_entries_removed"] = 0
+    # Workday keeps one non-deletable row in this section. Remove every other
+    # inherited row, then overwrite the required first row from the CSV.
+    while groups.count() > 1:
+        guard(page, main, origin, "My Experience")
+        before = groups.count()
+        deletes = visible(section.get_by_role("button", name=re.compile("delete|remove", re.I)))
+        report["experience_delete_controls_observed"] = {
+            "entry_count": before,
+            "matching_delete_count": len(deletes),
+            "button_classes": section.get_by_role("button").evaluate_all(r"""buttons => buttons
+              .filter(button => {const r=button.getBoundingClientRect();return r.width>0&&r.height>0})
+              .map(button => {
+                const name=(button.getAttribute('aria-label') || button.getAttribute('title') || button.innerText || '').trim();
+                if (/delete/i.test(name)) return 'delete';
+                if (/remove/i.test(name)) return 'remove';
+                if (/add another/i.test(name)) return 'add_another';
+                if (/^add/i.test(name)) return 'add';
+                return 'other';
+              })"""),
+        }
+        checkpoint()
+        if len(deletes) != before - 1:
+            raise ControlledFillError("experience_delete_control_ambiguous")
+        report["experience_delete_attempt"] = before
+        checkpoint()
+        deletes[-1].click()
+        deadline = time.monotonic() + 3
+        while groups.count() == before and time.monotonic() < deadline:
+            guard(page, main, origin, "My Experience")
+            dialogs = visible(page.get_by_role("dialog"))
+            if dialogs:
+                confirms = visible(dialogs[0].get_by_role(
+                    "button", name=re.compile(r"^(Delete|Remove)$", re.I)
+                ))
+                if len(confirms) != 1:
+                    raise ControlledFillError("experience_delete_confirmation_ambiguous")
+                confirms[0].click()
+            time.sleep(0.15)
+        if groups.count() != before - 1:
+            raise ControlledFillError("experience_delete_unconfirmed")
+        report["previous_experience_entries_removed"] += 1
+        checkpoint()
 
 
 def date_readback(control, display, expected):
@@ -95,14 +178,19 @@ def reconcile_month(group, expected, before_key):
 def fill_experience(page, main, origin, records, answers, report, checkpoint):
     from scripts.phase5_cdpq_fresh_iteration import guard, visible, verified_answer
     guard(page, main, origin, "My Experience")
-    groups = main.locator('[data-automation-id="formField-companyName"]')
-    if not records or not 1 <= groups.count() <= len(records):
+    section = experience_section(main, visible)
+    groups = section.locator('[data-automation-id="formField-companyName"]')
+    if not records:
         raise ControlledFillError("unexpected_experience_count")
+    if groups.count():
+        remove_existing_experiences(page, main, origin, section, report, checkpoint)
     report["experience_entries_verified"] = 0
     for index, record in enumerate(records):
         guard(page, main, origin, "My Experience")
         if groups.count() == index:
-            add = visible(main.get_by_role("button", name="Add Another", exact=True))
+            labels = ("Add Work Experience", "Add", "Add Another") if index == 0 else ("Add Another",)
+            add = [button for label in labels
+                   for button in visible(section.get_by_role("button", name=label, exact=True))]
             if len(add) != 1:
                 raise ControlledFillError("experience_add_ambiguous")
             report["experience_add_attempt"] = index + 1

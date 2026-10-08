@@ -8,6 +8,7 @@ and navigated back, not deleted or cloned.
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import re
 import time
@@ -262,6 +263,23 @@ def verified_answer(answers, key):
     return value
 
 
+def apply_reusable_identity_answers(repo_root, answers):
+    """Make the reviewed CSV authoritative for reusable identity preferences."""
+    with (repo_root / "profile/job_application/reusable_form_answers.csv").open(
+        encoding="utf-8", newline=""
+    ) as stream:
+        matches = [row for row in csv.DictReader(stream)
+                   if row.get("normalized_question_key") == "identity.preferred_name"]
+    if (len(matches) != 1 or matches[0].get("user_validated", "").casefold() != "true"
+            or matches[0].get("scope") != "all_application_forms"
+            or not matches[0].get("answer", "").strip()):
+        raise ControlledFillError("preferred_name_csv_unverified")
+    profile_entry = answers.get("identity.preferred_name")
+    if not isinstance(profile_entry, dict):
+        raise ControlledFillError("preferred_name_profile_missing")
+    profile_entry["value"] = matches[0]["answer"].strip()
+
+
 def information_plan(observed, answers, origin):
     """Classify this session's complete layout, never a saved checkpoint."""
     base = [field for field in observed if field["normalized_label"] in EXPECTED_BINDINGS]
@@ -508,6 +526,7 @@ def run(repo_root, report_name, *, authorized_fill, through_experience=False, to
         raise ControlledFillError("fresh_report_already_exists")
     pilot = load_pilot(repo_root / "config/workday_pilots.json")
     answers = json.loads((repo_root / "profile/job_application/candidate_profile.json").read_text(encoding="utf-8"))["answers"]
+    apply_reusable_identity_answers(repo_root, answers)
     answers["employment.cdpq_previous_worker"] = {
         "value": previous_employer_from_verified_history(answers, ("CDPQ", "La Caisse", "Caisse de dépôt et placement du Québec")),
         "status": "verified", "scope": "application_form",

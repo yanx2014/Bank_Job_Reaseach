@@ -173,8 +173,10 @@ def main() -> int:
                   <input data-automation-id="dateSectionYear-input" onkeydown="if(event.key==='Backspace') this.parentElement.querySelectorAll('input').forEach(el=>el.value=''); if(event.ctrlKey && event.key.toLowerCase()==='a') this.dataset.typed=''; else if(/^[0-9]$/.test(event.key)) this.dataset.typed=(this.dataset.typed||'')+event.key"
                     onblur="if(this.dataset.typed!==this.value) this.value=''; else if(!this.dataset.shifted){{this.previousElementSibling.value=Number(this.previousElementSibling.value)%12+1;this.dataset.shifted='true'}}"></div>'''
             entry += '</div>'
-            page.set_content('<main><h2>My Experience</h2>' + entry + '''
-              <button onclick="let entry=document.querySelector('.entry').cloneNode(true); entry.querySelectorAll('input,textarea').forEach(el=>{el.value='';el.checked=false}); this.before(entry)">Add Another</button>
+            page.set_content('<main><h2>My Experience</h2><section><h3>Work Experience</h3>' + entry +
+              '<template id="entryTemplate">' + entry + '''</template>
+              <button onclick="let source=document.querySelector('.entry')||document.querySelector('#entryTemplate').content.firstElementChild; let entry=source.cloneNode(true); entry.querySelectorAll('input,textarea').forEach(el=>{el.value='';el.checked=false}); let remove=document.createElement('button');remove.textContent='Delete';remove.onclick=()=>entry.remove();entry.append(remove);this.before(entry)">Add Another</button>
+              </section>
               <div data-automation-id="formField-linkedInAccount"><input></div>
               <div data-automation-id="attachments-FileUpload"><input type="file" onchange="if(this.files.length) this.insertAdjacentHTML('afterend','<span>'+this.files[0].name+' Successfully Uploaded!</span>')"></div></main>''')
             records = [{"company": "Fixture A", "title": "Analyst", "location": "Fixture City", "description": "Exact CV sentence.", "start": ("01", "2023"), "end": ("12", "2024")},

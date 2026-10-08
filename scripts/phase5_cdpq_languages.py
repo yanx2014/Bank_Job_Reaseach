@@ -13,6 +13,7 @@ LANGUAGE_POLICY_KEYS = {
     "language.english_level_display_policy",
     "language.french_level_display_policy",
     "language.workday_qualitative_mapping",
+    "language.english_fluent",
 }
 
 
@@ -29,6 +30,8 @@ def load_language_records(repo_root, answers):
         raise ControlledFillError("language_policy_unvalidated")
     if policies["language.application_languages"][0].get("answer") != "French|English":
         raise ControlledFillError("application_languages_policy_changed")
+    if policies["language.english_fluent"][0].get("answer", "").casefold() != "true":
+        raise ControlledFillError("english_fluent_policy_changed")
     mapping = policies["language.workday_qualitative_mapping"][0].get("answer", "")
     if not all(marker in mapping for marker in (
         "French: fluent=true", "spoken=Expert", "written=Expert",
