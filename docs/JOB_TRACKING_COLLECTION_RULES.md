@@ -199,9 +199,12 @@ Sans confirmation, utiliser `SUBMISSION_UNKNOWN`, `is_applied=false` et
 
 Après confirmation : exécuter la capture obligatoire décrite dans
 `docs/POST_APPLICATION_CAPTURE.md`. Elle écrit l'offre, l'état, l'événement et les
-documents de façon idempotente. Une candidature confirmée ne valide pas le suivi
-tant que `post_application_capture_status` n'est pas `complete`. En cas d'échec,
-réconcilier uniquement les CSV depuis le reçu sûr; ne jamais resoumettre. Préparer
+documents de façon idempotente, crée un commit limité aux CSV autorisés, le pousse
+sur la branche GitHub configurée et vérifie l'égalité des SHA local et distant.
+Une candidature confirmée ne valide pas le suivi tant que
+`post_application_capture_status` n'est pas `complete` et que cette vérification
+distante n'a pas réussi. En cas d'échec, réconcilier uniquement les CSV depuis le
+reçu sûr; ne jamais resoumettre. Préparer
 ensuite l'invitation recruteur si applicable, puis masquer l'offre LinkedIn pour
 éviter une nouvelle recommandation.
 

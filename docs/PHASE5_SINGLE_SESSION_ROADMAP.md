@@ -309,3 +309,12 @@ The applications contract rejects a confirmed submission unless
 second submission; it is reconciled idempotently from the secret-free receipt or
 safe confirmation report. The complete CSV inventory and conditional update rules
 are versioned in `config/post_application_capture_contract.json`.
+
+Automatic GitHub synchronization is now part of that completion gate. The
+capture starts only from a clean configured Phase 5 branch and exact remote,
+stages only allowlisted CSV paths, creates a scoped automatic commit, pushes
+without force, fetches again, and requires the remote SHA to match local HEAD.
+An interrupted push can be resumed only for a locally pending automatic capture
+commit whose subject and changed paths pass the same allowlist. Foreign working
+tree changes, unreviewed local commits, or diverged history fail closed and never
+trigger another ATS submission.

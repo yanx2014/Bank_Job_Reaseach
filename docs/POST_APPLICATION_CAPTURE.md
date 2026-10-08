@@ -51,3 +51,23 @@ python scripts/post_application_capture.py reconcile-cdpq --report <rapport-sur.
 
 Le runner CDPQ appelle désormais cette capture automatiquement après la
 confirmation et avant de déclarer le run `PASS`.
+
+## Synchronisation GitHub automatique
+
+La capture automatique inclut désormais son propre commit et son push GitHub.
+Elle n'est entièrement terminée que lorsque le SHA de la branche distante est
+identique au SHA local. Le synchroniseur :
+
+1. exige la branche et l'URL distante exactes du contrat ;
+2. exige une arborescence propre avant toute écriture ;
+3. accepte seulement les CSV explicitement autorisés ;
+4. effectue uniquement un rattrapage `fast-forward` et ne force jamais un push ;
+5. crée un commit `chore(tracking): capture <application_id>` limité aux CSV de
+   la capture ;
+6. refait un fetch et vérifie le SHA distant après le push.
+
+Une panne après le commit local ne provoque ni nouvelle saisie ni nouvelle
+soumission. À la prochaine réconciliation, seuls les commits automatiques dont
+le préfixe et tous les chemins sont autorisés peuvent être poussés. Une
+modification étrangère, une divergence d'historique, une mauvaise branche ou une
+mauvaise origine bloque la synchronisation pour revue humaine.

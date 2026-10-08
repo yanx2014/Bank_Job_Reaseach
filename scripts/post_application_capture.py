@@ -18,9 +18,11 @@ from urllib.parse import urlsplit
 
 try:
     from scripts import job_tracking
+    from scripts.github_capture_sync import GitHubCaptureSynchronizer, GitHubSyncError
     from scripts.phase5_workday_cdpq_acceptance import load_pilot
 except ImportError:  # pragma: no cover - direct script execution fallback
     import job_tracking  # type: ignore
+    from github_capture_sync import GitHubCaptureSynchronizer, GitHubSyncError  # type: ignore
     from phase5_workday_cdpq_acceptance import load_pilot  # type: ignore
 
 
@@ -397,11 +399,15 @@ def _conditional_outputs(receipt: dict[str, object], root: Path) -> dict[Path, s
     return outputs
 
 
-def capture_receipt(receipt: dict[str, object], root: Path = REPO_ROOT) -> dict[str, str]:
+def capture_receipt(
+    receipt: dict[str, object], root: Path = REPO_ROOT, *, sync_github: bool = False
+) -> dict[str, str]:
     root = root.resolve()
     validate_receipt(receipt, root)
+    synchronizer = GitHubCaptureSynchronizer.from_contract(root) if sync_github else None
+    if synchronizer is not None:
+        synchronizer.preflight()
     contract, tables = _load_tracking(root)
-    captured_at = utc_now()
     identity = {
         "identity_basis": str(receipt["identity_basis"]),
         "source_platform": str(receipt["source_platform"]),
@@ -419,15 +425,24 @@ def capture_receipt(receipt: dict[str, object], root: Path = REPO_ROOT) -> dict[
         (row for row in tables["job_offers"] if row["dedup_key"] == dedup_key), None
     )
     offer_id = existing_offer["offer_id"] if existing_offer else stable_id("offer", dedup_key)
+    existing_application = next(
+        (row for row in tables["applications"] if row["offer_id"] == offer_id), None
+    )
+    captured_at = utc_now()
+    if (
+        existing_application
+        and existing_application.get("submission_reference_hash")
+        == str(receipt["submission_reference_hash"])
+        and existing_application.get("post_application_capture_status") == "complete"
+        and existing_application.get("post_application_capture_at")
+    ):
+        captured_at = existing_application["post_application_capture_at"]
     offer = _offer_row(
         receipt, contract["files"]["job_offers"]["headers"], existing_offer,
         offer_id=offer_id, dedup_key=dedup_key, captured_at=captured_at,
     )
     upsert(tables["job_offers"], "offer_id", offer)
 
-    existing_application = next(
-        (row for row in tables["applications"] if row["offer_id"] == offer_id), None
-    )
     application_id = (
         existing_application["application_id"]
         if existing_application
@@ -466,12 +481,20 @@ def capture_receipt(receipt: dict[str, object], root: Path = REPO_ROOT) -> dict[
 
     additional_outputs = _conditional_outputs(receipt, root)
     _validate_and_commit(root, contract, tables, additional_outputs)
-    return {
+    result = {
         "offer_id": offer_id,
         "application_id": application_id,
         "event_id": event_id,
         "capture_status": "complete",
     }
+    if synchronizer is not None:
+        changed_paths = [contract["files"][name]["path"] for name in TRACKING_TABLES]
+        changed_paths.extend(str(path.relative_to(root)).replace("\\", "/") for path in additional_outputs)
+        sync_result = synchronizer.commit_and_push(
+            sorted(set(changed_paths)), application_id=application_id
+        )
+        result.update(sync_result)
+    return result
 
 
 def build_cdpq_receipt(root: Path, report: dict[str, object]) -> dict[str, object]:
@@ -545,9 +568,13 @@ def build_cdpq_receipt(root: Path, report: dict[str, object]) -> dict[str, objec
 
 
 def capture_cdpq_submission(
-    root: Path, report: dict[str, object]
+    root: Path, report: dict[str, object], *, sync_github: bool = True
 ) -> dict[str, str]:
-    return capture_receipt(build_cdpq_receipt(root.resolve(), report), root.resolve())
+    return capture_receipt(
+        build_cdpq_receipt(root.resolve(), report),
+        root.resolve(),
+        sync_github=sync_github,
+    )
 
 
 def inventory(root: Path = REPO_ROOT) -> list[dict[str, str]]:
@@ -577,13 +604,19 @@ def main(argv: list[str] | None = None) -> int:
             path = REPO_ROOT / path
         payload = json.loads(path.read_text(encoding="utf-8"))
         result = (
-            capture_receipt(payload)
+            capture_receipt(payload, sync_github=True)
             if args.command == "capture"
-            else capture_cdpq_submission(REPO_ROOT, payload)
+            else capture_cdpq_submission(REPO_ROOT, payload, sync_github=True)
         )
         print(json.dumps(result, ensure_ascii=False, sort_keys=True))
         return 0
-    except (OSError, json.JSONDecodeError, job_tracking.TrackingError, PostApplicationCaptureError) as exc:
+    except (
+        OSError,
+        json.JSONDecodeError,
+        job_tracking.TrackingError,
+        PostApplicationCaptureError,
+        GitHubSyncError,
+    ) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 2
 

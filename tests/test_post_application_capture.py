@@ -80,6 +80,10 @@ class PostApplicationCaptureTests(unittest.TestCase):
 
     def test_confirmed_receipt_updates_required_csvs_idempotently(self) -> None:
         first = post_application_capture.capture_receipt(self.receipt(), self.root)
+        first_contents = {
+            path.relative_to(self.root): path.read_bytes()
+            for path in (self.root / "data/job_tracking").glob("*.csv")
+        }
         second = post_application_capture.capture_receipt(self.receipt(), self.root)
 
         self.assertEqual(first["application_id"], second["application_id"])
@@ -91,6 +95,13 @@ class PostApplicationCaptureTests(unittest.TestCase):
         self.assertEqual(application["post_application_capture_status"], "complete")
         self.assertEqual(application["application_status"], "SUBMITTED")
         self.assertTrue(application["post_application_capture_at"])
+        self.assertEqual(
+            first_contents,
+            {
+                path.relative_to(self.root): path.read_bytes()
+                for path in (self.root / "data/job_tracking").glob("*.csv")
+            },
+        )
         job_tracking.validate_all(self.root)
 
     def test_unconfirmed_receipt_is_rejected_without_writes(self) -> None:

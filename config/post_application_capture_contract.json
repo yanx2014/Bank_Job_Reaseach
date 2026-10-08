@@ -3,9 +3,27 @@
   "description": "Inventory and update policy for every versioned CSV after an application outcome.",
   "completion_gate": {
     "confirmed_submission_requires_capture_status": "complete",
+    "github_sync_required_for_automatic_capture": true,
+    "github_sync_completion_requires_remote_sha_match": true,
     "capture_is_idempotent": true,
     "automatic_retry_of_submission": false,
     "reconciliation_input": "secret-free application receipt or safe confirmed-submission report"
+  },
+  "github_sync": {
+    "enabled": true,
+    "remote": "origin",
+    "branch": "phase5-playwright-acceptance-gates",
+    "expected_remote_url": "https://github.com/yanx2014/Bank_Job_Reaseach.git",
+    "commit_message_prefix": "chore(tracking): capture",
+    "allowed_paths": [
+      "data/job_tracking/application_documents.csv",
+      "data/job_tracking/application_events.csv",
+      "data/job_tracking/applications.csv",
+      "data/job_tracking/job_offers.csv",
+      "data/job_tracking/recruiter_actions.csv",
+      "profile/job_application/reusable_form_answers.csv",
+      "recherche_emploi/offres/offres_a_postuler.csv"
+    ]
   },
   "csv_inventory": [
     {
