@@ -273,3 +273,17 @@ runner now classifies only explicit consent and explicit non-consent wording,
 requires one unique semantic match, waits for two stable readbacks after one
 selection, and blocks neutral or unknown choices. Tests cover the three-choice
 control and preserve the no-Submit boundary.
+
+User correction of 8 October 2026: the Languages section is mandatory by
+candidate policy on every application, even when the ATS marks it optional.
+Always add French and English. Do not volunteer `B2` or TOEIC; use `B2` only
+when a CEFR A1-C2 level is explicitly required. A live structure inventory
+showed that CDPQ instead requires qualitative Spoken comprehension and Written
+comprehension choices (`Beginner`, `Intermediate`, `Advanced`, `Expert`) plus a
+fluent checkbox. The reviewed deterministic mapping is French `Expert` and
+English `Advanced`, fluent for both; no CEFR value or score is sent.
+
+The subsequent fresh live iteration verified two separate language entries,
+all four canonical-CV experience entries, the Resume and all four Application
+Questions, then returned to Review. The final Submit control was observed but
+not clicked, and the browser remains open for the user's review.

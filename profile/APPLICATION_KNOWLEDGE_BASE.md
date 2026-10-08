@@ -71,6 +71,7 @@ Do not total overlapping roles twice. For each offer, calculate only the relevan
 - Automation: Power Automate, Power Apps, SharePoint, REST APIs, OpenAI API, Claude Code, Vapi, scheduled Linux tasks.
 - Business analysis: requirements gathering, process analysis, reporting, data quality, user enablement, governance, compliance, workflow improvement.
 - Languages: French native; English B2, TOEIC 800.
+- Application-language entry rule confirmed on 2026-10-08: add both French and English to every application, even when the ATS language section is optional. Do not display an English level unless the ATS makes a CEFR A1-C2 choice mandatory; then use `B2`. Do not volunteer the TOEIC score unless the form specifically requests a test or score. If a qualitative level is mandatory, use the independently verified facts (French `Native`; English bilingual/fluent). Do not infer a French CEFR level; ask if an A1-C2 choice is mandatory for French.
 
 ## Application language
 

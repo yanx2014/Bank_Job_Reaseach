@@ -10,7 +10,8 @@ indiquée ; elles ne remplacent jamais la vérification du formulaire affiché.
   explicitement demandé la conservation sur GitHub le 8 octobre 2026. Le type
   de téléphone, la règle d'historique professionnel exhaustif, les refus des
   choix facultatifs non factuels et promotionnels, et les acquittements
-  obligatoires y sont réutilisables dans leur portée exacte.
+  obligatoires y sont réutilisables dans leur portée exacte. Les langues à
+  toujours ajouter et la règle d'affichage conditionnel du niveau y figurent aussi.
 - `FORM_FILLING_LOGIC.md` : décisions AUTO, OMIT, ASK et BLOCK.
 - `COVER_LETTER_PIPELINE.md` : analyse de l'offre et génération de la lettre.
 

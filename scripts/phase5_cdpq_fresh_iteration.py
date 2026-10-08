@@ -479,9 +479,12 @@ def navigate_to_questions_readonly(page, main, origin, checkpoint):
         time.sleep(0.25)
 
 
-def run(repo_root, report_name, *, authorized_fill, through_experience=False, to_review=False, questions_readonly=False):
+def run(repo_root, report_name, *, authorized_fill, through_experience=False, to_review=False,
+        questions_readonly=False, inspect_languages=False):
     if questions_readonly and (authorized_fill or through_experience or to_review):
         raise ControlledFillError("readonly_mode_disallows_fill")
+    if inspect_languages and (not authorized_fill or through_experience or to_review or questions_readonly):
+        raise ControlledFillError("language_inventory_mode_invalid")
     if to_review:
         through_experience = True
     if through_experience and not authorized_fill:
@@ -499,7 +502,9 @@ def run(repo_root, report_name, *, authorized_fill, through_experience=False, to
     }
     if through_experience:
         from scripts.phase5_cdpq_experience import load_experience, fill_experience, upload_resume
+        from scripts.phase5_cdpq_languages import load_language_records, fill_languages
         records = load_experience(repo_root)
+        language_records = load_language_records(repo_root, answers)
     if to_review or questions_readonly:
         from scripts.phase5_cdpq_questions import (
             load_question_answers, fill_questions, inspect_questions, inspect_question_option_shapes,
@@ -595,10 +600,18 @@ def run(repo_root, report_name, *, authorized_fill, through_experience=False, to
                 mark_step(report, "continue_click")
                 continue_once(page, main, pilot.exact_origin, "My Information", "My Experience", report, checkpoint)
                 report["workflow_stage"] = "my_experience"
+            if inspect_languages:
+                from scripts.phase5_cdpq_languages import safe_language_inventory
+                safe_language_inventory(page, main, pilot.exact_origin, report, checkpoint)
+                report["live_inventory"] = safe_structure(page, main, pilot.exact_origin)
+                report["status"] = "PASS"
+                report["next_action"] = "implement_verified_language_controls"
+                return report
             if through_experience:
                 print("My Experience : saisie depuis les sources vérifiées et chargement du Resume canonique.", flush=True)
                 mark_step(report, "field_readback_and_fill")
                 fill_experience(page, main, pilot.exact_origin, records, answers, report, checkpoint)
+                fill_languages(page, main, pilot.exact_origin, language_records, report, checkpoint)
                 upload_resume(page, main, pilot.exact_origin, repo_root, report, checkpoint)
                 continue_once(page, main, pilot.exact_origin, "My Experience", "Application Questions", report, checkpoint)
                 report["workflow_stage"] = "application_questions"
@@ -640,13 +653,14 @@ def main():
     parser.add_argument("--through-experience", action="store_true")
     parser.add_argument("--to-review", action="store_true")
     parser.add_argument("--questions-readonly", action="store_true")
+    parser.add_argument("--inspect-languages", action="store_true")
     args = parser.parse_args()
     print("CDPQ : réconciliation en lecture seule, aucune saisie ni Continue." if args.questions_readonly else
           "Nouvelle itération CDPQ : Apply Manually, retour au début, aucune soumission finale.", flush=True)
     try:
         report = run(Path(__file__).resolve().parents[1], args.report, authorized_fill=args.authorized_fill,
                      through_experience=args.through_experience, to_review=args.to_review,
-                     questions_readonly=args.questions_readonly)
+                     questions_readonly=args.questions_readonly, inspect_languages=args.inspect_languages)
     except Exception as exc:
         print(f"Arrêt contrôlé : {type(exc).__name__}. Diagnostic sans valeurs dans le rapport.", flush=True)
         return 1

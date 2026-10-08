@@ -49,6 +49,15 @@ promues dans `reusable_form_answers.csv` si elles sont réutilisables. Les répo
 sensibles, temporelles ou propres à l'offre restent dans le catalogue privé
 ignoré ; aucun secret ni matériel de vérification n'est enregistré.
 
+La section Languages est traitée comme obligatoire par politique utilisateur,
+même lorsqu'elle est facultative dans l'ATS : ajouter toujours French et
+English. Ne pas afficher de niveau d'anglais si le niveau est facultatif. Si et
+seulement si l'ATS exige un niveau CECRL A1-C2, renseigner English `B2`. Ne pas
+ajouter le score TOEIC sauf demande explicite d'un test ou score. Pour un niveau
+qualitatif obligatoire, utiliser French `Native` et English `Fluent`. Ne pas
+convertir `Native` en niveau CECRL ; si un niveau A1-C2 français est obligatoire,
+classer la réponse `ASK`.
+
 Après le pilote, l'enregistreur Power Automate Desktop collectera les libellés,
 réponses et pièces utilisés par Yann localement. Un filtre exclura d'emblée les
 secrets ; les nouvelles réponses seront normalisées, confrontées au profil,

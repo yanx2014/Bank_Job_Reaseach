@@ -19,6 +19,7 @@ from scripts.phase5_workday_cdpq_field_metadata_inventory import _safe_field_met
 from scripts.phase5_cdpq_fresh_iteration import stage_on_page, information_plan, bind_controls, refill, stage_control_metadata, continue_once
 from scripts.phase5_cdpq_experience import fill_experience, upload_resume
 from scripts.phase5_cdpq_questions import fill_questions, inspect_questions
+from scripts.phase5_cdpq_languages import fill_languages
 
 
 ORIGIN = "https://cdpq-fixture.invalid"
@@ -170,6 +171,27 @@ def main() -> int:
             fill_experience(page, main, ORIGIN, records, profile, report, lambda: None)
             assert report['experience_entries_verified'] == 2
             assert main.locator('[data-automation-id="formField-companyName"]').count() == 2
+            main.evaluate('''main => {const section=document.createElement('section');section.id='languages';
+              section.innerHTML='<h2>Languages</h2><button id="languageAdd">Add</button>';
+              const add=section.querySelector('button');add.onclick=()=>{const entry=document.createElement('div');entry.className='languageEntry';
+                const choice=(context,label,values)=>{const group=document.createElement('div');group.dataset.automationId=context;
+                  group.innerHTML='<label>'+label+'</label><button>Select One</button><div hidden></div>';
+                  const button=group.querySelector('button'),list=group.lastElementChild;button.onclick=()=>{list.hidden=false};
+                  for(const value of values){const option=document.createElement('div');option.role='option';option.textContent=value;
+                    option.onclick=()=>{button.textContent=value;list.hidden=true};list.append(option)}return group};
+                entry.append(choice('formField-language','Language*',['French','English']));
+                const native=document.createElement('div');native.dataset.automationId='formField-native';
+                native.innerHTML='<label>I am fluent in this language.<input type="checkbox"></label>';entry.append(native);
+                entry.append(choice('formField-684d5f705ba001c809e8a901d4008d03','Spoken comprehension*',['Advanced','Beginner','Expert','Intermediate']));
+                entry.append(choice('formField-684d5f705ba00101a16caf01d4008e03','Written comprehension*',['Advanced','Beginner','Expert','Intermediate']));
+                add.before(entry);add.textContent='Add Another'};main.append(section)}''')
+            languages = [{"language": "French", "fluent": True, "spoken": "Expert", "written": "Expert"},
+                         {"language": "English", "fluent": True, "spoken": "Advanced", "written": "Advanced"}]
+            fill_languages(page, main, ORIGIN, languages, report, lambda: None)
+            assert report['language_entries_verified'] == 2
+            assert main.locator('.languageEntry').count() == 2
+            assert main.locator('[data-automation-id="formField-native"] input').evaluate_all('els=>els.every(el=>el.checked)')
+            assert main.locator('[data-automation-id="formField-language"] button').all_inner_texts() == ['French', 'English']
             # Repeated start/end Month labels must stay scoped to each entry/date group.
             assert main.locator('[data-automation-id="formField-startDate"] [data-automation-id="dateSectionMonth-input"]').nth(1).input_value() == '06'
             assert main.locator('[data-automation-id="formField-endDate"] [data-automation-id="dateSectionMonth-input"]').nth(1).input_value() == '09'
