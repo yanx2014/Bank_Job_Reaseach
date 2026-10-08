@@ -287,3 +287,25 @@ The subsequent fresh live iteration verified two separate language entries,
 all four canonical-CV experience entries, the Resume and all four Application
 Questions, then returned to Review. The final Submit control was observed but
 not clicked, and the browser remains open for the user's review.
+
+## Confirmed submission and mandatory capture (2026-10-08)
+
+Later user corrections superseded the four-entry experience snapshot: ATS forms
+now use only the two canonical records retained in
+`profile/job_application/canonical_experience_records.csv`. The final reviewed
+CDPQ application used those two records, both required language entries and the
+canonical English Resume. The user then authorized final submission. Workday
+displayed an explicit confirmation and the safe report recorded one final action,
+`application_submitted=true` and `submission_confirmation_observed=true`.
+
+The confirmed result is now reconciled into the normalized tracking CSVs: one
+offer, one current application, one append-only event and one uploaded document.
+The CDPQ offer is blocked as already submitted by the normalized duplicate check.
+
+All future submission channels must execute
+`scripts/post_application_capture.py` before the run can be considered complete.
+The applications contract rejects a confirmed submission unless
+`post_application_capture_status=complete`. A capture failure never authorizes a
+second submission; it is reconciled idempotently from the secret-free receipt or
+safe confirmation report. The complete CSV inventory and conditional update rules
+are versioned in `config/post_application_capture_contract.json`.

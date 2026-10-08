@@ -12,6 +12,7 @@ import csv
 import json
 import re
 import time
+from datetime import UTC, datetime
 from urllib.parse import urlsplit
 from pathlib import Path
 
@@ -521,6 +522,9 @@ def submit_final_once(page, main, origin, report, checkpoint):
             report["application_submitted"] = True
             report["final_submit_observed_not_clicked"] = False
             report["submission_confirmation_observed"] = True
+            report["submitted_at_utc"] = (
+                datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+            )
             report["workflow_stage"] = "submitted"
             report["failure_category"] = ""
             checkpoint()
@@ -606,7 +610,8 @@ def run(repo_root, report_name, *, authorized_fill, through_experience=False, to
               "start_page_verified": False, "workflow_stage": "not_observed", "fields_verified": 0,
               "personal_data_entered": False, "continue_clicked": False, "continue_attempts": [],
               "resume_uploaded": False, "application_submitted": False,
-              "failure_category": "", "browser_close_failed": False}
+              "failure_category": "", "browser_close_failed": False,
+              "post_application_capture_status": "not_required"}
     def checkpoint():
         _write_safe_report(path, report)
     from playwright.sync_api import sync_playwright
@@ -727,6 +732,17 @@ def run(repo_root, report_name, *, authorized_fill, through_experience=False, to
             if to_review:
                 if submit_final:
                     submit_final_once(page, main, pilot.exact_origin, report, checkpoint)
+                    report["post_application_capture_status"] = "pending"
+                    checkpoint()
+                    try:
+                        from scripts.post_application_capture import capture_cdpq_submission
+                        capture = capture_cdpq_submission(repo_root, report)
+                    except Exception as exc:
+                        report["failure_category"] = "post_application_capture_failed"
+                        checkpoint()
+                        raise ControlledFillError("post_application_capture_failed") from exc
+                    report["post_application_capture_status"] = "complete"
+                    report["post_application_capture_ids"] = capture
                     report["status"] = "PASS"
                     report["next_action"] = "application_submitted_confirmation_visible"
                     checkpoint()

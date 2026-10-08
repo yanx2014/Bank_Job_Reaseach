@@ -197,8 +197,13 @@ checkpoint et interdit le retry aveugle.
 Sans confirmation, utiliser `SUBMISSION_UNKNOWN`, `is_applied=false` et
 `retry_allowed=false`, puis effectuer une réconciliation en lecture seule.
 
-Après confirmation : écrire l'état et l'événement, préparer l'invitation recruteur
-si applicable, puis masquer l'offre LinkedIn pour éviter une nouvelle recommandation.
+Après confirmation : exécuter la capture obligatoire décrite dans
+`docs/POST_APPLICATION_CAPTURE.md`. Elle écrit l'offre, l'état, l'événement et les
+documents de façon idempotente. Une candidature confirmée ne valide pas le suivi
+tant que `post_application_capture_status` n'est pas `complete`. En cas d'échec,
+réconcilier uniquement les CSV depuis le reçu sûr; ne jamais resoumettre. Préparer
+ensuite l'invitation recruteur si applicable, puis masquer l'offre LinkedIn pour
+éviter une nouvelle recommandation.
 
 ## 4. Règles d'écriture
 
@@ -218,6 +223,10 @@ Commande obligatoire :
 ```bash
 python scripts/job_tracking.py validate
 ```
+
+Le contrat de capture vérifie aussi que chaque CSV versionné possède une politique
+explicite. Toute nouvelle voie de candidature doit produire le même reçu non secret
+et appeler `scripts/post_application_capture.py` après confirmation.
 
 ## 5. Fichier privé des réponses
 

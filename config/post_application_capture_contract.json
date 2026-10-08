@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Inventory and update policy for every versioned CSV after an application outcome.",
+  "completion_gate": {
+    "confirmed_submission_requires_capture_status": "complete",
+    "capture_is_idempotent": true,
+    "automatic_retry_of_submission": false,
+    "reconciliation_input": "secret-free application receipt or safe confirmed-submission report"
+  },
+  "csv_inventory": [
+    {
+      "path": "data/contacts_bancaires.csv",
+      "role": "banking outreach contacts",
+      "after_application": "conditional",
+      "action": "Update only when a recruiter outreach action is created for the submitted offer."
+    },
+    {
+      "path": "data/job_application_registry.csv",
+      "role": "legacy duplicate-prevention registry",
+      "after_application": "read_only",
+      "action": "Do not add new rows; the normalized job-tracking CSVs are authoritative for new applications."
+    },
+    {
+      "path": "data/job_tracking/application_documents.csv",
+      "role": "documents used by an application",
+      "after_application": "required_when_documents_used",
+      "action": "Upsert every uploaded or generated document with its hash, language, source and status."
+    },
+    {
+      "path": "data/job_tracking/application_events.csv",
+      "role": "append-only application audit log",
+      "after_application": "required",
+      "action": "Append one idempotent submission-confirmed-and-captured event."
+    },
+    {
+      "path": "data/job_tracking/applications.csv",
+      "role": "current application state",
+      "after_application": "required",
+      "action": "Upsert the current state and require post_application_capture_status=complete for a confirmed submission."
+    },
+    {
+      "path": "data/job_tracking/job_offers.csv",
+      "role": "canonical offer identity",
+      "after_application": "required",
+      "action": "Ensure the exact offer exists and refresh only verified offer identity fields."
+    },
+    {
+      "path": "data/job_tracking/offer_evaluations.csv",
+      "role": "screening and eligibility decisions",
+      "after_application": "pre_application",
+      "action": "Do not invent a retrospective evaluation; it must already be recorded during screening."
+    },
+    {
+      "path": "data/job_tracking/recruiter_actions.csv",
+      "role": "recruiter invitations, messages and follow-ups",
+      "after_application": "conditional",
+      "action": "Create or update only when an exact recruiter action is planned or performed."
+    },
+    {
+      "path": "data/job_tracking/search_runs.csv",
+      "role": "search execution and result boundary",
+      "after_application": "not_applicable",
+      "action": "Updated by search runs, not by application completion."
+    },
+    {
+      "path": "examples/form_answers_private.example.csv",
+      "role": "private answer catalog template",
+      "after_application": "template_only",
+      "action": "Never store application data in the example; update the ignored runtime private catalog instead."
+    },
+    {
+      "path": "profile/job_application/canonical_experience_records.csv",
+      "role": "validated resume-derived work experience",
+      "after_application": "profile_source",
+      "action": "Do not change after an application unless the canonical resume itself changes and is revalidated."
+    },
+    {
+      "path": "profile/job_application/reusable_form_answers.csv",
+      "role": "validated reusable non-secret answers",
+      "after_application": "conditional",
+      "action": "Promote only newly approved reusable non-secret answers; never generalize employer-specific answers."
+    },
+    {
+      "path": "recherche_emploi/offres/offres_a_postuler.csv",
+      "role": "application execution queue",
+      "after_application": "conditional",
+      "action": "Mark the matching queued offer complete when its reference is present."
+    },
+    {
+      "path": "recherche_emploi/offres/reviewed_offers.csv",
+      "role": "reviewed-offer history",
+      "after_application": "pre_application",
+      "action": "Keep the screening verdict; do not rewrite it as an application event."
+    }
+  ]
+}

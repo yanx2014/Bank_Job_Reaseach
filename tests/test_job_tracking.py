@@ -12,7 +12,19 @@ from scripts import job_tracking
 
 class JobTrackingContractTests(unittest.TestCase):
     def test_empty_repository_templates_validate(self) -> None:
-        counts = job_tracking.validate_all()
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "config").mkdir(parents=True)
+            contract = json.loads(job_tracking.CONTRACT_PATH.read_text(encoding="utf-8"))
+            (root / "config/job_tracking_contract.json").write_text(
+                json.dumps(contract), encoding="utf-8"
+            )
+            for spec in contract["files"].values():
+                path = root / spec["path"]
+                path.parent.mkdir(parents=True, exist_ok=True)
+                with path.open("w", newline="", encoding="utf-8") as handle:
+                    csv.writer(handle, lineterminator="\n").writerow(spec["headers"])
+            counts = job_tracking.validate_all(root)
         self.assertEqual(
             counts,
             {
@@ -76,8 +88,26 @@ class JobTrackingContractTests(unittest.TestCase):
             "application_status": "SUBMITTED",
             "submitted_at": "2026-10-07T10:00:00Z",
             "blocker_type": "none",
+            "post_application_capture_status": "complete",
+            "post_application_capture_at": "2026-10-07T10:00:01Z",
+            "post_application_capture_version": "1.0.0",
         }
         job_tracking.validate_applications([row])
+
+    def test_confirmed_submission_requires_post_application_capture(self) -> None:
+        row = {
+            "is_applied": "true",
+            "retry_allowed": "false",
+            "submission_confirmation_status": "confirmed",
+            "application_status": "SUBMITTED",
+            "submitted_at": "2026-10-07T10:00:00Z",
+            "blocker_type": "none",
+            "post_application_capture_status": "pending",
+            "post_application_capture_at": "",
+            "post_application_capture_version": "",
+        }
+        with self.assertRaisesRegex(job_tracking.TrackingError, "post-application capture"):
+            job_tracking.validate_applications([row])
 
     def test_country_priority_is_fixed(self) -> None:
         row = {

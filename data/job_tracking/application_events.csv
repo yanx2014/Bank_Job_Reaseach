@@ -1,1 +1,2 @@
 schema_version,event_id,application_id,offer_id,event_type,event_at,actor_type,from_status,to_status,result,safe_error_category,metadata_json,correlation_id
+1.0.0,event-4071fe2ea995918dc0e7fdfd,application-dbf66ef1a159e12816523278,offer-d82477e5625b196d5dd9cf2c,submission_confirmed_and_captured,2026-10-08T09:12:53.235188+00:00,system,READY_TO_SUBMIT,SUBMITTED,success,,"{""application_method"":""company_ats"",""capture_version"":""1.0.0""}",capture-927c7a0c97c5046a348b6d1e

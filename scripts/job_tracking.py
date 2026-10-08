@@ -275,6 +275,15 @@ def validate_applications(rows: list[dict[str, str]]) -> None:
                 raise TrackingError(
                     f"applications row {row_number}: ambiguous submission must fail closed"
                 )
+        capture_complete = row.get("post_application_capture_status") == "complete"
+        if is_applied and (
+            not capture_complete
+            or not row.get("post_application_capture_at")
+            or not row.get("post_application_capture_version")
+        ):
+            raise TrackingError(
+                f"applications row {row_number}: confirmed submission requires complete post-application capture"
+            )
         if row["blocker_type"] in {"captcha", "mfa", "ambiguous_state"} and retry_allowed:
             raise TrackingError(
                 f"applications row {row_number}: blocking challenge cannot allow blind retry"

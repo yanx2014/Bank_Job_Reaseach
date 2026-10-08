@@ -71,7 +71,7 @@ Do not total overlapping roles twice. For each offer, calculate only the relevan
 - Automation: Power Automate, Power Apps, SharePoint, REST APIs, OpenAI API, Claude Code, Vapi, scheduled Linux tasks.
 - Business analysis: requirements gathering, process analysis, reporting, data quality, user enablement, governance, compliance, workflow improvement.
 - Languages: French native; English B2, TOEIC 800.
-- Application-language entry rule confirmed on 2026-10-08: add both French and English to every application, even when the ATS language section is optional. Do not display an English level unless the ATS makes a CEFR A1-C2 choice mandatory; then use `B2`. Do not volunteer the TOEIC score unless the form specifically requests a test or score. If a qualitative level is mandatory, use the independently verified facts (French `Native`; English bilingual/fluent). Do not infer a French CEFR level; ask if an A1-C2 choice is mandatory for French.
+- Application-language entry rule confirmed on 2026-10-08: add both French and English to every application, even when the ATS language section is optional. If `Bilingual` is offered for both language entries, select it for both. Otherwise, select `Native language` for French when offered, or the highest recognized French proficiency available. For English, select `Advanced` when offered; if it is absent, select the recognized proficiency choice immediately below the highest available choice. Use English `B2` only when an A1-C2 CEFR choice is mandatory. Do not volunteer the TOEIC score unless the form specifically requests a test or score. Do not infer a French CEFR level; ask if an A1-C2 choice is mandatory for French.
 
 ## Application language
 
@@ -95,6 +95,11 @@ Apply `config/APPLICATION_LANGUAGE_POLICY.md`. The job posting's language contro
 - Archived variants: `recherche_emploi/cv/pdf/archive/` — never use for an application.
 
 ## Learning loop after every application
+
+The channel-independent completion hook is `scripts/post_application_capture.py`.
+It must run after every technically confirmed application and before the workflow
+is considered complete. If capture fails, reconcile only the CSV projection from
+the safe report or receipt; never repeat the submission.
 
 Append or update only verified information that can improve future applications:
 

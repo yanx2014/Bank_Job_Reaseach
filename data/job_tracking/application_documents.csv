@@ -1,1 +1,2 @@
 schema_version,document_id,application_id,offer_id,document_type,language,filename,sha256,source_version,linkedin_match_status,verified_at,storage_reference,document_status
+1.0.0,document-94e0886826d7dffb0859bd24,application-dbf66ef1a159e12816523278,offer-d82477e5625b196d5dd9cf2c,resume,en,Resume_Yann-Emmanuel_BROU.pdf,da8414528b393802481a728eaa668b49a9a82dd1639e6cd688f7b1916cde0f6d,canonical_resume_pdf,matched,2026-10-08T09:12:53.235188+00:00,recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf,uploaded

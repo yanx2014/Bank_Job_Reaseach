@@ -83,7 +83,8 @@
         "schema_version", "application_id", "offer_id", "is_applied",
         "application_status", "pipeline_stage", "application_method",
         "application_site", "human_input_required", "blocker_type",
-        "retry_allowed", "submission_confirmation_status", "updated_at"
+        "retry_allowed", "submission_confirmation_status", "updated_at",
+        "post_application_capture_status"
       ],
       "headers": [
         "schema_version", "application_id", "offer_id", "is_applied",
@@ -96,7 +97,9 @@
         "submission_confirmation_status", "submission_reference_hash",
         "last_action_at", "next_action", "next_action_due_at",
         "outcome_status", "response_received_at", "interview_count",
-        "last_error_category", "safe_notes", "updated_at"
+        "last_error_category", "safe_notes", "updated_at",
+        "post_application_capture_status", "post_application_capture_at",
+        "post_application_capture_version"
       ],
       "enums": {
         "application_status": ["NOT_STARTED", "ELIGIBLE_QUEUED", "IN_PROGRESS", "BLOCKED", "READY_TO_SUBMIT", "SUBMISSION_UNKNOWN", "SUBMITTED", "NOT_APPLIED", "WITHDRAWN", "OFFER_CLOSED"],
@@ -107,7 +110,8 @@
         "form_status": ["not_started", "in_progress", "completed", "blocked"],
         "blocker_type": ["none", "captcha", "mfa", "missing_information", "authentication", "provider_error", "ambiguous_state", "other"],
         "submission_confirmation_status": ["not_attempted", "confirmed", "unknown", "failed"],
-        "outcome_status": ["not_applicable", "awaiting_response", "assessment", "interview", "offer", "hired", "rejected", "withdrawn", "no_response"]
+        "outcome_status": ["not_applicable", "awaiting_response", "assessment", "interview", "offer", "hired", "rejected", "withdrawn", "no_response"],
+        "post_application_capture_status": ["not_required", "pending", "complete"]
       },
       "booleans": ["is_applied", "human_input_required", "retry_allowed"],
       "nonnegative_integers": ["interview_count"]
