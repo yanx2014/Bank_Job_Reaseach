@@ -142,3 +142,109 @@ two required button-choice controls verified, one Continue, and the
 uploaded and no application submitted by this gate. The next implementation
 step is the experience/document stage; repeated Month/Year fields must be
 bound within their start/end-date groups rather than by labels alone.
+
+## Fresh-from-first-page iterations (2026-10-08)
+
+The user's newer instruction supersedes checkpoint-based continuation: every
+new live iteration must enter through **Apply Manually** and start at **My
+Information**. Never use **Use My Last Application** or treat old runtime
+reports as evidence that fields are already complete.
+
+`scripts/phase5_cdpq_fresh_iteration.py --report <fresh-output-name>
+--authorized-fill` implements this entry. It uses a new non-persistent browser
+context, reads only the reviewed candidate profile as its answer source, and
+classifies the current DOM. A server-restored draft is navigated back to its
+first page, not deleted or duplicated. Verified facts are assigned again and
+read back; unknown populated optional fields are not erased. Output report
+names must be new and start with `phase5_workday_cdpq_fresh_`.
+
+The first-page heading alone is not readiness evidence: Workday can render it
+before its actual controls. The runner waits for the complete stable layout.
+An observed load-error page is handled according to its instructions; under
+the user's explicit fallback authorization, an instruction-free load failure
+may receive one reload before any application write or Continue. Instructions
+to wait or contact support stop this recovery. It never repeats an ambiguous
+application mutation and never clicks final Submit. Network diagnostics retain
+categories/statuses only, not request URLs, headers, bodies, or console text.
+
+The current fresh runner supports first-page fill and one intermediate
+Continue, then inventories My Experience. Completing later pages and stopping
+at Review remains required work, not a claimed outcome of this runner. The
+five-second pause before closing the browser is preserved.
+
+The fresh live iteration subsequently passed: the ATS displayed a load error
+with a reload instruction, one reload restored the form, all ten planned
+answers were read back, and one Continue reached My Experience. This verifies
+the recovery of that observed loading failure, not a claimed backend root
+cause for every HTTP error.
+
+The optional `--through-experience` extension reads the four employer/title/
+date records from the verified knowledge base, binds repeated dates within
+each individual entry, and uploads the canonical English Resume. Its offline
+Chromium regression covers repeated entries without duplicate additions,
+scoped Month/Year inputs, and explicit upload-completion readback. A live
+result for later pages is still required before claiming application readiness.
+
+The subsequent live run verified all four experience entries, confirmed the
+Resume upload, and clicked the second intermediate Continue once. Same-session
+read-only evidence shows **Application Questions**, with four required
+button-based choices and no visible HTML text input. The old input-only
+readiness check therefore raised a false failure after the transition. It now
+includes button-based question controls and records the observed stage before
+waiting for complete readiness.
+
+Segmented Workday dates require keyboard entry and final composite readback.
+The live checks found that a previously verified month can change after the
+year is committed. The runner reconciles the observed numeric month using
+single native spin-control increments, checks each exact increment, and then
+rechecks both month and year. No uncertain keystroke is blindly repeated.
+
+Three application questions require the user's own answers: prior awareness
+of the employer pledge, whether it influenced the decision to apply, and
+optional AI-screening consent. They must not be inferred. No final submission
+has occurred; reaching Review remains pending those answers and later gates.
+
+The user subsequently supplied the three answers. They are stored only in
+the ignored local `runtime/private/cdpq_question_answers.json`, scoped to this
+origin and requisition; AI consent is not generalized to other employers.
+
+The user's newer source correction is authoritative: experience **titles,
+locations and descriptions must be copied from the canonical Resume**, not
+enriched from LinkedIn or the knowledge base. Run
+`scripts/phase5_cdpq_resume_source.py --extract` with the PDF-capable runtime.
+It extracts four entries (four locations, two descriptions present in the PDF)
+without printing personal values, and binds the private extraction to the
+actual PDF hash. The live runner rejects a stale extraction. Prior saved
+experience titles are not final evidence; the next fresh iteration must replace
+them with the PDF source text under the latest title rule below. Descriptions
+absent from the PDF stay empty.
+
+User correction of 8 October 2026: in both French and English, a form job title
+is only the CV title text **before the first comma**, with surrounding whitespace
+removed. Do not append the qualification after the comma, translate the title,
+or change the canonical PDFs. Locations and descriptions retain their complete
+CV text. Private extractions carry a versioned title policy; the runner rejects
+old extractions and titles that still contain a comma.
+
+The following fresh live iteration verified all four CV-derived experience
+entries with that title rule, replaced/re-uploaded the canonical Resume, and
+reached Application Questions after two intermediate Continues. Two answers
+were verified; the third choice click did not pass the immediate readback.
+No third Continue or final Submit occurred. A subsequent read-only session
+returned to My Information and performed no application writes or Continue;
+it could not confirm persistence of the third choice.
+
+The question handler now waits for two stable readbacks after one choice click,
+without another click, and rechecks all four answers before Continue. Offline
+Chromium tests cover delayed dropdown updates and exactly one click per answer.
+This fixes a verified timing weakness in the code, but the closed live session
+does not establish that timing was the sole cause of its third-choice mismatch.
+
+The untruncated AI consent statement additionally discloses use of de-identified
+personal information by providers to improve their tools. That material clause
+was absent from the initial question presented to the user. The user has been
+asked whether to maintain consent; **Review remains pending that answer**.
+`--to-review` now requires the corresponding explicit scoped acknowledgement
+in the ignored private answers file. No consent response is published in Git.
+When authorized and successful, this mode keeps Review open and never clicks
+Submit. A normal user closure does not invalidate the successful checkpoint.

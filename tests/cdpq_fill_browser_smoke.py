@@ -16,6 +16,9 @@ from scripts.phase5_workday_cdpq_controlled_fill import (
     _LiveControl, _write_safe_report, _complete_required_button_choice,
 )
 from scripts.phase5_workday_cdpq_field_metadata_inventory import _safe_field_metadata
+from scripts.phase5_cdpq_fresh_iteration import stage_on_page, information_plan, bind_controls, refill, stage_control_metadata, continue_once
+from scripts.phase5_cdpq_experience import fill_experience, upload_resume
+from scripts.phase5_cdpq_questions import fill_questions, inspect_questions
 
 
 ORIGIN = "https://cdpq-fixture.invalid"
@@ -122,6 +125,114 @@ def main() -> int:
             assert _complete_required_button_choice(page, main, ORIGIN, "formField-phoneType", "Mobile",
                                                     lambda: checkpoints.append(True)) == 0
             assert len(checkpoints) == 1
+            from test_phase5_cdpq_fresh_iteration import fixture
+            definitions, answers = fixture(preferred=True)
+            markup = '<main><h2 hidden>My Information</h2><h2>My Information</h2>'
+            for index, field in enumerate(definitions):
+                kind = field['input_type']
+                group = ' name="former"' if kind == 'radio' else ''
+                required = ' required' if field['required'] else ''
+                marker = '<legend>Previously worked here*</legend>' if kind == 'radio' else ''
+                markup += (f'<div data-automation-id="{field["field_context"]}">{marker}'
+                           f'<label for="fresh{index}">{field["label"]}</label>'
+                           f'<input id="fresh{index}" type="{kind}"{group}{required}></div>')
+            page.set_content(markup + '</main>')
+            assert stage_on_page(main) == 'My Information'
+            fields = _safe_field_metadata(main, exact_origin=ORIGIN)
+            fresh_plan = information_plan(fields, answers, ORIGIN)
+            fresh_controls = bind_controls(page, main, ORIGIN, fields, fresh_plan)
+            page.locator('#fresh0').fill('Old draft is not evidence')
+            # The fixture represents the selected phone-code display separately.
+            page.locator('[data-automation-id="formField-countryPhoneCode"]').evaluate(
+                "el => el.insertAdjacentHTML('beforeend', '<div data-automation-id=selectedItem>France (+33)</div>')")
+            verified = []
+            refill(fresh_plan, fresh_controls, lambda f: None, verified.append)
+            assert len(verified) == 10
+            assert page.locator('#fresh0').input_value() == answers['identity.first_name']['value']
+            entry = '<div class="entry">'
+            for context in ('jobTitle', 'companyName', 'location', 'roleDescription', 'currentlyWorkHere'):
+                kind = 'checkbox' if context == 'currentlyWorkHere' else 'text'
+                element = '<textarea></textarea>' if context == 'roleDescription' else f'<input type="{kind}">'
+                entry += f'<div data-automation-id="formField-{context}">{element}</div>'
+            for context in ('startDate', 'endDate'):
+                entry += f'''<div data-automation-id="formField-{context}"><input role="spinbutton" data-automation-id="dateSectionMonth-input" onkeydown="if(event.key==='ArrowUp') this.value=Number(this.value)+1; if(event.key==='ArrowDown') this.value=Number(this.value)-1;">
+                  <input data-automation-id="dateSectionYear-input" onkeydown="if(event.key==='Backspace') this.parentElement.querySelectorAll('input').forEach(el=>el.value=''); if(event.ctrlKey && event.key.toLowerCase()==='a') this.dataset.typed=''; else if(/^[0-9]$/.test(event.key)) this.dataset.typed=(this.dataset.typed||'')+event.key"
+                    onblur="if(this.dataset.typed!==this.value) this.value=''; else if(!this.dataset.shifted){{this.previousElementSibling.value=Number(this.previousElementSibling.value)%12+1;this.dataset.shifted='true'}}"></div>'''
+            entry += '</div>'
+            page.set_content('<main><h2>My Experience</h2>' + entry + '''
+              <button onclick="let entry=document.querySelector('.entry').cloneNode(true); entry.querySelectorAll('input,textarea').forEach(el=>{el.value='';el.checked=false}); this.before(entry)">Add Another</button>
+              <div data-automation-id="formField-linkedInAccount"><input></div>
+              <div data-automation-id="attachments-FileUpload"><input type="file" onchange="if(this.files.length) this.insertAdjacentHTML('afterend','<span>'+this.files[0].name+' Successfully Uploaded!</span>')"></div></main>''')
+            records = [{"company": "Fixture A", "title": "Analyst", "location": "Fixture City", "description": "Exact CV sentence.", "start": ("01", "2023"), "end": ("12", "2024")},
+                       {"company": "Fixture B", "title": "Assistant", "location": "Fixture City", "description": "", "start": ("06", "2021"), "end": ("09", "2022")}]
+            profile = {"contact.linkedin": {"value": "https://example.invalid/profile", "status": "verified", "scope": "application_form"}}
+            report = {}
+            fill_experience(page, main, ORIGIN, records, profile, report, lambda: None)
+            assert report['experience_entries_verified'] == 2
+            assert main.locator('[data-automation-id="formField-companyName"]').count() == 2
+            # Repeated start/end Month labels must stay scoped to each entry/date group.
+            assert main.locator('[data-automation-id="formField-startDate"] [data-automation-id="dateSectionMonth-input"]').nth(1).input_value() == '06'
+            assert main.locator('[data-automation-id="formField-endDate"] [data-automation-id="dateSectionMonth-input"]').nth(1).input_value() == '09'
+            fill_experience(page, main, ORIGIN, records, profile, report, lambda: None)
+            assert main.locator('[data-automation-id="formField-companyName"]').count() == 2
+            resume = Path(directory) / 'recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf'
+            resume.parent.mkdir(parents=True)
+            resume.write_bytes(b'%PDF-fixture')
+            upload_resume(page, main, ORIGIN, Path(directory), report, lambda: None)
+            assert report['resume_uploaded'] is True
+            assert report['date_month_corrections'] > 0
+            root = main.locator('[data-automation-id="attachments-FileUpload"]')
+            root.evaluate('''(el, filename) => {el.querySelector('span').remove();
+              const tile=document.createElement('div'); tile.innerHTML='<span>'+filename+'</span><span>Successfully Uploaded!</span>';
+              const remove=document.createElement('button'); remove.textContent='Delete file';
+              remove.onclick=()=>{window.removals=(window.removals||0)+1;tile.remove()};
+              tile.append(remove);el.append(tile);}''', resume.name)
+            upload_resume(page, main, ORIGIN, Path(directory), report, lambda: None)
+            assert report['previous_resume_removed'] and report['resume_uploaded']
+            assert page.evaluate('window.removals') == 1
+            print('PASS: fresh experience fields, date commit and canonical attachment replacement', flush=True)
+            page.set_content('<main><h2>Application Questions</h2><div data-automation-id="formField-question"><label>Fixture question*</label><button>Select One</button><input hidden></div></main>')
+            assert _safe_field_metadata(main, exact_origin=ORIGIN) == []
+            question_metadata = stage_control_metadata(main, ORIGIN)
+            assert len(question_metadata) == 1 and question_metadata[0]['input_type'] == 'button_choice'
+            labels = [
+                'Have you heard about our employer pledge?',
+                'Has this distinctive employer pledge influenced your decision?',
+                'With your consent, your application may be managed using artificial intelligence. This consent is optional and does not affect your application.',
+                'Are you legally authorized to work for La Caisse at the location where the position is based?',
+            ]
+            page.set_content('<main><h2>Application Questions</h2></main>')
+            main.evaluate('''(main, labels) => {for (const [i,label] of labels.entries()) {
+              const group=document.createElement('div'); group.dataset.automationId='formField-question'+i;
+              group.innerHTML='<label>'+label+'*</label><button>Select One</button><input hidden><div hidden></div>';
+              const button=group.querySelector('button');const list=group.lastElementChild;
+              for(const value of ['Yes','No']) {const option=document.createElement('div');option.role='option';option.textContent=value;
+                option.onclick=()=>{window.choiceClicks=(window.choiceClicks||0)+1;list.hidden=true;setTimeout(()=>{button.textContent=value}, 200)};list.append(option)}
+              button.onclick=()=>{list.hidden=false};main.append(group);}
+              const next=document.createElement('button');next.textContent='Save and Continue';
+              next.onclick=()=>{window.continues=(window.continues||0)+1;main.innerHTML='<h2>Review</h2><button onclick="window.finalClicks=(window.finalClicks||0)+1">Submit</button>'};main.append(next);
+            }''', labels)
+            report = {'continue_attempts': [], 'application_submitted': False}
+            explicit = dict(zip(('employer_pledge_awareness', 'employer_pledge_influence',
+                                 'optional_ai_screening_consent', 'france_work_authorization'), (False, False, True, True)))
+            inspection = inspect_questions(page, main, ORIGIN, explicit)
+            assert len(inspection) == 4 and all(item['unselected'] for item in inspection)
+            assert not page.evaluate('window.continues || 0')
+            fill_questions(page, main, ORIGIN, explicit, report, lambda: None)
+            assert report['application_questions_verified'] == 4
+            assert page.evaluate('window.choiceClicks') == 4
+            assert all(item['matches_reviewed'] for item in inspect_questions(page, main, ORIGIN, explicit))
+            continue_once(page, main, ORIGIN, 'Application Questions', 'Review', report, lambda: None)
+            assert report['workflow_stage'] == 'review' and report['final_submit_observed_not_clicked']
+            assert page.evaluate('window.continues') == 1
+            assert not page.evaluate('window.finalClicks || 0')
+            try:
+                continue_once(page, main, ORIGIN, 'Review', 'Review', report, lambda: None)
+            except ControlledFillError as exc:
+                assert str(exc) == 'final_submission_forbidden'
+            else:
+                raise AssertionError('Review must never advance automatically')
+            print('PASS: button-only questions and final Review without Submit', flush=True)
         finally:
             browser.close()
     print("PASS: offline Chromium fill/readback, delayed checkbox, accurate failure counts, stable identity after expansion to 13 fields, two scoped preferred names")

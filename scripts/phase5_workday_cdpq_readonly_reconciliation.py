@@ -117,7 +117,7 @@ def _approved_layout(expected, observed, answers, origin):
     return approved, additions, conditional
 
 
-def classify_values(plan, read_value) -> dict[str, int]:
+def classify_values(plan, read_value, on_result=None) -> dict[str, int]:
     """Only aggregate comparisons leave this function; values stay in memory."""
     counts = {"approved_matches": 0, "empty": 0, "conflicts": 0,
               "omitted_empty": 0, "omitted_populated": 0}
@@ -125,13 +125,16 @@ def classify_values(plan, read_value) -> dict[str, int]:
         current = read_value(field)
         empty = current is False if field.input_type in {"checkbox", "radio"} else current == ""
         if field.omit:
-            counts["omitted_empty" if empty else "omitted_populated"] += 1
+            state = "omitted_empty" if empty else "omitted_populated"
         elif current == field.value and type(current) is type(field.value):
-            counts["approved_matches"] += 1
+            state = "approved_matches"
         elif empty:
-            counts["empty"] += 1
+            state = "empty"
         else:
-            counts["conflicts"] += 1
+            state = "conflicts"
+        counts[state] += 1
+        if on_result is not None:
+            on_result(field, state)
     return counts
 
 
@@ -148,7 +151,8 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
                        bound_retry: bool = False,
                        origin_retry: bool = False,
                        trace_retry: bool = False,
-                       reviewed_source: tuple[str, str] | None = None) -> dict[str, object]:
+                       reviewed_source: tuple[str, str] | None = None,
+                       inspect_after_pass: bool = False) -> dict[str, object]:
     if reviewed_source is not None and (len(reviewed_source) != 2 or len(set(reviewed_source)) != 2
             or any(not re.fullmatch(r"phase5_workday_cdpq_[a-z0-9_]+\.json", name) for name in reviewed_source)):
         raise ControlledFillError("invalid_reviewed_report_names")
@@ -166,9 +170,18 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
         REVIEWED_RETRY_REPORT_NAME if reviewed_retry else
         "phase5_workday_cdpq_one_session_pilot.json"
     ))
-    require_ambiguous_pilot(previous, origin=pilot.exact_origin,
-                            requisition=pilot.job_requisition_id,
-                            allow_continue=reviewed_source is not None)
+    if inspect_after_pass:
+        if (reviewed_source is None or previous.get("status") != "PASS"
+                or previous.get("exact_origin") != pilot.exact_origin
+                or previous.get("job_requisition_id") != pilot.job_requisition_id
+                or previous.get("workflow_stage") != "my_experience"
+                or previous.get("continue_clicked") is not True
+                or previous.get("application_submitted") is not False):
+            raise ControlledFillError("passed_experience_checkpoint_required")
+    else:
+        require_ambiguous_pilot(previous, origin=pilot.exact_origin,
+                                requisition=pilot.job_requisition_id,
+                                allow_continue=reviewed_source is not None)
     status = _json(repo_root / "runtime" / "phase5_cdpq_pilot_status.json")
     metadata = _json(repo_root / "runtime" / "phase5_workday_cdpq_field_metadata_inventory.json")
     candidate = _json(repo_root / "profile" / "job_application" / "candidate_profile.json")
@@ -253,11 +266,46 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
             experience = main.get_by_role("heading", name="My Experience", exact=True)
             if reviewed_source is not None and experience.count() == 1 and experience.is_visible():
                 report.update(status="PASS", workflow_stage="my_experience", outcome="advanced_confirmed")
-                report["field_metadata"] = _safe_field_metadata(main, exact_origin=pilot.exact_origin)
+                report["field_metadata"] = wait_for_stable_metadata(
+                    lambda: _safe_field_metadata(main, exact_origin=pilot.exact_origin))
+                report["field_count"] = len(report["field_metadata"])
+                report["experience_structure"] = main.locator('[data-automation-id]').evaluate_all(r"""els => els
+                  .map(el => ({tag: el.tagName.toLowerCase(), automation: el.getAttribute('data-automation-id'), role: el.getAttribute('role')}))
+                  .filter(el => /^[a-zA-Z0-9_-]{1,100}$/.test(el.automation || ''))""")
+                report["file_inputs"] = main.locator('input[type="file"]').evaluate_all("els => els.map(el => ({multiple: el.multiple, accept: el.accept}))")
                 return report
             if any(marker in main.inner_text(timeout=5000).casefold() for marker in SIGN_IN_FAILURE_MARKERS):
                 raise ControlledFillError("sign_in_rejected")
             if time.monotonic() >= deadline:
+                body_text = page.locator("body").inner_text(timeout=5000).casefold()
+                report["page_markers"] = [marker for marker in (
+                    "candidate home", "my applications", "application status", "in progress",
+                    "continue application", "already applied", "already started", "sign in",
+                    "draft", "application submitted", "start your application", "my experience",
+                    "resume application", "r04871", "my information",
+                ) if marker in body_text]
+                report["available_actions"] = []
+                report["visible_stage_headings"] = page.get_by_role("heading").evaluate_all(r"""els => els
+                  .filter(el => el.getBoundingClientRect().width > 0 && el.getBoundingClientRect().height > 0)
+                  .map(el => ({tag: el.tagName.toLowerCase(), stages: ['My Information','My Experience','Application Questions','Voluntary Disclosures','Review']
+                    .filter(stage => (el.innerText || '').includes(stage))})).filter(el => el.stages.length)""")
+                report["main_count"] = main.count()
+                report["flow_containers"] = page.locator('[data-automation-id^="applyFlow"]').evaluate_all(r"""els => els
+                  .filter(el => el.getBoundingClientRect().width > 0 && el.getBoundingClientRect().height > 0)
+                  .map(el => el.getAttribute('data-automation-id')).filter(x => /^[a-zA-Z0-9_-]{1,100}$/.test(x))""")
+                try:
+                    report["unclassified_field_metadata"] = _safe_field_metadata(main, exact_origin=pilot.exact_origin)
+                except Exception:
+                    report["unclassified_field_metadata"] = []
+                for role in ("button", "link"):
+                    for label in ("Continue Application", "Continue", "Resume Application", "View Application",
+                                  "Edit Application", "Candidate Home", "My Applications", "Sign In", "Apply",
+                                  "Cancel", "OK", "View", "Edit", "Start Application", "Continue Applying",
+                                  "Save and Continue", "Back", "Go Back"):
+                        locators = page.get_by_role(role, name=label, exact=True)
+                        count = sum(locators.nth(i).is_visible() for i in range(locators.count()))
+                        if count:
+                            report["available_actions"].append({"role": role, "label": label, "count": count})
                 raise ControlledFillError("my_information_stage_not_observed")
             time.sleep(1)
 
@@ -331,7 +379,14 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
                                 position=positions[field.fingerprint],
                                 expected_count=len(observed),
                                 field_context=str(observed[positions[field.fingerprint]].get("field_context", ""))).read()
-        report["counts"] = classify_values(full_plan, read_value)
+        report["field_readback_states"] = []
+        def record_read_state(field, state):
+            report["field_readback_states"].append({
+                "field_fingerprint": field.fingerprint, "input_type": field.input_type,
+                "answer_key": field.answer_key, "state": state,
+                "field_context": observed[positions[field.fingerprint]].get("field_context", ""),
+            })
+        report["counts"] = classify_values(full_plan, read_value, record_read_state)
         report["binding_strategy"] = "single_control_identity"
         text_fields = [field for field in full_plan
                        if field.input_type in {"text", "email", "tel"}]
@@ -428,7 +483,8 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
             except Exception:
                 report["browser_close_failed"] = True
                 report["status"] = "FAIL"
-                report["failure_category"] = "browser_close_failed"
+                if not report.get("failure_category"):
+                    report["failure_category"] = "browser_close_failed"
                 report["next_action"] = "manual_review"
         report["checked_at_utc"] = datetime.now(UTC).isoformat()
         _write_report(path, report)
@@ -436,7 +492,8 @@ def run_reconciliation(repo_root: Path, *, reviewed_retry: bool = False,
 
 def main() -> int:
     reviewed_source = None
-    if len(sys.argv) == 5 and sys.argv[1] == "--source-report" and sys.argv[3] == "--report":
+    inspect_after_pass = len(sys.argv) == 6 and sys.argv[5] == "--after-pass"
+    if len(sys.argv) in {5, 6} and sys.argv[1] == "--source-report" and sys.argv[3] == "--report" and (len(sys.argv) == 5 or inspect_after_pass):
         reviewed_source = (sys.argv[2], sys.argv[4])
     if reviewed_source is None and sys.argv[1:] not in (
         [], ["--reviewed-retry"], ["--second-reviewed-retry"],
@@ -457,6 +514,7 @@ def main() -> int:
             origin_retry=sys.argv[1:] == ["--origin-reviewed-retry"],
             trace_retry=sys.argv[1:] == ["--trace-reviewed-retry"],
             reviewed_source=reviewed_source,
+            inspect_after_pass=inspect_after_pass,
         )
     except Exception as exc:
         print(f"ÉCHEC : {type(exc).__name__}. Rapport sûr conservé si le navigateur a démarré.")

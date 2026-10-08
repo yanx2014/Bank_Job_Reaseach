@@ -26,6 +26,14 @@ format affiché, téléphone international/national avec indicatif explicite) et
 aux règles de droit au travail par pays. Le modèle ne déduit pas salaire,
 disponibilité, mobilité, consentement ou réponses de diversité.
 
+Pour les expériences professionnelles, le CV canonique dans la langue retenue
+fait foi pour les intitulés, lieux et descriptions, sans enrichissement depuis
+LinkedIn ou la base de connaissances. Instruction utilisateur du 8 octobre 2026 :
+en français comme en anglais, renseigner comme intitulé uniquement le texte
+avant la première virgule, sans traduction ni ajout. Sans virgule, conserver
+l'intitulé entier. Ne pas appliquer cette coupure aux lieux ou descriptions.
+Cette règle de saisie ne modifie pas les PDF sources.
+
 Après le pilote, l'enregistreur Power Automate Desktop collectera les libellés,
 réponses et pièces utilisés par Yann localement. Un filtre exclura d'emblée les
 secrets ; les nouvelles réponses seront normalisées, confrontées au profil,
