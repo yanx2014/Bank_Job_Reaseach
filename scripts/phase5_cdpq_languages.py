@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import csv
+import json
 import re
 import time
 
@@ -14,6 +15,8 @@ LANGUAGE_POLICY_KEYS = {
     "language.french_level_display_policy",
     "language.workday_qualitative_mapping",
     "language.english_fluent",
+    "language.french_workday_proficiency",
+    "language.english_workday_proficiency",
 }
 
 
@@ -38,6 +41,10 @@ def load_language_records(repo_root, answers):
         "English: fluent=true", "spoken=Advanced", "written=Advanced",
     )):
         raise ControlledFillError("workday_language_mapping_changed")
+    french_level = policies["language.french_workday_proficiency"][0].get("answer")
+    english_level = policies["language.english_workday_proficiency"][0].get("answer")
+    if french_level != "Expert" or english_level != "Advanced":
+        raise ControlledFillError("workday_language_levels_changed")
     french = answers.get("language.french", {})
     english = answers.get("language.english", {})
     if (french.get("status") != "verified" or french.get("scope") != "application_form"
@@ -47,8 +54,8 @@ def load_language_records(repo_root, answers):
             or "b2" not in str(english.get("value", "")).casefold()):
         raise ControlledFillError("english_language_fact_unverified")
     return [
-        {"language": "French", "fluent": True, "spoken": "Expert", "written": "Expert"},
-        {"language": "English", "fluent": True, "spoken": "Advanced", "written": "Advanced"},
+        {"language": "French", "fluent": True, "spoken": french_level, "written": french_level},
+        {"language": "English", "fluent": True, "spoken": english_level, "written": english_level},
     ]
 
 
@@ -166,7 +173,25 @@ def choose_language_value(page, main, origin, group, desired, report, checkpoint
         report["active_language_control"] = key
         checkpoint()
         button.click()
-        options = wait_for_visible_options(page, lambda: guard(page, main, origin, "My Experience"))
+        owned_id = button.get_attribute("aria-controls") or button.get_attribute("aria-owns")
+        if owned_id:
+            owned = page.locator(f'[id={json.dumps(owned_id)}]')
+            if owned.count() != 1:
+                raise ControlledFillError("language_choice_popup_ambiguous")
+            deadline = time.monotonic() + 8
+            options = []
+            while time.monotonic() < deadline:
+                guard(page, main, origin, "My Experience")
+                options = visible(owned.get_by_role("option"))
+                if options:
+                    break
+                time.sleep(0.15)
+            if not options:
+                raise ControlledFillError("language_choice_options_not_observed")
+            report["language_option_scope"] = "owned_popup"
+        else:
+            options = wait_for_visible_options(page, lambda: guard(page, main, origin, "My Experience"))
+            report["language_option_scope"] = "page_visible_unique"
         matching = [option for option in options if " ".join(option.inner_text().split()) == desired]
         if len(matching) != 1:
             raise ControlledFillError("language_choice_option_ambiguous")

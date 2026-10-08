@@ -18,7 +18,7 @@ from scripts.phase5_workday_cdpq_controlled_fill import (
 from scripts.phase5_workday_cdpq_field_metadata_inventory import _safe_field_metadata
 from scripts.phase5_cdpq_fresh_iteration import (
     stage_on_page, information_plan, bind_controls, refill, stage_control_metadata,
-    continue_once, language_validation_retry_allowed,
+    continue_once, language_validation_retry_allowed, submit_final_once,
 )
 from scripts.phase5_cdpq_experience import fill_experience, upload_resume
 from scripts.phase5_cdpq_questions import fill_questions, inspect_questions
@@ -261,7 +261,8 @@ def main() -> int:
                 option.onclick=()=>{window.choiceClicks=(window.choiceClicks||0)+1;list.hidden=true;setTimeout(()=>{button.textContent=value}, 200)};list.append(option)}
               button.onclick=()=>{list.hidden=false};main.append(group);}
               const next=document.createElement('button');next.textContent='Save and Continue';
-              next.onclick=()=>{window.continues=(window.continues||0)+1;main.innerHTML='<h2>Review</h2><button onclick="window.finalClicks=(window.finalClicks||0)+1">Submit</button>'};main.append(next);
+              next.onclick=()=>{window.continues=(window.continues||0)+1;main.innerHTML='<h2>Review</h2><button>Submit</button>';
+                main.querySelector('button').onclick=()=>{window.finalClicks=(window.finalClicks||0)+1;main.innerHTML='<h2>Application Submitted</h2>'}};main.append(next);
             }''', labels)
             report = {'continue_attempts': [], 'application_submitted': False}
             explicit = dict(zip(('employer_pledge_awareness', 'employer_pledge_influence',
@@ -283,6 +284,10 @@ def main() -> int:
                 assert str(exc) == 'final_submission_forbidden'
             else:
                 raise AssertionError('Review must never advance automatically')
+            submit_final_once(page, main, ORIGIN, report, lambda: None)
+            assert page.evaluate('window.finalClicks') == 1
+            assert report['application_submitted'] is True
+            assert report['submission_confirmation_observed'] is True
             print('PASS: button-only questions and final Review without Submit', flush=True)
         finally:
             browser.close()

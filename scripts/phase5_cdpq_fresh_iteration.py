@@ -483,6 +483,56 @@ def wait_for_user_close(page):
                 raise
 
 
+def submit_final_once(page, main, origin, report, checkpoint):
+    """Submit exactly once from verified Review and require a visible success state."""
+    deadline = time.monotonic() + 30
+    stable = 0
+    chosen = None
+    while time.monotonic() < deadline:
+        assert_exact_origin(page.url, origin)
+        if _challenge_present(page):
+            raise ControlledFillError("manual_challenge_required_before_submit")
+        finals = visible(main.get_by_role("button", name=re.compile(r"^(Submit|Soumettre)$", re.I)))
+        active = visible(main.locator('[data-automation-id="progressBarActiveStep"]'))
+        active_review = len(active) == 1 and "review" in active[0].inner_text().casefold()
+        ready = len(finals) == 1 and (stage_on_page(main) == "Review" or active_review)
+        stable = stable + 1 if ready else 0
+        if stable >= 2:
+            chosen = finals[0]
+            break
+        time.sleep(0.2)
+    if chosen is None:
+        raise ControlledFillError("review_final_control_ambiguous")
+    report["application_submit_attempted"] = True
+    report["failure_category"] = "final_submission_result_unknown"
+    checkpoint()
+    chosen.click()
+    deadline = time.monotonic() + 45
+    markers = (
+        "application submitted", "application received", "your application has been submitted",
+        "thank you for applying", "candidature envoyée", "candidature reçue",
+    )
+    while time.monotonic() < deadline:
+        assert_exact_origin(page.url, origin)
+        if _challenge_present(page):
+            raise ControlledFillError("manual_challenge_required_after_submit")
+        body = " ".join(page.locator("body").inner_text().casefold().split())
+        if any(marker in body for marker in markers):
+            report["application_submitted"] = True
+            report["final_submit_observed_not_clicked"] = False
+            report["submission_confirmation_observed"] = True
+            report["workflow_stage"] = "submitted"
+            report["failure_category"] = ""
+            checkpoint()
+            return
+        invalid = _safe_validation_state(main)
+        if invalid:
+            report["invalid_field_contexts"] = invalid
+            raise ControlledFillError("final_submission_validation_failed")
+        time.sleep(0.3)
+    raise ControlledFillError("final_submission_result_unknown")
+
+
 def navigate_to_questions_readonly(page, main, origin, checkpoint):
     """Navigate with the progress bar only; never fill or click Continue."""
     stage = wait_stage(page, main, origin)
@@ -510,13 +560,15 @@ def navigate_to_questions_readonly(page, main, origin, checkpoint):
 
 
 def run(repo_root, report_name, *, authorized_fill, through_experience=False, to_review=False,
-        questions_readonly=False, inspect_languages=False):
+        questions_readonly=False, inspect_languages=False, submit_final=False):
     if questions_readonly and (authorized_fill or through_experience or to_review):
         raise ControlledFillError("readonly_mode_disallows_fill")
     if inspect_languages and (not authorized_fill or through_experience or to_review or questions_readonly):
         raise ControlledFillError("language_inventory_mode_invalid")
     if to_review:
         through_experience = True
+    if submit_final and not to_review:
+        raise ControlledFillError("final_submission_requires_review_mode")
     if through_experience and not authorized_fill:
         raise ControlledFillError("experience_fill_requires_authorized_mode")
     if not re.fullmatch(r"phase5_workday_cdpq_fresh_[a-z0-9_]+\.json", report_name):
@@ -672,12 +724,21 @@ def run(repo_root, report_name, *, authorized_fill, through_experience=False, to
                 fill_questions(page, main, pilot.exact_origin, question_answers, report, checkpoint)
                 continue_once(page, main, pilot.exact_origin, "Application Questions", "Review", report, checkpoint)
             report["live_inventory"] = safe_structure(page, main, pilot.exact_origin)
-            report["status"] = "PASS"
             if to_review:
-                report["next_action"] = "user_final_review_no_automated_submission"
-                checkpoint()
-                print("Page finale Review atteinte. Aucun Submit cliqué. La fenêtre reste ouverte pour ta vérification.", flush=True)
+                if submit_final:
+                    submit_final_once(page, main, pilot.exact_origin, report, checkpoint)
+                    report["status"] = "PASS"
+                    report["next_action"] = "application_submitted_confirmation_visible"
+                    checkpoint()
+                    print("Candidature envoyée ; confirmation Workday observée. La fenêtre reste ouverte.", flush=True)
+                else:
+                    report["status"] = "PASS"
+                    report["next_action"] = "user_final_review_no_automated_submission"
+                    checkpoint()
+                    print("Page finale Review atteinte. Aucun Submit cliqué. La fenêtre reste ouverte pour ta vérification.", flush=True)
                 wait_for_user_close(page)
+            else:
+                report["status"] = "PASS"
         except Exception as exc:
             record_failure(report, exc, page)
             if page is not None and not page.is_closed() and main is not None:
@@ -707,13 +768,21 @@ def main():
     parser.add_argument("--to-review", action="store_true")
     parser.add_argument("--questions-readonly", action="store_true")
     parser.add_argument("--inspect-languages", action="store_true")
+    parser.add_argument("--submit-final", action="store_true")
     args = parser.parse_args()
-    print("CDPQ : réconciliation en lecture seule, aucune saisie ni Continue." if args.questions_readonly else
-          "Nouvelle itération CDPQ : Apply Manually, retour au début, aucune soumission finale.", flush=True)
+    print(
+        "CDPQ : réconciliation en lecture seule, aucune saisie ni Continue."
+        if args.questions_readonly else
+        "Nouvelle itération CDPQ : Apply Manually, soumission finale autorisée après Review."
+        if args.submit_final else
+        "Nouvelle itération CDPQ : Apply Manually, retour au début, aucune soumission finale.",
+        flush=True,
+    )
     try:
         report = run(Path(__file__).resolve().parents[1], args.report, authorized_fill=args.authorized_fill,
                      through_experience=args.through_experience, to_review=args.to_review,
-                     questions_readonly=args.questions_readonly, inspect_languages=args.inspect_languages)
+                      questions_readonly=args.questions_readonly, inspect_languages=args.inspect_languages,
+                      submit_final=args.submit_final)
     except Exception as exc:
         print(f"Arrêt contrôlé : {type(exc).__name__}. Diagnostic sans valeurs dans le rapport.", flush=True)
         return 1

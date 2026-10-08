@@ -16,3 +16,5 @@ schema_version,normalized_question_key,original_question_label,answer_type,answe
 1.0.0,employment.ats_experience_exclusions,Experiences excluded from ATS forms,list,"ECE Paris — Student Ambassador|OMNES Education — Sales Assistant",all_application_forms,user_confirmation,true,2026-10-08
 1.0.0,language.english_fluent,Are you fluent in English?,boolean,true,all_application_forms,user_confirmation,true,2026-10-08
 1.0.0,employment.location_country_format,Work experience location format,policy,"Always include the country after the city or region: City, Country or Region, Country.",all_application_forms,user_confirmation,true,2026-10-08
+1.0.0,language.french_workday_proficiency,French proficiency,string,Expert,"Workday forms using Beginner, Intermediate, Advanced, Expert",user_confirmation,true,2026-10-08
+1.0.0,language.english_workday_proficiency,English proficiency,string,Advanced,"Workday forms using Beginner, Intermediate, Advanced, Expert",user_confirmation,true,2026-10-08
