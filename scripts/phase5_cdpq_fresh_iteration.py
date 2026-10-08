@@ -110,6 +110,12 @@ def safe_structure(page, main, origin):
           .filter(el => el.getBoundingClientRect().width > 0 && el.getBoundingClientRect().height > 0)
           .map(el => ({tag: el.tagName.toLowerCase(), automation: el.getAttribute('data-automation-id'), role: el.getAttribute('role')}))
           .filter(el => /^[a-zA-Z0-9_-]{1,100}$/.test(el.automation || ''))"""),
+        "progress_steps": main.locator('[data-automation-id^="progressBar"] li, li[data-automation-id^="progressBar"]').evaluate_all(r"""els => els.map(el => ({
+          tag:el.tagName.toLowerCase(), automation:el.getAttribute('data-automation-id'), role:el.getAttribute('role'),
+          tabindex:el.getAttribute('tabindex'), aria_disabled:el.getAttribute('aria-disabled'),
+          stage:['My Information','My Experience','Application Questions','Voluntary Disclosures','Review']
+            .find(stage => (el.innerText || '').trim().includes(stage)) || ''
+        })).filter(item => item.stage)"""),
     }
 
 
@@ -447,6 +453,32 @@ def wait_for_user_close(page):
                 raise
 
 
+def navigate_to_questions_readonly(page, main, origin, checkpoint):
+    """Navigate with the progress bar only; never fill or click Continue."""
+    stage = wait_stage(page, main, origin)
+    if stage == "Application Questions":
+        return stage
+    if stage != "My Information":
+        raise ControlledFillError("questions_not_available_readonly")
+    progress = main.locator('[data-automation-id="progressBar"]')
+    candidates = []
+    for role in ("button", "link"):
+        candidates.extend(visible(progress.get_by_role(role, name="Application Questions", exact=True)))
+    if len(candidates) != 1:
+        raise ControlledFillError("questions_progress_control_ambiguous")
+    checkpoint()
+    candidates[0].click()
+    deadline = time.monotonic() + WAIT_SECONDS
+    while True:
+        assert_exact_origin(page.url, origin)
+        current = stage_on_page(main)
+        if current == "Application Questions":
+            return current
+        if time.monotonic() >= deadline:
+            raise ControlledFillError("questions_progress_navigation_unconfirmed")
+        time.sleep(0.25)
+
+
 def run(repo_root, report_name, *, authorized_fill, through_experience=False, to_review=False, questions_readonly=False):
     if questions_readonly and (authorized_fill or through_experience or to_review):
         raise ControlledFillError("readonly_mode_disallows_fill")
@@ -469,7 +501,9 @@ def run(repo_root, report_name, *, authorized_fill, through_experience=False, to
         from scripts.phase5_cdpq_experience import load_experience, fill_experience, upload_resume
         records = load_experience(repo_root)
     if to_review or questions_readonly:
-        from scripts.phase5_cdpq_questions import load_question_answers, fill_questions, inspect_questions
+        from scripts.phase5_cdpq_questions import (
+            load_question_answers, fill_questions, inspect_questions, inspect_question_option_shapes,
+        )
         question_answers = load_question_answers(repo_root, pilot.exact_origin, pilot.job_requisition_id,
                                                 require_consent_scope=not questions_readonly)
     policy = AuthPolicy.from_file(repo_root / "config/auth_policy.json")
@@ -519,7 +553,7 @@ def run(repo_root, report_name, *, authorized_fill, through_experience=False, to
             if questions_readonly:
                 for attempt in range(2):
                     try:
-                        stage = wait_stage(page, main, pilot.exact_origin)
+                        stage = navigate_to_questions_readonly(page, main, pilot.exact_origin, checkpoint)
                         break
                     except ControlledFillError as exc:
                         if attempt or str(exc) not in {"application_stage_not_observed", "visible_page_load_error"}:
@@ -531,6 +565,8 @@ def run(repo_root, report_name, *, authorized_fill, through_experience=False, to
                 wait_for_stable_metadata(lambda: stage_control_metadata(main, pilot.exact_origin),
                                          accept=lambda fields: len(fields) == 4, timeout_seconds=30)
                 report["question_readback"] = inspect_questions(page, main, pilot.exact_origin, question_answers)
+                report["question_option_shapes"] = inspect_question_option_shapes(
+                    page, main, pilot.exact_origin, question_answers)
                 report["status"] = "PASS"
                 report["readonly_reconciliation"] = True
                 return report

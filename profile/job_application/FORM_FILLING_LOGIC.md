@@ -34,6 +34,21 @@ avant la première virgule, sans traduction ni ajout. Sans virgule, conserver
 l'intitulé entier. Ne pas appliquer cette coupure aux lieux ou descriptions.
 Cette règle de saisie ne modifie pas les PDF sources.
 
+Pour les choix binaires non factuels, une question facultative de consentement,
+de préférence ou de communication promotionnelle reçoit `Non` par défaut,
+sauf réponse explicite validée pour cette question. Toute offre, newsletter ou
+sollicitation promotionnelle est refusée. Une condition obligatoire ou une case
+d'acquittement indispensable à la candidature reçoit `Oui` après lecture de son
+libellé. Cette règle ne s'applique jamais aux faits candidats, à l'éligibilité,
+aux déclarations légales, au droit au travail, au parrainage, à la diversité ou
+au handicap : ces réponses doivent rester vérifiées et ne sont pas déduites du
+caractère obligatoire du champ.
+
+Après chaque candidature, les réponses non secrètes réellement utilisées sont
+promues dans `reusable_form_answers.csv` si elles sont réutilisables. Les réponses
+sensibles, temporelles ou propres à l'offre restent dans le catalogue privé
+ignoré ; aucun secret ni matériel de vérification n'est enregistré.
+
 Après le pilote, l'enregistreur Power Automate Desktop collectera les libellés,
 réponses et pièces utilisés par Yann localement. Un filtre exclura d'emblée les
 secrets ; les nouvelles réponses seront normalisées, confrontées au profil,

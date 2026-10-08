@@ -27,6 +27,7 @@ This file stores only verified, reusable answers and evidence from completed or 
 ## Reusable application-form mappings
 
 - User confirmation on 2026-10-08: the phone device type is always `Mobile`. Reuse this choice without asking again; the reusable answer is recorded in `profile/job_application/reusable_form_answers.csv`.
+- User instruction on 2026-10-08: answer `No` by default to optional non-factual consent, preference, and promotional questions; reject promotional offers. Answer `Yes` to a mandatory condition or required acknowledgement checkbox only after reading its label. This default never applies to factual, eligibility, legal-declaration, work-authorization, sponsorship, diversity, or disability questions; those require a verified fact or explicit scoped answer. The reusable policies are recorded in `profile/job_application/reusable_form_answers.csv`.
 
 - Greenhouse school and university mapping: search the available predefined choices for `ECE Paris` and close name variants first. Select `Other` only when no exact ECE Paris entry exists; never substitute `University of Paris`, which is a different institution. Retain ECE Paris as the verified school in the main education record.
 - Greenhouse degree mapping: `Engineer's Degree`.
@@ -98,6 +99,7 @@ Append or update only verified information that can improve future applications:
 
 - Employer, job title, country, offer language, source URL and application platform.
 - Every new form question and the exact answer approved by Yann.
+- Promote each reusable non-secret answer to `profile/job_application/reusable_form_answers.csv`; keep sensitive, temporal, or application-specific answers in the ignored private catalog and never store secrets.
 - Country-specific work-authorization and sponsorship answers.
 - Education labels, degree mappings and date formats accepted by the platform.
 - Skills matched to the offer and the evidence used.

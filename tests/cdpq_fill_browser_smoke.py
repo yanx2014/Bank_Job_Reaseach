@@ -206,7 +206,8 @@ def main() -> int:
               const group=document.createElement('div'); group.dataset.automationId='formField-question'+i;
               group.innerHTML='<label>'+label+'*</label><button>Select One</button><input hidden><div hidden></div>';
               const button=group.querySelector('button');const list=group.lastElementChild;
-              for(const value of ['Yes','No']) {const option=document.createElement('div');option.role='option';option.textContent=value;
+              const choices=i===2 ? ['I consent to the described use','I do not consent to the described use','Prefer not to answer'] : ['Yes','No'];
+              for(const value of choices) {const option=document.createElement('div');option.role='option';option.textContent=value;
                 option.onclick=()=>{window.choiceClicks=(window.choiceClicks||0)+1;list.hidden=true;setTimeout(()=>{button.textContent=value}, 200)};list.append(option)}
               button.onclick=()=>{list.hidden=false};main.append(group);}
               const next=document.createElement('button');next.textContent='Save and Continue';
@@ -214,7 +215,7 @@ def main() -> int:
             }''', labels)
             report = {'continue_attempts': [], 'application_submitted': False}
             explicit = dict(zip(('employer_pledge_awareness', 'employer_pledge_influence',
-                                 'optional_ai_screening_consent', 'france_work_authorization'), (False, False, True, True)))
+                                 'optional_ai_screening_consent', 'france_work_authorization'), (False, False, False, True)))
             inspection = inspect_questions(page, main, ORIGIN, explicit)
             assert len(inspection) == 4 and all(item['unselected'] for item in inspection)
             assert not page.evaluate('window.continues || 0')

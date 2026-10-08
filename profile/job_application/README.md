@@ -8,13 +8,20 @@ indiquée ; elles ne remplacent jamais la vérification du formulaire affiché.
 - `candidate_profile.json` : faits candidats et réponses de formulaire vérifiés.
 - `reusable_form_answers.csv` : règles de réponse non secrètes dont Yann a
   explicitement demandé la conservation sur GitHub le 8 octobre 2026. Le type
-  de téléphone et la règle d'historique professionnel exhaustif y sont réutilisables.
+  de téléphone, la règle d'historique professionnel exhaustif, les refus des
+  choix facultatifs non factuels et promotionnels, et les acquittements
+  obligatoires y sont réutilisables dans leur portée exacte.
 - `FORM_FILLING_LOGIC.md` : décisions AUTO, OMIT, ASK et BLOCK.
 - `COVER_LETTER_PIPELINE.md` : analyse de l'offre et génération de la lettre.
 
 Ne jamais placer ici de mots de passe, codes, liens de vérification, jetons,
 cookies ou sessions. Les réponses volontaires sensibles et les données propres
 à un ATS sont conservées dans le catalogue privé local, jamais dans ce dossier.
+Après chaque candidature, promouvoir dans le CSV chaque réponse non secrète et
+réutilisable. Conserver les réponses sensibles, temporelles ou propres à une
+candidature dans le catalogue privé ignoré. Les questions factuelles,
+d'éligibilité, les déclarations légales et la diversité ne reçoivent jamais un
+`Oui` ou `Non` par défaut : elles exigent une réponse vérifiée.
 
 Une adresse de rue n'est **pas** connue. `Nanterre, France` est une localisation,
 pas une rue ; un champ de rue facultatif est laissé vide.

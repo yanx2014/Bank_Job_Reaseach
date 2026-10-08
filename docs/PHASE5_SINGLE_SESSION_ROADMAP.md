@@ -248,3 +248,28 @@ asked whether to maintain consent; **Review remains pending that answer**.
 in the ignored private answers file. No consent response is published in Git.
 When authorized and successful, this mode keeps Review open and never clicks
 Submit. A normal user closure does not invalidate the successful checkpoint.
+
+The user then established reusable defaults on 8 October 2026: optional
+non-factual consent/preference questions default to `No`; promotional offers
+are rejected; mandatory conditions and required acknowledgement checkboxes use
+`Yes` after their label is read. Required status alone never determines a
+factual, eligibility, legal-declaration, work-authorization, sponsorship,
+diversity, or disability answer. These scoped policies and the post-application
+capture rule are versioned in `profile/job_application/reusable_form_answers.csv`.
+For this application, the complete optional AI consent is therefore `No`; its
+private record includes the reviewed full-scope marker and remains ignored.
+
+The next fresh live iteration passed the complete supervised path. After one
+instruction-compliant reload before application writes, it replayed and read
+back My Information, verified all four canonical-CV experience entries,
+replaced/re-uploaded the canonical Resume, verified all four Application
+Questions under the new defaults, and reached Review. The final Submit control
+was observed exactly once and was not clicked; `application_submitted` remains
+false. The browser remains open for the user's final review.
+
+The verified question-control cause was not authentication: the optional AI
+consent exposes three verbose choices rather than exact `Yes`/`No` labels. The
+runner now classifies only explicit consent and explicit non-consent wording,
+requires one unique semantic match, waits for two stable readbacks after one
+selection, and blocks neutral or unknown choices. Tests cover the three-choice
+control and preserve the no-Submit boundary.
