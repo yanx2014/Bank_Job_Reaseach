@@ -16,7 +16,10 @@ from scripts.phase5_workday_cdpq_controlled_fill import (
     _LiveControl, _write_safe_report, _complete_required_button_choice,
 )
 from scripts.phase5_workday_cdpq_field_metadata_inventory import _safe_field_metadata
-from scripts.phase5_cdpq_fresh_iteration import stage_on_page, information_plan, bind_controls, refill, stage_control_metadata, continue_once
+from scripts.phase5_cdpq_fresh_iteration import (
+    stage_on_page, information_plan, bind_controls, refill, stage_control_metadata,
+    continue_once, language_validation_retry_allowed,
+)
 from scripts.phase5_cdpq_experience import fill_experience, upload_resume
 from scripts.phase5_cdpq_questions import fill_questions, inspect_questions
 from scripts.phase5_cdpq_languages import fill_languages
@@ -39,6 +42,16 @@ HTML = """<!doctype html><main>
 
 
 def main() -> int:
+    assert language_validation_retry_allowed({
+        "workflow_stage": "my_experience",
+        "language_entries_verified": 2,
+        "invalid_field_contexts": ["formField-language", "formField-language"],
+    })
+    assert not language_validation_retry_allowed({
+        "workflow_stage": "my_experience",
+        "language_entries_verified": 2,
+        "invalid_field_contexts": ["formField-language", "formField-endDate"],
+    })
     with tempfile.TemporaryDirectory() as directory, sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True)
         try:
@@ -184,6 +197,7 @@ def main() -> int:
                 native.innerHTML='<label>I am fluent in this language.<input type="checkbox"></label>';entry.append(native);
                 entry.append(choice('formField-684d5f705ba001c809e8a901d4008d03','Spoken comprehension*',['Advanced','Beginner','Expert','Intermediate']));
                 entry.append(choice('formField-684d5f705ba00101a16caf01d4008e03','Written comprehension*',['Advanced','Beginner','Expert','Intermediate']));
+                const remove=document.createElement('button');remove.textContent='Delete';remove.onclick=()=>entry.remove();entry.append(remove);
                 add.before(entry);add.textContent='Add Another'};main.append(section)}''')
             languages = [{"language": "French", "fluent": True, "spoken": "Expert", "written": "Expert"},
                          {"language": "English", "fluent": True, "spoken": "Advanced", "written": "Advanced"}]
@@ -192,6 +206,18 @@ def main() -> int:
             assert main.locator('.languageEntry').count() == 2
             assert main.locator('[data-automation-id="formField-native"] input').evaluate_all('els=>els.every(el=>el.checked)')
             assert main.locator('[data-automation-id="formField-language"] button').all_inner_texts() == ['French', 'English']
+            fill_languages(
+                page, main, ORIGIN, languages, report, lambda: None,
+                force_language_choice=True,
+            )
+            assert report['language_entries_verified'] == 2
+            assert main.locator('[data-automation-id="formField-language"] button').all_inner_texts() == ['French', 'English']
+            fill_languages(
+                page, main, ORIGIN, languages, report, lambda: None,
+                replace_existing=True,
+            )
+            assert report['previous_language_entries_removed'] == 2
+            assert main.locator('.languageEntry').count() == 2
             # Repeated start/end Month labels must stay scoped to each entry/date group.
             assert main.locator('[data-automation-id="formField-startDate"] [data-automation-id="dateSectionMonth-input"]').nth(1).input_value() == '06'
             assert main.locator('[data-automation-id="formField-endDate"] [data-automation-id="dateSectionMonth-input"]').nth(1).input_value() == '09'

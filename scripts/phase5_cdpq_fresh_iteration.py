@@ -443,6 +443,18 @@ def continue_once(page, main, origin, stage, expected, report, checkpoint):
         time.sleep(0.3)
 
 
+def language_validation_retry_allowed(report):
+    """Retry only a rejected My Experience transition with both verified languages invalid."""
+    invalid = report.get("invalid_field_contexts")
+    return (
+        report.get("workflow_stage") == "my_experience"
+        and report.get("language_entries_verified") == 2
+        and isinstance(invalid, list)
+        and len(invalid) == 2
+        and set(invalid) == {"formField-language"}
+    )
+
+
 def wait_for_user_close(page):
     """Leave Review open; a normal user close must not turn PASS into FAIL."""
     while not page.is_closed():
@@ -611,9 +623,31 @@ def run(repo_root, report_name, *, authorized_fill, through_experience=False, to
                 print("My Experience : saisie depuis les sources vérifiées et chargement du Resume canonique.", flush=True)
                 mark_step(report, "field_readback_and_fill")
                 fill_experience(page, main, pilot.exact_origin, records, answers, report, checkpoint)
-                fill_languages(page, main, pilot.exact_origin, language_records, report, checkpoint)
+                fill_languages(
+                    page, main, pilot.exact_origin, language_records, report, checkpoint,
+                    replace_existing=True,
+                )
                 upload_resume(page, main, pilot.exact_origin, repo_root, report, checkpoint)
-                continue_once(page, main, pilot.exact_origin, "My Experience", "Application Questions", report, checkpoint)
+                try:
+                    continue_once(page, main, pilot.exact_origin, "My Experience", "Application Questions", report, checkpoint)
+                except ControlledFillError as exc:
+                    if str(exc) != "intermediate_validation_failed" or not language_validation_retry_allowed(report):
+                        raise
+                    # The first transition was conclusively rejected by two visible Language
+                    # validation errors. Re-select only those verified values to dispatch the
+                    # Workday widget change event, then make one bounded transition retry.
+                    report["language_validation_reconciliation_attempted"] = True
+                    checkpoint()
+                    fill_languages(
+                        page, main, pilot.exact_origin, language_records, report, checkpoint,
+                        force_language_choice=True,
+                    )
+                    report["invalid_field_contexts"] = []
+                    checkpoint()
+                    continue_once(
+                        page, main, pilot.exact_origin, "My Experience", "Application Questions",
+                        report, checkpoint,
+                    )
                 report["workflow_stage"] = "application_questions"
             if to_review:
                 fill_questions(page, main, pilot.exact_origin, question_answers, report, checkpoint)

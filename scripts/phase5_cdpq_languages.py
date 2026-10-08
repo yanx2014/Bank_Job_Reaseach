@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import csv
+import re
 import time
 
 from scripts.phase5_cdpq_controlled_fill_core import ControlledFillError
@@ -82,6 +83,16 @@ def safe_language_inventory(page, main, origin, report, checkpoint):
             raise ControlledFillError("language_entry_not_observed")
     report["language_inventory"] = {
         "group_count": groups.count(),
+        "action_controls": section.get_by_role("button").evaluate_all(r"""buttons => buttons
+          .filter(button => {const r=button.getBoundingClientRect();return r.width>0&&r.height>0})
+          .map(button => {
+            const name=(button.getAttribute('aria-label') || button.getAttribute('title') || button.innerText || '').trim();
+            if (/^add another$/i.test(name)) return 'add_another';
+            if (/^add$/i.test(name)) return 'add';
+            if (/delete/i.test(name)) return 'delete';
+            if (/remove/i.test(name)) return 'remove';
+            return 'other';
+          })"""),
         "groups": groups.evaluate_all(r"""roots => roots.map(root => {
           const label=root.querySelector('label,legend,[data-automation-id="formLabel"]');
           return {context:root.getAttribute('data-automation-id'),
@@ -140,7 +151,7 @@ def language_block(section, index):
     return block
 
 
-def choose_language_value(page, main, origin, group, desired, report, checkpoint, key):
+def choose_language_value(page, main, origin, group, desired, report, checkpoint, key, *, force=False):
     from scripts.phase5_cdpq_fresh_iteration import guard, visible
     from scripts.phase5_cdpq_questions import wait_for_visible_options
 
@@ -148,7 +159,7 @@ def choose_language_value(page, main, origin, group, desired, report, checkpoint
     if len(buttons) != 1:
         raise ControlledFillError("language_choice_control_ambiguous")
     button = buttons[0]
-    if " ".join(button.inner_text().split()) != desired:
+    if force or " ".join(button.inner_text().split()) != desired:
         report["active_language_control"] = key
         checkpoint()
         button.click()
@@ -170,7 +181,39 @@ def choose_language_value(page, main, origin, group, desired, report, checkpoint
     raise ControlledFillError("language_choice_readback_mismatch")
 
 
-def fill_languages(page, main, origin, records, report, checkpoint):
+def remove_existing_languages(page, main, origin, section, report, checkpoint):
+    """Remove inherited draft rows so every iteration creates fresh language controls."""
+    from scripts.phase5_cdpq_fresh_iteration import guard, visible
+
+    groups = section.locator('[data-automation-id="formField-language"]')
+    report["previous_language_entries_removed"] = 0
+    while groups.count():
+        guard(page, main, origin, "My Experience")
+        before = groups.count()
+        deletes = visible(section.get_by_role("button", name=re.compile("delete|remove", re.I)))
+        if len(deletes) != before:
+            raise ControlledFillError("language_delete_control_ambiguous")
+        report["language_delete_attempt"] = before
+        checkpoint()
+        deletes[-1].click()
+        deadline = time.monotonic() + 3
+        while groups.count() == before and time.monotonic() < deadline:
+            guard(page, main, origin, "My Experience")
+            dialogs = visible(page.get_by_role("dialog"))
+            if dialogs:
+                confirms = visible(dialogs[0].get_by_role("button", name=re.compile(r"^(Delete|Remove)$", re.I)))
+                if len(confirms) != 1:
+                    raise ControlledFillError("language_delete_confirmation_ambiguous")
+                confirms[0].click()
+            time.sleep(0.15)
+        if groups.count() != before - 1:
+            raise ControlledFillError("language_delete_unconfirmed")
+        report["previous_language_entries_removed"] += 1
+        checkpoint()
+
+
+def fill_languages(page, main, origin, records, report, checkpoint, *, force_language_choice=False,
+                   replace_existing=False):
     from scripts.phase5_cdpq_fresh_iteration import guard, visible
 
     if len(records) != 2 or [record["language"] for record in records] != ["French", "English"]:
@@ -178,6 +221,8 @@ def fill_languages(page, main, origin, records, report, checkpoint):
     guard(page, main, origin, "My Experience")
     section = language_section(main, visible)
     groups = section.locator('[data-automation-id="formField-language"]')
+    if replace_existing and groups.count():
+        remove_existing_languages(page, main, origin, section, report, checkpoint)
     if groups.count() > len(records):
         raise ControlledFillError("unexpected_language_entry_count")
     report["language_entries_verified"] = 0
@@ -201,7 +246,8 @@ def fill_languages(page, main, origin, records, report, checkpoint):
         block = language_block(section, index)
         choose_language_value(page, main, origin,
                               block.locator('[data-automation-id="formField-language"]'),
-                              record["language"], report, checkpoint, "language")
+                              record["language"], report, checkpoint, "language",
+                              force=force_language_choice)
         fluent = block.locator('[data-automation-id="formField-native"] input[type="checkbox"]')
         if fluent.count() != 1 or not fluent.is_visible():
             raise ControlledFillError("language_fluent_control_changed")
