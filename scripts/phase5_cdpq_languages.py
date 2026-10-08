@@ -17,7 +17,30 @@ LANGUAGE_POLICY_KEYS = {
     "language.english_fluent",
     "language.french_workday_proficiency",
     "language.english_workday_proficiency",
+    "language.bilingual_choice_policy",
+    "language.french_choice_precedence",
 }
+
+
+def resolve_language_proficiency_choices(french_options, english_options, *, english_default="Advanced"):
+    """Resolve reviewed proficiency precedence without inventing an unavailable choice."""
+    def indexed(options):
+        return {" ".join(option.split()).casefold(): option for option in options}
+
+    french = indexed(french_options)
+    english = indexed(english_options)
+    if "bilingual" in french and "bilingual" in english:
+        return french["bilingual"], english["bilingual"]
+    for label in ("native language", "native", "expert", "fluent", "advanced", "intermediate", "beginner", "basic"):
+        if label in french:
+            french_choice = french[label]
+            break
+    else:
+        raise ControlledFillError("french_proficiency_options_unclassified")
+    english_key = english_default.casefold()
+    if english_key not in english:
+        raise ControlledFillError("validated_english_proficiency_unavailable")
+    return french_choice, english[english_key]
 
 
 def load_language_records(repo_root, answers):
@@ -45,6 +68,11 @@ def load_language_records(repo_root, answers):
     english_level = policies["language.english_workday_proficiency"][0].get("answer")
     if french_level != "Expert" or english_level != "Advanced":
         raise ControlledFillError("workday_language_levels_changed")
+    french_level, english_level = resolve_language_proficiency_choices(
+        ("Beginner", "Intermediate", "Advanced", "Expert"),
+        ("Beginner", "Intermediate", "Advanced", "Expert"),
+        english_default=english_level,
+    )
     french = answers.get("language.french", {})
     english = answers.get("language.english", {})
     if (french.get("status") != "verified" or french.get("scope") != "application_form"

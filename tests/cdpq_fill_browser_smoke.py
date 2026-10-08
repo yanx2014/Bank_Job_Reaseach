@@ -22,7 +22,7 @@ from scripts.phase5_cdpq_fresh_iteration import (
 )
 from scripts.phase5_cdpq_experience import fill_experience, upload_resume
 from scripts.phase5_cdpq_questions import fill_questions, inspect_questions
-from scripts.phase5_cdpq_languages import fill_languages
+from scripts.phase5_cdpq_languages import fill_languages, resolve_language_proficiency_choices
 
 
 ORIGIN = "https://cdpq-fixture.invalid"
@@ -42,6 +42,15 @@ HTML = """<!doctype html><main>
 
 
 def main() -> int:
+    assert resolve_language_proficiency_choices(
+        ["Beginner", "Advanced", "Expert"], ["Beginner", "Advanced", "Expert"]
+    ) == ("Expert", "Advanced")
+    assert resolve_language_proficiency_choices(
+        ["Advanced", "Bilingual", "Native language"], ["Advanced", "Bilingual"]
+    ) == ("Bilingual", "Bilingual")
+    assert resolve_language_proficiency_choices(
+        ["Advanced", "Native language"], ["Intermediate", "Advanced"]
+    ) == ("Native language", "Advanced")
     assert language_validation_retry_allowed({
         "workflow_stage": "my_experience",
         "language_entries_verified": 2,
