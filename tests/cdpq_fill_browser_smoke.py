@@ -51,6 +51,9 @@ def main() -> int:
     assert resolve_language_proficiency_choices(
         ["Advanced", "Native language"], ["Intermediate", "Advanced"]
     ) == ("Native language", "Advanced")
+    assert resolve_language_proficiency_choices(
+        ["Beginner", "Expert"], ["Beginner", "Intermediate", "Expert"]
+    ) == ("Expert", "Intermediate")
     assert language_validation_retry_allowed({
         "workflow_stage": "my_experience",
         "language_entries_verified": 2,

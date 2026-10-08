@@ -19,6 +19,7 @@ LANGUAGE_POLICY_KEYS = {
     "language.english_workday_proficiency",
     "language.bilingual_choice_policy",
     "language.french_choice_precedence",
+    "language.english_choice_fallback",
 }
 
 
@@ -38,9 +39,22 @@ def resolve_language_proficiency_choices(french_options, english_options, *, eng
     else:
         raise ControlledFillError("french_proficiency_options_unclassified")
     english_key = english_default.casefold()
-    if english_key not in english:
-        raise ControlledFillError("validated_english_proficiency_unavailable")
-    return french_choice, english[english_key]
+    if english_key in english:
+        return french_choice, english[english_key]
+    proficiency_order = (
+        "basic",
+        "beginner",
+        "intermediate",
+        "advanced",
+        "fluent",
+        "expert",
+        "native",
+        "native language",
+    )
+    recognized_english = [english[label] for label in proficiency_order if label in english]
+    if len(recognized_english) < 2:
+        raise ControlledFillError("english_proficiency_fallback_unavailable")
+    return french_choice, recognized_english[-2]
 
 
 def load_language_records(repo_root, answers):
