@@ -1,23 +1,20 @@
-# Workflow de candidature — source, personnalisation et exécution
+# Workflow de candidature actuel
 
-## Source canonique
+1. Utiliser la stratégie LinkedIn v7 (`docs/JOB_SEARCH_STRATEGY.md`).
+2. Vérifier les portes de qualification et les doublons dans les CSV normalisés.
+3. Sélectionner le PDF canonique validé selon la langue originale de l'offre.
+4. Vérifier le profil et la projection ATS avec `scripts/candidate_sources.py`.
+5. Sélectionner les preuves selon les besoins avec le catalogue evidence_id.
+6. Valider la lettre Vous–Moi–Nous–Rencontre de 250–360 mots ou le message court
+   de trois paragraphes et 100–140 mots. Vérifier visuellement tout PDF produit.
+7. Commiter et pousser les documents validés avant de commencer le formulaire.
+8. Remplir depuis la projection structurée. Respecter la revue finale et
+   l'autorisation applicable avant tout Submit.
+9. Après confirmation, exécuter la capture commune : offre, candidature,
+   événement, documents et réponses réutilisables applicables. Synchroniser
+   GitHub et vérifier le SHA distant ; une panne de suivi n'autorise aucun retry
+   de soumission. Les reçus externes ou manuels suivent le même chemin.
 
-`data/contacts_bancaires.csv` contient les 500 contacts. Toute correction d’identité, d’adresse, de fonction, d’URL ou de variable est d’abord appliquée à cette source.
-
-## Qualification
-
-Les contacts et offres doivent respecter la taxonomie, l’Île-de-France, le CDI et l’expérience compatible. Une offre active doit dater ou avoir été republiée depuis quatorze jours maximum et ne comporter aucune compétence obligatoire majeure absente du parcours réel.
-
-## Personnalisation
-
-Les variables `variable1` à `variable6` et les cinq variantes de CV sont les seules sources autorisées pour générer les messages. `templates/message_motivation.md` fournit le message initial ; `templates/follow_up_messages.md` fournit les quatre variantes de relance email/LinkedIn.
-
-## Barrière d’envoi
-
-La politique autoritaire est `docs/AUTOMATION_POLICY_FINAL.md` version 2.0. Une adresse non vide n’est plus suffisante : un premier email exige un statut vérifié et une confiance forte, ou une redirection humaine exacte. Le taux global de rebond ne ferme pas la campagne ; chaque rebond permanent ferme uniquement l’adresse concernée et déclenche la file LinkedIn.
-
-Avant toute action : identité, canal, fil, réponse, modèle, CV, quota, réserve de relances et idempotence doivent être vérifiés.
-
-## Automatisations
-
-Le registre réel se trouve dans `docs/AUTOMATION_REGISTRY.md`. Gmail, Outlook et LinkedIn sont contrôlés à des minutes différentes afin d’éviter les écritures concurrentes. Les quatre sessions initiales sont à 08:30, 09:30, 10:30 et 11:30. Les relances sont calculées et envoyées au premier passage autorisé après leur échéance. Toute action confirmée est immédiatement inscrite dans l’état, les métriques et la traçabilité.
+Les contacts et identités recruteur se trouvent dans runtime/private/ et restent
+ignorés par Git. Les archives de CV et de campagne sont historiques et ne
+constituent pas des sources actives pour de nouvelles candidatures.

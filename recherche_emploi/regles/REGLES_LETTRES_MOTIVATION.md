@@ -12,7 +12,7 @@ La lettre complète le CV par une argumentation formelle. Elle ne doit ni répé
 
 - PDF uniquement pour le livrable final.
 - Une page maximum.
-- 250 à 320 mots hors coordonnées, objet et formule finale.
+- 250 à 360 mots hors coordonnées, objet et formule finale.
 - Quatre paragraphes : **Vous — Moi — Nous — Rencontre**.
 - Langue identique à celle de l'offre.
 - Formule d'appel neutre si le destinataire n'est pas vérifié.
@@ -55,7 +55,7 @@ Ne pas résumer les missions, reprendre plusieurs responsabilités de l'annonce 
 
 ## 2. Moi — preuve principale
 
-Présenter le positionnement utile au poste, puis une réalisation réelle directement reliée au besoin : contexte, action, outils et utilité obtenue. Montrer une qualité humaine par la situation vécue. Une seconde preuve, notamment issue de TKM Systems, n'est admise que si elle apporte un élément différent.
+Présenter le positionnement utile au poste, puis une réalisation réelle directement reliée au besoin : contexte, action, outils et utilité obtenue. Montrer une qualité humaine par la situation vécue. Une seconde preuve, issue du catalogue validé, n'est admise que si elle apporte un élément différent.
 
 Aucun paragraphe n'est figé à 75–85 %. Les faits restent exacts, mais l'angle et la preuve sont choisis pour chaque offre.
 
@@ -98,3 +98,17 @@ Inviter directement à un entretien pour discuter des priorités de l'équipe et
 - orthographe et rendu visuel contrôlés ;
 - mise en forme classique conforme aux règles visuelles ci-dessus ;
 - une page et PDF final.
+
+## Catalogue et validation des arguments
+
+La réconciliation validée le 9 octobre 2026 fixe 250–360 mots et quatre
+paragraphes Vous–Moi–Nous–Rencontre. Le catalogue bilingue
+`profile/job_application/project_story_catalog.json` fournit les `evidence_id`.
+Le sélecteur favorise les preuves directes puis les compétences transférables.
+Une histoire principale et au maximum une complémentaire alimentent Moi et Nous.
+Chaque métrique conserve ses périodes, dénominateurs et limites ; la prospection
+TechNFirms est une réalisation réelle validée, y compris environ 30 secondes
+contre 5–12 minutes, hors paramétrage et supervision. Les histoires historiques
+ECE/OMNES peuvent étayer une lettre pertinente comme preuves secondaires sans
+être ajoutées aux expériences CV/ATS. TKM Systems n'est pas une preuve validée.
+Le brouillon est validé par `scripts/select_cover_letter_evidence.py validate`.

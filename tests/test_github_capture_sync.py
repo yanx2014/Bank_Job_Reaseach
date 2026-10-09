@@ -10,6 +10,11 @@ from scripts.github_capture_sync import GitHubCaptureSynchronizer, GitHubSyncErr
 
 
 class GitHubCaptureSynchronizerTests(unittest.TestCase):
+    def test_paths_cannot_escape_repository(self):
+        for path in ("data/../../private.csv", "C:/private.csv", "/private.csv", "../private.csv"):
+            with self.assertRaises(GitHubSyncError):
+                GitHubCaptureSynchronizer._normalize_path(path)
+
     def setUp(self) -> None:
         self.directory = tempfile.TemporaryDirectory()
         base = Path(self.directory.name)

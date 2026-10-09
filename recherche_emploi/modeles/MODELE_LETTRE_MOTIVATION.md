@@ -1,19 +1,21 @@
-# Trame — lettre de motivation
+# Modèle de lettre personnalisée
 
-**Objet : Candidature — [POSTE] — Réf. [REFERENCE]**
+Objet : Candidature — [POSTE EXACT] — [REFERENCE VERIFIEE]
 
 Madame, Monsieur,
 
-[VOUS : un ou deux faits précis et vérifiés sur l'activité, la stratégie, l'actualité, l'organisation ou les valeurs concrètes de l'entreprise ; expliquer pourquoi ils donnent envie de rejoindre cette entreprise. Ajouter seulement un lien bref avec l'offre. Ne pas résumer les missions.]
+[VOUS : entreprise, un ou deux faits officiels vérifiés et raison de la rejoindre.]
 
-[MOI : positionnement, preuve principale réelle, action, outils utiles, résultat ou utilité, qualité humaine démontrée et correspondance avec le besoin du poste.]
+[MOI : preuve principale validée sélectionnée selon le besoin, avec evidence_id.]
 
-[NOUS : lien direct entre la preuve et les missions, contribution concrète et réaliste pour un profil junior.]
+[NOUS : contribution junior réaliste, correspondance directe ou explicitement transférable.]
 
-[RENCONTRE : invitation brève à échanger sur les priorités de l'équipe et la contribution possible.]
+[RENCONTRE : invitation brève à un entretien.]
 
 Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
 
 Yann-Emmanuel BROU
 
-> Cette trame n'est jamais envoyée telle quelle. Le premier paragraphe doit être centré majoritairement sur l'entreprise et sur la raison de la rejoindre, conformément à la méthode France Travail. Appliquer `../regles/REGLES_LETTRES_MOTIVATION.md` et supprimer tous les placeholders.
+La lettre finale utilise la langue de l'offre, 250–360 mots hors en-tête, objet
+et formule finale, sans placeholder. Ce modèle ne remplace ni la sélection des
+preuves ni la validation factuelle et visuelle.

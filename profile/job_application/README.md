@@ -26,3 +26,14 @@ d'éligibilité, les déclarations légales et la diversité ne reçoivent jamai
 
 Une adresse de rue n'est **pas** connue. `Nanterre, France` est une localisation,
 pas une rue ; un champ de rue facultatif est laissé vide.
+
+## Mise à jour validée le 9 octobre 2026
+
+`candidate_profile.json` distingue faits canoniques, historique et présentations
+FR/EN. `canonical_experience_records.csv` projette les deux expériences dans les
+deux langues avec des paragraphes extensibles et les hashes des PDF validés.
+`validated_documents.json` fige leurs empreintes. `project_story_catalog.json`
+contient tous les arguments classés par `evidence_id` et une matrice de sources.
+Contrôles : `python scripts/candidate_sources.py` puis
+`python scripts/select_cover_letter_evidence.py coverage`.
+Voir `docs/CANDIDATE_UPDATE_2026-10-09.md` pour les décisions réconciliées.

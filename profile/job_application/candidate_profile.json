@@ -1,54 +1,216 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_at": "2026-10-08",
-  "source": "profile/APPLICATION_KNOWLEDGE_BASE.md",
+  "reviewed_at": "2026-10-09",
+  "source": "explicit_user_validation_2026-10-09",
   "answers": {
-    "contact.phone_type": {"value": "Mobile", "status": "verified", "scope": "application_form", "source": "user_confirmation_2026-10-08"},
-    "employment.history_complete_to_cv_linkedin": {"value": true, "status": "verified", "scope": "application_form", "source": "user_confirmation_2026-10-08"},
-    "employment.employers": {"value": ["Safran Transmission Systems", "Technfirms", "ECE Paris", "OMNES Education"], "status": "verified", "scope": "application_form", "source": "profile/APPLICATION_KNOWLEDGE_BASE.md; user_confirmation_2026-10-08"},
-    "identity.first_name": {"value": "Yann-Emmanuel", "status": "verified", "scope": "application_form"},
-    "identity.last_name": {"value": "BROU", "status": "verified", "scope": "application_form"},
-    "identity.full_name": {"value": "Yann-Emmanuel BROU", "status": "verified", "scope": "application_form"},
-    "identity.has_preferred_name": {"value": true, "status": "verified", "scope": "application_form"},
-    "identity.preferred_name": {"value": "Yann", "status": "verified", "scope": "application_form"},
-    "identity.pronouns": {"value": "He/Him", "status": "verified", "scope": "application_form"},
-    "identity.date_of_birth": {"value": "2002-12-07", "status": "verified", "scope": "application_form"},
-    "identity.citizenship": {"value": "French", "status": "verified", "scope": "application_form"},
-    "contact.email": {"value": "yann.brou222@outlook.com", "status": "verified", "scope": "application_form"},
-    "contact.phone": {"value": "+33 7 63 74 88 36", "status": "verified", "scope": "application_form"},
-    "contact.linkedin": {"value": "https://www.linkedin.com/in/yann-emmanuel-brou/", "status": "verified", "scope": "application_form"},
-    "contact.city": {"value": "Nanterre", "status": "verified", "scope": "application_form"},
-    "contact.country": {"value": "France", "status": "verified", "scope": "application_form"},
-    "contact.location": {"value": "Nanterre, France", "status": "verified", "scope": "general_location_field_only"},
-    "contact.postal_code": {"value": "92000", "status": "verified", "scope": "application_form"},
-    "contact.address_line_1": {"value": null, "status": "missing", "scope": "street_field_only"},
-    "language.french": {"value": "native", "status": "verified", "scope": "application_form"},
-    "language.english": {"value": "B2; TOEIC 800", "status": "verified", "scope": "application_form"},
-    "education.graduated": {"value": true, "status": "verified", "scope": "application_form"},
-    "application.proprietary_trading_internship": {"value": false, "status": "verified", "scope": "equivalent_question_only"}
+    "contact.phone_type": {
+      "value": "Mobile",
+      "status": "verified",
+      "scope": "application_form",
+      "source": "user_confirmation_2026-10-08"
+    },
+    "employment.history_complete_to_cv_linkedin": {
+      "value": true,
+      "status": "verified",
+      "scope": "application_form",
+      "source": "user_confirmation_2026-10-08"
+    },
+    "employment.employers": {
+      "value": [
+        "TechNFirms",
+        "Safran Transmission Systems",
+        "ECE Paris",
+        "OMNES Education"
+      ],
+      "status": "verified",
+      "scope": "application_form",
+      "source": "profile/APPLICATION_KNOWLEDGE_BASE.md; user_confirmation_2026-10-08"
+    },
+    "identity.first_name": {
+      "value": "Yann-Emmanuel",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "identity.last_name": {
+      "value": "BROU",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "identity.full_name": {
+      "value": "Yann-Emmanuel BROU",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "identity.has_preferred_name": {
+      "value": true,
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "identity.preferred_name": {
+      "value": "Yann",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "identity.pronouns": {
+      "value": "He/Him",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "identity.date_of_birth": {
+      "value": "2002-12-07",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "identity.citizenship": {
+      "value": "French",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "contact.email": {
+      "value": "yann.brou222@outlook.com",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "contact.phone": {
+      "value": "+33 7 63 74 88 36",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "contact.linkedin": {
+      "value": "https://www.linkedin.com/in/yann-emmanuel-brou/",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "contact.city": {
+      "value": "Nanterre",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "contact.country": {
+      "value": "France",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "contact.location": {
+      "value": "Nanterre, France",
+      "status": "verified",
+      "scope": "general_location_field_only"
+    },
+    "contact.postal_code": {
+      "value": "92000",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "contact.address_line_1": {
+      "value": null,
+      "status": "missing",
+      "scope": "street_field_only"
+    },
+    "language.french": {
+      "value": "native",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "language.english": {
+      "value": "B2; TOEIC 800",
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "education.graduated": {
+      "value": true,
+      "status": "verified",
+      "scope": "application_form"
+    },
+    "application.proprietary_trading_internship": {
+      "value": false,
+      "status": "verified",
+      "scope": "equivalent_question_only"
+    }
   },
   "education": [
-    {"institution": "ECE Paris", "degree": "Engineering Degree in Computer Science", "specialization": "Information Systems & Cybersecurity", "start": "2022-09", "end": "2025-06", "undergraduate_disciplines": ["Cybersecurity", "Entrepreneurship"]},
-    {"institution": "OMNES Education London School", "programme": "International semester in Computer Engineering", "year": "2023"},
-    {"institution": "ESIGELEC", "programme": "Integrated preparatory programme", "start": "2020", "end": "2022"}
-  ],
-  "experience": [
-    {"employer": "Safran Transmission Systems", "role": "Data Analyst Apprentice, Sales Division", "start": "2023-10", "end": "2025-11"},
-    {"employer": "Technfirms", "role": "Founder, Automation & AI Agents", "start": "2025-10", "end": "2026-09"},
-    {"employer": "ECE Paris", "role": "Student Ambassador", "start": "2023-10", "end": "2024-07"},
-    {"employer": "OMNES Education", "role": "Sales Assistant, Student Guidance", "start": "2023-07", "end": "2023-09"}
+    {
+      "evidence_id": "education_ece_engineering",
+      "institution": "ECE Paris",
+      "start": "2022-09",
+      "end": "2025-06",
+      "cv_visible": true,
+      "ats_visible": true,
+      "presentations": {
+        "fr": {
+          "language": "fr",
+          "degree": "Diplôme d’ingénieur, systèmes d’information et cybersécurité",
+          "source_location": "Paris",
+          "ats_location": "Paris, France",
+          "source_cv_sha256": "cd07861c11ee9ccf1e00d5bad5d44fd44cd9a46d96324df9791d1d2e4fe4aca4",
+          "transformation_rule": "append_country;month_dates_from_user_validation"
+        },
+        "en": {
+          "language": "en",
+          "degree": "Engineering Degree, Information Systems and Cybersecurity",
+          "source_location": "Paris",
+          "ats_location": "Paris, France",
+          "source_cv_sha256": "19920120dff2313d82e6f456f44e3c60e417a8e98d2afaffab41a21903edb51b",
+          "transformation_rule": "append_country;month_dates_from_user_validation"
+        }
+      }
+    }
   ],
   "skills": {
-    "data_bi": ["Python", "SQL", "Power BI", "DAX", "Power Query", "Excel", "VBA", "SAP", "OCR"],
-    "automation": ["Power Automate", "Power Apps", "SharePoint", "REST APIs", "OpenAI API", "Claude Code", "Vapi", "scheduled Linux tasks"],
-    "business_analysis": ["requirements gathering", "process analysis", "reporting", "data quality", "user enablement", "governance", "compliance", "workflow improvement"]
+    "data_bi": [
+      "Python",
+      "SQL",
+      "Power BI",
+      "DAX",
+      "Power Query",
+      "Excel",
+      "VBA",
+      "SAP",
+      "OCR"
+    ],
+    "automation": [
+      "Power Automate",
+      "Power Apps",
+      "SharePoint",
+      "REST APIs",
+      "OpenAI API",
+      "Claude Code",
+      "Vapi",
+      "scheduled Linux tasks"
+    ],
+    "business_analysis": [
+      "requirements gathering",
+      "process analysis",
+      "reporting",
+      "data quality",
+      "user enablement",
+      "governance",
+      "compliance",
+      "workflow improvement"
+    ]
   },
   "work_authorization": {
-    "France": {"authorized": true, "sponsorship_required": false},
-    "Luxembourg": {"authorized": true, "sponsorship_required": false},
-    "Switzerland": {"authorized": true, "sponsorship_required": false, "qualification": "Read exact permit/notification wording."},
-    "United Kingdom": {"authorized": false, "sponsorship_required": true},
-    "United States": {"authorized": null, "sponsorship_required": null, "qualification": "Ask for exact form wording and current immigration status."}
+    "France": {
+      "authorized": true,
+      "sponsorship_required": false
+    },
+    "Luxembourg": {
+      "authorized": true,
+      "sponsorship_required": false
+    },
+    "Switzerland": {
+      "authorized": true,
+      "sponsorship_required": false,
+      "qualification": "Read exact permit/notification wording."
+    },
+    "United Kingdom": {
+      "authorized": false,
+      "sponsorship_required": true
+    },
+    "United States": {
+      "authorized": null,
+      "sponsorship_required": null,
+      "qualification": "Ask for exact form wording and current immigration status."
+    }
   },
   "documents": {
     "fr": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
@@ -59,5 +221,309 @@
     "Salary expectation, availability, notice period and mobility require a scoped answer.",
     "Voluntary diversity and disability data require separate private consent and scope.",
     "An old Cergy address and AKE Chile experience must never be used."
-  ]
+  ],
+  "ats_employers": [
+    "TechNFirms",
+    "Safran Transmission Systems"
+  ],
+  "all_employers": [
+    "TechNFirms",
+    "Safran Transmission Systems",
+    "ECE Paris",
+    "OMNES Education"
+  ],
+  "validated_documents": {
+    "fr": {
+      "path": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
+      "sha256": "cd07861c11ee9ccf1e00d5bad5d44fd44cd9a46d96324df9791d1d2e4fe4aca4",
+      "language": "fr",
+      "status": "user_validated",
+      "verified_at": "2026-10-09",
+      "authority": "latest_explicit_user_validation",
+      "page_count": 1
+    },
+    "en": {
+      "path": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf",
+      "sha256": "19920120dff2313d82e6f456f44e3c60e417a8e98d2afaffab41a21903edb51b",
+      "language": "en",
+      "status": "user_validated",
+      "verified_at": "2026-10-09",
+      "authority": "latest_explicit_user_validation",
+      "page_count": 1
+    }
+  },
+  "canonical_experiences": [
+    {
+      "evidence_id": "employment_technfirms",
+      "employer": "TechNFirms",
+      "start": "2025-10",
+      "end": "2026-09",
+      "cv_visible": true,
+      "ats_visible": true,
+      "presentations": {
+        "fr": {
+          "language": "fr",
+          "source_value": "Conception de solutions IA pour aider les PME à accélérer leurs processus internes.\nGénérateur de sites internet par IA — agence web\n– Besoin et livrable: conçu une plateforme pour une agence produisant au minimum trois sites par jour, intégrant ses exigences d’identité visuelle, de clarté de l’offre, de lisibilité mobile et d’appels à l’action.\n– Résultat: temps de production technique estimé ramené de 1 h 40–2 h 55 à 7–12 min; quatre critères de qualité vérifiés sur 30 sites, avec validation des retouches puis accord final du client avant publication.\nAgent de prospection LinkedIn et e-mail — agence d’acquisition B2B\n– Client et besoin: agence proposant des prestations de génération de rendez-vous aux éditeurs de logiciels SaaS B2B; développement de son propre portefeuille auprès des dirigeants et directeurs commerciaux, avec une recherche de contacts et un suivi des relances initialement manuels.\n– Solution et livrables: agent associant qualification des prospects, personnalisation des messages, connexion e-mail et relances à 48 h puis 96 h; base centralisée pour suivre les échanges, éviter les doublons et analyser les taux de réponse et de prise de rendez-vous.",
+          "cv_value": "Conception de solutions IA pour aider les PME à accélérer leurs processus internes.\nGénérateur de sites internet par IA — agence web\n– Besoin et livrable: conçu une plateforme pour une agence produisant au minimum trois sites par jour, intégrant ses exigences d’identité visuelle, de clarté de l’offre, de lisibilité mobile et d’appels à l’action.\n– Résultat: temps de production technique estimé ramené de 1 h 40–2 h 55 à 7–12 min; quatre critères de qualité vérifiés sur 30 sites, avec validation des retouches puis accord final du client avant publication.\nAgent de prospection LinkedIn et e-mail — agence d’acquisition B2B\n– Client et besoin: agence proposant des prestations de génération de rendez-vous aux éditeurs de logiciels SaaS B2B; développement de son propre portefeuille auprès des dirigeants et directeurs commerciaux, avec une recherche de contacts et un suivi des relances initialement manuels.\n– Solution et livrables: agent associant qualification des prospects, personnalisation des messages, connexion e-mail et relances à 48 h puis 96 h; base centralisée pour suivre les échanges, éviter les doublons et analyser les taux de réponse et de prise de rendez-vous.",
+          "ats_value": "Conception de solutions IA pour aider les PME à accélérer leurs processus internes.\nGénérateur de sites internet par IA — agence web\n– Besoin et livrable: conçu une plateforme pour une agence produisant au minimum trois sites par jour, intégrant ses exigences d’identité visuelle, de clarté de l’offre, de lisibilité mobile et d’appels à l’action.\n– Résultat: temps de production technique estimé ramené de 1 h 40–2 h 55 à 7–12 min; quatre critères de qualité vérifiés sur 30 sites, avec validation des retouches puis accord final du client avant publication.\nAgent de prospection LinkedIn et e-mail — agence d’acquisition B2B\n– Client et besoin: agence proposant des prestations de génération de rendez-vous aux éditeurs de logiciels SaaS B2B; développement de son propre portefeuille auprès des dirigeants et directeurs commerciaux, avec une recherche de contacts et un suivi des relances initialement manuels.\n– Solution et livrables: agent associant qualification des prospects, personnalisation des messages, connexion e-mail et relances à 48 h puis 96 h; base centralisée pour suivre les échanges, éviter les doublons et analyser les taux de réponse et de prise de rendez-vous.",
+          "title_full": "Fondateur | Solutions IA et automatisation",
+          "title_ats": "Fondateur",
+          "source_location": "Île-de-France",
+          "ats_location": "Île-de-France, France",
+          "description_paragraphs": [
+            "Conception de solutions IA pour aider les PME à accélérer leurs processus internes.",
+            "Générateur de sites internet par IA — agence web",
+            "– Besoin et livrable: conçu une plateforme pour une agence produisant au minimum trois sites par jour, intégrant ses exigences d’identité visuelle, de clarté de l’offre, de lisibilité mobile et d’appels à l’action.",
+            "– Résultat: temps de production technique estimé ramené de 1 h 40–2 h 55 à 7–12 min; quatre critères de qualité vérifiés sur 30 sites, avec validation des retouches puis accord final du client avant publication.",
+            "Agent de prospection LinkedIn et e-mail — agence d’acquisition B2B",
+            "– Client et besoin: agence proposant des prestations de génération de rendez-vous aux éditeurs de logiciels SaaS B2B; développement de son propre portefeuille auprès des dirigeants et directeurs commerciaux, avec une recherche de contacts et un suivi des relances initialement manuels.",
+            "– Solution et livrables: agent associant qualification des prospects, personnalisation des messages, connexion e-mail et relances à 48 h puis 96 h; base centralisée pour suivre les échanges, éviter les doublons et analyser les taux de réponse et de prise de rendez-vous."
+          ],
+          "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
+          "source_cv_sha256": "cd07861c11ee9ccf1e00d5bad5d44fd44cd9a46d96324df9791d1d2e4fe4aca4"
+        },
+        "en": {
+          "language": "en",
+          "source_value": "Design of AI solutions to help SMEs accelerate their internal processes.\nAI website generator — web agency\n– Need and deliverable: designed a platform for an agency producing at least three websites per day, incorporating its requirements for visual identity, offer clarity, mobile readability and calls to action.\n– Result: estimated technical production time reduced from 1 h 40–2 h 55 to 7–12 min; four quality criteria checked across 30 websites, with revisions validated and final client approval obtained before publication.\nLinkedIn and email prospecting agent — B2B acquisition agency\n– Client and need: agency offering appointment-generation services to B2B SaaS vendors; development of its own client portfolio by targeting executives and sales directors, with prospect research and follow-up tracking initially handled manually.\n– Solution and deliverables: agent combining prospect qualification, message personalisation, email integration and follow-ups at 48 and 96 hours; centralised database to track conversations, avoid duplicates and analyse reply and meeting-booking rates.",
+          "cv_value": "Design of AI solutions to help SMEs accelerate their internal processes.\nAI website generator — web agency\n– Need and deliverable: designed a platform for an agency producing at least three websites per day, incorporating its requirements for visual identity, offer clarity, mobile readability and calls to action.\n– Result: estimated technical production time reduced from 1 h 40–2 h 55 to 7–12 min; four quality criteria checked across 30 websites, with revisions validated and final client approval obtained before publication.\nLinkedIn and email prospecting agent — B2B acquisition agency\n– Client and need: agency offering appointment-generation services to B2B SaaS vendors; development of its own client portfolio by targeting executives and sales directors, with prospect research and follow-up tracking initially handled manually.\n– Solution and deliverables: agent combining prospect qualification, message personalisation, email integration and follow-ups at 48 and 96 hours; centralised database to track conversations, avoid duplicates and analyse reply and meeting-booking rates.",
+          "ats_value": "Design of AI solutions to help SMEs accelerate their internal processes.\nAI website generator — web agency\n– Need and deliverable: designed a platform for an agency producing at least three websites per day, incorporating its requirements for visual identity, offer clarity, mobile readability and calls to action.\n– Result: estimated technical production time reduced from 1 h 40–2 h 55 to 7–12 min; four quality criteria checked across 30 websites, with revisions validated and final client approval obtained before publication.\nLinkedIn and email prospecting agent — B2B acquisition agency\n– Client and need: agency offering appointment-generation services to B2B SaaS vendors; development of its own client portfolio by targeting executives and sales directors, with prospect research and follow-up tracking initially handled manually.\n– Solution and deliverables: agent combining prospect qualification, message personalisation, email integration and follow-ups at 48 and 96 hours; centralised database to track conversations, avoid duplicates and analyse reply and meeting-booking rates.",
+          "title_full": "Founder | AI Solutions and Automation",
+          "title_ats": "Founder",
+          "source_location": "Île-de-France",
+          "ats_location": "Île-de-France, France",
+          "description_paragraphs": [
+            "Design of AI solutions to help SMEs accelerate their internal processes.",
+            "AI website generator — web agency",
+            "– Need and deliverable: designed a platform for an agency producing at least three websites per day, incorporating its requirements for visual identity, offer clarity, mobile readability and calls to action.",
+            "– Result: estimated technical production time reduced from 1 h 40–2 h 55 to 7–12 min; four quality criteria checked across 30 websites, with revisions validated and final client approval obtained before publication.",
+            "LinkedIn and email prospecting agent — B2B acquisition agency",
+            "– Client and need: agency offering appointment-generation services to B2B SaaS vendors; development of its own client portfolio by targeting executives and sales directors, with prospect research and follow-up tracking initially handled manually.",
+            "– Solution and deliverables: agent combining prospect qualification, message personalisation, email integration and follow-ups at 48 and 96 hours; centralised database to track conversations, avoid duplicates and analyse reply and meeting-booking rates."
+          ],
+          "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
+          "source_cv_sha256": "19920120dff2313d82e6f456f44e3c60e417a8e98d2afaffab41a21903edb51b"
+        }
+      }
+    },
+    {
+      "evidence_id": "employment_safran",
+      "employer": "Safran Transmission Systems",
+      "start": "2023-10",
+      "end": "2025-11",
+      "cv_visible": true,
+      "ats_visible": true,
+      "presentations": {
+        "fr": {
+          "language": "fr",
+          "source_value": "– Conçu et déployé un outil OCR interne de traitement des documents commerciaux: 10 000 € de prestation externe évités.\n– Industrialisé les flux de données Outlook, PDF, bases de données et SAP (Python, VBA, tâches planifiées Linux), en remplacement de traitements manuels récurrents.\n– Conçu et maintenu les tableaux de bord Power BI de la direction: suivi des impayés (créances clients), des demandes d’intervention et des réparations.\n– Automatisé des processus métier (Power Automate, Power Apps, SharePoint, Python, VBA): recueil du besoin, développement, accompagnement des utilisateurs et contribution aux chantiers de gouvernance, risque et conformité.\n– 3 e sur 19 à un challenge interne: assistant de recherche documentaire fondé sur une API LLM.",
+          "cv_value": "– Conçu et déployé un outil OCR interne de traitement des documents commerciaux: 10 000 € de prestation externe évités.\n– Industrialisé les flux de données Outlook, PDF, bases de données et SAP (Python, VBA, tâches planifiées Linux), en remplacement de traitements manuels récurrents.\n– Conçu et maintenu les tableaux de bord Power BI de la direction: suivi des impayés (créances clients), des demandes d’intervention et des réparations.\n– Automatisé des processus métier (Power Automate, Power Apps, SharePoint, Python, VBA): recueil du besoin, développement, accompagnement des utilisateurs et contribution aux chantiers de gouvernance, risque et conformité.\n– 3 e sur 19 à un challenge interne: assistant de recherche documentaire fondé sur une API LLM.",
+          "ats_value": "– Conçu et déployé un outil OCR interne de traitement des documents commerciaux: 10 000 € de prestation externe évités.\n– Industrialisé les flux de données Outlook, PDF, bases de données et SAP (Python, VBA, tâches planifiées Linux), en remplacement de traitements manuels récurrents.\n– Conçu et maintenu les tableaux de bord Power BI de la direction: suivi des impayés (créances clients), des demandes d’intervention et des réparations.\n– Automatisé des processus métier (Power Automate, Power Apps, SharePoint, Python, VBA): recueil du besoin, développement, accompagnement des utilisateurs et contribution aux chantiers de gouvernance, risque et conformité.\n– 3 e sur 19 à un challenge interne: assistant de recherche documentaire fondé sur une API LLM.",
+          "title_full": "Data Analyst en alternance, direction commerciale",
+          "title_ats": "Data Analyst en alternance",
+          "source_location": "Colombes",
+          "ats_location": "Colombes, France",
+          "description_paragraphs": [
+            "– Conçu et déployé un outil OCR interne de traitement des documents commerciaux: 10 000 € de prestation externe évités.",
+            "– Industrialisé les flux de données Outlook, PDF, bases de données et SAP (Python, VBA, tâches planifiées Linux), en remplacement de traitements manuels récurrents.",
+            "– Conçu et maintenu les tableaux de bord Power BI de la direction: suivi des impayés (créances clients), des demandes d’intervention et des réparations.",
+            "– Automatisé des processus métier (Power Automate, Power Apps, SharePoint, Python, VBA): recueil du besoin, développement, accompagnement des utilisateurs et contribution aux chantiers de gouvernance, risque et conformité.",
+            "– 3 e sur 19 à un challenge interne: assistant de recherche documentaire fondé sur une API LLM."
+          ],
+          "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
+          "source_cv_sha256": "cd07861c11ee9ccf1e00d5bad5d44fd44cd9a46d96324df9791d1d2e4fe4aca4"
+        },
+        "en": {
+          "language": "en",
+          "source_value": "– Designed and deployed an internal OCR tool for commercial-document processing: €10,000 in external service costs avoided.\n– Industrialised Outlook, PDF, database and SAP data flows (Python, VBA, scheduled Linux tasks), replacing recurring manual processing.\n– Designed and maintained the division’s Power BI dashboards: overdue receivables tracking (customer receivables), service requests and repairs.\n– Automated business processes (Power Automate, Power Apps, SharePoint, Python, VBA): requirements gathering, development, user support and contribution to governance, risk and compliance initiatives.\n– 3rd out of 19 in an internal challenge: LLM API-based document research assistant.",
+          "cv_value": "– Designed and deployed an internal OCR tool for commercial-document processing: €10,000 in external service costs avoided.\n– Industrialised Outlook, PDF, database and SAP data flows (Python, VBA, scheduled Linux tasks), replacing recurring manual processing.\n– Designed and maintained the division’s Power BI dashboards: overdue receivables tracking (customer receivables), service requests and repairs.\n– Automated business processes (Power Automate, Power Apps, SharePoint, Python, VBA): requirements gathering, development, user support and contribution to governance, risk and compliance initiatives.\n– 3rd out of 19 in an internal challenge: LLM API-based document research assistant.",
+          "ats_value": "– Designed and deployed an internal OCR tool for commercial-document processing: €10,000 in external service costs avoided.\n– Industrialised Outlook, PDF, database and SAP data flows (Python, VBA, scheduled Linux tasks), replacing recurring manual processing.\n– Designed and maintained the division’s Power BI dashboards: overdue receivables tracking (customer receivables), service requests and repairs.\n– Automated business processes (Power Automate, Power Apps, SharePoint, Python, VBA): requirements gathering, development, user support and contribution to governance, risk and compliance initiatives.\n– 3rd out of 19 in an internal challenge: LLM API-based document research assistant.",
+          "title_full": "Data Analyst Apprentice, Sales Division",
+          "title_ats": "Data Analyst Apprentice",
+          "source_location": "Colombes",
+          "ats_location": "Colombes, France",
+          "description_paragraphs": [
+            "– Designed and deployed an internal OCR tool for commercial-document processing: €10,000 in external service costs avoided.",
+            "– Industrialised Outlook, PDF, database and SAP data flows (Python, VBA, scheduled Linux tasks), replacing recurring manual processing.",
+            "– Designed and maintained the division’s Power BI dashboards: overdue receivables tracking (customer receivables), service requests and repairs.",
+            "– Automated business processes (Power Automate, Power Apps, SharePoint, Python, VBA): requirements gathering, development, user support and contribution to governance, risk and compliance initiatives.",
+            "– 3rd out of 19 in an internal challenge: LLM API-based document research assistant."
+          ],
+          "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
+          "source_cv_sha256": "19920120dff2313d82e6f456f44e3c60e417a8e98d2afaffab41a21903edb51b"
+        }
+      }
+    }
+  ],
+  "experience_history": [
+    {
+      "employer": "Safran Transmission Systems",
+      "role": "Data Analyst Apprentice, Sales Division",
+      "start": "2023-10",
+      "end": "2025-11"
+    },
+    {
+      "employer": "Technfirms",
+      "role": "Founder, Automation & AI Agents",
+      "start": "2025-10",
+      "end": "2026-09"
+    },
+    {
+      "employer": "ECE Paris",
+      "role": "Student Ambassador",
+      "start": "2023-10",
+      "end": "2024-07"
+    },
+    {
+      "employer": "OMNES Education",
+      "role": "Sales Assistant, Student Guidance",
+      "start": "2023-07",
+      "end": "2023-09"
+    }
+  ],
+  "experience": [
+    {
+      "employer": "TechNFirms",
+      "role": "Founder",
+      "start": "2025-10",
+      "end": "2026-09"
+    },
+    {
+      "employer": "Safran Transmission Systems",
+      "role": "Data Analyst Apprentice",
+      "start": "2023-10",
+      "end": "2025-11"
+    }
+  ],
+  "canonical_education": [
+    {
+      "evidence_id": "education_ece_engineering",
+      "institution": "ECE Paris",
+      "start": "2022-09",
+      "end": "2025-06",
+      "cv_visible": true,
+      "ats_visible": true,
+      "presentations": {
+        "fr": {
+          "language": "fr",
+          "degree": "Diplôme d’ingénieur, systèmes d’information et cybersécurité",
+          "source_location": "Paris",
+          "ats_location": "Paris, France",
+          "source_cv_sha256": "cd07861c11ee9ccf1e00d5bad5d44fd44cd9a46d96324df9791d1d2e4fe4aca4",
+          "transformation_rule": "append_country;month_dates_from_user_validation"
+        },
+        "en": {
+          "language": "en",
+          "degree": "Engineering Degree, Information Systems and Cybersecurity",
+          "source_location": "Paris",
+          "ats_location": "Paris, France",
+          "source_cv_sha256": "19920120dff2313d82e6f456f44e3c60e417a8e98d2afaffab41a21903edb51b",
+          "transformation_rule": "append_country;month_dates_from_user_validation"
+        }
+      }
+    },
+    {
+      "evidence_id": "education_london_international_semester",
+      "institution": "OMNES Education London School",
+      "start": "2023",
+      "end": "2023",
+      "cv_visible": true,
+      "ats_visible": false,
+      "presentations": {
+        "fr": {
+          "language": "fr",
+          "degree": "Semestre international, Computer Engineering",
+          "source_location": "Londres",
+          "ats_location": "London, United Kingdom",
+          "source_cv_sha256": "cd07861c11ee9ccf1e00d5bad5d44fd44cd9a46d96324df9791d1d2e4fe4aca4",
+          "transformation_rule": "append_country;month_dates_from_user_validation"
+        },
+        "en": {
+          "language": "en",
+          "degree": "International Semester, Computer Engineering",
+          "source_location": "London",
+          "ats_location": "London, United Kingdom",
+          "source_cv_sha256": "19920120dff2313d82e6f456f44e3c60e417a8e98d2afaffab41a21903edb51b",
+          "transformation_rule": "append_country;month_dates_from_user_validation"
+        }
+      }
+    },
+    {
+      "evidence_id": "education_esigelec_top_10_percent",
+      "institution": "ESIGELEC",
+      "start": "2020-09",
+      "end": "2022-06",
+      "cv_visible": true,
+      "ats_visible": false,
+      "presentations": {
+        "fr": {
+          "language": "fr",
+          "degree": "Cycle préparatoire intégré - Top 10 %",
+          "source_location": "Rouen",
+          "ats_location": "Rouen, France",
+          "source_cv_sha256": "cd07861c11ee9ccf1e00d5bad5d44fd44cd9a46d96324df9791d1d2e4fe4aca4",
+          "transformation_rule": "append_country;month_dates_from_user_validation"
+        },
+        "en": {
+          "language": "en",
+          "degree": "Integrated Preparatory Programme - Top 10%",
+          "source_location": "Rouen",
+          "ats_location": "Rouen, France",
+          "source_cv_sha256": "19920120dff2313d82e6f456f44e3c60e417a8e98d2afaffab41a21903edb51b",
+          "transformation_rule": "append_country;month_dates_from_user_validation"
+        }
+      }
+    }
+  ],
+  "education_history": [
+    {
+      "institution": "ECE Paris",
+      "degree": "Engineering Degree in Computer Science",
+      "specialization": "Information Systems & Cybersecurity",
+      "start": "2022-09",
+      "end": "2025-06",
+      "undergraduate_disciplines": [
+        "Cybersecurity",
+        "Entrepreneurship"
+      ]
+    },
+    {
+      "institution": "OMNES Education London School",
+      "programme": "International semester in Computer Engineering",
+      "year": "2023"
+    },
+    {
+      "institution": "ESIGELEC",
+      "programme": "Integrated preparatory programme",
+      "start": "2020",
+      "end": "2022"
+    }
+  ],
+  "interests": {
+    "fr": [
+      "Basket-ball",
+      "football",
+      "course à pied",
+      "lecture",
+      "jeux de société"
+    ],
+    "en": [
+      "Basketball",
+      "football",
+      "running",
+      "reading",
+      "board games"
+    ]
+  },
+  "language_presentation_policy": {
+    "cv_english": "B2 — TOEIC 800",
+    "ats_english_fluent": true,
+    "ats_english_qualitative": "Advanced",
+    "ats_english_fallback": "one_below_maximum",
+    "ats_english_cefr": "B2_only_when_mandatory",
+    "ats_french": "bilingual_for_both_then_native_then_highest",
+    "include_even_if_optional": [
+      "French",
+      "English"
+    ]
+  }
 }

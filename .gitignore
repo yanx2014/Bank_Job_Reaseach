@@ -24,3 +24,7 @@ htmlcov/
 build/
 dist/
 *.egg-info/
+
+# Approved private CSV relocation (normal deletion, history retained)
+data/contacts_bancaires.csv
+data/job_tracking/recruiter_actions.csv

@@ -318,3 +318,12 @@ An interrupted push can be resumed only for a locally pending automatic capture
 commit whose subject and changed paths pass the same allowlist. Foreign working
 tree changes, unreviewed local commits, or diverged history fail closed and never
 trigger another ATS submission.
+
+## Réconciliation approuvée du 9 octobre 2026
+
+La soumission CDPQ et sa capture restent confirmées ; le hash du Resume envoyé
+est conservé dans application_documents.csv. La mise à jour actuelle remplace
+les CV actifs après validation visuelle, crée le profil bilingue et la projection
+ATS, réconcilie les preuves et la rédaction, privatise les deux CSV approuvés
+et exige la capture isolée avec synchronisation GitHub. Aucun nouveau pilote
+live n'est requis pour cette mise à jour. Voir CANDIDATE_UPDATE_2026-10-09.md.

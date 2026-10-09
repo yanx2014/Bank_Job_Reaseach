@@ -4,7 +4,10 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
+import tempfile
+from contextlib import contextmanager
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -45,10 +48,17 @@ class GitHubCaptureSynchronizer:
         allowed = frozenset(cls._normalize_path(value) for value in config["allowed_paths"])
         if not allowed:
             raise GitHubSyncError("github_sync_allowlist_empty")
+        branch = str(config["branch"])
+        if branch == "current":
+            result = subprocess.run(["git", "branch", "--show-current"], cwd=root,
+                                    capture_output=True, text=True, check=True)
+            branch = result.stdout.strip()
+            if not branch:
+                raise GitHubSyncError("github_sync_detached_head")
         return cls(
             root=root,
             remote=str(config["remote"]),
-            branch=str(config["branch"]),
+            branch=branch,
             expected_remote_url=str(config["expected_remote_url"]),
             commit_message_prefix=str(config["commit_message_prefix"]),
             allowed_paths=allowed,
@@ -57,7 +67,8 @@ class GitHubCaptureSynchronizer:
     @staticmethod
     def _normalize_path(value: object) -> str:
         path = str(value).replace("\\", "/").strip()
-        if not path or path.startswith("/") or path == ".." or path.startswith("../"):
+        if (not path or path.startswith("/") or ".." in Path(path).parts
+                or re.match(r"^[A-Za-z]:", path)):
             raise GitHubSyncError("github_sync_path_outside_repository")
         return path
 
@@ -98,6 +109,33 @@ class GitHubCaptureSynchronizer:
 
     def _fetch(self) -> None:
         self._run("fetch", "--no-tags", self.remote, self.branch)
+
+    @contextmanager
+    def isolated_checkout(self):
+        """Capture from committed sources without touching unrelated local edits."""
+        if self._output("remote", "get-url", self.remote) != self.expected_remote_url:
+            raise GitHubSyncError("github_sync_remote_mismatch")
+        with tempfile.TemporaryDirectory(prefix="application-capture-") as directory:
+            checkout = Path(directory) / "repo"
+            self._run("clone", "--quiet", "--no-hardlinks", "--branch", self.branch,
+                      str(self.root), str(checkout))
+            isolated = GitHubCaptureSynchronizer(
+                checkout, self.remote, self.branch, self.expected_remote_url,
+                self.commit_message_prefix, self.allowed_paths,
+            )
+            isolated._run("remote", "set-url", self.remote, self.expected_remote_url)
+            for key in ("user.name", "user.email"):
+                value = self._output("config", key)
+                if not value:
+                    raise GitHubSyncError("github_sync_author_unconfigured")
+                isolated._run("config", key, value)
+            yield checkout
+        # Refresh the caller only when no user edit would be touched.
+        if not self._changed_paths():
+            self._fetch()
+            remote_ref = f"{self.remote}/{self.branch}"
+            if self._is_ancestor(self._output("rev-parse", "HEAD"), remote_ref):
+                self._run("merge", "--ff-only", remote_ref)
 
     def _push_and_verify(self) -> str:
         self._run("push", self.remote, f"HEAD:{self.branch}")

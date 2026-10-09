@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
+CSV_PATH = ROOT / "runtime" / "private" / "contacts_bancaires.csv"
 TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
 VARIABLES = tuple(f"variable{i}" for i in range(1, 7))
 MIN_BODY_WORDS = 90

@@ -1,169 +1,57 @@
-#!/usr/bin/env python3
-"""Génère les messages à la demande sans les écrire dans le CSV canonique."""
-
+"""Render a validated offer-specific short message from bilingual templates."""
 from __future__ import annotations
-
 import argparse
-import csv
 import json
 import re
 from pathlib import Path
 
+try:
+    from scripts.candidate_sources import load_projection
+    from scripts.select_cover_letter_evidence import select_evidence, validate_draft
+except ImportError:
+    from candidate_sources import load_projection
+    from select_cover_letter_evidence import select_evidence, validate_draft
 
 ROOT = Path(__file__).resolve().parents[1]
-CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
-TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
-CV_DIR = ROOT / "cv" / "pdf"
-MIN_BODY_WORDS = 90
-MAX_BODY_WORDS = 120
-VARIABLE_FIELDS = tuple(f"variable{i}" for i in range(1, 7))
-FORBIDDEN_CSV_FIELDS = {
-    "Message de motivation final",
-    "Objet email",
-    "Nombre de mots",
-    "Validation message",
-    "Ouverture personnalisée",
-    "Pont parcours",
-    "Pourquoi cette équipe",
-    "CTA personnalisé",
-}
+MIN_BODY_WORDS = 100
+MAX_BODY_WORDS = 140
+VARIABLE_FIELDS = ("company_paragraph", "evidence_paragraph", "meeting_paragraph")
 
 
-def placeholders(template: str) -> list[str]:
-    return re.findall(r"\[(variable\d+)\]", template)
-
-
-def render(template: str, row: dict[str, str]) -> str:
-    message = template.strip()
-    for field in VARIABLE_FIELDS:
-        message = message.replace(f"[{field}]", row.get(field, "").strip())
-    return message
-
-
-def word_count(message: str) -> int:
-    return len(re.findall(r"\b[\wÀ-ÿ’'-]+\b", message))
-
-
-def body_paragraphs(message: str) -> list[str]:
-    blocks = message.split("\n\n")
-    return blocks[2:5]
-
-
-def body_word_count(message: str) -> int:
-    return word_count("\n\n".join(body_paragraphs(message)))
-
-
-def validate_template(template: str) -> None:
-    found = placeholders(template)
-    if len(found) != len(VARIABLE_FIELDS) or set(found) != set(VARIABLE_FIELDS):
-        raise ValueError(
-            "Le template doit contenir exactement une fois chaque placeholder "
-            "de [variable1] à [variable6]."
-        )
-
-
-def validate_row(row: dict[str, str], message: str) -> list[str]:
-    missing = [field for field in VARIABLE_FIELDS if not row.get(field, "").strip()]
-    errors = ["Variables manquantes : " + ", ".join(missing)] if missing else []
-    if re.search(r"\[variable\d+\]", message):
-        errors.append("Variable non résolue")
-    count = body_word_count(message)
-    if not MIN_BODY_WORDS <= count <= MAX_BODY_WORDS:
-        errors.append(
-            f"Corps hors plage : {count} mots "
-            f"(attendu {MIN_BODY_WORDS}–{MAX_BODY_WORDS})"
-        )
-    if len(body_paragraphs(message)) != 3 or any(
-        not paragraph.strip() for paragraph in body_paragraphs(message)
-    ):
-        errors.append("Le corps doit contenir exactement trois paragraphes")
-    introduction = body_paragraphs(message)[0] if body_paragraphs(message) else ""
-    exact_role = row.get("Fonction déclarée sur LinkedIn", "").strip()
-    if exact_role and len(exact_role) >= 10 and exact_role.casefold() in introduction.casefold():
-        errors.append("L’introduction ne doit pas citer le poste exact du destinataire")
-    cv_name = row.get("Nom fichier CV", "").strip()
-    if not cv_name or not (CV_DIR / cv_name).is_file():
-        errors.append("Fichier CV introuvable")
-    return errors
+def generate(draft: dict, root: Path = ROOT) -> tuple[str, dict]:
+    selection = select_evidence(draft["offer"], root, maximum=1)
+    if draft["language"] != selection["language"]:
+        raise ValueError("message_language_mismatch")
+    if draft["evidence_ids"] != selection["evidence_ids"]:
+        raise ValueError("message_evidence_selection_mismatch")
+    manifest = validate_draft(draft, root, kind="message")
+    projection = load_projection(root, draft["language"])
+    template = (root / f"templates/motivation_message_{draft['language']}.txt").read_text(encoding="utf-8")
+    if set(re.findall(r"\[([^\]]+)\]", template)) != set(VARIABLE_FIELDS):
+        raise ValueError("message_template_changed")
+    message = template
+    for key, paragraph in zip(VARIABLE_FIELDS, draft["paragraphs"], strict=True):
+        message = message.replace(f"[{key}]", paragraph)
+    if re.search(r"\[[^\]]+\]", message):
+        raise ValueError("message_placeholder_remaining")
+    manifest.update(document_path=projection["document"]["path"],
+                    document_sha256=projection["document"]["sha256"],
+                    catalog_sha256=selection["catalog_sha256"])
+    return message.strip(), manifest
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--id", action="append", help="ID à générer ; répétable")
-    parser.add_argument(
-        "--output-dir",
-        type=Path,
-        help=(
-            "Écrire un fichier Markdown séparé par message et un manifeste JSON "
-            "ne contenant pas le texte des messages"
-        ),
-    )
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--input", required=True, type=Path, help="Draft JSON for one verified offer")
+    parser.add_argument("--output-dir", required=True, type=Path)
     args = parser.parse_args()
-
-    template = TEMPLATE_PATH.read_text(encoding="utf-8")
-    validate_template(template)
-    with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as stream:
-        reader = csv.DictReader(stream)
-        rows = list(reader)
-        csv_fields = set(reader.fieldnames or [])
-
-    forbidden = sorted(csv_fields & FORBIDDEN_CSV_FIELDS)
-    if forbidden:
-        raise SystemExit(
-            "Colonnes de message interdites dans le CSV : " + ", ".join(forbidden)
-        )
-
-    selected = set(args.id or [])
-    generated: list[dict[str, str | int]] = []
-    failures: list[str] = []
-    for row in rows:
-        if selected and row.get("ID") not in selected:
-            continue
-        message = render(template, row)
-        issues = validate_row(row, message)
-        if issues:
-            failures.append(f"ID {row.get('ID')}: {' ; '.join(issues)}")
-            continue
-        generated.append(
-            {
-                "id": row["ID"],
-                "draft_id": row.get("Identifiant brouillon", ""),
-                "message": message,
-                "word_count": body_word_count(message),
-                "cv": row.get("Nom fichier CV", ""),
-            }
-        )
-
-    if failures:
-        raise SystemExit("\n".join(failures[:30]))
-
-    if args.output_dir:
-        args.output_dir.mkdir(parents=True, exist_ok=True)
-        manifest = []
-        for item in generated:
-            path = args.output_dir / f"{item['draft_id']}.md"
-            path.write_text(str(item["message"]) + "\n", encoding="utf-8")
-            manifest.append(
-                {
-                    "id": item["id"],
-                    "draft_id": item["draft_id"],
-                    "file": path.name,
-                    "word_count": item["word_count"],
-                    "cv": item["cv"],
-                }
-            )
-        (args.output_dir / "draft_manifest.json").write_text(
-            json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
-    elif selected:
-        for item in generated:
-            print(item["message"])
-            print()
-
-    print(
-        f"Messages générables : {len(generated)} ; corps attendu : "
-        f"{MIN_BODY_WORDS}–{MAX_BODY_WORDS} mots."
-    )
+    draft = json.loads(args.input.read_text(encoding="utf-8"))
+    message, manifest = generate(draft)
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    (args.output_dir / "motivation_message.md").write_text(message + "\n", encoding="utf-8")
+    (args.output_dir / "draft_manifest.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({"status": "validated", "word_count": manifest["word_count"]}))
 
 
 if __name__ == "__main__":

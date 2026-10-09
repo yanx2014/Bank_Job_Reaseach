@@ -33,7 +33,6 @@ class JobTrackingContractTests(unittest.TestCase):
                 "applications": 0,
                 "job_offers": 0,
                 "offer_evaluations": 0,
-                "recruiter_actions": 0,
                 "search_runs": 0,
             },
         )

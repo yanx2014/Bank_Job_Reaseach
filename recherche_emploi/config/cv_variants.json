@@ -26,11 +26,11 @@
       "linkedin_easy_apply",
       "external_ats"
     ],
-    "selection": "latest_updated_document_for_offer_language",
+    "selection": "latest_explicit_user_validation",
     "comparison": "sha256",
-    "sync_canonical_on_mismatch": true,
+    "sync_canonical_on_mismatch": false,
     "cross_language_replacement": false,
-    "fail_closed_when_unverifiable": true,
+    "fail_closed_when_unverifiable": false,
     "safe_audit_fields": [
       "language",
       "canonical_filename",
@@ -38,15 +38,21 @@
       "checked_at_utc",
       "source",
       "application_channel"
-    ]
+    ],
+    "mismatch_action": "review_no_automatic_replacement"
   },
   "language_source": "config/APPLICATION_LANGUAGE_POLICY.md",
-  "selection_principle": "La langue de l'offre détermine le document canonique à utiliser : CV en français, Resume en anglais. Avant toute candidature LinkedIn ou ATS, le fichier canonique doit être identique à la dernière version LinkedIn validée dans cette langue.",
+  "selection_principle": "La langue originale de l'offre sélectionne le PDF canonique validé par Yann ; LinkedIn ne le remplace jamais automatiquement.",
   "offer_specific_cv_generation": false,
   "legacy_variants": {
     "status": "archives_only",
     "path": "cv/pdf/archive/",
     "eligible_for_application": false
   },
-  "offer_specific_document_generation": false
+  "offer_specific_document_generation": false,
+  "authority_order": [
+    "latest_explicit_user_validation",
+    "canonical_github_document",
+    "linkedin_comparison"
+  ]
 }

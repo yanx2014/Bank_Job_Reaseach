@@ -11,10 +11,27 @@ La lettre n'est jamais un texte générique recyclé. Pour chaque offre :
    un résultat, un outil ou une expérience bancaire.
 5. Rédiger les quatre paragraphes `Vous – Moi – Nous – Rencontre`, dont le
    premier concerne majoritairement l'entreprise et pourquoi la rejoindre.
-6. Appliquer `recherche_emploi/regles/REGLES_LETTRES_MOTIVATION.md` : 250 à 320
+6. Appliquer `recherche_emploi/regles/REGLES_LETTRES_MOTIVATION.md` : 250 à 360
    mots, langue de l'offre, une page A4, police Roman à empattements, PDF sobre.
 7. Contrôler les faits, l'orthographe et l'absence de placeholders, puis rendre
    le PDF en image pour vérifier visuellement la page avant toute pièce jointe.
 
 Si l'offre complète, un fait d'entreprise nécessaire ou le CV canonique à jour
 ne peuvent être vérifiés, suspendre la lettre plutôt que combler le vide.
+
+## Sélection exécutable des preuves
+
+Préparer un JSON d'offre avec `language` et `needs` (compétence et caractère
+obligatoire). Exécuter `python scripts/select_cover_letter_evidence.py select
+--input offre.json --output preuves.json`. Les paragraphes Moi et Nous utilisent
+une preuve principale et au maximum une complémentaire, sélectionnées selon
+les compétences directes puis transférables. Ne pas figer un employeur.
+Le brouillon structuré contient `language`, `offer_language`, quatre `paragraphs`,
+`evidence_ids`, `candidate_claims` (texte et evidence_id) et `company_claims`
+(texte et URL officielle vérifiée). Exécuter le mode `validate` avant le PDF.
+Chaque formulation candidate doit appartenir aux formulations validées du
+catalogue ; les métriques doivent conserver périodes, dénominateurs et réserves.
+Les compétences obligatoires non démontrées restent un blocage.
+La vérification sémantique de l'offre et des sources officielles, puis la revue
+visuelle de la page restent nécessaires : le validateur ne prouve pas la vérité
+d'une page d'entreprise simplement parce qu'une URL est fournie.

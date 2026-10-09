@@ -13,7 +13,7 @@ def rows_from_pdf(path):
     with pdfplumber.open(path) as pdf:
         if len(pdf.pages) != 1:
             raise ValueError("canonical_resume_layout_changed")
-        words = pdf.pages[0].extract_words(extra_attrs=["fontname", "size"])
+        words = pdf.pages[0].extract_words(x_tolerance=1, extra_attrs=["fontname", "size"])
     rows = []
     for word in sorted(words, key=lambda word: (round(word["top"], 1), word["x0"])):
         row = next((row for row in rows if abs(row["top"] - word["top"]) < 2), None)
@@ -23,7 +23,7 @@ def rows_from_pdf(path):
         row["words"].append(word)
     for row in rows:
         row["words"].sort(key=lambda word: word["x0"])
-        row["text"] = " ".join(word["text"] for word in row["words"])
+        row["text"] = re.sub(r"\s+([,;:.])", r"\1", " ".join(word["text"] for word in row["words"]))
     return rows
 
 
@@ -75,20 +75,23 @@ def split_header(row):
     return " ".join(word["text"] for word in words[:offset]), " ".join(word["text"] for word in words[offset:])
 
 
-TITLE_POLICY = "before_first_comma_v1"
+TITLE_POLICY = "explicit_title_ats_v1"
 
 
 def job_title_before_comma(title):
     """User rule for both French and English CVs: no added qualification."""
-    result = title.split(",", 1)[0].strip()
+    result = re.split(r"[,|]", title, maxsplit=1)[0].strip()
     if not result:
         raise ValueError("resume_title_prefix_missing")
     return result
 
 
-def extract_experience(rows, employers):
-    start = next(i for i, row in enumerate(rows) if row["text"].upper() == "PROFESSIONAL EXPERIENCE")
-    end = next(i for i, row in enumerate(rows) if i > start and row["text"].upper() == "SKILLS")
+def extract_experience(rows, employers, language="en"):
+    sections = {"en": ("PROFESSIONAL EXPERIENCE", "SKILLS"),
+                "fr": ("EXPÉRIENCES PROFESSIONNELLES", "COMPÉTENCES")}
+    start_label, end_label = sections[language]
+    start = next(i for i, row in enumerate(rows) if row["text"].upper() == start_label)
+    end = next(i for i, row in enumerate(rows) if i > start and row["text"].upper() == end_label)
     headings = []
     for index in range(start + 1, end):
         matches = [employer for employer in employers if employer.casefold() in rows[index]["text"].casefold()]
@@ -101,6 +104,12 @@ def extract_experience(rows, employers):
     records = []
     for position, (index, employer) in enumerate(headings):
         left, date_text = split_header(rows[index])
+        if language == "fr":
+            for french, english in (("janv.", "Jan."), ("févr.", "Feb."), ("mars", "Mar."),
+                    ("avr.", "Apr."), ("mai", "May"), ("juin", "Jun."), ("juil.", "Jul."),
+                    ("août", "Aug."), ("sept.", "Sep."), ("oct.", "Oct."),
+                    ("nov.", "Nov."), ("déc.", "Dec.")):
+                date_text = date_text.replace(french, english)
         dates = parse_dates(date_text)
         match = re.search(re.escape(employer), left, re.I)
         if match is None:
@@ -121,8 +130,12 @@ def extract_experience(rows, employers):
             body = rows[index + 2:stop]
             paragraphs = []
             for line_index, line in enumerate(body):
-                if line_index and line["top"] - body[line_index - 1]["top"] < 15:
-                    paragraphs[-1] += " " + line["text"].strip()
+                if (line_index and line["top"] - body[line_index - 1]["top"] < 15
+                        and not line["text"].startswith(("–", "−", "•", "- "))):
+                    previous = paragraphs[-1]
+                    # Remove only a layout hyphen at a wrapped word boundary.
+                    paragraphs[-1] = (previous[:-1] + line["text"].strip()
+                        if previous.endswith("-") else previous + " " + line["text"].strip())
                 else:
                     paragraphs.append(line["text"].strip())
             description = "\n".join(paragraphs)
@@ -131,10 +144,11 @@ def extract_experience(rows, employers):
             if index + 1 != stop:
                 raise ValueError("resume_inline_entry_has_unclassified_description")
             description = ""
-        title = job_title_before_comma(title)
+        title_full = title
+        title = job_title_before_comma(title_full)
         if not location:
             raise ValueError("resume_title_or_location_missing")
-        records.append({"company": company, "title": title, "location": location,
+        records.append({"company": company, "title": title, "title_full": title_full, "location": location,
                         "description": description, "start": dates[0], "end": dates[1],
                         "source_header_row": index})
     return records
@@ -153,7 +167,7 @@ def main():
         print(json.dumps(diagnostic(rows, profile["answers"]["employment.employers"]["value"])))
     if args.extract:
         try:
-            records = extract_experience(rows, profile["answers"]["employment.employers"]["value"])
+            records = extract_experience(rows, profile["ats_employers"])
         except ValueError as exc:
             print(str(exc))
             return 1

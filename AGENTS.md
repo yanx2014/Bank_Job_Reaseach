@@ -15,14 +15,18 @@ Finish and accept Phase 5 before starting a later phase or performing repository
 cleanup. The current controlled pilot is the CDPQ Workday flow for requisition
 `R04871`.
 
-The next planned live gate is the authenticated Workday inventory gate. It may:
+The CDPQ submission and post-application capture are confirmed. The approved
+current work is the candidate-source and workflow reconciliation documented in
+`docs/CANDIDATE_UPDATE_2026-10-09.md`. It includes the validated FR/EN PDFs,
+bilingual ATS projection, evidence selection, and private CSV relocation.
+Do not launch a live application as part of this repository update.
 
-- authenticate with the exact-origin 1Password Login;
-- verify the expected Workday tenant, requisition, and `my_information` stage;
-- inventory visible form controls and safe metadata.
-
-It must not enter personal data, upload a resume, advance the form, create another
-account, reset a password, or submit an application.
+Candidate-source precedence is latest explicit user validation, canonical
+GitHub document, then LinkedIn comparison. Historical narratives cannot override
+validated policy. Use `scripts/candidate_sources.py` before form filling and
+`scripts/select_cover_letter_evidence.py` for candidate claims in letters.
+Confirmed applications require the common post-application capture and verified
+GitHub sync for every channel. A pending sync never authorizes another submit.
 
 ## Authority and conflict handling
 

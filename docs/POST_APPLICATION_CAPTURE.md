@@ -8,21 +8,19 @@ terminé. La ligne de `applications.csv` doit aussi porter
 
 La capture est idempotente. Elle ne reclique jamais sur le bouton de soumission.
 Si l'écriture échoue après une confirmation, la candidature reste confirmée mais
-la capture est `pending`; seule la projection CSV est réconciliée à partir du
+la capture est `local_pending_sync`; seule la projection CSV est réconciliée à partir du
 rapport sûr ou d'un reçu non secret.
 
 ## Inventaire des CSV versionnés
 
 | CSV | Rôle | Après une candidature |
 | --- | --- | --- |
-| `data/contacts_bancaires.csv` | contacts de prospection | Conditionnel : seulement si une action recruteur liée est créée. |
 | `data/job_application_registry.csv` | ancien registre anti-doublon | Lecture seule pour les nouvelles candidatures. |
 | `data/job_tracking/application_documents.csv` | documents utilisés | Obligatoire pour chaque document chargé ou généré. |
 | `data/job_tracking/application_events.csv` | journal append-only | Obligatoire : un événement idempotent de soumission confirmée et capturée. |
 | `data/job_tracking/applications.csv` | état courant | Obligatoire : statut, horodatage, confirmation, suite et état de capture. |
 | `data/job_tracking/job_offers.csv` | identité de l'offre | Obligatoire : l'offre exacte doit exister. |
 | `data/job_tracking/offer_evaluations.csv` | décision d'éligibilité | À remplir avant la candidature; aucune évaluation rétrospective inventée. |
-| `data/job_tracking/recruiter_actions.csv` | invitations et messages | Conditionnel : uniquement avec un recruteur exact et une action réelle ou planifiée. |
 | `data/job_tracking/search_runs.csv` | exécution des recherches | Non concerné par la fin d'une candidature. |
 | `examples/form_answers_private.example.csv` | modèle du catalogue privé | Modèle seulement; aucune réponse réelle. |
 | `profile/job_application/canonical_experience_records.csv` | expériences issues du CV | Source de profil; inchangée sauf nouveau CV revalidé. |
@@ -59,15 +57,26 @@ Elle n'est entièrement terminée que lorsque le SHA de la branche distante est
 identique au SHA local. Le synchroniseur :
 
 1. exige la branche et l'URL distante exactes du contrat ;
-2. exige une arborescence propre avant toute écriture ;
+2. utilise un checkout isolé propre et préserve les modifications locales étrangères ;
 3. accepte seulement les CSV explicitement autorisés ;
 4. effectue uniquement un rattrapage `fast-forward` et ne force jamais un push ;
 5. crée un commit `chore(tracking): capture <application_id>` limité aux CSV de
    la capture ;
 6. refait un fetch et vérifie le SHA distant après le push.
 
-Une panne après le commit local ne provoque ni nouvelle saisie ni nouvelle
+Une panne conserve un reçu privé dans `runtime/private/capture_outbox`. Elle ne provoque ni nouvelle saisie ni nouvelle
 soumission. À la prochaine réconciliation, seuls les commits automatiques dont
 le préfixe et tous les chemins sont autorisés peuvent être poussés. Une
-modification étrangère, une divergence d'historique, une mauvaise branche ou une
+modification étrangère dans le checkout isolé, une divergence d'historique, une mauvaise branche ou une
 mauvaise origine bloque la synchronisation pour revue humaine.
+
+## Réconciliation du 9 octobre 2026
+
+La fonction de production `capture_receipt()` synchronise par défaut. La branche
+vient de la configuration (`current` pour la branche courante), sans dépendance
+figée à Phase 5. Un clone isolé utilise les sources commitées et ne touche pas
+les edits locaux étrangers. Un reçu sûr reste dans la boîte de reprise privée
+jusqu'au succès. `local_pending_sync` précède le contrôle distant puis `complete`.
+Une panne ne doit jamais relancer la soumission. Les statuts recruteur passent
+dans application_events.csv sans identité ni URL de profil. Les deux CSV privés
+ne sont plus dans le contrat public ni dans l'allowlist de synchronisation.

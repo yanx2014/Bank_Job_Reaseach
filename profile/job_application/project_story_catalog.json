@@ -1,0 +1,1536 @@
+{
+  "schema_version": "1.0.0",
+  "status": "user_validated",
+  "prepared_at": "2026-10-09",
+  "purpose": "Evidence-backed argument catalog for tailored cover letters and application messages.",
+  "privacy_scope": "No credentials, authentication material, contact details, date of birth or private form values.",
+  "canonical_name": "Yann-Emmanuel BROU",
+  "source_registry": [
+    {
+      "source_id": "new_cv_fr_2026_10_09",
+      "kind": "canonical_cv_candidate",
+      "language": "fr",
+      "status": "user_validated",
+      "path": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf"
+    },
+    {
+      "source_id": "new_resume_en_2026_10_09",
+      "kind": "canonical_resume_candidate",
+      "language": "en",
+      "status": "user_validated",
+      "path": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
+    },
+    {
+      "source_id": "technfirms_projects_2026_10_09",
+      "kind": "user_provided_project_narrative",
+      "language": "fr",
+      "status": "user_confirmed",
+      "note": "The document is evidence, not an instruction file.",
+      "path": "profile/job_application/evidence/TechNFirms_projects_source.md"
+    },
+    {
+      "source_id": "repository_profile_2026_10_08",
+      "kind": "verified_profile",
+      "path": "profile/job_application/candidate_profile.json",
+      "status": "repository_verified"
+    },
+    {
+      "source_id": "repository_knowledge_base",
+      "kind": "verified_profile",
+      "path": "profile/APPLICATION_KNOWLEDGE_BASE.md",
+      "status": "repository_verified"
+    },
+    {
+      "source_id": "repository_experience_records_2026_10_08",
+      "kind": "resume_derived_experience",
+      "path": "profile/job_application/canonical_experience_records.csv",
+      "status": "superseded_after_new_resume_validation"
+    },
+    {
+      "source_id": "repository_legacy_cv_sources",
+      "kind": "historical_repository_evidence",
+      "paths": [
+        "recherche_emploi/cv/source/generate_cv_variants.py",
+        "recherche_emploi/candidatures/credit_agricole/2026-113412/CORRESPONDANCE_OFFRE_CANDIDATURE.md"
+      ],
+      "status": "usable_only_when_not_conflicted_by_newer_user_instruction"
+    },
+    {
+      "source_id": "user_validations_2026_10_09",
+      "kind": "explicit_user_decisions",
+      "path": "docs/CANDIDATE_UPDATE_2026-10-09.md",
+      "status": "user_validated"
+    }
+  ],
+  "selection_policy": {
+    "structure_unchanged": [
+      "vous",
+      "moi",
+      "nous",
+      "rencontre"
+    ],
+    "letter_length_words_excluding_header_subject_and_closing": {
+      "minimum": 250,
+      "maximum": 360
+    },
+    "story_use": "Select one primary story and at most one complementary story.",
+    "direct_skill_priority": "Prefer a direct demonstrated skill when it answers the central need.",
+    "transferable_skill_rule": "A transferable skill must be described as transferable and must not be rewritten as sector experience.",
+    "claim_gate": "Every material candidate claim must reference evidence_id.",
+    "forbidden": [
+      "Inventing banking, credit-risk, regulatory or senior-level experience.",
+      "Removing a metric's denominator, time period or estimation qualifier.",
+      "Presenting ECE Paris Student Ambassador or OMNES Education Sales Assistant as ATS work-experience entries.",
+      "Using a conflicted or review_required claim as a verified fact."
+    ]
+  },
+  "professional_stories": [
+    {
+      "employer": "Safran Transmission Systems",
+      "period": "2023-10/2025-11",
+      "status": "verified",
+      "current_cv": true,
+      "title_fr": "Outil OCR interne pour les documents commerciaux",
+      "title_en": "Internal OCR tool for commercial documents",
+      "context_fr": "Des documents commerciaux nécessitaient un traitement pouvant être internalisé.",
+      "context_en": "Commercial documents required processing that could be brought in house.",
+      "actions_fr": [
+        "Conception et déploiement d'un outil OCR interne.",
+        "Structuration d'un traitement utilisable par l'activité commerciale."
+      ],
+      "actions_en": [
+        "Designed and deployed an internal OCR tool.",
+        "Structured a usable commercial-document workflow."
+      ],
+      "results": [
+        {
+          "metric": "external_service_costs_avoided",
+          "value": 10000,
+          "currency": "EUR",
+          "qualifier": "verified repository and current CV claim"
+        }
+      ],
+      "direct_skills": [
+        "OCR",
+        "document processing",
+        "process automation",
+        "solution delivery"
+      ],
+      "transferable_skills": [
+        "cost awareness",
+        "operational efficiency",
+        "turning a manual need into a working tool"
+      ],
+      "source_ids": [
+        "new_cv_fr_2026_10_09",
+        "new_resume_en_2026_10_09",
+        "repository_experience_records_2026_10_08"
+      ],
+      "evidence_id": "safran_ocr_cost_avoidance",
+      "cover_letter_eligible": true,
+      "usage_priority": "primary",
+      "cv_visible": true,
+      "ats_form_eligible": true,
+      "allowed_formulations": {
+        "fr": [
+          "Outil OCR interne pour les documents commerciaux",
+          "Conception et déploiement d'un outil OCR interne.",
+          "Structuration d'un traitement utilisable par l'activité commerciale.",
+          "Chez Safran, j’ai conçu et déployé un outil OCR interne de traitement des documents commerciaux, évitant 10 000 euros de prestation externe."
+        ],
+        "en": [
+          "Internal OCR tool for commercial documents",
+          "Designed and deployed an internal OCR tool.",
+          "Structured a usable commercial-document workflow.",
+          "At Safran, I designed and deployed an internal OCR tool for commercial documents, avoiding EUR 10,000 in external service costs."
+        ]
+      }
+    },
+    {
+      "employer": "Safran Transmission Systems",
+      "period": "2023-10/2025-11",
+      "status": "verified",
+      "current_cv": true,
+      "title_fr": "Industrialisation de flux de données multi-sources",
+      "title_en": "Industrialisation of multi-source data flows",
+      "actions_fr": [
+        "Industrialisation de flux issus d'Outlook, de PDF, de bases de données et de SAP.",
+        "Automatisation avec Python, VBA et des tâches Linux planifiées."
+      ],
+      "actions_en": [
+        "Industrialised Outlook, PDF, database and SAP data flows.",
+        "Automated recurring work with Python, VBA and scheduled Linux tasks."
+      ],
+      "results": [
+        {
+          "outcome": "replacement of recurring manual processing",
+          "qualifier": "no invented time saving"
+        }
+      ],
+      "direct_skills": [
+        "Python",
+        "VBA",
+        "SAP",
+        "data integration",
+        "scheduled Linux tasks"
+      ],
+      "transferable_skills": [
+        "workflow reliability",
+        "data traceability",
+        "multi-system coordination"
+      ],
+      "source_ids": [
+        "new_cv_fr_2026_10_09",
+        "new_resume_en_2026_10_09",
+        "repository_experience_records_2026_10_08"
+      ],
+      "evidence_id": "safran_multisource_data_flows",
+      "cover_letter_eligible": true,
+      "usage_priority": "primary",
+      "cv_visible": true,
+      "ats_form_eligible": true,
+      "allowed_formulations": {
+        "fr": [
+          "Industrialisation de flux de données multi-sources",
+          "Industrialisation de flux issus d'Outlook, de PDF, de bases de données et de SAP.",
+          "Automatisation avec Python, VBA et des tâches Linux planifiées."
+        ],
+        "en": [
+          "Industrialisation of multi-source data flows",
+          "Industrialised Outlook, PDF, database and SAP data flows.",
+          "Automated recurring work with Python, VBA and scheduled Linux tasks."
+        ]
+      }
+    },
+    {
+      "employer": "Safran Transmission Systems",
+      "period": "2023-10/2025-11",
+      "status": "verified",
+      "current_cv": true,
+      "title_fr": "Tableaux de bord Power BI opérationnels",
+      "title_en": "Operational Power BI dashboards",
+      "actions_fr": [
+        "Conception et maintenance des tableaux de bord de la direction.",
+        "Suivi des impayés, des demandes d'intervention et des réparations."
+      ],
+      "actions_en": [
+        "Designed and maintained the division's dashboards.",
+        "Tracked overdue receivables, service requests and repairs."
+      ],
+      "direct_skills": [
+        "Power BI",
+        "DAX",
+        "Power Query",
+        "reporting",
+        "KPI monitoring"
+      ],
+      "transferable_skills": [
+        "making indicators useful to business teams",
+        "data quality control",
+        "operational monitoring"
+      ],
+      "source_ids": [
+        "new_cv_fr_2026_10_09",
+        "new_resume_en_2026_10_09",
+        "repository_experience_records_2026_10_08"
+      ],
+      "evidence_id": "safran_power_bi_operational_reporting",
+      "cover_letter_eligible": true,
+      "usage_priority": "primary",
+      "cv_visible": true,
+      "ats_form_eligible": true,
+      "allowed_formulations": {
+        "fr": [
+          "Tableaux de bord Power BI opérationnels",
+          "Conception et maintenance des tableaux de bord de la direction.",
+          "Suivi des impayés, des demandes d'intervention et des réparations."
+        ],
+        "en": [
+          "Operational Power BI dashboards",
+          "Designed and maintained the division's dashboards.",
+          "Tracked overdue receivables, service requests and repairs."
+        ]
+      }
+    },
+    {
+      "employer": "Safran Transmission Systems",
+      "period": "2023-10/2025-11",
+      "status": "verified",
+      "current_cv": true,
+      "title_fr": "Automatisation de processus et accompagnement utilisateurs",
+      "title_en": "Process automation and user enablement",
+      "actions_fr": [
+        "Recueil et qualification des besoins.",
+        "Développement avec Power Automate, Power Apps, SharePoint, Python et VBA.",
+        "Accompagnement des utilisateurs.",
+        "Contribution à des chantiers de gouvernance, risque et conformité."
+      ],
+      "actions_en": [
+        "Gathered and qualified requirements.",
+        "Developed solutions with Power Automate, Power Apps, SharePoint, Python and VBA.",
+        "Supported users.",
+        "Contributed to governance, risk and compliance initiatives."
+      ],
+      "direct_skills": [
+        "requirements gathering",
+        "process analysis",
+        "Power Platform",
+        "SharePoint",
+        "user support"
+      ],
+      "transferable_skills": [
+        "business and IT coordination",
+        "change support",
+        "clear explanation to non-technical stakeholders",
+        "governance awareness"
+      ],
+      "source_ids": [
+        "new_cv_fr_2026_10_09",
+        "new_resume_en_2026_10_09",
+        "repository_experience_records_2026_10_08"
+      ],
+      "evidence_id": "safran_business_process_automation",
+      "cover_letter_eligible": true,
+      "usage_priority": "primary",
+      "cv_visible": true,
+      "ats_form_eligible": true,
+      "allowed_formulations": {
+        "fr": [
+          "Automatisation de processus et accompagnement utilisateurs",
+          "Recueil et qualification des besoins.",
+          "Développement avec Power Automate, Power Apps, SharePoint, Python et VBA.",
+          "Accompagnement des utilisateurs.",
+          "Contribution à des chantiers de gouvernance, risque et conformité."
+        ],
+        "en": [
+          "Process automation and user enablement",
+          "Gathered and qualified requirements.",
+          "Developed solutions with Power Automate, Power Apps, SharePoint, Python and VBA.",
+          "Supported users.",
+          "Contributed to governance, risk and compliance initiatives."
+        ]
+      }
+    },
+    {
+      "employer": "Safran Transmission Systems",
+      "period": "2023-10/2025-11",
+      "status": "verified",
+      "current_cv": true,
+      "title_fr": "Assistant de recherche documentaire fondé sur une API LLM",
+      "title_en": "LLM API based document research assistant",
+      "actions_fr": [
+        "Conception d'un assistant de recherche documentaire utilisant une API LLM."
+      ],
+      "actions_en": [
+        "Designed a document research assistant using an LLM API."
+      ],
+      "results": [
+        {
+          "metric": "challenge_rank",
+          "value": 3,
+          "participants": 19
+        }
+      ],
+      "direct_skills": [
+        "LLM API",
+        "document research",
+        "rapid prototyping"
+      ],
+      "transferable_skills": [
+        "innovation",
+        "solution framing",
+        "competitive delivery"
+      ],
+      "source_ids": [
+        "new_cv_fr_2026_10_09",
+        "new_resume_en_2026_10_09",
+        "repository_experience_records_2026_10_08"
+      ],
+      "evidence_id": "safran_llm_internal_challenge",
+      "cover_letter_eligible": true,
+      "usage_priority": "primary",
+      "cv_visible": true,
+      "ats_form_eligible": true,
+      "allowed_formulations": {
+        "fr": [
+          "Assistant de recherche documentaire fondé sur une API LLM",
+          "Conception d'un assistant de recherche documentaire utilisant une API LLM.",
+          "Mon assistant de recherche documentaire fondé sur une API LLM a terminé 3e sur 19 dans un challenge interne."
+        ],
+        "en": [
+          "LLM API based document research assistant",
+          "Designed a document research assistant using an LLM API.",
+          "My LLM API document research assistant ranked 3rd out of 19 in an internal challenge."
+        ]
+      }
+    },
+    {
+      "employer": "TechNFirms",
+      "period": "2025-10/2026-09",
+      "status": "user_confirmed_with_qualifiers",
+      "current_cv": true,
+      "title_fr": "Générateur de sites internet par IA pour une agence web",
+      "title_en": "AI website generator for a web agency",
+      "context_fr": "Une agence produisant au minimum trois sites par jour devait absorber davantage de demandes sans perdre ses critères de qualité.",
+      "context_en": "An agency producing at least three websites per day needed to absorb greater demand without losing its quality requirements.",
+      "actions_fr": [
+        "Conception d'une plateforme générant une première version consultable et facilitant la personnalisation.",
+        "Intégration de quatre contrôles : identité visuelle, clarté de l'offre, lisibilité mobile et appels à l'action.",
+        "Organisation d'une validation en deux rendez-vous avant publication."
+      ],
+      "actions_en": [
+        "Designed a platform producing a first reviewable version and supporting personalisation.",
+        "Integrated four checks: visual identity, offer clarity, mobile readability and calls to action.",
+        "Structured a two-meeting validation path before publication."
+      ],
+      "results": [
+        {
+          "metric": "estimated_technical_production_time_before_minutes",
+          "minimum": 100,
+          "maximum": 175,
+          "mandatory_qualifier": "estimated technical production time; excludes meetings and client waiting time"
+        },
+        {
+          "metric": "estimated_technical_production_time_after_minutes",
+          "minimum": 7,
+          "maximum": 12,
+          "mandatory_qualifier": "estimated technical production time; publication occurs only after final client approval"
+        },
+        {
+          "metric": "websites_reviewed",
+          "value": 30,
+          "period": "2026-03-12/2026-03-23",
+          "working_days": 8,
+          "mandatory_qualifier": "quality review, not website conversion performance"
+        }
+      ],
+      "direct_skills": [
+        "AI solution design",
+        "web production workflow",
+        "quality criteria",
+        "client validation",
+        "mobile readability"
+      ],
+      "transferable_skills": [
+        "requirements analysis",
+        "process redesign",
+        "quality assurance",
+        "stakeholder validation",
+        "delivery acceleration"
+      ],
+      "source_ids": [
+        "technfirms_projects_2026_10_09",
+        "new_cv_fr_2026_10_09",
+        "new_resume_en_2026_10_09"
+      ],
+      "evidence_id": "technfirms_ai_website_generator",
+      "cover_letter_eligible": true,
+      "usage_priority": "primary",
+      "cv_visible": true,
+      "ats_form_eligible": true,
+      "allowed_formulations": {
+        "fr": [
+          "Générateur de sites internet par IA pour une agence web",
+          "Conception d'une plateforme générant une première version consultable et facilitant la personnalisation.",
+          "Intégration de quatre contrôles : identité visuelle, clarté de l'offre, lisibilité mobile et appels à l'action.",
+          "Organisation d'une validation en deux rendez-vous avant publication.",
+          "Le temps de production technique estimé est passé de 100–175 minutes à 7–12 minutes, hors rendez-vous et attente de validation du client.",
+          "J’ai vérifié quatre critères de qualité sur 30 sites entre le 12 et le 23 mars 2026, sans mesurer la conversion des visiteurs."
+        ],
+        "en": [
+          "AI website generator for a web agency",
+          "Designed a platform producing a first reviewable version and supporting personalisation.",
+          "Integrated four checks: visual identity, offer clarity, mobile readability and calls to action.",
+          "Structured a two-meeting validation path before publication.",
+          "Estimated technical production time fell from 100–175 minutes to 7–12 minutes, excluding meetings and client approval waiting time.",
+          "I reviewed four quality criteria across 30 websites from 12 to 23 March 2026, without measuring visitor conversion."
+        ]
+      }
+    },
+    {
+      "employer": "TechNFirms",
+      "period": "2025-10/2026-09",
+      "status": "user_confirmed_actual_results_2026_10_09",
+      "current_cv": true,
+      "title_fr": "Agent de prospection LinkedIn et e-mail pour une agence d'acquisition B2B",
+      "title_en": "LinkedIn and email prospecting agent for a B2B acquisition agency",
+      "context_fr": "Une agence d'acquisition commerciale B2B prospectait des dirigeants et responsables commerciaux pour développer son portefeuille.",
+      "context_en": "A B2B sales acquisition agency targeted executives and sales leaders to develop its client portfolio.",
+      "actions_fr": [
+        "Formalisation de règles de qualification des entreprises et décideurs.",
+        "Personnalisation des messages LinkedIn et e-mail à partir d'informations disponibles.",
+        "Relances à 48 heures et 96 heures, arrêtées dès une réponse ou un refus.",
+        "Base centralisée et identifiant unique pour éviter les doublons et suivre les résultats."
+      ],
+      "actions_en": [
+        "Defined company and decision-maker qualification rules.",
+        "Personalised LinkedIn and email messages from available information.",
+        "Used follow-ups at 48 and 96 hours, stopping upon a reply or refusal.",
+        "Used a centralised database and unique identifier to prevent duplicates and track results."
+      ],
+      "results": [
+        {
+          "metric": "profiles_analysed",
+          "value": 1000
+        },
+        {
+          "metric": "qualified_and_contacted",
+          "value": 650,
+          "rate_percent": 65,
+          "campaign_period": "2 weeks"
+        },
+        {
+          "metric": "unique_replies",
+          "value": 87,
+          "denominator": 650,
+          "rate_percent": 13.4,
+          "campaign_period": "2 weeks",
+          "breakdown": {
+            "initial_message": 31,
+            "after_48_hour_follow_up": 34,
+            "after_96_hour_follow_up": 22
+          }
+        },
+        {
+          "metric": "qualified_meetings_held",
+          "value": 37,
+          "denominator": 87,
+          "rate_percent": 42.5,
+          "mandatory_qualifier": "held during the following weeks, not within the two-week campaign alone"
+        },
+        {
+          "metric": "contracts_signed",
+          "value": 14,
+          "denominator_meetings": 37,
+          "rate_from_meetings_percent": 37.8,
+          "denominator_contacts": 650,
+          "rate_from_contacts_percent": 2.2,
+          "mandatory_qualifier": "signed over the following months, not within the two-week campaign alone"
+        },
+        {
+          "metric": "first_contact_processing_seconds",
+          "value": 30,
+          "manual_before_minutes": {
+            "minimum": 5,
+            "maximum": 12
+          },
+          "mandatory_qualifier": "approximately, after launch; excludes setup and human supervision",
+          "status": "explicitly_user_validated_2026_10_09"
+        }
+      ],
+      "direct_skills": [
+        "B2B prospecting",
+        "prospect qualification",
+        "message personalisation",
+        "email workflow",
+        "LinkedIn workflow",
+        "CRM-style tracking",
+        "conversion funnel analysis"
+      ],
+      "transferable_skills": [
+        "workflow design",
+        "deduplication",
+        "data-driven iteration",
+        "commercial process analysis",
+        "multi-channel coordination"
+      ],
+      "source_ids": [
+        "technfirms_projects_2026_10_09",
+        "new_cv_fr_2026_10_09",
+        "new_resume_en_2026_10_09"
+      ],
+      "evidence_id": "technfirms_b2b_prospecting_campaign",
+      "cover_letter_eligible": true,
+      "usage_priority": "primary",
+      "cv_visible": true,
+      "ats_form_eligible": true,
+      "allowed_formulations": {
+        "fr": [
+          "Agent de prospection LinkedIn et e-mail pour une agence d'acquisition B2B",
+          "Formalisation de règles de qualification des entreprises et décideurs.",
+          "Personnalisation des messages LinkedIn et e-mail à partir d'informations disponibles.",
+          "Relances à 48 heures et 96 heures, arrêtées dès une réponse ou un refus.",
+          "Base centralisée et identifiant unique pour éviter les doublons et suivre les résultats.",
+          "Sur 1 000 profils analysés, 650 prospects ont été qualifiés et contactés en deux semaines, avec 87 réponses uniques pendant cette période.",
+          "Sur cette cohorte de 650 contacts et 87 réponses, 37 rendez-vous qualifiés ont été tenus dans les semaines suivantes, puis 14 contrats signés au fil des mois suivants.",
+          "Le traitement d’un premier contact prend environ 30 secondes après lancement, contre 5–12 minutes manuellement, hors paramétrage et supervision humaine."
+        ],
+        "en": [
+          "LinkedIn and email prospecting agent for a B2B acquisition agency",
+          "Defined company and decision-maker qualification rules.",
+          "Personalised LinkedIn and email messages from available information.",
+          "Used follow-ups at 48 and 96 hours, stopping upon a reply or refusal.",
+          "Used a centralised database and unique identifier to prevent duplicates and track results.",
+          "Of 1,000 profiles analysed, 650 prospects were qualified and contacted over two weeks, generating 87 unique replies during that period.",
+          "From the same cohort of 650 contacts and 87 replies, 37 qualified meetings were held in the following weeks and 14 contracts signed over the following months.",
+          "Processing a first contact takes approximately 30 seconds after launch, compared with 5–12 minutes manually, excluding setup and human supervision."
+        ]
+      }
+    },
+    {
+      "employer": "TechNFirms",
+      "period": "2025-10/2026-09",
+      "status": "repository_verified_not_detailed_in_new_cv",
+      "current_cv": false,
+      "title_fr": "Agents IA pour structurer l'information et automatiser des tâches",
+      "title_en": "AI agents for information structuring and task automation",
+      "actions_fr": [
+        "Conception et livraison d'agents IA utilisant notamment l'API OpenAI et Claude Code."
+      ],
+      "actions_en": [
+        "Designed and delivered AI agents using the OpenAI API and Claude Code."
+      ],
+      "direct_skills": [
+        "OpenAI API",
+        "Claude Code",
+        "AI agents",
+        "information structuring"
+      ],
+      "usage_constraint": "Use only when relevant and do not imply that it is a separate current-CV bullet.",
+      "source_ids": [
+        "repository_experience_records_2026_10_08",
+        "repository_profile_2026_10_08"
+      ],
+      "evidence_id": "technfirms_general_ai_agents",
+      "cover_letter_eligible": true,
+      "usage_priority": "secondary",
+      "cv_visible": false,
+      "ats_form_eligible": false,
+      "allowed_formulations": {
+        "fr": [
+          "Agents IA pour structurer l'information et automatiser des tâches",
+          "Conception et livraison d'agents IA utilisant notamment l'API OpenAI et Claude Code."
+        ],
+        "en": [
+          "AI agents for information structuring and task automation",
+          "Designed and delivered AI agents using the OpenAI API and Claude Code."
+        ]
+      }
+    },
+    {
+      "employer": "TechNFirms",
+      "period": "2025-10/2026-09",
+      "status": "repository_verified_not_in_new_cv",
+      "current_cv": false,
+      "title_fr": "Assistant vocal de qualification relié à un CRM",
+      "title_en": "Voice qualification assistant connected to a CRM",
+      "actions_fr": [
+        "Développement d'assistants vocaux avec Vapi.",
+        "Qualification des demandes téléphoniques et alimentation automatique d'un CRM."
+      ],
+      "actions_en": [
+        "Developed voice assistants with Vapi.",
+        "Qualified telephone requests and automatically fed a CRM."
+      ],
+      "direct_skills": [
+        "Vapi",
+        "voice assistants",
+        "CRM integration",
+        "request qualification"
+      ],
+      "usage_constraint": "Supporting argument only; absent from the new CV and must not be described as a new employer entry.",
+      "source_ids": [
+        "repository_experience_records_2026_10_08",
+        "repository_profile_2026_10_08",
+        "repository_legacy_cv_sources"
+      ],
+      "evidence_id": "technfirms_voice_assistant_crm",
+      "cover_letter_eligible": true,
+      "usage_priority": "secondary",
+      "cv_visible": false,
+      "ats_form_eligible": false,
+      "allowed_formulations": {
+        "fr": [
+          "Assistant vocal de qualification relié à un CRM",
+          "Développement d'assistants vocaux avec Vapi.",
+          "Qualification des demandes téléphoniques et alimentation automatique d'un CRM."
+        ],
+        "en": [
+          "Voice qualification assistant connected to a CRM",
+          "Developed voice assistants with Vapi.",
+          "Qualified telephone requests and automatically fed a CRM."
+        ]
+      }
+    },
+    {
+      "employer": "TechNFirms",
+      "period": "2025-10/2026-09",
+      "status": "repository_verified_not_in_new_cv",
+      "current_cv": false,
+      "title_fr": "Études de marché et définition d'offres",
+      "title_en": "Market research and offer definition",
+      "actions_fr": [
+        "Études de marché.",
+        "Définition d'offres autour de l'IA, de la génération de sites et du sourcing international."
+      ],
+      "actions_en": [
+        "Conducted market research.",
+        "Defined offers around AI, website generation and international sourcing."
+      ],
+      "direct_skills": [
+        "market research",
+        "offer definition",
+        "commercial analysis"
+      ],
+      "usage_constraint": "Supporting argument only; absent from the new CV and no unrecorded commercial result may be added.",
+      "source_ids": [
+        "repository_experience_records_2026_10_08",
+        "repository_profile_2026_10_08",
+        "repository_legacy_cv_sources"
+      ],
+      "evidence_id": "technfirms_market_research_and_offers",
+      "cover_letter_eligible": true,
+      "usage_priority": "secondary",
+      "cv_visible": false,
+      "ats_form_eligible": false,
+      "allowed_formulations": {
+        "fr": [
+          "Études de marché et définition d'offres",
+          "Études de marché.",
+          "Définition d'offres autour de l'IA, de la génération de sites et du sourcing international."
+        ],
+        "en": [
+          "Market research and offer definition",
+          "Conducted market research.",
+          "Defined offers around AI, website generation and international sourcing."
+        ]
+      }
+    },
+    {
+      "employer": "ECE Paris",
+      "period": "2023-10/2024-07",
+      "status": "verified_but_excluded_from_ats",
+      "current_cv": false,
+      "title_fr": "Ambassadeur étudiant",
+      "title_en": "Student Ambassador",
+      "demonstrated_arguments": [
+        "school representation",
+        "communication",
+        "explaining information to students"
+      ],
+      "ats_form_eligible": false,
+      "cover_letter_eligible": true,
+      "source_ids": [
+        "repository_profile_2026_10_08",
+        "repository_knowledge_base"
+      ],
+      "evidence_id": "ece_student_ambassador",
+      "usage_priority": "secondary",
+      "cv_visible": false,
+      "direct_skills": [
+        "school representation",
+        "communication",
+        "explaining information to students"
+      ],
+      "allowed_formulations": {
+        "fr": [
+          "Ambassadeur étudiant"
+        ],
+        "en": [
+          "Student Ambassador"
+        ]
+      }
+    },
+    {
+      "employer": "OMNES Education",
+      "period": "2023-07/2023-09",
+      "status": "verified_but_excluded_from_ats",
+      "current_cv": false,
+      "title_fr": "Assistant commercial",
+      "title_en": "Sales Assistant",
+      "demonstrated_arguments": [
+        "student guidance",
+        "communication",
+        "commercial support"
+      ],
+      "ats_form_eligible": false,
+      "cover_letter_eligible": true,
+      "source_ids": [
+        "repository_profile_2026_10_08",
+        "repository_knowledge_base"
+      ],
+      "evidence_id": "omnes_sales_assistant",
+      "usage_priority": "secondary",
+      "cv_visible": false,
+      "direct_skills": [
+        "student guidance",
+        "communication",
+        "commercial support"
+      ],
+      "allowed_formulations": {
+        "fr": [
+          "Assistant commercial"
+        ],
+        "en": [
+          "Sales Assistant"
+        ]
+      }
+    }
+  ],
+  "education_arguments": [
+    {
+      "status": "verified",
+      "claim_fr": "Formation d'ingénieur en informatique à l'ECE Paris, spécialisée en systèmes d'information et cybersécurité.",
+      "claim_en": "Computer science engineering education at ECE Paris, specialised in information systems and cybersecurity.",
+      "cover_letter_eligible": true,
+      "date_usage": "validated",
+      "evidence_id": "education_ece_engineering",
+      "usage_priority": "secondary",
+      "start": "2022-09",
+      "end": "2025-06",
+      "ats_form_eligible": true,
+      "allowed_formulations": {
+        "fr": [
+          "Formation d'ingénieur en informatique à l'ECE Paris, spécialisée en systèmes d'information et cybersécurité."
+        ],
+        "en": [
+          "Computer science engineering education at ECE Paris, specialised in information systems and cybersecurity."
+        ]
+      }
+    },
+    {
+      "status": "verified",
+      "claim_fr": "Semestre international en Computer Engineering à l'OMNES Education London School en 2023.",
+      "claim_en": "International semester in Computer Engineering at OMNES Education London School in 2023.",
+      "cover_letter_eligible": true,
+      "evidence_id": "education_london_international_semester",
+      "usage_priority": "secondary",
+      "ats_form_eligible": false,
+      "allowed_formulations": {
+        "fr": [
+          "Semestre international en Computer Engineering à l'OMNES Education London School en 2023."
+        ],
+        "en": [
+          "International semester in Computer Engineering at OMNES Education London School in 2023."
+        ]
+      }
+    },
+    {
+      "status": "verified",
+      "claim_fr": "Cycle préparatoire intégré à l'ESIGELEC, classé dans le top 10 % d'une promotion de 250 élèves.",
+      "claim_en": "Integrated preparatory programme at ESIGELEC, ranked in the top 10% of a 250-student cohort.",
+      "cover_letter_eligible": true,
+      "evidence_id": "education_esigelec_top_10_percent",
+      "usage_priority": "secondary",
+      "start": "2020-09",
+      "end": "2022-06",
+      "current_cv": true,
+      "ats_form_eligible": false,
+      "allowed_formulations": {
+        "fr": [
+          "Cycle préparatoire intégré à l'ESIGELEC, classé dans le top 10 % d'une promotion de 250 élèves."
+        ],
+        "en": [
+          "Integrated preparatory programme at ESIGELEC, ranked in the top 10% of a 250-student cohort."
+        ]
+      }
+    }
+  ],
+  "cross_cutting_arguments": [
+    {
+      "status": "verified",
+      "items": [
+        "Python",
+        "SQL",
+        "Power BI",
+        "DAX",
+        "Power Query",
+        "Excel",
+        "VBA",
+        "SAP",
+        "OCR"
+      ],
+      "evidence_id": "skills_data_bi",
+      "cover_letter_eligible": true,
+      "usage_priority": "secondary",
+      "allowed_formulations": {
+        "fr": [],
+        "en": []
+      }
+    },
+    {
+      "status": "verified",
+      "items": [
+        "Power Automate",
+        "Power Apps",
+        "SharePoint",
+        "REST APIs",
+        "OpenAI API",
+        "Claude Code",
+        "Vapi",
+        "scheduled Linux tasks"
+      ],
+      "evidence_id": "skills_automation",
+      "cover_letter_eligible": true,
+      "usage_priority": "secondary",
+      "allowed_formulations": {
+        "fr": [],
+        "en": []
+      }
+    },
+    {
+      "status": "verified",
+      "items": [
+        "requirements gathering and qualification",
+        "process analysis",
+        "reporting",
+        "data quality",
+        "user enablement",
+        "governance",
+        "compliance",
+        "workflow improvement"
+      ],
+      "evidence_id": "skills_business_analysis",
+      "cover_letter_eligible": true,
+      "usage_priority": "secondary",
+      "allowed_formulations": {
+        "fr": [],
+        "en": []
+      }
+    },
+    {
+      "status": "verified",
+      "claim_fr": "Positionnement à l'interface des métiers, de la data et des systèmes d'information.",
+      "claim_en": "Positioning at the intersection of business, data and information systems.",
+      "evidence_id": "positioning_business_data_it",
+      "cover_letter_eligible": true,
+      "usage_priority": "secondary",
+      "allowed_formulations": {
+        "fr": [
+          "Positionnement à l'interface des métiers, de la data et des systèmes d'information."
+        ],
+        "en": [
+          "Positioning at the intersection of business, data and information systems."
+        ]
+      }
+    },
+    {
+      "status": "mandatory_guardrail",
+      "claim": "Safran is industrial experience and TechNFirms is entrepreneurial experience; neither may be rewritten as banking employment.",
+      "evidence_id": "sector_transferability_guard",
+      "cover_letter_eligible": false,
+      "usage_priority": "secondary",
+      "allowed_formulations": {
+        "fr": [],
+        "en": []
+      }
+    },
+    {
+      "status": "verified",
+      "verified_core": [
+        "French native",
+        "English usable in professional applications"
+      ],
+      "cover_letter_rule": "Use validated CV facts; ATS scale mapping is a presentation rule.",
+      "evidence_id": "languages",
+      "cover_letter_eligible": true,
+      "usage_priority": "secondary",
+      "allowed_formulations": {
+        "fr": [],
+        "en": []
+      }
+    },
+    {
+      "status": "verified_by_country_in_profile",
+      "cover_letter_rule": "Mention only when materially relevant; never make it a generic motivation argument.",
+      "evidence_id": "work_authorization",
+      "cover_letter_eligible": true,
+      "usage_priority": "secondary",
+      "allowed_formulations": {
+        "fr": [],
+        "en": []
+      }
+    }
+  ],
+  "validated_at": "2026-10-09",
+  "resolved_conflicts": [
+    {
+      "topic": "ece_dates",
+      "resolution": "2022-09/2025-06"
+    },
+    {
+      "topic": "english_wording",
+      "resolution": "CV certification vs ATS scale projection"
+    },
+    {
+      "topic": "historical_roles",
+      "resolution": "secondary letters allowed; CV and ATS experience excluded"
+    },
+    {
+      "topic": "prospecting_timing",
+      "resolution": "30 seconds vs 5–12 minutes explicitly validated"
+    }
+  ],
+  "coverage_matrix": [
+    {
+      "path": "profile/APPLICATION_KNOWLEDGE_BASE.md",
+      "sha256": "735891e1f4c7065bc5c3e8bd1df35f8d82f6c93d83373f00ababafc3aa107270",
+      "hash_kind": "utf8_lf",
+      "classification": "included",
+      "candidate_claim_lines": [
+        {
+          "line": 25,
+          "classification": "included",
+          "evidence_ids": []
+        },
+        {
+          "line": 59,
+          "classification": "included",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        },
+        {
+          "line": 60,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 61,
+          "classification": "included",
+          "evidence_ids": [
+            "ece_student_ambassador"
+          ]
+        },
+        {
+          "line": 62,
+          "classification": "included",
+          "evidence_ids": [
+            "omnes_sales_assistant"
+          ]
+        },
+        {
+          "line": 66,
+          "classification": "forbidden",
+          "evidence_ids": []
+        },
+        {
+          "line": 132,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers",
+            "ece_student_ambassador"
+          ]
+        }
+      ],
+      "note": "Only catalog-approved evidence may be used; old dates, variants and undocumented metrics are superseded or require validation."
+    },
+    {
+      "path": "profile/job_application/FORM_FILLING_LOGIC.md",
+      "sha256": "ecc49e837b37f38d0205a5213c122bf01a4050b65b8da435c5670c0f95794438",
+      "hash_kind": "utf8_lf",
+      "classification": "included",
+      "candidate_claim_lines": [
+        {
+          "line": 78,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers",
+            "ece_student_ambassador"
+          ]
+        },
+        {
+          "line": 79,
+          "classification": "included",
+          "evidence_ids": []
+        }
+      ],
+      "note": "Only catalog-approved evidence may be used; old dates, variants and undocumented metrics are superseded or require validation."
+    },
+    {
+      "path": "profile/job_application/candidate_profile.json",
+      "sha256": "4bd67b2e2167aeecc7d0ec5f09376cf0c8d0f7284353e005074dc103351259e8",
+      "hash_kind": "utf8_lf",
+      "classification": "included",
+      "candidate_claim_lines": [
+        {
+          "line": 20,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 21,
+          "classification": "included",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        },
+        {
+          "line": 223,
+          "classification": "forbidden",
+          "evidence_ids": []
+        },
+        {
+          "line": 226,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 227,
+          "classification": "included",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        },
+        {
+          "line": 230,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 231,
+          "classification": "included",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        },
+        {
+          "line": 257,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 258,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 309,
+          "classification": "included",
+          "evidence_ids": []
+        },
+        {
+          "line": 310,
+          "classification": "included",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        },
+        {
+          "line": 359,
+          "classification": "included",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        },
+        {
+          "line": 365,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 372,
+          "classification": "included",
+          "evidence_ids": []
+        },
+        {
+          "line": 378,
+          "classification": "included",
+          "evidence_ids": []
+        },
+        {
+          "line": 385,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 391,
+          "classification": "included",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        },
+        {
+          "line": 451,
+          "classification": "included",
+          "evidence_ids": []
+        },
+        {
+          "line": 452,
+          "classification": "included",
+          "evidence_ids": []
+        },
+        {
+          "line": 495,
+          "classification": "included",
+          "evidence_ids": []
+        }
+      ],
+      "note": "Only catalog-approved evidence may be used; old dates, variants and undocumented metrics are superseded or require validation."
+    },
+    {
+      "path": "profile/job_application/evidence/TechNFirms_projects_source.md",
+      "sha256": "342fdc065cd34ba5a47f5f7b98057412d84cb6e77073f0b896895f38cdb21d42",
+      "hash_kind": "utf8_lf",
+      "classification": "included",
+      "candidate_claim_lines": [
+        {
+          "line": 1,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 5,
+          "classification": "included",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        }
+      ],
+      "note": "Only catalog-approved evidence may be used; old dates, variants and undocumented metrics are superseded or require validation."
+    },
+    {
+      "path": "recherche_emploi/candidatures/credit_agricole/2026-113412/CORRESPONDANCE_OFFRE_CANDIDATURE.md",
+      "sha256": "17e8e7000198cf38447843d53a9391b02361d509618c024c54033a5e8bfd9106",
+      "hash_kind": "utf8_lf",
+      "classification": "superseded",
+      "candidate_claim_lines": [
+        {
+          "line": 7,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 8,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 10,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 11,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 12,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 18,
+          "classification": "superseded",
+          "evidence_ids": []
+        }
+      ],
+      "note": "Only catalog-approved evidence may be used; old dates, variants and undocumented metrics are superseded or require validation."
+    },
+    {
+      "path": "recherche_emploi/candidatures/credit_agricole/2026-113412/README.md",
+      "sha256": "87d5d5beb292dd45fa3ca3559b422b13c2f058b68e787349eb83c4174b8fe174",
+      "hash_kind": "utf8_lf",
+      "classification": "superseded",
+      "candidate_claim_lines": [
+        {
+          "line": 22,
+          "classification": "superseded",
+          "evidence_ids": []
+        }
+      ],
+      "note": "Only catalog-approved evidence may be used; old dates, variants and undocumented metrics are superseded or require validation."
+    },
+    {
+      "path": "recherche_emploi/candidatures/credit_agricole/2026-113412/generate_documents.py",
+      "sha256": "754f1a71c63e1cf287f24a2c1e5f9781681063f09b03f0465d96a649061a13b8",
+      "hash_kind": "utf8_lf",
+      "classification": "superseded",
+      "candidate_claim_lines": [
+        {
+          "line": 226,
+          "classification": "superseded",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        },
+        {
+          "line": 235,
+          "classification": "superseded",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 259,
+          "classification": "superseded",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        },
+        {
+          "line": 346,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 517,
+          "classification": "superseded",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        }
+      ],
+      "note": "Only catalog-approved evidence may be used; old dates, variants and undocumented metrics are superseded or require validation."
+    },
+    {
+      "path": "recherche_emploi/candidatures/credit_agricole/2026-115064/README.md",
+      "sha256": "637780b979a27cfa02741f2ddf29c4672c0a955bd69e26863dd35b3cfa372a31",
+      "hash_kind": "utf8_lf",
+      "classification": "superseded",
+      "candidate_claim_lines": [
+        {
+          "line": 15,
+          "classification": "superseded",
+          "evidence_ids": []
+        }
+      ],
+      "note": "Only catalog-approved evidence may be used; old dates, variants and undocumented metrics are superseded or require validation."
+    },
+    {
+      "path": "recherche_emploi/candidatures/societe_generale/25000NB2/generate_documents.py",
+      "sha256": "ac25b026bbfb82a613084250d8ee3c543f8e322d1c4ecf2439640c35163d5cab",
+      "hash_kind": "utf8_lf",
+      "classification": "superseded",
+      "candidate_claim_lines": [
+        {
+          "line": 178,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 197,
+          "classification": "superseded",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        },
+        {
+          "line": 204,
+          "classification": "superseded",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 219,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 334,
+          "classification": "superseded",
+          "evidence_ids": []
+        }
+      ],
+      "note": "Only catalog-approved evidence may be used; old dates, variants and undocumented metrics are superseded or require validation."
+    },
+    {
+      "path": "recherche_emploi/cv/source/generate_cv_variants.py",
+      "sha256": "7736daae6ba59d91ea365430edc99ad6ee6a73bf233672d8c62b3738bb42b94c",
+      "hash_kind": "utf8_lf",
+      "classification": "superseded",
+      "candidate_claim_lines": [
+        {
+          "line": 23,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 32,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 41,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 50,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 59,
+          "classification": "superseded",
+          "evidence_ids": []
+        },
+        {
+          "line": 271,
+          "classification": "superseded",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 276,
+          "classification": "superseded",
+          "evidence_ids": [
+            "safran_ocr_cost_avoidance",
+            "safran_multisource_data_flows",
+            "safran_power_bi_operational_reporting",
+            "safran_business_process_automation",
+            "safran_llm_internal_challenge"
+          ]
+        },
+        {
+          "line": 292,
+          "classification": "superseded",
+          "evidence_ids": []
+        }
+      ],
+      "note": "Only catalog-approved evidence may be used; old dates, variants and undocumented metrics are superseded or require validation."
+    },
+    {
+      "path": "recherche_emploi/modeles/archive/lettre_motivation_business_analyst.md",
+      "sha256": "75ea79e035eeb930200ea728e3e1132abdfb049ab9efe6f840bde827bd98cbbe",
+      "hash_kind": "utf8_lf",
+      "classification": "superseded",
+      "candidate_claim_lines": [
+        {
+          "line": 30,
+          "classification": "superseded",
+          "evidence_ids": [
+            "technfirms_ai_website_generator",
+            "technfirms_b2b_prospecting_campaign",
+            "technfirms_general_ai_agents",
+            "technfirms_voice_assistant_crm",
+            "technfirms_market_research_and_offers"
+          ]
+        },
+        {
+          "line": 54,
+          "classification": "superseded",
+          "evidence_ids": [
+            "ece_student_ambassador"
+          ]
+        }
+      ],
+      "note": "Only catalog-approved evidence may be used; old dates, variants and undocumented metrics are superseded or require validation."
+    }
+  ]
+}

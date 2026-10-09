@@ -1,0 +1,87 @@
+"""Generate the human reference directly from the active LinkedIn YAML policy."""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = "recherche_emploi/config/linkedin_search_criteria.yaml"
+OUTPUT = "docs/JOB_SEARCH_STRATEGY.md"
+
+
+def render(root: Path = ROOT) -> str:
+    source = (root / SOURCE).read_text(encoding="utf-8")
+
+    def section(name):
+        match = re.search(rf"^{re.escape(name)}:\n(.*?)(?=^\S|\Z)", source, re.M | re.S)
+        if not match:
+            raise ValueError("search_policy_section_missing")
+        return match[1]
+
+    def scalar(pattern, text=source):
+        match = re.search(pattern, text, re.M)
+        if not match:
+            raise ValueError("search_policy_value_missing")
+        return match[1].strip().strip('"')
+
+    query = scalar(r'^  common_query: (.+)$', section("search"))
+    # Parse only the documented policy subset. Do not silently accept a new shape.
+    date = scalar(r'^    fr: (.+)$', section("search").split("  date_posted:\n", 1)[1])
+    level = scalar(r'^    fr: (.+)$', section("search").split("  experience_level:\n", 1)[1])
+    job_types = re.findall(r'^      fr: "(.+)"$', section("search").split("  job_types:\n", 1)[1], re.M)
+    minimum = scalar(r'^    minimum_employees: (\d+)$', section("search"))
+    markets = re.findall(r'^    ui_label: "(.+)"$', section("markets"), re.M)
+    boundaries = re.findall(r'^    - "(.+)"$', section("exact_results_boundary").split("  english_meaning:", 1)[0], re.M)
+    qualification = section("qualification")
+    gates = re.findall(r'^    - "(.+)"$', qualification, re.M)
+    skill_minimum = scalar(r'^  minimum_explicit_skill_matches: (\d+)$', qualification)
+    limit = scalar(r'^  maximum_confirmed_applications_per_legal_entity: (\d+)$', qualification)
+    if len(job_types) != 2 or len(markets) != 4 or not gates or not boundaries:
+        raise ValueError("search_policy_shape_changed")
+    digest = hashlib.sha256(source.encode("utf-8")).hexdigest()
+    lines = ["# Stratégie de recherche active", "",
+             f"Référence générée depuis `{SOURCE}` (version {scalar(r'^version: (\d+)$')}).",
+             f"Empreinte du texte source : `{digest}`.", "",
+             "Ne pas modifier ce document directement. Modifier la politique validée puis",
+             "exécuter `python scripts/job_search_policy.py --write`.", "",
+             "## Requête et filtres", "", f"Requête exacte : {query}", "",
+             f"Publication : {date}. Niveau : {level}. Types : {' et '.join(job_types)}.",
+             f"Entreprise : au moins {minimum} employés ; taille inconnue = vérification requise.",
+             "Easy Apply et candidature classique utilisent ces mêmes filtres ; seul le filtre",
+             "Candidature simplifiée distingue les deux modes.", "",
+             "## Ordre des marchés", ""]
+    lines += [f"{i}. {market}" for i, market in enumerate(markets, 1)]
+    lines += ["", "Terminer les résultats exacts pertinents du marché avant de passer au suivant.",
+              "", "## Frontière des résultats exacts", ""]
+    lines += [f"- {boundary}" for boundary in boundaries]
+    lines += ["", "Ne pas analyser, enregistrer ni postuler sous cette frontière.",
+              "Consigner uniquement la frontière dans search_runs.csv et passer au marché suivant.",
+              "", "## Qualification", "",
+              "Compatibilité LinkedIn faible : rejeter, ne pas postuler et ne pas inviter le recruteur.",
+              "Compatibilité moyenne, élevée ou absente : qualification complète, sans niveau inventé.", ""]
+    lines += [f"- `{gate}`" for gate in gates]
+    lines += ["", f"Minimum de compétences explicitement vérifiées : {skill_minimum}.",
+              f"Maximum de candidatures confirmées par entité juridique : {limit}.", "",
+              "Les filtres ne dispensent jamais des critères d'éligibilité ni de l'anti-doublon.",
+              "Après toute soumission confirmée : capture CSV commune et synchronisation GitHub",
+              "vérifiée. Un résultat ambigu autorise seulement une réconciliation en lecture seule.", ""]
+    return "\n".join(lines)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--write", action="store_true")
+    args = parser.parse_args()
+    expected = render()
+    target = ROOT / OUTPUT
+    if args.write:
+        target.write_text(expected, encoding="utf-8", newline="\n")
+    elif not target.is_file() or target.read_text(encoding="utf-8") != expected:
+        raise ValueError("search_reference_requires_regeneration")
+    print("search_reference_validated")
+
+
+if __name__ == "__main__":
+    main()

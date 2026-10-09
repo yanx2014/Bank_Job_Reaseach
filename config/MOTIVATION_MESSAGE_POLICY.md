@@ -48,3 +48,12 @@ Use these rules for every motivation message written for a job application.
 `Yann-Emmanuel BROU`
 
 This pattern is guidance, not text to copy verbatim. Each message must sound specific to the employer while following the rules above.
+
+## Executable rendering
+
+Use templates/motivation_message_fr.txt or templates/motivation_message_en.txt
+with scripts/generate_motivation_messages.py. Supply a structured offer and draft,
+one selected evidence_id and traceable candidate/company claims. The canonical
+CV path is read from the validated bilingual projection, never an old variant.
+The historical templates/message_motivation.md is not the active job-message
+template and must not drive the new generator.

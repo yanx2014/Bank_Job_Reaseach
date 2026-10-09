@@ -116,32 +116,25 @@ Do not reuse an employer-specific answer as a universal fact unless it is indepe
 
 ## LinkedIn search configuration
 
-Use the complete filter set below for each of the five country searches. Do not begin screening until every filter has been verified in LinkedIn's **All filters** dialog.
-
-- Keyword/title: `analyst`
-- Date posted: Past week (last 7 days)
-- Experience level: Entry level
-- Employment types: Full-time and Contract
-- Industries: Financial Services, Banking, and Investment Banking
-- Country/location: one country at a time — Luxembourg, Switzerland, France, United Kingdom, and United States
-- Workplace type: unrestricted
-- Easy Apply: unrestricted
-- Sort order: no user-defined restriction; process the displayed results from first to last
-- Manual eligibility checks still required: exclude internships based on both title and full description; require at least two verified skills; meet any stated minimum years; and skip offers with a mandatory unsupported language.
+The canonical active strategy is `recherche_emploi/config/linkedin_search_criteria.yaml`
+version 7. Its generated reference is `docs/JOB_SEARCH_STRATEGY.md`.
+Use the past month, entry level, full-time/contract, at least 501 employees and
+the four markets New York, London, Switzerland, Île-de-France in this order.
+Finish exact matches in one market before the next. Ignore broadened suggestions.
+Run Easy Apply and classic searches with the same filters. Reject low LinkedIn
+fit, internships, apprenticeships, consulting and technology services. Require
+two verified skills, mandatory experience/language, work authorization, at most
+two confirmed applications per legal entity and no duplicate.
 
 ## Operational application workflow
 
-- Before each application run, obtain current LinkedIn result counts for France, United Kingdom, United States, Luxembourg, and Switzerland.
-- Process countries in ascending order of current result count, finishing with the country that has the most offers.
-- Current order checked on 2026-09-21: Luxembourg (11), Switzerland (21), France (41), United Kingdom (309), United States (2,184).
-- Reject any internship when the title or the full description indicates internship, intern, stage, stagiaire, placement, or an equivalent label.
-- Require at least two verified skill matches.
-- Apply only when Yann meets the stated required years of experience; if no experience duration is stated, this gate passes.
-- Skip an offer when it explicitly requires a language that Yann does not speak. Current verified languages are French (native) and English (B2, TOEIC 800). Treat preferred or optional languages as a weakness, not an automatic rejection.
-- Use the offer's language for the CV, form answers, and ChatGPT questions.
-- After an offer has been completed, rejected, or otherwise finished, close its job and application tabs. Keep only tabs still needed for active work to avoid unnecessary memory use.
-- Form-filling authorization: Yann has approved completing all fields on ATS and job-application websites without pausing, including contact details and document uploads.
-- Continue to use the approval gate before every final submission. Filling a form is authorized; clicking the final submit/send/apply action is not authorized until Yann approves the prepared application.
+Use the latest explicitly validated FR/EN canonical PDF and its structured ATS
+projection. Fill only TechNFirms and Safran work experience, ECE Paris education,
+the CV interests and both verified languages. Follow the current user-approved
+language presentation policy and keep country-qualified ATS locations.
+Final submission uses the applicable authorization. A confirmed submission
+requires post-application capture and verified GitHub synchronization for every
+channel; uncertain submission requires read-only reconciliation.
 
 ## Screening decisions
 
@@ -178,7 +171,7 @@ Use the complete filter set below for each of the five country searches. Do not 
 
 ## Duplicate-prevention registry
 
-- Canonical registry: `data/job_application_registry.csv`; synchronized machine-readable mirror: `data/job_application_registry.json`.
+- Current authority: normalized CSVs in `data/job_tracking/`; `data/job_application_registry.csv` and its JSON mirror are historical read-only duplicate-prevention sources.
 - Before opening or analyzing any offer, run `python scripts/job_registry.py check` with its stable source ID. If no source ID exists, use company, title and country.
 - A `BLOCK_ALREADY_SUBMITTED` result is a hard stop: never open a new form or submit that offer again.
 - For `MATCH_EXISTING`, resume or review the saved record; never create a duplicate row.

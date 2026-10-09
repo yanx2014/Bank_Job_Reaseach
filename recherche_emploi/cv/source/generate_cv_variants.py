@@ -1,6 +1,9 @@
 import os
 from pathlib import Path
 
+# Archived source retained for historical provenance, never an active generator.
+raise RuntimeError("Archived CV variants: use the validated canonical FR/EN PDFs; generation is disabled")
+
 from docx import Document
 from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT, WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH

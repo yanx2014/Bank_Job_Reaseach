@@ -47,3 +47,11 @@ La campagne de prospection conserve séparément ses contacts, messages email/Li
 7. `regles/METHODE_FRANCE_TRAVAIL.md`
 
 En cas de contradiction, l'instruction explicite la plus récente de Yann-Emmanuel BROU prime, puis la règle propre au canal concerné. Les anciens modèles déplacés dans `modeles/archive/` sont conservés uniquement comme historique et ne doivent pas piloter une nouvelle rédaction.
+
+## Sources et automatisation actuelles
+
+Voir `docs/CANDIDATE_UPDATE_2026-10-09.md`, le profil bilingue, le catalogue par
+`evidence_id` et la stratégie LinkedIn v7. Les PDF canoniques sont validés par
+Yann ; les variantes sont historiques. Toute soumission confirmée exige la
+capture CSV et le contrôle du push GitHub. Les CSV de contacts et de recruteurs
+restent exclusivement dans `runtime/private/`.

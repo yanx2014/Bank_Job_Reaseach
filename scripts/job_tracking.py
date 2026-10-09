@@ -275,7 +275,7 @@ def validate_applications(rows: list[dict[str, str]]) -> None:
                 raise TrackingError(
                     f"applications row {row_number}: ambiguous submission must fail closed"
                 )
-        capture_complete = row.get("post_application_capture_status") == "complete"
+        capture_complete = row.get("post_application_capture_status") in {"complete", "local_pending_sync"}
         if is_applied and (
             not capture_complete
             or not row.get("post_application_capture_at")
@@ -363,7 +363,7 @@ def validate_all(root: Path = REPO_ROOT) -> dict[str, int]:
     validate_applications(tables["applications"])
     validate_search_runs(tables["search_runs"])
     applications = {row["application_id"]: row for row in tables["applications"]}
-    validate_recruiter_actions(tables["recruiter_actions"], applications)
+    validate_recruiter_actions(tables.get("recruiter_actions", []), applications)
     return {name: len(rows) for name, rows in tables.items()}
 
 

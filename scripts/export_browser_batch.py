@@ -17,7 +17,7 @@ def main() -> None:
     parser.add_argument("start", type=int)
     parser.add_argument("end", type=int)
     args = parser.parse_args()
-    with (ROOT / "data" / "contacts_bancaires.csv").open(
+    with (ROOT / "runtime" / "private" / "contacts_bancaires.csv").open(
         encoding="utf-8-sig", newline=""
     ) as stream:
         rows = list(csv.DictReader(stream))

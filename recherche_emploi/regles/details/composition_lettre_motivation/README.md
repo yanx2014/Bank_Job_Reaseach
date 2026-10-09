@@ -13,7 +13,7 @@ Source méthodologique : [France Travail — 10 astuces pour écrire votre lettr
 
 ## 2. Principes France Travail retenus
 
-- structure « Vous – Moi – Nous » ;
+- structure « Vous – Moi – Nous – Rencontre » ;
 - connaissance réelle de l'entreprise ;
 - expériences pertinentes illustrées par des exemples ;
 - lien entre le CV et les attentes, sans paraphraser le CV ;
@@ -41,11 +41,11 @@ Sources prioritaires : offre officielle, site carrière, page institutionnelle,
 rapport annuel ou communiqué officiel récent. Ne pas utiliser une affirmation
 non vérifiée uniquement parce qu'elle paraît flatteuse.
 
-Dans le paragraphe « Vous », parler uniquement de l'entreprise, de l'entité et
-de ses enjeux. Ne pas introduire le candidat dans ce paragraphe.
+Dans le paragraphe « Vous », parler majoritairement de l'entreprise, de l'entité
+et de la raison de la rejoindre. Le lien au poste reste bref.
 
-Si aucun fait d'entreprise fiable et pertinent n'est disponible, utiliser le
-contexte et les missions décrits dans l'offre. Ne rien inventer.
+Si aucun fait d'entreprise fiable et pertinent n'est disponible, suspendre la
+lettre jusqu'à vérification d'une source officielle. Ne rien inventer.
 
 ## 4. Structure obligatoire
 
@@ -87,17 +87,17 @@ automatiser, améliorer, coordonner ou rendre les indicateurs plus utiles.
 Conserver une posture de jeune diplômé capable d'apprendre et de prendre
 progressivement des responsabilités.
 
-Terminer par une proposition d'entretien ou d'échange de quinze minutes.
+### Rencontre — invitation distincte
 
-Ajouter ensuite un quatrième paragraphe très court consacré uniquement à la
+Ajouter un quatrième paragraphe très court consacré uniquement à la
 rencontre. Il doit inviter à l'entretien et, si possible, exprimer un intérêt
 réel pour les priorités de l'équipe.
 
 ## 5. Personnalisation intelligente
 
-Les faits du parcours peuvent rester stables à 75–85 %, mais le texte ne doit
-pas être recopié aveuglément. Chaque lettre doit reconstruire le lien entre ces
-faits, l'offre actuelle et l'entreprise actuelle.
+Les faits restent exacts sans quota de texte figé. Le catalogue evidence_id et
+le sélecteur choisissent une histoire principale et au maximum une complémentaire
+pour chaque offre, en distinguant compétences directes et transférables.
 
 Personnaliser obligatoirement :
 
@@ -137,8 +137,8 @@ documents. Les écarts restent visibles et ne sont pas compensés par des mots-c
 ## 7. Longueur et mise en page
 
 - une page maximum ;
-- trois paragraphes principaux « Vous – Moi – Nous » ;
-- environ 280 à 360 mots hors coordonnées et objet ;
+- quatre paragraphes « Vous – Moi – Nous – Rencontre » ;
+- 250 à 360 mots hors coordonnées, objet et formule finale ;
 - paragraphes aérés et de longueur équilibrée ;
 - police unique, simple et lisible ;
 - objet : `Candidature – [intitulé exact] – Yann-Emmanuel BROU` ;
@@ -161,7 +161,7 @@ La lettre n'est pas un outil pour dissimuler un manque important.
 
 - [ ] L'entreprise et l'entité sont exactes
 - [ ] Le poste et la référence sont exacts
-- [ ] Le paragraphe « Vous » parle uniquement de l'entreprise et de ses enjeux
+- [ ] Le paragraphe « Vous » parle majoritairement de l'entreprise et de la raison de la rejoindre
 - [ ] Deux besoins centraux proviennent réellement de l'offre
 - [ ] Chaque compétence annoncée possède une preuve
 - [ ] La lettre complète le CV sans le paraphraser

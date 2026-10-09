@@ -1,58 +1,18 @@
 """Canonical-PDF-only CDPQ experience facts; never emit candidate values."""
 from __future__ import annotations
 
-import csv
-import hashlib
 import re
 import time
 from pathlib import Path
 
 from scripts.phase5_cdpq_controlled_fill_core import ControlledFillError
-from scripts.phase5_cdpq_resume_source import TITLE_POLICY, job_title_before_comma
 
-def load_experience(repo_root):
-    resume = repo_root / "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
-    csv_path = repo_root / "profile/job_application/canonical_experience_records.csv"
-    with csv_path.open(encoding="utf-8", newline="") as stream:
-        rows = list(csv.DictReader(stream))
-    source_hash = hashlib.sha256(resume.read_bytes()).hexdigest()
-    if len(rows) != 2 or [row.get("position") for row in rows] != ["1", "2"]:
-        raise ControlledFillError("resume_experience_count_changed")
-    records = []
-    for row in rows:
-        if (row.get("source_kind") != "canonical_resume_pdf"
-                or row.get("source_path") != "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
-                or row.get("source_sha256") != source_hash
-                or row.get("title_policy") != TITLE_POLICY
-                or row.get("user_validated", "").casefold() != "true"):
-            raise ControlledFillError("resume_extraction_source_changed")
-        description_parts = [row.get(f"description_{index}", "").strip() for index in range(1, 6)]
-        if any(not part and any(description_parts[later] for later in range(index + 1, 5))
-               for index, part in enumerate(description_parts)):
-            raise ControlledFillError("resume_description_sequence_invalid")
-        records.append({
-            "company": row.get("company", "").strip(),
-            "title": row.get("title", "").strip(),
-            "location": row.get("location", "").strip(),
-            "description": "\n".join(f"– {part}" for part in description_parts if part),
-            "start": [row.get("start_month", ""), row.get("start_year", "")],
-            "end": [row.get("end_month", ""), row.get("end_year", "")],
-        })
-    for record in records:
-        if any(not isinstance(record.get(key), str) or not record[key].strip()
-               for key in ("company", "title", "location")) or not isinstance(record.get("description"), str):
-            raise ControlledFillError("resume_experience_record_incomplete")
-        location_parts = [part.strip() for part in record["location"].rsplit(",", 1)]
-        if len(location_parts) != 2 or not all(location_parts):
-            raise ControlledFillError("experience_location_country_missing")
-        if record["title"] != job_title_before_comma(record["title"]):
-            raise ControlledFillError("resume_title_policy_mismatch")
-        for key in ("start", "end"):
-            date = record.get(key)
-            if (not isinstance(date, list) or len(date) != 2
-                    or not re.fullmatch(r"0[1-9]|1[0-2]", date[0]) or not re.fullmatch(r"20\d{2}", date[1])):
-                raise ControlledFillError("resume_experience_date_invalid")
-    return records
+def load_experience(repo_root, language="en"):
+    from scripts.candidate_sources import load_projection
+    try:
+        return load_projection(repo_root, language)["experience"]
+    except (ValueError, KeyError, OSError) as exc:
+        raise ControlledFillError("resume_extraction_source_changed") from exc
 
 
 def experience_block(main, index):
@@ -287,6 +247,7 @@ def fill_experience(page, main, origin, records, answers, report, checkpoint):
 
 
 def upload_resume(page, main, origin, repo_root, report, checkpoint):
+    import hashlib
     from scripts.phase5_cdpq_fresh_iteration import guard, visible
     guard(page, main, origin, "My Experience")
     path = repo_root / "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
@@ -324,6 +285,7 @@ def upload_resume(page, main, origin, repo_root, report, checkpoint):
         if upload.evaluate("el => el.files.length"):
             upload.set_input_files([])
     report["resume_upload_attempted"] = True
+    report["resume_sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
     checkpoint()
     upload.set_input_files(str(path))
     deadline = time.monotonic() + 45
@@ -333,6 +295,8 @@ def upload_resume(page, main, origin, repo_root, report, checkpoint):
         if any(marker in text for marker in ("upload failed", "file too large", "invalid file", "error uploading")):
             raise ControlledFillError("resume_upload_rejected")
         if path.name.casefold() in text and any(marker in text for marker in ("successfully uploaded", "upload complete")):
+            if hashlib.sha256(path.read_bytes()).hexdigest() != report["resume_sha256"]:
+                raise ControlledFillError("resume_changed_during_upload")
             report["resume_uploaded"] = True
             checkpoint()
             return

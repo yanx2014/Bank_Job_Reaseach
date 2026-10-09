@@ -121,7 +121,7 @@ def main():
     gmail_remaining = max(0, args.gmail_cap - provider["gmail"]["today_count"])
     outlook_remaining = max(0, args.outlook_cap - provider["outlook"]["today_count"])
 
-    with (ROOT / "data/contacts_bancaires.csv").open(encoding="utf-8-sig", newline="") as handle:
+    with (ROOT / "runtime/private/contacts_bancaires.csv").open(encoding="utf-8-sig", newline="") as handle:
         rows = list(csv.DictReader(handle))
 
     candidates = []

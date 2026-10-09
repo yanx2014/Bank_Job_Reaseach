@@ -15,7 +15,7 @@ from openpyxl.utils import get_column_letter
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_CSV = ROOT / "data" / "contacts_bancaires.csv"
+DEFAULT_CSV = ROOT / "runtime" / "private" / "contacts_bancaires.csv"
 DEFAULT_XLSX = ROOT / "data" / "Contacts_bancaires_consolides_2026-09-07.xlsx"
 SHEET_NAME = "Tous les contacts"
 

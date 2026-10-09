@@ -362,6 +362,8 @@ def _conditional_outputs(receipt: dict[str, object], root: Path) -> dict[Path, s
             row = empty_row(headers)
             row.update({key: str(value) for key, value in answer.items() if key in row})
             row["schema_version"] = row["schema_version"] or job_tracking.SCHEMA_VERSION
+            if row["schema_version"] != job_tracking.SCHEMA_VERSION:
+                raise PostApplicationCaptureError("reusable answer schema version changed")
             row["verified_at"] = row["verified_at"] or str(receipt["submitted_at"])[:10]
             if (
                 not row["normalized_question_key"]
@@ -373,7 +375,8 @@ def _conditional_outputs(receipt: dict[str, object], root: Path) -> dict[Path, s
                 raise PostApplicationCaptureError("reusable answer is not fully validated")
             matches = [
                 index for index, item in enumerate(rows)
-                if item["normalized_question_key"] == row["normalized_question_key"]
+                if (item["normalized_question_key"], item["scope"])
+                == (row["normalized_question_key"], row["scope"])
             ]
             if len(matches) > 1:
                 raise PostApplicationCaptureError("duplicate reusable answer key")
@@ -400,11 +403,24 @@ def _conditional_outputs(receipt: dict[str, object], root: Path) -> dict[Path, s
 
 
 def capture_receipt(
-    receipt: dict[str, object], root: Path = REPO_ROOT, *, sync_github: bool = False
+    receipt: dict[str, object], root: Path = REPO_ROOT, *, sync_github: bool = True,
+    _isolated: bool = False,
 ) -> dict[str, str]:
     root = root.resolve()
     validate_receipt(receipt, root)
     synchronizer = GitHubCaptureSynchronizer.from_contract(root) if sync_github else None
+    if synchronizer is not None and not _isolated:
+        config = json.loads((root / CAPTURE_CONTRACT).read_text(encoding="utf-8"))
+        if config["github_sync"].get("isolate_capture") is True:
+            pending = root / "runtime/private/capture_outbox"
+            pending.mkdir(parents=True, exist_ok=True)
+            receipt_key = f"{receipt['ats_origin']}|{receipt['canonical_job_url']}|{receipt['submission_reference_hash']}"
+            receipt_path = pending / (stable_id("receipt", receipt_key) + ".json")
+            receipt_path.write_text(json.dumps(receipt, ensure_ascii=False), encoding="utf-8")
+            with synchronizer.isolated_checkout() as checkout:
+                result = capture_receipt(receipt, checkout, sync_github=True, _isolated=True)
+            receipt_path.unlink()
+            return result
     if synchronizer is not None:
         synchronizer.preflight()
     contract, tables = _load_tracking(root)
@@ -433,7 +449,7 @@ def capture_receipt(
         existing_application
         and existing_application.get("submission_reference_hash")
         == str(receipt["submission_reference_hash"])
-        and existing_application.get("post_application_capture_status") == "complete"
+        and existing_application.get("post_application_capture_status") in ("complete", "local_pending_sync")
         and existing_application.get("post_application_capture_at")
     ):
         captured_at = existing_application["post_application_capture_at"]
@@ -479,20 +495,50 @@ def capture_receipt(
         )
         upsert(tables["application_documents"], "document_id", row)
 
+    for action in receipt.get("recruiter_actions", []):
+        if (not isinstance(action, dict) or set(action) - {"action_id", "action_type", "status", "at"}
+                or action.get("action_type") not in {"invitation", "message", "follow_up"}
+                or action.get("status") not in {"planned", "sent", "failed", "blocked", "accepted", "replied", "declined"}):
+            raise PostApplicationCaptureError("public recruiter action contains unapproved data")
+        action_at = str(action.get("at") or receipt["submitted_at"])
+        job_tracking.validate_datetime(action_at, context="recruiter action timestamp")
+        event = _event_row(receipt, contract["files"]["application_events"]["headers"],
+            event_id=stable_id("event", f"{application_id}|{action.get('action_id', '')}|{action_at}|{action['status']}"),
+            application_id=application_id, offer_id=offer_id, correlation_id=correlation_id)
+        event.update(event_type="recruiter_action_status", event_at=action_at,
+                     metadata_json=json.dumps({"action_type": action["action_type"], "status": action["status"]}))
+        upsert(tables["application_events"], "event_id", event)
+
     additional_outputs = _conditional_outputs(receipt, root)
+    changed_paths = [contract["files"][name]["path"] for name in TRACKING_TABLES]
+    changed_paths.extend(str(path.relative_to(root)).replace("\\", "/") for path in additional_outputs)
+    if synchronizer is not None:
+        proposed = {root / contract["files"][name]["path"]:
+                    serialize_csv(contract["files"][name]["headers"], tables[name])
+                    for name in TRACKING_TABLES}
+        proposed.update(additional_outputs)
+        if all(path.is_file() and path.read_text(encoding="utf-8") == text
+               for path, text in proposed.items()):
+            result = synchronizer.commit_and_push(sorted(set(changed_paths)), application_id=application_id)
+            result.update(offer_id=offer_id, application_id=application_id, event_id=event_id, capture_status="complete")
+            return result
+        application["post_application_capture_status"] = "local_pending_sync"
     _validate_and_commit(root, contract, tables, additional_outputs)
     result = {
         "offer_id": offer_id,
         "application_id": application_id,
         "event_id": event_id,
-        "capture_status": "complete",
+        "capture_status": "local_pending_sync" if synchronizer is not None else "complete",
     }
     if synchronizer is not None:
-        changed_paths = [contract["files"][name]["path"] for name in TRACKING_TABLES]
-        changed_paths.extend(str(path.relative_to(root)).replace("\\", "/") for path in additional_outputs)
         sync_result = synchronizer.commit_and_push(
             sorted(set(changed_paths)), application_id=application_id
         )
+        # Completion is published only after the captured payload was verified remotely.
+        application["post_application_capture_status"] = "complete"
+        _validate_and_commit(root, contract, tables, additional_outputs)
+        sync_result = synchronizer.commit_and_push(sorted(set(changed_paths)), application_id=application_id)
+        result["capture_status"] = "complete"
         result.update(sync_result)
     return result
 
@@ -509,10 +555,27 @@ def build_cdpq_receipt(root: Path, report: dict[str, object]) -> dict[str, objec
         raise PostApplicationCaptureError("CDPQ report is not a confirmed matching submission")
     submitted_at = str(report.get("submitted_at_utc") or report.get("checked_at_utc") or "")
     job_tracking.validate_datetime(submitted_at, context="CDPQ report submission time")
-    resume = root / "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
-    if not resume.is_file() or not resume.read_bytes().startswith(b"%PDF-"):
-        raise PostApplicationCaptureError("canonical CDPQ resume is unavailable")
-    resume_hash = hashlib.sha256(resume.read_bytes()).hexdigest()
+    resume = Path("recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf")
+    # A replacement canonical PDF is not evidence of what was previously sent.
+    # Prefer the upload-time checkpoint, or the immutable confirmed tracking row.
+    _, tables = _load_tracking(root)
+    offer_ids = {row["offer_id"] for row in tables["job_offers"]
+                 if row["ats_requisition_id"] == pilot.job_requisition_id
+                 and urlsplit(row["canonical_job_url"]).netloc == urlsplit(pilot.exact_origin).netloc}
+    application_ids = {row["application_id"] for row in tables["applications"]
+                       if row["offer_id"] in offer_ids and row["submitted_at"] == submitted_at
+                       and row["submission_confirmation_status"] == "confirmed"}
+    historical_hashes = {row["sha256"] for row in tables["application_documents"]
+                         if row["application_id"] in application_ids
+                         and row["document_type"] == "resume" and row["language"] == "en"
+                         and row["document_status"] == "uploaded"}
+    reported_hash = str(report.get("resume_sha256", ""))
+    if len(historical_hashes) > 1 or (reported_hash and historical_hashes
+                                    and historical_hashes != {reported_hash}):
+        raise PostApplicationCaptureError("CDPQ submitted document evidence conflicts")
+    resume_hash = reported_hash or next(iter(historical_hashes), "")
+    if not re.fullmatch(r"[a-f0-9]{64}", resume_hash):
+        raise PostApplicationCaptureError("CDPQ submitted document fingerprint is unavailable")
     canonical_url = job_tracking.canonicalize_url(f"{pilot.exact_origin}{pilot.job_path}")
     confirmation_hash = hashlib.sha256(
         f"{pilot.exact_origin}|{pilot.job_requisition_id}|{submitted_at}|confirmed".encode("utf-8")
@@ -582,6 +645,12 @@ def inventory(root: Path = REPO_ROOT) -> list[dict[str, str]]:
     return list(payload["csv_inventory"])
 
 
+def reconcile_pending(root: Path = REPO_ROOT) -> list[dict[str, str]]:
+    """Replay only captured confirmation receipts; never reopen the ATS."""
+    paths = sorted((root / "runtime/private/capture_outbox").glob("receipt-*.json"))
+    return [capture_receipt(json.loads(path.read_text(encoding="utf-8")), root) for path in paths]
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
     subparsers = parser.add_subparsers(dest="command", required=True)
@@ -590,6 +659,7 @@ def build_parser() -> argparse.ArgumentParser:
     cdpq = subparsers.add_parser("reconcile-cdpq", help="capture an existing confirmed CDPQ report")
     cdpq.add_argument("--report", required=True)
     subparsers.add_parser("inventory", help="print the versioned CSV inventory and update policy")
+    subparsers.add_parser("reconcile-pending", help="replay private pending receipts without ATS actions")
     return parser
 
 
@@ -598,6 +668,9 @@ def main(argv: list[str] | None = None) -> int:
         args = build_parser().parse_args(argv)
         if args.command == "inventory":
             print(json.dumps(inventory(), ensure_ascii=False, indent=2))
+            return 0
+        if args.command == "reconcile-pending":
+            print(json.dumps(reconcile_pending(), sort_keys=True))
             return 0
         path = Path(args.receipt if args.command == "capture" else args.report)
         if not path.is_absolute():

@@ -26,13 +26,12 @@ format affiché, téléphone international/national avec indicatif explicite) et
 aux règles de droit au travail par pays. Le modèle ne déduit pas salaire,
 disponibilité, mobilité, consentement ou réponses de diversité.
 
-Pour les expériences professionnelles, le CV canonique dans la langue retenue
-fait foi pour les intitulés, lieux et descriptions, sans enrichissement depuis
-LinkedIn ou la base de connaissances. Instruction utilisateur du 8 octobre 2026 :
-en français comme en anglais, renseigner comme intitulé uniquement le texte
-avant la première virgule, sans traduction ni ajout. Sans virgule, conserver
-l'intitulé entier. Ne pas appliquer cette coupure aux lieux ou descriptions.
-Cette règle de saisie ne modifie pas les PDF sources.
+Pour les expériences professionnelles, utiliser la présentation validée du profil
+dans la langue du CV, projetée par `scripts/candidate_sources.py`, sans enrichissement
+depuis LinkedIn. L'intitulé explicite `title_ats` conserve uniquement le texte avant
+la première virgule ou le premier `|`, sans couper un véritable intitulé contenant
+un slash. Les espaces, les dates et l'ajout du pays sont des transformations
+documentées, pas de nouvelles réalisations. Ces règles ne modifient pas les PDF.
 
 Pour les choix binaires non factuels, une question facultative de consentement,
 de préférence ou de communication promotionnelle reçoit `Non` par défaut,
@@ -71,3 +70,14 @@ réponses et pièces utilisés par Yann localement. Un filtre exclura d'emblée 
 secrets ; les nouvelles réponses seront normalisées, confrontées au profil,
 validées une fois et promues uniquement dans leur portée. Les conflits restent
 en quarantaine et ne sont jamais écrasés automatiquement.
+
+## Projection CV–ATS validée le 9 octobre 2026
+
+Utiliser `scripts/candidate_sources.py` dans la langue originale de l'offre.
+Le profil contient un historique complet séparé des présentations autorisées.
+Les expériences ATS sont TechNFirms puis Safran ; ECE Paris est l'unique école
+ATS (septembre 2022–juin 2025). ESIGELEC, La Providence et OMNES London sont
+exclues des champs de formation ATS. Les intérêts restent ceux du CV.
+Le titre explicite `title_ats` retire les suffixes après virgule ou `|`.
+Normaliser espaces et mots coupés du PDF et ajouter le pays sans enrichissement
+de fond. Une divergence du CSV, du profil ou du hash PDF bloque la projection.

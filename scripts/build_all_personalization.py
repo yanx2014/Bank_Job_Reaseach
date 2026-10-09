@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
+CSV_PATH = ROOT / "runtime" / "private" / "contacts_bancaires.csv"
 XLSX_PATH = ROOT / "data" / "Contacts_bancaires_consolides_2026-09-07.xlsx"
 FACTS_DIR = ROOT / "research" / "linkedin_facts"
 OUT_PATH = ROOT / "build" / "personalization_rows.json"

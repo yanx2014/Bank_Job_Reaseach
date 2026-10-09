@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_path": "profile/job_application/project_story_catalog.json",
+  "required_record_fields": ["evidence_id", "status", "cover_letter_eligible"],
+  "groups": ["professional_stories", "education_arguments", "cross_cutting_arguments"],
+  "blocked_status_fragments": ["conflicted", "review_required", "case_study", "unvalidated"],
+  "coverage_states": ["included", "duplicate", "superseded", "forbidden", "review_required"],
+  "letter": {"paragraphs": 4, "minimum_words": 250, "maximum_words": 360,
+    "structure": ["vous", "moi", "nous", "rencontre"], "maximum_professional_stories": 2},
+  "message": {"paragraphs": 3, "minimum_words": 100, "maximum_words": 140,
+    "maximum_professional_stories": 1, "contact_details_allowed": false},
+  "authority_order": ["latest_explicit_user_validation", "canonical_github_document", "linkedin_comparison"],
+  "coverage_discovery": {
+    "directories": ["profile", "recherche_emploi/cv/source", "recherche_emploi/candidatures", "recherche_emploi/modeles/archive"],
+    "extensions": [".md", ".json", ".py"],
+    "candidate_markers": ["Safran", "TechNFirms", "Technfirms", "TECHNFIRMS", "ESIGELEC", "Student Ambassador", "Sales Assistant", "TKM", "AKE Chile"],
+    "excluded_paths": ["profile/job_application/project_story_catalog.json", "profile/job_application/validated_documents.json"]
+  }
+}

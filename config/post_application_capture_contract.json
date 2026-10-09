@@ -7,12 +7,13 @@
     "github_sync_completion_requires_remote_sha_match": true,
     "capture_is_idempotent": true,
     "automatic_retry_of_submission": false,
-    "reconciliation_input": "secret-free application receipt or safe confirmed-submission report"
+    "reconciliation_input": "secret-free application receipt or safe confirmed-submission report",
+    "local_state_before_push": "local_pending_sync"
   },
   "github_sync": {
     "enabled": true,
     "remote": "origin",
-    "branch": "phase5-playwright-acceptance-gates",
+    "branch": "current",
     "expected_remote_url": "https://github.com/yanx2014/Bank_Job_Reaseach.git",
     "commit_message_prefix": "chore(tracking): capture",
     "allowed_paths": [
@@ -20,18 +21,12 @@
       "data/job_tracking/application_events.csv",
       "data/job_tracking/applications.csv",
       "data/job_tracking/job_offers.csv",
-      "data/job_tracking/recruiter_actions.csv",
       "profile/job_application/reusable_form_answers.csv",
       "recherche_emploi/offres/offres_a_postuler.csv"
-    ]
+    ],
+    "isolate_capture": true
   },
   "csv_inventory": [
-    {
-      "path": "data/contacts_bancaires.csv",
-      "role": "banking outreach contacts",
-      "after_application": "conditional",
-      "action": "Update only when a recruiter outreach action is created for the submitted offer."
-    },
     {
       "path": "data/job_application_registry.csv",
       "role": "legacy duplicate-prevention registry",
@@ -69,12 +64,6 @@
       "action": "Do not invent a retrospective evaluation; it must already be recorded during screening."
     },
     {
-      "path": "data/job_tracking/recruiter_actions.csv",
-      "role": "recruiter invitations, messages and follow-ups",
-      "after_application": "conditional",
-      "action": "Create or update only when an exact recruiter action is planned or performed."
-    },
-    {
       "path": "data/job_tracking/search_runs.csv",
       "role": "search execution and result boundary",
       "after_application": "not_applicable",
@@ -110,5 +99,9 @@
       "after_application": "pre_application",
       "action": "Keep the screening verdict; do not rewrite it as an application event."
     }
+  ],
+  "private_csv_inventory": [
+    "runtime/private/contacts_bancaires.csv",
+    "runtime/private/recruiter_actions.csv"
   ]
 }

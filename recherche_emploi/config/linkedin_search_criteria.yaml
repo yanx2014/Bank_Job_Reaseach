@@ -148,9 +148,11 @@ tracking:
   legacy_registry_read_compatibility: true
 
 documents:
-  verify_latest_linkedin_version_before_every_application: true
+  authority: latest_explicit_user_validation
+  linkedin_mismatch_action: review_no_automatic_replacement
+  verify_latest_linkedin_version_before_every_application: false
   require_sha256_match: true
-  block_when_match_unprovable: true
+  block_when_match_unprovable: false
   canonical_by_language:
     fr: "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf"
     en: "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"

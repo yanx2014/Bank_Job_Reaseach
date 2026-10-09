@@ -5,6 +5,15 @@ on:
     paths:
       - "src/ats_automation/**"
       - "tests/**"
+      - "scripts/**"
+      - "profile/job_application/**"
+      - "recherche_emploi/cv/pdf/*.pdf"
+      - "recherche_emploi/config/linkedin_search_criteria.yaml"
+      - "docs/JOB_SEARCH_STRATEGY.md"
+      - "templates/motivation_message_*.txt"
+      - "config/candidate_evidence_contract.json"
+      - "config/post_application_capture_contract.json"
+      - "config/job_tracking_contract.json"
       - "schemas/**"
       - "config/eligibility_policy.json"
       - "config/browser_policy.json"
@@ -17,6 +26,15 @@ on:
     paths:
       - "src/ats_automation/**"
       - "tests/**"
+      - "scripts/**"
+      - "profile/job_application/**"
+      - "recherche_emploi/cv/pdf/*.pdf"
+      - "recherche_emploi/config/linkedin_search_criteria.yaml"
+      - "docs/JOB_SEARCH_STRATEGY.md"
+      - "templates/motivation_message_*.txt"
+      - "config/candidate_evidence_contract.json"
+      - "config/post_application_capture_contract.json"
+      - "config/job_tracking_contract.json"
       - "schemas/**"
       - "config/eligibility_policy.json"
       - "config/browser_policy.json"
@@ -49,6 +67,12 @@ jobs:
         run: PYTHONPATH=src python -m unittest discover -s tests -v
       - name: Existing registry checks
         run: python scripts/job_registry.py validate
+      - name: Candidate sources and evidence coverage
+        run: |
+          python scripts/candidate_sources.py
+          python scripts/select_cover_letter_evidence.py coverage
+          python scripts/job_tracking.py validate
+          python scripts/job_search_policy.py
 
   browser-smoke:
     runs-on: ubuntu-latest
@@ -64,6 +88,8 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Real Chromium smoke test
         run: python tests/browser_smoke.py
+      - name: Candidate form fixture smoke test (no live ATS)
+        run: PYTHONPATH=.:src:tests python tests/cdpq_fill_browser_smoke.py
 
   mcp-smoke:
     runs-on: ubuntu-latest

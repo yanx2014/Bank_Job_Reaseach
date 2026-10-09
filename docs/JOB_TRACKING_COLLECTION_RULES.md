@@ -17,8 +17,9 @@ simplifiée, documents, recruteurs et résultats.
   frontière de résultats exacts.
 - `data/job_tracking/application_documents.csv` contient les références et
   empreintes des documents.
-- `data/job_tracking/recruiter_actions.csv` contient les invitations, messages et
-  relances liés à une offre.
+- `runtime/private/recruiter_actions.csv` contient les identités et actions recruteurs,
+  hors Git. Le journal public `application_events.csv` ne conserve que les statuts
+  liés à l'offre, sans identité personnelle du recruteur.
 - `runtime/private/form_answers_private.csv` est privé, ignoré par Git et construit
   à partir du modèle `examples/form_answers_private.example.csv`.
 
@@ -246,3 +247,13 @@ primaires et étrangères, les énumérations deviennent des contraintes, et
 `dedup_key` reçoit une contrainte `UNIQUE`. Les documents restent dans un stockage
 privé et les secrets restent hors de Supabase. La migration attend la Phase 8, des
 migrations versionnées et des politiques RLS testées.
+
+## Règles réconciliées du 9 octobre 2026
+
+La stratégie de recherche canonique est le YAML LinkedIn v7 et sa référence
+docs/JOB_SEARCH_STRATEGY.md. Les contacts et actions nominatives recruteur
+sont privés dans runtime/private/. Seuls les statuts sans données personnelles
+des actions recruteur sont projetés dans application_events.csv. Le contrat
+post_application_capture_contract.json décrit l'inventaire public actuel.
+La capture n'est close qu'après synchronisation distante vérifiée ; un état
+local_pending_sync n'autorise aucun nouvel envoi d'application.
