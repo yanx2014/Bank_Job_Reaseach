@@ -13,6 +13,7 @@ dependencies = []
 browser = ["playwright>=1.49,<2"]
 auth = ["msal>=1.31,<2", "keyring>=25,<26"]
 mcp = ["mcp>=1.13,<2"]
+cv = ["pypdf>=6,<7"]
 phase4 = [
   "playwright>=1.49,<2",
   "msal>=1.31,<2",
