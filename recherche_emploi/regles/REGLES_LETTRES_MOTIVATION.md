@@ -98,3 +98,7 @@ Inviter directement à un entretien pour discuter des priorités de l'équipe et
 - orthographe et rendu visuel contrôlés ;
 - mise en forme classique conforme aux règles visuelles ci-dessus ;
 - une page et PDF final.
+
+## Barrière de visibilité CV
+
+Les preuves du bloc « Moi » doivent provenir du CV canonique ou de la partie « visible sur le CV » de la base de connaissances. Une expérience ou une compétence historique absente du CV nécessite une validation explicite de Yann avant d'être utilisée.

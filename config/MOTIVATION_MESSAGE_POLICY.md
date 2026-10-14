@@ -48,3 +48,7 @@ Use these rules for every motivation message written for a job application.
 `Yann-Emmanuel BROU`
 
 This pattern is guidance, not text to copy verbatim. Each message must sound specific to the employer while following the rules above.
+
+## CV-visible evidence gate
+
+Automated motivation claims must use only the CV-visible experience and skills identified in `profile/APPLICATION_KNOWLEDGE_BASE.md`. A verified historical fact that is absent from the canonical CV may be used only after Yann explicitly approves it for the specific application.

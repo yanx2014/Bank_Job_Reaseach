@@ -21,6 +21,7 @@ This file stores only verified, reusable answers and evidence from completed or 
 - Verified undergraduate disciplines for application checkboxes: Cybersecurity and Entrepreneurship
 - Attendance: September 2022 to June 2026
 - OMNES Education London School, international semester in Computer Engineering, 2023
+- Canonical CV visibility: only ECE Paris appears in the education section. OMNES and ESIGELEC remain verified historical facts but are not CV-visible evidence.
 - ESIGELEC, integrated preparatory programme (PCSI), September 2020 to June 2022; no diploma obtained.
 - LinkedIn school-form policy, explicitly approved on 2026-10-02: include only ECE in application education fields. Remove imported ESIGELEC and OMNES education entries from the application form. This rule concerns application forms only, not the LinkedIn profile or CV.
 - French school attendance months: September start and June end, as explicitly confirmed by Yann.
@@ -53,20 +54,35 @@ Official basis checked on 2026-09-21: EU nationals generally do not need a work 
 
 ## Verified professional experience
 
-- Safran Transmission Systems - Data Analyst Apprentice, Sales Division: October 2023 to November 2025 in the current reference CV.
-- Technfirms - Founder, Automation & AI Agents: October 2025 to September 2026.
-- TechNfirms wording rule, confirmed on 2026-10-02: describe the AI agents as designed/developed, never as delivered or deployed. Verified CV evidence: designed AI agents with the OpenAI API and Claude Code to structure information, generate websites and automate business tasks; developed Vapi voice assistants to qualify incoming requests and feed a CRM; conducted market research and defined commercial offers across AI, website generation and international sourcing.
+### Visible on the canonical CV
+
+- Technfirms - Founder, AI & Automation Solutions: October 2025 to September 2026.
+- Technfirms CV evidence: designed AI solutions for SMEs. Example deliverable: an AI website-generation platform for a web agency producing at least three websites per day. Estimated technical production time was reduced from 1 hour 40 minutes–2 hours 55 minutes to 7–12 minutes; four quality criteria were checked across 30 websites; revisions and final publication remained subject to client approval.
+- Safran Transmission Systems - Data Analyst Apprentice, Sales Division: October 2023 to November 2025.
+- Safran CV evidence: internal OCR tool avoiding EUR 10,000 in outsourced service costs; automated Outlook, PDF, database and SAP data flows with Python, VBA and scheduled Linux tasks; maintained Power BI dashboards for overdue receivables, intervention requests and repairs.
+
+### Verified background not visible on the canonical CV
+
 - ECE Paris - Student Ambassador: October 2023 to July 2024.
 - OMNES Education - Sales Assistant, Student Guidance: July 2023 to September 2023.
+- OMNES Education London School - international semester in Computer Engineering, 2023.
+- Earlier Technfirms work involving Vapi, generic REST APIs, market studies or prospecting remains historical background and must not be presented as CV-visible evidence.
 
-Do not total overlapping roles twice. For each offer, calculate only the relevant and defensible experience against the employer's stated requirement.
+Background facts in this subsection must not be inserted automatically into a motivation message, cover letter or application summary. Use them only after Yann explicitly approves their use for the specific application.
 
 ## Verified skills
 
-- Data and BI: Python, SQL, Power BI, DAX, Power Query, Excel, VBA, SAP, OCR.
-- Automation: Power Automate, Power Apps, SharePoint, REST APIs, OpenAI API, Claude Code, Vapi, scheduled Linux tasks.
-- Business analysis: requirements gathering, process analysis, reporting, data quality, user enablement, governance, compliance, workflow improvement.
+The order below mirrors the canonical CV. These are the facts authorized for automatic matching and motivation evidence.
+
+- Artificial intelligence: development of AI agents with the OpenAI Agents SDK, ChatGPT and Codex; agents, handoffs, tools, MCP servers, memory and context management; OCR; RAG (Retrieval-Augmented Generation).
+- Certification: Claude Code Developer Foundation - in progress. Never present it as completed.
+- Data and BI: Python, SQL, Power BI, DAX, Power Query, Excel, VBA, creation of SAP transactions and table joins.
+- Business analysis: requirements gathering and qualification, process analysis, reporting.
+- Automation: Power Automate, Power Apps, SharePoint.
+- Development: full-stack development; database tables, users, privileges and transactions; data integration into reporting.
 - Languages: French native; English B2, TOEIC 800.
+
+The following terms are not authorized as automatic CV evidence: Vapi, generic REST APIs, user enablement, governance and compliance.
 
 ## Application language
 
@@ -77,6 +93,7 @@ Apply `config/APPLICATION_LANGUAGE_POLICY.md`. The job posting's language contro
 ## Motivation messages
 
 - Apply `config/MOTIVATION_MESSAGE_POLICY.md` to every motivation message.
+- Automated claims must come from the CV-visible experience and skills sections above. Verified background that is absent from the CV requires Yann's explicit approval for that application.
 - Start directly with verified value and relevant evidence after the greeting.
 - Never state or repeat the job offer or job title in the motivation message.
 - Avoid dashes and unnecessary hyphens; use a hyphen only when a word genuinely requires it.

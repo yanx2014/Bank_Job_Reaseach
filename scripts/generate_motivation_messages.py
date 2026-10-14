@@ -13,7 +13,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data" / "contacts_bancaires.csv"
 TEMPLATE_PATH = ROOT / "templates" / "message_motivation.md"
-CV_DIR = ROOT / "cv" / "pdf"
+CV_DIR = ROOT / "recherche_emploi" / "cv" / "pdf"
+CANONICAL_FRENCH_CV = "CV_Yann-Emmanuel_BROU.pdf"
 MIN_BODY_WORDS = 90
 MAX_BODY_WORDS = 120
 VARIABLE_FIELDS = tuple(f"variable{i}" for i in range(1, 7))
@@ -81,9 +82,8 @@ def validate_row(row: dict[str, str], message: str) -> list[str]:
     exact_role = row.get("Fonction déclarée sur LinkedIn", "").strip()
     if exact_role and len(exact_role) >= 10 and exact_role.casefold() in introduction.casefold():
         errors.append("L’introduction ne doit pas citer le poste exact du destinataire")
-    cv_name = row.get("Nom fichier CV", "").strip()
-    if not cv_name or not (CV_DIR / cv_name).is_file():
-        errors.append("Fichier CV introuvable")
+    if not (CV_DIR / CANONICAL_FRENCH_CV).is_file():
+        errors.append("CV canonique français introuvable")
     return errors
 
 
@@ -130,7 +130,7 @@ def main() -> None:
                 "draft_id": row.get("Identifiant brouillon", ""),
                 "message": message,
                 "word_count": body_word_count(message),
-                "cv": row.get("Nom fichier CV", ""),
+                "cv": CANONICAL_FRENCH_CV,
             }
         )
 

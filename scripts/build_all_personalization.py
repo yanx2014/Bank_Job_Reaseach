@@ -18,13 +18,7 @@ OUT_PATH = ROOT / "build" / "personalization_rows.json"
 EMAIL_OUT = ROOT / "research" / "email_evidence" / "all_500.json"
 VERIFIED_ON = "2026-09-10"
 
-CV_FILES = {
-    "finance_risques": "CV_Yann_Emmanuel_Brou_Business_Analyst_Finance_Risques.pdf",
-    "paiements": "CV_Yann_Emmanuel_Brou_Business_Analyst_Paiements.pdf",
-    "risk_data": "CV_Yann_Emmanuel_Brou_Risk_Data_Analyst.pdf",
-    "risques_operationnels": "CV_Yann_Emmanuel_Brou_Risques_Operationnels.pdf",
-    "transformation": "CV_Yann_Emmanuel_Brou_Transformation_Operations_Bancaires.pdf",
-}
+CANONICAL_FRENCH_CV = "CV_Yann-Emmanuel_BROU.pdf"
 
 GROUPS = {
     "BNP Paribas": {"slug": "bnp_paribas", "source": "https://group.bnpparibas/", "fact": "BNP Paribas articule ses métiers autour de CIB, CPBS et IPS, avec des fonctions transverses de finance, risque, données et opérations."},
@@ -204,7 +198,7 @@ def main() -> None:
         update = {
             "ID": row["ID"], "Prénom d'appel": first, "Verticale / activité": activity_name,
             "Équipe / périmètre": f"Périmètre {activity_name} — {role_short}", "Fonction ciblée": family["title"],
-            "Domaine ciblé": family["domain"], "Variante CV": variant, "Nom fichier CV": CV_FILES[variant],
+            "Domaine ciblé": family["domain"], "Variante CV": variant, "Nom fichier CV": CANONICAL_FRENCH_CV,
             "Fait groupe vérifié": group["fact"], "Fait profil vérifié": profile_fact, "Enjeu concret vérifié": family["issue"],
             "Source groupe": group["source"], "Source profil": clean(fact.get("source_url") or row["Source LinkedIn"]),
             "Date vérification personnalisation": VERIFIED_ON, "Confiance personnalisation": confidence,
@@ -221,7 +215,7 @@ def main() -> None:
             "Statut envoi": "BLOQUÉ — génération et validation humaine requises", **email,
         }
         if idx <= 25:
-            preserve_exclusions = {"Email", "Statut email", "Confiance email", "Source email", "Angle message", "Preuve LinkedIn brute", "Statut vérification profil", "Identifiant brouillon"}
+            preserve_exclusions = {"Email", "Statut email", "Confiance email", "Source email", "Angle message", "Preuve LinkedIn brute", "Statut vérification profil", "Identifiant brouillon", "Nom fichier CV"}
             for key in list(update):
                 if key in row and clean(row[key]) and key not in preserve_exclusions:
                     update[key] = row[key]

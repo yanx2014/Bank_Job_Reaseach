@@ -22,4 +22,4 @@ lookback_minutes = 15
 
 [documents]
 english_cv = "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf"
-french_cv = "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_FR.pdf"
+french_cv = "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf"

@@ -27,20 +27,20 @@ Ce fichier centralise les réponses explicitement confirmées afin d'éviter de 
 ### Safran
 
 - Poste : Data Analyst Apprentice.
-- Dates : octobre 2023 à septembre 2025.
+- Dates : octobre 2023 à novembre 2025.
 
 ### TechNfirms
 
 - Poste : Entrepreneur.
 - Dates : octobre 2025 à septembre 2026.
-- Résumé : « Conception d’agents IA avec OpenAI et Claude Code, création d’assistants Vapi alimentant le CRM, études de marché et élaboration d’offres commerciales. »
+- Résumé CV : « Conception de solutions IA pour aider les PME à accélérer leurs processus internes, notamment un générateur de sites internet par IA pour une agence web. »
 - Ne jamais affirmer que les agents ont été livrés ou déployés.
 
 ## Langues et compétences
 
 - Français : langue maternelle.
 - Anglais : B2, TOEIC 800.
-- Compétences vérifiées : Python, SQL, Power BI, DAX, Excel, VBA, Power Query, SAP, OCR, Power Automate, Power Apps, SharePoint, REST/API, recueil des besoins, processus, reporting, documentation et GRC.
+- Compétences visibles sur le CV : OpenAI Agents SDK, ChatGPT, Codex, agents, handoffs, outils, serveurs MCP, gestion de la mémoire et du contexte, OCR, RAG, Python, SQL, Power BI, DAX, Power Query, Excel, VBA, transactions SAP, jointures de tables, recueil et qualification des besoins, analyse de processus, reporting, Power Automate, Power Apps, SharePoint, développement full-stack et gestion de bases de données.
 
 ## Autorisation de travail
 

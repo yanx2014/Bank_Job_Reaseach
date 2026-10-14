@@ -3,13 +3,34 @@
   "source_policy": "config/JOB_QUALIFICATION_POLICY.md",
   "maximum_posting_age_days": 7,
   "target_countries": {
-    "FR": ["France"],
-    "GB": ["United Kingdom", "UK", "Royaume-Uni"],
-    "US": ["United States", "USA", "États-Unis"],
-    "LU": ["Luxembourg"],
-    "CH": ["Switzerland", "Suisse"]
+    "FR": [
+      "France"
+    ],
+    "GB": [
+      "United Kingdom",
+      "UK",
+      "Royaume-Uni"
+    ],
+    "US": [
+      "United States",
+      "USA",
+      "États-Unis"
+    ],
+    "LU": [
+      "Luxembourg"
+    ],
+    "CH": [
+      "Switzerland",
+      "Suisse"
+    ]
   },
-  "allowed_contract_types": ["full_time", "full-time", "contract", "cdi", "cdd"],
+  "allowed_contract_types": [
+    "full_time",
+    "full-time",
+    "contract",
+    "cdi",
+    "cdd"
+  ],
   "internship_terms": [
     "internship",
     "intern",
@@ -20,39 +41,134 @@
   ],
   "minimum_skill_matches": 2,
   "verified_skills": {
-    "Python": ["python"],
-    "SQL": ["sql"],
-    "Power BI": ["power bi", "powerbi"],
-    "DAX": ["dax"],
-    "Power Query": ["power query"],
-    "Excel": ["excel", "microsoft excel"],
-    "VBA": ["vba", "visual basic for applications"],
-    "SAP": ["sap"],
-    "OCR": ["ocr", "optical character recognition"],
-    "Power Automate": ["power automate"],
-    "Power Apps": ["power apps", "powerapps"],
-    "SharePoint": ["sharepoint"],
-    "REST APIs": ["rest api", "rest apis", "api rest"],
-    "OpenAI API": ["openai api"],
-    "Claude Code": ["claude code"],
-    "Vapi": ["vapi"],
-    "Linux": ["linux", "scheduled linux tasks"],
-    "requirements gathering": ["requirements gathering", "business requirements"],
-    "process analysis": ["process analysis", "business process analysis"],
-    "reporting": ["reporting", "management reporting"],
-    "data quality": ["data quality"],
-    "user enablement": ["user enablement", "user support", "training users"],
-    "governance": ["governance"],
-    "compliance": ["compliance"],
-    "workflow improvement": ["workflow improvement", "process improvement", "automation"]
+    "OpenAI Agents SDK": [
+      "openai agents sdk",
+      "agents sdk"
+    ],
+    "ChatGPT": [
+      "chatgpt"
+    ],
+    "Codex": [
+      "codex"
+    ],
+    "AI agents": [
+      "ai agent",
+      "ai agents",
+      "agentic workflow",
+      "agentic workflows"
+    ],
+    "Handoffs": [
+      "handoff",
+      "handoffs"
+    ],
+    "MCP servers": [
+      "mcp",
+      "model context protocol"
+    ],
+    "Context and memory management": [
+      "context management",
+      "memory management",
+      "agent memory"
+    ],
+    "RAG": [
+      "rag",
+      "retrieval augmented generation",
+      "retrieval-augmented generation"
+    ],
+    "OCR": [
+      "ocr",
+      "optical character recognition"
+    ],
+    "Python": [
+      "python"
+    ],
+    "SQL": [
+      "sql"
+    ],
+    "Power BI": [
+      "power bi",
+      "powerbi"
+    ],
+    "DAX": [
+      "dax"
+    ],
+    "Power Query": [
+      "power query"
+    ],
+    "Excel": [
+      "excel",
+      "microsoft excel"
+    ],
+    "VBA": [
+      "vba",
+      "visual basic for applications"
+    ],
+    "SAP transactions": [
+      "sap",
+      "sap transaction",
+      "sap transactions"
+    ],
+    "Table joins": [
+      "table join",
+      "table joins",
+      "joining tables"
+    ],
+    "Power Automate": [
+      "power automate"
+    ],
+    "Power Apps": [
+      "power apps",
+      "powerapps"
+    ],
+    "SharePoint": [
+      "sharepoint"
+    ],
+    "Linux": [
+      "linux",
+      "scheduled linux tasks"
+    ],
+    "Requirements gathering": [
+      "requirements gathering",
+      "business requirements"
+    ],
+    "Process analysis": [
+      "process analysis",
+      "business process analysis"
+    ],
+    "Reporting": [
+      "reporting",
+      "management reporting"
+    ],
+    "Full-stack development": [
+      "full-stack",
+      "full stack"
+    ],
+    "Database management": [
+      "database management",
+      "database administration",
+      "user privileges",
+      "database transactions"
+    ],
+    "Workflow automation": [
+      "workflow automation",
+      "process automation",
+      "automation"
+    ]
   },
   "verified_languages": {
     "French": "native",
     "English": "B2"
   },
   "language_aliases": {
-    "French": ["français", "francais", "fr"],
-    "English": ["anglais", "en"]
+    "French": [
+      "français",
+      "francais",
+      "fr"
+    ],
+    "English": [
+      "anglais",
+      "en"
+    ]
   },
   "work_authorization": {
     "FR": {
@@ -86,4 +202,3 @@
     "en": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf"
   }
 }
-
