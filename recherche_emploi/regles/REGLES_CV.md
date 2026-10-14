@@ -1,32 +1,37 @@
-# Règles canoniques — CV de recherche d'emploi par langue
+# Règles canoniques — CV
 
-Validation : 21 septembre 2026  
+Dernière validation : 14 octobre 2026  
 Propriétaire : Yann-Emmanuel BROU
 
 ## Références actives
 
-Les deux seuls CV autorisés sont :
+Il existe exactement deux CV autorisés :
 
 - offre en français : `cv/pdf/CV_Yann-Emmanuel_BROU.pdf` ;
 - offre en anglais : `cv/pdf/CV_Yann-Emmanuel_BROU_EN.pdf`.
 
-La langue originale de l'offre contrôle la sélection du CV et de tous les autres éléments de candidature.
+La langue originale de l'offre détermine le fichier. Le titre, les missions et les mots-clés de l'offre ne doivent jamais déclencher une variante du CV.
 
-## Utilisation
+## Modification
 
-- Livrable : PDF uniquement.
-- Toujours joindre le fichier canonique correspondant à la langue de l'offre.
-- Ne pas créer, sélectionner, fusionner ou adapter une variante selon l'offre.
-- Ne modifier ni le titre, ni l'introduction, ni les compétences, ni les expériences pour une offre particulière.
-- Toute évolution d'un CV exige une demande explicite de Yann-Emmanuel BROU et remplace ensuite la référence active dans la langue concernée.
-- Les anciens CV conservés dans `cv/pdf/archive/` sont des archives et ne doivent jamais être utilisés pour postuler.
+- Le contenu du CV ne peut évoluer qu'après une demande explicite de Yann.
+- Une version approuvée remplace la référence active correspondante.
+- Les deux langues doivent conserver la même structure, la même hiérarchie, les mêmes faits, les mêmes dates et une mise en page équivalente sur une page.
+- Les sources actives sont `cv/source/CV_Yann-Emmanuel_BROU.tex` et `cv/source/CV_Yann-Emmanuel_BROU_EN.tex`.
+- Le générateur autorisé est `cv/source/build_canonical_cvs.py`.
 
-## Contrôle avant envoi
+## Interdictions
 
-- détecter et verrouiller la langue de l'offre ;
-- vérifier que le nom du fichier est exactement `CV_Yann-Emmanuel_BROU.pdf` en français ou `CV_Yann-Emmanuel_BROU_EN.pdf` en anglais ;
-- vérifier qu'il s'agit d'une page et que le texte reste sélectionnable ;
-- vérifier que le lien LinkedIn est exact, bleu, souligné et cliquable ;
-- vérifier que le fichier joint provient du chemin canonique correspondant.
+- Aucun CV adapté à une offre ne doit être généré.
+- Les PDF de `cv/pdf/archive/` et les CV stockés dans les anciens dossiers de candidature ne doivent jamais être sélectionnés.
+- Aucun script ne doit choisir un CV selon une famille métier.
+- Un message ou une lettre ne doit pas réintroduire automatiquement un fait retiré du CV. Les faits historiques absents du CV nécessitent l'accord explicite de Yann pour la candidature concernée.
 
-L'adaptation à une offre porte uniquement sur le message ou la lettre de motivation, jamais sur le CV.
+## Contrôle avant utilisation
+
+- nom de fichier canonique exact ;
+- une page A4 ;
+- texte sélectionnable ;
+- lien LinkedIn exact, bleu, souligné et cliquable ;
+- langue identique à celle de l'offre ;
+- cohérence entre le CV, le message, la lettre et les réponses du formulaire.
