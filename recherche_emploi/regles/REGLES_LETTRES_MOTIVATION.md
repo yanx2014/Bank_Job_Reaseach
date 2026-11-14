@@ -108,7 +108,7 @@ Le sélecteur favorise les preuves directes puis les compétences transférables
 Une histoire principale et au maximum une complémentaire alimentent Moi et Nous.
 Chaque métrique conserve ses périodes, dénominateurs et limites ; la prospection
 TechNFirms est une réalisation réelle validée, y compris environ 30 secondes
-contre 5–12 minutes, hors paramétrage et supervision. Les histoires historiques
-ECE/OMNES peuvent étayer une lettre pertinente comme preuves secondaires sans
-être ajoutées aux expériences CV/ATS. TKM Systems n'est pas une preuve validée.
+contre 5–12 minutes, hors paramétrage et supervision. Les faits historiques
+absents du CV de référence exigent l'accord explicite de Yann pour la
+candidature concernée. TKM Systems n'est pas une preuve validée.
 Le brouillon est validé par `scripts/select_cover_letter_evidence.py validate`.

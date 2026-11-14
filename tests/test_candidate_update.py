@@ -31,13 +31,33 @@ class CandidateUpdateTests(unittest.TestCase):
             self.assertEqual([x["company"] for x in projection["experience"]],
                              ["TechNFirms", "Safran Transmission Systems"])
             self.assertEqual([x["institution"] for x in projection["education"]], ["ECE Paris"])
-            self.assertEqual(projection["education"][0]["end"], "2025-06")
+            school = projection["education"][0]
+            self.assertEqual((school["start"], school["end"]), ("2022-09", "2026-06"))
             self.assertTrue(all(x["location"].endswith(", France") for x in projection["experience"]))
             self.assertEqual(load_experience(ROOT, lang), projection["experience"])
-        self.assertEqual(load_experience(ROOT)[0]["title"], "Founder")
-        self.assertIn("designed a platform", load_experience(ROOT)[0]["description"])
-        self.assertNotIn("IndustrialisedOutlook", load_experience(ROOT)[1]["description"])
-        self.assertGreater(len(load_experience(ROOT)[0]["description"].splitlines()), 5)
+            tech, safran = projection["experience"]
+            self.assertEqual(tech["title"], {"fr": "Fondateur", "en": "Founder"}[lang])
+            self.assertIn("LinkedIn", tech["description"])
+            self.assertIn("650", tech["description"])
+            self.assertIn("87", tech["description"])
+            self.assertIn("37", tech["description"])
+            self.assertIn("14", tech["description"])
+            self.assertEqual(len(safran["description"].splitlines()), 3)
+            self.assertEqual(safran["end"], ["11", "2025"])
+            self.assertEqual(projection["interests"][-1], {"fr": "voyages", "en": "travel"}[lang])
+
+    def test_education_dates_must_match_the_reusable_answers(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for relative in ("profile/job_application", "recherche_emploi/cv/pdf"):
+                shutil.copytree(ROOT / relative, root / relative)
+            path = root / "profile/job_application/reusable_form_answers.csv"
+            data = path.read_text(encoding="utf-8")
+            old = "education.ece_end,date,2026-06"
+            self.assertIn(old, data)
+            path.write_text(data.replace(old, "education.ece_end,date,2025-06"), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "candidate_education_dates_conflict"):
+                validate_sources(root)
 
     def test_pdf_hash_and_projection_conflicts_are_blocked(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -57,7 +77,9 @@ class CandidateUpdateTests(unittest.TestCase):
         self.assertGreaterEqual(validate_coverage(ROOT), 10)
         _, catalog, index = load_catalog(ROOT)
         self.assertEqual(len(catalog["professional_stories"]), 12)
-        self.assertTrue(index["ece_student_ambassador"]["cover_letter_eligible"])
+        self.assertFalse(index["ece_student_ambassador"]["cover_letter_eligible"])
+        self.assertFalse(index["technfirms_ai_website_generator"]["cover_letter_eligible"])
+        self.assertTrue(index["technfirms_b2b_prospecting_campaign"]["cover_letter_eligible"])
         self.assertFalse(index["ece_student_ambassador"]["ats_form_eligible"])
         self.assertFalse(index["education_esigelec_top_10_percent"]["ats_form_eligible"])
         self.assertTrue(all("evidence_id" in item for item in index.values()))

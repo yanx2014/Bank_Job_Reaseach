@@ -11,11 +11,9 @@ La langue de l'offre détermine le document à joindre : le CV pour une offre en
 
 Les anciennes variantes sont conservées dans `archive/` uniquement comme historique. Elles ne doivent être ni sélectionnées, ni envoyées, ni utilisées comme base d'une nouvelle candidature.
 
-## Versions validées le 9 octobre 2026
+## Références du 14 novembre 2026
 
-Les deux fichiers actuels ont été validés visuellement par Yann.
-ECE : septembre 2022–juin 2025 ; ESIGELEC : septembre 2020–juin 2022.
-OMNES London reste sur les PDF ; La Providence est retirée.
-Les hashes actifs sont dans `profile/job_application/validated_documents.json`.
-La dernière validation explicite prime sur LinkedIn ; aucun remplacement
-silencieux du canonique n'est permis. `archive/` reste historique et inéligible.
+Le CV français est issu du PDF fourni par Yann. Le Resume anglais reprend
+son contenu, ses rubriques et sa mise en page sur une page A4. Les deux
+présentent l’agent de prospection B2B et la formation à l’ECE de 2022 à 2026.
+Les empreintes des PDF figurent dans `profile/job_application/validated_documents.json`.

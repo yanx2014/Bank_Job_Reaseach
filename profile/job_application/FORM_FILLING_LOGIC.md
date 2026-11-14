@@ -71,12 +71,12 @@ secrets ; les nouvelles réponses seront normalisées, confrontées au profil,
 validées une fois et promues uniquement dans leur portée. Les conflits restent
 en quarantaine et ne sont jamais écrasés automatiquement.
 
-## Projection CV–ATS validée le 9 octobre 2026
+## Projection CV–ATS
 
 Utiliser `scripts/candidate_sources.py` dans la langue originale de l'offre.
 Le profil contient un historique complet séparé des présentations autorisées.
 Les expériences ATS sont TechNFirms puis Safran ; ECE Paris est l'unique école
-ATS (septembre 2022–juin 2025). ESIGELEC, La Providence et OMNES London sont
+ATS (septembre 2022–juin 2026). ESIGELEC, La Providence et OMNES London sont
 exclues des champs de formation ATS. Les intérêts restent ceux du CV.
 Le titre explicite `title_ats` retire les suffixes après virgule ou `|`.
 Normaliser espaces et mots coupés du PDF et ajouter le pays sans enrichissement

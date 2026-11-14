@@ -24,6 +24,6 @@ schema_version,normalized_question_key,original_question_label,answer_type,answe
 1.0.0,education.ats_institutions,education.ats_institutions,list,ECE Paris,all_application_forms,explicit_user_validation_2026-10-09,true,2026-10-09
 1.0.0,education.ats_exclusions,education.ats_exclusions,list,ESIGELEC|La Providence|OMNES Education London School,all_application_forms,explicit_user_validation_2026-10-09,true,2026-10-09
 1.0.0,education.ece_start,education.ece_start,date,2022-09,all_application_forms,explicit_user_validation_2026-10-09,true,2026-10-09
-1.0.0,education.ece_end,education.ece_end,date,2025-06,all_application_forms,explicit_user_validation_2026-10-09,true,2026-10-09
-1.0.0,education.esigelec_start,education.esigelec_start,date,2020-09,cv_only_excluded_from_ats,explicit_user_validation_2026-10-09,true,2026-10-09
-1.0.0,education.esigelec_end,education.esigelec_end,date,2022-06,cv_only_excluded_from_ats,explicit_user_validation_2026-10-09,true,2026-10-09
+1.0.0,education.ece_end,education.ece_end,date,2026-06,all_application_forms,explicit_user_validation_2026-11-14,true,2026-11-14
+1.0.0,education.esigelec_start,education.esigelec_start,date,2020-09,verified_history_excluded_from_ats,explicit_user_validation_2026-10-09,true,2026-10-09
+1.0.0,education.esigelec_end,education.esigelec_end,date,2022-06,verified_history_excluded_from_ats,explicit_user_validation_2026-10-09,true,2026-10-09

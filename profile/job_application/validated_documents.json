@@ -1,19 +1,19 @@
 {
   "fr": {
     "path": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
-    "sha256": "cd07861c11ee9ccf1e00d5bad5d44fd44cd9a46d96324df9791d1d2e4fe4aca4",
+    "sha256": "ed8f83f01e8c3b214e1fb474837e7eda2ed3cfff35b2cbee7e7ad8809b21b528",
     "language": "fr",
     "status": "user_validated",
-    "verified_at": "2026-10-09",
+    "verified_at": "2026-11-14",
     "authority": "latest_explicit_user_validation",
     "page_count": 1
   },
   "en": {
     "path": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf",
-    "sha256": "19920120dff2313d82e6f456f44e3c60e417a8e98d2afaffab41a21903edb51b",
+    "sha256": "758939eb6f048dde9fe7d027f04460168bd7881f2d861048a7bd2c6d9526774c",
     "language": "en",
     "status": "user_validated",
-    "verified_at": "2026-10-09",
+    "verified_at": "2026-11-14",
     "authority": "latest_explicit_user_validation",
     "page_count": 1
   }

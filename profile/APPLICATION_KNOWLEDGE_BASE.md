@@ -5,6 +5,7 @@ This file stores only verified, reusable answers and evidence from completed or 
 ## Identity and contact
 
 - Full name: Yann-Emmanuel BROU
+- Preferred given name: Yann
 - Preferred pronouns: He/Him
 - Current residence: Nanterre, France
 - Postal code: 92000
@@ -20,9 +21,9 @@ This file stores only verified, reusable answers and evidence from completed or 
 
 - ECE Paris, Engineering Degree in Computer Science - Information Systems & Cybersecurity
 - Verified undergraduate disciplines for application checkboxes: Cybersecurity and Entrepreneurship
-- Attendance: September 2022 to June 2025
-- OMNES Education London School, international semester in Computer Engineering, 2023
-- ESIGELEC, integrated preparatory programme, 2020 to 2022
+- Attendance for ATS: September 2022 to June 2026. The reference CVs show 2022–2026.
+- Education history: OMNES Education London School, international semester in Computer Engineering, 2023. ESIGELEC, integrated preparatory programme, September 2020 to June 2022.
+- ECE Paris is the only school in the reference CVs and ATS education entries.
 
 ## Reusable application-form mappings
 
@@ -34,7 +35,7 @@ This file stores only verified, reusable answers and evidence from completed or 
 - Greenhouse primary education discipline: `Information Systems` when the form allows only one choice, because it is the closest exact predefined match to the verified degree specialization in Information Systems & Cybersecurity.
 - Verified undergrad disciplines for multi-select or checkbox fields: `Cybersecurity` and `Entrepreneurship`. Use those exact predefined choices only and leave `Computer Science`, `Information Systems`, and `Other` unchecked unless Yann later changes this fact.
 - Graduation status: `I've already graduated`.
-- Education form dates: September 2022 to June 2025.
+- Education form dates: September 2022 to June 2026.
 - Relevant internship experience at a proprietary trading firm: No.
 - Job discovery source when found through LinkedIn: `LinkedIn`.
 
@@ -56,10 +57,10 @@ Official basis checked on 2026-09-21: EU nationals generally do not need a work 
 
 - User confirmation on 2026-10-08: the CV and LinkedIn contain the complete employer history; no other company has employed Yann. Resolve previous-employer questions against that history and known employer aliases. Ask again only for an identity or group-affiliation ambiguity. The reusable rule is recorded in `profile/job_application/reusable_form_answers.csv`.
 
-- Safran Transmission Systems - Data Analyst Apprentice, Sales Division: October 2023 to November 2025 in the current reference CV.
-- Technfirms - Founder, Automation & AI Agents: October 2025 to September 2026.
-- ECE Paris - Student Ambassador: October 2023 to July 2024.
-- OMNES Education - Sales Assistant, Student Guidance: July 2023 to September 2023.
+- TechNFirms, Île-de-France, France. Founder, October 2025 to September 2026. Design of AI solutions to help SMEs accelerate their internal processes. Designed an agent to qualify prospects and personalise messages, with follow-ups at 48 and 96 hours, centralised tracking of conversations and duplicate prevention. Results: 650 prospects qualified and contacted out of 1,000 profiles analysed, with 87 replies in two weeks; 37 qualified meetings held in the following weeks, then 14 contracts signed over the following months.
+- Safran Transmission Systems, Colombes, France. Data Analyst Apprentice, Sales Division, October 2023 to November 2025. Designed and deployed an internal OCR tool for processing commercial documents, avoiding EUR 10,000 in outsourced service costs. Automated data flows from Outlook, PDFs, databases and SAP (Python, VBA, scheduled Linux tasks), replacing recurring manual processes. Designed and maintained the division’s Power BI dashboards, tracking overdue receivables (customer accounts receivable), intervention requests and repairs.
+- ECE Paris, Student Ambassador, October 2023 to July 2024. Verified employment history only.
+- OMNES Education, Sales Assistant, Student Guidance, July 2023 to September 2023. Verified employment history only.
 
 Do not total overlapping roles twice. For each offer, calculate only the relevant and defensible experience against the employer's stated requirement.
 
@@ -67,9 +68,13 @@ Do not total overlapping roles twice. For each offer, calculate only the relevan
 
 ## Verified skills
 
-- Data and BI: Python, SQL, Power BI, DAX, Power Query, Excel, VBA, SAP, OCR.
-- Automation: Power Automate, Power Apps, SharePoint, REST APIs, OpenAI API, Claude Code, Vapi, scheduled Linux tasks.
-- Business analysis: requirements gathering, process analysis, reporting, data quality, user enablement, governance, compliance, workflow improvement.
+- AI: OpenAI Agents SDK, ChatGPT and Codex for AI agents, handoffs, tools, MCP servers, and memory and context management. OCR and RAG (Retrieval-Augmented Generation).
+- Certification in progress: Claude Code Developer Foundation.
+- Data and BI: Python, SQL, Power BI (DAX and Power Query), Excel, VBA, SAP transaction creation and table joins.
+- Business analysis: requirements gathering and qualification, process analysis and reporting.
+- Automation: Power Automate, Power Apps, SharePoint and scheduled Linux tasks.
+- Development: full-stack development, database tables, users, privileges and transactions, and data integration into reporting.
+- Interests: basketball, football, running, reading, board games and travel.
 - Languages: French native; English B2, TOEIC 800.
 - Application-language entry rule confirmed on 2026-10-08: add both French and English to every application, even when the ATS language section is optional. If `Bilingual` is offered for both language entries, select it for both. Otherwise, select `Native language` for French when offered, or the highest recognized French proficiency available. For English, select `Advanced` when offered; if it is absent, select the recognized proficiency choice immediately below the highest available choice. Use English `B2` only when an A1-C2 CEFR choice is mandatory. Do not volunteer the TOEIC score unless the form specifically requests a test or score. Do not infer a French CEFR level; ask if an A1-C2 choice is mandatory for French.
 
@@ -82,6 +87,7 @@ Apply `config/APPLICATION_LANGUAGE_POLICY.md`. The job posting's language contro
 ## Motivation messages
 
 - Apply `config/MOTIVATION_MESSAGE_POLICY.md` to every motivation message.
+- Use the evidence corresponding to the current CV. Historical material requires explicit approval for the application.
 - Start directly with verified value and relevant evidence after the greeting.
 - Never state or repeat the job offer or job title in the motivation message.
 - Avoid dashes and unnecessary hyphens; use a hyphen only when a word genuinely requires it.

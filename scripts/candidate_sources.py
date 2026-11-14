@@ -65,8 +65,14 @@ def load_projection(root: Path, language: str = "en") -> dict:
             "start": [row["start_month"], row["start_year"]],
             "end": [row["end_month"], row["end_year"]],
         })
-    education = [dict(fact, **fact["presentations"][language])
-                 for fact in profile["canonical_education"] if fact["ats_visible"]]
+    education = []
+    for fact in profile["canonical_education"]:
+        if not fact["ats_visible"]:
+            continue
+        presentation = fact["presentations"][language]
+        if presentation["source_cv_sha256"] != document["sha256"]:
+            raise ValueError("candidate_education_source_changed")
+        education.append(dict(fact, **presentation))
     return {"experience": records, "education": education,
             "interests": profile["interests"][language], "document": document}
 
@@ -80,12 +86,15 @@ def validate_sources(root: Path) -> dict:
     if (len(keys) != len(set(keys)) or any(row["schema_version"] != VERSION
             or row["user_validated"] != "true" for row in rows)):
         raise ValueError("reusable_answer_schema_or_validation_changed")
+    answers = {(row["normalized_question_key"], row["scope"]): row["answer"] for row in rows}
+    ece_dates = tuple(answers.get((f"education.ece_{key}", "all_application_forms"))
+                      for key in ("start", "end"))
     for projection in projections.values():
         if [row["institution"] for row in projection["education"]] != ["ECE Paris"]:
             raise ValueError("candidate_education_visibility_changed")
-        if (projection["education"][0]["start"] != "2022-09"
-                or projection["education"][0]["end"] != "2025-06"):
-            raise ValueError("candidate_education_dates_changed")
+        school = projection["education"][0]
+        if (school["start"], school["end"]) != ece_dates:
+            raise ValueError("candidate_education_dates_conflict")
     return {"languages": len(projections), "experience_records": 4,
             "education_records_per_language": 1, "reusable_answers": len(rows)}
 
