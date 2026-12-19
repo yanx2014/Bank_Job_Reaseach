@@ -11,7 +11,7 @@ Chaque ligne représente un contact distinct. L’analyse reste individuelle, m�
 | Équipe ou périmètre | Équipe, direction ou programme vérifié. |
 | Fonction ciblée | Poste que Yann recherche dans cette équipe, pas le poste du destinataire. |
 | Domaine ciblé | Domaine naturel utilisé dans le deuxième paragraphe. |
-| Variante CV | Une des cinq clés définies dans `config/cv_variants.json`. |
+| CV canonique | CV français ou anglais déterminé uniquement par la langue. Pour cette campagne en français : `CV_Yann-Emmanuel_BROU.pdf`. |
 | Fait groupe vérifié | Information utile sur le groupe ou l’entité. |
 | Fait profil vérifié | Élément public et factuel sur l’activité du contact. |
 | Enjeu concret vérifié | Problème ou responsabilité lié à l’activité, sans supposition présentée comme un fait. |
@@ -32,6 +32,7 @@ Chaque ligne représente un contact distinct. L’analyse reste individuelle, m�
 
 ## Règles du message
 
+- Le texte validé de `templates/message_motivation.md` reste inchangé.
 - Le template unique est `templates/message_motivation.md` et contient
   exclusivement les placeholders `[variable1]` à `[variable6]`.
 - Candidature spontanée : objet `Candidature spontanée – [variable1] – Yann-Emmanuel BROU`.
@@ -48,7 +49,7 @@ Chaque ligne représente un contact distinct. L’analyse reste individuelle, m�
 - Troisième paragraphe : invitation courte à un échange.
 - Aucun compliment générique, aucune expérience inventée et aucune variable non résolue.
 - Le CTA demande un échange de quinze minutes, sans exiger une réponse ni présumer un recrutement.
-- Le CV choisi doit correspondre aux missions recherchées dans l’équipe.
+- Le CV ne varie pas selon les missions recherchées. Seul le CV canonique correspondant à la langue peut être joint.
 - La génération d’un brouillon et l’autorisation d’envoi sont deux contrôles distincts.
 - Une ligne de contact ne prouve pas l'existence d'une offre active ; le champ `Motif fallback` le rappelle explicitement.
 

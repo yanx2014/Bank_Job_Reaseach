@@ -7,6 +7,11 @@ on:
       - "tests/**"
       - "schemas/**"
       - "config/eligibility_policy.json"
+      - "recherche_emploi/cv/**"
+      - "recherche_emploi/config/cv_variants.json"
+      - "recherche_emploi/scripts/select_cv_variant.py"
+      - "scripts/build_all_personalization.py"
+      - "scripts/generate_motivation_messages.py"
       - "config/browser_policy.json"
       - "config/auth_policy.json"
       - "apps/mcp_server/**"
@@ -19,6 +24,11 @@ on:
       - "tests/**"
       - "schemas/**"
       - "config/eligibility_policy.json"
+      - "recherche_emploi/cv/**"
+      - "recherche_emploi/config/cv_variants.json"
+      - "recherche_emploi/scripts/select_cv_variant.py"
+      - "scripts/build_all_personalization.py"
+      - "scripts/generate_motivation_messages.py"
       - "config/browser_policy.json"
       - "config/auth_policy.json"
       - "apps/mcp_server/**"
@@ -36,8 +46,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install CV validation dependency
+        run: python -m pip install -e ".[cv]"
       - name: Compile
-        run: python -m compileall -q src tests
+        run: python -m compileall -q src tests recherche_emploi/cv/source recherche_emploi/scripts scripts
       - name: Validate policy and schema JSON
         run: |
           python -m json.tool config/eligibility_policy.json >/dev/null

@@ -47,3 +47,7 @@ La campagne de prospection conserve séparément ses contacts, messages email/Li
 7. `regles/METHODE_FRANCE_TRAVAIL.md`
 
 En cas de contradiction, l'instruction explicite la plus récente de Yann-Emmanuel BROU prime, puis la règle propre au canal concerné. Les anciens modèles déplacés dans `modeles/archive/` sont conservés uniquement comme historique et ne doivent pas piloter une nouvelle rédaction.
+
+## Construction des CV canoniques
+
+Les sources LaTeX se trouvent dans `cv/source/`. Exécuter `python cv/source/build_canonical_cvs.py` pour reconstruire les deux PDF. L'ancien script `generate_cv_variants.py` reste uniquement comme point d'entrée compatible et appelle ce générateur canonique.

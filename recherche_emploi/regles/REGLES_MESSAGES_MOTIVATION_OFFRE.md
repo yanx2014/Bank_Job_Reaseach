@@ -82,3 +82,7 @@ Ne pas réintroduire ce contenu supprimé en l'intégrant artificiellement dans 
 - aucune confusion avec le message de prospection ;
 - cohérence avec le CV et, lorsqu'elle existe, la lettre ;
 - orthographe vérifiée.
+
+## Barrière de visibilité CV
+
+Une preuve utilisée automatiquement doit apparaître dans le CV canonique ou dans la partie « visible sur le CV » de la base de connaissances. Un fait historique absent du CV ne peut être ajouté qu'après validation explicite de Yann pour la candidature concernée.
