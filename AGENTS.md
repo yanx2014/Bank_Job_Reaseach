@@ -1,32 +1,31 @@
-# Provisional repository instructions
+# Repository instructions
 
 ## Status and scope
 
-This root file is a temporary guardrail while Phase 5 is completed and accepted.
-It applies to the entire repository. Do not expand it into the final multi-file
-instruction hierarchy until the missing conversation context has been reconciled.
-
-These instructions guide repository work. Runtime behavior must remain enforced
-by code, versioned policy/configuration files, state transitions, and tests.
+The approved programme is defined in docs/PRODUCTION_ROADMAP.md. Apply these
+instructions throughout the repository and enforce runtime behavior with code,
+versioned contracts, state transitions and executable tests.
 
 ## Current priority
 
-Finish and accept Phase 5 before starting a later phase or performing repository
-cleanup. The current controlled pilot is the CDPQ Workday flow for requisition
-`R04871`.
+Follow the phase order and acceptance gates in the production roadmap.
+The previous ATS Phase 5 has a confirmed CDPQ Workday submission (R04871) and
+post-application capture; other live ATS acceptance gates remain open.
+Do not start a live application during a repository-only update.
 
-The CDPQ submission and post-application capture are confirmed. The approved
-current work is the candidate-source and workflow reconciliation documented in
-`docs/CANDIDATE_UPDATE_2026-10-09.md`. It includes the validated FR/EN PDFs,
-bilingual ATS projection, evidence selection, and private CSV relocation.
-Do not launch a live application as part of this repository update.
+Use the current AI engineering search policy in
+recherche_emploi/config/linkedin_search_criteria.yaml and the generated
+docs/JOB_SEARCH_STRATEGY.md. Candidate-source precedence is latest explicit user
+validation, canonical validated document, then LinkedIn comparison. Use
+scripts/candidate_sources.py before filling and scripts/select_cover_letter_evidence.py
+for claims. Confirmed applications require common post-application capture;
+pending sync never authorizes another submit.
 
-Candidate-source precedence is latest explicit user validation, canonical
-GitHub document, then LinkedIn comparison. Historical narratives cannot override
-validated policy. Use `scripts/candidate_sources.py` before form filling and
-`scripts/select_cover_letter_evidence.py` for candidate claims in letters.
-Confirmed applications require the common post-application capture and verified
-GitHub sync for every channel. A pending sync never authorizes another submit.
+The repository is public. New personal answers, account/session material,
+mail bodies and generated applicant artifacts must remain in approved private
+local storage. Existing tracked historical artifacts and application history
+are preserved during Phase 0. Phase 1/2 must migrate private answer sources
+and adjust the capture projection before live automated application use.
 
 ## Authority and conflict handling
 
@@ -71,8 +70,7 @@ report the conflict. Never silently choose a convenient interpretation.
   secret-free evidence afterward.
 - Respect each gate's tunnel requirement. Do not assume the MCP tunnel should be
   running or stopped.
-- Never merge Phase 5 until all defined acceptance gates pass and the user
-  explicitly approves the merge.
+- Each programme phase requires independently reviewed plan and completion, focused and full regression checks, CI, scoped commit, push and reviewed pull request. Preserve the legacy live ATS acceptance requirements.
 
 ## Change discipline
 
@@ -83,5 +81,4 @@ report the conflict. Never silently choose a convenient interpretation.
 - Make the smallest change that satisfies the current gate.
 - Add a regression test for every corrected failure mode.
 - Keep safe audit records free of secret values and sensitive URLs.
-- Do not delete or archive repository content during Phase 5 unless the user
-  separately approves a reviewed inventory.
+- Preserve historical records and acceptance reports; do not delete or archive them without an approved reviewed scope.

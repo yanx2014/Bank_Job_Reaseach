@@ -32,6 +32,10 @@ def render(root: Path = ROOT) -> str:
     level = scalar(r'^    fr: (.+)$', section("search").split("  experience_level:\n", 1)[1])
     job_types = re.findall(r'^      fr: "(.+)"$', section("search").split("  job_types:\n", 1)[1], re.M)
     salary = scalar(r'^  minimum_annual_base_salary_usd: (\d+)$', section("search"))
+    unknown_salary_action = scalar(r'^  salary_unknown_action: (.+)$', section("search"))
+    salary_range_basis = scalar(r'^  salary_range_basis: (.+)$', section("search"))
+    if salary_range_basis != "maximum" or unknown_salary_action != "PASS":
+        raise ValueError("unsupported_salary_policy")
     markets = re.findall(r'^    ui_label: "(.+)"$', section("markets"), re.M)
     boundaries = re.findall(r'^    - "(.+)"$', section("exact_results_boundary").split("  english_meaning:", 1)[0], re.M)
     qualification = section("qualification")
@@ -49,7 +53,10 @@ def render(root: Path = ROOT) -> str:
              "## Requête et filtres", "", f"Requête exacte : {query}", "",
              f"Publication : {date}. Niveau : {level}. Types : {' et '.join(job_types)}.",
              "Entreprise : toute taille et tout secteur pertinent ; en France, entreprises technologiques américaines.",
-             f"Salaire de base annuel minimum : {int(salary):,} USD ou équivalent ; salaire inconnu = SALARY_TO_VERIFY.",
+             f"Salaire de base annuel minimum : {int(salary):,} USD ou équivalent.",
+             "Critère salarial PASS si le salaire ou le maximum de la fourchette atteint le seuil, "
+             f"ou si le salaire est non communiqué ({unknown_salary_action}).",
+             "Critère salarial FAIL si le salaire ou le maximum de la fourchette est inférieur au seuil.",
              "Télétravail, hybride ou sur site ; vérifier le lieu réel du travail et les exigences d'autorisation.",
              "Recherche quotidienne : LinkedIn, Indeed, sites carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail.",
              "Easy Apply et candidature classique utilisent ces mêmes filtres ; seul le filtre",

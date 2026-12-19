@@ -1,4 +1,4 @@
-version: 8
+version: 9
 updated_at: "2026-12-19"
 owner: "Yann-Emmanuel BROU"
 scope: "linkedin_job_search_and_application_tracking"
@@ -34,8 +34,9 @@ search:
   work_arrangements: ["remote", "hybrid", "on_site"]
   industries: "all_relevant"
   minimum_annual_base_salary_usd: 120000
-  salary_unknown_action: "SALARY_TO_VERIFY"
-  salary_rule: "Apply USD equivalent in both countries; reject disclosed maximum below threshold; verify ranges crossing threshold; record conversion source and date."
+  salary_unknown_action: "PASS"
+  salary_range_basis: "maximum"
+  salary_rule: "Apply USD equivalent in both countries; pass when the disclosed base salary or range maximum meets or exceeds the threshold, or when salary is undisclosed; reject disclosed amounts or range maxima below threshold; record conversion source and date."
   employer_rules:
     US: "any relevant employer"
     FR: "American technology companies"
@@ -113,7 +114,7 @@ qualification:
     - "target_job_family"
     - "france_american_technology_company"
     - "work_arrangement_and_location_verified"
-    - "salary_minimum_or_salary_to_verify"
+    - "salary_minimum_or_undisclosed"
     - "mandatory_experience_at_most_3_years"
     - "not_internship_or_apprenticeship"
     - "minimum_two_verified_skills"

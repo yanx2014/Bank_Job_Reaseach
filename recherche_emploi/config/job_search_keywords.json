@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated_at": "2026-12-19",
   "scope": {
     "target_roles": [
@@ -27,7 +27,8 @@
     },
     "employment_type": "full_time",
     "minimum_annual_base_salary_usd": 120000,
-    "salary_unknown": "salary_to_verify",
+    "salary_unknown": "pass",
+    "salary_range_basis": "maximum",
     "maximum_posting_age_days": 30
   },
   "priority_roles": [

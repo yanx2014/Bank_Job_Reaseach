@@ -10,7 +10,7 @@ Validation : 19 décembre 2026.
 - **Expérience** : début de carrière, 0 à 3 ans ; vérifier les exigences obligatoires avec l'expérience pertinente démontrée. Chercher aussi sans filtre de niveau si le classement est incomplet.
 - **Contrat** : temps plein ; exclure les stages, alternances, temps partiels et offres de prestation indépendante.
 - **Publication** : 30 derniers jours ; vérifier la date officielle.
-- **Salaire annuel de base** : minimum 120 000 USD ou équivalent en France. Si le maximum publié est inférieur, écarter. Si la fourchette traverse le seuil ou le salaire manque, conserver séparément sous SALARY_TO_VERIFY. Consigner devise, taux/date/source de conversion, base/hors bonus/actionnariat.
+- **Salaire annuel de base** : minimum 120 000 USD ou équivalent en France. Le critère salarial est PASS si le salaire de base publié ou le maximum de la fourchette atteint ou dépasse le seuil, ou si le salaire n’est pas communiqué. Il est FAIL si le salaire de base publié ou le maximum de la fourchette est inférieur au seuil. Consigner devise, taux/date/source de conversion, base/hors bonus/actionnariat.
 - Toute taille d'entreprise et tout secteur pertinent ; aucun filtre bancaire ni exclusion générale du conseil.
 
 ## Découverte quotidienne
@@ -19,7 +19,7 @@ Rechercher pays par pays et intitulé par intitulé : LinkedIn (filtres natifs),
 
 ## Qualification
 
-Les contrôles objectifs restent obligatoires : annonce active, périmètre ci-dessus, absence de doublon, deux compétences explicitement démontrées, expérience et langue obligatoires, autorisation/sponsoring compatible, limite de deux candidatures confirmées par entité juridique. Les inconnues doivent être signalées ; aucune autorisation de travail ne se déduit d'une possibilité de déménagement. Une offre américaine à distance depuis la France exige confirmation du droit de travailler depuis la France et des conditions d'emploi ; ne pas supposer que "remote US" le permet. Les offres à salaire inconnu sont à vérifier et restent visibles.
+Les contrôles objectifs restent obligatoires : annonce active, périmètre ci-dessus, absence de doublon, deux compétences explicitement démontrées, expérience et langue obligatoires, autorisation/sponsoring compatible, limite de deux candidatures confirmées par entité juridique. Les inconnues doivent être signalées ; aucune autorisation de travail ne se déduit d'une possibilité de déménagement. Une offre américaine à distance depuis la France exige confirmation du droit de travailler depuis la France et des conditions d'emploi ; ne pas supposer que "remote US" le permet. Les offres à salaire non communiqué passent le critère salarial.
 
 Pour LinkedIn, faible compatibilité explicite = rejet ; moyenne, élevée ou absente = qualification complète, sans score inventé. Aucune candidature automatique pendant la recherche quotidienne.
 

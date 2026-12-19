@@ -32,7 +32,7 @@ Applications are never submitted or replied to by this workflow.
    `python -m scripts.mailbox_tracking sync`. The command commits only
    `data/job_tracking/mailbox_tracking.json`, `applications.csv` and
    `application_events.csv` in the same directory and push to the approved
-   private branch. If the remote moved, fetch and reconcile without overwriting
+   metadata-only branch (the repository is public). If the remote moved, fetch and reconcile without overwriting
    unrelated changes. Verify the remote commit; retain pending local changes if
    sync fails. Never commit the temporary batch or other local modifications.
 

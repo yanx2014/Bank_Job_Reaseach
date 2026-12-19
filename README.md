@@ -62,3 +62,18 @@ The [mailbox tracking workflow](https://github.com/yanx2014/Bank_Job_Reaseach/bl
 Direct email and LinkedIn outreach use the campaign's approved personalisation, templates, follow-ups, quotas and logs. The [outreach message template](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/templates/message_motivation.md) governs that channel. Recruiter invitations follow the configured identity, timing and duplicate checks after confirmed applications.
 
 Store credentials in 1Password and keep private verification and session material in the designated local storage.
+
+## Autonomous application programme
+
+The [production roadmap](docs/PRODUCTION_ROADMAP.md) defines the approved
+implementation order, capability inventory and QA gates. The system will use
+two specialized search and evaluation subagents, a ranked queue, private
+candidate memory, an unanswered-question registry, persistent authorized
+connections and a ten-application assisted Playwright pilot.
+
+The confirmed CDPQ Workday application and its capture establish a successful
+live pilot. Further ATS integration and non-interactive end-to-end acceptance
+remain planned. The repository is public; new personal answers, application
+artifacts and sessions belong in private local storage. Existing reference
+document paths and historical records remain available during baseline
+reconciliation.

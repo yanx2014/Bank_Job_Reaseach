@@ -1,5 +1,7 @@
 # Registres de veille et file de candidatures
 
+Ce dossier est une vue historique de compatibilité. Le contrat actuel normalisé est `config/job_tracking_contract.json`; `data/job_tracking/applications.csv` utilise `ELIGIBLE_QUEUED` pour les offres en attente.
+
 ## Fichiers
 
 - `offres_analysees.csv` : journal chronologique des offres détectées et de leur verdict selon les cinq portes de qualification.
@@ -23,6 +25,6 @@ Une offre ne doit apparaître qu’une fois dans `offres_a_postuler.csv`. Une no
 
 ## Dérogations
 
-Une instruction explicite de Yann peut placer une offre rejetée par les portes de qualification dans la file. L’historique d’analyse ne doit pas être réécrit. La colonne `qualification_status` utilise alors `USER_OVERRIDE_AFTER_G5_REJECTION`, et les écarts obligatoires restent visibles dans `qualification_context`.
+L'ancien mécanisme de dérogation est conservé comme historique. Une candidature nouvelle doit satisfaire la politique courante; un changement explicite de politique exige une nouvelle évaluation. L’historique d’analyse ne doit pas être réécrit. La colonne `qualification_status` utilise alors `USER_OVERRIDE_AFTER_G5_REJECTION`, et les écarts obligatoires restent visibles dans `qualification_context`.
 
-Aucune présence dans cette file n’autorise une soumission automatique. Le CV et la lettre doivent suivre les règles de `docs/candidature_workflow/`, puis la candidature doit être validée avant envoi.
+Aucune présence dans cette file n’autorise une soumission automatique. Le CV et la lettre doivent suivre les règles canoniques actuelles, puis la candidature doit bénéficier de l'autorisation applicable avant envoi.

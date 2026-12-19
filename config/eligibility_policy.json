@@ -302,7 +302,8 @@
     },
     "employment_type": "full_time",
     "minimum_annual_base_salary_usd": 120000,
-    "salary_unknown": "salary_to_verify",
+    "salary_unknown": "pass",
+    "salary_range_basis": "maximum",
     "maximum_posting_age_days": 30
   }
 }
