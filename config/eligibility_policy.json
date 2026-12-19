@@ -1,66 +1,249 @@
 {
   "schema_version": "1.0.0",
   "source_policy": "config/JOB_QUALIFICATION_POLICY.md",
-  "maximum_posting_age_days": 7,
+  "maximum_posting_age_days": 30,
   "target_countries": {
-    "FR": ["France"],
-    "GB": ["United Kingdom", "UK", "Royaume-Uni"],
-    "US": ["United States", "USA", "États-Unis"],
-    "LU": ["Luxembourg"],
-    "CH": ["Switzerland", "Suisse"]
+    "US": [
+      "United States",
+      "USA",
+      "États-Unis"
+    ],
+    "FR": [
+      "France"
+    ]
   },
-  "allowed_contract_types": ["full_time", "full-time", "contract", "cdi", "cdd"],
+  "allowed_contract_types": [
+    "full_time",
+    "full-time",
+    "cdi",
+    "cdd"
+  ],
   "internship_terms": [
     "internship",
     "intern",
     "stage",
     "stagiaire",
     "placement year",
-    "industrial placement"
+    "industrial placement",
+    "apprenticeship",
+    "alternance",
+    "apprenti"
   ],
   "minimum_skill_matches": 2,
   "verified_skills": {
-    "OpenAI Agents SDK": ["openai agents sdk", "agents sdk"],
-    "ChatGPT": ["chatgpt"],
-    "Codex": ["codex"],
-    "AI agents": ["ai agent", "ai agents", "agentic workflow", "agentic workflows"],
-    "Handoffs": ["handoff", "handoffs"],
-    "MCP servers": ["mcp", "model context protocol"],
-    "Context and memory management": ["context management", "memory management", "agent memory"],
-    "RAG": ["rag", "retrieval augmented generation", "retrieval-augmented generation"],
-    "OCR": ["ocr", "optical character recognition"],
-    "Python": ["python"],
-    "SQL": ["sql"],
-    "Power BI": ["power bi", "powerbi"],
-    "DAX": ["dax"],
-    "Power Query": ["power query"],
-    "Excel": ["excel", "microsoft excel"],
-    "VBA": ["vba", "visual basic for applications"],
-    "Table joins": ["table join", "table joins", "joining tables"],
-    "Power Automate": ["power automate"],
-    "Power Apps": ["power apps", "powerapps"],
-    "SharePoint": ["sharepoint"],
-    "Linux": ["linux", "scheduled linux tasks"],
-    "requirements gathering": ["requirements gathering", "business requirements"],
-    "process analysis": ["process analysis", "business process analysis"],
-    "reporting": ["reporting", "management reporting"],
-    "Full-stack development": ["full-stack", "full stack"],
-    "Database management": ["database management", "database administration", "user privileges", "database transactions"],
-    "SAP": ["sap", "sap transaction", "sap transactions"],
-    "workflow improvement": ["workflow improvement", "process improvement", "automation", "workflow automation", "process automation"],
-    "Agent tools": ["agent tools", "tool calling", "function calling"],
-    "Data integration": ["data integration", "integrating data"],
-    "B2B prospecting": ["b2b prospecting", "prospection b2b"],
-    "prospect qualification": ["prospect qualification", "qualification de prospects"],
-    "message personalisation": ["message personalisation", "message personalization", "personnalisation des messages"]
+    "OpenAI Agents SDK": [
+      "openai agents sdk",
+      "agents sdk"
+    ],
+    "ChatGPT": [
+      "chatgpt"
+    ],
+    "Codex": [
+      "codex"
+    ],
+    "AI agents": [
+      "ai agent",
+      "ai agents",
+      "agentic workflow",
+      "agentic workflows"
+    ],
+    "Handoffs": [
+      "handoff",
+      "handoffs"
+    ],
+    "MCP servers": [
+      "mcp",
+      "model context protocol"
+    ],
+    "Context and memory management": [
+      "context management",
+      "memory management",
+      "agent memory"
+    ],
+    "RAG": [
+      "rag",
+      "retrieval augmented generation",
+      "retrieval-augmented generation"
+    ],
+    "OCR": [
+      "ocr",
+      "optical character recognition"
+    ],
+    "Python": [
+      "python"
+    ],
+    "SQL": [
+      "sql"
+    ],
+    "Power BI": [
+      "power bi",
+      "powerbi"
+    ],
+    "DAX": [
+      "dax"
+    ],
+    "Power Query": [
+      "power query"
+    ],
+    "Excel": [
+      "excel",
+      "microsoft excel"
+    ],
+    "VBA": [
+      "vba",
+      "visual basic for applications"
+    ],
+    "Table joins": [
+      "table join",
+      "table joins",
+      "joining tables"
+    ],
+    "Power Automate": [
+      "power automate"
+    ],
+    "Power Apps": [
+      "power apps",
+      "powerapps"
+    ],
+    "SharePoint": [
+      "sharepoint"
+    ],
+    "Linux": [
+      "linux",
+      "scheduled linux tasks"
+    ],
+    "requirements gathering": [
+      "requirements gathering",
+      "business requirements"
+    ],
+    "process analysis": [
+      "process analysis",
+      "business process analysis"
+    ],
+    "reporting": [
+      "reporting",
+      "management reporting"
+    ],
+    "Full-stack development": [
+      "full-stack",
+      "full stack"
+    ],
+    "Database management": [
+      "database management",
+      "database administration",
+      "user privileges",
+      "database transactions"
+    ],
+    "SAP": [
+      "sap",
+      "sap transaction",
+      "sap transactions"
+    ],
+    "workflow improvement": [
+      "workflow improvement",
+      "process improvement",
+      "automation",
+      "workflow automation",
+      "process automation"
+    ],
+    "Agent tools": [
+      "agent tools",
+      "tool calling",
+      "function calling"
+    ],
+    "Data integration": [
+      "data integration",
+      "integrating data"
+    ],
+    "B2B prospecting": [
+      "b2b prospecting",
+      "prospection b2b"
+    ],
+    "prospect qualification": [
+      "prospect qualification",
+      "qualification de prospects"
+    ],
+    "message personalisation": [
+      "message personalisation",
+      "message personalization",
+      "personnalisation des messages"
+    ],
+    "LangGraph": [
+      "langgraph"
+    ],
+    "Mistral SDK": [
+      "mistral sdk",
+      "mistral api"
+    ],
+    "Langfuse": [
+      "langfuse"
+    ],
+    "agent evaluation": [
+      "agent evaluation",
+      "llm evaluation"
+    ],
+    "Docker": [
+      "docker"
+    ],
+    "Git": [
+      "git",
+      "github"
+    ],
+    "REST APIs": [
+      "rest api",
+      "rest apis"
+    ],
+    "CI/CD": [
+      "ci/cd",
+      "continuous integration"
+    ],
+    "Claude Code": [
+      "claude code"
+    ],
+    "Claude 3 Haiku": [
+      "claude 3 haiku"
+    ],
+    "LiteLLM": [
+      "litellm"
+    ],
+    "FAISS": [
+      "faiss"
+    ],
+    "Cohere embeddings": [
+      "cohere embeddings"
+    ],
+    "Vapi": [
+      "vapi"
+    ],
+    "CRM integration": [
+      "crm integration"
+    ],
+    "data structures and algorithms": [
+      "data structures",
+      "algorithms"
+    ],
+    "testing": [
+      "testing",
+      "software testing"
+    ],
+    "user documentation": [
+      "user documentation"
+    ]
   },
   "verified_languages": {
     "French": "native",
     "English": "B2"
   },
   "language_aliases": {
-    "French": ["français", "francais", "fr"],
-    "English": ["anglais", "en"]
+    "French": [
+      "français",
+      "francais",
+      "fr"
+    ],
+    "English": [
+      "anglais",
+      "en"
+    ]
   },
   "work_authorization": {
     "FR": {
@@ -92,6 +275,34 @@
   "cv_by_language": {
     "fr": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
     "en": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf"
+  },
+  "search_preferences": {
+    "target_roles": [
+      "Forward Deployed Engineer",
+      "Applied AI Engineer",
+      "Software Engineer"
+    ],
+    "countries": [
+      "US",
+      "FR"
+    ],
+    "france_employers": "American technology companies",
+    "work_arrangements": [
+      "remote",
+      "hybrid",
+      "on_site"
+    ],
+    "relocation": [
+      "FR",
+      "US"
+    ],
+    "experience_years": {
+      "minimum": 0,
+      "maximum": 3
+    },
+    "employment_type": "full_time",
+    "minimum_annual_base_salary_usd": 120000,
+    "salary_unknown": "salary_to_verify",
+    "maximum_posting_age_days": 30
   }
 }
-

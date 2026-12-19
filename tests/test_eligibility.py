@@ -119,7 +119,7 @@ class EligibilityTests(unittest.TestCase):
         self.assertEqual(self.evaluate(self.posting()).status, EligibilityStatus.ELIGIBLE)
 
     def test_old_posting_is_rejected(self) -> None:
-        decision = self.evaluate(self.posting(posting_date=date(2026, 9, 1)))
+        decision = self.evaluate(self.posting(posting_date=date(2026, 8, 22)))
         self.assertEqual(decision.status, EligibilityStatus.INELIGIBLE)
 
     def test_uk_offer_fails_when_sponsorship_is_ruled_out(self) -> None:
@@ -131,13 +131,16 @@ class EligibilityTests(unittest.TestCase):
             )
         )
         self.assertEqual(decision.status, EligibilityStatus.INELIGIBLE)
-        self.assertEqual(decision.sponsorship_required, "yes")
+        self.assertEqual(decision.sponsorship_required, "unknown")
 
-    def test_uk_offer_can_pass_when_sponsorship_is_not_ruled_out(self) -> None:
+    def test_uk_offer_remains_outside_target_countries(self) -> None:
         offer = replace(self.posting().offer, country="United Kingdom")
         decision = self.evaluate(self.posting(offer=offer))
-        self.assertEqual(decision.status, EligibilityStatus.ELIGIBLE)
-        self.assertIn("employer sponsorship availability is not confirmed", decision.warnings)
+        self.assertEqual(decision.status, EligibilityStatus.INELIGIBLE)
+
+    def test_30_day_full_time_scope(self) -> None:
+        self.assertEqual(self.evaluate(self.posting(posting_date=date(2026, 8, 23))).status, EligibilityStatus.ELIGIBLE)
+        self.assertEqual(self.evaluate(self.posting(contract_type="contract")).status, EligibilityStatus.INELIGIBLE)
 
     def test_us_offer_needs_review_until_status_is_verified(self) -> None:
         offer = replace(self.posting().offer, country="United States")

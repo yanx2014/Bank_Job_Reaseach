@@ -1,26 +1,27 @@
 # Stratégie de recherche active
 
-Référence générée depuis `recherche_emploi/config/linkedin_search_criteria.yaml` (version 7).
-Empreinte du texte source : `49b422483711d65950f8f14e190c1ab5d19a9a74d34608d8df6888f836a14afe`.
+Référence générée depuis `recherche_emploi/config/linkedin_search_criteria.yaml` (version 8).
+Empreinte du texte source : `40d6a0654fa40dfcf5065cb18aa673c64e41a9e307f3cde288b1a6fbe77e652c`.
 
 Ne pas modifier ce document directement. Modifier la politique validée puis
 exécuter `python scripts/job_search_policy.py --write`.
 
 ## Requête et filtres
 
-Requête exacte : analyst secteur services bancaires banque d'investissement services financiers entreprises de 501 employés ou plus
+Requête exacte : Forward Deployed Engineer OR Applied AI Engineer OR Software Engineer
 
-Publication : Le mois passé. Niveau : Premier emploi. Types : Temps plein et Contrat.
-Entreprise : au moins 501 employés ; taille inconnue = vérification requise.
+Publication : Le mois passé. Niveau : Premier emploi et profils avec 0–3 ans. Types : Temps plein.
+Entreprise : toute taille et tout secteur pertinent ; en France, entreprises technologiques américaines.
+Salaire de base annuel minimum : 120,000 USD ou équivalent ; salaire inconnu = SALARY_TO_VERIFY.
+Télétravail, hybride ou sur site ; vérifier le lieu réel du travail et les exigences d'autorisation.
+Recherche quotidienne : LinkedIn, Indeed, sites carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail.
 Easy Apply et candidature classique utilisent ces mêmes filtres ; seul le filtre
 Candidature simplifiée distingue les deux modes.
 
 ## Ordre des marchés
 
-1. New York
-2. London
-3. Switzerland
-4. Île-de-France
+1. United States
+2. France
 
 Terminer les résultats exacts pertinents du marché avant de passer au suivant.
 
@@ -41,9 +42,12 @@ Compatibilité moyenne, élevée ou absente : qualification complète, sans nive
 - `exact_result_segment`
 - `target_market`
 - `past_month`
-- `full_time_or_contract`
-- `company_size_minimum_501`
-- `not_consulting_or_technology_services`
+- `full_time`
+- `target_job_family`
+- `france_american_technology_company`
+- `work_arrangement_and_location_verified`
+- `salary_minimum_or_salary_to_verify`
+- `mandatory_experience_at_most_3_years`
 - `not_internship_or_apprenticeship`
 - `minimum_two_verified_skills`
 - `mandatory_experience`

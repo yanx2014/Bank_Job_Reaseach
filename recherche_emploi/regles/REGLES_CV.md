@@ -1,6 +1,6 @@
 # Règles canoniques — CV français et Resume anglais
 
-Dernière mise à jour le 14 novembre 2026
+Dernière mise à jour le 19 décembre 2026
 Propriétaire : Yann-Emmanuel BROU
 
 ## Références actives
@@ -15,8 +15,9 @@ La langue originale de l'offre contrôle la sélection du CV et de tous les autr
 ## Source de vérité validée
 
 Ordre d'autorité : validation explicite récente de Yann, PDF canonique GitHub,
-puis comparaison LinkedIn. Le CV transmis par Yann le 14 novembre 2026
-sert de référence française et de source pour le Resume anglais.
+puis comparaison LinkedIn. Le Resume anglais transmis par Yann le 19 décembre
+2026 est la référence anglaise ; le CV français traduit et approuvé le même
+jour est la référence française.
 Comparer leur SHA-256 au manifeste validé avant toute pièce jointe. LinkedIn
 ne remplace jamais automatiquement le canonique ; un écart exige une revue.
 La langue originale de l'offre sélectionne le CV français ou le Resume anglais.

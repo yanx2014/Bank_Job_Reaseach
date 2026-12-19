@@ -31,14 +31,14 @@ def render(root: Path = ROOT) -> str:
     date = scalar(r'^    fr: (.+)$', section("search").split("  date_posted:\n", 1)[1])
     level = scalar(r'^    fr: (.+)$', section("search").split("  experience_level:\n", 1)[1])
     job_types = re.findall(r'^      fr: "(.+)"$', section("search").split("  job_types:\n", 1)[1], re.M)
-    minimum = scalar(r'^    minimum_employees: (\d+)$', section("search"))
+    salary = scalar(r'^  minimum_annual_base_salary_usd: (\d+)$', section("search"))
     markets = re.findall(r'^    ui_label: "(.+)"$', section("markets"), re.M)
     boundaries = re.findall(r'^    - "(.+)"$', section("exact_results_boundary").split("  english_meaning:", 1)[0], re.M)
     qualification = section("qualification")
     gates = re.findall(r'^    - "(.+)"$', qualification, re.M)
     skill_minimum = scalar(r'^  minimum_explicit_skill_matches: (\d+)$', qualification)
     limit = scalar(r'^  maximum_confirmed_applications_per_legal_entity: (\d+)$', qualification)
-    if len(job_types) != 2 or len(markets) != 4 or not gates or not boundaries:
+    if len(job_types) != 1 or len(markets) != 2 or not gates or not boundaries:
         raise ValueError("search_policy_shape_changed")
     digest = hashlib.sha256(source.encode("utf-8")).hexdigest()
     lines = ["# Stratégie de recherche active", "",
@@ -48,7 +48,10 @@ def render(root: Path = ROOT) -> str:
              "exécuter `python scripts/job_search_policy.py --write`.", "",
              "## Requête et filtres", "", f"Requête exacte : {query}", "",
              f"Publication : {date}. Niveau : {level}. Types : {' et '.join(job_types)}.",
-             f"Entreprise : au moins {minimum} employés ; taille inconnue = vérification requise.",
+             "Entreprise : toute taille et tout secteur pertinent ; en France, entreprises technologiques américaines.",
+             f"Salaire de base annuel minimum : {int(salary):,} USD ou équivalent ; salaire inconnu = SALARY_TO_VERIFY.",
+             "Télétravail, hybride ou sur site ; vérifier le lieu réel du travail et les exigences d'autorisation.",
+             "Recherche quotidienne : LinkedIn, Indeed, sites carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail.",
              "Easy Apply et candidature classique utilisent ces mêmes filtres ; seul le filtre",
              "Candidature simplifiée distingue les deux modes.", "",
              "## Ordre des marchés", ""]

@@ -12,7 +12,7 @@ La lettre complète le CV par une argumentation formelle. Elle ne doit ni répé
 
 - PDF uniquement pour le livrable final.
 - Une page maximum.
-- 250 à 360 mots hors coordonnées, objet et formule finale.
+- 250 à 320 mots hors coordonnées, objet et formule finale.
 - Quatre paragraphes : **Vous — Moi — Nous — Rencontre**.
 - Langue identique à celle de l'offre.
 - Formule d'appel neutre si le destinataire n'est pas vérifié.
@@ -61,7 +61,7 @@ Aucun paragraphe n'est figé à 75–85 %. Les faits restent exacts, mais l'angl
 
 ## 3. Nous — contribution
 
-Relier explicitement l'expérience aux missions et annoncer une contribution réaliste pour un profil junior : fiabiliser des données, automatiser un traitement, améliorer un reporting, analyser un processus ou faciliter la coordination métier–IT. Ne promettre aucun résultat garanti.
+Relier explicitement l'expérience aux missions et annoncer une contribution réaliste pour un profil junior : concevoir et intégrer des agents IA, automatiser un processus, évaluer leur fiabilité, développer du logiciel ou faciliter la coordination métier–IT. Ne promettre aucun résultat garanti.
 
 ## 4. Rencontre
 
@@ -101,7 +101,7 @@ Inviter directement à un entretien pour discuter des priorités de l'équipe et
 
 ## Catalogue et validation des arguments
 
-La réconciliation validée le 9 octobre 2026 fixe 250–360 mots et quatre
+La réconciliation validée le 9 octobre 2026 fixe 250–320 mots et quatre
 paragraphes Vous–Moi–Nous–Rencontre. Le catalogue bilingue
 `profile/job_application/project_story_catalog.json` fournit les `evidence_id`.
 Le sélecteur favorise les preuves directes puis les compétences transférables.
@@ -112,3 +112,7 @@ contre 5–12 minutes, hors paramétrage et supervision. Les faits historiques
 absents du CV de référence exigent l'accord explicite de Yann pour la
 candidature concernée. TKM Systems n'est pas une preuve validée.
 Le brouillon est validé par `scripts/select_cover_letter_evidence.py validate`.
+
+## Profil IA actualisé — 19 décembre 2026
+
+Le catalogue canonique `profile/job_application/project_story_catalog.json` contient les preuves bilingues pour les postes Forward Deployed Engineer, Applied AI Engineer et Software Engineer. Choisir une histoire principale et, uniquement si complémentaire, une seconde. Pour les besoins client et intégration, considérer TechNFirms et Safran ; pour agents, outils MCP, évaluation et sûreté, considérer AgentWatch et Capture the Flag en tant que projets de hackathon. Les paragraphes Moi et Nous relient la preuve à une contribution crédible ; conserver Vous consacré à l'entreprise et Rencontre bref. La certification Anthropic est une preuve de qualification. Ne jamais présenter les hackathons comme un emploi ou comme une expérience de production. Conserver les conditions des métriques et vérifier les formulations via `scripts/select_cover_letter_evidence.py`.

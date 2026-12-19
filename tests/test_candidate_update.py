@@ -76,7 +76,10 @@ class CandidateUpdateTests(unittest.TestCase):
     def test_all_story_sources_are_classified(self):
         self.assertGreaterEqual(validate_coverage(ROOT), 10)
         _, catalog, index = load_catalog(ROOT)
-        self.assertEqual(len(catalog["professional_stories"]), 12)
+        self.assertEqual(len(catalog["professional_stories"]), 17)
+        self.assertTrue(index["agentwatch_mcp_servers"]["cover_letter_eligible"])
+        self.assertFalse(index["agentwatch_mcp_servers"]["ats_form_eligible"])
+        self.assertTrue(index["technfirms_voice_assistant_crm"]["cover_letter_eligible"])
         self.assertFalse(index["ece_student_ambassador"]["cover_letter_eligible"])
         self.assertFalse(index["technfirms_ai_website_generator"]["cover_letter_eligible"])
         self.assertTrue(index["technfirms_b2b_prospecting_campaign"]["cover_letter_eligible"])
@@ -93,6 +96,14 @@ class CandidateUpdateTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "mandatory_skill_not_demonstrated"):
             select_evidence({"language": "en", "needs": [{"skill": "unverified banking system", "mandatory": True}]})
 
+    def test_new_agentwatch_evidence_is_selected(self):
+        for language in ("fr", "en"):
+            result = select_evidence({"language": language, "needs": [
+                {"skill": "MCP servers", "mandatory": True},
+                {"skill": "Langfuse", "mandatory": True}]})
+            self.assertEqual(set(result["evidence_ids"]), {"agentwatch_mcp_servers", "agentwatch_evaluation"})
+            self.assertEqual(result["word_range"], [250, 320])
+
     @staticmethod
     def draft(kind="letter", language="en"):
         _, _, index = load_catalog()
@@ -103,7 +114,7 @@ class CandidateUpdateTests(unittest.TestCase):
             paragraphs = [company + " " + (filler + " ") * 6, claim + " " + (filler + " ") * 7,
                           (filler + " ") * 6, "I would welcome an interview to discuss your team's priorities."]
         else:
-            paragraphs = [company + " " + (filler + " ") * 3, claim + " " + filler * 2,
+            paragraphs = [company + " " + (filler + " ") * 4, claim + " " + (filler + " ") * 2,
                           "I would welcome an interview to discuss your team's priorities and possible practical contributions."]
         return {"language": language, "offer_language": language, "paragraphs": paragraphs,
                 "evidence_ids": ["safran_ocr_cost_avoidance"],

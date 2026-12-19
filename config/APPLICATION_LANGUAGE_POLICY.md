@@ -18,4 +18,4 @@ The language of the original job posting controls the entire application workflo
 - English: `recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf`
 - All other resume variants are archives and are not eligible for applications.
 
-Before every LinkedIn or external ATS application, compare the canonical document for the locked offer language with the latest validated LinkedIn document for that same language. If they differ, synchronize the canonical file before continuing. Never replace a French document with an English document, or conversely.
+Before every LinkedIn or external ATS application, validate the canonical document SHA-256 against the latest explicit user-approved manifest. Compare the LinkedIn document when available; discrepancies require review and never trigger automatic replacement. Never replace a French document with an English document, or conversely.

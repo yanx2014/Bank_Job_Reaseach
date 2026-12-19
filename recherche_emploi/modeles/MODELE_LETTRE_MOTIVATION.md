@@ -16,6 +16,6 @@ Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées
 
 Yann-Emmanuel BROU
 
-La lettre finale utilise la langue de l'offre, 250–360 mots hors en-tête, objet
+La lettre finale utilise la langue de l'offre, 250–320 mots hors en-tête, objet
 et formule finale, sans placeholder. Ce modèle ne remplace ni la sélection des
 preuves ni la validation factuelle et visuelle.

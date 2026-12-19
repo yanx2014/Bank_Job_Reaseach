@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_at": "2026-11-14",
+  "reviewed_at": "2026-12-19",
   "source": "explicit_user_validation_2026-11-14",
   "answers": {
     "contact.phone_type": {
@@ -141,7 +141,7 @@
           "degree": "Diplôme d’ingénieur, systèmes d’information et cybersécurité",
           "source_location": "Paris",
           "ats_location": "Paris, France",
-          "source_cv_sha256": "ed8f83f01e8c3b214e1fb474837e7eda2ed3cfff35b2cbee7e7ad8809b21b528",
+          "source_cv_sha256": "21c48361fccec022a35b2f5866ad25596e00e0671328c205cb4836e0595e4be0",
           "transformation_rule": "append_country;month_dates_from_user_validation"
         },
         "en": {
@@ -149,7 +149,7 @@
           "degree": "Engineering Degree, Information Systems and Cybersecurity",
           "source_location": "Paris",
           "ats_location": "Paris, France",
-          "source_cv_sha256": "758939eb6f048dde9fe7d027f04460168bd7881f2d861048a7bd2c6d9526774c",
+          "source_cv_sha256": "72f3cd7ba2c11ac1b303ce51aea9a44482628c20ba9a17c22bc688d8b1fab01a",
           "transformation_rule": "append_country;month_dates_from_user_validation"
         }
       }
@@ -166,7 +166,17 @@
       "MCP servers",
       "Context and memory management",
       "OCR",
-      "RAG"
+      "RAG",
+      "Claude Code",
+      "Claude 3 Haiku",
+      "LiteLLM",
+      "Cohere embeddings",
+      "FAISS",
+      "Vapi",
+      "LangGraph",
+      "Mistral SDK",
+      "Langfuse",
+      "agent evaluation"
     ],
     "data_bi": [
       "Python",
@@ -187,12 +197,22 @@
     "business_analysis": [
       "requirements gathering",
       "process analysis",
-      "reporting"
+      "reporting",
+      "user documentation",
+      "CRM integration"
     ],
     "development": [
       "Full-stack development",
       "Database management",
-      "Data integration"
+      "Data integration",
+      "Data structures and algorithms",
+      "REST APIs",
+      "Git",
+      "GitHub",
+      "Linux",
+      "Docker",
+      "AI-assisted testing",
+      "CI/CD"
     ]
   },
   "work_authorization": {
@@ -242,19 +262,19 @@
   "validated_documents": {
     "fr": {
       "path": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
-      "sha256": "ed8f83f01e8c3b214e1fb474837e7eda2ed3cfff35b2cbee7e7ad8809b21b528",
+      "sha256": "21c48361fccec022a35b2f5866ad25596e00e0671328c205cb4836e0595e4be0",
       "language": "fr",
       "status": "user_validated",
-      "verified_at": "2026-11-14",
+      "verified_at": "2026-12-19",
       "authority": "latest_explicit_user_validation",
       "page_count": 1
     },
     "en": {
       "path": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf",
-      "sha256": "758939eb6f048dde9fe7d027f04460168bd7881f2d861048a7bd2c6d9526774c",
+      "sha256": "72f3cd7ba2c11ac1b303ce51aea9a44482628c20ba9a17c22bc688d8b1fab01a",
       "language": "en",
       "status": "user_validated",
-      "verified_at": "2026-11-14",
+      "verified_at": "2026-12-19",
       "authority": "latest_explicit_user_validation",
       "page_count": 1
     }
@@ -270,39 +290,37 @@
       "presentations": {
         "fr": {
           "language": "fr",
-          "source_value": "Conception de solutions IA pour aider les PME à accélérer leurs processus internes.\nExemple de livrable: Agent de prospection LinkedIn et e-mail — agence d’acquisition B2B\n– Conçu un agent de qualification et de personnalisation des messages, avec relances à 48 h et 96 h, suivi centralisé des échanges et prévention des doublons.\n– Résultats: 650 prospects qualifiés et contactés sur 1 000 profils analysés, avec 87 réponses en deux semaines; 37 rendez-vous qualifiés tenus dans les semaines suivantes, puis 14 contrats signés au fil des mois suivants.",
-          "cv_value": "Conception de solutions IA pour aider les PME à accélérer leurs processus internes.\nExemple de livrable: Agent de prospection LinkedIn et e-mail — agence d’acquisition B2B\n– Conçu un agent de qualification et de personnalisation des messages, avec relances à 48 h et 96 h, suivi centralisé des échanges et prévention des doublons.\n– Résultats: 650 prospects qualifiés et contactés sur 1 000 profils analysés, avec 87 réponses en deux semaines; 37 rendez-vous qualifiés tenus dans les semaines suivantes, puis 14 contrats signés au fil des mois suivants.",
-          "ats_value": "Conception de solutions IA pour aider les PME à accélérer leurs processus internes.\nExemple de livrable: Agent de prospection LinkedIn et e-mail — agence d’acquisition B2B\n– Conçu un agent de qualification et de personnalisation des messages, avec relances à 48 h et 96 h, suivi centralisé des échanges et prévention des doublons.\n– Résultats: 650 prospects qualifiés et contactés sur 1 000 profils analysés, avec 87 réponses en deux semaines; 37 rendez-vous qualifiés tenus dans les semaines suivantes, puis 14 contrats signés au fil des mois suivants.",
-          "title_full": "Fondateur | Solutions IA et automatisation",
+          "source_value": "Développé un agent de prospection pour une agence B2B. Il qualifiait les prospects, personnalisait les messages LinkedIn et e-mail, planifiait les relances à 48 h et 96 h et évitait les doublons.\nL’agence a contacté 650 prospects qualifiés sur 1 000 profils et reçu 87 réponses en deux semaines. Elle a tenu 37 rendez-vous qualifiés et signé 14 contrats dans les mois suivants.\nIntégré des assistants vocaux Vapi à un CRM pour qualifier les appelants et enregistrer leurs demandes.",
+          "cv_value": "Développé un agent de prospection pour une agence B2B. Il qualifiait les prospects, personnalisait les messages LinkedIn et e-mail, planifiait les relances à 48 h et 96 h et évitait les doublons.\nL’agence a contacté 650 prospects qualifiés sur 1 000 profils et reçu 87 réponses en deux semaines. Elle a tenu 37 rendez-vous qualifiés et signé 14 contrats dans les mois suivants.\nIntégré des assistants vocaux Vapi à un CRM pour qualifier les appelants et enregistrer leurs demandes.",
+          "ats_value": "Développé un agent de prospection pour une agence B2B. Il qualifiait les prospects, personnalisait les messages LinkedIn et e-mail, planifiait les relances à 48 h et 96 h et évitait les doublons.\nL’agence a contacté 650 prospects qualifiés sur 1 000 profils et reçu 87 réponses en deux semaines. Elle a tenu 37 rendez-vous qualifiés et signé 14 contrats dans les mois suivants.\nIntégré des assistants vocaux Vapi à un CRM pour qualifier les appelants et enregistrer leurs demandes.",
+          "title_full": "Fondateur, solutions IA et automatisation",
           "title_ats": "Fondateur",
           "source_location": "Île-de-France",
           "ats_location": "Île-de-France, France",
           "description_paragraphs": [
-            "Conception de solutions IA pour aider les PME à accélérer leurs processus internes.",
-            "Exemple de livrable: Agent de prospection LinkedIn et e-mail — agence d’acquisition B2B",
-            "– Conçu un agent de qualification et de personnalisation des messages, avec relances à 48 h et 96 h, suivi centralisé des échanges et prévention des doublons.",
-            "– Résultats: 650 prospects qualifiés et contactés sur 1 000 profils analysés, avec 87 réponses en deux semaines; 37 rendez-vous qualifiés tenus dans les semaines suivantes, puis 14 contrats signés au fil des mois suivants."
+            "Développé un agent de prospection pour une agence B2B. Il qualifiait les prospects, personnalisait les messages LinkedIn et e-mail, planifiait les relances à 48 h et 96 h et évitait les doublons.",
+            "L’agence a contacté 650 prospects qualifiés sur 1 000 profils et reçu 87 réponses en deux semaines. Elle a tenu 37 rendez-vous qualifiés et signé 14 contrats dans les mois suivants.",
+            "Intégré des assistants vocaux Vapi à un CRM pour qualifier les appelants et enregistrer leurs demandes."
           ],
           "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
-          "source_cv_sha256": "ed8f83f01e8c3b214e1fb474837e7eda2ed3cfff35b2cbee7e7ad8809b21b528"
+          "source_cv_sha256": "21c48361fccec022a35b2f5866ad25596e00e0671328c205cb4836e0595e4be0"
         },
         "en": {
           "language": "en",
-          "source_value": "Design of AI solutions to help SMEs accelerate their internal processes.\nExample deliverable: LinkedIn and email prospecting agent — B2B customer acquisition agency\n– Designed an agent to qualify prospects and personalise messages, with follow-ups at 48 and 96 hours, centralised tracking of conversations and duplicate prevention.\n– Results: 650 prospects qualified and contacted out of 1,000 profiles analysed, with 87 replies in two weeks; 37 qualified meetings held in the following weeks, then 14 contracts signed over the following months.",
-          "cv_value": "Design of AI solutions to help SMEs accelerate their internal processes.\nExample deliverable: LinkedIn and email prospecting agent — B2B customer acquisition agency\n– Designed an agent to qualify prospects and personalise messages, with follow-ups at 48 and 96 hours, centralised tracking of conversations and duplicate prevention.\n– Results: 650 prospects qualified and contacted out of 1,000 profiles analysed, with 87 replies in two weeks; 37 qualified meetings held in the following weeks, then 14 contracts signed over the following months.",
-          "ats_value": "Design of AI solutions to help SMEs accelerate their internal processes.\nExample deliverable: LinkedIn and email prospecting agent — B2B customer acquisition agency\n– Designed an agent to qualify prospects and personalise messages, with follow-ups at 48 and 96 hours, centralised tracking of conversations and duplicate prevention.\n– Results: 650 prospects qualified and contacted out of 1,000 profiles analysed, with 87 replies in two weeks; 37 qualified meetings held in the following weeks, then 14 contracts signed over the following months.",
-          "title_full": "Founder | AI Solutions and Automation",
+          "source_value": "Built a prospecting agent for a B2B agency. It qualified leads, personalized LinkedIn and email messages, scheduled follow-ups at 48 and 96 hours, and prevented duplicate outreach.\nThe agency contacted 650 qualified prospects from 1,000 profiles and received 87 replies in two weeks. It held 37 qualified meetings and signed 14 contracts over the following months.\nIntegrated Vapi voice assistants with a CRM to qualify callers and log their requests.",
+          "cv_value": "Built a prospecting agent for a B2B agency. It qualified leads, personalized LinkedIn and email messages, scheduled follow-ups at 48 and 96 hours, and prevented duplicate outreach.\nThe agency contacted 650 qualified prospects from 1,000 profiles and received 87 replies in two weeks. It held 37 qualified meetings and signed 14 contracts over the following months.\nIntegrated Vapi voice assistants with a CRM to qualify callers and log their requests.",
+          "ats_value": "Built a prospecting agent for a B2B agency. It qualified leads, personalized LinkedIn and email messages, scheduled follow-ups at 48 and 96 hours, and prevented duplicate outreach.\nThe agency contacted 650 qualified prospects from 1,000 profiles and received 87 replies in two weeks. It held 37 qualified meetings and signed 14 contracts over the following months.\nIntegrated Vapi voice assistants with a CRM to qualify callers and log their requests.",
+          "title_full": "Founder, AI Solutions & Automation",
           "title_ats": "Founder",
           "source_location": "Île-de-France",
           "ats_location": "Île-de-France, France",
           "description_paragraphs": [
-            "Design of AI solutions to help SMEs accelerate their internal processes.",
-            "Example deliverable: LinkedIn and email prospecting agent — B2B customer acquisition agency",
-            "– Designed an agent to qualify prospects and personalise messages, with follow-ups at 48 and 96 hours, centralised tracking of conversations and duplicate prevention.",
-            "– Results: 650 prospects qualified and contacted out of 1,000 profiles analysed, with 87 replies in two weeks; 37 qualified meetings held in the following weeks, then 14 contracts signed over the following months."
+            "Built a prospecting agent for a B2B agency. It qualified leads, personalized LinkedIn and email messages, scheduled follow-ups at 48 and 96 hours, and prevented duplicate outreach.",
+            "The agency contacted 650 qualified prospects from 1,000 profiles and received 87 replies in two weeks. It held 37 qualified meetings and signed 14 contracts over the following months.",
+            "Integrated Vapi voice assistants with a CRM to qualify callers and log their requests."
           ],
           "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
-          "source_cv_sha256": "758939eb6f048dde9fe7d027f04460168bd7881f2d861048a7bd2c6d9526774c"
+          "source_cv_sha256": "72f3cd7ba2c11ac1b303ce51aea9a44482628c20ba9a17c22bc688d8b1fab01a"
         }
       }
     },
@@ -316,37 +334,37 @@
       "presentations": {
         "fr": {
           "language": "fr",
-          "source_value": "– Conçu et déployé un outil OCR interne de traitement des documents commerciaux: 10 000 € de prestation externe évités.\n– Automatisé les flux de données Outlook, PDF, bases de données et SAP (Python, VBA, tâches planifiées Linux), en remplacement de traitements manuels récurrents.\n– Conçu et maintenu les tableaux de bord Power BI de la direction: suivi des impayés (créances clients), des demandes d’intervention et des réparations.",
-          "cv_value": "– Conçu et déployé un outil OCR interne de traitement des documents commerciaux: 10 000 € de prestation externe évités.\n– Automatisé les flux de données Outlook, PDF, bases de données et SAP (Python, VBA, tâches planifiées Linux), en remplacement de traitements manuels récurrents.\n– Conçu et maintenu les tableaux de bord Power BI de la direction: suivi des impayés (créances clients), des demandes d’intervention et des réparations.",
-          "ats_value": "– Conçu et déployé un outil OCR interne de traitement des documents commerciaux: 10 000 € de prestation externe évités.\n– Automatisé les flux de données Outlook, PDF, bases de données et SAP (Python, VBA, tâches planifiées Linux), en remplacement de traitements manuels récurrents.\n– Conçu et maintenu les tableaux de bord Power BI de la direction: suivi des impayés (créances clients), des demandes d’intervention et des réparations.",
+          "source_value": "Prototypé un assistant de recherche dans les manuels de réparation avec Claude 3 Haiku via LiteLLM. Les embeddings Cohere et FAISS retrouvaient les pages pertinentes avant la génération de la réponse.\nDéployé un outil OCR interne pour les documents commerciaux, évitant 10 000 € de frais de prestation devisés.\nRecueilli les besoins des équipes métier, automatisé les transferts de données entre Outlook, PDF et SAP avec Python et VBA, et rédigé des guides utilisateurs.",
+          "cv_value": "Prototypé un assistant de recherche dans les manuels de réparation avec Claude 3 Haiku via LiteLLM. Les embeddings Cohere et FAISS retrouvaient les pages pertinentes avant la génération de la réponse.\nDéployé un outil OCR interne pour les documents commerciaux, évitant 10 000 € de frais de prestation devisés.\nRecueilli les besoins des équipes métier, automatisé les transferts de données entre Outlook, PDF et SAP avec Python et VBA, et rédigé des guides utilisateurs.",
+          "ats_value": "Prototypé un assistant de recherche dans les manuels de réparation avec Claude 3 Haiku via LiteLLM. Les embeddings Cohere et FAISS retrouvaient les pages pertinentes avant la génération de la réponse.\nDéployé un outil OCR interne pour les documents commerciaux, évitant 10 000 € de frais de prestation devisés.\nRecueilli les besoins des équipes métier, automatisé les transferts de données entre Outlook, PDF et SAP avec Python et VBA, et rédigé des guides utilisateurs.",
           "title_full": "Data Analyst en alternance, direction commerciale",
           "title_ats": "Data Analyst en alternance",
           "source_location": "Colombes",
           "ats_location": "Colombes, France",
           "description_paragraphs": [
-            "– Conçu et déployé un outil OCR interne de traitement des documents commerciaux: 10 000 € de prestation externe évités.",
-            "– Automatisé les flux de données Outlook, PDF, bases de données et SAP (Python, VBA, tâches planifiées Linux), en remplacement de traitements manuels récurrents.",
-            "– Conçu et maintenu les tableaux de bord Power BI de la direction: suivi des impayés (créances clients), des demandes d’intervention et des réparations."
+            "Prototypé un assistant de recherche dans les manuels de réparation avec Claude 3 Haiku via LiteLLM. Les embeddings Cohere et FAISS retrouvaient les pages pertinentes avant la génération de la réponse.",
+            "Déployé un outil OCR interne pour les documents commerciaux, évitant 10 000 € de frais de prestation devisés.",
+            "Recueilli les besoins des équipes métier, automatisé les transferts de données entre Outlook, PDF et SAP avec Python et VBA, et rédigé des guides utilisateurs."
           ],
           "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
-          "source_cv_sha256": "ed8f83f01e8c3b214e1fb474837e7eda2ed3cfff35b2cbee7e7ad8809b21b528"
+          "source_cv_sha256": "21c48361fccec022a35b2f5866ad25596e00e0671328c205cb4836e0595e4be0"
         },
         "en": {
           "language": "en",
-          "source_value": "– Designed and deployed an internal OCR tool for processing commercial documents, avoiding EUR 10,000 in outsourced service costs.\n– Automated data flows from Outlook, PDFs, databases and SAP (Python, VBA, scheduled Linux tasks), replacing recurring manual processes.\n– Designed and maintained the division’s Power BI dashboards, tracking overdue receivables (customer accounts receivable), intervention requests and repairs.",
-          "cv_value": "– Designed and deployed an internal OCR tool for processing commercial documents, avoiding EUR 10,000 in outsourced service costs.\n– Automated data flows from Outlook, PDFs, databases and SAP (Python, VBA, scheduled Linux tasks), replacing recurring manual processes.\n– Designed and maintained the division’s Power BI dashboards, tracking overdue receivables (customer accounts receivable), intervention requests and repairs.",
-          "ats_value": "– Designed and deployed an internal OCR tool for processing commercial documents, avoiding EUR 10,000 in outsourced service costs.\n– Automated data flows from Outlook, PDFs, databases and SAP (Python, VBA, scheduled Linux tasks), replacing recurring manual processes.\n– Designed and maintained the division’s Power BI dashboards, tracking overdue receivables (customer accounts receivable), intervention requests and repairs.",
-          "title_full": "Data Analyst Apprentice, Sales Division",
+          "source_value": "Prototyped a repair manual assistant using Claude 3 Haiku via LiteLLM. Used Cohere embeddings and FAISS to retrieve relevant pages before Claude generated an answer.\nDeployed an in-house OCR tool for sales documents, avoiding €10,000 in quoted vendor fees.\nGathered requirements from business teams, automated data transfers across Outlook, PDFs and SAP using Python and VBA, and wrote user guides.",
+          "cv_value": "Prototyped a repair manual assistant using Claude 3 Haiku via LiteLLM. Used Cohere embeddings and FAISS to retrieve relevant pages before Claude generated an answer.\nDeployed an in-house OCR tool for sales documents, avoiding €10,000 in quoted vendor fees.\nGathered requirements from business teams, automated data transfers across Outlook, PDFs and SAP using Python and VBA, and wrote user guides.",
+          "ats_value": "Prototyped a repair manual assistant using Claude 3 Haiku via LiteLLM. Used Cohere embeddings and FAISS to retrieve relevant pages before Claude generated an answer.\nDeployed an in-house OCR tool for sales documents, avoiding €10,000 in quoted vendor fees.\nGathered requirements from business teams, automated data transfers across Outlook, PDFs and SAP using Python and VBA, and wrote user guides.",
+          "title_full": "Data Analyst Apprentice, Commercial Division",
           "title_ats": "Data Analyst Apprentice",
           "source_location": "Colombes",
           "ats_location": "Colombes, France",
           "description_paragraphs": [
-            "– Designed and deployed an internal OCR tool for processing commercial documents, avoiding EUR 10,000 in outsourced service costs.",
-            "– Automated data flows from Outlook, PDFs, databases and SAP (Python, VBA, scheduled Linux tasks), replacing recurring manual processes.",
-            "– Designed and maintained the division’s Power BI dashboards, tracking overdue receivables (customer accounts receivable), intervention requests and repairs."
+            "Prototyped a repair manual assistant using Claude 3 Haiku via LiteLLM. Used Cohere embeddings and FAISS to retrieve relevant pages before Claude generated an answer.",
+            "Deployed an in-house OCR tool for sales documents, avoiding €10,000 in quoted vendor fees.",
+            "Gathered requirements from business teams, automated data transfers across Outlook, PDFs and SAP using Python and VBA, and wrote user guides."
           ],
           "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
-          "source_cv_sha256": "758939eb6f048dde9fe7d027f04460168bd7881f2d861048a7bd2c6d9526774c"
+          "source_cv_sha256": "72f3cd7ba2c11ac1b303ce51aea9a44482628c20ba9a17c22bc688d8b1fab01a"
         }
       }
     }
@@ -405,7 +423,7 @@
           "degree": "Diplôme d’ingénieur, systèmes d’information et cybersécurité",
           "source_location": "Paris",
           "ats_location": "Paris, France",
-          "source_cv_sha256": "ed8f83f01e8c3b214e1fb474837e7eda2ed3cfff35b2cbee7e7ad8809b21b528",
+          "source_cv_sha256": "21c48361fccec022a35b2f5866ad25596e00e0671328c205cb4836e0595e4be0",
           "transformation_rule": "append_country;month_dates_from_user_validation"
         },
         "en": {
@@ -413,7 +431,7 @@
           "degree": "Engineering Degree, Information Systems and Cybersecurity",
           "source_location": "Paris",
           "ats_location": "Paris, France",
-          "source_cv_sha256": "758939eb6f048dde9fe7d027f04460168bd7881f2d861048a7bd2c6d9526774c",
+          "source_cv_sha256": "72f3cd7ba2c11ac1b303ce51aea9a44482628c20ba9a17c22bc688d8b1fab01a",
           "transformation_rule": "append_country;month_dates_from_user_validation"
         }
       }
@@ -475,8 +493,63 @@
   },
   "certifications": [
     {
-      "name": "Claude Code Developer Foundation",
-      "status": "in_progress"
+      "name": "Claude Certified Developer – Foundations (CCDV-F)",
+      "issuer": "Anthropic",
+      "status": "completed",
+      "date": "2026-11",
+      "evidence_url": "https://www.credly.com/badges/baac82d2-efde-4412-9f89-a1c9eead02c9"
+    }
+  ],
+  "career_preferences": {
+    "target_roles": [
+      "Forward Deployed Engineer",
+      "Applied AI Engineer",
+      "Software Engineer"
+    ],
+    "countries": [
+      "US",
+      "FR"
+    ],
+    "france_employers": "American technology companies",
+    "work_arrangements": [
+      "remote",
+      "hybrid",
+      "on_site"
+    ],
+    "relocation": [
+      "FR",
+      "US"
+    ],
+    "experience_years": {
+      "minimum": 0,
+      "maximum": 3
+    },
+    "employment_type": "full_time",
+    "minimum_annual_base_salary_usd": 120000,
+    "salary_unknown": "salary_to_verify",
+    "maximum_posting_age_days": 30
+  },
+  "projects": [
+    {
+      "name": "AgentWatch",
+      "type": "hackathon",
+      "date": "2026-12-05",
+      "evidence_ids": [
+        "agentwatch_support_agent",
+        "agentwatch_mcp_servers",
+        "agentwatch_evaluation"
+      ],
+      "ats_employment": false
+    },
+    {
+      "name": "Capture the Flag (CTF)",
+      "type": "hackathon",
+      "date": "2026-12-12",
+      "evidence_ids": [
+        "ctf_docker_monitoring",
+        "ctf_agent_security"
+      ],
+      "ats_employment": false
     }
   ]
 }

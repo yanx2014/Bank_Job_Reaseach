@@ -253,7 +253,7 @@ class EligibilityEngine:
         country_code = self._country_index.get(_normalize_token(posting.offer.country))
         if country_code is None:
             gates.append(
-                GateResult("country", GateStatus.FAIL, "country is outside the five-country scope")
+                GateResult("country", GateStatus.FAIL, "country is outside the target-country scope")
             )
         else:
             gates.append(

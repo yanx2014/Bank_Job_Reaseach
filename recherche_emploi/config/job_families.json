@@ -33,5 +33,20 @@
     "key": "risques_operationnels",
     "label": "Risques opérationnels et contrôle permanent",
     "interview_slug": "risques_operationnels"
+  },
+  "Forward Deployed Engineer": {
+    "key": "forward_deployed",
+    "label": "Ingénierie déployée auprès des clients",
+    "interview_slug": "forward_deployed"
+  },
+  "Applied AI Engineer": {
+    "key": "applied_ai",
+    "label": "Ingénierie IA appliquée",
+    "interview_slug": "applied_ai"
+  },
+  "Software Engineer": {
+    "key": "software_engineering",
+    "label": "Ingénierie logicielle",
+    "interview_slug": "software_engineering"
   }
 }

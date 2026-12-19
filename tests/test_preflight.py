@@ -33,9 +33,9 @@ class PreflightTests(unittest.TestCase):
             offer=JobOffer(
                 source="LinkedIn",
                 source_job_id=source_job_id,
-                employer="Example Bank",
-                title="Junior Analyst",
-                country="Luxembourg",
+                employer="Example American Technology Company",
+                title="Junior Software Engineer",
+                country="France",
             ),
             posting_date=date(2026, 9, 22),
             contract_type="full_time",

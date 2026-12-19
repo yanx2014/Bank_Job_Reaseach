@@ -1,48 +1,28 @@
-# International Job Qualification Policy
+# Règles de recherche et de candidature — IA et ingénierie logicielle
 
-This policy is authoritative for the LinkedIn and alert-based search across France, the United Kingdom, the United States, Luxembourg, and Switzerland.
+Validation : 19 décembre 2026.
 
-## Mandatory gates before applying
+## Périmètre actif
 
-An offer is eligible only if it passes every gate below.
+- **Postes prioritaires** : Forward Deployed Engineer, Applied AI Engineer, Software Engineer. Titres associés dans `recherche_emploi/config/job_search_keywords.json`.
+- **États-Unis** : employeurs américains, à distance, en hybride ou sur site. Travail à distance depuis la France si explicitement autorisé ; mobilité aux États-Unis. Vérifier autorisation de travail/sponsoring et géographie réelle.
+- **France** : entreprises technologiques américaines, à distance, en hybride ou sur site ; mobilité nationale.
+- **Expérience** : début de carrière, 0 à 3 ans ; vérifier les exigences obligatoires avec l'expérience pertinente démontrée. Chercher aussi sans filtre de niveau si le classement est incomplet.
+- **Contrat** : temps plein ; exclure les stages, alternances, temps partiels et offres de prestation indépendante.
+- **Publication** : 30 derniers jours ; vérifier la date officielle.
+- **Salaire annuel de base** : minimum 120 000 USD ou équivalent en France. Si le maximum publié est inférieur, écarter. Si la fourchette traverse le seuil ou le salaire manque, conserver séparément sous SALARY_TO_VERIFY. Consigner devise, taux/date/source de conversion, base/hors bonus/actionnariat.
+- Toute taille d'entreprise et tout secteur pertinent ; aucun filtre bancaire ni exclusion générale du conseil.
 
-1. **Country gate**
-   - The role must be based in France, the United Kingdom, the United States, Luxembourg, or Switzerland.
+## Découverte quotidienne
 
-2. **Recency gate**
-   - The offer must have been posted or verifiably republished within the last 7 days when discovered.
+Rechercher pays par pays et intitulé par intitulé : LinkedIn (filtres natifs), Indeed (14 derniers jours puis tri par date jusqu'à 30 jours), sites carrière officiels, Greenhouse, Lever, Ashby et Workday, alertes Gmail. Vérifier l'offre active et son URL directe. Dédupliquer par identifiant ATS ou lien canonique, entreprise et référence. Ne pas traiter les suggestions sous la frontière LinkedIn ; poursuivre avec une nouvelle requête ou un autre pays. Enregistrer filtre, date, source, salaire, lieu et mode de travail, exigences, statut et preuves. Prioriser les postes principaux et les compétences démontrées.
 
-3. **Contract gate**
-   - Exclude every internship offer, including postings labelled `internship`, `intern`, or `stage`.
-   - Current target contract types remain full-time employment and contract roles.
+## Qualification
 
-4. **Skills-overlap gate**
-   - Extract the skills explicitly requested by the employer.
-   - Compare them only with skills verified in `profile/APPLICATION_KNOWLEDGE_BASE.md` or an approved CV.
-   - Apply only when Yann possesses at least two of the requested skills.
-   - Record the two or more matched skills and the supporting evidence.
-   - Never infer or invent a skill merely to pass this gate.
+Les contrôles objectifs restent obligatoires : annonce active, périmètre ci-dessus, absence de doublon, deux compétences explicitement démontrées, expérience et langue obligatoires, autorisation/sponsoring compatible, limite de deux candidatures confirmées par entité juridique. Les inconnues doivent être signalées ; aucune autorisation de travail ne se déduit d'une possibilité de déménagement. Une offre américaine à distance depuis la France exige confirmation du droit de travailler depuis la France et des conditions d'emploi ; ne pas supposer que "remote US" le permet. Les offres à salaire inconnu sont à vérifier et restent visibles.
 
-5. **Experience gate**
-   - If the offer states a mandatory number of years of experience, Yann must meet the stated minimum before applying.
-   - If the offer gives a range, use the lower bound as the mandatory threshold unless the wording clearly requires the upper bound.
-   - Experience must be relevant or explicitly transferable to the requirement; do not count unrelated time without justification.
-   - If no number of years is stated, this gate passes and the application may proceed.
-   - A merely preferred or ideal experience level is recorded as a risk, not silently converted into a mandatory requirement.
+Pour LinkedIn, faible compatibilité explicite = rejet ; moyenne, élevée ou absente = qualification complète, sans score inventé. Aucune candidature automatique pendant la recherche quotidienne.
 
-6. **Indispensable-requirement gate**
-   - Reject the offer when a clearly mandatory qualification, licence, language, work authorization, or technical competency is absent.
-   - Sponsorship-dependent applications may proceed only when the employer does not rule out sponsorship and the user's country-specific status has been recorded accurately.
+## Liaison technique
 
-## Audit trail
-
-For every qualified or rejected offer, record: offer URL/reference, company, title, country, language, posting date, contract type, explicit years requirement, Yann's relevant experience calculation, matched skills, missing mandatory requirements, gate-by-gate result, final decision, and evidence.
-
-## Automation binding
-
-- The deterministic implementation reads `config/eligibility_policy.json` and emits the gate evidence defined in `schemas/job_preflight.schema.json`.
-- Required skills, mandatory experience, mandatory languages and indispensable requirements must be supplied as structured, evidence-backed facts. The engine does not infer them from ambiguous text.
-- Missing information that prevents a reliable mandatory decision produces `needs_review`; it must never be converted silently into an automatic pass.
-- Existing submitted job keys are blocked before ATS preparation. Existing unfinished records are resumed instead of duplicated.
-- Any policy or verified-profile change must update the machine-readable policy and its regression tests in the same commit.
-
+`config/eligibility_policy.json` fournit les pays, la récence, le contrat et les compétences à l'outil de préqualification ATS. La recherche applique également les règles de rôle, d'employeur français, de salaire et de lieu de travail. Fournir l'information structurée et vérifiée avant tout envoi.

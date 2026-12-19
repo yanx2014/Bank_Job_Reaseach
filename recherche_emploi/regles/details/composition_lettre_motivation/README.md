@@ -138,7 +138,7 @@ documents. Les écarts restent visibles et ne sont pas compensés par des mots-c
 
 - une page maximum ;
 - quatre paragraphes « Vous – Moi – Nous – Rencontre » ;
-- 250 à 360 mots hors coordonnées, objet et formule finale ;
+- 250 à 320 mots hors coordonnées, objet et formule finale ;
 - paragraphes aérés et de longueur équilibrée ;
 - police unique, simple et lisible ;
 - objet : `Candidature – [intitulé exact] – Yann-Emmanuel BROU` ;

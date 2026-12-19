@@ -1,112 +1,113 @@
 {
-  "version": 1,
-  "updated_at": "2026-09-11",
+  "version": 2,
+  "updated_at": "2026-12-19",
   "scope": {
-    "contracts": [
-      "CDI",
-      "CDD"
+    "target_roles": [
+      "Forward Deployed Engineer",
+      "Applied AI Engineer",
+      "Software Engineer"
     ],
-    "location": [
-      "Île-de-France"
+    "countries": [
+      "US",
+      "FR"
     ],
-    "experience": [
-      "0-2 ans",
-      "3-5 ans (uniquement si compatible avec ~3 ans et sans prérequis senior)"
+    "france_employers": "American technology companies",
+    "work_arrangements": [
+      "remote",
+      "hybrid",
+      "on_site"
     ],
-    "target_families": [
-      "Business Analyst Risk/Finance",
-      "Business Analyst Risk IT / MOA Risques",
-      "Risk Data Analyst / Data Analyst Risques",
-      "Credit Risk Data Analyst / Risk Reporting Analyst",
-      "Process / Transformation Analyst en Risk, Finance ou Operations"
-    ]
+    "relocation": [
+      "FR",
+      "US"
+    ],
+    "experience_years": {
+      "minimum": 0,
+      "maximum": 3
+    },
+    "employment_type": "full_time",
+    "minimum_annual_base_salary_usd": 120000,
+    "salary_unknown": "salary_to_verify",
+    "maximum_posting_age_days": 30
   },
+  "priority_roles": [
+    "Forward Deployed Engineer",
+    "Applied AI Engineer",
+    "Software Engineer"
+  ],
+  "secondary_roles": [
+    "AI Agent Engineer",
+    "Agentic AI Engineer",
+    "AI Agent Builder",
+    "Generative AI Engineer",
+    "GenAI Engineer",
+    "LLM Engineer",
+    "AI Solutions Engineer"
+  ],
+  "additional_roles": [
+    "AI Integration Engineer",
+    "AI Automation Engineer",
+    "AI Enablement Engineer",
+    "Customer Engineer",
+    "Junior Software Engineer",
+    "Software Engineer I",
+    "Python AI Developer",
+    "Ingénieur IA appliquée",
+    "Ingénieur IA générative",
+    "Développeur IA",
+    "Ingénieur logiciel"
+  ],
   "broad_terms": [
-    "analyst",
-    "analyste",
-    "risk",
-    "risque",
-    "risques",
-    "data",
-    "finance",
-    "financial",
-    "operations",
-    "opérations",
-    "process",
-    "processus",
-    "transformation",
-    "change",
-    "reporting",
-    "MOA"
+    "AI agents",
+    "LLM",
+    "RAG",
+    "MCP",
+    "Python",
+    "software engineering",
+    "applied AI",
+    "agentic AI",
+    "IA générative",
+    "graduate",
+    "early career",
+    "entry level",
+    "junior",
+    "new grad"
   ],
   "role_terms": [
-    "business analyst",
-    "business analysis",
-    "risk analyst",
-    "analyste risques",
-    "risk data analyst",
-    "data analyst risques",
-    "credit risk data analyst",
-    "analyste risque de crédit",
-    "risk reporting analyst",
-    "risk reporting",
-    "reporting risques",
-    "process analyst",
-    "analyste processus",
-    "transformation analyst",
-    "analyste transformation",
-    "MOA risques",
-    "business analyst risques",
-    "business analyst finance",
-    "business analyst risk IT",
-    "IT risk analyst"
+    "Forward Deployed Engineer",
+    "Applied AI Engineer",
+    "Software Engineer",
+    "AI Agent Engineer",
+    "Agentic AI Engineer",
+    "AI Agent Builder",
+    "Generative AI Engineer",
+    "GenAI Engineer",
+    "LLM Engineer",
+    "AI Solutions Engineer",
+    "AI Integration Engineer",
+    "AI Automation Engineer",
+    "AI Enablement Engineer",
+    "Customer Engineer",
+    "Junior Software Engineer",
+    "Software Engineer I",
+    "Python AI Developer",
+    "Ingénieur IA appliquée",
+    "Ingénieur IA générative",
+    "Développeur IA",
+    "Ingénieur logiciel"
   ],
   "domain_terms": [
-    "operational risk",
-    "risque opérationnel",
-    "risques opérationnels",
-    "credit risk",
-    "risque de crédit",
-    "counterparty risk",
-    "risque de contrepartie",
-    "market risk",
-    "risque de marché",
-    "finance risk",
-    "risk IT",
-    "risque IT",
-    "contrôle permanent",
-    "contrôles opérationnels",
-    "reporting réglementaire",
-    "regulatory reporting",
-    "data quality",
-    "qualité des données",
-    "risk data",
-    "data governance",
-    "gouvernance des données",
-    "paiements",
-    "payments",
-    "cash management",
-    "SWIFT"
+    "AI agents",
+    "applied AI",
+    "software development",
+    "generative AI",
+    "LLM",
+    "AI automation",
+    "integration"
   ],
-  "technical_or_regulatory_terms": [
-    "SQL",
-    "Python",
-    "Power BI",
-    "VBA",
-    "SAS",
-    "Dataiku",
-    "BCBS 239",
-    "IFRS 9",
-    "IRB",
-    "RWA",
-    "Bâle",
-    "Basel"
-  ],
-  "usage_rules": [
-    "Appliquer d'abord CDI/CDD, Île-de-France et le niveau d'expérience quand le portail le permet.",
-    "Exécuter tous les broad_terms pour éviter les faux négatifs, puis les role_terms et domain_terms.",
-    "Lire la description complète et les critères de candidature; ne jamais décider sur le titre seul.",
-    "Distinguer obligatoire de souhaité/atout.",
-    "Ignorer une référence déjà rejetée si la date source n'a pas changé; réanalyser si l'offre est modifiée, republiée ou si les critères changent."
-  ]
+  "company_restrictions": {
+    "US": "any relevant employer",
+    "FR": "American technology company",
+    "size": "unrestricted"
+  }
 }

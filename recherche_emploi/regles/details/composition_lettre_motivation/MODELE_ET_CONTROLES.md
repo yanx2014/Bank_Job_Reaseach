@@ -1,6 +1,6 @@
 # Trame et contrôles de lettre
 
-Règle canonique : REGLES_LETTRES_MOTIVATION.md, quatre paragraphes et 250–360 mots
+Règle canonique : REGLES_LETTRES_MOTIVATION.md, quatre paragraphes et 250–320 mots
 hors en-tête, objet et formule finale. Vérifier langue, entité, poste et référence.
 
 1. Vous : faits officiels précis sur l'entreprise et raison de la rejoindre.

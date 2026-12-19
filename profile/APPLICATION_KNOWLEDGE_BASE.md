@@ -200,3 +200,7 @@ Verified on 2026-09-22 for KPMG Luxembourg application 1966:
 - Data privacy statement: accepted.
 - Postal code and date of birth are verified in the Identity and contact section. Optional street, house number and postal box remain blank until verified.
 - Never store the KPMG password or verification codes in this repository.
+
+## Mise à jour approuvée le 19 décembre 2026
+
+Les CV canoniques et les expériences structurées de TechNFirms et Safran, le catalogue de preuves et le profil priment sur les anciennes descriptions contradictoires. Le diplôme ECE est daté 2022–2026. La certification Claude Certified Developer – Foundations (CCDV-F) est obtenue en novembre 2026. AgentWatch (5 décembre) et Capture the Flag (12 décembre) sont des hackathons et non des employeurs. Les anciens critères bancaires ne pilotent plus la recherche d'emploi ; voir `recherche_emploi/regles/REGLES_CANDIDATURES.md`.

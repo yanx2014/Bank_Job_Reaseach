@@ -1,58 +1,27 @@
-# Règles canoniques — recherche et candidature aux offres
+# Règles de recherche et de candidature — IA et ingénierie logicielle
 
-**Validation :** 7 octobre 2026  
-**Propriétaire :** Yann-Emmanuel BROU  
-**Configuration exécutable :** `recherche_emploi/config/linkedin_search_criteria.yaml`
+Validation : 19 décembre 2026.
 
-## Recherche LinkedIn
+## Périmètre actif
 
-Requête commune :
+- **Postes prioritaires** : Forward Deployed Engineer, Applied AI Engineer, Software Engineer. Titres associés dans `recherche_emploi/config/job_search_keywords.json`.
+- **États-Unis** : employeurs américains, à distance, en hybride ou sur site. Travail à distance depuis la France si explicitement autorisé ; mobilité aux États-Unis. Vérifier autorisation de travail/sponsoring et géographie réelle.
+- **France** : entreprises technologiques américaines, à distance, en hybride ou sur site ; mobilité nationale.
+- **Expérience** : début de carrière, 0 à 3 ans ; vérifier les exigences obligatoires avec l'expérience pertinente démontrée. Chercher aussi sans filtre de niveau si le classement est incomplet.
+- **Contrat** : temps plein ; exclure les stages, alternances, temps partiels et offres de prestation indépendante.
+- **Publication** : 30 derniers jours ; vérifier la date officielle.
+- **Salaire annuel de base** : minimum 120 000 USD ou équivalent en France. Si le maximum publié est inférieur, écarter. Si la fourchette traverse le seuil ou le salaire manque, conserver séparément sous SALARY_TO_VERIFY. Consigner devise, taux/date/source de conversion, base/hors bonus/actionnariat.
+- Toute taille d'entreprise et tout secteur pertinent ; aucun filtre bancaire ni exclusion générale du conseil.
 
-```text
-analyst secteur services bancaires banque d'investissement services financiers entreprises de 501 employés ou plus
-```
+## Découverte quotidienne
 
-Filtres communs : `Le mois passé`, `Premier emploi`, `Temps plein` et `Contrat`.
-
-- Candidature simplifiée : ajouter le filtre `Candidature simplifiée`.
-- Candidature classique : utiliser les mêmes éléments sans ce filtre.
-
-Ordre obligatoire : New York, Londres, Suisse, Île-de-France. Terminer les offres
-pertinentes d'une zone avant de passer à la suivante.
-
-La phrase LinkedIn indiquant que les résultats suivants peuvent ne plus correspondre
-exactement à la recherche marque la fin du marché courant. Ne pas analyser,
-enregistrer ou traiter les offres suivantes. Enregistrer seulement la frontière dans
-`search_runs.csv`, puis passer à la zone suivante.
+Rechercher pays par pays et intitulé par intitulé : LinkedIn (filtres natifs), Indeed (14 derniers jours puis tri par date jusqu'à 30 jours), sites carrière officiels, Greenhouse, Lever, Ashby et Workday, alertes Gmail. Vérifier l'offre active et son URL directe. Dédupliquer par identifiant ATS ou lien canonique, entreprise et référence. Ne pas traiter les suggestions sous la frontière LinkedIn ; poursuivre avec une nouvelle requête ou un autre pays. Enregistrer filtre, date, source, salaire, lieu et mode de travail, exigences, statut et preuves. Prioriser les postes principaux et les compétences démontrées.
 
 ## Qualification
 
-- compatibilité faible : enregistrer le rejet, ne pas candidater, ne pas inviter le
-  recruteur, masquer l'offre ;
-- compatibilité moyenne ou élevée : appliquer toutes les portes obligatoires ;
-- compatibilité absente ou ambiguë : appliquer la qualification détaillée sans
-  inventer de score.
+Les contrôles objectifs restent obligatoires : annonce active, périmètre ci-dessus, absence de doublon, deux compétences explicitement démontrées, expérience et langue obligatoires, autorisation/sponsoring compatible, limite de deux candidatures confirmées par entité juridique. Les inconnues doivent être signalées ; aucune autorisation de travail ne se déduit d'une possibilité de déménagement. Une offre américaine à distance depuis la France exige confirmation du droit de travailler depuis la France et des conditions d'emploi ; ne pas supposer que "remote US" le permet. Les offres à salaire inconnu sont à vérifier et restent visibles.
 
-Une offre est retenue seulement si elle respecte toutes les conditions :
-
-1. offre officielle active dans la partie exacte des résultats ;
-2. publication au cours du mois écoulé ;
-3. New York, Londres, Suisse ou Île-de-France selon le run actif ;
-4. Temps plein ou Contrat ;
-5. niveau Premier emploi compatible ;
-6. entreprise d'au moins 501 employés ;
-7. secteur Services financiers, Services bancaires ou Banque d'investissement ;
-8. entreprise hors conseil et services technologiques ;
-9. absence de stage et d'alternance ;
-10. au moins deux compétences vérifiées ;
-11. expérience obligatoire satisfaite lorsqu'elle est indiquée ;
-12. langue obligatoire maîtrisée ;
-13. autorisation de travail ou sponsoring compatible ;
-14. maximum deux candidatures confirmées par entité juridique ;
-15. aucune offre ou candidature déjà enregistrée.
-
-Une valeur indispensable inconnue produit une revue ou un blocage. Elle n'est jamais
-inventée.
+Pour LinkedIn, faible compatibilité explicite = rejet ; moyenne, élevée ou absente = qualification complète, sans score inventé. Aucune candidature automatique pendant la recherche quotidienne.
 
 ## Déduplication et suivi
 
@@ -72,8 +41,8 @@ Les règles complètes de collecte figurent dans
 ## Documents
 
 1. Détecter la langue originale de l'offre.
-2. Vérifier avant chaque candidature la dernière version du CV/Resume sur LinkedIn.
-3. Exiger la concordance SHA-256 avec le fichier canonique.
+2. Vérifier la dernière validation explicite et comparer le document LinkedIn si disponible.
+3. Exiger la concordance SHA-256 avec le manifeste validé ; un écart LinkedIn appelle une revue.
 4. Utiliser `cv/pdf/CV_Yann-Emmanuel_BROU.pdf` en français ou
    `cv/pdf/Resume_Yann-Emmanuel_BROU.pdf` en anglais.
 5. Bloquer si la concordance ne peut pas être prouvée.

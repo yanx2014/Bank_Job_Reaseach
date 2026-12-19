@@ -142,18 +142,15 @@ class JobTrackingContractTests(unittest.TestCase):
             / "linkedin_search_criteria.yaml"
         ).read_text(encoding="utf-8")
         query = (
-            "analyst secteur services bancaires banque d'investissement services "
-            "financiers entreprises de 501 employés ou plus"
+            "Forward Deployed Engineer OR Applied AI Engineer OR Software Engineer"
         )
         self.assertIn(f'common_query: "{query}"', policy)
         self.assertIn('value: "past_month"', policy)
         self.assertIn("linkedin_easy_apply:", policy)
         self.assertIn("linkedin_classic:", policy)
         positions = [
-            policy.index('key: "New York"'),
-            policy.index('key: "London"'),
-            policy.index('key: "Switzerland"'),
-            policy.index('key: "Ile-de-France"'),
+            policy.index('key: "United States"'),
+            policy.index('key: "France"'),
         ]
         self.assertEqual(positions, sorted(positions))
 

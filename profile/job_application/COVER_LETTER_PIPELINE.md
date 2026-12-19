@@ -11,7 +11,7 @@ La lettre n'est jamais un texte générique recyclé. Pour chaque offre :
    un résultat, un outil ou une expérience bancaire.
 5. Rédiger les quatre paragraphes `Vous – Moi – Nous – Rencontre`, dont le
    premier concerne majoritairement l'entreprise et pourquoi la rejoindre.
-6. Appliquer `recherche_emploi/regles/REGLES_LETTRES_MOTIVATION.md` : 250 à 360
+6. Appliquer `recherche_emploi/regles/REGLES_LETTRES_MOTIVATION.md` : 250 à 320
    mots, langue de l'offre, une page A4, police Roman à empattements, PDF sobre.
 7. Contrôler les faits, l'orthographe et l'absence de placeholders, puis rendre
    le PDF en image pour vérifier visuellement la page avant toute pièce jointe.
@@ -35,3 +35,7 @@ Les compétences obligatoires non démontrées restent un blocage.
 La vérification sémantique de l'offre et des sources officielles, puis la revue
 visuelle de la page restent nécessaires : le validateur ne prouve pas la vérité
 d'une page d'entreprise simplement parce qu'une URL est fournie.
+
+## Profil IA actualisé — 19 décembre 2026
+
+Le catalogue canonique `profile/job_application/project_story_catalog.json` contient les preuves bilingues pour les postes Forward Deployed Engineer, Applied AI Engineer et Software Engineer. Choisir une histoire principale et, uniquement si complémentaire, une seconde. Pour les besoins client et intégration, considérer TechNFirms et Safran ; pour agents, outils MCP, évaluation et sûreté, considérer AgentWatch et Capture the Flag en tant que projets de hackathon. Les paragraphes Moi et Nous relient la preuve à une contribution crédible ; conserver Vous consacré à l'entreprise et Rencontre bref. La certification Anthropic est une preuve de qualification. Ne jamais présenter les hackathons comme un emploi ou comme une expérience de production. Conserver les conditions des métriques et vérifier les formulations via `scripts/select_cover_letter_evidence.py`.

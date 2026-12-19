@@ -30,7 +30,7 @@ Le nouveau périmètre LinkedIn international est défini par :
 - `config/linkedin_search_criteria.yaml` : critères bilingues et paramètres exploitables par l'automatisation ;
 - `regles/REGLES_LINKEDIN_INTERNATIONAL.md` : méthode hybride alertes + recherches périodiques et chaîne de candidature.
 
-Ces règles spécifiques priment sur les anciennes contraintes France/Île-de-France/CDI/cinq banques uniquement pour la recherche LinkedIn internationale.
+Les critères approuvés le 19 décembre 2026 ciblent les USA et la France (entreprises technologiques américaines), les métiers Forward Deployed Engineer, Applied AI Engineer et Software Engineer, à temps plein, 0–3 ans et un salaire annuel de base de 120 000 USD ou équivalent. Recherche quotidienne multicanal.
 
 ## Séparation obligatoire
 
@@ -51,7 +51,7 @@ En cas de contradiction, l'instruction explicite la plus récente de Yann-Emmanu
 ## Sources et automatisation actuelles
 
 Voir `docs/CANDIDATE_UPDATE_2026-10-09.md`, le profil bilingue, le catalogue par
-`evidence_id` et la stratégie LinkedIn v7. Les PDF canoniques sont validés par
+`evidence_id` et la stratégie de recherche v8. Les PDF canoniques sont validés par
 Yann ; les variantes sont historiques. Toute soumission confirmée exige la
 capture CSV et le contrôle du push GitHub. Les CSV de contacts et de recruteurs
 restent exclusivement dans `runtime/private/`.

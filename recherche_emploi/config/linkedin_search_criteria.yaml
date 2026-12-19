@@ -1,5 +1,5 @@
-version: 7
-updated_at: "2026-10-07"
+version: 8
+updated_at: "2026-12-19"
 owner: "Yann-Emmanuel BROU"
 scope: "linkedin_job_search_and_application_tracking"
 
@@ -11,7 +11,7 @@ language:
   rule: "The original job-posting language controls the application language and canonical document selection."
 
 search:
-  common_query: "analyst secteur services bancaires banque d'investissement services financiers entreprises de 501 employés ou plus"
+  common_query: "Forward Deployed Engineer OR Applied AI Engineer OR Software Engineer"
   result_type:
     fr: "Emplois"
     en: "Jobs"
@@ -20,35 +20,29 @@ search:
     fr: "Le mois passé"
     en: "Past month"
   experience_level:
-    value: "entry_level"
+    value: "early_career_0_to_3_years"
     linkedin_code: "2"
-    fr: "Premier emploi"
-    en: "Entry level"
+    fr: "Premier emploi et profils avec 0–3 ans"
+    en: "Entry level and 0–3 years"
   job_types:
     - value: "full_time"
       linkedin_code: "F"
       fr: "Temps plein"
       en: "Full-time"
-    - value: "contract"
-      linkedin_code: "C"
-      fr: "Contrat"
-      en: "Contract"
   company_size:
-    minimum_employees: 501
-    rule_type: "hard_eligibility_gate"
-    allowed_ranges:
-      - "501-1000"
-      - "1001-5000"
-      - "5001-10000"
-      - "10001+"
-    below_minimum_action: "reject_without_application"
-    unknown_action: "NEEDS_COMPANY_SIZE_VERIFICATION"
-    preferred_evidence: "official_linkedin_company_page"
-    fallback_evidence: "official_company_source"
-    forbidden_inference_sources:
-      - "company_reputation"
-      - "revenue"
-      - "linkedin_follower_count"
+    unrestricted: true
+  work_arrangements: ["remote", "hybrid", "on_site"]
+  industries: "all_relevant"
+  minimum_annual_base_salary_usd: 120000
+  salary_unknown_action: "SALARY_TO_VERIFY"
+  salary_rule: "Apply USD equivalent in both countries; reject disclosed maximum below threshold; verify ranges crossing threshold; record conversion source and date."
+  employer_rules:
+    US: "any relevant employer"
+    FR: "American technology companies"
+  max_required_experience_years: 3
+  per_role_queries: "recherche_emploi/config/job_search_keywords.json"
+  sources: ["LinkedIn", "Indeed", "company career sites", "Greenhouse", "Lever", "Ashby", "Workday", "Gmail job alerts"]
+  cadence: "daily"
 
 active_profiles:
   linkedin_easy_apply:
@@ -67,21 +61,13 @@ legacy_v2_phrase_only_fallback:
 
 markets:
   - priority: 1
-    key: "New York"
+    key: "United States"
     country_code: "US"
-    ui_label: "New York"
+    ui_label: "United States"
   - priority: 2
-    key: "London"
-    country_code: "GB"
-    ui_label: "London"
-  - priority: 3
-    key: "Switzerland"
-    country_code: "CH"
-    ui_label: "Switzerland"
-  - priority: 4
-    key: "Ile-de-France"
+    key: "France"
     country_code: "FR"
-    ui_label: "Île-de-France"
+    ui_label: "France"
 
 market_progression:
   rule: "Finish every pertinent exact result in the current market before starting the next priority."
@@ -123,9 +109,12 @@ qualification:
     - "exact_result_segment"
     - "target_market"
     - "past_month"
-    - "full_time_or_contract"
-    - "company_size_minimum_501"
-    - "not_consulting_or_technology_services"
+    - "full_time"
+    - "target_job_family"
+    - "france_american_technology_company"
+    - "work_arrangement_and_location_verified"
+    - "salary_minimum_or_salary_to_verify"
+    - "mandatory_experience_at_most_3_years"
     - "not_internship_or_apprenticeship"
     - "minimum_two_verified_skills"
     - "mandatory_experience"
