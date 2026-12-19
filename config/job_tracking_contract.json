@@ -329,6 +329,7 @@
           "OFFER",
           "HIRED",
           "REJECTED",
+          "POSITION_CLOSED",
           "WITHDRAWN",
           "NO_RESPONSE"
         ],
@@ -385,6 +386,7 @@
           "offer",
           "hired",
           "rejected",
+          "position_closed",
           "withdrawn",
           "no_response"
         ],

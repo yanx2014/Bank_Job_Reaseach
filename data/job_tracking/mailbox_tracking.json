@@ -1,0 +1,561 @@
+{
+  "schema_version": "1.0.0",
+  "records": [
+    {
+      "company": "Anthropic",
+      "role": "Associate Applied AI, Rotational Program",
+      "status": "awaiting_response",
+      "category": "AI/software",
+      "notes": "Employer confirmed receipt; no later decision found.",
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "tracking_id": "mailapp-0555d8c47e34af5c62a4a92b",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "5c0e00780121523f8a592ed7b68129c9fc5dbf3e94762f1f68646cb6c6320eeb",
+          "at": "2026-12-19T11:11:04Z",
+          "type": "submission_acknowledgment"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-12-19T11:11:04Z"
+    },
+    {
+      "company": "Myriad360",
+      "role": "Junior AI and Automation Engineer",
+      "status": "rejected",
+      "category": "AI/software",
+      "notes": "Employer explicitly declined the named role on 4 December.",
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "tracking_id": "mailapp-4b96305ce4c7e7bf7210b182",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "00d4e977c694cf2aeddc11ceef48dec1b601632a1add64e8a1968cb68152ea05",
+          "at": "2026-11-14T22:03:06Z",
+          "type": "submission_acknowledgment"
+        },
+        {
+          "provider": "outlook",
+          "reference_sha256": "0463cf91e36cff6ca198c9c3743f1c84a4054101f9226f486fa6ff78505e54e6",
+          "at": "2026-12-04T23:01:29Z",
+          "type": "rejection"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-12-04T23:01:29Z"
+    },
+    {
+      "company": "Quora",
+      "role": "Machine Learning Engineer, New Grad - Quora (Remote)",
+      "status": "position_closed_without_review",
+      "category": "AI/software",
+      "notes": "Employer stated the position was closed and the candidate was not evaluated.",
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "tracking_id": "mailapp-07f10ee06fa06b6ab5822e97",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "48d9440c510648711b5017e9ca4bb9eecd5ee43e6787a39dedf7fb966f38743b",
+          "at": "2026-11-15T00:04:04Z",
+          "type": "submission_acknowledgment"
+        },
+        {
+          "provider": "outlook",
+          "reference_sha256": "1dc71676d9d237d4ad74b39c417161925ee1248437e9802e344082e9bcd3ef71",
+          "at": "2026-12-16T23:20:55Z",
+          "type": "position_closed"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-12-16T23:20:55Z"
+    },
+    {
+      "company": "Hightouch",
+      "role": "Software Engineer, AI Agents",
+      "status": "awaiting_response",
+      "category": "AI/software",
+      "notes": "Mail confirmation and recorded application match by company and application date.",
+      "canonical_intake_status": "linked",
+      "offer_id": "offer-4850c47478934ece07cb78e4",
+      "application_id": "application-07724ca93e25576c132376ee",
+      "submitted_at": "2026-11-14T23:38:15+00:00",
+      "tracking_id": "mailapp-fe59dde60962cb3bb1ceab7c",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "86092619e7e3db70a7a42db70a229ceb2623f6a84c658f892db793be188faf04",
+          "at": "2026-11-14T23:38:21Z",
+          "type": "submission_acknowledgment"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-11-14T23:38:21Z",
+      "requisition_id": "83b879e6-628e-41b4-a601-191e2dc69a54",
+      "interview_count": 0
+    },
+    {
+      "company": "Revalize",
+      "role": "AI Enablement Engineer",
+      "status": "awaiting_response",
+      "category": "AI/software",
+      "notes": "Local LinkedIn submission confirmation; no matching employer email found.",
+      "canonical_intake_status": "linked",
+      "offer_id": "offer-af6109cd2c32053512b4d3dc",
+      "application_id": "application-1666118d1685850f58bec23f",
+      "submitted_at": "2026-11-14T23:32:31+00:00",
+      "tracking_id": "mailapp-e8d955dbb5b6071daf4f9896",
+      "events": [],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": null,
+      "requisition_id": "4486250165",
+      "interview_count": 0
+    },
+    {
+      "company": "Strategic Innovation Group LLC",
+      "role": "Junior AI Solutions Engineer (Washington DC)",
+      "status": "review_required_possible_rejection",
+      "category": "AI/software",
+      "notes": "Confirmed junior-role submission. Generic employer rejection on 16 November is probably related but does not name a role; keep separate until vacancy identity is verified.",
+      "canonical_intake_status": "linked",
+      "offer_id": "offer-a634eeb89bcfc767b13544b5",
+      "application_id": "application-17ab2d3e56f225eea6b18727",
+      "submitted_at": "2026-11-14T22:43:53+00:00",
+      "tracking_id": "mailapp-07068be92b5f2fe7898370e8",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "4aeaf85df671f3ec3e7518ba2bd3dbb04cc4dd1f4f700d0c54b042a70d91b94d",
+          "at": "2026-11-14T22:43:56Z",
+          "type": "submission_acknowledgment"
+        },
+        {
+          "provider": "outlook",
+          "reference_sha256": "a9136faa7ccbf9fc008f897bc391e132e0338ab752dbdef5d133f3a0a1cb58c4",
+          "at": "2026-11-15T12:19:39Z",
+          "type": "third_party_submission_acknowledgment"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-11-15T12:19:39Z",
+      "requisition_id": "1901740",
+      "interview_count": 0
+    },
+    {
+      "company": "Strategic Innovation Group LLC",
+      "role": "AI Solutions Engineer (Washington DC)",
+      "status": "incomplete_unsubmitted",
+      "category": "AI/software",
+      "notes": "Local record contains no submission attempt or confirmation. Generic completion reminders are consistent but do not identify the vacancy.",
+      "canonical_intake_status": "linked",
+      "offer_id": "offer-54f72f2e4c54fba48da8eabe",
+      "application_id": "application-6b54b972379202ec40943a0e",
+      "submitted_at": null,
+      "tracking_id": "mailapp-e39e54339270864e84d2887b",
+      "events": [],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": null,
+      "requisition_id": "1892912",
+      "interview_count": 0
+    },
+    {
+      "company": "Tech Systems",
+      "role": "AI Automation Engineer",
+      "status": "awaiting_response",
+      "category": "AI/software",
+      "notes": "Employer names the role; local confirmation matches.",
+      "canonical_intake_status": "linked",
+      "offer_id": "offer-d0b2639d7c8cf525362dda27",
+      "application_id": "application-0843ea83d3b8356d436f6061",
+      "submitted_at": "2026-11-14T21:43:20+00:00",
+      "tracking_id": "mailapp-94d2edd62044453fbde12fdc",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "455feaccae0dd4cb57fc5a8a788cdf8dc36ef3f10ea699908679f8a5cbc52ca7",
+          "at": "2026-11-14T21:43:37Z",
+          "type": "submission_acknowledgment"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-11-14T21:43:37Z",
+      "requisition_id": "8a78879ea15447f701a1692504ea52ce",
+      "interview_count": 0
+    },
+    {
+      "company": "LaunchAI",
+      "role": "Software & Design Engineer",
+      "status": "awaiting_response",
+      "category": "AI/software",
+      "notes": "Sent email identified; the duplicate draft was excluded. No reply found.",
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "tracking_id": "mailapp-e9a142feeb17b5e39fa5a3db",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "08d2388f01adcb08a1b2101a888d99f631c73920923237ab62a13ba66310d48c",
+          "at": "2026-11-15T00:23:27Z",
+          "type": "sent_application"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-11-15T00:23:27Z"
+    },
+    {
+      "company": "Wesype",
+      "role": "AI Solution Engineer",
+      "status": "rejected_after_interview",
+      "category": "AI/software",
+      "notes": "Interview followed by explicit rejection; later feedback does not reverse the decision.",
+      "interview_count": 1,
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "tracking_id": "mailapp-7b7d1b47fbf8aba35bab5bf2",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "cae191c2875a76e6fa2ef935f4db15e4655b54e6ece36ac287923d002883168b",
+          "at": "2026-10-01T06:58:15Z",
+          "type": "sent_application"
+        },
+        {
+          "provider": "outlook",
+          "reference_sha256": "3b945e5b3d1da4ab47dc6c55c11d8b3305ad7ad746463826d08ae129ba26671d",
+          "at": "2026-10-06T18:07:49Z",
+          "type": "interview_invitation"
+        },
+        {
+          "provider": "outlook",
+          "reference_sha256": "3d96ae5dbdf2e64868ab08b489b02b4d6929354e7d9271633f02c2c279adfc3e",
+          "at": "2026-10-08T18:19:53Z",
+          "type": "rejection_after_interview"
+        },
+        {
+          "provider": "outlook",
+          "reference_sha256": "6e4756f591a6f9cc2ef18a497146864acfa7cbad50074c941f32f601544cea53",
+          "at": "2026-10-09T08:03:22Z",
+          "type": "recruiter_feedback"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-10-09T08:03:22Z"
+    },
+    {
+      "company": "AlphaOmega Asset Management Solution",
+      "role": "Software Engineer - Python (F/M)",
+      "status": "awaiting_response",
+      "category": "historical",
+      "notes": "Existing registry confirms submission; no exact later email located.",
+      "canonical_intake_status": "linked",
+      "offer_id": "offer-15e6b3ba6f808550c38cb479",
+      "application_id": "application-78314ab51c85693f708ed75c",
+      "submitted_at": "2026-09-21T20:20:00Z",
+      "tracking_id": "mailapp-95c7a603f9c307b528daebb7",
+      "events": [],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": null,
+      "interview_count": 0
+    },
+    {
+      "company": "La Caisse (CDPQ)",
+      "role": "Analyste, Infrastructures - Private Equity",
+      "status": "awaiting_response",
+      "category": "historical",
+      "notes": "Existing confirmed submission and Workday acknowledgment.",
+      "canonical_intake_status": "linked",
+      "offer_id": "offer-d82477e5625b196d5dd9cf2c",
+      "application_id": "application-dbf66ef1a159e12816523278",
+      "submitted_at": "2026-10-08T09:12:53.235188+00:00",
+      "tracking_id": "mailapp-8b08cb5c9207447b3c98c4ae",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "ee0f0ccedb6ebf019b87ef4c9fe3b3a0772af12dd86aa1719a64d19a88de3f58",
+          "at": "2026-10-08T09:12:04Z",
+          "type": "submission_acknowledgment"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-10-08T09:12:04Z",
+      "requisition_id": "R04871",
+      "interview_count": 0
+    },
+    {
+      "company": "DV Trading",
+      "role": "Junior Trading Operations Analyst",
+      "status": "awaiting_response",
+      "category": "historical",
+      "notes": "Employer acknowledgment agrees with legacy submitted record; public vacancy URL unavailable.",
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "submitted_at": "2026-09-21T19:25:00Z",
+      "tracking_id": "mailapp-5950ef78068164bfb1346454",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "c56771ffee6adcebf58ef17e6bf408fa725b770f2cd6de477f483dd4a95ff875",
+          "at": "2026-09-21T19:26:07Z",
+          "type": "submission_acknowledgment"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-09-21T19:26:07Z"
+    },
+    {
+      "company": "Morgan Philips",
+      "role": "Revenue Data Analyst F/H",
+      "status": "no_response_deadline_elapsed",
+      "category": "historical",
+      "notes": "Employer explicitly says to consider the application unsuccessful if no reply within four weeks; no later reply found. No explicit rejection email.",
+      "requisition_id": "FR876092",
+      "employer_response_deadline": "2026-10-30",
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "tracking_id": "mailapp-8f5989a1848e8a7963e3a2ef",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "b1ce61891adfda224d2a262f083834754beea15a82e8142cb7908c5ce6cb1e2d",
+          "at": "2026-10-02T13:32:12Z",
+          "type": "submission_acknowledgment"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-10-02T13:32:12Z"
+    },
+    {
+      "company": "BPCE",
+      "role": "Data Analyst (F/H) - CDD 6 mois - Paris",
+      "status": "rejected_position_filled",
+      "category": "historical",
+      "notes": "Employer states the position was filled.",
+      "requisition_id": "BPCE_ASS02130",
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "tracking_id": "mailapp-c46a3f9c5ebfafe5506a4279",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "e914ef2041843272eab7c5d305fd63e765709f2d9ea0d7df9615d36e2b8c0f05",
+          "at": "2026-09-22T16:47:51Z",
+          "type": "submission_acknowledgment"
+        },
+        {
+          "provider": "outlook",
+          "reference_sha256": "8e0add53b480d4f5de7a485182068f3ae723442f9390fa50e7414d9717502f89",
+          "at": "2026-10-28T14:21:33Z",
+          "type": "rejection_position_filled"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-10-28T14:21:33Z"
+    },
+    {
+      "company": "Banque Palatine",
+      "role": "CDD Analyste Surveillance Risques de Crédits H/F",
+      "status": "rejected_position_filled",
+      "category": "historical",
+      "notes": "Employer states the position was filled.",
+      "requisition_id": "BQPA03547",
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "tracking_id": "mailapp-eb61bcc0795d3539b6725968",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "a2b70f47928010598e88c17064400b34b8a2cb3f4e8402a56fde626e508b82e0",
+          "at": "2026-09-22T16:44:05Z",
+          "type": "submission_acknowledgment"
+        },
+        {
+          "provider": "outlook",
+          "reference_sha256": "a592373d9acd60fbc8de3ad13b79be19418a991ab471b18e433adeb1a1ae5308",
+          "at": "2026-10-26T19:16:31Z",
+          "type": "rejection_position_filled"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-10-26T19:16:31Z"
+    },
+    {
+      "company": "Banque Populaire Rives de Paris",
+      "role": "Candidature spontanée 2026",
+      "status": "rejected",
+      "category": "historical",
+      "notes": "Formal employer ATS spontaneous-application record; distinct from banking outreach campaign.",
+      "requisition_id": "BPRP01757",
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "tracking_id": "mailapp-115bbdf25db0318cd95395be",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "bbcabdc444c67d3fda93b3b5c680ecbd0e796e7154166ec3540bedfc98b2b960",
+          "at": "2026-09-22T16:44:22Z",
+          "type": "submission_acknowledgment"
+        },
+        {
+          "provider": "outlook",
+          "reference_sha256": "311565939fe70ddef0076f7b4fcab9f916115510d313b4e4655a8aeb6b4b678c",
+          "at": "2026-12-10T11:09:28Z",
+          "type": "rejection"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-12-10T11:09:28Z"
+    },
+    {
+      "company": "Mercure Paris Gare de Lyon (Accor)",
+      "role": "Réceptionniste night H/F - CDI",
+      "status": "rejected",
+      "category": "other work",
+      "notes": "Original application named Mercure; rejection came from the Novotel Paris Gare de Lyon HR mailbox.",
+      "requisition_id": "REF5263F",
+      "sent_date_from_quoted_original": "2026-08-24",
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "tracking_id": "mailapp-3f1a4203a674c203d644d4bd",
+      "events": [
+        {
+          "provider": "gmail",
+          "reference_sha256": "1ed2538880bd7d7a91a80c7718ee20206b1690c386e257be5340ca0fc92f8d41",
+          "at": "2026-09-25T10:02:26+00:00",
+          "type": "rejection"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": "2026-09-25T10:02:26+00:00"
+    },
+    {
+      "company": "Renaissance Paris Hippodrome de St. Cloud",
+      "role": "Réceptionniste de nuit",
+      "status": "interview_scheduled_outcome_unknown",
+      "category": "other work",
+      "notes": "Interview was scheduled for 9 September; attendance and result are not verified.",
+      "interview_date": "2026-09-09",
+      "canonical_intake_status": "needs_verified_public_vacancy_url",
+      "tracking_id": "mailapp-db3bde32469fc145fcf8ac27",
+      "events": [
+        {
+          "provider": "outlook",
+          "reference_sha256": "f18b3c7f4897dc64dd91104aa15c5490119ebe06178750905ec370b145f08308",
+          "at": "2026-09-04T09:52:08Z",
+          "type": "interview_invitation"
+        },
+        {
+          "provider": "outlook",
+          "reference_sha256": "f7e216f29e3a466db6541a30a86bb6c2a4c566e773ff8c642d1954e17d51455b",
+          "at": "2026-09-04T10:06:38Z",
+          "type": "interview_acceptance"
+        }
+      ],
+      "thread_hashes": [],
+      "interview_keys": [
+        "2026-09-09"
+      ],
+      "last_event_at": "2026-09-04T10:06:38Z"
+    },
+    {
+      "company": "KPMG Luxembourg",
+      "role": "English speaking Junior Auditor - Starting date: October 2026 (m/f/d)",
+      "status": "incomplete_unsubmitted",
+      "category": "historical",
+      "notes": "Legacy application is form_in_progress; no submission receipt found.",
+      "canonical_intake_status": "linked",
+      "offer_id": "offer-ab1b4e2ebbe54ac99034ea76",
+      "application_id": "application-28b469404dd2332a3a8a7c49",
+      "submitted_at": null,
+      "tracking_id": "mailapp-2570e0def70de29a567bd59f",
+      "events": [],
+      "thread_hashes": [],
+      "interview_keys": [],
+      "last_event_at": null,
+      "requisition_id": "1966",
+      "interview_count": 0
+    }
+  ],
+  "review_queue": [
+    {
+      "event": {
+        "provider": "outlook",
+        "reference_sha256": "7ad17d08725d1f357dd07c81f867777310283c59ab2909036fb3755e7937b071",
+        "at": "2026-11-16T13:00:57Z",
+        "type": "unassigned_rejection",
+        "company": "Strategic Innovation Group LLC",
+        "resolution": "Role unspecified; not applied to either vacancy outcome without identity evidence."
+      },
+      "reason": "role_unspecified",
+      "state": "open"
+    },
+    {
+      "event": {
+        "provider": "outlook",
+        "reference_sha256": "1adaa2b3c4f8aa6ee67c73e2f06ae3f7aa8dd7948dd55b6553abf37d6a2d0841",
+        "at": "2026-11-17T13:00:40Z",
+        "type": "unassigned_completion_reminder",
+        "company": "Strategic Innovation Group LLC",
+        "resolution": "Role unspecified; not applied to either vacancy outcome without identity evidence."
+      },
+      "reason": "role_unspecified",
+      "state": "open"
+    },
+    {
+      "event": {
+        "provider": "outlook",
+        "reference_sha256": "5413c309ca9c835336dfc1e359ff207fd6a49fa3eed3aeeffeb2170a84a5455c",
+        "at": "2026-11-23T13:00:50Z",
+        "type": "unassigned_completion_reminder",
+        "company": "Strategic Innovation Group LLC",
+        "resolution": "Role unspecified; not applied to either vacancy outcome without identity evidence."
+      },
+      "reason": "role_unspecified",
+      "state": "open"
+    }
+  ],
+  "cursors": {},
+  "processed": [
+    "00d4e977c694cf2aeddc11ceef48dec1b601632a1add64e8a1968cb68152ea05",
+    "0463cf91e36cff6ca198c9c3743f1c84a4054101f9226f486fa6ff78505e54e6",
+    "08d2388f01adcb08a1b2101a888d99f631c73920923237ab62a13ba66310d48c",
+    "1adaa2b3c4f8aa6ee67c73e2f06ae3f7aa8dd7948dd55b6553abf37d6a2d0841",
+    "1dc71676d9d237d4ad74b39c417161925ee1248437e9802e344082e9bcd3ef71",
+    "1ed2538880bd7d7a91a80c7718ee20206b1690c386e257be5340ca0fc92f8d41",
+    "311565939fe70ddef0076f7b4fcab9f916115510d313b4e4655a8aeb6b4b678c",
+    "3b945e5b3d1da4ab47dc6c55c11d8b3305ad7ad746463826d08ae129ba26671d",
+    "3d96ae5dbdf2e64868ab08b489b02b4d6929354e7d9271633f02c2c279adfc3e",
+    "455feaccae0dd4cb57fc5a8a788cdf8dc36ef3f10ea699908679f8a5cbc52ca7",
+    "48d9440c510648711b5017e9ca4bb9eecd5ee43e6787a39dedf7fb966f38743b",
+    "4aeaf85df671f3ec3e7518ba2bd3dbb04cc4dd1f4f700d0c54b042a70d91b94d",
+    "5413c309ca9c835336dfc1e359ff207fd6a49fa3eed3aeeffeb2170a84a5455c",
+    "5c0e00780121523f8a592ed7b68129c9fc5dbf3e94762f1f68646cb6c6320eeb",
+    "6e4756f591a6f9cc2ef18a497146864acfa7cbad50074c941f32f601544cea53",
+    "7ad17d08725d1f357dd07c81f867777310283c59ab2909036fb3755e7937b071",
+    "86092619e7e3db70a7a42db70a229ceb2623f6a84c658f892db793be188faf04",
+    "8e0add53b480d4f5de7a485182068f3ae723442f9390fa50e7414d9717502f89",
+    "a2b70f47928010598e88c17064400b34b8a2cb3f4e8402a56fde626e508b82e0",
+    "a592373d9acd60fbc8de3ad13b79be19418a991ab471b18e433adeb1a1ae5308",
+    "a9136faa7ccbf9fc008f897bc391e132e0338ab752dbdef5d133f3a0a1cb58c4",
+    "b1ce61891adfda224d2a262f083834754beea15a82e8142cb7908c5ce6cb1e2d",
+    "bbcabdc444c67d3fda93b3b5c680ecbd0e796e7154166ec3540bedfc98b2b960",
+    "c56771ffee6adcebf58ef17e6bf408fa725b770f2cd6de477f483dd4a95ff875",
+    "cae191c2875a76e6fa2ef935f4db15e4655b54e6ece36ac287923d002883168b",
+    "e914ef2041843272eab7c5d305fd63e765709f2d9ea0d7df9615d36e2b8c0f05",
+    "ee0f0ccedb6ebf019b87ef4c9fe3b3a0772af12dd86aa1719a64d19a88de3f58",
+    "f18b3c7f4897dc64dd91104aa15c5490119ebe06178750905ec370b145f08308",
+    "f7e216f29e3a466db6541a30a86bb6c2a4c566e773ff8c642d1954e17d51455b"
+  ],
+  "last_daily_sync": null,
+  "last_weekly_scan": null,
+  "updated_at": "2026-12-19T12:14:05.218383+00:00"
+}

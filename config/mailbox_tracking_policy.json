@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "approved_at": "2026-12-19",
+  "providers": ["gmail", "outlook"],
+  "scan_interval_hours": 3,
+  "incremental_overlap_hours": 72,
+  "weekly_reconciliation_days": 30,
+  "initial_backfill_start": "2026-09-01T00:00:00Z",
+  "no_response_days": 30,
+  "daily_sync_local_time": "09:00",
+  "timezone": "Europe/Paris",
+  "weekly_reconciliation_day": "Monday",
+  "source_snapshot": "data/job_tracking/mailbox_reconciliation_2026-12-19.json",
+  "ledger_path": "data/job_tracking/mailbox_tracking.json",
+  "github_remote": "https://github.com/yanx2014/Bank_Job_Reaseach.git",
+  "github_branch": "codex/ai-job-search-2026-12-19",
+  "github_sync_paths": ["data/job_tracking/mailbox_tracking.json", "data/job_tracking/applications.csv", "data/job_tracking/application_events.csv"],
+  "event_types": [
+    "sent_application", "submission_acknowledgment", "assessment", "interview",
+    "interview_rescheduled", "rejection", "position_closed", "offer", "hired",
+    "withdrawn", "completion_reminder", "recruiter_feedback", "status_unknown"
+  ],
+  "terminal_statuses": ["rejected", "rejected_after_interview", "rejected_position_filled", "position_closed_without_review", "hired", "withdrawn"],
+  "automatic_match": ["verified_application_id", "unique_requisition_and_company", "unique_thread", "unique_exact_company_and_title"],
+  "review_on": ["role_unspecified", "multiple_matches", "conflicting_identifiers", "uncertain_event", "terminal_conflict", "unverified_sender"],
+  "immediate_alerts": ["assessment", "interview", "interview_rescheduled", "offer"],
+  "publish_metadata_only": true
+}
