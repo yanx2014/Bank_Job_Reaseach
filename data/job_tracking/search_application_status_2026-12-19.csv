@@ -43,7 +43,7 @@ rank,company,role,application_url,status,reason
 42,Base Power,"Software Engineer, Core Experience",https://jobs.ashbyhq.com/base-power/8526b173-27e7-4dac-a96f-c71214906758,unconfirmed,Submission attempted; employer receipt not confirmed
 43,Base Power,"Software Engineer, Growth",https://jobs.ashbyhq.com/base-power/3bc0ab1f-fac8-4390-9c89-471c942725c3,unconfirmed,Submission attempted; employer receipt not confirmed
 44,Notion,"Software Engineer, Trust & Safety",https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0,excluded,Minimum directly relevant experience exceeds verified profile
-45,Coinbase,Software Engineer,https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792,draft,Required field or form validation could not be completed
+45,Coinbase,Software Engineer,https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792,pending_verification,Employer requires email human verification
 46,StubHub,Software Engineer II - Active Support,https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5048778101,excluded,Minimum directly relevant experience exceeds verified profile
 47,Snowflake,"Software Engineer — Engineering Systems, Continuous Integration",https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594,excluded,Minimum directly relevant experience exceeds verified profile
 48,Ambrook,"Software Engineer, AI Platform",https://jobs.ashbyhq.com/ambrook/7d6855bd-c70c-4b39-a8bf-cb1cb392a71c,unconfirmed,Submission attempted; employer receipt not confirmed
