@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "effective_date": "2026-12-19",
+  "mode": "temporary_preference",
+  "preferred_discovery_sources": ["LinkedIn", "employer career sites", "Ashby", "Lever"],
+  "preferred_ats": ["ashby", "lever"],
+  "linkedin_easy_apply": "prefer_when_eligible_and_available",
+  "linkedin_external_apply": "inspect_destination_ats_and_respect_temporary_pause",
+  "paused_automatic_submission_ats": ["greenhouse"],
+  "other_ats": "inspect_actual_form_for_eligibility_and_verification_requirements",
+  "existing_pending_verifications": "retain_status_and_manual_handoff",
+  "retry_unconfirmed_submissions": false,
+  "record_submission_only_on_confirmation": true,
+  "reason": "Greenhouse currently requires direct email verification and the mailbox connector withholds its codes. Prefer platforms with a normal completion path."
+}
