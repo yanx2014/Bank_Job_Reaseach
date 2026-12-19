@@ -1,7 +1,6 @@
 # Secure ATS Automation Architecture
 
-Status: Phases 1 through 4 implemented on 2026-09-22. Live provider enrollment,
-ATS pilots and final-submission activation remain pending.
+Status: existing ATS foundation and CDPQ confirmed submission are implemented. Generalized live acceptance and the new programme are tracked in [PRODUCTION_ROADMAP.md](PRODUCTION_ROADMAP.md).
 
 ## Goal
 
@@ -11,7 +10,7 @@ Create a resumable system that discovers eligible jobs, avoids duplicate work, p
 
 ```mermaid
 flowchart TD
-    A[LinkedIn search queue] --> B[Eligibility and duplicate gate]
+    A[Multi-source search and evaluation] --> B[Eligibility and duplicate gate]
     B --> C[Application orchestrator]
     C --> D[ATS adapter and browser]
     D --> E[Employer ATS]
@@ -23,10 +22,10 @@ flowchart TD
 
 ### 1. GitHub control plane
 
-GitHub stores only versioned, non-secret configuration and application history:
+GitHub is public and stores code, versioned policy and permitted non-sensitive application metadata. Existing tracked historical documents and candidate data need controlled migration in Phase 1/2.
 
-- `profile/APPLICATION_KNOWLEDGE_BASE.md`: verified candidate facts and reusable form mappings.
-- `data/job_application_registry.csv` and `.json`: canonical offer identity, screening result, application state and evidence.
+- The existing candidate evidence and validated CV paths are legacy inputs pending private local migration; new personal values live in private storage.
+- `data/job_tracking/`: normalized offer, evaluation, current application, event and document metadata. The legacy registry remains a read-compatible deduplication source.
 - Proposed `data/ats_account_registry.json`: metadata only, such as ATS platform, employer, account state, last check and credential-provider item reference. It must never contain a password, verification code, reset URL, session cookie or security answer.
 - `config/ATS_ACCOUNT_AND_AUTH_POLICY.md`: authentication and approval rules.
 - Proposed `config/ats_adapters/`: versioned ATS-specific field mappings and validation rules.
@@ -65,8 +64,8 @@ Initial adapters should target Greenhouse, SuccessFactors, Workday, Lever, Smart
 
 This plane is isolated from GitHub, application logs and model-visible state.
 
-- A password-manager provider adapter retrieves or creates a credential item scoped to the exact ATS origin and account identifier.
-- The provider can be backed by a dedicated vault in 1Password, Bitwarden or another approved manager; the concrete provider is selected during implementation.
+- The existing 1Password CLI provider retrieves or creates a credential item scoped to the exact ATS origin and account identifier.
+- 1Password is the approved provider; use its existing exact-origin integration and OS-keyring token storage.
 - Browser authentication uses a secure handoff so plaintext passwords are entered into the ATS without being copied into prompts, source code, GitHub or logs.
 - The Outlook connector searches only for an expected sender, employer domain, job reference and narrow time window.
 - Verification codes, magic links and reset links are treated as secrets. The orchestrator records only `verification_requested`, `verification_completed` or `verification_failed`.
@@ -77,16 +76,17 @@ Developer mode can connect custom MCP servers and plugins, but it does not make 
 
 ### 5. Approval service
 
-The approval service issues short-lived, single-use authorization records. A prior blanket preference does not replace the action-time check.
+The approval service issues short-lived, single-use authorization records. A valid bounded campaign mandate may derive a job-bound, one-use approval; each mutation still requires the action-time check. Phase 6 must enforce campaign quantity limits.
 
 | Action | Automation level | Gate |
 | --- | --- | --- |
 | Search, screen and deduplicate offers | Automatic | None after configuration |
 | Fill non-secret fields and upload a CV | Automatic | Existing standing authorization |
-| Request a sign-in or password-reset email | Automatic after matching the known ATS origin | Audit record |
-| Create an ATS account | Prepared automatically | Explicit action-time confirmation before creation |
-| Change or save a password | Secure handoff | User completes or explicitly confirms the change |
-| Submit a job application | Prepared automatically | Explicit action-time confirmation for that application |
+| Request a sign-in or account-existence probe | One controlled probe on verified ATS origin | Audit record and reconcile evidence |
+| Reset an existing account password | Secure origin-bound flow | One-use reset approval and verified message |
+| Create an ATS account | Prepared automatically | Job-bound authorization, directly approved or derived from a valid mandate |
+| Change or save a password | Secure handoff to 1Password/browser | Scoped reset or creation approval, direct or valid mandate-derived |
+| Submit a job application | Prepared automatically | Job-bound one-use authorization, directly approved or derived from a valid mandate |
 | Marketing or job-alert subscription | Off by default | Separate opt-in |
 
 ### 6. State machines
@@ -114,14 +114,14 @@ Every transition is append-only in the event log and updates the canonical curre
 
 | Data class | GitHub | Secure vault | Model/browser session |
 | --- | --- | --- | --- |
-| Verified profile facts, including postal code and date of birth | Yes | No | Only when required by a form |
+| Verified profile and question answers | Existing tracked legacy data pending migration; new values excluded | Secure reference if necessary | Private local storage; use only when required by a form |
 | Offer metadata, decisions and status | Yes | No | Yes |
 | ATS account existence and credential item reference | Metadata only | Reference target | Status only |
 | Passwords and security answers | Never | Yes | Secure entry only |
 | Verification codes and reset or magic links | Never | Optional transient broker only | Secure handoff only |
 | Session cookies and tokens | Never | Never exported | Browser runtime only |
 
-Date of birth is sensitive personal data. It is versioned because the user explicitly requested reusable GitHub storage, but adapters must disclose it only when an application form requires it.
+The latest approved storage policy keeps personal applicant data, answers and generated artifacts private. Phase 1/2 must update candidate source loaders and post-application capture allowlists before automated live use. Existing Git history is preserved during baseline reconciliation.
 
 ### 8. Reliability and safety controls
 
@@ -134,7 +134,7 @@ Date of birth is sensitive personal data. It is versioned because the user expli
 - Close completed offer and ATS tabs while keeping only the active search results and current application tabs.
 - Use least-privilege connectors and rotate or revoke connector access independently of the GitHub repository.
 
-## Proposed implementation phases
+## Historical implementation phases (prior ATS programme)
 
 1. **Completed:** add schemas for ATS account metadata, event records and adapter contracts; build validation and secret-scanning tests.
 2. **Completed:** implement the orchestrator state machine, deterministic eligibility engine and preflight checks against the existing job registry.
@@ -143,12 +143,13 @@ Date of birth is sensitive personal data. It is versioned because the user expli
    answers, upload the selected CV, checkpoint resumable progress, classify
    authentication and challenge pages, reconcile page state and close completed
    tabs while preserving active search pages. Final submission is structurally
-   unavailable from this browser interface.
+   unavailable from the historical Phase 3 browser interface; the Phase 5 bridge
+   separately supports a controlled final action.
 4. **Completed:** integrate a 1Password CLI provider with an OS-keyring-backed
    service-account token, exact-origin browser handoff, a delegated Microsoft Graph
    mailbox broker with narrow message filters, one-use account-action approvals and
    a ChatGPT-facing MCP control plane that returns only non-secret status.
-5. Pilot account lookup and recovery without final submission, run a security review, then enable one-use submission approvals.
+5. Submission guard, account lifecycle, restart and CDPQ Workday pilot implemented; CDPQ confirmed and captured. Cross-platform controlled acceptance remains open.
 6. Add scheduling for country queues, monitoring and automated recovery. Reuse
    the Phase 3 reconciliation and safe tab-cleanup primitives.
 
@@ -161,3 +162,14 @@ Date of birth is sensitive personal data. It is versioned because the user expli
 - Account creation, password changes and final submission have distinct gates.
 - An uncertain submit cannot trigger a blind retry.
 - The end-to-end pilot passes on at least two ATS platforms with redacted audit evidence.
+
+
+## New programme interfaces (planned)
+
+- Search worker returns structured offer identity, official URL, facts and evidence. Evaluation worker returns gate decisions, reasons, policy version and verified skills. The coordinator alone persists ranked eligible offers as ELIGIBLE_QUEUED in the normalized registry.
+- Queue removal hides an unsubmitted offer and retains a deduplication marker. Claiming an application and checking entity/campaign caps must be atomic, using the existing workflow database.
+- Candidate and question memory is private local, with scoped normalized questions, exact labels/options, provenance, validity and waiting application IDs. Validated answer commits and a durable resumption hook must recover idempotently; keep application status and outcome projections consistent.
+- Account connection health reports identity and availability only; reuse 1Password, Outlook Graph and connected Gmail/Outlook. LinkedIn uses supported authorized access or user interaction. Never export auth sessions. Existing scheduled search and three-hour mailbox tracking are reused.
+- Resume generation preserves the two canonical names, hashes and language rules. Cover letters integrate recruiter resources, official employer facts and verified evidence; generated artifacts stay private until an authorized use.
+- Apply and start-applications reuse the existing origin-bound prepare/submit split and verified capture. Tracking classifies mailbox evidence independently of submission state. The assisted pilot captures ten real applications after non-interactive acceptance.
+- All skills have explicit input/output, allowed tools and acceptance criteria; Phase 8 executes the roadmap end-to-end scenarios using headless browser fixtures and controlled provider adapters. Live acceptance is separately evidenced.

@@ -51,7 +51,7 @@ En cas de contradiction, l'instruction explicite la plus récente de Yann-Emmanu
 ## Sources et automatisation actuelles
 
 Voir `docs/CANDIDATE_UPDATE_2026-10-09.md`, le profil bilingue, le catalogue par
-`evidence_id` et la stratégie de recherche v8. Les PDF canoniques sont validés par
+`evidence_id` et la stratégie de recherche active générée depuis la politique canonique. Les PDF canoniques sont validés par
 Yann ; les variantes sont historiques. Toute soumission confirmée exige la
 capture CSV et le contrôle du push GitHub. Les CSV de contacts et de recruteurs
 restent exclusivement dans `runtime/private/`.

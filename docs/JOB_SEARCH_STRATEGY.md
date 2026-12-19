@@ -1,7 +1,7 @@
 # Stratégie de recherche active
 
-Référence générée depuis `recherche_emploi/config/linkedin_search_criteria.yaml` (version 8).
-Empreinte du texte source : `40d6a0654fa40dfcf5065cb18aa673c64e41a9e307f3cde288b1a6fbe77e652c`.
+Référence générée depuis `recherche_emploi/config/linkedin_search_criteria.yaml` (version 9).
+Empreinte du texte source : `cee89a4f7681ed4d3638dcf31618fea619384446b7af83dba65c8518059b3d6a`.
 
 Ne pas modifier ce document directement. Modifier la politique validée puis
 exécuter `python scripts/job_search_policy.py --write`.
@@ -12,7 +12,9 @@ Requête exacte : Forward Deployed Engineer OR Applied AI Engineer OR Software E
 
 Publication : Le mois passé. Niveau : Premier emploi et profils avec 0–3 ans. Types : Temps plein.
 Entreprise : toute taille et tout secteur pertinent ; en France, entreprises technologiques américaines.
-Salaire de base annuel minimum : 120,000 USD ou équivalent ; salaire inconnu = SALARY_TO_VERIFY.
+Salaire de base annuel minimum : 120,000 USD ou équivalent.
+Critère salarial PASS si le salaire ou le maximum de la fourchette atteint le seuil, ou si le salaire est non communiqué (PASS).
+Critère salarial FAIL si le salaire ou le maximum de la fourchette est inférieur au seuil.
 Télétravail, hybride ou sur site ; vérifier le lieu réel du travail et les exigences d'autorisation.
 Recherche quotidienne : LinkedIn, Indeed, sites carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail.
 Easy Apply et candidature classique utilisent ces mêmes filtres ; seul le filtre
@@ -46,7 +48,7 @@ Compatibilité moyenne, élevée ou absente : qualification complète, sans nive
 - `target_job_family`
 - `france_american_technology_company`
 - `work_arrangement_and_location_verified`
-- `salary_minimum_or_salary_to_verify`
+- `salary_minimum_or_undisclosed`
 - `mandatory_experience_at_most_3_years`
 - `not_internship_or_apprenticeship`
 - `minimum_two_verified_skills`

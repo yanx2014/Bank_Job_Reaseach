@@ -1,6 +1,7 @@
 # Règles de collecte et de remplissage du suivi des candidatures
 
-**Version :** 1.0.0  
+**Version :** 1.0.0 (contrat CSV), règles réconciliées le 19 décembre 2026
+
 **Validation utilisateur :** 7 octobre 2026  
 **Portée :** recherche LinkedIn, qualification, candidature ATS, candidature
 simplifiée, documents, recruteurs et résultats.
@@ -27,35 +28,15 @@ Le registre historique `data/job_application_registry.csv` reste consulté en
 lecture pour empêcher la réanalyse ou la nouvelle soumission d'une ancienne offre.
 Il n'est pas supprimé ni écrasé par cette version.
 
-## 2. Recherche LinkedIn active
+## 2. Recherche active
 
-### Requête commune
-
-Entrer exactement :
-
-```text
-analyst secteur services bancaires banque d'investissement services financiers entreprises de 501 employés ou plus
-```
-
-### Filtres communs
-
-- date de publication : `Le mois passé` ;
-- niveau d'expérience : `Premier emploi` ;
-- types d'emploi : `Temps plein` et `Contrat`.
-
-Pour `linkedin_easy_apply`, ajouter `Candidature simplifiée`. Pour
-`linkedin_classic`, utiliser les mêmes éléments sans ce filtre.
-
-### Ordre des marchés
-
-1. New York ;
-2. Londres ;
-3. Suisse ;
-4. Île-de-France.
-
-Terminer tous les résultats exacts pertinents d'un marché avant de passer au
-suivant. Une session distincte est enregistrée dans `search_runs.csv` pour chaque
-couple marché/mode.
+Appliquer la [politique de recherche canonique](../recherche_emploi/config/linkedin_search_criteria.yaml),
+la [stratégie générée](JOB_SEARCH_STRATEGY.md) et les [règles de qualification](../config/JOB_QUALIFICATION_POLICY.md).
+Chercher États-Unis puis France, par métier (Forward Deployed Engineer, Applied
+AI Engineer, Software Engineer et titres associés), sur LinkedIn, Indeed, sites
+carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail. Temps plein, 30 jours,
+0–3 ans, sans filtre de niveau si pertinent. Enregistrer chaque run et sa frontière.
+Le mode Easy Apply conserve les mêmes critères avec le filtre propre au canal.
 
 ### Frontière des résultats exacts
 
@@ -123,9 +104,8 @@ l'entreprise : domaine, entité juridique, groupe parent, secteur et tranche
 d'effectif. Les abonnés LinkedIn, le chiffre d'affaires ou la réputation ne prouvent
 pas l'effectif.
 
-- moins de 501 employés : rejet ;
-- effectif inconnu : `review` ;
-- conseil ou services technologiques : rejet ;
+- toute taille et tout secteur pertinent ; en France, entreprise technologique américaine ;
+- conserver les colonnes historiques de taille, secteur et conseil pour compatibilité sans en faire des exclusions générales ;
 - maximum deux candidatures confirmées par entité juridique.
 
 Le nombre de candidatures par entité est calculé depuis `applications.csv`; il ne
@@ -134,29 +114,26 @@ doit pas être enregistré comme compteur statique dans l'offre.
 ### Étape D — compatibilité et qualification
 
 - compatibilité LinkedIn `low` ou `faible` : décision `skip`, motif
-  `LOW_LINKEDIN_FIT`, aucune candidature ni invitation, puis masquer l'offre ;
+  `LOW_LINKEDIN_FIT`, aucune candidature ni invitation; masquer l'offre par interaction autorisée si disponible ;
 - `medium`, `moyen`, `high` ou `élevé` : lancer les portes objectives ;
 - score absent, ambigu ou non lié à l'offre courante : appliquer la qualification
   détaillée complète.
 
-Les portes obligatoires restent : offre active, marché ciblé, ancienneté permise,
-Temps plein ou Contrat, au moins 501 employés, absence de stage/alternance, langue
-obligatoire, expérience obligatoire, sponsoring, exigences indispensables, limite
-par entité et absence de doublon.
+Les portes obligatoires sont celles de la politique canonique : offre active, marché, rôle, récence, temps plein, localisation et mode de travail, employeur compatible, salaire annuel de base ou maximum de fourchette au moins 120 000 USD équivalent (salaire non communiqué accepté), expérience obligatoire 0–3 ans, deux compétences vérifiées, langue, autorisation/sponsoring, autres exigences, limite par entité et absence de doublon.
 
 Chaque décision reçoit `apply`, `skip` ou `review`, un code contrôlé et la version
-des règles. Une offre refusée est enregistrée afin de ne jamais être réanalysée.
+des règles. Une offre refusée est enregistrée; une nouvelle évaluation exige une modification pertinente ou une nouvelle politique.
 
 ### Étape E — documents et recruteur
 
 Pour une offre éligible :
 
 1. prendre la langue originale de l'offre ;
-2. vérifier la dernière version LinkedIn du document correspondant ;
+2. vérifier le document approuvé dans le manifeste de référence ;
 3. exiger la concordance SHA-256 avec le fichier canonique ;
 4. utiliser `CV_Yann-Emmanuel_BROU.pdf` en français ou
    `Resume_Yann-Emmanuel_BROU.pdf` en anglais ;
-5. bloquer si la concordance ne peut pas être prouvée ;
+5. bloquer si l'empreinte canonique ne correspond pas; un écart LinkedIn connu nécessite revue et aucune substitution automatique ;
 6. générer la lettre uniquement lorsqu'elle est demandée ou utile ;
 7. enregistrer chaque artefact dans `application_documents.csv`.
 
@@ -174,8 +151,7 @@ Hello [First name], I have just applied for the [Short title] role. After discov
 ### Étape F — compte, formulaire et blocages
 
 Ordre : chercher l'origine exacte dans 1Password, utiliser le compte trouvé,
-effectuer la récupération si nécessaire, puis créer un compte seulement si aucun
-compte n'est prouvé. Traiter la vérification par l'adresse Outlook approuvée.
+effectuer la récupération si nécessaire, puis créer un compte uniquement après résolution positive de l'état et autorisation liée à l'origine; une récupération sans réponse ne prouve pas l'absence de compte. Traiter la vérification par l'adresse Outlook approuvée.
 
 Le CSV conserve seulement les alias et statuts. Il ne conserve jamais de mot de
 passe, token, cookie, code, lien de vérification, lien de reset, corps d'email ou
@@ -205,9 +181,7 @@ sur la branche GitHub configurée et vérifie l'égalité des SHA local et dista
 Une candidature confirmée ne valide pas le suivi tant que
 `post_application_capture_status` n'est pas `complete` et que cette vérification
 distante n'a pas réussi. En cas d'échec, réconcilier uniquement les CSV depuis le
-reçu sûr; ne jamais resoumettre. Préparer
-ensuite l'invitation recruteur si applicable, puis masquer l'offre LinkedIn pour
-éviter une nouvelle recommandation.
+reçu sûr; ne jamais resoumettre. Préparer ensuite l'invitation recruteur si applicable, conformément aux autorisations et capacités du canal.
 
 ## 4. Règles d'écriture
 
@@ -235,7 +209,7 @@ et appeler `scripts/post_application_capture.py` après confirmation.
 ## 5. Fichier privé des réponses
 
 `runtime/private/form_answers_private.csv` est créé localement à partir du modèle
-d'exemple. Il est destiné à la Phase 6 et à Power Automate Desktop. Il contient une
+d'exemple. Le programme actuel le réutilisera pour la migration vers la mémoire privée des réponses et le registre de questions. Il contient une
 référence sécurisée vers la valeur, sa provenance, sa confiance et sa validation.
 Il ne doit jamais être ajouté à Git. Les mots de passe et codes restent exclus même
 de ce fichier.
@@ -245,12 +219,11 @@ de ce fichier.
 Chaque CSV public correspondra à une table. Les identifiants deviennent des clés
 primaires et étrangères, les énumérations deviennent des contraintes, et
 `dedup_key` reçoit une contrainte `UNIQUE`. Les documents restent dans un stockage
-privé et les secrets restent hors de Supabase. La migration attend la Phase 8, des
-migrations versionnées et des politiques RLS testées.
+privé et les secrets restent hors de Supabase. Une éventuelle migration Supabase est différée; le programme actuel utilise le stockage local privé.
 
-## Règles réconciliées du 9 octobre 2026
+## Règles réconciliées du 19 décembre 2026
 
-La stratégie de recherche canonique est le YAML LinkedIn v7 et sa référence
+La stratégie de recherche canonique est le YAML de recherche actif et sa référence
 docs/JOB_SEARCH_STRATEGY.md. Les contacts et actions nominatives recruteur
 sont privés dans runtime/private/. Seuls les statuts sans données personnelles
 des actions recruteur sont projetés dans application_events.csv. Le contrat

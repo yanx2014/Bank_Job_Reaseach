@@ -1,13 +1,13 @@
 # Workflow de candidature actuel
 
-1. Utiliser la stratégie LinkedIn v7 (`docs/JOB_SEARCH_STRATEGY.md`).
+1. Utiliser la stratégie de recherche active (`docs/JOB_SEARCH_STRATEGY.md`).
 2. Vérifier les portes de qualification et les doublons dans les CSV normalisés.
 3. Sélectionner le PDF canonique validé selon la langue originale de l'offre.
 4. Vérifier le profil et la projection ATS avec `scripts/candidate_sources.py`.
 5. Sélectionner les preuves selon les besoins avec le catalogue evidence_id.
-6. Valider la lettre Vous–Moi–Nous–Rencontre de 250–360 mots ou le message court
+6. Valider la lettre Vous–Moi–Nous–Rencontre de 250–320 mots ou le message court
    de trois paragraphes et 100–140 mots. Vérifier visuellement tout PDF produit.
-7. Commiter et pousser les documents validés avant de commencer le formulaire.
+7. Vérifier les documents et conserver les nouveaux artefacts personnels localement; synchroniser uniquement les métadonnées autorisées.
 8. Remplir depuis la projection structurée. Respecter la revue finale et
    l'autorisation applicable avant tout Submit.
 9. Après confirmation, exécuter la capture commune : offre, candidature,

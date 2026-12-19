@@ -24,6 +24,22 @@ class CandidateUpdateTests(unittest.TestCase):
         self.assertIn("Le mois passé", text)
         self.assertIn("minimum_two_verified_skills", text)
 
+    def test_salary_selection_policy_passes_undisclosed_and_crossing_ranges(self):
+        from scripts.job_search_policy import render
+        text = render(ROOT)
+        self.assertIn("salaire est non communiqué (PASS)", text)
+        self.assertIn("maximum de la fourchette atteint le seuil", text)
+        self.assertIn("maximum de la fourchette est inférieur au seuil", text)
+        self.assertIn("salary_minimum_or_undisclosed", text)
+        for path in ("config/eligibility_policy.json",
+                     "recherche_emploi/config/job_search_keywords.json"):
+            data = json.loads((ROOT / path).read_text(encoding="utf-8"))
+            scope = next(value for value in data.values() if isinstance(value, dict)
+                         and "minimum_annual_base_salary_usd" in value)
+            self.assertEqual(scope["minimum_annual_base_salary_usd"], 120000)
+            self.assertEqual(scope["salary_unknown"], "pass")
+            self.assertEqual(scope["salary_range_basis"], "maximum")
+
     def test_bilingual_projection_matches_validated_pdfs(self):
         self.assertEqual(validate_sources(ROOT)["experience_records"], 4)
         for lang in ("fr", "en"):
