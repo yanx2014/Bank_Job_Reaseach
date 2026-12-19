@@ -1,0 +1,51 @@
+rank,company,role,application_url,status,reason
+1,Twitch,"Software Engineer I, Product Engineering - Discovery & Recommendations",https://job-boards.greenhouse.io/twitch/jobs/8993679002,pending_verification,Employer requires email human verification
+2,Gauntlet,Software Engineer (Early Career),https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565,unconfirmed,Submission attempted; employer receipt not confirmed
+3,Quora,"Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0,confirmed,Employer confirmed receipt
+4,Cohere,"Forward Deployed Engineer, Agentic Platform",https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9,unconfirmed,Submission attempted; employer receipt not confirmed
+5,Tennr,Associate Forward Deployed Engineer,https://jobs.ashbyhq.com/tennr/4b19b1ec-a7ee-43ba-9882-f75bed884b62,unconfirmed,Submission attempted; employer receipt not confirmed
+6,Commure,Forward Deployed Engineer,https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0,unconfirmed,Submission attempted; employer receipt not confirmed
+7,Charta Health,Software Engineer,https://jobs.ashbyhq.com/chartahealth/bf18af86-1742-4c1a-93f8-4edbf3b15bd7,unconfirmed,Submission attempted; employer receipt not confirmed
+8,Netic,Forward Deployed Engineer (New Grad),https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717,unconfirmed,Submission attempted; employer receipt not confirmed
+9,Netic,"Software Engineer, Product (New Grad)",https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf,unconfirmed,Submission attempted; employer receipt not confirmed
+10,LiteLLM,Solutions Engineer,https://jobs.ashbyhq.com/litellm/30b4ca7b-7dc8-44c9-8e20-d10da0b36efb,unconfirmed,Submission attempted; employer receipt not confirmed
+11,Snowflake,Software Engineer - Cortex Tools,https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83,unconfirmed,Submission attempted; employer receipt not confirmed
+12,Charta Health,Forward Deployed AI Engineer,https://jobs.ashbyhq.com/chartahealth/3088555d-de93-4236-add1-41005bf0933b,unconfirmed,Submission attempted; employer receipt not confirmed
+13,Affirm,"Software Engineer I, Backend",https://job-boards.greenhouse.io/affirm/jobs/8222697003,blocked,Required residence selection lacks a truthful option for France
+14,Affirm,"Software Engineer II, Fullstack (Zero to One Labs)",https://job-boards.greenhouse.io/affirm/jobs/8207833003,blocked,Required residence selection lacks a truthful option for France
+15,Parallel Web Systems,"Early Career Software Engineer, Product Engineering",https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c,unconfirmed,Submission attempted; employer receipt not confirmed
+16,DeepIntent,Applied AI Engineer,https://job-boards.greenhouse.io/deepintent/jobs/6268434004,pending_verification,Employer requires email human verification
+17,XPENG Motors,Software Engineer - Computing Platform (New Graduate),https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002,pending_verification,Employer requires email human verification
+18,Secureframe,"Software Engineer, New Grad",https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb,unconfirmed,Submission attempted; employer receipt not confirmed
+19,Vertex Service Partners,Junior AI Engineer,https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009,pending_verification,Employer requires email human verification
+20,Lambda,Software Engineer – Identity & Access Management,https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a,unconfirmed,Employer network/rate limit error; receipt not confirmed
+21,Mercor,"Backend Software Engineer, Infrastructure",https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d,skipped,Mercor permits one engineering application per six months; role 27 selected
+22,Roblox,"Software Engineer, Account Authentication",https://careers.roblox.com/jobs/8469704?gh_jid=8469704,pending_verification,Employer requires email human verification
+23,Roblox,"Software Engineer, Continuous Integration",https://careers.roblox.com/jobs/8448356?gh_jid=8448356,pending_verification,Employer requires email human verification
+24,Twitch,"Software Engineer I, Creator Monetization",https://job-boards.greenhouse.io/twitch/jobs/8986120002,pending_verification,Employer requires email human verification
+25,Goaly,AI Infra Engineer -- Early Career,https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265,unconfirmed,Submission attempted; employer receipt not confirmed
+26,Clera,Forward Deployed Research Engineer,https://jobs.ashbyhq.com/Clera/3a56f68f-3816-4d39-821e-a3c1c11139ec,unconfirmed,Submission attempted; employer receipt not confirmed
+27,Mercor,"Software Engineer, Frontier Data Products",https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728,unconfirmed,Submission attempted; employer receipt not confirmed
+28,Atoms,Backend Engineer,https://job-boards.greenhouse.io/cssmerge/jobs/8987543002,pending_verification,Employer requires email human verification
+29,Roblox,"[2027] Machine Learning Engineer, Early Career",https://careers.roblox.com/jobs/8486186?gh_jid=8486186,pending_verification,Employer requires email human verification
+30,Roblox,"[2027] Security Software Engineer, Early Career",https://careers.roblox.com/jobs/8431693?gh_jid=8431693,pending_verification,Employer requires email human verification
+31,Coinbase,Software Engineer (Prime Spot),https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028,excluded,Minimum directly relevant experience exceeds verified profile
+32,Reddit,"Backend Engineer III, User Safety",https://job-boards.greenhouse.io/reddit/jobs/8263445,pending_verification,Employer requires email human verification
+33,Handshake,Forward Deployed Engineer II,https://jobs.ashbyhq.com/handshake/593e9ac8-e9c9-4f95-9c34-fa674fcfbbad,excluded,Minimum directly relevant experience exceeds verified profile
+34,Atoms,Full Stack Engineer,https://job-boards.greenhouse.io/cssmerge/jobs/8982048002,pending_verification,Employer requires email human verification
+35,Atoms,Back-End Engineer - Fleet Management,https://job-boards.greenhouse.io/cssmerge/jobs/8982051002,pending_verification,Employer requires email human verification
+36,Atoms,Full-Stack Engineer - Fleet Management,https://job-boards.greenhouse.io/cssmerge/jobs/8980602002,pending_verification,Employer requires email human verification
+37,Roblox,"Software Engineer, Identity and Access Management",https://careers.roblox.com/jobs/8402973?gh_jid=8402973,pending_verification,Employer requires email human verification
+38,Illumio,"Software Engineer, Cloud Security",https://jobs.ashbyhq.com/illumio/ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b,unconfirmed,Submission attempted; employer receipt not confirmed
+39,Base Power,"Software Engineer, Backend",https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410,unconfirmed,Submission attempted; employer receipt not confirmed
+40,Twitch,"Software Engineer I, Ads",https://job-boards.greenhouse.io/twitch/jobs/8971865002,pending_verification,Employer requires email human verification
+41,Base Power,Forward Deployed Engineer,https://jobs.ashbyhq.com/base-power/f0f024b0-2c68-44fe-a6dd-3095bfbbccb6,unconfirmed,Submission attempted; employer receipt not confirmed
+42,Base Power,"Software Engineer, Core Experience",https://jobs.ashbyhq.com/base-power/8526b173-27e7-4dac-a96f-c71214906758,unconfirmed,Submission attempted; employer receipt not confirmed
+43,Base Power,"Software Engineer, Growth",https://jobs.ashbyhq.com/base-power/3bc0ab1f-fac8-4390-9c89-471c942725c3,unconfirmed,Submission attempted; employer receipt not confirmed
+44,Notion,"Software Engineer, Trust & Safety",https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0,excluded,Minimum directly relevant experience exceeds verified profile
+45,Coinbase,Software Engineer,https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792,draft,Required field or form validation could not be completed
+46,StubHub,Software Engineer II - Active Support,https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5048778101,excluded,Minimum directly relevant experience exceeds verified profile
+47,Snowflake,"Software Engineer — Engineering Systems, Continuous Integration",https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594,excluded,Minimum directly relevant experience exceeds verified profile
+48,Ambrook,"Software Engineer, AI Platform",https://jobs.ashbyhq.com/ambrook/7d6855bd-c70c-4b39-a8bf-cb1cb392a71c,unconfirmed,Submission attempted; employer receipt not confirmed
+49,Roblox,"Software Engineer, Data Tooling",https://careers.roblox.com/jobs/8395051?gh_jid=8395051,pending_verification,Employer requires email human verification
+50,Notion,"Software Engineer, Collections Infra",https://jobs.ashbyhq.com/notion/0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f,unconfirmed,Submission attempted; employer receipt not confirmed
