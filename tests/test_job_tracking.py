@@ -128,6 +128,15 @@ class JobTrackingContractTests(unittest.TestCase):
             job_tracking.validate_evaluations([row])
         job_tracking.validate_evaluations([{**row, "decision": "review"}])
 
+    def test_policy_11_requires_confirmed_experience_gate(self):
+        row = {"policy_version": "11", "linkedin_fit_level": "high", "decision": "apply",
+               "rejection_reason_code": "", "company_size_gate": "pass", "experience_gate": "review"}
+        with self.assertRaisesRegex(job_tracking.TrackingError, "confirmed experience"):
+            job_tracking.validate_evaluations([row])
+        job_tracking.validate_evaluations([{**row, "decision": "review"}])
+        job_tracking.validate_evaluations([{**row, "experience_gate": "pass"}])
+        job_tracking.validate_evaluations([{**row, "policy_version": "10"}])
+
     def test_recruiter_send_requires_confirmed_application(self) -> None:
         actions = [{"action_status": "sent", "application_id": "app-1", "sent_at": "now"}]
         applications = {"app-1": {"is_applied": "false"}}

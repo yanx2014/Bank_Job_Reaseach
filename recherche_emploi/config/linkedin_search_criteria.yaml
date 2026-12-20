@@ -1,4 +1,4 @@
-version: 10
+version: 11
 updated_at: "2026-12-20"
 owner: "Yann-Emmanuel BROU"
 scope: "linkedin_job_search_and_application_tracking"
@@ -20,10 +20,10 @@ search:
     fr: "Le mois passé"
     en: "Past month"
   experience_level:
-    value: "early_career_0_to_3_years"
+    value: "early_career_0_to_1_years"
     linkedin_code: "2"
-    fr: "Premier emploi et profils avec 0–3 ans"
-    en: "Entry level and 0–3 years"
+    fr: "Premier emploi et profils avec 0–1 an"
+    en: "Entry level and 0–1 years"
   job_types:
     - value: "full_time"
       linkedin_code: "F"
@@ -46,7 +46,8 @@ search:
     GB: "American companies with at least 1000 global employees"
   employer_headquarters_country: "US"
   unknown_employer_origin_action: "REVIEW"
-  max_required_experience_years: 3
+  max_required_experience_years: 1
+  experience_rule: "Reject postings with mandatory minimum experience above 1 year; a range with minimum at most 1 year is eligible on this criterion if verified relevant experience meets the minimum. Unstated duration passes this criterion."
   per_role_queries: "recherche_emploi/config/job_search_keywords.json"
   sources: ["LinkedIn", "Indeed", "company career sites", "Greenhouse", "Lever", "Ashby", "Workday", "Gmail job alerts"]
   cadence: "daily"
@@ -126,7 +127,7 @@ qualification:
     - "france_uk_minimum_global_employees"
     - "work_arrangement_and_location_verified"
     - "salary_minimum_or_undisclosed"
-    - "mandatory_experience_at_most_3_years"
+    - "mandatory_experience_at_most_1_year"
     - "not_internship_or_apprenticeship"
     - "minimum_two_verified_skills"
     - "mandatory_experience"

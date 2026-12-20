@@ -8,7 +8,7 @@ Validation : 20 décembre 2026.
 - **États-Unis** : employeurs américains, à distance, en hybride ou sur site. Travail à distance depuis la France si explicitement autorisé ; mobilité aux États-Unis. Vérifier autorisation de travail/sponsoring et géographie réelle.
 - **France** : entreprises américaines comptant au moins 1 000 salariés dans le monde, à distance, en hybride ou sur site ; mobilité nationale.
 - **Royaume-Uni** : entreprises américaines comptant au moins 1 000 salariés dans le monde, à distance, en hybride ou sur site ; vérifier le sponsoring requis.
-- **Expérience** : début de carrière, 0 à 3 ans ; vérifier les exigences obligatoires avec l'expérience pertinente démontrée. Chercher aussi sans filtre de niveau si le classement est incomplet.
+- **Expérience** : début de carrière, 0 à 1 an ; rejeter toute exigence minimale obligatoire supérieure à un an ; vérifier les exigences obligatoires avec l'expérience pertinente démontrée. Chercher aussi sans filtre de niveau si le classement est incomplet.
 - **Contrat** : temps plein ; exclure les stages, alternances, temps partiels et offres de prestation indépendante.
 - **Publication** : 30 derniers jours ; vérifier la date officielle.
 - **Salaire annuel de base** : minimum 120 000 USD ou équivalent en France et au Royaume-Uni. Le critère salarial est PASS si le salaire de base publié ou le maximum de la fourchette atteint ou dépasse le seuil, ou si le salaire n’est pas communiqué. Il est FAIL si le salaire de base publié ou le maximum de la fourchette est inférieur au seuil. Consigner devise, taux/date/source de conversion, base/hors bonus/actionnariat.

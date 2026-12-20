@@ -1,5 +1,7 @@
 # Mots-clés canoniques pour la recherche d'offres
 
+> Référence de la veille bancaire historique. Pour la recherche active IA, appliquer les [critères actuels](../../config/linkedin_search_criteria.yaml) (0 à 1 an d’expérience obligatoire au maximum).
+
 Dernière mise à jour : 2026-09-11
 
 ## Filtres obligatoires

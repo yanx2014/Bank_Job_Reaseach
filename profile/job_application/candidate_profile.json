@@ -508,9 +508,9 @@
     ],
     "countries": [
       "US",
-      "FR"
+      "FR",
+      "GB"
     ],
-    "france_employers": "American technology companies",
     "work_arrangements": [
       "remote",
       "hybrid",
@@ -518,16 +518,28 @@
     ],
     "relocation": [
       "FR",
-      "US"
+      "US",
+      "GB"
     ],
     "experience_years": {
       "minimum": 0,
-      "maximum": 3
+      "maximum": 1
     },
     "employment_type": "full_time",
     "minimum_annual_base_salary_usd": 120000,
-    "salary_unknown": "salary_to_verify",
-    "maximum_posting_age_days": 30
+    "salary_unknown": "pass",
+    "salary_range_basis": "maximum",
+    "maximum_posting_age_days": 30,
+    "employer_headquarters_country": "US",
+    "minimum_global_employees_by_market": {
+      "US": 0,
+      "FR": 1000,
+      "GB": 1000
+    },
+    "remote_us_employer_work_locations": [
+      "US",
+      "FR"
+    ]
   },
   "projects": [
     {

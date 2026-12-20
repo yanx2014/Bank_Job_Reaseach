@@ -253,8 +253,10 @@ def validate_evaluations(rows: list[dict[str, str]]) -> None:
             raise TrackingError(
                 f"offer_evaluations row {row_number}: skipped decision requires a reason code"
             )
-        if row.get("policy_version") in {"10", "v10"} and row["decision"] == "apply" and row["company_size_gate"] != "pass":
+        if row.get("policy_version") in {"10", "v10", "11", "v11"} and row["decision"] == "apply" and row["company_size_gate"] != "pass":
             raise TrackingError(f"offer_evaluations row {row_number}: current policy requires confirmed company-size gate")
+        if row.get("policy_version") in {"11", "v11"} and row["decision"] == "apply" and row["experience_gate"] != "pass":
+            raise TrackingError(f"offer_evaluations row {row_number}: current policy requires confirmed experience gate")
         if row["company_size_gate"] == "fail" and row["decision"] != "skip":
             raise TrackingError(
                 f"offer_evaluations row {row_number}: failed company-size gate must be skipped"

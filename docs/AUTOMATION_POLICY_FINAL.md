@@ -367,7 +367,7 @@ Garde-fous :
 - CDI uniquement ;
 - Île-de-France ;
 - offre active ou republiée depuis quatorze jours maximum ;
-- environ 0 à 3 ans d’expérience ;
+- environ 0 à 3 ans d’expérience dans le cadre historique de cette campagne bancaire ; pour la recherche active IA, appliquer [la politique actuelle](../recherche_emploi/config/linkedin_search_criteria.yaml), maximum 1 an d’expérience obligatoire ;
 - familles Business Analyst Risk/Finance, Risk IT/MOA Risques, Risk Data/Reporting ou Process/Transformation Risk-Finance-Operations ;
 - aucune compétence obligatoire majeure absente du parcours réel ;
 - documents personnalisés et vérifiés ;

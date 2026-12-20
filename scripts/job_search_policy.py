@@ -44,6 +44,7 @@ def render(root: Path = ROOT) -> str:
     limit = scalar(r'^  maximum_confirmed_applications_per_legal_entity: (\d+)$', qualification)
     if len(job_types) != 1 or len(markets) != 3 or not gates or not boundaries:
         raise ValueError("search_policy_shape_changed")
+    experience_max = scalar(r'^  max_required_experience_years: (\d+)$', section("search"))
     france_size = scalar(r'^    FR_minimum_global_employees: (\d+)$', section("search"))
     uk_size = scalar(r'^    GB_minimum_global_employees: (\d+)$', section("search"))
     digest = hashlib.sha256(source.encode("utf-8")).hexdigest()
@@ -54,6 +55,7 @@ def render(root: Path = ROOT) -> str:
              "exécuter `python scripts/job_search_policy.py --write`.", "",
              "## Requête et filtres", "", f"Requête exacte : {query}", "",
              f"Publication : {date}. Niveau : {level}. Types : {' et '.join(job_types)}.",
+             f"Rejeter toute exigence minimale obligatoire supérieure à {experience_max} an(s), même si le candidat possède davantage d’expérience. Durée non précisée : critère satisfait.",
              f"Entreprise : groupe américain de toute taille aux États-Unis ; au moins {france_size} salariés dans le monde en France et {uk_size} au Royaume-Uni.",
              "Siège américain et effectif requis vérifiés ; sinon revue. Sponsoring britannique confirmé.",
              f"Salaire de base annuel minimum : {int(salary):,} USD ou équivalent.",

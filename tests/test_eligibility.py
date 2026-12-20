@@ -121,6 +121,26 @@ class EligibilityTests(unittest.TestCase):
         )
         self.assertEqual(decision.status, EligibilityStatus.INELIGIBLE)
 
+    def test_one_year_required_experience_boundary(self):
+        for years in (0, 0.5, 1):
+            with self.subTest(years=years):
+                self.assertEqual(self.evaluate(self.posting(mandatory_experience_years=years,
+                    verified_relevant_experience_years=2)).status, EligibilityStatus.ELIGIBLE)
+        for years in (1.01, 2, 3):
+            with self.subTest(years=years):
+                for actual in (3, None):
+                    self.assertEqual(self.evaluate(self.posting(mandatory_experience_years=years,
+                        verified_relevant_experience_years=actual)).status, EligibilityStatus.INELIGIBLE)
+        self.assertEqual(self.evaluate(self.posting(mandatory_experience_years=0)).status,
+                         EligibilityStatus.ELIGIBLE)
+        self.assertEqual(self.evaluate(self.posting(mandatory_experience_years=1)).status,
+                         EligibilityStatus.NEEDS_REVIEW)
+        self.assertEqual(self.evaluate(self.posting(mandatory_experience_years=1,
+                         verified_relevant_experience_years=0.5)).status, EligibilityStatus.INELIGIBLE)
+        for invalid in (-1, float("nan"), float("inf")):
+            self.assertEqual(self.evaluate(self.posting(mandatory_experience_years=invalid,
+                             verified_relevant_experience_years=3)).status, EligibilityStatus.NEEDS_REVIEW)
+
     def test_unstated_experience_passes(self) -> None:
         self.assertEqual(self.evaluate(self.posting()).status, EligibilityStatus.ELIGIBLE)
 

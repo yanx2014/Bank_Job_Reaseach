@@ -35,7 +35,7 @@ la [stratégie générée](JOB_SEARCH_STRATEGY.md) et les [règles de qualificat
 Chercher États-Unis, France, puis Royaume-Uni, par métier (Forward Deployed Engineer, Applied
 AI Engineer, Software Engineer et titres associés), sur LinkedIn, Indeed, sites
 carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail. Temps plein, 30 jours,
-0–3 ans, sans filtre de niveau si pertinent. Enregistrer chaque run et sa frontière.
+0–1 an, sans filtre de niveau si pertinent. Enregistrer chaque run et sa frontière.
 Le mode Easy Apply conserve les mêmes critères avec le filtre propre au canal.
 
 ### Frontière des résultats exacts
@@ -107,7 +107,7 @@ pas l'effectif.
 - siège du groupe parent aux États-Unis ; toute taille aux États-Unis, au moins 1 000 salariés dans le monde pour la France et le Royaume-Uni ;
 - siège ou effectif requis non prouvé : revue ; tranche 501–1 000 ambiguë sans preuve du seuil exact ;
 - conserver les colonnes historiques de secteur et conseil pour compatibilité sans en faire des exclusions générales ;
-- enregistrer le siège, la preuve et l’effectif mondial dans decision_detail ; utiliser policy_version=10 et company_size_gate=pass aux États-Unis (sans seuil), fail en cas de seuil non atteint, unknown en cas de preuve manquante. Une décision apply exige pass.
+- enregistrer le siège, la preuve et l’effectif mondial dans decision_detail ; utiliser policy_version=11 et company_size_gate=pass aux États-Unis (sans seuil), fail en cas de seuil non atteint, unknown en cas de preuve manquante. Une décision apply exige pass pour company_size_gate et experience_gate (version 11).
 - maximum deux candidatures confirmées par entité juridique.
 
 Le nombre de candidatures par entité est calculé depuis `applications.csv`; il ne
@@ -121,7 +121,7 @@ doit pas être enregistré comme compteur statique dans l'offre.
 - score absent, ambigu ou non lié à l'offre courante : appliquer la qualification
   détaillée complète.
 
-Les portes obligatoires sont celles de la politique canonique : offre active, marché, rôle, récence, temps plein, localisation et mode de travail, employeur compatible, salaire annuel de base ou maximum de fourchette au moins 120 000 USD équivalent (salaire non communiqué accepté), expérience obligatoire 0–3 ans, deux compétences vérifiées, langue, autorisation/sponsoring, autres exigences, limite par entité et absence de doublon.
+Les portes obligatoires sont celles de la politique canonique : offre active, marché, rôle, récence, temps plein, localisation et mode de travail, employeur compatible, salaire annuel de base ou maximum de fourchette au moins 120 000 USD équivalent (salaire non communiqué accepté), expérience obligatoire 0–1 an, deux compétences vérifiées, langue, autorisation/sponsoring, autres exigences, limite par entité et absence de doublon.
 
 Chaque décision reçoit `apply`, `skip` ou `review`, un code contrôlé et la version
 des règles. Une offre refusée est enregistrée; une nouvelle évaluation exige une modification pertinente ou une nouvelle politique.

@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updated_at": "2026-12-20",
   "scope": {
     "target_roles": [
@@ -24,7 +24,7 @@
     ],
     "experience_years": {
       "minimum": 0,
-      "maximum": 3
+      "maximum": 1
     },
     "employment_type": "full_time",
     "minimum_annual_base_salary_usd": 120000,

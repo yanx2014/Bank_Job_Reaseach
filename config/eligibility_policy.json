@@ -306,7 +306,7 @@
     ],
     "experience_years": {
       "minimum": 0,
-      "maximum": 3
+      "maximum": 1
     },
     "employment_type": "full_time",
     "minimum_annual_base_salary_usd": 120000,

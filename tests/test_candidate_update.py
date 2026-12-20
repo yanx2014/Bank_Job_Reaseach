@@ -40,6 +40,17 @@ class CandidateUpdateTests(unittest.TestCase):
             self.assertEqual(scope["salary_unknown"], "pass")
             self.assertEqual(scope["salary_range_basis"], "maximum")
 
+    def test_search_experience_preferences_match_across_projections(self):
+        for path, key in (
+            ("config/eligibility_policy.json", "search_preferences"),
+            ("recherche_emploi/config/job_search_keywords.json", "scope"),
+            ("profile/job_application/candidate_profile.json", "career_preferences"),
+        ):
+            scope = json.loads((ROOT / path).read_text(encoding="utf-8"))[key]
+            self.assertEqual(scope["experience_years"], {"minimum": 0, "maximum": 1})
+        from scripts.job_search_policy import render
+        self.assertIn("mandatory_experience_at_most_1_year", render(ROOT))
+
     def test_bilingual_projection_matches_validated_pdfs(self):
         self.assertEqual(validate_sources(ROOT)["experience_records"], 4)
         for lang in ("fr", "en"):

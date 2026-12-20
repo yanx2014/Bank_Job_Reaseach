@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime
@@ -200,6 +201,7 @@ class EligibilityPolicy:
     employer_headquarters_country: str = ""
     minimum_global_employees_by_market: dict[str, int] = field(default_factory=dict)
     remote_us_employer_work_locations: tuple[str, ...] = ()
+    maximum_required_experience_years: float | None = None
 
     @classmethod
     def from_file(cls, path: str | Path) -> EligibilityPolicy:
@@ -227,6 +229,7 @@ class EligibilityPolicy:
             remote_us_employer_work_locations=tuple(
                 payload.get("search_preferences", {}).get("remote_us_employer_work_locations", [])
             ),
+            maximum_required_experience_years=payload.get("search_preferences", {}).get("experience_years", {}).get("maximum"),
             language_aliases={
                 language: tuple(aliases)
                 for language, aliases in payload.get("language_aliases", {}).items()
@@ -425,7 +428,19 @@ class EligibilityEngine:
             gates.append(
                 GateResult("experience", GateStatus.PASS, "no mandatory duration was stated")
             )
-        elif posting.verified_relevant_experience_years is None:
+        elif (not math.isfinite(posting.mandatory_experience_years)
+              or posting.mandatory_experience_years < 0):
+            gates.append(GateResult("experience", GateStatus.REVIEW,
+                                    "mandatory duration must be finite and nonnegative"))
+        elif (self.policy.maximum_required_experience_years is not None
+              and posting.mandatory_experience_years > self.policy.maximum_required_experience_years):
+            gates.append(GateResult("experience", GateStatus.FAIL,
+                                    f"mandatory minimum exceeds {self.policy.maximum_required_experience_years:g} year(s)"))
+        elif posting.mandatory_experience_years == 0:
+            gates.append(GateResult("experience", GateStatus.PASS, "no minimum experience required"))
+        elif (posting.verified_relevant_experience_years is None
+              or not math.isfinite(posting.verified_relevant_experience_years)
+              or posting.verified_relevant_experience_years < 0):
             gates.append(
                 GateResult(
                     "experience",

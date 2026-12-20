@@ -12,7 +12,7 @@ The current search configuration, application documents and tracking code are ma
 | France | American companies with at least 1,000 global employees, remote, hybrid or on-site |
 | United Kingdom | American companies with at least 1,000 global employees, remote, hybrid or on-site, with verified sponsorship compatibility |
 | Relocation | Open to relocation within France or to the United States or United Kingdom |
-| Experience | Early career, 0–3 years. Check each mandatory requirement against demonstrated relevant experience |
+| Experience | Early career, 0–1 years. Check each mandatory requirement against demonstrated relevant experience |
 | Employment | Full-time employment. Internships, apprenticeships, part-time work and independent contracting are excluded |
 | Posting age | Published within the last 30 days, verified against the official vacancy |
 | Employer size and sector | Any size in the US; at least 1,000 global employees in France and the UK; any relevant sector |
