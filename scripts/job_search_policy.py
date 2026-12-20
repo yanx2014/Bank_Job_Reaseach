@@ -42,8 +42,10 @@ def render(root: Path = ROOT) -> str:
     gates = re.findall(r'^    - "(.+)"$', qualification, re.M)
     skill_minimum = scalar(r'^  minimum_explicit_skill_matches: (\d+)$', qualification)
     limit = scalar(r'^  maximum_confirmed_applications_per_legal_entity: (\d+)$', qualification)
-    if len(job_types) != 1 or len(markets) != 2 or not gates or not boundaries:
+    if len(job_types) != 1 or len(markets) != 3 or not gates or not boundaries:
         raise ValueError("search_policy_shape_changed")
+    france_size = scalar(r'^    FR_minimum_global_employees: (\d+)$', section("search"))
+    uk_size = scalar(r'^    GB_minimum_global_employees: (\d+)$', section("search"))
     digest = hashlib.sha256(source.encode("utf-8")).hexdigest()
     lines = ["# Stratégie de recherche active", "",
              f"Référence générée depuis `{SOURCE}` (version {scalar(r'^version: (\d+)$')}).",
@@ -52,12 +54,13 @@ def render(root: Path = ROOT) -> str:
              "exécuter `python scripts/job_search_policy.py --write`.", "",
              "## Requête et filtres", "", f"Requête exacte : {query}", "",
              f"Publication : {date}. Niveau : {level}. Types : {' et '.join(job_types)}.",
-             "Entreprise : toute taille et tout secteur pertinent ; en France, entreprises technologiques américaines.",
+             f"Entreprise : groupe américain de toute taille aux États-Unis ; au moins {france_size} salariés dans le monde en France et {uk_size} au Royaume-Uni.",
+             "Siège américain et effectif requis vérifiés ; sinon revue. Sponsoring britannique confirmé.",
              f"Salaire de base annuel minimum : {int(salary):,} USD ou équivalent.",
              "Critère salarial PASS si le salaire ou le maximum de la fourchette atteint le seuil, "
              f"ou si le salaire est non communiqué ({unknown_salary_action}).",
              "Critère salarial FAIL si le salaire ou le maximum de la fourchette est inférieur au seuil.",
-             "Télétravail, hybride ou sur site ; vérifier le lieu réel du travail et les exigences d'autorisation.",
+             "Télétravail US depuis la France ou les États-Unis ; hybride ou sur site aux États-Unis. Pour les marchés France et Royaume-Uni, vérifier le lieu réel de travail et les exigences d'autorisation.",
              "Recherche quotidienne : LinkedIn, Indeed, sites carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail.",
              "Easy Apply et candidature classique utilisent ces mêmes filtres ; seul le filtre",
              "Candidature simplifiée distingue les deux modes.", "",

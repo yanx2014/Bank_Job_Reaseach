@@ -1,17 +1,20 @@
 # Règles de recherche et de candidature — IA et ingénierie logicielle
 
-Validation : 19 décembre 2026.
+Validation : 20 décembre 2026.
 
 ## Périmètre actif
 
 - **Postes prioritaires** : Forward Deployed Engineer, Applied AI Engineer, Software Engineer. Titres associés dans `recherche_emploi/config/job_search_keywords.json`.
 - **États-Unis** : employeurs américains, à distance, en hybride ou sur site. Travail à distance depuis la France si explicitement autorisé ; mobilité aux États-Unis. Vérifier autorisation de travail/sponsoring et géographie réelle.
-- **France** : entreprises technologiques américaines, à distance, en hybride ou sur site ; mobilité nationale.
+- **France** : entreprises américaines comptant au moins 1 000 salariés dans le monde, à distance, en hybride ou sur site ; mobilité nationale.
+- **Royaume-Uni** : entreprises américaines comptant au moins 1 000 salariés dans le monde, à distance, en hybride ou sur site ; vérifier le sponsoring requis.
 - **Expérience** : début de carrière, 0 à 3 ans ; vérifier les exigences obligatoires avec l'expérience pertinente démontrée. Chercher aussi sans filtre de niveau si le classement est incomplet.
 - **Contrat** : temps plein ; exclure les stages, alternances, temps partiels et offres de prestation indépendante.
 - **Publication** : 30 derniers jours ; vérifier la date officielle.
-- **Salaire annuel de base** : minimum 120 000 USD ou équivalent en France. Le critère salarial est PASS si le salaire de base publié ou le maximum de la fourchette atteint ou dépasse le seuil, ou si le salaire n’est pas communiqué. Il est FAIL si le salaire de base publié ou le maximum de la fourchette est inférieur au seuil. Consigner devise, taux/date/source de conversion, base/hors bonus/actionnariat.
-- Toute taille d'entreprise et tout secteur pertinent ; aucun filtre bancaire ni exclusion générale du conseil.
+- **Salaire annuel de base** : minimum 120 000 USD ou équivalent en France et au Royaume-Uni. Le critère salarial est PASS si le salaire de base publié ou le maximum de la fourchette atteint ou dépasse le seuil, ou si le salaire n’est pas communiqué. Il est FAIL si le salaire de base publié ou le maximum de la fourchette est inférieur au seuil. Consigner devise, taux/date/source de conversion, base/hors bonus/actionnariat.
+- Toute taille d'entreprise aux États-Unis ; minimum 1 000 salariés dans le monde en France et au Royaume-Uni ; tout secteur pertinent ; aucun filtre bancaire ni exclusion générale du conseil.
+
+Siège du groupe parent aux États-Unis et effectif mondial vérifiés sur une source fiable. Un siège ou effectif requis non vérifié impose une revue. Une tranche 501–1 000 exige une preuve du seuil exact ; les tranches 1 001+ satisfont le seuil. Au Royaume-Uni, sponsoring confirmé obligatoire.
 
 ## Découverte quotidienne
 
@@ -25,4 +28,4 @@ Pour LinkedIn, faible compatibilité explicite = rejet ; moyenne, élevée ou ab
 
 ## Liaison technique
 
-`config/eligibility_policy.json` fournit les pays, la récence, le contrat et les compétences à l'outil de préqualification ATS. La recherche applique également les règles de rôle, d'employeur français, de salaire et de lieu de travail. Fournir l'information structurée et vérifiée avant tout envoi.
+`config/eligibility_policy.json` fournit les pays, la récence, le contrat et les compétences à l'outil de préqualification ATS. La recherche applique également les règles de rôle, d’employeur américain et de taille en France/Royaume-Uni, de salaire et de lieu de travail. Fournir l'information structurée et vérifiée avant tout envoi.

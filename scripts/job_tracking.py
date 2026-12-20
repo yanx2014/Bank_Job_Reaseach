@@ -22,6 +22,9 @@ SCHEMA_VERSION = "1.0.0"
 TRACKING_QUERY_PREFIXES = ("utm_",)
 TRACKING_QUERY_NAMES = {"source", "src", "trk", "trackingid", "ref", "refid"}
 MARKET_PRIORITIES = {
+    "United States": 1,
+    "France": 2,
+    "United Kingdom": 3,
     "New York": 1,
     "London": 2,
     "Switzerland": 3,
@@ -250,6 +253,8 @@ def validate_evaluations(rows: list[dict[str, str]]) -> None:
             raise TrackingError(
                 f"offer_evaluations row {row_number}: skipped decision requires a reason code"
             )
+        if row.get("policy_version") in {"10", "v10"} and row["decision"] == "apply" and row["company_size_gate"] != "pass":
+            raise TrackingError(f"offer_evaluations row {row_number}: current policy requires confirmed company-size gate")
         if row["company_size_gate"] == "fail" and row["decision"] != "skip":
             raise TrackingError(
                 f"offer_evaluations row {row_number}: failed company-size gate must be skipped"

@@ -61,6 +61,13 @@
         }
       }
     },
+    "employer_headquarters_country": {"type": "string"},
+    "employer_global_employee_count": {"type": ["integer", "null"], "minimum": 0},
+    "employer_employee_band": {"enum": ["", "unknown", "below_501", "501_1000", "1001_5000", "5001_10000", "10001_plus"]},
+    "work_arrangement": {"enum": ["", "unknown", "remote", "hybrid", "on_site"]},
+    "work_country": {"type": "string"},
+    "work_location_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "employer_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
     "sponsorship_available": {
       "enum": ["available", "not_available", "unknown"]
     }

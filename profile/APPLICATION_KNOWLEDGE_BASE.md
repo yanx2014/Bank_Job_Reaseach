@@ -123,14 +123,20 @@ Do not reuse an employer-specific answer as a universal fact unless it is indepe
 ## LinkedIn search configuration
 
 The canonical active strategy is `recherche_emploi/config/linkedin_search_criteria.yaml`
-version 7. Its generated reference is `docs/JOB_SEARCH_STRATEGY.md`.
-Use the past month, entry level, full-time/contract, at least 501 employees and
-the four markets New York, London, Switzerland, Île-de-France in this order.
-Finish exact matches in one market before the next. Ignore broadened suggestions.
-Run Easy Apply and classic searches with the same filters. Reject low LinkedIn
-fit, internships, apprenticeships, consulting and technology services. Require
-two verified skills, mandatory experience/language, work authorization, at most
-two confirmed applications per legal entity and no duplicate.
+version 10. Its generated reference is `docs/JOB_SEARCH_STRATEGY.md`.
+Search United States, France, then United Kingdom. US employers must have a US
+parent headquarters; company size is unrestricted for US-market roles. Remote
+US roles must explicitly permit work from France or the US; hybrid/on-site in
+the US. France and UK roles require American parent companies with at least
+1,000 verified global employees and verified local arrangements. UK employer
+sponsorship must be confirmed. Missing required employer or location evidence
+requires review. Use full-time roles, postings within 30 days, 0–3 years,
+USD 120,000 annual base or equivalent (undisclosed salary passes, range maximum
+used). Finish exact matches before advancing markets; exclude broadened results.
+Use identical Easy Apply and classic filters except Easy Apply. Reject explicitly
+low LinkedIn fit, internships and apprenticeships; require two verified skills,
+mandatory qualifications, work authorization, at most two confirmed applications
+per legal entity and deduplication.
 
 ## Operational application workflow
 

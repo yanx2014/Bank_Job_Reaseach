@@ -30,7 +30,7 @@ Le nouveau périmètre LinkedIn international est défini par :
 - `config/linkedin_search_criteria.yaml` : critères bilingues et paramètres exploitables par l'automatisation ;
 - `regles/REGLES_LINKEDIN_INTERNATIONAL.md` : méthode hybride alertes + recherches périodiques et chaîne de candidature.
 
-Les critères approuvés le 19 décembre 2026 ciblent les USA et la France (entreprises technologiques américaines), les métiers Forward Deployed Engineer, Applied AI Engineer et Software Engineer, à temps plein, 0–3 ans et un salaire annuel de base de 120 000 USD ou équivalent. Recherche quotidienne multicanal.
+Les critères approuvés le 20 décembre 2026 ciblent les USA (entreprises américaines de toute taille), la France et le Royaume-Uni (entreprises américaines comptant au moins 1 000 salariés dans le monde), les métiers Forward Deployed Engineer, Applied AI Engineer et Software Engineer, à temps plein, 0–3 ans et un salaire annuel de base de 120 000 USD ou équivalent. Recherche quotidienne multicanal.
 
 ## Séparation obligatoire
 

@@ -32,7 +32,7 @@ Il n'est pas supprimé ni écrasé par cette version.
 
 Appliquer la [politique de recherche canonique](../recherche_emploi/config/linkedin_search_criteria.yaml),
 la [stratégie générée](JOB_SEARCH_STRATEGY.md) et les [règles de qualification](../config/JOB_QUALIFICATION_POLICY.md).
-Chercher États-Unis puis France, par métier (Forward Deployed Engineer, Applied
+Chercher États-Unis, France, puis Royaume-Uni, par métier (Forward Deployed Engineer, Applied
 AI Engineer, Software Engineer et titres associés), sur LinkedIn, Indeed, sites
 carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail. Temps plein, 30 jours,
 0–3 ans, sans filtre de niveau si pertinent. Enregistrer chaque run et sa frontière.
@@ -104,8 +104,10 @@ l'entreprise : domaine, entité juridique, groupe parent, secteur et tranche
 d'effectif. Les abonnés LinkedIn, le chiffre d'affaires ou la réputation ne prouvent
 pas l'effectif.
 
-- toute taille et tout secteur pertinent ; en France, entreprise technologique américaine ;
-- conserver les colonnes historiques de taille, secteur et conseil pour compatibilité sans en faire des exclusions générales ;
+- siège du groupe parent aux États-Unis ; toute taille aux États-Unis, au moins 1 000 salariés dans le monde pour la France et le Royaume-Uni ;
+- siège ou effectif requis non prouvé : revue ; tranche 501–1 000 ambiguë sans preuve du seuil exact ;
+- conserver les colonnes historiques de secteur et conseil pour compatibilité sans en faire des exclusions générales ;
+- enregistrer le siège, la preuve et l’effectif mondial dans decision_detail ; utiliser policy_version=10 et company_size_gate=pass aux États-Unis (sans seuil), fail en cas de seuil non atteint, unknown en cas de preuve manquante. Une décision apply exige pass.
 - maximum deux candidatures confirmées par entité juridique.
 
 Le nombre de candidatures par entité est calculé depuis `applications.csv`; il ne

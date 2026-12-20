@@ -1,7 +1,7 @@
 # Stratégie de recherche active
 
-Référence générée depuis `recherche_emploi/config/linkedin_search_criteria.yaml` (version 9).
-Empreinte du texte source : `cee89a4f7681ed4d3638dcf31618fea619384446b7af83dba65c8518059b3d6a`.
+Référence générée depuis `recherche_emploi/config/linkedin_search_criteria.yaml` (version 10).
+Empreinte du texte source : `41cac6c754aef07448234e74bb45822f1e4b16196b3bce317ccf8c556317a38e`.
 
 Ne pas modifier ce document directement. Modifier la politique validée puis
 exécuter `python scripts/job_search_policy.py --write`.
@@ -11,11 +11,12 @@ exécuter `python scripts/job_search_policy.py --write`.
 Requête exacte : Forward Deployed Engineer OR Applied AI Engineer OR Software Engineer
 
 Publication : Le mois passé. Niveau : Premier emploi et profils avec 0–3 ans. Types : Temps plein.
-Entreprise : toute taille et tout secteur pertinent ; en France, entreprises technologiques américaines.
+Entreprise : groupe américain de toute taille aux États-Unis ; au moins 1000 salariés dans le monde en France et 1000 au Royaume-Uni.
+Siège américain et effectif requis vérifiés ; sinon revue. Sponsoring britannique confirmé.
 Salaire de base annuel minimum : 120,000 USD ou équivalent.
 Critère salarial PASS si le salaire ou le maximum de la fourchette atteint le seuil, ou si le salaire est non communiqué (PASS).
 Critère salarial FAIL si le salaire ou le maximum de la fourchette est inférieur au seuil.
-Télétravail, hybride ou sur site ; vérifier le lieu réel du travail et les exigences d'autorisation.
+Télétravail US depuis la France ou les États-Unis ; hybride ou sur site aux États-Unis. Pour les marchés France et Royaume-Uni, vérifier le lieu réel de travail et les exigences d'autorisation.
 Recherche quotidienne : LinkedIn, Indeed, sites carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail.
 Easy Apply et candidature classique utilisent ces mêmes filtres ; seul le filtre
 Candidature simplifiée distingue les deux modes.
@@ -24,6 +25,7 @@ Candidature simplifiée distingue les deux modes.
 
 1. United States
 2. France
+3. United Kingdom
 
 Terminer les résultats exacts pertinents du marché avant de passer au suivant.
 
@@ -46,7 +48,8 @@ Compatibilité moyenne, élevée ou absente : qualification complète, sans nive
 - `past_month`
 - `full_time`
 - `target_job_family`
-- `france_american_technology_company`
+- `american_employer`
+- `france_uk_minimum_global_employees`
 - `work_arrangement_and_location_verified`
 - `salary_minimum_or_undisclosed`
 - `mandatory_experience_at_most_3_years`

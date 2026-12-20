@@ -42,6 +42,12 @@ class PreflightTests(unittest.TestCase):
             description="Permanent work using Python and SQL.",
             required_skills=("Python", "SQL"),
             posting_language="English",
+            employer_headquarters_country="US",
+            employer_global_employee_count=1000,
+            employer_evidence=("https://example.test/about",),
+            work_arrangement="hybrid",
+            work_country="FR",
+            work_location_evidence=("https://example.test/job",),
         )
 
     def test_new_eligible_job_is_recorded_as_eligible(self) -> None:
@@ -63,6 +69,14 @@ class PreflightTests(unittest.TestCase):
             self.database.get_job(result.job_key).state,
             ApplicationState.WITHDRAWN,
         )
+
+    def test_unfinished_job_is_reevaluated_under_new_policy(self) -> None:
+        posting = self.posting("phase2-104")
+        self.database.initialize()
+        self.database.insert_job("linkedin:phase2-104", posting.offer, initial_state=ApplicationState.PREPARING)
+        result = self.preflight.evaluate(replace(posting, employer_global_employee_count=999),
+                                         evaluated_on=date(2026, 9, 22))
+        self.assertEqual(result.action, PreflightAction.SKIP)
 
     def test_submitted_duplicate_is_blocked_before_eligibility(self) -> None:
         posting = self.posting("phase2-102")

@@ -41,6 +41,12 @@ class EligibilityTests(unittest.TestCase):
             description="Permanent role using Python, SQL and reporting.",
             required_skills=("Python", "SQL", "Reporting"),
             posting_language="English",
+            employer_headquarters_country="US",
+            employer_global_employee_count=1000,
+            employer_evidence=("https://example.test/about",),
+            work_arrangement="hybrid",
+            work_country="FR",
+            work_location_evidence=("https://example.test/job",),
             language_requirements=(LanguageRequirement("English", True, "B2"),),
         )
         return replace(base, **changes)
@@ -127,16 +133,64 @@ class EligibilityTests(unittest.TestCase):
         decision = self.evaluate(
             self.posting(
                 offer=offer,
+                work_country="GB",
                 sponsorship_available=SponsorshipAvailability.NOT_AVAILABLE,
             )
         )
         self.assertEqual(decision.status, EligibilityStatus.INELIGIBLE)
-        self.assertEqual(decision.sponsorship_required, "unknown")
+        self.assertEqual(decision.sponsorship_required, "yes")
 
-    def test_uk_offer_remains_outside_target_countries(self) -> None:
-        offer = replace(self.posting().offer, country="United Kingdom")
-        decision = self.evaluate(self.posting(offer=offer))
-        self.assertEqual(decision.status, EligibilityStatus.INELIGIBLE)
+    def test_uk_offer_requires_confirmed_sponsorship(self) -> None:
+        for country in ("United Kingdom", "GB", "UK", "Great Britain", "Royaume-Uni"):
+            base = self.posting(offer=replace(self.posting().offer, country=country), work_country="GB")
+            self.assertEqual(self.evaluate(base).status, EligibilityStatus.NEEDS_REVIEW)
+            sponsored = replace(base, sponsorship_available=SponsorshipAvailability.AVAILABLE)
+            self.assertEqual(self.evaluate(sponsored).status, EligibilityStatus.ELIGIBLE)
+
+    def test_france_and_uk_employer_criteria(self) -> None:
+        for country in ("France", "United Kingdom"):
+            base = self.posting(offer=replace(self.posting().offer, country=country),
+                                work_country=country, sponsorship_available=SponsorshipAvailability.AVAILABLE)
+            for count, status in ((999, EligibilityStatus.INELIGIBLE),
+                                  (1000, EligibilityStatus.ELIGIBLE),
+                                  (None, EligibilityStatus.NEEDS_REVIEW)):
+                self.assertEqual(self.evaluate(replace(base, employer_global_employee_count=count)).status, status)
+            for band, status in (("501_1000", EligibilityStatus.NEEDS_REVIEW),
+                                 ("1001_5000", EligibilityStatus.ELIGIBLE),
+                                 ("below_501", EligibilityStatus.INELIGIBLE)):
+                posting = replace(base, employer_global_employee_count=None, employer_employee_band=band)
+                self.assertEqual(self.evaluate(posting).status, status)
+            self.assertEqual(self.evaluate(replace(base, employer_headquarters_country="France")).status,
+                             EligibilityStatus.INELIGIBLE)
+            self.assertEqual(self.evaluate(replace(base, employer_evidence=())).status,
+                             EligibilityStatus.NEEDS_REVIEW)
+
+    def test_us_size_unrestricted_but_american_employer_required(self) -> None:
+        base = self.posting(offer=replace(self.posting().offer, country="United States"),
+                            work_country="US", employer_global_employee_count=10)
+        gates = {gate.gate: gate.status.value for gate in self.evaluate(base).gates}
+        self.assertEqual(gates["american_employer"], "pass")
+        self.assertNotIn("company_size", gates)
+        self.assertEqual(self.evaluate(replace(base, employer_headquarters_country="France")).status,
+                         EligibilityStatus.INELIGIBLE)
+
+    def test_invalid_employer_and_location_evidence_is_rejected(self):
+        import json
+        from ats_automation.eligibility import EligibilityError
+        raw = json.loads((ROOT / "examples/job_preflight.example.json").read_text(encoding="utf-8"))
+        for key in ("employer_evidence", "work_location_evidence"):
+            for value in ("not a list", [""], [None]):
+                with self.assertRaises(EligibilityError):
+                    JobPosting.from_mapping({**raw, key: value})
+
+    def test_us_remote_from_france_uses_french_authorization_and_no_size_limit(self):
+        offer = replace(self.posting().offer, country="United States")
+        base = self.posting(offer=offer, work_arrangement="remote", work_country="FR",
+                            employer_global_employee_count=20)
+        self.assertEqual(self.evaluate(base).status, EligibilityStatus.ELIGIBLE)
+        self.assertEqual(self.evaluate(replace(base, work_country="CA")).status, EligibilityStatus.INELIGIBLE)
+        self.assertEqual(self.evaluate(replace(base, work_arrangement="hybrid")).status, EligibilityStatus.INELIGIBLE)
+        self.assertEqual(self.evaluate(replace(base, work_location_evidence=())).status, EligibilityStatus.NEEDS_REVIEW)
 
     def test_30_day_full_time_scope(self) -> None:
         self.assertEqual(self.evaluate(self.posting(posting_date=date(2026, 8, 23))).status, EligibilityStatus.ELIGIBLE)
@@ -144,7 +198,7 @@ class EligibilityTests(unittest.TestCase):
 
     def test_us_offer_needs_review_until_status_is_verified(self) -> None:
         offer = replace(self.posting().offer, country="United States")
-        decision = self.evaluate(self.posting(offer=offer))
+        decision = self.evaluate(self.posting(offer=offer, work_country="US"))
         self.assertEqual(decision.status, EligibilityStatus.NEEDS_REVIEW)
 
 

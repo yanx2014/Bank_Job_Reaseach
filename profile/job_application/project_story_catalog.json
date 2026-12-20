@@ -1373,7 +1373,7 @@
   "coverage_matrix": [
     {
       "path": "profile/APPLICATION_KNOWLEDGE_BASE.md",
-      "sha256": "2067cf8058d2cd1c55c7d36f64070ee4d1aaf96f6e6797f052cb89b87caeb023",
+      "sha256": "4b3158fd7f70e275cc236764a44b6dbe6cf3577352db8b4d89db5e4289a84348",
       "hash_kind": "utf8_lf",
       "classification": "included",
       "candidate_claim_lines": [

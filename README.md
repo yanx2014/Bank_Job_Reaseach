@@ -1,6 +1,6 @@
 # AI and Software Engineering Job Search
 
-Yann-Emmanuel Brou's job-search workspace for Forward Deployed Engineer, Applied AI Engineer and Software Engineer opportunities in the United States and France.
+Yann-Emmanuel Brou's job-search workspace for Forward Deployed Engineer, Applied AI Engineer and Software Engineer opportunities in the United States, France and United Kingdom.
 
 The current search configuration, application documents and tracking code are maintained on the [project handbook](docs/README.md). The criteria below incorporate the latest approved salary rule.
 
@@ -8,14 +8,15 @@ The current search configuration, application documents and tracking code are ma
 | --- | --- |
 | Priority roles | Forward Deployed Engineer, Applied AI Engineer, Software Engineer |
 | Related roles | AI Agent Engineer, Agentic AI Engineer, Generative AI Engineer, LLM Engineer, AI Solutions Engineer, AI Integration Engineer and AI Automation Engineer, when the responsibilities match the verified profile |
-| United States | Relevant U.S. employers offering remote, hybrid or on-site positions |
-| France | American technology companies offering remote, hybrid or on-site positions |
-| Relocation | Open to relocation within France or to the United States |
+| United States | American companies of any size, remote from France or the US, hybrid or on-site in the US |
+| France | American companies with at least 1,000 global employees, remote, hybrid or on-site |
+| United Kingdom | American companies with at least 1,000 global employees, remote, hybrid or on-site, with verified sponsorship compatibility |
+| Relocation | Open to relocation within France or to the United States or United Kingdom |
 | Experience | Early career, 0–3 years. Check each mandatory requirement against demonstrated relevant experience |
 | Employment | Full-time employment. Internships, apprenticeships, part-time work and independent contracting are excluded |
 | Posting age | Published within the last 30 days, verified against the official vacancy |
-| Employer size and sector | Any company size and any relevant sector |
-| Annual base salary | At least USD 120,000, or the equivalent in France. Bonuses, commissions and equity are excluded |
+| Employer size and sector | Any size in the US; at least 1,000 global employees in France and the UK; any relevant sector |
+| Annual base salary | At least USD 120,000, or the equivalent in France and the UK. Bonuses, commissions and equity are excluded |
 | Languages | French and English. The original posting language determines application documents and answers |
 
 The salary check passes when a disclosed base salary or the maximum of a published range reaches USD 120,000, or when salary is undisclosed. For example, USD 100,000–150,000 passes and USD 80,000–110,000 fails. Record the currency and the source and date of any exchange-rate conversion.
@@ -24,13 +25,13 @@ For U.S. remote roles, verify whether working from France is permitted. For relo
 
 ## Search and qualification
 
-Run daily searches by country and role, processing the United States before France. Use LinkedIn, Indeed, official company career sites, Greenhouse, Lever, Ashby, Workday and Gmail job alerts.
+Run daily searches by country and role, processing the United States, France, then the United Kingdom. Use LinkedIn, Indeed, official company career sites, Greenhouse, Lever, Ashby, Workday and Gmail job alerts.
 
 Use each platform's available filters and verify the full posting. On Indeed, start with the 14-day filter and extend the review to the 30-day window using date order. Include searches without a seniority filter when relevant early-career vacancies are misclassified. On LinkedIn, finish the relevant exact matches before moving to another query or country.
 
 Qualify every vacancy against the role, employer, location, employment, posting-age and salary requirements. Require at least two verified skill matches and check mandatory experience, languages and work authorisation. An explicit low LinkedIn match is rejected. Medium, high or unavailable match information proceeds through the full qualification process.
 
-Deduplicate vacancies across sources using ATS identifiers, canonical URLs, employer and requisition references. Check the existing application history and the limit of two confirmed applications per legal entity. Record the reason for each decision and flag unresolved required information.
+Deduplicate vacancies across sources using ATS identifiers, canonical URLs, employer and requisition references. Verify American parent headquarters and global employee count where required. Missing evidence requires review. Check the existing application history and the limit of two confirmed applications per legal entity. Record the reason for each decision and flag unresolved required information.
 
 The daily search produces a shortlist. Applications proceed under the applicable user authorisation.
 

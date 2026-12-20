@@ -60,6 +60,13 @@ class JobPosting:
     language_requirements: tuple[LanguageRequirement, ...] = ()
     indispensable_requirements: tuple[IndispensableRequirement, ...] = ()
     sponsorship_available: SponsorshipAvailability = SponsorshipAvailability.UNKNOWN
+    employer_headquarters_country: str = ""
+    employer_global_employee_count: int | None = None
+    employer_employee_band: str = ""
+    employer_evidence: tuple[str, ...] = ()
+    work_arrangement: str = ""
+    work_country: str = ""
+    work_location_evidence: tuple[str, ...] = ()
 
     @classmethod
     def from_mapping(cls, raw: dict[str, Any]) -> JobPosting:
@@ -95,6 +102,15 @@ class JobPosting:
             )
             mandatory_years = raw.get("mandatory_experience_years")
             relevant_years = raw.get("verified_relevant_experience_years")
+            for evidence_key in ("employer_evidence", "work_location_evidence"):
+                evidence = raw.get(evidence_key, [])
+                if not isinstance(evidence, (list, tuple)) or any(
+                    not isinstance(item, str) or not item.strip() for item in evidence
+                ):
+                    raise ValueError(f"{evidence_key} must contain nonempty text evidence")
+            count = raw.get("employer_global_employee_count")
+            if count is not None and (type(count) is not int or count < 0):
+                raise ValueError("employer_global_employee_count must be a nonnegative integer")
             return cls(
                 offer=offer,
                 posting_date=posting_date,
@@ -110,6 +126,13 @@ class JobPosting:
                 ),
                 language_requirements=languages,
                 indispensable_requirements=requirements,
+                employer_headquarters_country=str(raw.get("employer_headquarters_country") or ""),
+                employer_global_employee_count=count,
+                employer_employee_band=str(raw.get("employer_employee_band") or ""),
+                employer_evidence=tuple(str(item) for item in raw.get("employer_evidence", [])),
+                work_arrangement=str(raw.get("work_arrangement") or ""),
+                work_country=str(raw.get("work_country") or ""),
+                work_location_evidence=tuple(str(item) for item in raw.get("work_location_evidence", [])),
                 sponsorship_available=SponsorshipAvailability(
                     raw.get("sponsorship_available", "unknown")
                 ),
@@ -174,6 +197,9 @@ class EligibilityPolicy:
     work_authorization: dict[str, dict[str, Any]]
     cv_by_language: dict[str, str]
     language_aliases: dict[str, tuple[str, ...]] = field(default_factory=dict)
+    employer_headquarters_country: str = ""
+    minimum_global_employees_by_market: dict[str, int] = field(default_factory=dict)
+    remote_us_employer_work_locations: tuple[str, ...] = ()
 
     @classmethod
     def from_file(cls, path: str | Path) -> EligibilityPolicy:
@@ -194,6 +220,13 @@ class EligibilityPolicy:
             verified_languages=dict(payload["verified_languages"]),
             work_authorization=dict(payload["work_authorization"]),
             cv_by_language=dict(payload["cv_by_language"]),
+            employer_headquarters_country=payload.get("search_preferences", {}).get("employer_headquarters_country", ""),
+            minimum_global_employees_by_market=dict(
+                payload.get("search_preferences", {}).get("minimum_global_employees_by_market", {})
+            ),
+            remote_us_employer_work_locations=tuple(
+                payload.get("search_preferences", {}).get("remote_us_employer_work_locations", [])
+            ),
             language_aliases={
                 language: tuple(aliases)
                 for language, aliases in payload.get("language_aliases", {}).items()
@@ -259,6 +292,64 @@ class EligibilityEngine:
             gates.append(
                 GateResult("country", GateStatus.PASS, f"country normalized to {country_code}")
             )
+
+        if country_code is not None and self.policy.employer_headquarters_country:
+            headquarters = self._country_index.get(_normalize_token(posting.employer_headquarters_country))
+            if _normalize_token(posting.employer_headquarters_country) in {"", "unknown", "unverified"} or not any(item.strip() for item in posting.employer_evidence):
+                gates.append(GateResult("american_employer", GateStatus.REVIEW,
+                                        "verified parent headquarters evidence is required"))
+            elif headquarters != self.policy.employer_headquarters_country:
+                gates.append(GateResult("american_employer", GateStatus.FAIL,
+                                        "parent company headquarters must be in the US", posting.employer_evidence))
+            else:
+                gates.append(GateResult("american_employer", GateStatus.PASS,
+                                        "US parent headquarters verified", posting.employer_evidence))
+
+            minimum = self.policy.minimum_global_employees_by_market.get(country_code, 0)
+            if minimum:
+                count = posting.employer_global_employee_count
+                bands = {"below_501": (0, 500), "501_1000": (501, 1000),
+                         "1001_5000": (1001, 5000), "5001_10000": (5001, 10000),
+                         "10001_plus": (10001, float("inf"))}
+                bounds = bands.get(posting.employer_employee_band)
+                if not any(item.strip() for item in posting.employer_evidence) or (count is None and bounds is None):
+                    size_status = GateStatus.REVIEW
+                elif count is not None:
+                    if type(count) is not int or count < 0 or (bounds and not bounds[0] <= count <= bounds[1]):
+                        size_status = GateStatus.REVIEW
+                    else:
+                        size_status = GateStatus.PASS if count >= minimum else GateStatus.FAIL
+                elif bounds[0] >= minimum:
+                    size_status = GateStatus.PASS
+                elif bounds[1] < minimum:
+                    size_status = GateStatus.FAIL
+                else:
+                    size_status = GateStatus.REVIEW
+                gates.append(GateResult("company_size", size_status,
+                                        f"verified global workforce must be at least {minimum}",
+                                        posting.employer_evidence))
+
+        authorization_country = country_code
+        if country_code and self.policy.remote_us_employer_work_locations:
+            arrangement = _normalize_token(posting.work_arrangement)
+            actual_country = self._country_index.get(_normalize_token(posting.work_country))
+            if not arrangement or not posting.work_country or not any(item.strip() for item in posting.work_location_evidence) or arrangement == "unknown" or _normalize_token(posting.work_country) == "unknown":
+                gates.append(GateResult("work_location", GateStatus.REVIEW,
+                                        "verified work arrangement and actual work country required"))
+            elif arrangement not in {"remote", "hybrid", "on_site"}:
+                gates.append(GateResult("work_location", GateStatus.FAIL, "unsupported work arrangement"))
+            else:
+                allowed_locations = (
+                    self.policy.remote_us_employer_work_locations
+                    if country_code == "US" and arrangement == "remote" else (country_code,)
+                )
+                if actual_country not in allowed_locations:
+                    gates.append(GateResult("work_location", GateStatus.FAIL, "actual work country outside allowed market"))
+                else:
+                    authorization_country = actual_country
+                    gates.append(GateResult("work_location", GateStatus.PASS,
+                                            f"verified {arrangement} work from {actual_country}",
+                                            posting.work_location_evidence))
 
         age = (evaluation_date - posting.posting_date).days
         if age < 0:
@@ -448,7 +539,7 @@ class EligibilityEngine:
                 )
             )
         else:
-            authorization = self.policy.work_authorization[country_code]
+            authorization = self.policy.work_authorization[authorization_country]
             work_authorization = str(authorization["status"])
             sponsorship_required = str(authorization["sponsorship_required"])
             if work_authorization == "unknown":
@@ -468,16 +559,17 @@ class EligibilityEngine:
                             "sponsorship is required and the employer rules it out",
                         )
                     )
+                elif posting.sponsorship_available is SponsorshipAvailability.UNKNOWN:
+                    gates.append(GateResult("work_authorization", GateStatus.REVIEW,
+                                            "required employer sponsorship has not been confirmed"))
                 else:
                     gates.append(
                         GateResult(
                             "work_authorization",
                             GateStatus.PASS,
-                            "sponsorship is required and the employer has not ruled it out",
+                            "required employer sponsorship is available",
                         )
                     )
-                    if posting.sponsorship_available is SponsorshipAvailability.UNKNOWN:
-                        warnings.append("employer sponsorship availability is not confirmed")
             else:
                 gates.append(
                     GateResult("work_authorization", GateStatus.PASS, str(authorization["reason"]))

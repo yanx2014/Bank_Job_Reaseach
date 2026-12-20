@@ -61,12 +61,11 @@ class PreflightService:
             posting.offer.country,
         )
         existing = self.database.get_job(key)
-        if existing is not None:
-            action = (
-                PreflightAction.BLOCK_ALREADY_SUBMITTED
-                if existing.state is ApplicationState.SUBMITTED
-                else PreflightAction.RESUME_EXISTING
-            )
+        if existing is not None and existing.state in {
+            ApplicationState.SUBMITTED, ApplicationState.SUBMISSION_UNKNOWN, ApplicationState.SUBMITTING
+        }:
+            action = (PreflightAction.BLOCK_ALREADY_SUBMITTED
+                      if existing.state is ApplicationState.SUBMITTED else PreflightAction.MANUAL_REVIEW)
             return PreflightResult(
                 job_key=key,
                 action=action,
@@ -81,6 +80,14 @@ class PreflightService:
             EligibilityStatus.INELIGIBLE: PreflightAction.SKIP,
             EligibilityStatus.NEEDS_REVIEW: PreflightAction.MANUAL_REVIEW,
         }[decision.status]
+        if existing is not None:
+            return PreflightResult(
+                job_key=key,
+                action=PreflightAction.RESUME_EXISTING if decision.eligible else action,
+                decision=decision,
+                existing_state=existing.state,
+                recorded=False,
+            )
         recorded = False
         if record:
             metadata = {

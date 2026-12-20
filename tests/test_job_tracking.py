@@ -118,6 +118,16 @@ class JobTrackingContractTests(unittest.TestCase):
         with self.assertRaisesRegex(job_tracking.TrackingError, "must have priority 2"):
             job_tracking.validate_search_runs([row])
 
+    def test_current_markets_and_company_size_review(self):
+        for market, priority in (("United States", "1"), ("France", "2"), ("United Kingdom", "3")):
+            job_tracking.validate_search_runs([{"target_market": market, "market_priority": priority,
+                                                "boundary_detected": "false", "run_status": "running"}])
+        row = {"policy_version": "10", "linkedin_fit_level": "high", "decision": "apply",
+               "rejection_reason_code": "", "company_size_gate": "unknown"}
+        with self.assertRaisesRegex(job_tracking.TrackingError, "confirmed company-size"):
+            job_tracking.validate_evaluations([row])
+        job_tracking.validate_evaluations([{**row, "decision": "review"}])
+
     def test_recruiter_send_requires_confirmed_application(self) -> None:
         actions = [{"action_status": "sent", "application_id": "app-1", "sent_at": "now"}]
         applications = {"app-1": {"is_applied": "false"}}
@@ -151,6 +161,7 @@ class JobTrackingContractTests(unittest.TestCase):
         positions = [
             policy.index('key: "United States"'),
             policy.index('key: "France"'),
+            policy.index('key: "United Kingdom"'),
         ]
         self.assertEqual(positions, sorted(positions))
 
