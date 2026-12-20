@@ -2,6 +2,8 @@ name: ATS automation core
 
 on:
   push:
+    branches: ["**"]
+    tags: ["v*"]
     paths:
       - "AGENTS.md"
       - "README.md"
@@ -22,7 +24,10 @@ on:
       - "apps/mcp_server/**"
       - "examples/job_preflight.example.json"
       - "pyproject.toml"
-      - ".github/workflows/ats-automation-ci.yml"
+      - "requirements.txt"
+      - "data/job_tracking/**"
+      - "data/job_application_registry.*"
+      - ".github/**"
   pull_request:
     paths:
       - "AGENTS.md"
@@ -44,6 +49,10 @@ on:
       - "apps/mcp_server/**"
       - "examples/job_preflight.example.json"
       - "pyproject.toml"
+      - "requirements.txt"
+      - "data/job_tracking/**"
+      - "data/job_application_registry.*"
+      - ".github/**"
 
 permissions:
   contents: read
@@ -65,6 +74,8 @@ jobs:
           python -m json.tool config/auth_policy.json >/dev/null
           python -m json.tool examples/job_preflight.example.json >/dev/null
           for file in schemas/*.json; do python -m json.tool "$file" >/dev/null; done
+      - name: Install governance test dependencies
+        run: python -m pip install -e ".[governance]"
       - name: Test
         run: PYTHONPATH=src python -m unittest discover -s tests -v
       - name: Existing registry checks
@@ -120,3 +131,17 @@ jobs:
       - name: Import provider integrations
         run: |
           python -c "from ats_automation.auth import MsalKeyringTokenProvider, OnePasswordCliInjector; assert MsalKeyringTokenProvider and OnePasswordCliInjector"
+
+  governance-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install governance dependencies
+        run: python -m pip install -e ".[governance]"
+      - name: Governance recovery and health tests
+        run: |
+          python -m unittest discover -s tests -p test_project_governance.py -v
+          python scripts/project_health.py --ref HEAD

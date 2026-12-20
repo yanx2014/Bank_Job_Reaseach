@@ -1,4 +1,4 @@
-name: Export campaign audit snapshot
+name: Export engineering metadata
 on:
   push:
     branches: [main]
@@ -14,12 +14,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/upload-artifact@v4
         with:
-          name: campaign-audit-snapshot
+          name: engineering-metadata
           path: |
-            config/
-            data/outreach_batches/
-            cv/
-            templates/
-            docs/
+            pyproject.toml
+            docs/ENGINEERING_WORKFLOW.md
           retention-days: 1
           if-no-files-found: error
