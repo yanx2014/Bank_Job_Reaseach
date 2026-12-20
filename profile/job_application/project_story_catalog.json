@@ -75,7 +75,7 @@
       "language": "fr",
       "status": "user_validated",
       "path": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
-      "sha256": "21c48361fccec022a35b2f5866ad25596e00e0671328c205cb4836e0595e4be0"
+      "sha256": "711d6cc056d99490d10f1a9e2a7b11fdb794354f5c95a6b7551c050d2f4509af"
     },
     {
       "source_id": "resume_en_2026_12_19",
@@ -83,7 +83,7 @@
       "language": "en",
       "status": "user_validated",
       "path": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf",
-      "sha256": "72f3cd7ba2c11ac1b303ce51aea9a44482628c20ba9a17c22bc688d8b1fab01a"
+      "sha256": "3eaa11e5a59e8f1fc0a56a9682dc0a8a4d469d0a3025cdb8ced344ad3bb605ed"
     },
     {
       "source_id": "user_validations_2026_12_19",
@@ -1422,7 +1422,7 @@
     },
     {
       "path": "profile/job_application/candidate_profile.json",
-      "sha256": "81dff057168adaac6073d1a5a4b305a5608c68978aca00d265bf9947857ed3a8",
+      "sha256": "7dc6e7cb92cd76b245c240e27ccc687dbeb82979c2158427843535a00ed527b3",
       "hash_kind": "utf8_lf",
       "classification": "included",
       "candidate_claim_lines": [

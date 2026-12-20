@@ -141,7 +141,7 @@
           "degree": "Diplôme d’ingénieur, systèmes d’information et cybersécurité",
           "source_location": "Paris",
           "ats_location": "Paris, France",
-          "source_cv_sha256": "21c48361fccec022a35b2f5866ad25596e00e0671328c205cb4836e0595e4be0",
+          "source_cv_sha256": "711d6cc056d99490d10f1a9e2a7b11fdb794354f5c95a6b7551c050d2f4509af",
           "transformation_rule": "append_country;month_dates_from_user_validation"
         },
         "en": {
@@ -149,7 +149,7 @@
           "degree": "Engineering Degree, Information Systems and Cybersecurity",
           "source_location": "Paris",
           "ats_location": "Paris, France",
-          "source_cv_sha256": "72f3cd7ba2c11ac1b303ce51aea9a44482628c20ba9a17c22bc688d8b1fab01a",
+          "source_cv_sha256": "3eaa11e5a59e8f1fc0a56a9682dc0a8a4d469d0a3025cdb8ced344ad3bb605ed",
           "transformation_rule": "append_country;month_dates_from_user_validation"
         }
       }
@@ -262,7 +262,7 @@
   "validated_documents": {
     "fr": {
       "path": "recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf",
-      "sha256": "21c48361fccec022a35b2f5866ad25596e00e0671328c205cb4836e0595e4be0",
+      "sha256": "711d6cc056d99490d10f1a9e2a7b11fdb794354f5c95a6b7551c050d2f4509af",
       "language": "fr",
       "status": "user_validated",
       "verified_at": "2026-12-19",
@@ -271,7 +271,7 @@
     },
     "en": {
       "path": "recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf",
-      "sha256": "72f3cd7ba2c11ac1b303ce51aea9a44482628c20ba9a17c22bc688d8b1fab01a",
+      "sha256": "3eaa11e5a59e8f1fc0a56a9682dc0a8a4d469d0a3025cdb8ced344ad3bb605ed",
       "language": "en",
       "status": "user_validated",
       "verified_at": "2026-12-19",
@@ -303,7 +303,7 @@
             "Intégré des assistants vocaux Vapi à un CRM pour qualifier les appelants et enregistrer leurs demandes."
           ],
           "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
-          "source_cv_sha256": "21c48361fccec022a35b2f5866ad25596e00e0671328c205cb4836e0595e4be0"
+          "source_cv_sha256": "711d6cc056d99490d10f1a9e2a7b11fdb794354f5c95a6b7551c050d2f4509af"
         },
         "en": {
           "language": "en",
@@ -320,7 +320,7 @@
             "Integrated Vapi voice assistants with a CRM to qualify callers and log their requests."
           ],
           "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
-          "source_cv_sha256": "72f3cd7ba2c11ac1b303ce51aea9a44482628c20ba9a17c22bc688d8b1fab01a"
+          "source_cv_sha256": "3eaa11e5a59e8f1fc0a56a9682dc0a8a4d469d0a3025cdb8ced344ad3bb605ed"
         }
       }
     },
@@ -347,7 +347,7 @@
             "Recueilli les besoins des équipes métier, automatisé les transferts de données entre Outlook, PDF et SAP avec Python et VBA, et rédigé des guides utilisateurs."
           ],
           "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
-          "source_cv_sha256": "21c48361fccec022a35b2f5866ad25596e00e0671328c205cb4836e0595e4be0"
+          "source_cv_sha256": "711d6cc056d99490d10f1a9e2a7b11fdb794354f5c95a6b7551c050d2f4509af"
         },
         "en": {
           "language": "en",
@@ -364,7 +364,7 @@
             "Gathered requirements from business teams, automated data transfers across Outlook, PDFs and SAP using Python and VBA, and wrote user guides."
           ],
           "transformation_rule": "explicit_title_ats_v1;append_country;normalize_pdf_spacing",
-          "source_cv_sha256": "72f3cd7ba2c11ac1b303ce51aea9a44482628c20ba9a17c22bc688d8b1fab01a"
+          "source_cv_sha256": "3eaa11e5a59e8f1fc0a56a9682dc0a8a4d469d0a3025cdb8ced344ad3bb605ed"
         }
       }
     }
@@ -423,7 +423,7 @@
           "degree": "Diplôme d’ingénieur, systèmes d’information et cybersécurité",
           "source_location": "Paris",
           "ats_location": "Paris, France",
-          "source_cv_sha256": "21c48361fccec022a35b2f5866ad25596e00e0671328c205cb4836e0595e4be0",
+          "source_cv_sha256": "711d6cc056d99490d10f1a9e2a7b11fdb794354f5c95a6b7551c050d2f4509af",
           "transformation_rule": "append_country;month_dates_from_user_validation"
         },
         "en": {
@@ -431,7 +431,7 @@
           "degree": "Engineering Degree, Information Systems and Cybersecurity",
           "source_location": "Paris",
           "ats_location": "Paris, France",
-          "source_cv_sha256": "72f3cd7ba2c11ac1b303ce51aea9a44482628c20ba9a17c22bc688d8b1fab01a",
+          "source_cv_sha256": "3eaa11e5a59e8f1fc0a56a9682dc0a8a4d469d0a3025cdb8ced344ad3bb605ed",
           "transformation_rule": "append_country;month_dates_from_user_validation"
         }
       }
