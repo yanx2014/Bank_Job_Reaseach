@@ -1,6 +1,6 @@
 # Secure ATS Automation Architecture
 
-Status: existing ATS foundation and CDPQ confirmed submission are implemented. Generalized live acceptance and the new programme are tracked in [PRODUCTION_ROADMAP.md](PRODUCTION_ROADMAP.md).
+Status: existing ATS foundation and CDPQ confirmed submission are implemented. Generalized live ATS acceptance remains open.
 
 ## Goal
 
@@ -22,7 +22,7 @@ flowchart TD
 
 ### 1. GitHub control plane
 
-GitHub is public and stores code, versioned policy and permitted non-sensitive application metadata. Existing tracked historical documents and candidate data need controlled migration in Phase 1/2.
+GitHub is public and stores code, versioned policy and permitted non-sensitive application metadata. Existing tracked historical documents and candidate data need controlled private migration.
 
 - The existing candidate evidence and validated CV paths are legacy inputs pending private local migration; new personal values live in private storage.
 - `data/job_tracking/`: normalized offer, evaluation, current application, event and document metadata. The legacy registry remains a read-compatible deduplication source.
@@ -121,7 +121,7 @@ Every transition is append-only in the event log and updates the canonical curre
 | Verification codes and reset or magic links | Never | Optional transient broker only | Secure handoff only |
 | Session cookies and tokens | Never | Never exported | Browser runtime only |
 
-The latest approved storage policy keeps personal applicant data, answers and generated artifacts private. Phase 1/2 must update candidate source loaders and post-application capture allowlists before automated live use. Existing Git history is preserved during baseline reconciliation.
+The latest approved storage policy keeps personal applicant data, answers and generated artifacts private. Candidate source loaders and post-application capture allowlists must preserve the private data boundary before automated live use. Existing Git history is preserved during baseline reconciliation.
 
 ### 8. Reliability and safety controls
 
@@ -150,8 +150,6 @@ The latest approved storage policy keeps personal applicant data, answers and ge
    mailbox broker with narrow message filters, one-use account-action approvals and
    a ChatGPT-facing MCP control plane that returns only non-secret status.
 5. Submission guard, account lifecycle, restart and CDPQ Workday pilot implemented; CDPQ confirmed and captured. Cross-platform controlled acceptance remains open.
-6. Add scheduling for country queues, monitoring and automated recovery. Reuse
-   the Phase 3 reconciliation and safe tab-cleanup primitives.
 
 ## Acceptance criteria before unattended preparation
 
@@ -162,14 +160,3 @@ The latest approved storage policy keeps personal applicant data, answers and ge
 - Account creation, password changes and final submission have distinct gates.
 - An uncertain submit cannot trigger a blind retry.
 - The end-to-end pilot passes on at least two ATS platforms with redacted audit evidence.
-
-
-## New programme interfaces (planned)
-
-- Search worker returns structured offer identity, official URL, facts and evidence. Evaluation worker returns gate decisions, reasons, policy version and verified skills. The coordinator alone persists ranked eligible offers as ELIGIBLE_QUEUED in the normalized registry.
-- Queue removal hides an unsubmitted offer and retains a deduplication marker. Claiming an application and checking entity/campaign caps must be atomic, using the existing workflow database.
-- Candidate and question memory is private local, with scoped normalized questions, exact labels/options, provenance, validity and waiting application IDs. Validated answer commits and a durable resumption hook must recover idempotently; keep application status and outcome projections consistent.
-- Account connection health reports identity and availability only; reuse 1Password, Outlook Graph and connected Gmail/Outlook. LinkedIn uses supported authorized access or user interaction. Never export auth sessions. Existing scheduled search and three-hour mailbox tracking are reused.
-- Resume generation preserves the two canonical names, hashes and language rules. Cover letters integrate recruiter resources, official employer facts and verified evidence; generated artifacts stay private until an authorized use.
-- Apply and start-applications reuse the existing origin-bound prepare/submit split and verified capture. Tracking classifies mailbox evidence independently of submission state. The assisted pilot captures ten real applications after non-interactive acceptance.
-- All skills have explicit input/output, allowed tools and acceptance criteria; Phase 8 executes the roadmap end-to-end scenarios using headless browser fixtures and controlled provider adapters. Live acceptance is separately evidenced.

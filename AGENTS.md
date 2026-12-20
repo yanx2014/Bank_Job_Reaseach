@@ -2,13 +2,11 @@
 
 ## Status and scope
 
-The approved programme is defined in docs/PRODUCTION_ROADMAP.md. Apply these
-instructions throughout the repository and enforce runtime behavior with code,
+Apply these instructions throughout the repository and enforce runtime behavior with code,
 versioned contracts, state transitions and executable tests.
 
 ## Current priority
 
-Follow the phase order and acceptance gates in the production roadmap.
 The previous ATS Phase 5 has a confirmed CDPQ Workday submission (R04871) and
 post-application capture; other live ATS acceptance gates remain open.
 Do not start a live application during a repository-only update.
@@ -24,8 +22,8 @@ pending sync never authorizes another submit.
 The repository is public. New personal answers, account/session material,
 mail bodies and generated applicant artifacts must remain in approved private
 local storage. Existing tracked historical artifacts and application history
-are preserved during Phase 0. Phase 1/2 must migrate private answer sources
-and adjust the capture projection before live automated application use.
+are preserved. Before live automated application use, private answer sources
+and capture projections must satisfy the privacy requirements.
 
 ## Authority and conflict handling
 
@@ -70,7 +68,7 @@ report the conflict. Never silently choose a convenient interpretation.
   secret-free evidence afterward.
 - Respect each gate's tunnel requirement. Do not assume the MCP tunnel should be
   running or stopped.
-- Each programme phase requires independently reviewed plan and completion, focused and full regression checks, CI, scoped commit, push and reviewed pull request. Preserve the legacy live ATS acceptance requirements.
+- Each approved implementation step requires independently reviewed plan and completion, focused and full regression checks, CI, scoped commit, push and reviewed pull request. Preserve the legacy live ATS acceptance requirements.
 
 ## Change discipline
 
