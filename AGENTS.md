@@ -68,7 +68,7 @@ report the conflict. Never silently choose a convenient interpretation.
   secret-free evidence afterward.
 - Respect each gate's tunnel requirement. Do not assume the MCP tunnel should be
   running or stopped.
-- Each approved implementation step requires independently reviewed plan and completion, focused and full regression checks, CI, scoped commit, push and reviewed pull request. Preserve the legacy live ATS acceptance requirements.
+- Follow the risk-based [engineering workflow](docs/ENGINEERING_WORKFLOW.md). Every change needs a scoped branch, linked issue/PR and relevant verification. Substantial changes require independent plan, QA and completion reviews. Preserve the legacy live ATS acceptance requirements.
 
 ## Change discipline
 

@@ -1,0 +1,33 @@
+name: Project change
+description: Capture a requirement, defect or maintenance task.
+title: "[Change] "
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective and scope
+      description: Explain the desired outcome and relevant rules. Use non-sensitive information.
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk
+      options:
+        - Routine
+        - Substantial
+        - External mutation
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List the expected behavior and verification evidence.
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Design and dependencies
+      description: For substantial changes, include plan, decision links, review and recovery considerations.

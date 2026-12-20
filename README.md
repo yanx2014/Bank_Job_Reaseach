@@ -2,7 +2,7 @@
 
 Yann-Emmanuel Brou's job-search workspace for Forward Deployed Engineer, Applied AI Engineer and Software Engineer opportunities in the United States and France.
 
-The current search configuration, application documents and tracking code are maintained on the [AI job-search branch](https://github.com/yanx2014/Bank_Job_Reaseach/tree/codex/ai-job-search-2026-12-19). The criteria below incorporate the latest approved salary rule.
+The current search configuration, application documents and tracking code are maintained on the [project handbook](docs/README.md). The criteria below incorporate the latest approved salary rule.
 
 | Criterion | Current requirement |
 | --- | --- |
@@ -34,7 +34,7 @@ Deduplicate vacancies across sources using ATS identifiers, canonical URLs, empl
 
 The daily search produces a shortlist. Applications proceed under the applicable user authorisation.
 
-The [qualification policy](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/config/JOB_QUALIFICATION_POLICY.md), [search configuration](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/recherche_emploi/config/linkedin_search_criteria.yaml) and [role queries](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/recherche_emploi/config/job_search_keywords.json) provide the detailed rules.
+The [qualification policy](config/JOB_QUALIFICATION_POLICY.md), [search configuration](recherche_emploi/config/linkedin_search_criteria.yaml) and [role queries](recherche_emploi/config/job_search_keywords.json) provide the detailed rules.
 
 ## Application documents and evidence
 
@@ -42,23 +42,23 @@ Use the approved PDF matching the posting language at its existing path.
 
 | Language | Reference document |
 | --- | --- |
-| French | [CV_Yann-Emmanuel_BROU.pdf](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf) |
-| English | [Resume_Yann-Emmanuel_BROU.pdf](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf) |
+| French | [CV_Yann-Emmanuel_BROU.pdf](recherche_emploi/cv/pdf/CV_Yann-Emmanuel_BROU.pdf) |
+| English | [Resume_Yann-Emmanuel_BROU.pdf](recherche_emploi/cv/pdf/Resume_Yann-Emmanuel_BROU.pdf) |
 
-Verify the document against the [validated manifest](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/profile/job_application/validated_documents.json) before attaching it. Changes to reference PDFs follow the [CV rules](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/recherche_emploi/regles/REGLES_CV.md) and require explicit user approval.
+Verify the document against the [validated manifest](profile/job_application/validated_documents.json) before attaching it. Changes to reference PDFs follow the [CV rules](recherche_emploi/regles/REGLES_CV.md) and require explicit user approval.
 
-Use the [candidate profile](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/profile/job_application/candidate_profile.json) to answer forms and the [professional story catalogue](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/profile/job_application/project_story_catalog.json) to support cover letters. Select one main achievement and, where relevant, one supporting achievement. Cover letters follow the established four-paragraph company, candidate, contribution and meeting structure.
+Use the [candidate profile](profile/job_application/candidate_profile.json) to answer forms and the [professional story catalogue](profile/job_application/project_story_catalog.json) to support cover letters. Select one main achievement and, where relevant, one supporting achievement. Cover letters follow the established four-paragraph company, candidate, contribution and meeting structure.
 
 Candidate claims must be supported by approved evidence. Employer claims must be supported by the official vacancy or official company sources.
 
 ## Applications, outreach and tracking
 
-The [job application guide](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/recherche_emploi/README.md) covers vacancies, alerts, documents, application files and interview preparation. The [ATS implementation guide](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/docs/ATS_AUTOMATION_IMPLEMENTATION.md) documents the SQLite state, deduplication, event history, browser preparation, checkpoints and local authentication integrations.
+The [job application guide](recherche_emploi/README.md) covers vacancies, alerts, documents, application files and interview preparation. The [ATS implementation guide](docs/ATS_AUTOMATION_IMPLEMENTATION.md) documents the SQLite state, deduplication, event history, browser preparation, checkpoints and local authentication integrations.
 
-Record an application as submitted after technical confirmation. Capture its documents and events through the [post-application workflow](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/docs/POST_APPLICATION_CAPTURE.md) and verify GitHub synchronisation. Ambiguous submissions require reconciliation before another attempt.
+Record an application as submitted after technical confirmation. Capture its documents and events through the [post-application workflow](docs/POST_APPLICATION_CAPTURE.md) and verify GitHub synchronisation. Ambiguous submissions require reconciliation before another attempt.
 
-The [mailbox tracking workflow](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/docs/MAILBOX_TRACKING.md) reconciles Gmail and Outlook messages with application records and preserves status history and evidence references. Inspect message content to distinguish acknowledgements, rejections, closed positions, assessments and interviews.
+The [mailbox tracking workflow](docs/MAILBOX_TRACKING.md) reconciles Gmail and Outlook messages with application records and preserves status history and evidence references. Inspect message content to distinguish acknowledgements, rejections, closed positions, assessments and interviews.
 
-Direct email and LinkedIn outreach use the campaign's approved personalisation, templates, follow-ups, quotas and logs. The [outreach message template](https://github.com/yanx2014/Bank_Job_Reaseach/blob/codex/ai-job-search-2026-12-19/templates/message_motivation.md) governs that channel. Recruiter invitations follow the configured identity, timing and duplicate checks after confirmed applications.
+Direct email and LinkedIn outreach use the campaign's approved personalisation, templates, follow-ups, quotas and logs. The [outreach message template](templates/message_motivation.md) governs that channel. Recruiter invitations follow the configured identity, timing and duplicate checks after confirmed applications.
 
 Store credentials in 1Password and keep private verification and session material in the designated local storage.
