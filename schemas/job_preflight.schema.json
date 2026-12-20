@@ -33,7 +33,7 @@
       "uniqueItems": true
     },
     "posting_language": {"type": "string", "minLength": 2},
-    "mandatory_experience_years": {"type": ["number", "null"], "minimum": 0},
+    "mandatory_experience_years": {"type": ["number", "null"], "minimum": 0, "description": "Mandatory minimum years. For a stated experience range use the lower endpoint, e.g. 0–3 => 0 and 1–5 => 1. Null means no stated mandatory duration."},
     "verified_relevant_experience_years": {"type": ["number", "null"], "minimum": 0},
     "language_requirements": {
       "type": "array",

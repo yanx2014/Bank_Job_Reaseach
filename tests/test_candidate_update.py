@@ -48,6 +48,7 @@ class CandidateUpdateTests(unittest.TestCase):
         ):
             scope = json.loads((ROOT / path).read_text(encoding="utf-8"))[key]
             self.assertEqual(scope["experience_years"], {"minimum": 0, "maximum": 1})
+            self.assertEqual(scope["experience_range_basis"], "minimum")
         from scripts.job_search_policy import render
         self.assertIn("mandatory_experience_at_most_1_year", render(ROOT))
 

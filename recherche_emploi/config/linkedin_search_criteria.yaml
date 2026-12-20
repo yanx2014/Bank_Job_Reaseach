@@ -1,4 +1,4 @@
-version: 11
+version: 12
 updated_at: "2026-12-20"
 owner: "Yann-Emmanuel BROU"
 scope: "linkedin_job_search_and_application_tracking"
@@ -47,7 +47,8 @@ search:
   employer_headquarters_country: "US"
   unknown_employer_origin_action: "REVIEW"
   max_required_experience_years: 1
-  experience_rule: "Reject postings with mandatory minimum experience above 1 year; a range with minimum at most 1 year is eligible on this criterion if verified relevant experience meets the minimum. Unstated duration passes this criterion."
+  experience_range_basis: "minimum"
+  experience_rule: "Pass the search experience criterion when a stated range begins at 0 or includes 1 year (for example 0-3, 1-3 and 1-5); use its lower endpoint as the mandatory minimum, never the upper endpoint. Reject a mandatory minimum above 1 year. Unstated duration passes this criterion. Verify the candidate meets any mandatory minimum independently."
   per_role_queries: "recherche_emploi/config/job_search_keywords.json"
   sources: ["LinkedIn", "Indeed", "company career sites", "Greenhouse", "Lever", "Ashby", "Workday", "Gmail job alerts"]
   cadence: "daily"

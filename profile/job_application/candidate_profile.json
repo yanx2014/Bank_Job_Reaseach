@@ -525,6 +525,7 @@
       "minimum": 0,
       "maximum": 1
     },
+    "experience_range_basis": "minimum",
     "employment_type": "full_time",
     "minimum_annual_base_salary_usd": 120000,
     "salary_unknown": "pass",

@@ -1,7 +1,7 @@
 # Stratégie de recherche active
 
-Référence générée depuis `recherche_emploi/config/linkedin_search_criteria.yaml` (version 11).
-Empreinte du texte source : `cc416251e1fa7291d3ee000395f75a0df274063264fdf70422fe14dbd67d8b8b`.
+Référence générée depuis `recherche_emploi/config/linkedin_search_criteria.yaml` (version 12).
+Empreinte du texte source : `7913096798e91075be9d135d7c3cd278ac9b8e79ae846b83125b4e22eef1fed0`.
 
 Ne pas modifier ce document directement. Modifier la politique validée puis
 exécuter `python scripts/job_search_policy.py --write`.
@@ -12,6 +12,7 @@ Requête exacte : Forward Deployed Engineer OR Applied AI Engineer OR Software E
 
 Publication : Le mois passé. Niveau : Premier emploi et profils avec 0–1 an. Types : Temps plein.
 Rejeter toute exigence minimale obligatoire supérieure à 1 an(s), même si le candidat possède davantage d’expérience. Durée non précisée : critère satisfait.
+Fourchettes : 0–3, 1–3 et 1–5 ans passent le filtre ; 2–5 ans échoue. Utiliser la borne inférieure comme minimum obligatoire et vérifier séparément que le candidat la satisfait.
 Entreprise : groupe américain de toute taille aux États-Unis ; au moins 1000 salariés dans le monde en France et 1000 au Royaume-Uni.
 Siège américain et effectif requis vérifiés ; sinon revue. Sponsoring britannique confirmé.
 Salaire de base annuel minimum : 120,000 USD ou équivalent.

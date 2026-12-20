@@ -1373,7 +1373,7 @@
   "coverage_matrix": [
     {
       "path": "profile/APPLICATION_KNOWLEDGE_BASE.md",
-      "sha256": "a15f3b97ca4f87be32144bd8cebfe4ba898f0979f1f2c00424e70a8608b2d04e",
+      "sha256": "5190c9a9c337767a64c777ca7b56354ec2664fffec25304076faee1f8acde7cf",
       "hash_kind": "utf8_lf",
       "classification": "included",
       "candidate_claim_lines": [
@@ -1422,7 +1422,7 @@
     },
     {
       "path": "profile/job_application/candidate_profile.json",
-      "sha256": "45916c1ca11c4102f0d044b7f3e9a6cb28ed4491931b87b23eca2d2cc6914630",
+      "sha256": "a9415f5c390adfc63e8fd58928e734193b1dd917029ede1b445bf000e92ef5db",
       "hash_kind": "utf8_lf",
       "classification": "included",
       "candidate_claim_lines": [

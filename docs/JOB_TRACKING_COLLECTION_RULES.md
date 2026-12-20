@@ -107,7 +107,7 @@ pas l'effectif.
 - siège du groupe parent aux États-Unis ; toute taille aux États-Unis, au moins 1 000 salariés dans le monde pour la France et le Royaume-Uni ;
 - siège ou effectif requis non prouvé : revue ; tranche 501–1 000 ambiguë sans preuve du seuil exact ;
 - conserver les colonnes historiques de secteur et conseil pour compatibilité sans en faire des exclusions générales ;
-- enregistrer le siège, la preuve et l’effectif mondial dans decision_detail ; utiliser policy_version=11 et company_size_gate=pass aux États-Unis (sans seuil), fail en cas de seuil non atteint, unknown en cas de preuve manquante. Une décision apply exige pass pour company_size_gate et experience_gate (version 11).
+- enregistrer le siège, la preuve et l’effectif mondial dans decision_detail ; utiliser policy_version=12 et company_size_gate=pass aux États-Unis (sans seuil), fail en cas de seuil non atteint, unknown en cas de preuve manquante. Une décision apply exige pass pour company_size_gate et experience_gate (version 11 et suivantes).
 - maximum deux candidatures confirmées par entité juridique.
 
 Le nombre de candidatures par entité est calculé depuis `applications.csv`; il ne
@@ -121,7 +121,7 @@ doit pas être enregistré comme compteur statique dans l'offre.
 - score absent, ambigu ou non lié à l'offre courante : appliquer la qualification
   détaillée complète.
 
-Les portes obligatoires sont celles de la politique canonique : offre active, marché, rôle, récence, temps plein, localisation et mode de travail, employeur compatible, salaire annuel de base ou maximum de fourchette au moins 120 000 USD équivalent (salaire non communiqué accepté), expérience obligatoire 0–1 an, deux compétences vérifiées, langue, autorisation/sponsoring, autres exigences, limite par entité et absence de doublon.
+Les portes obligatoires sont celles de la politique canonique : offre active, marché, rôle, récence, temps plein, localisation et mode de travail, employeur compatible, salaire annuel de base ou maximum de fourchette au moins 120 000 USD équivalent (salaire non communiqué accepté), expérience minimale obligatoire 0–1 an (fourchettes 0–3, 1–3, 1–5 acceptées ; prendre la borne inférieure), deux compétences vérifiées, langue, autorisation/sponsoring, autres exigences, limite par entité et absence de doublon.
 
 Chaque décision reçoit `apply`, `skip` ou `review`, un code contrôlé et la version
 des règles. Une offre refusée est enregistrée; une nouvelle évaluation exige une modification pertinente ou une nouvelle politique.

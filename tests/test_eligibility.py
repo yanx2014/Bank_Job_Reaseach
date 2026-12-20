@@ -141,6 +141,21 @@ class EligibilityTests(unittest.TestCase):
             self.assertEqual(self.evaluate(self.posting(mandatory_experience_years=invalid,
                              verified_relevant_experience_years=3)).status, EligibilityStatus.NEEDS_REVIEW)
 
+    def test_posted_experience_ranges_use_lower_endpoint(self):
+        import json
+        raw = json.loads((ROOT / "examples/job_preflight.example.json").read_text(encoding="utf-8"))
+        for lower, upper, status in (
+            (0, 3, EligibilityStatus.ELIGIBLE),
+            (0, 5, EligibilityStatus.ELIGIBLE),
+            (1, 3, EligibilityStatus.ELIGIBLE),
+            (1, 5, EligibilityStatus.ELIGIBLE),
+            (2, 5, EligibilityStatus.INELIGIBLE),
+        ):
+            with self.subTest(lower=lower, upper=upper):
+                posting = JobPosting.from_mapping({**raw, "description": f"Requires {lower}–{upper} years of experience.",
+                    "mandatory_experience_years": lower, "verified_relevant_experience_years": 2})
+                self.assertEqual(self.evaluate(posting).status, status)
+
     def test_unstated_experience_passes(self) -> None:
         self.assertEqual(self.evaluate(self.posting()).status, EligibilityStatus.ELIGIBLE)
 
