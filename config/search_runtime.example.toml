@@ -1,0 +1,6 @@
+# Canonical runtime location is project-local and ignored by Git.
+workers = 3
+tracked_default_count = 100
+ad_hoc_company_limit = 3
+analyst_session_offer_limit = 10
+visual_retention_hours = 24

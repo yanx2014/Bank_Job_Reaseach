@@ -68,8 +68,13 @@
     "work_country": {"type": "string"},
     "work_location_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
     "employer_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "salary_disclosure": {"enum": ["disclosed", "not_disclosed", "unknown"]},
+    "salary_base_annual_max": {"type": ["number", "null"], "minimum": 0},
+    "salary_currency": {"type": "string"},
+    "salary_conversion_rate": {"type": ["number", "null"], "exclusiveMinimum": 0},
+    "salary_conversion_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
     "sponsorship_available": {
-      "enum": ["available", "not_available", "unknown"]
+      "enum": ["available", "not_available", "unknown", "not_stated"]
     }
   }
 }

@@ -1,4 +1,4 @@
-version: 12
+version: 13
 updated_at: "2026-12-20"
 owner: "Yann-Emmanuel BROU"
 scope: "linkedin_job_search_and_application_tracking"
@@ -36,10 +36,15 @@ search:
     unknown_size_action: "REVIEW"
   work_arrangements: ["remote", "hybrid", "on_site"]
   industries: "all_relevant"
-  minimum_annual_base_salary_usd: 120000
+  minimum_annual_base_salary_by_market:
+    US: 120000 USD
+    FR: 48000 EUR
+    GB: 48000 GBP
   salary_unknown_action: "PASS"
   salary_range_basis: "maximum"
-  salary_rule: "Apply USD equivalent in all target markets; pass when the disclosed base salary or range maximum meets or exceeds the threshold, or when salary is undisclosed; reject disclosed amounts or range maxima below threshold; record conversion source and date."
+  salary_rule: "Apply the salary threshold in each target market currency; pass when the disclosed base salary or range maximum meets or exceeds the threshold, or when salary is undisclosed; reject disclosed amounts or range maxima below threshold; record conversion source and date."
+  sponsorship_not_stated_action: "PASS"
+  sponsorship_rule: "For US and UK, the candidate confirms authorization and requires sponsorship; explicitly unavailable sponsorship fails, genuinely unstated sponsorship passes, unresolved conflicting evidence requires review."
   employer_rules:
     US: "American companies of any size; remote from France or US, hybrid or on-site in US"
     FR: "American companies with at least 1000 global employees"
@@ -107,7 +112,7 @@ qualification:
         - "Do not apply."
         - "Do not invite the recruiter."
         - "Record the rejected offer to prevent reanalysis."
-        - "Dismiss the offer on LinkedIn."
+        - "Record the rejection locally only."
     medium:
       raw_values: ["Medium", "Moyen"]
       decision: "run_full_qualification"
@@ -138,8 +143,8 @@ qualification:
     - "legal_entity_application_limit"
     - "not_duplicate"
   minimum_explicit_skill_matches: 2
-  maximum_confirmed_applications_per_legal_entity: 2
-  company_count_source: "applications.csv joined to job_offers.csv by offer_id and legal_entity"
+  maximum_confirmed_applications_per_legal_entity_city: 2
+  company_count_source: "confirmed applications joined by offer_id, canonical legal entity and normalized city with country/region"
 
 tracking:
   contract: "config/job_tracking_contract.json"

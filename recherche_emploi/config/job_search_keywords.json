@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updated_at": "2026-12-20",
   "scope": {
     "target_roles": [
@@ -28,7 +28,6 @@
     },
     "experience_range_basis": "minimum",
     "employment_type": "full_time",
-    "minimum_annual_base_salary_usd": 120000,
     "salary_unknown": "pass",
     "salary_range_basis": "maximum",
     "maximum_posting_age_days": 30,
@@ -41,7 +40,23 @@
     "remote_us_employer_work_locations": [
       "US",
       "FR"
-    ]
+    ],
+    "minimum_annual_base_salary_by_market": {
+      "US": {
+        "amount": 120000,
+        "currency": "USD"
+      },
+      "FR": {
+        "amount": 48000,
+        "currency": "EUR"
+      },
+      "GB": {
+        "amount": 48000,
+        "currency": "GBP"
+      }
+    },
+    "max_confirmed_applications_per_legal_entity_city": 2,
+    "sponsorship_not_stated": "pass"
   },
   "priority_roles": [
     "Forward Deployed Engineer",

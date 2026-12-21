@@ -48,8 +48,8 @@ Answer work-authorization and sponsorship questions country by country; never as
 - France: Authorized through French citizenship; no employer sponsorship required.
 - Luxembourg: Authorized to work as a French/EU citizen under EU free-movement rules; no employer sponsorship required. Residence-registration formalities may apply.
 - Switzerland: French/EU citizens generally do not require employer sponsorship under the EU–Switzerland free-movement framework, but cantonal work/residence permit or notification formalities may apply. Read the exact form wording before answering.
-- United Kingdom: Not currently authorized to work; employer sponsorship required now and in the future because no UK immigration status or visa has been declared.
-- United States: French citizenship alone does not confer US work authorization. Existing US status has not been verified; ask in English when first required by a US application.
+- United Kingdom: User confirms authorization to work and employer sponsorship required. Verify specific visa or unrestricted authorization questions against approved evidence.
+- United States: User confirms authorization to work and employer sponsorship required. Verify specific visa or unrestricted authorization questions against approved evidence.
 
 Official basis checked on 2026-09-21: EU nationals generally do not need a work permit elsewhere in the EU; Luxembourg confirms EU citizens' right to work; Switzerland applies the free-movement framework to French citizens; UK free movement for EU citizens ended on 31 December 2020.
 
@@ -123,20 +123,19 @@ Do not reuse an employer-specific answer as a universal fact unless it is indepe
 ## LinkedIn search configuration
 
 The canonical active strategy is `recherche_emploi/config/linkedin_search_criteria.yaml`
-version 12. Its generated reference is `docs/JOB_SEARCH_STRATEGY.md`.
+version 13. Its generated reference is `docs/JOB_SEARCH_STRATEGY.md`.
 Search United States, France, then United Kingdom. US employers must have a US
 parent headquarters; company size is unrestricted for US-market roles. Remote
 US roles must explicitly permit work from France or the US; hybrid/on-site in
 the US. France and UK roles require American parent companies with at least
-1,000 verified global employees and verified local arrangements. UK employer
-sponsorship must be confirmed. Missing required employer or location evidence
+1,000 verified global employees and verified local arrangements. US and UK employer sponsorship may be available or undisclosed; explicitly unavailable sponsorship fails. Missing required employer or location evidence
 requires review. Use full-time roles, postings within 30 days, 0–1 years (ranges starting at zero or containing one year pass; use the stated minimum),
-USD 120,000 annual base or equivalent (undisclosed salary passes, range maximum
+USD 120,000 annual base (US), EUR 48,000 (France), GBP 48,000 (UK) (undisclosed salary passes, range maximum
 used). Finish exact matches before advancing markets; exclude broadened results.
 Use identical Easy Apply and classic filters except Easy Apply. Reject explicitly
 low LinkedIn fit, internships and apprenticeships; require two verified skills,
 mandatory qualifications, work authorization, at most two confirmed applications
-per legal entity and deduplication.
+per legal entity per city and deduplication.
 
 ## Operational application workflow
 

@@ -71,6 +71,12 @@
         "source_platform": [
           "linkedin",
           "company_site",
+          "indeed",
+          "greenhouse",
+          "lever",
+          "ashby",
+          "workday",
+          "gmail_alerts",
           "recruiter",
           "referral",
           "other"

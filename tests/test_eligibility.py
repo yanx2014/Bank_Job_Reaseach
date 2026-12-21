@@ -80,16 +80,39 @@ class EligibilityTests(unittest.TestCase):
         self.assertIn("Resume_Yann-Emmanuel_BROU.pdf", policy)
         self.assertNotIn("CV_Yann-Emmanuel_BROU_EN.pdf", policy)
 
-    def test_internship_in_title_or_description_is_rejected(self) -> None:
+    def test_internship_job_type_or_title_is_rejected(self) -> None:
         title_offer = replace(self.posting().offer, title="Data Analyst Internship")
         self.assertEqual(
             self.evaluate(self.posting(offer=title_offer)).status,
             EligibilityStatus.INELIGIBLE,
         )
         self.assertEqual(
-            self.evaluate(self.posting(description="This is a stage in data analytics.")).status,
+            self.evaluate(self.posting(contract_type="internship", description="This is a stage in data analytics.")).status,
             EligibilityStatus.INELIGIBLE,
         )
+
+    def test_mentoring_interns_does_not_reject_full_time_offer(self):
+        self.assertEqual(self.evaluate(self.posting(description="Mentor interns and junior engineers.")).status,
+                         EligibilityStatus.ELIGIBLE)
+
+    def test_market_salary(self):
+        for country, currency, threshold in (("France", "EUR", 48000), ("United Kingdom", "GBP", 48000),
+                                             ("United States", "USD", 120000)):
+            base = self.posting(offer=replace(self.posting().offer, country=country), work_country=country,
+                               sponsorship_available=SponsorshipAvailability.NOT_STATED)
+            for amount, expected in ((threshold, EligibilityStatus.ELIGIBLE),
+                                     (threshold - 1, EligibilityStatus.INELIGIBLE)):
+                item = replace(base, salary_disclosure="disclosed", salary_currency=currency,
+                               salary_base_annual_max=amount)
+                self.assertEqual(self.evaluate(item).status, expected)
+            self.assertEqual(self.evaluate(base).status, EligibilityStatus.ELIGIBLE)
+            self.assertEqual(self.evaluate(replace(base, salary_disclosure="unknown")).status,
+                             EligibilityStatus.NEEDS_REVIEW)
+        base = self.posting(salary_disclosure="disclosed", salary_currency="USD",
+                           salary_base_annual_max=60000, salary_conversion_rate=0.8)
+        self.assertEqual(self.evaluate(base).status, EligibilityStatus.NEEDS_REVIEW)
+        self.assertEqual(self.evaluate(replace(base, salary_conversion_evidence=("Verified FX source and date",))).status,
+                         EligibilityStatus.ELIGIBLE)
 
     def test_internal_does_not_match_intern(self) -> None:
         decision = self.evaluate(self.posting(description="Work with internal reporting teams."))
@@ -175,10 +198,11 @@ class EligibilityTests(unittest.TestCase):
         self.assertEqual(decision.status, EligibilityStatus.INELIGIBLE)
         self.assertEqual(decision.sponsorship_required, "yes")
 
-    def test_uk_offer_requires_confirmed_sponsorship(self) -> None:
+    def test_uk_offer_distinguishes_ambiguous_and_undisclosed_sponsorship(self) -> None:
         for country in ("United Kingdom", "GB", "UK", "Great Britain", "Royaume-Uni"):
             base = self.posting(offer=replace(self.posting().offer, country=country), work_country="GB")
             self.assertEqual(self.evaluate(base).status, EligibilityStatus.NEEDS_REVIEW)
+            self.assertEqual(self.evaluate(replace(base, sponsorship_available=SponsorshipAvailability.NOT_STATED)).status, EligibilityStatus.ELIGIBLE)
             sponsored = replace(base, sponsorship_available=SponsorshipAvailability.AVAILABLE)
             self.assertEqual(self.evaluate(sponsored).status, EligibilityStatus.ELIGIBLE)
 
@@ -231,10 +255,18 @@ class EligibilityTests(unittest.TestCase):
         self.assertEqual(self.evaluate(self.posting(posting_date=date(2026, 8, 23))).status, EligibilityStatus.ELIGIBLE)
         self.assertEqual(self.evaluate(self.posting(contract_type="contract")).status, EligibilityStatus.INELIGIBLE)
 
-    def test_us_offer_needs_review_until_status_is_verified(self) -> None:
+    def test_us_offer_ambiguous_sponsorship_needs_review(self) -> None:
         offer = replace(self.posting().offer, country="United States")
         decision = self.evaluate(self.posting(offer=offer, work_country="US"))
         self.assertEqual(decision.status, EligibilityStatus.NEEDS_REVIEW)
+        self.assertEqual(decision.work_authorization, "authorized")
+        self.assertEqual(decision.sponsorship_required, "yes")
+        self.assertEqual(self.evaluate(self.posting(offer=offer, work_country="US",
+                        sponsorship_available=SponsorshipAvailability.NOT_STATED)).status,
+                         EligibilityStatus.ELIGIBLE)
+        self.assertEqual(self.evaluate(self.posting(offer=offer, work_country="US",
+                        sponsorship_available=SponsorshipAvailability.NOT_AVAILABLE)).status,
+                         EligibilityStatus.INELIGIBLE)
 
 
 if __name__ == "__main__":

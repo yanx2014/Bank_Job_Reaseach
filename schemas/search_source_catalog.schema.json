@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "provider": {
+      "type": "string"
+    },
+    "approval": {
+      "enum": [
+        "pending",
+        "approved",
+        "disabled"
+      ]
+    },
+    "enabled": {
+      "enum": [
+        "true",
+        "false"
+      ]
+    },
+    "priority": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "url",
+    "provider",
+    "approval",
+    "enabled",
+    "priority"
+  ]
+}

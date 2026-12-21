@@ -5,6 +5,7 @@ import math
 import re
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime
+from decimal import Decimal, DecimalException, InvalidOperation
 from enum import StrEnum
 from pathlib import Path
 from typing import Any
@@ -32,6 +33,7 @@ class SponsorshipAvailability(StrEnum):
     AVAILABLE = "available"
     NOT_AVAILABLE = "not_available"
     UNKNOWN = "unknown"
+    NOT_STATED = "not_stated"
 
 
 @dataclass(frozen=True, slots=True)
@@ -68,6 +70,11 @@ class JobPosting:
     work_arrangement: str = ""
     work_country: str = ""
     work_location_evidence: tuple[str, ...] = ()
+    salary_disclosure: str = "not_disclosed"
+    salary_base_annual_max: float | None = None
+    salary_currency: str = ""
+    salary_conversion_rate: float | None = None
+    salary_conversion_evidence: tuple[str, ...] = ()
 
     @classmethod
     def from_mapping(cls, raw: dict[str, Any]) -> JobPosting:
@@ -103,7 +110,7 @@ class JobPosting:
             )
             mandatory_years = raw.get("mandatory_experience_years")
             relevant_years = raw.get("verified_relevant_experience_years")
-            for evidence_key in ("employer_evidence", "work_location_evidence"):
+            for evidence_key in ("employer_evidence", "work_location_evidence", "salary_conversion_evidence"):
                 evidence = raw.get(evidence_key, [])
                 if not isinstance(evidence, (list, tuple)) or any(
                     not isinstance(item, str) or not item.strip() for item in evidence
@@ -134,6 +141,11 @@ class JobPosting:
                 work_arrangement=str(raw.get("work_arrangement") or ""),
                 work_country=str(raw.get("work_country") or ""),
                 work_location_evidence=tuple(str(item) for item in raw.get("work_location_evidence", [])),
+                salary_disclosure=str(raw.get("salary_disclosure", "not_disclosed")),
+                salary_base_annual_max=raw.get("salary_base_annual_max"),
+                salary_currency=str(raw.get("salary_currency", "")),
+                salary_conversion_rate=raw.get("salary_conversion_rate"),
+                salary_conversion_evidence=tuple(raw.get("salary_conversion_evidence", [])),
                 sponsorship_available=SponsorshipAvailability(
                     raw.get("sponsorship_available", "unknown")
                 ),
@@ -202,6 +214,8 @@ class EligibilityPolicy:
     minimum_global_employees_by_market: dict[str, int] = field(default_factory=dict)
     remote_us_employer_work_locations: tuple[str, ...] = ()
     maximum_required_experience_years: float | None = None
+    minimum_annual_base_salary_by_market: dict[str, dict[str, Any]] = field(default_factory=dict)
+    max_confirmed_applications_per_legal_entity_city: int = 2
 
     @classmethod
     def from_file(cls, path: str | Path) -> EligibilityPolicy:
@@ -230,6 +244,8 @@ class EligibilityPolicy:
                 payload.get("search_preferences", {}).get("remote_us_employer_work_locations", [])
             ),
             maximum_required_experience_years=payload.get("search_preferences", {}).get("experience_years", {}).get("maximum"),
+            minimum_annual_base_salary_by_market=dict(payload.get("search_preferences", {}).get("minimum_annual_base_salary_by_market", {})),
+            max_confirmed_applications_per_legal_entity_city=payload.get("search_preferences", {}).get("max_confirmed_applications_per_legal_entity_city", 2),
             language_aliases={
                 language: tuple(aliases)
                 for language, aliases in payload.get("language_aliases", {}).items()
@@ -278,6 +294,36 @@ class EligibilityEngine:
         }
         for language in policy.verified_languages:
             self._language_index.setdefault(_normalize_token(language), language)
+
+    def salary_gate(self, posting: JobPosting, market: str) -> GateResult:
+        threshold = self.policy.minimum_annual_base_salary_by_market[market]
+        if posting.salary_disclosure == "not_disclosed":
+            if (posting.salary_base_annual_max is None and not posting.salary_currency
+                    and posting.salary_conversion_rate is None and not posting.salary_conversion_evidence):
+                return GateResult("salary", GateStatus.PASS, "salary not disclosed")
+            return GateResult("salary", GateStatus.REVIEW, "salary disclosure conflicts with supplied values")
+        if posting.salary_disclosure != "disclosed" or not re.fullmatch(r"[A-Z]{3}", posting.salary_currency):
+            return GateResult("salary", GateStatus.REVIEW, "salary basis or currency needs verification")
+        try:
+            if isinstance(posting.salary_base_annual_max, bool):
+                raise InvalidOperation
+            amount = Decimal(str(posting.salary_base_annual_max))
+            if not amount.is_finite() or amount < 0:
+                raise InvalidOperation
+            if posting.salary_currency != threshold["currency"]:
+                if isinstance(posting.salary_conversion_rate, bool):
+                    raise InvalidOperation
+                rate = Decimal(str(posting.salary_conversion_rate))
+                if not rate.is_finite() or rate <= 0 or not any(isinstance(item, str) and item.strip() for item in posting.salary_conversion_evidence):
+                    raise InvalidOperation
+                amount *= rate
+        except (DecimalException, TypeError, ValueError):
+            return GateResult("salary", GateStatus.REVIEW, "annual base maximum or conversion evidence is missing or invalid")
+        minimum = Decimal(str(threshold["amount"]))
+        status = GateStatus.PASS if amount >= minimum else GateStatus.FAIL
+        return GateResult("salary", status,
+                          f"annual base maximum {amount} {threshold['currency']}; minimum {minimum}",
+                          posting.salary_conversion_evidence)
 
     def evaluate(
         self, posting: JobPosting, *, evaluated_on: date | None = None
@@ -371,7 +417,7 @@ class EligibilityEngine:
             gates.append(GateResult("recency", GateStatus.PASS, f"posting is {age} days old"))
 
         contract = _normalize_token(posting.contract_type)
-        searchable_text = f"{posting.offer.title}\n{posting.description}"
+        searchable_text = posting.offer.title
         internship_hits = tuple(
             term
             for term in self.policy.internship_terms
@@ -382,7 +428,7 @@ class EligibilityEngine:
                 GateResult(
                     "contract",
                     GateStatus.FAIL,
-                    "internship terminology appears in the title or description",
+                    "internship terminology appears in the job title",
                     internship_hits,
                 )
             )
@@ -396,6 +442,9 @@ class EligibilityEngine:
             )
         else:
             gates.append(GateResult("contract", GateStatus.PASS, f"allowed contract: {contract}"))
+
+        if country_code in self.policy.minimum_annual_base_salary_by_market:
+            gates.append(self.salary_gate(posting, country_code))
 
         matched_skills = tuple(
             dict.fromkeys(
@@ -577,6 +626,9 @@ class EligibilityEngine:
                 elif posting.sponsorship_available is SponsorshipAvailability.UNKNOWN:
                     gates.append(GateResult("work_authorization", GateStatus.REVIEW,
                                             "required employer sponsorship has not been confirmed"))
+                elif posting.sponsorship_available is SponsorshipAvailability.NOT_STATED:
+                    gates.append(GateResult("work_authorization", GateStatus.PASS,
+                                            "employer sponsorship is not stated in the complete posting"))
                 else:
                     gates.append(
                         GateResult(

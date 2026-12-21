@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "timeout": 30,
+            "type": "command",
+            "command": "python -c \"import pathlib,subprocess,runpy; root=pathlib.Path(subprocess.check_output(['git','rev-parse','--show-toplevel'],text=True).strip()); runpy.run_path(str(root / 'scripts' / 'codex_search_start.py'),run_name='__main__')\"",
+            "statusMessage": "Checking expired visual evidence"
+          }
+        ]
+      }
+    ]
+  }
+}

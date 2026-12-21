@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "max_age_days": 30,
+  "excluded_employment_types": [
+    "internship",
+    "intern",
+    "stage",
+    "apprenticeship",
+    "alternance",
+    "part-time",
+    "part_time",
+    "freelance",
+    "independent contractor"
+  ],
+  "context_rules": [
+    {
+      "id": "mandatory_experience",
+      "kind": "mandatory_experience",
+      "sources": [
+        "company_site",
+        "linkedin",
+        "indeed",
+        "greenhouse",
+        "lever",
+        "ashby",
+        "workday"
+      ]
+    },
+    {
+      "id": "explicit_no_sponsorship",
+      "kind": "explicit_no_sponsorship",
+      "sources": [
+        "company_site",
+        "linkedin",
+        "indeed",
+        "greenhouse",
+        "lever",
+        "ashby",
+        "workday"
+      ]
+    },
+    {
+      "id": "annual_base_salary",
+      "kind": "annual_base_salary",
+      "sources": [
+        "company_site",
+        "linkedin",
+        "indeed",
+        "greenhouse",
+        "lever",
+        "ashby",
+        "workday"
+      ]
+    }
+  ]
+}

@@ -35,8 +35,13 @@ class CandidateUpdateTests(unittest.TestCase):
                      "recherche_emploi/config/job_search_keywords.json"):
             data = json.loads((ROOT / path).read_text(encoding="utf-8"))
             scope = next(value for value in data.values() if isinstance(value, dict)
-                         and "minimum_annual_base_salary_usd" in value)
-            self.assertEqual(scope["minimum_annual_base_salary_usd"], 120000)
+                         and "minimum_annual_base_salary_by_market" in value)
+            self.assertEqual(scope["minimum_annual_base_salary_by_market"], {
+                "US": {"amount": 120000, "currency": "USD"},
+                "FR": {"amount": 48000, "currency": "EUR"},
+                "GB": {"amount": 48000, "currency": "GBP"},
+            })
+            self.assertEqual(scope["max_confirmed_applications_per_legal_entity_city"], 2)
             self.assertEqual(scope["salary_unknown"], "pass")
             self.assertEqual(scope["salary_range_basis"], "maximum")
 
