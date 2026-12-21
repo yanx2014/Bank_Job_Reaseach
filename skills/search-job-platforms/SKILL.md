@@ -13,3 +13,6 @@ If no verified selector/session route exists for LinkedIn, Indeed or Workday, us
 Run `python -m ats_automation.search.cli plan-platforms [names...]` before capture. Follow each distinct planned query/market/filter target; observe actual native filter values and page counts. Use the planned source receipt coverage fields in the runbook. Require verified exhaustive Indeed pagination and the actual LinkedIn exact-result boundary or exhaustion. Keep incomplete coverage partial.
 
 Use Markdown reports, actual execution logs and structured manifests as evidence; do not generate visual proof artifacts.
+
+
+When an approved source requires authentication, invoke the platform-authentication-agent contract and the conditional authentication skills in AGENTS.md. Require the authenticated-search deployment gate and the current approved platform CSV. If unavailable, report partial coverage; never access the protected authentication storage directly.

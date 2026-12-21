@@ -51,3 +51,6 @@ The verified LinkedIn UI may discard a text-only location seed and default to th
 For planned manual receipts, record the observed native-filter map separately on every result page. Missing or changed per-page filter evidence, or a repeated canonical result-page URL, prevents complete coverage. If a browser navigates between pages without distinct URL evidence, retain a partial receipt until a separately reviewed pagination observation is supported. Historical partial receipts remain readable.
 
 Workday uses an approved browser when configured. Without one it may read a sitemap explicitly advertised by the same employer tenant in a verified robots document, respecting access restrictions and bounded traversal. Sitemap records are candidate URLs only with unverified titles, never complete native search output or complete descriptions. An access failure or rate limit remains partial.
+
+
+Authenticated platform integration is in development under issue #10. Use the [authenticated search runbook](AUTHENTICATED_SEARCH_RUNBOOK.md) for CSV validation and deployment requirements. The production session route remains unavailable until its security and native-hook gates pass.

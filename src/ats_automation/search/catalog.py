@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import csv
 import hashlib
+import io
 import json
 import os
 import tempfile
@@ -12,8 +13,12 @@ from datetime import datetime, UTC
 from .identity import normalize_url
 
 
-FIELDS = ("id", "name", "url", "provider", "market", "priority", "approval",
+LEGACY_FIELDS = ("id", "name", "url", "provider", "market", "priority", "approval",
           "enabled", "company", "tenant", "health", "checked_at", "notes")
+AUTH_FIELDS = ("mcp_platform", "auth_mode", "search_scopes", "login_scopes",
+               "sso_scopes", "auth_operations")
+FIELDS = LEGACY_FIELDS + AUTH_FIELDS
+LEDGER_REVISION = "__catalog_sha256__"
 PROVIDERS = {"company_site", "linkedin", "indeed", "greenhouse", "lever", "ashby",
              "workday", "gmail_alerts", "successfactors", "smartrecruiters"}
 
@@ -21,23 +26,30 @@ PROVIDERS = {"company_site", "linkedin", "indeed", "greenhouse", "lever", "ashby
 # Source deferred from the current approved search plan.
 DEFERRED_PROVIDERS = {"gmail_alerts"}
 
-def load_catalog(path: Path, *, enforce_approval: bool = True) -> list[dict[str, str]]:
-    """Load and validate a catalog without changing its order or contents."""
-    if not path.exists():
-        return []
-    with path.open(encoding="utf-8-sig", newline="") as stream:
-        reader = csv.DictReader(stream)
-        if tuple(reader.fieldnames or ()) != FIELDS:
-            raise ValueError(f"Invalid columns in {path.name}")
-        rows = list(reader)
+def unique_json_pairs(pairs):
+    """Reject ambiguous JSON keys in approval ledgers."""
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("Duplicate approval key")
+        result[key] = value
+    return result
+
+
+def _parse_catalog(data: bytes, approved: dict, *, enforce_approval: bool) -> list[dict[str, str]]:
+    """Parse a single CSV byte snapshot, preserving historical catalog identities."""
+    reader = csv.DictReader(io.StringIO(data.decode("utf-8-sig"), newline=""))
+    columns = tuple(reader.fieldnames or ())
+    if columns not in (LEGACY_FIELDS, FIELDS):
+        raise ValueError("Invalid catalog columns")
+    rows = list(reader)
     identifiers: set[str] = set()
     urls: set[str] = set()
-    manifest_path = path.with_suffix(".approvals.json")
-    approved = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
     for row in rows:
         if None in row or any(value is None for value in row.values()):
             raise ValueError("Invalid catalog row")
-        if not row["id"] or row["id"] in identifiers or not row["name"]:
+        if (not row["id"] or row["id"] == LEDGER_REVISION
+                or row["id"] in identifiers or not row["name"]):
             raise ValueError("Catalog IDs must be unique and nonempty")
         identifiers.add(row["id"])
         if row["provider"] not in PROVIDERS:
@@ -56,9 +68,60 @@ def load_catalog(path: Path, *, enforce_approval: bool = True) -> list[dict[str,
             urls.add(canonical)
         if row["approval"] != "approved" and row["enabled"] == "true":
             raise ValueError("Pending sources cannot be activated")
-        if enforce_approval and row["approval"] == "approved" and approved.get(row["id"], {}).get("identity") != identity(row):
+        for field in AUTH_FIELDS:
+            row.setdefault(field, "")
+        entry = approved.get(row["id"], {})
+        if enforce_approval and row["approval"] == "approved" and (
+            not isinstance(entry, dict) or entry.get("identity") != identity(row)
+        ):
             row.update(approval="pending", enabled="false")
     return rows
+
+
+def _read_ledger(path: Path) -> bytes:
+    ledger = path.with_suffix(".approvals.json")
+    return ledger.read_bytes() if ledger.is_file() else b"{}"
+
+
+def _ledger(data: bytes) -> dict:
+    entries = json.loads(data, object_pairs_hook=unique_json_pairs)
+    if not isinstance(entries, dict):
+        raise ValueError("Invalid approval ledger")
+    return entries
+
+
+def load_catalog(path: Path, *, enforce_approval: bool = True) -> list[dict[str, str]]:
+    """Load historical or extended CSV without changing its order or contents."""
+    if not path.exists():
+        return []
+    return _parse_catalog(path.read_bytes(), _ledger(_read_ledger(path)),
+                          enforce_approval=enforce_approval)
+
+
+def authorization_snapshot(path: Path) -> tuple[list[dict[str, str]], str]:
+    """Read a consistent policy/ledger pair without acquiring a writable lock.
+
+    The writer publishes the bound ledger first, then the CSV. An interrupted or
+    concurrent publish fails closed if the digest or repeated read disagrees.
+    Filesystem policy must separately restrict who may approve and publish.
+    """
+    lock = path.with_suffix(path.suffix + ".lock")
+    if lock.exists():
+        raise ValueError("Catalog edit in progress")
+    data = path.read_bytes()
+    ledger_bytes = _read_ledger(path)
+    approved = _ledger(ledger_bytes)
+    if (approved.get(LEDGER_REVISION) != hashlib.sha256(data).hexdigest()
+            or data != path.read_bytes() or ledger_bytes != _read_ledger(path)
+            or lock.exists()):
+        raise ValueError("Catalog authorization snapshot is inconsistent")
+    rows = _parse_catalog(data, approved, enforce_approval=True)
+    for row in rows:
+        entry = approved.get(row["id"])
+        row["_auth_approved"] = bool(isinstance(entry, dict)
+                                     and entry.get("auth_identity") == auth_identity(row))
+    revision_id = hashlib.sha256(data + b"\0" + ledger_bytes).hexdigest()
+    return rows, revision_id
 
 
 def revision(path: Path) -> str:
@@ -67,8 +130,16 @@ def revision(path: Path) -> str:
 
 
 def identity(row: dict[str, str]) -> str:
-    """The approval binds source identity; metadata and health may be refreshed."""
-    return hashlib.sha256(json.dumps([row[key] for key in ("id", "name", "url", "provider", "company", "tenant", "market")]).encode()).hexdigest()
+    """Bind the public source identity, compatible with historical approvals."""
+    values = [row[key] for key in ("id", "name", "url", "provider", "company", "tenant", "market")]
+    return hashlib.sha256(json.dumps(values).encode()).hexdigest()
+
+
+def auth_identity(row: dict[str, str]) -> str:
+    """Bind all authentication fields separately from existing public search approval."""
+    values = [identity(row), row["approval"], row["enabled"]]
+    values.extend(row.get(field, "") for field in AUTH_FIELDS)
+    return hashlib.sha256(json.dumps(values).encode()).hexdigest()
 
 
 def write_catalog(path: Path, rows: list[dict[str, str]], expected_revision: str,
@@ -82,6 +153,7 @@ def write_catalog(path: Path, rows: list[dict[str, str]], expected_revision: str
         raise RuntimeError("Catalog edit in progress") from exc
     os.close(fd)
     temporary: Path | None = None
+    approval_tmp: Path | None = None
     try:
         if revision(path) != expected_revision:
             raise RuntimeError("Catalog was changed; reload before editing")
@@ -91,14 +163,25 @@ def write_catalog(path: Path, rows: list[dict[str, str]], expected_revision: str
             writer = csv.DictWriter(handle, FIELDS)
             writer.writeheader()
             writer.writerows(rows)
+        # Validate CSV structure before publication. Authentication scopes are
+        # independently checked at operation admission.
         load_catalog(temporary, enforce_approval=False)
         approval_path = path.with_suffix(".approvals.json")
-        approved = json.loads(approval_path.read_text(encoding="utf-8")) if approval_path.exists() else {}
+        approved = _ledger(_read_ledger(path))
+        # Removed entries cannot silently recover their old approval when re-added.
+        current_ids = {entry["id"] for entry in rows}
+        approved = {key: value for key, value in approved.items() if key in current_ids}
         for entry in rows:
             if entry["id"] in approve_ids and entry["approval"] == "approved":
                 approved[entry["id"]] = {"identity": identity(entry), "approved_at": datetime.now(UTC).isoformat()}
-            elif entry["approval"] != "approved" or approved.get(entry["id"], {}).get("identity") != identity(entry):
+                if any(entry.get(field) for field in AUTH_FIELDS):
+                    approved[entry["id"]]["auth_identity"] = auth_identity(entry)
+            elif (entry["approval"] != "approved" or not isinstance(approved.get(entry["id"]), dict)
+                  or approved[entry["id"]].get("identity") != identity(entry)):
                 approved.pop(entry["id"], None)
+            elif approved[entry["id"]].get("auth_identity") != auth_identity(entry):
+                approved[entry["id"]].pop("auth_identity", None)
+        approved[LEDGER_REVISION] = hashlib.sha256(temporary.read_bytes()).hexdigest()
         with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as handle:
             approval_tmp = Path(handle.name)
             json.dump(approved, handle, indent=2)
@@ -107,6 +190,8 @@ def write_catalog(path: Path, rows: list[dict[str, str]], expected_revision: str
     finally:
         if temporary and temporary.exists():
             temporary.unlink()
+        if approval_tmp and approval_tmp.exists():
+            approval_tmp.unlink()
         lock.unlink(missing_ok=True)
 
 

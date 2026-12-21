@@ -106,3 +106,16 @@ At each project coding request, execute `python scripts/cleanup_visual_evidence.
 Gmail job-alert discovery is deferred from the current search plan.
 
 Use the shared deterministic engine. Every distinct surviving offer invokes the [Job Offer Analyst](skills/search-common/references/job-offer-analyst.md) contract; the qualification hook controls promotion. Rotate sessions after ten analyses and preserve traces. The search-only workflow must be read-only externally; low LinkedIn fit is rejected locally. Keep source sessions and evidence private, report incomplete coverage and verify approved provider access before claiming live acceptance.
+
+## Authenticated search development gate
+
+Use the canonical approved platform CSV and approval ledger for every account MCP operation. The account connection and authenticated search integration remains gated until broker isolation, native Codex hooks and authenticated provider acceptance are verified. The agent must never directly access the two protected authentication roots. Account registration is outside this search workflow.
+
+| Request or workflow condition | Skill |
+| --- | --- |
+| Check account or session authorization for a platform | [check-platform-access](skills/check-platform-access/SKILL.md) |
+| Connect an existing platform account | [connect-platform-account](skills/connect-platform-account/SKILL.md) |
+| Open or recover an authenticated browsing session | [open-authenticated-session](skills/open-authenticated-session/SKILL.md) |
+| Inspect or close a scoped session | [manage-platform-sessions](skills/manage-platform-sessions/SKILL.md) |
+
+Before authenticated account tools, require the [deployment gate](docs/AUTHENTICATED_SEARCH_RUNBOOK.md), applicable trusted hooks and the [Platform Authentication Agent](skills/search-common/references/platform-authentication-agent.md) contract. Use a single approved platform per inventory request, enforce matching pre/post invocation context, and retain only opaque scoped account aliases. Never persist raw account inventory. If deployment is unavailable, report partial source coverage.
