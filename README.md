@@ -25,7 +25,7 @@ For U.S. remote roles, verify whether working from France is permitted. For relo
 
 ## Search and qualification
 
-Run daily searches by country and role, processing the United States, France, then the United Kingdom. Use LinkedIn, Indeed, official company career sites, Greenhouse, Lever, Ashby, Workday and Gmail job alerts.
+Run daily searches by country and role, processing the United States, France, then the United Kingdom. Use LinkedIn, Indeed, official company career sites, Greenhouse, Lever, Ashby and Workday. Gmail job-alert discovery is deferred.
 
 Use each platform's available filters and verify the full posting. On Indeed, start with the 14-day filter and extend the review to the 30-day window using date order. Include searches without a seniority filter when relevant early-career vacancies are misclassified. On LinkedIn, finish the relevant exact matches before moving to another query or country.
 

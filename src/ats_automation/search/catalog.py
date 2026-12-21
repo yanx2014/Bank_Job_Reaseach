@@ -18,6 +18,9 @@ PROVIDERS = {"company_site", "linkedin", "indeed", "greenhouse", "lever", "ashby
              "workday", "gmail_alerts", "successfactors", "smartrecruiters"}
 
 
+# Source deferred from the current approved search plan.
+DEFERRED_PROVIDERS = {"gmail_alerts"}
+
 def load_catalog(path: Path, *, enforce_approval: bool = True) -> list[dict[str, str]]:
     """Load and validate a catalog without changing its order or contents."""
     if not path.exists():
@@ -111,7 +114,8 @@ def select_companies(rows: list[dict[str, str]], *, count: int | None = 100,
                      names: tuple[str, ...] = ()) -> list[dict[str, str]]:
     """Select approved targets by explicit names or priority, preserving stable ties."""
     eligible = [row for row in rows if row["approval"] == "approved"
-                and row["enabled"] == "true" and row["health"] != "unusable"]
+                and row["enabled"] == "true" and row["health"] != "unusable"
+                and row["provider"] not in DEFERRED_PROVIDERS]
     if names:
         wanted = {name.casefold() for name in names}
         selected = [row for row in eligible if row["name"].casefold() in wanted

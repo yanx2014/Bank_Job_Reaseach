@@ -1,7 +1,7 @@
 # Stratégie de recherche active
 
 Référence générée depuis `recherche_emploi/config/linkedin_search_criteria.yaml` (version 13).
-Empreinte du texte source : `6eacfd869a6c8d191839a27c01de462de5ee9cec1e6040c2eb332d6968638864`.
+Empreinte du texte source : `9a7f7d6c8436b656bd1d2306a37c4fd89b4ab81fbeb602860e87e6e96f6f7ce8`.
 
 Ne pas modifier ce document directement. Modifier la politique validée puis
 exécuter `python scripts/job_search_policy.py --write`.
@@ -19,7 +19,7 @@ Salaire de base annuel minimum : 120000 USD (US), 48000 EUR (France), 48000 GBP 
 Critère salarial PASS si le salaire ou le maximum de la fourchette atteint le seuil, ou si le salaire est non communiqué (PASS).
 Critère salarial FAIL si le salaire ou le maximum de la fourchette est inférieur au seuil.
 Télétravail US depuis la France ou les États-Unis ; hybride ou sur site aux États-Unis. Pour les marchés France et Royaume-Uni, vérifier le lieu réel de travail et les exigences d'autorisation.
-Recherche quotidienne : LinkedIn, Indeed, sites carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail.
+Recherche quotidienne : LinkedIn, Indeed, sites carrière, Greenhouse, Lever, Ashby et Workday. Les alertes Gmail sont reportées.
 Easy Apply et candidature classique utilisent ces mêmes filtres ; seul le filtre
 Candidature simplifiée distingue les deux modes.
 

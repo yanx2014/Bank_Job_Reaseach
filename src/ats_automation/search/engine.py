@@ -9,6 +9,7 @@ from datetime import datetime, UTC, date
 from pathlib import Path
 
 from .checklist import qualify, result
+from .catalog import DEFERRED_PROVIDERS
 from .concurrency import AdaptiveGate, transient_reason
 from .identity import digest
 from .prefilter import prefilter, load_rules
@@ -56,7 +57,7 @@ class Engine:
         runner = uuid.uuid4().hex
         self.store.claim(identifier, runner)
         self.store.runner_id = (identifier, runner)
-        tasks = [task for task in self.store.tasks(identifier) if task["state"] != "complete"]
+        tasks = [task for task in self.store.tasks(identifier) if task["state"] not in {"complete", "deferred"}]
         try:
             rules = load_rules(self.root / "config/search_elimination_rules.json")
         except BaseException:
@@ -189,6 +190,9 @@ class Engine:
             async def one(task):
                 async with semaphore:
                     target = json.loads(task["target"])
+                    if target.get("provider") in DEFERRED_PROVIDERS:
+                        self.store.task_state(identifier, task["id"], "deferred", {"reason": "source_deferred", "pages": 0, "listings": 0})
+                        return
                     self.store.task_state(identifier, task["id"], "running", {})
                     try:
                         adapter = self.adapter_factory(target)
@@ -228,7 +232,7 @@ class Engine:
             for _ in consumers:
                 await queue.put(None)
             await asyncio.gather(*consumers)
-            status = "complete" if all(task["state"] == "complete" for task in self.store.tasks(identifier)) else "partial"
+            status = "complete" if all(task["state"] in {"complete", "deferred"} for task in self.store.tasks(identifier)) else "partial"
             self.store.finish(identifier, status)
             self.report(identifier)
             return identifier

@@ -97,7 +97,9 @@ At each project coding request, execute `python scripts/cleanup_visual_evidence.
 | --- | --- |
 | Search one to three chosen company career websites | [search-company](skills/search-company/SKILL.md) |
 | Search or resume tracked companies by priority, count, names or all | [search-tracked-companies](skills/search-tracked-companies/SKILL.md) |
-| Search approved job platforms or Gmail job alerts | [search-job-platforms](skills/search-job-platforms/SKILL.md) |
+| Search approved job platforms | [search-job-platforms](skills/search-job-platforms/SKILL.md) |
 | Validate or refresh company or job-board links | [check-search-source-links](skills/check-search-source-links/SKILL.md) |
+
+Gmail job-alert discovery is deferred from the current search plan.
 
 Use the shared deterministic engine. Every distinct surviving offer invokes the [Job Offer Analyst](skills/search-common/references/job-offer-analyst.md) contract; the qualification hook controls promotion. Rotate sessions after ten analyses and preserve traces. The search-only workflow must be read-only externally; low LinkedIn fit is rejected locally. Keep source sessions and evidence private, report incomplete coverage and verify approved provider access before claiming live acceptance.

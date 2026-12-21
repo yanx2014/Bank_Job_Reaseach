@@ -34,7 +34,7 @@ Appliquer la [politique de recherche canonique](../recherche_emploi/config/linke
 la [stratégie générée](JOB_SEARCH_STRATEGY.md) et les [règles de qualification](../config/JOB_QUALIFICATION_POLICY.md).
 Chercher États-Unis, France, puis Royaume-Uni, par métier (Forward Deployed Engineer, Applied
 AI Engineer, Software Engineer et titres associés), sur LinkedIn, Indeed, sites
-carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail. Temps plein, 30 jours,
+carrière, Greenhouse, Lever, Ashby et Workday. Les alertes Gmail sont reportées. Temps plein, 30 jours,
 0–1 an, sans filtre de niveau si pertinent. Enregistrer chaque run et sa frontière.
 Le mode Easy Apply conserve les mêmes critères avec le filtre propre au canal.
 

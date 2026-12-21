@@ -40,6 +40,9 @@ class QueryPlanningTests(unittest.TestCase):
             "job_type": "full_time", "date_posted": "past_month", "experience_level": "unrestricted",
             "easy_apply": "enabled"} for r in linkedin))
 
+    def test_deferred_gmail_does_not_generate_targets(self):
+        self.assertEqual(planned_targets([target("gmail_alerts")], POLICY), [])
+
     def test_direct_company_target_not_rewritten(self):
         row = dict(target("company_site"), url="https://careers.example.com/jobs", id="company")
         result = planned_targets([row], POLICY)

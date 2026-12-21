@@ -10,6 +10,8 @@ import json
 from pathlib import Path
 from urllib.parse import parse_qs, urlencode, urlsplit, urlunsplit
 
+from .catalog import DEFERRED_PROVIDERS
+
 MARKETS = {"US": ("United States", "www.indeed.com"),
            "FR": ("France", "fr.indeed.com"),
            "GB": ("United Kingdom", "uk.indeed.com")}
@@ -62,6 +64,8 @@ def planned_targets(rows: list[dict], policy: dict) -> list[dict]:
             if entry.get("market") not in (market, "all"):
                 continue
             provider = entry["provider"]
+            if provider in DEFERRED_PROVIDERS:
+                continue
             if provider == "linkedin":
                 primary = policy.get("priority_roles", [])
                 common = " OR ".join(primary)

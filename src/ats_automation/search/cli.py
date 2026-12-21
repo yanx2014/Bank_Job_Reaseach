@@ -8,12 +8,11 @@ import subprocess
 import sys
 from pathlib import Path
 
-from .catalog import row, load_catalog, write_catalog, revision, select_companies
+from .catalog import row, load_catalog, write_catalog, revision, select_companies, DEFERRED_PROVIDERS
 from .engine import Engine
 from .agent_runtime import CodexAnalyst
 from .discovery import adapter_for, provider_for_url
 from .adapters.playwright_port import ReadOnlyPlaywrightPort
-from .adapters.gmail_alerts import GmailReceiptConnector
 from .adapters.source_receipt import SourceReceiptPort
 from .health import check_url
 from .query_plan import load_query_policy, planned_targets
@@ -30,7 +29,7 @@ def bootstrap(root: Path) -> Path:
             row("indeed", "Indeed", "https://www.indeed.com/jobs", "indeed",
                 enabled="true", approval="approved"),
             row("gmail-alerts", "Gmail job alerts", "", "gmail_alerts",
-                enabled="true", approval="approved"),
+                enabled="false", approval="disabled", notes="Deferred from current search plan"),
         ]),
     ):
         path = directory / filename
@@ -110,6 +109,8 @@ def main(argv=None):
         else:
             for entry in rows:
                 if entry["id"] == args.id:
+                    if entry["provider"] in DEFERRED_PROVIDERS:
+                        raise ValueError("Source is deferred from the current search plan")
                     entry.update(approval="approved", enabled="true")
                     break
             else:
@@ -124,6 +125,9 @@ def main(argv=None):
             current_revision = revision(path)
             rows = load_catalog(path)
             for entry in rows:
+                if entry["provider"] in DEFERRED_PROVIDERS:
+                    report.append({"id": entry["id"], "reason": "source_deferred"})
+                    continue
                 if not entry["url"]:
                     report.append({"id": entry["id"], "reason": "connector_health_required"})
                     continue
@@ -146,12 +150,11 @@ def main(argv=None):
         provider = entry["provider"]
         if provider == "company_site":
             provider = provider_for_url(entry["url"])
-        browser = ReadOnlyPlaywrightPort(selectors) if provider in selectors or (provider == "gmail_alerts" and selectors) else None
-        connector = GmailReceiptConnector(directory / "gmail_alert_receipt.json") if provider == "gmail_alerts" else None
+        browser = ReadOnlyPlaywrightPort(selectors) if provider in selectors else None
         fallback = SourceReceiptPort(directory / "source_receipts")
         if browser is None and fallback.has_receipt(provider, entry):
             browser = fallback
-        return adapter_for(provider, browser=browser, connector=connector)
+        return adapter_for(provider, browser=browser)
     engine = Engine(root, configured_adapter,
                     lambda: CodexAnalyst(root, root / "schemas/search_offer_checklist.schema.json"),
                     args.workers, args.max_workers)

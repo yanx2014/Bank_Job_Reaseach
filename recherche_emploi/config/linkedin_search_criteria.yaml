@@ -55,7 +55,8 @@ search:
   experience_range_basis: "minimum"
   experience_rule: "Pass the search experience criterion when a stated range begins at 0 or includes 1 year (for example 0-3, 1-3 and 1-5); use its lower endpoint as the mandatory minimum, never the upper endpoint. Reject a mandatory minimum above 1 year. Unstated duration passes this criterion. Verify the candidate meets any mandatory minimum independently."
   per_role_queries: "recherche_emploi/config/job_search_keywords.json"
-  sources: ["LinkedIn", "Indeed", "company career sites", "Greenhouse", "Lever", "Ashby", "Workday", "Gmail job alerts"]
+  sources: ["LinkedIn", "Indeed", "company career sites", "Greenhouse", "Lever", "Ashby", "Workday"]
+  deferred_sources: ["Gmail job alerts"]
   cadence: "daily"
 
 active_profiles:

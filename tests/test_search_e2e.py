@@ -172,6 +172,29 @@ class SearchE2E(unittest.TestCase):
         self.assertEqual(engine.store.tasks(run)[0]["state"], "complete")
         self.assertIn("ELIGIBLE_QUEUED", [row["outcome"] for row in engine.store.results(run)])
 
+    def test_deferred_gmail_is_excluded_and_historical_resume_does_not_read(self):
+        from ats_automation.search.cli import bootstrap, main
+        directory = bootstrap(self.root)
+        path = directory / "approved_job_boards.csv"
+        rows = load_catalog(path)
+        gmail = next(row for row in rows if row["provider"] == "gmail_alerts")
+        self.assertEqual(gmail["enabled"], "false")
+        # Even old approved/enabled catalogs cannot reactivate current deferred providers.
+        gmail.update(approval="approved", enabled="true")
+        self.assertNotIn("gmail_alerts", [row["provider"] for row in select_companies(rows, count=None)])
+        with self.assertRaises(ValueError):
+            main(["--root", str(self.root), "approve", "boards", gmail["id"]])
+        called = []
+        def factory(target):
+            called.append(target["provider"])
+            return Adapter()
+        engine = Engine(self.root, factory, Analyst, workers=1)
+        run = engine.store.create_run({}, [{"provider": "gmail_alerts", "market": "US"}])
+        asyncio.run(engine.execute([], run_id=run))
+        asyncio.run(engine.execute([], run_id=run))
+        self.assertEqual(engine.store.tasks(run)[0]["state"], "deferred")
+        self.assertEqual(called, [])
+
     def test_cli_approval_roundtrip(self):
         from ats_automation.search.cli import main
         main(["--root",str(self.root),"propose","companies","example","Example","https://example.com/careers"])

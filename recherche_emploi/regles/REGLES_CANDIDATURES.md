@@ -18,7 +18,7 @@ Siège du groupe parent aux États-Unis et effectif mondial vérifiés sur une s
 
 ## Découverte quotidienne
 
-Rechercher pays par pays et intitulé par intitulé : LinkedIn (filtres natifs), Indeed (14 derniers jours puis tri par date jusqu'à 30 jours), sites carrière officiels, Greenhouse, Lever, Ashby et Workday, alertes Gmail. Vérifier l'offre active et son URL directe. Dédupliquer par identifiant ATS ou lien canonique, entreprise et référence. Ne pas traiter les suggestions sous la frontière LinkedIn ; poursuivre avec une nouvelle requête ou un autre pays. Enregistrer filtre, date, source, salaire, lieu et mode de travail, exigences, statut et preuves. Prioriser les postes principaux et les compétences démontrées.
+Rechercher pays par pays et intitulé par intitulé : LinkedIn (filtres natifs), Indeed (14 derniers jours puis tri par date jusqu'à 30 jours), sites carrière officiels, Greenhouse, Lever, Ashby et Workday. Les alertes Gmail sont reportées. Vérifier l'offre active et son URL directe. Dédupliquer par identifiant ATS ou lien canonique, entreprise et référence. Ne pas traiter les suggestions sous la frontière LinkedIn ; poursuivre avec une nouvelle requête ou un autre pays. Enregistrer filtre, date, source, salaire, lieu et mode de travail, exigences, statut et preuves. Prioriser les postes principaux et les compétences démontrées.
 
 ## Qualification
 

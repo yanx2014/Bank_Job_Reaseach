@@ -83,7 +83,7 @@ def render(root: Path = ROOT) -> str:
              f"ou si le salaire est non communiqué ({unknown_salary_action}).",
              "Critère salarial FAIL si le salaire ou le maximum de la fourchette est inférieur au seuil.",
              "Télétravail US depuis la France ou les États-Unis ; hybride ou sur site aux États-Unis. Pour les marchés France et Royaume-Uni, vérifier le lieu réel de travail et les exigences d'autorisation.",
-             "Recherche quotidienne : LinkedIn, Indeed, sites carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail.",
+             "Recherche quotidienne : LinkedIn, Indeed, sites carrière, Greenhouse, Lever, Ashby et Workday. Les alertes Gmail sont reportées.",
              "Easy Apply et candidature classique utilisent ces mêmes filtres ; seul le filtre",
              "Candidature simplifiée distingue les deux modes.", "",
              "## Ordre des marchés", ""]
