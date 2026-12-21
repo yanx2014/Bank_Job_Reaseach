@@ -48,6 +48,8 @@ def allowed(name: str) -> bool:
         return True
     if len(path.parts) == 3 and path.parts[:2] == ("private", "capture_outbox"):
         return re.fullmatch(r"receipt-[A-Za-z0-9_-]+\.json", path.name) is not None
+    if len(path.parts) == 4 and path.parts[:3] == ("private", "search", "source_receipts"):
+        return re.fullmatch(r"[a-f0-9]{64}\.json", path.name) is not None
     if len(path.parts) == 5 and path.parts[:3] == ("private", "verification", "results"):
         return (re.fullmatch(r"[A-Za-z0-9_-]+", path.parts[3]) is not None and path.name == "test-output.txt")
     if len(path.parts) == 5 and path.parts[:3] == ("private", "search", "runs"):

@@ -12,7 +12,7 @@ Start with the [repository README](../README.md) and [repository instructions](.
 | Application history and capture | [Registry](JOB_APPLICATION_REGISTRY.md), [capture](POST_APPLICATION_CAPTURE.md) |
 | Tracking | [Mailbox tracking](MAILBOX_TRACKING.md), [collection rules](JOB_TRACKING_COLLECTION_RULES.md) |
 | Deploy and recover | [Local production and recovery](LOCAL_PRODUCTION.md) |
-| Durable design decisions | [Decision index](decisions/README.md) |
+| Durable design decisions | [Decision index](decisions/README.md), [approved plans](plans/README.md) |
 | Verification | [Governance acceptance report](GOVERNANCE_ACCEPTANCE.md), [CI workflow](../.github/workflows/ats-automation-ci.yml) |
 
 Historical records remain at their original paths. The [September automation registry](AUTOMATION_REGISTRY.md), [campaign summary](CAMPAIGN_SUMMARY.md), phase implementation/acceptance reports, dated incident and amendment reports are historical evidence. Check actual scheduled automation configuration before treating old schedules as active. Search Git history or GitHub issues/PRs for superseded decisions; check the current config before executing.

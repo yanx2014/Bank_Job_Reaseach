@@ -14,6 +14,7 @@ from .agent_runtime import CodexAnalyst
 from .discovery import adapter_for, provider_for_url
 from .adapters.playwright_port import ReadOnlyPlaywrightPort
 from .adapters.gmail_alerts import GmailReceiptConnector
+from .adapters.source_receipt import SourceReceiptPort
 from .health import check_url
 
 
@@ -135,6 +136,9 @@ def main(argv=None):
             provider = provider_for_url(entry["url"])
         browser = ReadOnlyPlaywrightPort(selectors) if provider in selectors or (provider == "gmail_alerts" and selectors) else None
         connector = GmailReceiptConnector(directory / "gmail_alert_receipt.json") if provider == "gmail_alerts" else None
+        fallback = SourceReceiptPort(directory / "source_receipts")
+        if browser is None and fallback.has_receipt(provider, entry):
+            browser = fallback
         return adapter_for(provider, browser=browser, connector=connector)
     engine = Engine(root, configured_adapter,
                     lambda: CodexAnalyst(root, root / "schemas/search_offer_checklist.schema.json"),
