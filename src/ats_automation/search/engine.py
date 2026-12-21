@@ -9,6 +9,7 @@ from datetime import datetime, UTC, date
 from pathlib import Path
 
 from .checklist import qualify, result
+from .concurrency import AdaptiveGate, transient_reason
 from .identity import digest
 from .prefilter import prefilter, load_rules
 from .rule_learning import proposals
@@ -23,7 +24,8 @@ def version_fingerprint(root: Path) -> str:
              "profile/job_application/candidate_profile.json",
              "data/job_tracking/applications.csv", "data/job_tracking/job_offers.csv",
              "data/job_application_registry.csv", "src/ats_automation/search/checklist.py",
-             "src/ats_automation/search/prefilter.py")
+             "src/ats_automation/search/prefilter.py", "schemas/search_offer_checklist.schema.json",
+             "skills/search-common/references/job-offer-analyst.md")
     h = hashlib.sha256()
     for name in files:
         path = root / name
@@ -36,14 +38,17 @@ def version_fingerprint(root: Path) -> str:
 class Engine:
     """Coordinate bounded independent workers; per-run dedup prevents repeated analysis."""
 
-    def __init__(self, root: Path, adapter_factory, analyst_factory, workers: int = 3):
-        if not 1 <= workers <= 20:
-            raise ValueError("Workers must be between 1 and 20")
+    def __init__(self, root: Path, adapter_factory, analyst_factory, workers: int = 3,
+                 max_workers: int | None = None):
+        maximum = (1 if workers == 1 else min(workers * 2, 20)) if max_workers is None else max_workers
+        if not 1 <= workers <= maximum <= 20:
+            raise ValueError("Workers must satisfy 1 <= initial <= maximum <= 20")
         self.root = root
         self.store = SearchStore(root / "runtime/private/search/search.sqlite3")
         self.adapter_factory = adapter_factory
         self.analyst_factory = analyst_factory
         self.workers = workers
+        self.max_workers = maximum
 
     async def execute(self, targets: list[dict], *, request: dict | None = None,
                       run_id: str | None = None) -> str:
@@ -57,7 +62,12 @@ class Engine:
         except BaseException:
             self.store.release(identifier, runner)
             raise
-        queue: asyncio.Queue = asyncio.Queue(maxsize=self.workers * 4)
+        gate = AdaptiveGate(initial=self.workers, maximum=self.max_workers,
+                            on_change=lambda detail: self.store.trace(
+                                identifier, "coordinator", "concurrency", "concurrency_adjustment", detail))
+        self.store.trace(identifier, "coordinator", "concurrency", "concurrency_started",
+                         {"initial": self.workers, "maximum": self.max_workers})
+        queue: asyncio.Queue = asyncio.Queue(maxsize=self.max_workers * 4)
         visited: dict[tuple[str, str], asyncio.Future] = {}
         lock = asyncio.Lock()
 
@@ -100,7 +110,10 @@ class Engine:
                             visited[scope] = completion
                     # No stale cached eligibility: fetch details unless a source can prove unchanged.
                     try:
-                        snapshot = await asyncio.to_thread(adapter.detail, listing)
+                        async with gate.slot() as admission:
+                            snapshot = await asyncio.to_thread(adapter.detail, listing)
+                            admission["transient_failure"] = transient_reason(
+                                str(snapshot.get("reason", "")) + str(snapshot.get("failure", "")))
                     except Exception as exc:
                         snapshot = {"complete": False, "text": "", "metadata": {},
                                     "failure": type(exc).__name__}
@@ -121,8 +134,13 @@ class Engine:
                             disposition = result("NEEDS_REVIEW", ["INCOMPLETE_POSTING"])
                         else:
                             try:
-                                facts = await asyncio.to_thread(analyst.analyze, listing, snapshot,
-                                                                {"prior_findings": previous_summary + summaries[-10:]})
+                                async with gate.slot() as admission:
+                                    try:
+                                        facts = await asyncio.to_thread(analyst.analyze, listing, snapshot,
+                                                                        {"prior_findings": previous_summary + summaries[-10:]})
+                                    except Exception as exc:
+                                        admission["transient_failure"] = transient_reason(type(exc).__name__ + " " + str(exc))
+                                        raise
                                 used_analyst = True
                                 disposition = qualify(self.root, listing, snapshot, facts)
                             except Exception as exc:
@@ -167,14 +185,20 @@ class Engine:
 
         async def discover():
             # Preserve market priority across sources while bounding concurrent target discovery.
-            semaphore = asyncio.Semaphore(self.workers)
+            semaphore = asyncio.Semaphore(self.max_workers)
             async def one(task):
                 async with semaphore:
                     target = json.loads(task["target"])
                     self.store.task_state(identifier, task["id"], "running", {})
                     try:
                         adapter = self.adapter_factory(target)
-                        discovered = await asyncio.to_thread(adapter.discover, target)
+                        async with gate.slot() as admission:
+                            try:
+                                discovered = await asyncio.to_thread(adapter.discover, target)
+                                admission["transient_failure"] = transient_reason(discovered.reason)
+                            except Exception as exc:
+                                admission["transient_failure"] = transient_reason(type(exc).__name__ + " " + str(exc))
+                                raise
                         completions = []
                         for listing in discovered.listings:
                             completion = asyncio.get_running_loop().create_future()
@@ -192,7 +216,7 @@ class Engine:
                 selected = [task for task in tasks if json.loads(task["target"]).get("market", "") == market]
                 await asyncio.gather(*(one(task) for task in selected))
 
-        consumers = [asyncio.create_task(analyze(index + 1)) for index in range(self.workers)]
+        consumers = [asyncio.create_task(analyze(index + 1)) for index in range(self.max_workers)]
         async def heartbeat():
             while True:
                 await asyncio.sleep(30)

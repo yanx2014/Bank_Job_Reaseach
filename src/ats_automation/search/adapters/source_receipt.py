@@ -17,14 +17,16 @@ from urllib.parse import parse_qs, urlsplit
 from .base import DiscoveryResult, snapshot
 from ..health import https_host
 from ..identity import normalize_url, digest
+from ..query_plan import verify_observed_scope, verify_pages
 
 
 PROVIDERS = {"linkedin", "indeed", "workday"}
 MARKETS = {"US", "FR", "GB"}
 SAFE_ID = re.compile(r"[A-Za-z0-9._-]{1,160}\Z")
 ROOT_FIELDS = {"version", "scope", "captured_at", "capture_method", "coverage", "listings"}
-SCOPE_FIELDS = {"id", "url", "provider", "market", "company", "tenant"}
+SCOPE_FIELDS = {"id", "url", "provider", "market", "company", "tenant", "query_plan"}
 COVERAGE_FIELDS = {"complete", "pages", "terminal", "terminal_evidence", "terminal_url"}
+TACTIC_COVERAGE_FIELDS = {"observed_scope", "page_observations"}
 LISTING_FIELDS = {"canonical_url", "source_job_id", "title", "company", "provider_tenant",
                   "requisition", "linkedin_fit", "page", "exact_result", "snapshot"}
 SNAPSHOT_FIELDS = {"url", "title", "text", "complete", "completeness_evidence", "metadata"}
@@ -61,6 +63,8 @@ def scope_for(provider: str, target: Mapping) -> dict:
     if not SAFE_ID.fullmatch(scope["id"]) or scope["market"] not in MARKETS or not scope["company"]:
         raise ValueError("invalid_receipt_scope")
     scope["url"] = normalize_url(scope["url"])
+    if target.get("query_plan"):
+        scope["query_plan"] = target["query_plan"]
     _source_host(scope["url"], scope)
     return scope
 
@@ -153,7 +157,9 @@ class SourceReceiptPort:
         if captured.tzinfo is None or current - captured > timedelta(hours=24) or captured > current:
             raise ValueError("stale_or_future_source_receipt")
         coverage = data["coverage"]
-        _keys(coverage, COVERAGE_FIELDS, COVERAGE_FIELDS)
+        tactic = scope.get("query_plan")
+        required = COVERAGE_FIELDS | TACTIC_COVERAGE_FIELDS if tactic else COVERAGE_FIELDS
+        _keys(coverage, required, required)
         if type(coverage["complete"]) is not bool or type(coverage["pages"]) is not int or coverage["pages"] < 0:
             raise ValueError("invalid_source_coverage")
         expected_terminal = COMPLETE_TERMINALS if coverage["complete"] else BLOCKED_TERMINALS
@@ -180,6 +186,17 @@ class SourceReceiptPort:
             raise ValueError("invalid_receipt_listings")
         if rows and coverage["terminal"] == "empty_results":
             raise ValueError("contradictory_empty_coverage")
+        if tactic:
+            if not all(isinstance(row, dict) and "page" in row for row in rows):
+                raise ValueError("invalid_page_listing")
+            if not verify_pages(tactic, coverage["page_observations"], coverage, rows):
+                raise ValueError("invalid_page_observations")
+            for page in coverage["page_observations"]:
+                _source_host(page["url"], scope)
+                if normalize_url(page["url"]) != page["url"]:
+                    raise ValueError("noncanonical_page_url")
+            if coverage["complete"] and not verify_observed_scope(tactic, coverage["observed_scope"]):
+                raise ValueError("unverified_native_filter_scope")
         seen = set()
         listings = []
         previous_page = 0

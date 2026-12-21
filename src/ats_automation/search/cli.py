@@ -16,6 +16,7 @@ from .adapters.playwright_port import ReadOnlyPlaywrightPort
 from .adapters.gmail_alerts import GmailReceiptConnector
 from .adapters.source_receipt import SourceReceiptPort
 from .health import check_url
+from .query_plan import load_query_policy, planned_targets
 
 
 def bootstrap(root: Path) -> Path:
@@ -38,8 +39,10 @@ def bootstrap(root: Path) -> Path:
     return directory
 
 
-def target_rows(rows: list[dict]) -> list[dict]:
+def target_rows(rows: list[dict], policy: dict | None = None) -> list[dict]:
     """Expand selected target markets in policy order."""
+    if policy is not None:
+        return planned_targets(rows, policy)
     result = []
     for market in ("US", "FR", "GB"):
         for entry in rows:
@@ -55,18 +58,22 @@ def main(argv=None):
     parser.add_argument("--root", type=Path, default=Path.cwd())
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("init")
+    plan = commands.add_parser("plan-platforms")
+    plan.add_argument("names", nargs="*")
     for mode in ("company", "tracked", "platforms"):
         command = commands.add_parser(mode)
         command.add_argument("names", nargs="*")
         command.add_argument("--count", type=int, default=100)
         command.add_argument("--all", action="store_true")
-        command.add_argument("--workers", type=int, default=3)
+        command.add_argument("--workers", type=int, default=3, help="Initial worker concurrency")
+        command.add_argument("--max-workers", type=int, help="Adaptive worker upper bound")
         command.add_argument("--background", action="store_true")
     status = commands.add_parser("status")
     status.add_argument("run_id")
     resume = commands.add_parser("resume")
     resume.add_argument("run_id")
     resume.add_argument("--workers", type=int, default=3)
+    resume.add_argument("--max-workers", type=int)
     health = commands.add_parser("health")
     health.add_argument("--catalog", choices=("companies", "boards", "both"), default="both")
     add = commands.add_parser("propose")
@@ -82,13 +89,18 @@ def main(argv=None):
     root = args.root.resolve()
     cleanup = root / "scripts/cleanup_visual_evidence.py"
     if cleanup.is_file():
-        subprocess.run([sys.executable, str(cleanup), "--repo", str(root)], check=True)
+        subprocess.run([sys.executable, str(cleanup), "--repo", str(root)], check=True, stdout=sys.stderr)
     directory = bootstrap(root)
     if args.command == "init":
         print(directory)
         return 0
     catalog_paths = {"companies": directory / "tracked_companies.csv",
                      "boards": directory / "approved_job_boards.csv"}
+    if args.command == "plan-platforms":
+        rows = select_companies(load_catalog(catalog_paths["boards"]), count=None,
+                                names=tuple(args.names))
+        print(json.dumps(planned_targets(rows, load_query_policy(root)), indent=2))
+        return 0
     if args.command in ("propose", "approve"):
         path = catalog_paths[args.catalog]
         current_revision = revision(path)
@@ -142,7 +154,7 @@ def main(argv=None):
         return adapter_for(provider, browser=browser, connector=connector)
     engine = Engine(root, configured_adapter,
                     lambda: CodexAnalyst(root, root / "schemas/search_offer_checklist.schema.json"),
-                    args.workers)
+                    args.workers, args.max_workers)
     if args.command == "resume":
         print(asyncio.run(engine.execute([], run_id=args.run_id)))
         return 0
@@ -156,13 +168,15 @@ def main(argv=None):
                                 count=None if args.all else args.count, names=tuple(args.names))
     else:
         rows = select_companies(load_catalog(catalog_paths["boards"]), count=None, names=tuple(args.names))
-    targets = target_rows(rows)
+    targets = target_rows(rows, load_query_policy(root))
     if not targets:
         raise ValueError("No approved and usable targets")
     if args.background:
         identifier = engine.store.create_run({"mode": args.command}, targets)
         command = [sys.executable, "-m", "ats_automation.search.cli", "--root", str(root),
                    "resume", identifier, "--workers", str(args.workers)]
+        if args.max_workers is not None:
+            command.extend(("--max-workers", str(args.max_workers)))
         log = directory / f"background-{identifier}.log"
         with log.open("w", encoding="utf-8") as stream:
             subprocess.Popen(command, stdout=stream, stderr=subprocess.STDOUT,

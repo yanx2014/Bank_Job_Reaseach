@@ -2,7 +2,7 @@
 
 from urllib.parse import quote, urlsplit
 
-from .base import AdapterBase, DiscoveryResult, listing_record, plain_text, snapshot, tenant_token
+from .base import access_failure, AdapterBase, DiscoveryResult, listing_record, plain_text, snapshot, tenant_token
 from ..health import SourceAccessError, https_host
 
 
@@ -40,8 +40,8 @@ class GreenhouseAdapter(AdapterBase):
             total = payload.get("meta", {}).get("total")
             complete = isinstance(total, int) and total == len(jobs)
             return DiscoveryResult(listings, complete, "" if complete else "unverified_total", 1)
-        except (ValueError, KeyError, TypeError, OSError):
-            return DiscoveryResult(listings, False, "greenhouse_transport_or_schema_failure", 0)
+        except (ValueError, KeyError, TypeError, OSError) as error:
+            return DiscoveryResult(listings, False, access_failure(error, "greenhouse_transport_or_schema_failure"), 0)
 
     def detail(self, listing):
         try:
@@ -60,5 +60,5 @@ class GreenhouseAdapter(AdapterBase):
             metadata.update({key: payload.get(key) for key in ("first_published", "updated_at",
                 "application_deadline", "location", "language", "pay_input_ranges")})
             return snapshot(listing, plain_text(payload["content"]), complete=True, metadata=metadata)
-        except (ValueError, KeyError, TypeError, OSError):
-            return snapshot(listing, "", complete=False, reason="greenhouse_detail_failure")
+        except (ValueError, KeyError, TypeError, OSError) as error:
+            return snapshot(listing, "", complete=False, reason=access_failure(error, "greenhouse_detail_failure"))

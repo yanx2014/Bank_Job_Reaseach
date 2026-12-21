@@ -15,6 +15,73 @@ class SearchChecklistTests(unittest.TestCase):
                                          "text": text, "metadata": metadata or {}},
                        record, history=history)["outcome"]
 
+    def test_disjoint_skill_evidence_must_validate_every_quote(self):
+        text = TEXT.replace("Python and SQL.", "Python is required for delivery.\nUse SQL for data access.")
+        record = facts()
+        record["evidence"]["required_skills"] = ["Python is required for delivery.", "Use SQL for data access."]
+        self.assertEqual(self.qualify(record, text), "ELIGIBLE_QUEUED")
+        record["evidence"]["required_skills"].append("Invented unrelated endorsement")
+        result = qualify(ROOT, listing(), {"url": listing()["canonical_url"], "complete": True,
+                                          "text": text, "metadata": {}},
+                         record, history=lambda *_: (0, False, False))
+        self.assertEqual(result["outcome"], "NEEDS_REVIEW")
+        self.assertEqual(result["analyst_validation"]["evidence_shapes"]["required_skills"]["count"], 3)
+        self.assertNotIn("Invented unrelated endorsement", str(result))
+        record["evidence"]["required_skills"] = ["Python is required for delivery."]
+        self.assertEqual(self.qualify(record, text), "NEEDS_REVIEW")
+        record["evidence"]["required_skills"] = "Python is required for delivery. … Use SQL for data access."
+        self.assertEqual(self.qualify(record, text), "NEEDS_REVIEW")
+
+    def test_provider_language_requires_matching_exact_code(self):
+        text = TEXT.replace("English.", "")
+        record = facts()
+        record["evidence"]["posting_language"] = "en-US"
+        self.assertEqual(self.qualify(record, text, {"language": "en-US"}), "ELIGIBLE_QUEUED")
+        self.assertEqual(self.qualify(record, text, {"language": "fr"}), "NEEDS_REVIEW")
+        self.assertEqual(self.qualify(record, text, {"language": "en-US", "inLanguage": "fr"}), "NEEDS_REVIEW")
+        self.assertEqual(self.qualify(record, text, {"location_country": "US"}), "NEEDS_REVIEW")
+
+    def test_empty_skill_evidence_preserves_uncertainty(self):
+        record = facts(required_skills=[])
+        record["evidence"]["required_skills"] = []
+        # An empty analyst output is not proof that the posting has no skills.
+        self.assertEqual(self.qualify(record), "NEEDS_REVIEW")
+    def test_exact_provider_active_boolean_citation(self):
+        text = TEXT.replace("Apply now.", "")
+        record = facts()
+        for citation in ("true", "active: true", '"active": true', "metadata.active = true",
+                         "snapshot.metadata.active: true"):
+            with self.subTest(citation=citation):
+                record["evidence"]["active"] = citation
+                self.assertEqual(self.qualify(record, text, {"active": True}), "ELIGIBLE_QUEUED")
+        for citation in ("active: false", "unrelated: true", "active: true (assumed)"):
+            record["evidence"]["active"] = citation
+            self.assertEqual(self.qualify(record, text, {"active": True}), "NEEDS_REVIEW")
+        record["evidence"]["active"] = "active: true"
+        self.assertEqual(self.qualify(record, text, {"active": "true"}), "NEEDS_REVIEW")
+        self.assertEqual(self.qualify(record, text + " Position closed.", {"active": True}), "NEEDS_REVIEW")
+        self.assertEqual(self.qualify(record, text, {"active": False}), "NEEDS_REVIEW")
+
+    def test_provider_labels_for_date_contract_language_and_workplace(self):
+        text = TEXT.replace(f"Published {TODAY}.", "").replace("full-time", "").replace("English.", "")
+        record = facts()
+        metadata = {"first_published": TODAY + "T08:30:17-05:00", "employmentType": "FullTime",
+                    "language": "en", "workplaceType": "OnSite"}
+        record["evidence"].update(posting_date="metadata.first_published = " + metadata["first_published"],
+                                  contract_type='"employmentType": "FullTime"',
+                                  posting_language='"language": "en"', work_arrangement="workplaceType: OnSite")
+        self.assertEqual(self.qualify(record, text, metadata), "ELIGIBLE_QUEUED")
+        mismatched = dict(metadata, first_published="2020-01-01T08:30:17-05:00")
+        self.assertEqual(self.qualify(record, text, mismatched), "NEEDS_REVIEW")
+        self.assertEqual(self.qualify(record, text, dict(metadata, employmentType="PartTime")), "NEEDS_REVIEW")
+        self.assertEqual(self.qualify(record, text, dict(metadata, language="fr")), "NEEDS_REVIEW")
+        self.assertEqual(self.qualify(record, text, dict(metadata, workplaceType="Remote")), "NEEDS_REVIEW")
+        metadata["publishedAt"] = metadata.pop("first_published")
+        record["evidence"]["posting_date"] = "publishedAt: " + metadata["publishedAt"]
+        self.assertEqual(self.qualify(record, text, metadata), "ELIGIBLE_QUEUED")
+        metadata["createdAt"] = metadata.pop("publishedAt")
+        record["evidence"]["posting_date"] = "createdAt: " + metadata["createdAt"]
+        self.assertEqual(self.qualify(record, text, metadata), "NEEDS_REVIEW")
     def test_valid_and_fabricated_values(self):
         self.assertEqual(self.qualify(facts()), "ELIGIBLE_QUEUED")
         for record in (facts(salary_base_annual_max=140000), facts(required_skills=["Python", "Docker"]),

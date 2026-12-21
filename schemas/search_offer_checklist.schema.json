@@ -140,7 +140,8 @@
       }
     },
     "posting_language": {
-      "type": "string"
+      "type": "string",
+      "enum": ["en", "fr", "unknown"]
     },
     "sponsorship_available": {
       "type": "string",
@@ -220,13 +221,16 @@
           "type": "string"
         },
         "required_skills": {
-          "type": "string"
+          "type": ["string", "array"],
+          "items": {"type": "string"}
         },
         "language_requirements": {
-          "type": "string"
+          "type": ["string", "array"],
+          "items": {"type": "string"}
         },
         "indispensable_requirements": {
-          "type": "string"
+          "type": ["string", "array"],
+          "items": {"type": "string"}
         },
         "posting_language": {
           "type": "string"

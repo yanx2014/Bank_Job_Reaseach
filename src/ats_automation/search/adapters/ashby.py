@@ -2,7 +2,7 @@
 
 from urllib.parse import quote, urlsplit
 
-from .base import AdapterBase, DiscoveryResult, listing_record, plain_text, snapshot, tenant_token
+from .base import access_failure, AdapterBase, DiscoveryResult, listing_record, plain_text, snapshot, tenant_token
 from ..health import https_host
 
 
@@ -34,8 +34,8 @@ class AshbyAdapter(AdapterBase):
                 listings.append(listing_record(self.provider, target, source_id=path[1], url=url,
                     title=item["title"], tenant=tenant, updated="", metadata=metadata, text=text))
             return DiscoveryResult(listings, True, "", 1)
-        except (ValueError, KeyError, TypeError, OSError):
-            return DiscoveryResult(listings, False, "ashby_transport_or_schema_failure", 0)
+        except (ValueError, KeyError, TypeError, OSError) as error:
+            return DiscoveryResult(listings, False, access_failure(error, "ashby_transport_or_schema_failure"), 0)
 
     def detail(self, listing):
         text = listing.get("text")

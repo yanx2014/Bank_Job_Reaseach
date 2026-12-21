@@ -4,8 +4,8 @@ from html.parser import HTMLParser
 import json
 from urllib.parse import urljoin
 
-from .base import AdapterBase, DiscoveryResult, listing_record, plain_text, snapshot
-from ..health import blocked_page, get_response, https_host
+from .base import access_failure, AdapterBase, DiscoveryResult, listing_record, plain_text, snapshot
+from ..health import SourceAccessError, blocked_page, get_response, https_host
 
 
 class _StructuredMarkup(HTMLParser):
@@ -56,7 +56,7 @@ class CompanySiteAdapter(AdapterBase):
     def _page(self, url):
         response = get_response(self.transport, url)
         if response.status != 200 or blocked_page(response.body):
-            raise ValueError("inaccessible_page")
+            raise SourceAccessError(f"http_{response.status}" if response.status != 200 else "inaccessible_page")
         parser = _StructuredMarkup()
         parser.feed(response.body)
         return parser, response
@@ -109,8 +109,8 @@ class CompanySiteAdapter(AdapterBase):
                         pending.append(candidate)
             reason = "generic_site_page_budget" if pending else "generic_site_exhaustion_unverified"
             return DiscoveryResult(listings, False, reason, len(visited))
-        except (ValueError, TypeError, KeyError, OSError):
-            return DiscoveryResult(listings, False, "company_access_or_schema_failure", 0)
+        except (ValueError, TypeError, KeyError, OSError) as error:
+            return DiscoveryResult(listings, False, access_failure(error, "company_access_or_schema_failure"), 0)
 
     def detail(self, listing):
         if self.browser is not None:
@@ -125,6 +125,6 @@ class CompanySiteAdapter(AdapterBase):
                 text = plain_text(item.get("description") or "")
                 return snapshot(listing, text, complete=False, metadata=item,
                                 reason="full_expanded_description_unverified")
-        except (ValueError, TypeError, KeyError, OSError):
-            pass
+        except (ValueError, TypeError, KeyError, OSError) as error:
+            return snapshot(listing, "", complete=False, reason=access_failure(error, "company_detail_unverified"))
         return snapshot(listing, "", complete=False, reason="company_detail_unverified")

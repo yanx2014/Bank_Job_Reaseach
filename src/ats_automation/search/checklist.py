@@ -6,6 +6,7 @@ Missing fields are never silently defaulted to a pass.
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 import math
 import re
@@ -187,6 +188,89 @@ def _quote_matches(quote: Any, source: str) -> bool:
         quote.split()).casefold() in " ".join(source.split()).casefold()
 
 
+def _metadata_source_values(meta: dict, paths: tuple[str, ...]) -> list[tuple[str, Any]]:
+    """Resolve only the explicit source metadata paths allowed for a gate."""
+    result = []
+    for path in paths:
+        value: Any = meta
+        for part in path.split("."):
+            if not isinstance(value, dict):
+                value = None
+                break
+            value = value.get(part)
+        if value is not None:
+            result.append((path, value))
+    return result
+
+
+def _metadata_citation_matches(quote: Any, path: str, value: Any) -> bool:
+    """Match exact scalar or exact labelled source value, never arbitrary prose."""
+    if not isinstance(quote, str):
+        return False
+    accepted = {json.dumps(value, ensure_ascii=False)}
+    if isinstance(value, str):
+        accepted.add(value)
+    labels = {path, path.rsplit(".", 1)[-1]}
+    labels |= {prefix + name for name in tuple(labels) for prefix in ("metadata.", "snapshot.metadata.")}
+    flat = set(accepted)
+    for label in labels:
+        for spelling in (label, json.dumps(label)):
+            for scalar in accepted:
+                for sep in (":", "=", ": ", " = "):
+                    flat.add(spelling + sep + scalar)
+    return " ".join(quote.split()) in {" ".join(item.split()) for item in flat}
+
+
+def _contract_code(value: Any) -> str:
+    """Map known provider contract labels; keep unrecognized values unresolved."""
+    if not isinstance(value, str):
+        return ""
+    key = normalized(value).replace("-", "")
+    return {"fulltime": "full_time", "tempsplein": "full_time", "parttime": "part_time",
+            "tempspartiel": "part_time", "internship": "internship",
+            "apprenticeship": "apprenticeship", "contract": "contract",
+            "temporary": "temporary", "permanent": "permanent", "cdi": "cdi", "cdd": "cdd"}.get(key, "")
+
+
+def _publication_date(value: Any) -> str:
+    """Accept only known publication date fields' ISO date/time values."""
+    if isinstance(value, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})?)?", value):
+        try:
+            return date.fromisoformat(value[:10]).isoformat()
+        except ValueError:
+            return ""
+    return ""
+
+def _language_code(value: Any) -> str:
+    """Normalize declared posting-language metadata; never infer it from location."""
+    if not isinstance(value, str):
+        return ""
+    token = normalized(value)
+    if token in {"english", "anglais"} or re.fullmatch(r"en(?:-[a-z]{2})?", token):
+        return "en"
+    if token in {"french", "francais"} or re.fullmatch(r"fr(?:-[a-z]{2})?", token):
+        return "fr"
+    return ""
+
+
+def _validation_audit(facts: Any) -> dict:
+    """Retain diagnostic shape and a stable digest without persisting raw rejected text."""
+    if not isinstance(facts, dict):
+        return {"response_type": type(facts).__name__}
+    evidence = facts.get("evidence")
+    fields = ("required_skills", "language_requirements", "indispensable_requirements")
+    return {
+        "facts_sha256": hashlib.sha256(json.dumps(facts, sort_keys=True, default=str).encode()).hexdigest(),
+        "present_fields": sorted(REQUIRED & facts.keys()),
+        "missing_fields": sorted(REQUIRED - facts.keys()),
+        "list_counts": {field: len(facts[field]) if isinstance(facts.get(field), list) else None
+                        for field in fields},
+        "evidence_shapes": {field: {"type": type(evidence.get(field)).__name__,
+                                     "count": len(evidence[field]) if isinstance(evidence.get(field), list) else None}
+                            for field in fields if isinstance(evidence, dict)},
+        "posting_language": facts.get("posting_language") if facts.get("posting_language") in ("en", "fr") else "unknown",
+    }
+
 def _verified_experience(root: Path, facts: dict) -> bool:
     """Bound a claimed relevant duration by dated, CV-backed evidence references."""
     supplied = facts["verified_relevant_experience_years"]
@@ -233,37 +317,49 @@ def _validate(root: Path, facts: dict, snapshot: dict, listing: dict, policy: El
     source = facts["evidence"]
     # Allow quotes from the complete posting or matching source metadata only.
     metadata_keys = {
-        "posting_date": ("publication_date", "datePosted"),
-        "contract_type": ("employment_type", "employmentType"),
+        "posting_date": ("publication_date", "datePosted", "first_published", "publishedAt"),
+        "contract_type": ("employment_type", "employmentType", "categories.commitment"),
         "employer_global_employee_count": ("employer_global_employee_count",),
         "employer_employee_band": ("employer_employee_band",),
         "employer_headquarters_country": ("employer_headquarters_country",),
-        "city": ("location_city", "jobLocation"),
-        "region": ("location_region", "jobLocation"),
-        "market": ("location_country", "jobLocation"),
-        "work_country": ("work_country", "jobLocation"),
-        "work_arrangement": ("work_arrangement", "jobLocationType"),
+        "city": ("location_city", "jobLocation", "location.name", "address.addressLocality", "categories.location", "location"),
+        "region": ("location_region", "jobLocation", "location.name", "address.addressRegion"),
+        "market": ("location_country", "jobLocation", "location.name", "address.addressCountry"),
+        "work_country": ("work_country", "jobLocation", "address.addressCountry"),
+        "work_arrangement": ("work_arrangement", "jobLocationType", "workplaceType"),
         "salary_base_annual_max": ("baseSalary",),
         "salary_currency": ("baseSalary",),
         "active": ("active",),
+        "posting_language": ("language", "inLanguage", "posting_language"),
     }
 
-    def quote(field: str) -> str:
+    def quotes(field: str) -> tuple[str, ...]:
         value = source.get(field)
         evidence = [text]
-        evidence.extend(str(meta[key]) if isinstance(meta[key], str) else json.dumps(meta[key], ensure_ascii=False)
-                        for key in metadata_keys.get(field, ()) if key in meta and meta[key] is not None)
+        metadata = _metadata_source_values(meta, metadata_keys.get(field, ()))
+        evidence.extend(value if isinstance(value, str) else json.dumps(value, ensure_ascii=False)
+                        for _, value in metadata)
         if field == "role_family":
             evidence.append(listing.get("title", ""))
-        if any(_quote_matches(value, item) for item in evidence):
-            return value
-        return ""
+        # Distinct qualifications often occur in separate bullets. Validate each
+        # excerpt against the source before looking for a skill in any excerpt.
+        list_fields = {"required_skills", "language_requirements", "indispensable_requirements"}
+        excerpts = value if field in list_fields and isinstance(value, list) else [value]
+        if excerpts and all(any(_quote_matches(excerpt, item) for item in evidence)
+                            or any(_metadata_citation_matches(excerpt, path, value) for path, value in metadata)
+                            for excerpt in excerpts):
+            return tuple(excerpts)
+        return ()
+
+    def quote(field: str) -> str:
+        excerpts = quotes(field)
+        return excerpts[0] if excerpts else ""
 
     def fail(field: str) -> list[str]:
         return ["MISSING_OR_UNSUPPORTED_EVIDENCE:" + field]
 
-    for field in REQUIRED_EVIDENCE:
-        if not quote(field):
+    for field in sorted(REQUIRED_EVIDENCE):
+        if not quotes(field):
             return fail(field)
     for field in ("city", "legal_entity", "role_family"):
         if not isinstance(facts[field], str) or not _words(quote(field), facts[field]):
@@ -279,8 +375,13 @@ def _validate(root: Path, facts: dict, snapshot: dict, listing: dict, policy: El
         return ["INVALID_MARKET_CODE"]
     if not re.search(r"\b(?:hq|headquarters|headquartered|siège|based in)\b", quote("employer_headquarters_country"), re.I) and not meta.get("employer_headquarters_country"):
         return fail("employer_headquarters_country")
-    if meta.get("active") is not None and type(meta["active"]) is bool and facts["active"] != meta["active"]:
-        return fail("active")
+    if meta.get("active") is not None:
+        # Only a verified provider boolean can establish metadata active status.
+        if (type(meta["active"]) is not bool or facts["active"] != meta["active"]
+                or not (_metadata_citation_matches(quote("active"), "active", meta["active"])
+                        or re.search(r"\b(?:apply|applications?|postuler|candidature|closed|inactive)\b",
+                                     quote("active"), re.I))):
+            return fail("active")
     if not re.search(r"\b(?:apply|applications?|postuler|candidature|closed|inactive)\b", quote("active"), re.I) and type(meta.get("active")) is not bool:
         return fail("active")
     if facts["active"] and re.search(r"\b(?:no longer accepting|applications closed|position closed|not accepting applications|poste pourvu)\b", text, re.I):
@@ -289,15 +390,37 @@ def _validate(root: Path, facts: dict, snapshot: dict, listing: dict, policy: El
         return fail("active")
     if not isinstance(facts["posting_date"], str) or facts["posting_date"] not in quote("posting_date"):
         return fail("posting_date")
-    metadata_date = meta.get("publication_date") or meta.get("datePosted")
-    if metadata_date and not str(metadata_date).startswith(facts["posting_date"]):
+    metadata_dates = _metadata_source_values(meta, metadata_keys["posting_date"])
+    if metadata_dates and any(_publication_date(value) != facts["posting_date"] for _, value in metadata_dates):
         return fail("posting_date")
-    if not _words(quote("contract_type"), facts["contract_type"]):
+    contracts = _metadata_source_values(meta, metadata_keys["contract_type"])
+    if contracts:
+        if (any(_contract_code(value) != facts["contract_type"] for _, value in contracts)
+                or not any(_metadata_citation_matches(quote("contract_type"), path, value)
+                           for path, value in contracts)):
+            return fail("contract_type")
+    elif not _words(quote("contract_type"), facts["contract_type"]):
         return fail("contract_type")
-    if not _words(quote("work_arrangement"), facts["work_arrangement"]):
+    arrangements = _metadata_source_values(meta, metadata_keys["work_arrangement"])
+    if arrangements:
+        wanted = normalized(facts["work_arrangement"]).replace("-", "")
+        if (any(not isinstance(value, str) or normalized(value).replace("-", "") != wanted
+                for _, value in arrangements)
+                or not any(_metadata_citation_matches(quote("work_arrangement"), path, value)
+                           for path, value in arrangements)):
+            return fail("work_arrangement")
+    elif not _words(quote("work_arrangement"), facts["work_arrangement"]):
         return fail("work_arrangement")
     language = {"en": ("English", "anglais"), "fr": ("French", "français")}.get(facts["posting_language"], ())
-    if not any(_words(quote("posting_language"), name) for name in language):
+    declared = [meta[key] for key in metadata_keys["posting_language"] if meta.get(key) is not None]
+    if declared:
+        # A provider language code is valid evidence only if the cited value is
+        # exactly the declared metadata and all language declarations agree.
+        if (not language or any(_language_code(value) != facts["posting_language"] for value in declared)
+                or not any(_metadata_citation_matches(quote("posting_language"), path, value)
+                           for path, value in _metadata_source_values(meta, metadata_keys["posting_language"]))):
+            return fail("posting_language")
+    elif not any(_words(quote("posting_language"), name) for name in language):
         return fail("posting_language")
     count = facts["employer_global_employee_count"]
     if count is not None:
@@ -324,14 +447,15 @@ def _validate(root: Path, facts: dict, snapshot: dict, listing: dict, policy: El
         for aliases in skill_aliases.values():
             if normalized(skill) in {normalized(alias) for alias in aliases}:
                 candidates.extend(aliases)
-        if not any(_words(quote("required_skills"), candidate) for candidate in candidates):
+        if not any(_words(excerpt, candidate) for excerpt in quotes("required_skills")
+                   for candidate in candidates):
             return fail("required_skills:" + skill)
     for field in ("language_requirements", "indispensable_requirements"):
         for item in facts[field]:
             if not isinstance(item, dict) or type(item.get("mandatory")) is not bool:
                 return ["INVALID_REQUIREMENT:" + field]
             label = item.get("language" if field == "language_requirements" else "name")
-            if not isinstance(label, str) or not _words(quote(field), label):
+            if not isinstance(label, str) or not any(_words(excerpt, label) for excerpt in quotes(field)):
                 return fail(field)
             if field == "indispensable_requirements":
                 if item.get("candidate_meets") is not None and type(item.get("candidate_meets")) is not bool:
@@ -429,7 +553,7 @@ def qualify(root: Path, listing: dict, snapshot: dict, facts: dict, *,
     except (ValueError, KeyError, TypeError, OSError, AttributeError) as exc:
         return result("NEEDS_REVIEW", ["INVALID_CHECKLIST:" + type(exc).__name__])
     if errors:
-        return result("NEEDS_REVIEW", errors)
+        return result("NEEDS_REVIEW", errors, analyst_validation=_validation_audit(facts))
     if not facts["active"]:
         return result("REFUSED", ["INACTIVE_JOB"])
     if listing.get("linkedin_fit", "").casefold() in {"low", "faible"}:

@@ -11,6 +11,7 @@ from typing import Mapping, Protocol
 from urllib.parse import urlsplit
 
 from ..health import SourceAccessError, blocked_page, get_response, https_host
+from ..concurrency import transient_reason
 
 
 @dataclass
@@ -103,6 +104,15 @@ def _has_boundary(value: Mapping) -> bool:
     return value.get("exact_result") is False or value.get("broadened") is True
 
 
+def access_failure(error: Exception, fallback: str) -> str:
+    """Preserve only recognized, secret-free transport classifications."""
+    if isinstance(error, SourceAccessError) and str(error) in {
+            "http_429", "http_500", "http_502", "http_503", "http_504"}:
+        return str(error)
+    name = type(error).__name__
+    return name if transient_reason(name) else fallback
+
+
 class AdapterBase:
     provider = "company_site"
 
@@ -142,8 +152,8 @@ class AdapterBase:
                     return DiscoveryResult(listings, False, "unverified_workday_tenant", result.pages)
                 listings.append(dict(item, source=self.provider))
             return DiscoveryResult(listings, result.complete, result.reason, result.pages)
-        except (ValueError, KeyError, TypeError, OSError, AttributeError):
-            return DiscoveryResult(reason="browser_access_or_contract_failure")
+        except (ValueError, KeyError, TypeError, OSError, AttributeError) as error:
+            return DiscoveryResult(reason=access_failure(error, "browser_access_or_contract_failure"))
 
     def detail(self, listing: Mapping) -> dict:
         if self.browser is None:
@@ -156,7 +166,10 @@ class AdapterBase:
                 return snapshot(listing, "", complete=False, reason="unverified_detail_identity")
             text = value.get("text")
             if not isinstance(text, str) or value.get("complete") is not True:
-                return snapshot(listing, "", complete=False, reason="incomplete_browser_snapshot")
+                reason = str(value.get("reason", ""))
+                if not re.fullmatch(r"(?:browser_detail_incomplete:)?[A-Za-z_]+", reason) or not transient_reason(reason):
+                    reason = "incomplete_browser_snapshot"
+                return snapshot(listing, "", complete=False, reason=reason)
             return snapshot(listing, text, complete=True, metadata=value.get("metadata"))
-        except (ValueError, KeyError, TypeError, OSError):
-            return snapshot(listing, "", complete=False, reason="browser_access_or_contract_failure")
+        except (ValueError, KeyError, TypeError, OSError) as error:
+            return snapshot(listing, "", complete=False, reason=access_failure(error, "browser_access_or_contract_failure"))

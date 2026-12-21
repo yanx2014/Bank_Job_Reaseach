@@ -21,6 +21,27 @@ class FixtureTransport:
 
 
 class ProviderTests(unittest.TestCase):
+    def test_transient_provider_failures_are_reported_without_private_details(self):
+        class Throttled:
+            def get(self, url, *, allowed_hosts):
+                return Response(429, url, "", {}, (url,))
+        for provider, url in (
+                ("greenhouse", "https://boards.greenhouse.io/example"),
+                ("lever", "https://jobs.lever.co/example"),
+                ("ashby", "https://jobs.ashbyhq.com/example"),
+                ("company_site", "https://example.com/careers")):
+            with self.subTest(provider=provider):
+                result = adapter_for(provider, transport=Throttled()).discover({"url": url})
+                self.assertFalse(result.complete)
+                self.assertEqual(result.reason, "http_429")
+        class TimeoutBrowser:
+            def detail(self, provider, listing):
+                return {"url": listing["canonical_url"], "text": "", "complete": False,
+                        "reason": "browser_detail_incomplete:TimeoutError"}
+        item = {"canonical_url": "https://www.linkedin.com/jobs/view/42"}
+        detail = adapter_for("linkedin", browser=TimeoutBrowser()).detail(item)
+        self.assertEqual(detail["reason"], "browser_detail_incomplete:TimeoutError")
+
     def test_greenhouse_list_and_detail(self):
         api = "https://boards-api.greenhouse.io/v1/boards/example/jobs"
         canonical = "https://boards.greenhouse.io/example/jobs/42"
@@ -185,6 +206,24 @@ class ProviderTests(unittest.TestCase):
                 detail = adapter.detail(result.listings[0])
                 self.assertTrue(detail["complete"], detail.get("reason"))
                 self.assertEqual(detail["text"], "Python and SQL")
+                # The same terminal marker does not establish a planned search
+                # until actual native filter controls match on every page.
+                plan = {"keywords":"Engineer", "location":"United States",
+                        "native_filters":{"job_type":"full_time"}}
+                planned = {"url":index,"company":"Example","query_plan":plan}
+                self.assertFalse(adapter.discover(planned).complete)
+                controls = '<input id="q" value="Engineer"><span id="country">United States</span><button id="type" aria-pressed="true">Full-time</button>'
+                for url in (index, page2):
+                    pages[url] = controls + pages[url]
+                config["scope_observation_selectors"] = {
+                    "keywords":{"selector":"#q","read":"input_value"},
+                    "location":{"selector":"#country"},
+                    "job_type":{"selector":"#type","read":"aria-pressed","values":{"true":"full_time"}},
+                }
+                verified = adapter.discover(planned)
+                self.assertTrue(verified.complete, verified.reason)
+                pages[page2] = pages[page2].replace("United States", "United Kingdom")
+                self.assertFalse(adapter.discover(planned).complete)
                 self.assertEqual(len(context.pages), 0)
             finally:
                 context.close()

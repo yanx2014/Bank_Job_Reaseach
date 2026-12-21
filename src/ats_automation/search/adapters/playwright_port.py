@@ -12,6 +12,7 @@ from urllib.parse import urljoin
 
 from .base import DiscoveryResult, listing_record, snapshot
 from ..health import blocked_page, https_host
+from ..query_plan import verify_observed_scope
 
 
 class ReadOnlyPlaywrightPort:
@@ -98,6 +99,40 @@ class ReadOnlyPlaywrightPort:
     def _visible(page, selector) -> bool:
         return bool(selector and page.locator(selector).first.is_visible())
 
+    @staticmethod
+    def _scope_observed(page, plan, config) -> bool:
+        """Only a unique visible DOM control with the expected observed value proves a filter.
+
+        Configured labels map UI values to normalized policy values; an invisible,
+        ambiguous, or absent control leaves the tactic unverified.
+        """
+        if not plan:
+            return True
+        selectors = config.get("scope_observation_selectors") or {}
+        fields = {"keywords": plan["keywords"], "location": plan["location"],
+                  **plan["native_filters"]}
+        observed = {}
+        for field in fields:
+            rule = selectors.get(field) or {}
+            if not rule.get("selector"):
+                return False
+            locator = page.locator(rule["selector"])
+            if locator.count() != 1 or not locator.is_visible():
+                return False
+            mode = rule.get("read", "text")
+            if mode == "input_value":
+                raw = locator.input_value()
+            elif mode == "text":
+                raw = locator.inner_text()
+            elif mode in {"aria-checked", "aria-pressed", "aria-selected"}:
+                raw = locator.get_attribute(mode)
+            else:
+                return False
+            raw = str(raw or "").strip()
+            observed[field] = (rule.get("values") or {}).get(raw, raw)
+        return verify_observed_scope(plan, {"keywords": observed.pop("keywords"),
+                   "location": observed.pop("location"), "native_filters": observed})
+
     def discover(self, provider: str, target: Mapping) -> DiscoveryResult:
         """Follow actual result links and stop naturally only on verified termination."""
         rows: list[dict] = []
@@ -109,6 +144,8 @@ class ReadOnlyPlaywrightPort:
         allowed = set(config["approved_hosts"])
         url = str(target.get("url") or target.get("career_url") or "")
         visited = set()
+        observed_scope = True
+        plan = target.get("query_plan")
         try:
             with self._page(allowed) as page:
                 while url:
@@ -123,6 +160,7 @@ class ReadOnlyPlaywrightPort:
                     markers = [selector] + [config[key] for key in (
                         "empty_selector", "boundary_selector", "end_selector") if config.get(key)]
                     page.locator(", ".join(markers)).first.wait_for(state="visible", timeout=self.timeout_ms)
+                    observed_scope = observed_scope and self._scope_observed(page, plan, config)
                     items = page.locator(selector)
                     boundary = page.locator(config["boundary_selector"]).first if config.get("boundary_selector") else None
                     boundary_visible = boundary is not None and boundary.is_visible()
@@ -132,9 +170,9 @@ class ReadOnlyPlaywrightPort:
                             # Compare DOM positions; this avoids storing broadened suggestions.
                             after = item.evaluate("(item, selector) => {const node=document.querySelector(selector);return Boolean(node && node.compareDocumentPosition(item) & Node.DOCUMENT_POSITION_FOLLOWING)}", config["boundary_selector"])
                             if after:
-                                return DiscoveryResult(rows, True, "exact_result_boundary", pages)
+                                return DiscoveryResult(rows, observed_scope, "exact_result_boundary" if observed_scope else "native_filter_scope_unverified", pages)
                         if config.get("broadened_selector") and item.locator(config["broadened_selector"]).count():
-                            return DiscoveryResult(rows, True, "exact_result_boundary", pages)
+                            return DiscoveryResult(rows, observed_scope, "exact_result_boundary" if observed_scope else "native_filter_scope_unverified", pages)
                         title = item.locator(config["title_selector"]).first.inner_text()
                         link = item.locator(config["link_selector"]).first.get_attribute("href")
                         absolute = urljoin(page.url, link or "")
@@ -151,9 +189,9 @@ class ReadOnlyPlaywrightPort:
                             listing["linkedin_fit"] = item.locator(config["linkedin_fit_selector"]).first.inner_text()
                         rows.append(listing)
                     if boundary_visible:
-                        return DiscoveryResult(rows, True, "exact_result_boundary", pages)
+                        return DiscoveryResult(rows, observed_scope, "exact_result_boundary" if observed_scope else "native_filter_scope_unverified", pages)
                     if self._visible(page, config.get("end_selector")) or self._visible(page, config.get("empty_selector")):
-                        return DiscoveryResult(rows, True, "verified_terminal_indicator", pages)
+                        return DiscoveryResult(rows, observed_scope, "verified_terminal_indicator" if observed_scope else "native_filter_scope_unverified", pages)
                     if not self._visible(page, config.get("next_selector")):
                         return DiscoveryResult(rows, False, "browser_exhaustion_unverified", pages)
                     next_url = page.locator(config["next_selector"]).first.get_attribute("href")

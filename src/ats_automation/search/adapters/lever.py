@@ -2,7 +2,7 @@
 
 from urllib.parse import quote, urlsplit
 
-from .base import AdapterBase, DiscoveryResult, listing_record, plain_text, snapshot, tenant_token
+from .base import access_failure, AdapterBase, DiscoveryResult, listing_record, plain_text, snapshot, tenant_token
 from ..health import https_host
 
 
@@ -36,8 +36,8 @@ class LeverAdapter(AdapterBase):
                     listings.append(self._listing(target, item, tenant, url, identifier))
                 if len(data) < self.page_size:
                     return DiscoveryResult(listings, True, "", pages)
-        except (ValueError, TypeError, KeyError, OSError):
-            return DiscoveryResult(listings, False, "lever_transport_or_schema_failure", pages)
+        except (ValueError, TypeError, KeyError, OSError) as error:
+            return DiscoveryResult(listings, False, access_failure(error, "lever_transport_or_schema_failure"), pages)
 
     def _listing(self, target, item, tenant, url, identifier):
         sections = [item.get("descriptionPlain") or plain_text(item.get("description", ""))]
