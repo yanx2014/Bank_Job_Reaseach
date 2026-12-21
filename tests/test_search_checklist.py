@@ -82,6 +82,41 @@ class SearchChecklistTests(unittest.TestCase):
         metadata["createdAt"] = metadata.pop("publishedAt")
         record["evidence"]["posting_date"] = "createdAt: " + metadata["createdAt"]
         self.assertEqual(self.qualify(record, text, metadata), "NEEDS_REVIEW")
+    def test_nested_ashby_postal_address_citations(self):
+        # Real provider responses include postalAddress within address, not flat fields.
+        text = TEXT.replace("New York, NY, United States.", "").replace("On-site in United States.", "On-site.")
+        record = facts(region="New York")
+        record["evidence"].update(city="metadata.address.postalAddress.addressLocality: New York",
+                                  region="metadata.address.postalAddress.addressRegion: New York",
+                                  market="metadata.address.postalAddress.addressCountry: United States",
+                                  work_country="metadata.address.postalAddress.addressCountry: United States",
+                                  work_arrangement="On-site")
+        metadata = {"address": {"postalAddress": {"addressLocality": "New York",
+                                                 "addressRegion": "New York",
+                                                 "addressCountry": "United States"}}}
+        self.assertEqual(self.qualify(record, text, metadata), "ELIGIBLE_QUEUED")
+        # Wrong values in authoritative fields must outweigh isolated text matches.
+        self.assertEqual(self.qualify(record, TEXT, {**metadata, "location_city": "San Francisco"}), "NEEDS_REVIEW")
+        self.assertEqual(self.qualify(record, TEXT, {**metadata, "location_country": "France"}), "NEEDS_REVIEW")
+        self.assertEqual(self.qualify(record, TEXT, {**metadata, "location_region": "Ile-de-France"}), "NEEDS_REVIEW")
+        forged = dict(record["evidence"], city="metadata.address.addressLocality: Paris")
+        self.assertEqual(self.qualify(dict(record, evidence=forged), text, metadata), "NEEDS_REVIEW")
+        # Remote work cannot derive authorization geography from a posting office.
+        record["work_arrangement"] = "remote"
+        record["evidence"]["work_arrangement"] = "Remote"
+        self.assertEqual(self.qualify(record, text.replace("On-site", "Remote"), metadata), "NEEDS_REVIEW")
+
+    def test_verified_headquarters_metadata_conflicts_and_no_location_inference(self):
+        record = facts()
+        self.assertEqual(self.qualify(record, metadata={"employer_headquarters_country": "FR"}), "NEEDS_REVIEW")
+        self.assertEqual(self.qualify(record, metadata={"employer_headquarters_country": "US"}), "ELIGIBLE_QUEUED")
+        record["evidence"]["employer_headquarters_country"] = "based in United States"
+        text = TEXT.replace("US HQ", "based in United States")
+        self.assertEqual(self.qualify(record, text), "NEEDS_REVIEW")
+        record["evidence"]["employer_headquarters_country"] = "metadata.employer_headquarters_country: US"
+        # This existing receipt field can only be emitted by the verified source
+        # capture path; the hook must match its value, never listing target/location.
+        self.assertEqual(self.qualify(record, text, {"employer_headquarters_country": "US"}), "ELIGIBLE_QUEUED")
     def test_valid_and_fabricated_values(self):
         self.assertEqual(self.qualify(facts()), "ELIGIBLE_QUEUED")
         for record in (facts(salary_base_annual_max=140000), facts(required_skills=["Python", "Docker"]),

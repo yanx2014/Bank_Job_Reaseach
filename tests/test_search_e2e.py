@@ -100,6 +100,9 @@ class SearchE2E(unittest.TestCase):
         self.assertEqual(outcomes.count("ELIGIBLE_QUEUED"), 10)
         self.assertIn("REFUSED", outcomes)
         self.assertIn("NEEDS_REVIEW", outcomes)
+        completed_events = [json.loads(e["detail"]) for e in engine.store.events(run) if e["event"] == "offer_completed"]
+        self.assertTrue(any(event["analyst_used"] is False for event in completed_events))
+        self.assertTrue(all(event["analyst_session"] is None for event in completed_events if not event["analyst_used"]))
         rotations = [event for event in engine.store.events(run) if event["event"] == "session_rotation"]
         self.assertEqual(len(rotations), 1)
         self.assertEqual(json.loads(rotations[0]["detail"])["count"], 10)

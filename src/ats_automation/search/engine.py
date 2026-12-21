@@ -161,7 +161,8 @@ class Engine:
                     evaluation = self.store.record(identifier, offer_id, record_fingerprint, disposition)
                     summary = {"offer_id": offer_id, "evaluation_id": evaluation,
                                "outcome": disposition["outcome"], "reasons": disposition["reasons"],
-                               "analyst_session": getattr(analyst, "session_id", None)}
+                               "analyst_used": used_analyst,
+                               "analyst_session": getattr(analyst, "session_id", None) if used_analyst else None}
                     summaries.append(summary)
                     self.store.trace(identifier, worker, session, "offer_completed", summary)
                     completion.set_result(bool(snapshot.get("complete")) and not any(reason.startswith("ANALYST_ERROR") for reason in disposition["reasons"]))

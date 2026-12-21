@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "max_age_days": 30,
   "excluded_employment_types": [
     "internship",
@@ -51,6 +51,20 @@
         "ashby",
         "workday"
       ]
+    },
+    {
+      "id": "learned-99a244e614d080c2b719",
+      "kind": "mandatory_qualification_bullet_years",
+      "sources": [
+        "ashby"
+      ],
+      "tenant": "thread-ai",
+      "review": {
+        "reviewer": "search_plan_review",
+        "author": "policy_core",
+        "test_report": "runtime\\private\\verification\\results\\live-context-rule-20261221\\post-review-replay.json",
+        "proposal_id": "99a244e614d080c2b719"
+      }
     }
   ]
 }

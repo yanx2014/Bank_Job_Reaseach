@@ -99,6 +99,7 @@ def stage_reviewed_rule(root: Path, proposal: dict, approval: dict, fixtures: li
         raise ValueError("Rule ID is already active")
     if any(entry["kind"] == rule["kind"] and set(rule["sources"]) <= set(entry["sources"])
            and (not entry.get("market") or entry.get("market") == rule.get("market"))
+           and (not entry.get("tenant") or entry.get("tenant") == rule.get("tenant"))
            for entry in active_entries):
         raise ValueError("Candidate is already covered by an active contextual rule")
     raw_rules["version"] += 1

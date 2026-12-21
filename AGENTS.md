@@ -89,6 +89,9 @@ report the conflict. Never silently choose a convenient interpretation.
 - Update the existing project-local draft while planning. Record explicit approval and freeze the approved revision; archive amendments with their own revision and approval evidence. Keep public-safe plan summaries and artifact manifests under `docs/plans/<plan_id>/` and link them from `docs/plans/README.md`. Full plans and private evidence remain in the ignored runtime area.
 - On completion, record created, modified, deleted and renamed artifacts, actual QA results, commits/PRs, release and recovery references. Preserve the existing risk-based engineering workflow and private backup strategy. Once the planned `record-approved-plan` skill is implemented and accepted, register its conditional invocation link in this file.
 
+## Verification evidence
+
+Use Markdown reports, actual test-output logs and structured evidence/manifests for verification and final results. Do not create image, screenshot, video, recording or gallery proofs unless the user explicitly changes this requirement. Browser automation remains available for real verification and authorized read-only discovery. Distinguish fixture results from observed live outcomes, preserve exact tested revision and source coverage, and keep private information in project-local storage. Existing historical media and its durable manifest remain governed by the existing cleanup rule.
 ## Search skill invocation
 
 At each project coding request, execute `python scripts/cleanup_visual_evidence.py --repo <canonical-project-root>` if a trusted native run-start hook did not execute. Search CLI entry points invoke the same deterministic cleanup. Report limitations if the native hook is not active.

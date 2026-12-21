@@ -221,6 +221,33 @@ def _metadata_citation_matches(quote: Any, path: str, value: Any) -> bool:
     return " ".join(quote.split()) in {" ".join(item.split()) for item in flat}
 
 
+def _postal_location_consistent(meta: dict, facts: dict) -> bool:
+    """Use explicit postal components without inferring actual remote work geography.
+
+    Provider values at Ashby's postalAddress paths are the primary posting
+    location. They can establish an on-site/hybrid location only when each
+    asserted component agrees with the typed source. Remote roles may permit
+    another work country, which still requires independent posting evidence.
+    """
+    city = _metadata_source_values(meta, ("location_city", "address.addressLocality",
+                                         "address.postalAddress.addressLocality"))
+    region = _metadata_source_values(meta, ("location_region", "address.addressRegion",
+                                           "address.postalAddress.addressRegion"))
+    country = _metadata_source_values(meta, ("location_country", "address.addressCountry",
+                                            "address.postalAddress.addressCountry"))
+    market = _country(facts["market"])
+    if any(not isinstance(value, str) or _country(value) != market for _, value in country):
+        return False
+    if city and any(not isinstance(value, str) or
+                    city_key(market, "", value) != city_key(market, "", facts["city"])
+                    for _, value in city):
+        return False
+    if region and any(not isinstance(value, str) or not isinstance(facts["region"], str)
+                      or normalized(value) != normalized(facts["region"]) for _, value in region):
+        return False
+    return True
+
+
 def _contract_code(value: Any) -> str:
     """Map known provider contract labels; keep unrecognized values unresolved."""
     if not isinstance(value, str):
@@ -322,10 +349,10 @@ def _validate(root: Path, facts: dict, snapshot: dict, listing: dict, policy: El
         "employer_global_employee_count": ("employer_global_employee_count",),
         "employer_employee_band": ("employer_employee_band",),
         "employer_headquarters_country": ("employer_headquarters_country",),
-        "city": ("location_city", "jobLocation", "location.name", "address.addressLocality", "categories.location", "location"),
-        "region": ("location_region", "jobLocation", "location.name", "address.addressRegion"),
-        "market": ("location_country", "jobLocation", "location.name", "address.addressCountry"),
-        "work_country": ("work_country", "jobLocation", "address.addressCountry"),
+        "city": ("location_city", "jobLocation", "location.name", "address.addressLocality", "address.postalAddress.addressLocality", "categories.location", "location"),
+        "region": ("location_region", "jobLocation", "location.name", "address.addressRegion", "address.postalAddress.addressRegion"),
+        "market": ("location_country", "jobLocation", "location.name", "address.addressCountry", "address.postalAddress.addressCountry"),
+        "work_country": ("work_country", "jobLocation"),
         "work_arrangement": ("work_arrangement", "jobLocationType", "workplaceType"),
         "salary_base_annual_max": ("baseSalary",),
         "salary_currency": ("baseSalary",),
@@ -333,6 +360,12 @@ def _validate(root: Path, facts: dict, snapshot: dict, listing: dict, policy: El
         "posting_language": ("language", "inLanguage", "posting_language"),
     }
 
+    # Postal address is the actual place of work only for non-remote roles.
+    # Never infer a remote work authorization country from the board location.
+    if facts["work_arrangement"] in ("on_site", "hybrid"):
+        metadata_keys["work_country"] += ("address.addressCountry", "address.postalAddress.addressCountry")
+    if not _postal_location_consistent(meta, facts):
+        return ["CONFLICTING_POSTING_LOCATION"]
     def quotes(field: str) -> tuple[str, ...]:
         value = source.get(field)
         evidence = [text]
@@ -373,7 +406,14 @@ def _validate(root: Path, facts: dict, snapshot: dict, listing: dict, policy: El
             return fail(field)
     if _country(facts["market"]) != facts["market"]:
         return ["INVALID_MARKET_CODE"]
-    if not re.search(r"\b(?:hq|headquarters|headquartered|siège|based in)\b", quote("employer_headquarters_country"), re.I) and not meta.get("employer_headquarters_country"):
+    hq = meta.get("employer_headquarters_country")
+    if hq is not None:
+        if (not isinstance(hq, str) or _country(hq) != _country(facts["employer_headquarters_country"])
+                or not (_metadata_citation_matches(quote("employer_headquarters_country"), "employer_headquarters_country", hq)
+                        or re.search(r"\b(?:hq|headquarters|headquartered|siège)\b", quote("employer_headquarters_country"), re.I))):
+            return fail("employer_headquarters_country")
+    elif not re.search(r"\b(?:hq|headquarters|headquartered|siège)\b", quote("employer_headquarters_country"), re.I):
+        # An office location or bare “based in” does not establish headquarters.
         return fail("employer_headquarters_country")
     if meta.get("active") is not None:
         # Only a verified provider boolean can establish metadata active status.

@@ -4,3 +4,5 @@ description: Find matching jobs on one to three named companies' official career
 ---
 # Search company
 Work in the canonical AI_Application project. Read AGENTS.md and docs/JOB_SEARCH_RUNBOOK.md. Resolve the requested company to a verified official career URL and ATS tenant if needed. No automatic catalog enrollment. Use `python -m ats_automation.search.cli company <verified-url> [<url> ...]` with the project's Python environment. For name-only requests, determine the official site first; never guess an employer URL. Monitor the run and report its artifact paths and incomplete coverage. Use the shared analyst contract in skills/search-common/references/job-offer-analyst.md and the deterministic hook through the engine.
+
+Use Markdown reports, actual execution logs and structured manifests as evidence; do not generate visual proof artifacts.
