@@ -3,13 +3,13 @@
   "plan_id": "2026-12-20-job-search-algorithm-2a8dc6c3",
   "state": "PARTIAL",
   "baseline": "7ec931911148a74a8e2c74adb648448650cb29d8",
-  "tested_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+  "tested_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
   "artifacts": [
     {
       "operation": "created",
       "type": "repository_file",
       "path": ".codex/hooks.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -18,7 +18,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": ".github/workflows/ats-automation-ci.yml",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -27,7 +27,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "AGENTS.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -36,7 +36,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "README.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -45,7 +45,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "config/JOB_QUALIFICATION_POLICY.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -54,7 +54,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "config/eligibility_policy.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -63,7 +63,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "config/job_tracking_contract.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -72,7 +72,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "config/search_elimination_rules.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -81,7 +81,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "config/search_runtime.example.toml",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -90,7 +90,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "docs/ENGINEERING_WORKFLOW.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -99,7 +99,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "docs/JOB_SEARCH_ACCEPTANCE.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -108,7 +108,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "docs/JOB_SEARCH_ARCHITECTURE.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -117,7 +117,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "docs/JOB_SEARCH_RUNBOOK.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -126,7 +126,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "docs/JOB_SEARCH_STRATEGY.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -135,7 +135,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "docs/JOB_TRACKING_COLLECTION_RULES.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -144,7 +144,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "docs/LOCAL_PRODUCTION.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -153,7 +153,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "docs/README.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -162,7 +162,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "docs/decisions/0004-search-engine-and-criteria.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -171,7 +171,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "docs/decisions/README.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -180,7 +180,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "docs/plans/2026-12-20-job-search-algorithm-2a8dc6c3/artifacts.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -189,7 +189,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "docs/plans/2026-12-20-job-search-algorithm-2a8dc6c3/summary.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -198,7 +198,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "docs/plans/README.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -207,7 +207,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "examples/job_preflight.example.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -216,7 +216,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "profile/APPLICATION_KNOWLEDGE_BASE.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -225,7 +225,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "profile/job_application/candidate_profile.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -234,7 +234,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "profile/job_application/project_story_catalog.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -243,7 +243,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "pyproject.toml",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -252,7 +252,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "recherche_emploi/README.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -261,7 +261,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "recherche_emploi/config/job_search_keywords.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -270,7 +270,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "recherche_emploi/config/linkedin_search_criteria.yaml",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -279,7 +279,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "recherche_emploi/regles/REGLES_CANDIDATURES.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -288,7 +288,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "recherche_emploi/regles/REGLES_LINKEDIN_INTERNATIONAL.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -297,7 +297,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "schemas/candidate_skill_inventory.schema.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -306,7 +306,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "schemas/job_preflight.schema.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -315,7 +315,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "schemas/plan_change_manifest.schema.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -324,7 +324,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "schemas/search_offer_checklist.schema.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -333,7 +333,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "schemas/search_request.schema.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -342,7 +342,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "schemas/search_run.schema.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -351,7 +351,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "schemas/search_source_catalog.schema.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -360,7 +360,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "schemas/search_trace.schema.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -369,7 +369,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "schemas/visual_evidence_manifest.schema.json",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -378,7 +378,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "scripts/cleanup_visual_evidence.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -387,7 +387,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "scripts/codex_search_start.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -396,7 +396,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "scripts/github_capture_sync.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -405,7 +405,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "scripts/job_search_policy.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -414,7 +414,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "scripts/plan_history.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -423,7 +423,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "scripts/private_backup.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -432,7 +432,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "skills/check-search-source-links/SKILL.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -441,7 +441,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "skills/search-common/references/job-offer-analyst.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -450,7 +450,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "skills/search-company/SKILL.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -459,7 +459,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "skills/search-job-platforms/SKILL.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -468,7 +468,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "skills/search-tracked-companies/SKILL.md",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -477,7 +477,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "src/ats_automation/eligibility.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -486,7 +486,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/__init__.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -495,7 +495,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/__init__.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -504,7 +504,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/ashby.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -513,7 +513,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/base.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -522,7 +522,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/company_site.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -531,7 +531,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/gmail_alerts.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -540,7 +540,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/greenhouse.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -549,7 +549,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/indeed.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -558,7 +558,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/lever.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -567,7 +567,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/linkedin.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -576,7 +576,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/playwright_port.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -585,7 +585,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/source_receipt.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -594,7 +594,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/adapters/workday.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -603,7 +603,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/agent_runtime.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -612,7 +612,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/catalog.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -621,7 +621,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/checklist.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -630,7 +630,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/cli.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -639,7 +639,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/concurrency.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -648,7 +648,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/discovery.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -657,7 +657,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/engine.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -666,7 +666,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/health.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -675,7 +675,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/identity.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -684,7 +684,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/prefilter.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -693,7 +693,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/query_plan.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -702,7 +702,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/rule_learning.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -711,7 +711,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/rule_promotion.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -720,7 +720,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/skills_inventory.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -729,7 +729,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/store.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -738,7 +738,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "src/ats_automation/search/visual_evidence.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -747,7 +747,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/search_visual_smoke.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -756,7 +756,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "tests/test_candidate_update.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -765,7 +765,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "tests/test_eligibility.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -774,7 +774,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "tests/test_github_capture_sync.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -783,7 +783,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_gmail_receipt.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -792,7 +792,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_plan_history.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -801,7 +801,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "tests/test_post_application_capture.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -810,7 +810,7 @@
       "operation": "modified",
       "type": "repository_file",
       "path": "tests/test_project_governance.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -819,7 +819,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_search_adapters.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -828,7 +828,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_search_adaptive_engine.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -837,7 +837,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_search_checklist.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -846,7 +846,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_search_concurrency.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -855,7 +855,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_search_e2e.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -864,7 +864,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_search_health.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -873,7 +873,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_search_query_plan.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -882,7 +882,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_search_rule_learning.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -891,7 +891,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_search_rule_promotion.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -900,7 +900,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_search_skills_inventory.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -909,7 +909,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_search_source_receipt.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -918,7 +918,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_visual_evidence.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -927,7 +927,7 @@
       "operation": "created",
       "type": "repository_file",
       "path": "tests/test_visual_evidence_cleanup.py",
-      "change_ref": "a1651d0e679a4c68288fcfb4bed2fb42b46ac85b",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
       "reason": "Approved implementation diff",
       "review_relevance": true,
       "evidence": "Git name-status diff"
@@ -1912,7 +1912,34 @@
       "review_relevance": true,
       "change_ref": "a1651d0",
       "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "modified",
+      "type": "private_or_external",
+      "reference": "00d9ecb5053971b2",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "abad794",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "modified",
+      "type": "private_or_external",
+      "reference": "212eeb157d9475ee",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "abad794",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "modified",
+      "type": "private_or_external",
+      "reference": "45c6c9055c542e7b",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "abad794",
+      "evidence": "Private acceptance manifest"
     }
   ],
-  "acceptance_sha256": "35617279c4908f3e2e6477850c8b33d8c9a4f3f7763518944adfedcdbac64b07"
+  "acceptance_sha256": "7e0940f112b7e66bbd8581597a7673fba8dd1e789c3d6e687b625a5902d268ef"
 }
