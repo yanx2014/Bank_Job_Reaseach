@@ -163,6 +163,21 @@ class SearchE2E(unittest.TestCase):
             engine.store.finish(run, "complete")
         takeover.release(run, "second")
 
+    def test_failed_analyst_attempt_is_visible_without_counting_rotation(self):
+        class OneOffer(Adapter):
+            def discover(self, target):
+                return SimpleNamespace(listings=[listing()], complete=True, reason="fixture", pages=1)
+        class FailingAnalyst:
+            def analyze(self, *args):
+                raise TimeoutError("simulated timeout")
+        engine = Engine(self.root, lambda _: OneOffer(), FailingAnalyst, workers=1)
+        run = asyncio.run(engine.execute([{"provider": "company_site"}]))
+        event = next(json.loads(e["detail"]) for e in engine.store.events(run) if e["event"] == "offer_completed")
+        self.assertTrue(event["analyst_used"])
+        self.assertFalse(event["analyst_completed"])
+        self.assertIsNone(event["analyst_session"])
+        self.assertEqual(event["outcome"], "NEEDS_REVIEW")
+
     def test_partial_source_is_resumable(self):
         class Incomplete(Adapter):
             def detail(self, item):

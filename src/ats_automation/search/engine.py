@@ -129,6 +129,7 @@ class Engine:
                         completion.set_result(True)
                         continue
                     disposition = prefilter(listing, snapshot, rules, today=date.today())
+                    analyst_attempted = False
                     used_analyst = False
                     if disposition is None:
                         if not snapshot.get("complete"):
@@ -137,6 +138,7 @@ class Engine:
                             try:
                                 async with gate.slot() as admission:
                                     try:
+                                        analyst_attempted = True
                                         facts = await asyncio.to_thread(analyst.analyze, listing, snapshot,
                                                                         {"prior_findings": previous_summary + summaries[-10:]})
                                     except Exception as exc:
@@ -161,7 +163,8 @@ class Engine:
                     evaluation = self.store.record(identifier, offer_id, record_fingerprint, disposition)
                     summary = {"offer_id": offer_id, "evaluation_id": evaluation,
                                "outcome": disposition["outcome"], "reasons": disposition["reasons"],
-                               "analyst_used": used_analyst,
+                               "analyst_used": analyst_attempted,
+                               "analyst_completed": used_analyst,
                                "analyst_session": getattr(analyst, "session_id", None) if used_analyst else None}
                     summaries.append(summary)
                     self.store.trace(identifier, worker, session, "offer_completed", summary)
