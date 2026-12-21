@@ -1939,7 +1939,16 @@
       "review_relevance": true,
       "change_ref": "abad794",
       "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "c3be032daf6364f6",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "abad794",
+      "evidence": "Private acceptance manifest"
     }
   ],
-  "acceptance_sha256": "7e0940f112b7e66bbd8581597a7673fba8dd1e789c3d6e687b625a5902d268ef"
+  "acceptance_sha256": "37cdc33f2c8d009b2986806203b8fc8b8462a6a445b4739d70c6285e723c467c"
 }
