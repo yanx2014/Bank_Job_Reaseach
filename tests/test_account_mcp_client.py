@@ -2,8 +2,10 @@
 from __future__ import annotations
 
 import json
+import sqlite3
+import tempfile
 import unittest
-from contextlib import asynccontextmanager
+from contextlib import asynccontextmanager, closing
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -11,6 +13,7 @@ from unittest.mock import patch
 from ats_automation.search.account_mcp_client import (
     AccountMcpClient, AccountMcpError, account_mcp_stdio,
 )
+from ats_automation.search.session_broker import SessionRetryBroker
 
 
 REVISION = "a" * 64
@@ -85,6 +88,26 @@ class AccountMcpClientTests(unittest.IsolatedAsyncioTestCase):
         self.transport = Transport()
         self.client = AccountMcpClient(self.access, self.transport)
         self.addAsyncCleanup(self.client.aclose)
+
+    def durable_client(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        path = Path(directory.name) / "attempts.sqlite3"
+        clock = [1_000.0]
+        delays = []
+
+        async def sleep(seconds):
+            delays.append(seconds)
+            clock[0] += seconds
+
+        def reopen():
+            client = AccountMcpClient(self.access, self.transport,
+                                      retry_broker=SessionRetryBroker(path, clock=lambda: clock[0]),
+                                      sleep=sleep)
+            self.addAsyncCleanup(client.aclose)
+            return client
+
+        return reopen, path, delays
 
     async def inventory(self):
         return await self.client.list_accounts(PLATFORM, REVISION)
@@ -202,6 +225,85 @@ class AccountMcpClientTests(unittest.IsolatedAsyncioTestCase):
         with self.assertRaisesRegex(AccountMcpError, "^tool_failed$"):
             await self.inventory()
 
+    async def test_inventory_transport_failures_retry_three_total_times(self):
+        reopen, path, delays = self.durable_client()
+        client = reopen()
+        self.transport.overrides["list_accounts"] = TimeoutError("synthetic confidential detail")
+        with self.assertRaisesRegex(AccountMcpError, "^unverifiable_tool_response$"):
+            await client.list_accounts(PLATFORM, REVISION)
+        self.assertEqual(delays, [1.0, 2.0])
+        self.assertEqual(len(self.transport.calls), 3)
+        with closing(sqlite3.connect(path)) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM auth_attempts").fetchone()[0], 3)
+            self.assertEqual(db.execute("SELECT state FROM auth_attempts ORDER BY attempt_number DESC LIMIT 1")
+                             .fetchone()[0], "exhausted")
+
+    async def test_inventory_retries_stop_after_success_or_invalid_response(self):
+        reopen, _, delays = self.durable_client()
+        client = reopen()
+        calls = 0
+        original = self.transport.call_tool
+
+        async def intermittent(name, arguments):
+            nonlocal calls
+            calls += 1
+            if calls == 1:
+                raise ConnectionError("synthetic error")
+            return await original(name, arguments)
+
+        self.transport.call_tool = intermittent
+        self.assertEqual((await client.list_accounts(PLATFORM, REVISION))["count"], 1)
+        self.assertEqual(delays, [1.0])
+        self.transport.overrides["list_accounts"] = ok(count=1, accounts=[{"email": RAW_ACCOUNT}])
+        with self.assertRaisesRegex(AccountMcpError, "^inventory_response_rejected$"):
+            await client.list_accounts(PLATFORM, REVISION)
+        self.assertEqual(calls, 3)
+
+    async def test_ambiguous_login_is_persisted_and_blocks_restart(self):
+        reopen, path, _ = self.durable_client()
+        first = reopen()
+        self.transport.overrides["connect_account"] = TimeoutError("synthetic error")
+        with self.assertRaisesRegex(AccountMcpError, "^unverifiable_tool_response$"):
+            await first.connect_account(PLATFORM, LOGIN, REVISION)
+        self.transport.overrides.clear()
+        second = reopen()
+        with self.assertRaisesRegex(AccountMcpError, "^connection_reconciliation_required$"):
+            await second.connect_account(PLATFORM, LOGIN, REVISION)
+        inventory = await second.list_accounts(PLATFORM, REVISION)
+        with self.assertRaisesRegex(AccountMcpError, "^connection_reconciliation_required$"):
+            await second.open_session(PLATFORM, inventory["accounts"][0]["account_alias"], URL, REVISION)
+        self.assertEqual([name for name, _ in self.transport.calls], ["connect_account", "list_accounts"])
+        with closing(sqlite3.connect(path)) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM auth_mutation_guards").fetchone()[0], 1)
+
+    async def test_active_external_session_requires_manual_reconciliation(self):
+        reopen, path, _ = self.durable_client()
+        client = reopen()
+        self.transport.overrides["connect_account"] = {
+            "status": "error", "error_code": "SESSION_ACTIVE", "retryable": True, "reason": "active",
+        }
+        with self.assertRaisesRegex(AccountMcpError, "^SESSION_ACTIVE$"):
+            await client.connect_account(PLATFORM, LOGIN, REVISION)
+        self.transport.overrides.clear()
+        with self.assertRaisesRegex(AccountMcpError, "^connection_reconciliation_required$"):
+            await reopen().connect_account(PLATFORM, LOGIN, REVISION)
+        self.assertEqual(len(self.transport.calls), 1)
+
+    async def test_explicit_cancellation_releases_guard_but_does_not_retry(self):
+        reopen, path, delays = self.durable_client()
+        first = reopen()
+        self.transport.overrides["connect_account"] = {
+            "status": "error", "error_code": "USER_CANCELLED", "retryable": True, "reason": "cancelled",
+        }
+        with self.assertRaisesRegex(AccountMcpError, "^USER_CANCELLED$"):
+            await first.connect_account(PLATFORM, LOGIN, REVISION)
+        self.assertEqual(delays, [])
+        self.assertEqual(len(self.transport.calls), 1)
+        self.transport.overrides.clear()
+        self.assertEqual((await reopen().connect_account(PLATFORM, LOGIN, REVISION))["status"], "ok")
+        with closing(sqlite3.connect(path)) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM auth_mutation_guards").fetchone()[0], 0)
+
     async def test_context_teardown_closes_owned_sessions_and_disallows_reuse(self):
         await self.open()
         await self.client.aclose()
@@ -227,6 +329,9 @@ class AccountMcpClientTests(unittest.IsolatedAsyncioTestCase):
         except ImportError:
             self.skipTest("MCP optional package not installed")
         events = []
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        broker = SessionRetryBroker(Path(directory.name) / "attempts.sqlite3")
 
         @asynccontextmanager
         async def streams(params, errlog):
@@ -240,7 +345,7 @@ class AccountMcpClientTests(unittest.IsolatedAsyncioTestCase):
 
         with patch("mcp.client.stdio.stdio_client", streams), patch.object(mcp, "ClientSession", session):
             async with account_mcp_stdio(self.access, executable=Path("fixture-python"),
-                                         server_script=Path("fixture-server.py")) as client:
+                                         server_script=Path("fixture-server.py"), retry_broker=broker) as client:
                 first = await client.list_accounts(PLATFORM, REVISION)
                 second = await client.list_accounts(PLATFORM, REVISION)
                 self.assertEqual(first, second)

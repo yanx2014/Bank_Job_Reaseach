@@ -32,6 +32,12 @@ PLATFORM_NAME = re.compile(r"[a-z0-9][a-z0-9._-]{0,126}")
 HOST_LABEL = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?")
 AMBIGUOUS_ESCAPE = re.compile(r"%(?:2e|2f|5c|25|00|3f|23)", re.IGNORECASE)
 ScopeMap = dict[str, tuple[str, ...]]
+# Reviewed provider-to-registered-domain bindings. Merely choosing a public
+# suffix (such as co.uk) as the MCP platform must never expand authority.
+PROVIDER_PARENT_DOMAINS = {
+    "linkedin": frozenset({"linkedin.com"}),
+    "indeed": frozenset({"indeed.com", "indeed.fr", "indeed.co.uk"}),
+}
 
 
 @dataclass(frozen=True)
@@ -82,12 +88,25 @@ def url_scope(url: str) -> tuple[str, str]:
     return f"https://{host}", path
 
 
-def matches_scope(url: str, scopes: ScopeMap) -> bool:
-    """Require exact origin and a whole path segment boundary."""
+def _same_parent(host: str, parent: str) -> bool:
+    return host == parent or host.endswith("." + parent)
+
+
+def matches_scope(url: str, scopes: ScopeMap, *, approved_parent: str | None = None) -> bool:
+    """Match exact HTTPS origin/path, or inherited paths in a reviewed parent domain.
+
+    The caller may supply a registered parent only after checking its provider
+    mapping and the approved CSV. Exact external scopes and SSO stay separate.
+    """
     try:
         origin, path = url_scope(url)
+        prefixes = list(scopes.get(origin, ()))
+        if approved_parent and _same_parent(urlsplit(origin).hostname or "", approved_parent):
+            for seed_origin, seed_prefixes in scopes.items():
+                if _same_parent(urlsplit(seed_origin).hostname or "", approved_parent):
+                    prefixes.extend(seed_prefixes)
         return any(prefix == "/" or path == prefix or path.startswith(prefix + "/")
-                   for prefix in scopes.get(origin, ()))
+                   for prefix in prefixes)
     except (ValueError, UnicodeError, TypeError):
         return False
 
@@ -237,9 +256,11 @@ class PlatformAccess:
                                    for scope in (search, login)
                                    for prefixes in scope.values() for prefix in prefixes)):
                         return deny("tenant_scope_mismatch")
+            parent = (mcp_name if mcp_name in PROVIDER_PARENT_DOMAINS.get(row["provider"], ())
+                      and not row["tenant"] else None)
             if operation in LOGIN_OPERATIONS:
                 if not url or not (
-                    matches_scope(url, login) or
+                    matches_scope(url, login, approved_parent=parent) or
                     (operation == "login_redirect" and matches_scope(url, sso))
                 ):
                     return deny("login_origin_not_approved")
@@ -251,7 +272,7 @@ class PlatformAccess:
             elif extra_origins:
                 return deny("sso_not_allowed")
             elif operation in SEARCH_OPERATIONS:
-                if not url or not matches_scope(url, search):
+                if not url or not matches_scope(url, search, approved_parent=parent):
                     return deny("search_origin_not_approved")
             elif url is not None:
                 return deny("unexpected_url")

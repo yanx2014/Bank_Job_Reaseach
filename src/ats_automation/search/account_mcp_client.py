@@ -15,20 +15,27 @@ using this client. Legacy login may allow its own configured SSO defaults.
 from __future__ import annotations
 
 import asyncio
+import hashlib
+import json
 import os
 import re
 import uuid
 from contextlib import AsyncExitStack, asynccontextmanager
 from dataclasses import dataclass
 from pathlib import Path
-from typing import AsyncIterator, Protocol
+from typing import AsyncIterator, Protocol, Callable, Awaitable
 
 from .mcp_hook_policy import _payload
 from .platform_access import AccessDecision, PlatformAccess
+from .session_broker import AttemptState, AttemptTicket, OutcomeCode, SessionRetryBroker
 
 
 class AccountMcpError(RuntimeError):
     """A safe error code, never a raw transport or provider error response."""
+
+
+class _TransportUnavailable(AccountMcpError):
+    """Transport fault with the public unverifiable-response error code."""
 
 
 class ToolTransport(Protocol):
@@ -73,6 +80,16 @@ _SAFE_ERRORS = {
     "USER_CANCELLED", "TIMEOUT", "SESSION_ACTIVE", "IDENTITY_UNKNOWN",
     "STORAGE_ERROR", "DECRYPTION_FAILED", "INVENTORY_ERROR",
 }
+_DEFINITE_MUTATION_FAILURES = {
+    # These are explicit legacy error results, not inference from exceptions.
+    "USER_CANCELLED": OutcomeCode.USER_CANCELLED,
+    "INVALID_URL": OutcomeCode.INVALID_DOMAIN,
+    "INVALID_PLATFORM": OutcomeCode.INVALID_DOMAIN,
+    "ACCOUNT_NOT_FOUND": OutcomeCode.ACCOUNT_NOT_FOUND,
+    "SESSION_LIMIT_REACHED": OutcomeCode.PERMANENT_FAILURE,
+    "PLATFORM_NOT_AUTHORIZED": OutcomeCode.ACCESS_DENIED,
+    "OPERATION_NOT_AUTHORIZED": OutcomeCode.ACCESS_DENIED,
+}
 
 
 def _safe_id(value) -> bool:
@@ -92,9 +109,13 @@ class AccountMcpClient:
     close; do not make a new operation based on an unverified outcome.
     """
 
-    def __init__(self, access: PlatformAccess, transport: ToolTransport):
+    def __init__(self, access: PlatformAccess, transport: ToolTransport, *,
+                 retry_broker: SessionRetryBroker | None = None,
+                 sleep: Callable[[float], Awaitable[None]] = asyncio.sleep):
         self._access = access
         self._transport = transport
+        self._retry_broker = retry_broker
+        self._sleep = sleep
         self._accounts: dict[str, _Account] = {}
         self._sessions: dict[str, _Session] = {}
         self._quarantined: set[str] = set()
@@ -128,6 +149,8 @@ class AccountMcpClient:
             result = _payload(response)
             if not isinstance(result, dict) or not _BASE_FIELDS <= set(result):
                 raise ValueError("invalid_response")
+        except (TimeoutError, ConnectionError):
+            raise _TransportUnavailable("unverifiable_tool_response") from None
         except Exception:
             raise AccountMcpError("unverifiable_tool_response") from None
         if result["status"] != "ok":
@@ -138,13 +161,47 @@ class AccountMcpClient:
             raise AccountMcpError("unverifiable_tool_response")
         return result
 
+    @staticmethod
+    def _scope_digest(*parts: str) -> str:
+        return hashlib.sha256(json.dumps(parts).encode()).hexdigest()
+
+    async def _list_inventory(self, platform: str, revision: str) -> list[tuple[str, bool]]:
+        """Retry only observed transport faults for the read-only inventory."""
+        broker = self._retry_broker
+        operation_id = uuid.uuid4().hex
+        scope_digest = self._scope_digest("inventory", platform, revision)
+        while True:
+            ticket = None
+            self._authorize(platform, "list_accounts", revision)
+            if broker is not None:
+                attempt = broker.reserve(operation_id, scope_digest)
+                if not attempt.may_dispatch:
+                    raise AccountMcpError("inventory_retry_unavailable")
+                ticket = attempt.ticket
+            try:
+                data = await self._invoke("list_accounts", {"platform": platform})
+                records = self._legacy_inventory(data, platform)
+                self._authorize(platform, "list_accounts", revision)
+            except BaseException as exc:
+                transient = isinstance(exc, _TransportUnavailable)
+                if ticket is None:
+                    # Preserve the non-retrying behavior of test-only standalone
+                    # clients. Production facade must supply the durable ledger.
+                    raise
+                outcome = OutcomeCode.TRANSIENT_NO_EFFECT if transient else OutcomeCode.PERMANENT_FAILURE
+                decision = broker.complete(ticket, outcome)
+                if decision.state != AttemptState.RETRY_WAIT or decision.retry_at is None:
+                    raise
+                await self._sleep(max(0.0, decision.retry_at - broker.clock()))
+                continue
+            if ticket is not None:
+                broker.complete(ticket, OutcomeCode.VERIFIED_SUCCESS)
+            return records
+
     async def list_accounts(self, platform: str, expected_revision: str) -> dict:
         """Expose only opaque per-worker account aliases for one approved platform."""
         async with self._lock:
-            self._authorize(platform, "list_accounts", expected_revision)
-            data = await self._invoke("list_accounts", {"platform": platform})
-            records = self._legacy_inventory(data, platform)
-            self._authorize(platform, "list_accounts", expected_revision)
+            records = await self._list_inventory(platform, expected_revision)
             # Reuse opaque aliases within the worker and current catalog revision.
             previous = {entry: alias for alias, entry in self._accounts.items()}
             current = {}
@@ -185,6 +242,31 @@ class AccountMcpClient:
         if self._connection_uncertain:
             raise AccountMcpError("connection_reconciliation_required")
 
+    def _reserve_mutation(self, platform: str) -> AttemptTicket | None:
+        if self._retry_broker is None:
+            return None
+        # A platform-wide guard intentionally spans catalog revisions, both
+        # login/open operations, all aliases, and process restarts. The legacy
+        # transport cannot prove that an ambiguous side effect has ended.
+        attempt = self._retry_broker.reserve_mutation(
+            uuid.uuid4().hex, self._scope_digest("browser_mutation", platform)
+        )
+        if not attempt.may_dispatch:
+            raise AccountMcpError("connection_reconciliation_required")
+        return attempt.ticket
+
+    def _finish_mutation(self, ticket: AttemptTicket | None, error: BaseException | None = None) -> None:
+        if error is None:
+            outcome = OutcomeCode.VERIFIED_SUCCESS
+        elif isinstance(error, AccountMcpError):
+            outcome = _DEFINITE_MUTATION_FAILURES.get(str(error), OutcomeCode.AMBIGUOUS_RESULT)
+        else:
+            outcome = OutcomeCode.AMBIGUOUS_RESULT
+        if ticket is not None:
+            self._retry_broker.complete(ticket, outcome)
+        if outcome == OutcomeCode.AMBIGUOUS_RESULT:
+            self._connection_uncertain = True
+
     async def connect_account(self, platform: str, url: str, expected_revision: str, *,
                               extra_origins: tuple[str, ...] = (), timeout_seconds: int = 300) -> dict:
         """Request existing-account login; capture success is still unverified auth."""
@@ -195,16 +277,17 @@ class AccountMcpClient:
                 raise AccountMcpError("invalid_connection_timeout")
             args = {"url": url, "timeout_seconds": timeout_seconds,
                     "extra_allowed_domains": [origin.removeprefix("https://") for origin in extra_origins]}
+            ticket = self._reserve_mutation(platform)
             try:
                 data = await self._invoke("connect_account", args)
                 if (data.get("platform") != platform or "token" not in data or data["token"] is not None
                         or type(data.get("persistent")) is not bool):
                     raise AccountMcpError("invalid_connection_result")
                 self._authorize(platform, "connect_account", expected_revision, url, extra_origins)
-            except BaseException:
-                # Legacy tools cannot reconcile interrupted login capture safely.
-                self._connection_uncertain = True
+            except BaseException as exc:
+                self._finish_mutation(ticket, exc)
                 raise
+            self._finish_mutation(ticket)
             return _ok(platform=platform, persistent=data["persistent"],
                        authentication_verified=False, coverage="partial")
 
@@ -222,6 +305,7 @@ class AccountMcpClient:
                 raise AccountMcpError("session_limit_reached")
             arguments = {"platform": platform, "account": account.raw_account,
                          "url": url, "headless": headless}
+            ticket = self._reserve_mutation(platform)
             try:
                 result = await self._invoke("open_session", arguments)
                 session = result.get("session")
@@ -234,9 +318,10 @@ class AccountMcpClient:
                     raise AccountMcpError("invalid_session_result")
                 page = session.get("page")
                 self._verify_page(page, platform, expected_revision, "open_session", url)
-            except BaseException:
-                self._connection_uncertain = True
+            except BaseException as exc:
+                self._finish_mutation(ticket, exc)
                 raise
+            self._finish_mutation(ticket)
             alias = uuid.uuid4().hex
             self._sessions[alias] = _Session(platform, raw_session, expected_revision, url)
             return _ok(session_id=alias, platform=platform, authentication_verified=False,
@@ -364,7 +449,8 @@ class AccountMcpClient:
 
 @asynccontextmanager
 async def account_mcp_stdio(access: PlatformAccess, *, executable: Path,
-                           server_script: Path) -> AsyncIterator[AccountMcpClient]:
+                           server_script: Path, retry_broker: SessionRetryBroker | None = None
+                           ) -> AsyncIterator[AccountMcpClient]:
     """Start one stdio MCP transport from reviewed, trusted configuration.
 
     Called by integration code only after source/connection/hook review. Paths
@@ -384,7 +470,9 @@ async def account_mcp_stdio(access: PlatformAccess, *, executable: Path,
                 await session.initialize()
             except Exception:
                 raise AccountMcpError("account_mcp_transport_unavailable") from None
-            client = AccountMcpClient(access, session)
+            if retry_broker is None:
+                retry_broker = SessionRetryBroker(access.catalog_path.parent / "account_mcp_attempts.sqlite3")
+            client = AccountMcpClient(access, session, retry_broker=retry_broker)
             try:
                 yield client
             finally:

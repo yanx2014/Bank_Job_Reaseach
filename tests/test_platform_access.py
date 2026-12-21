@@ -64,7 +64,9 @@ class PlatformAccessTests(unittest.TestCase):
             "https://evil.example@www.linkedin.com/jobs",
             "http://www.linkedin.com/jobs",
             "https://www.linkedin.com:444/jobs",
-            "https://linkedin.com/jobs",
+            "https://linkedin.com.evil.example/jobs",
+            "https://otherlinkedin.com/jobs",
+            "https://www.linkedin.co.uk/jobs",
             "https://www.linkedin.com./jobs",
             "https://www.linkedin.com/jobs-other",
             "https://www.linkedin.com/jobs/../messages",
@@ -81,6 +83,53 @@ class PlatformAccessTests(unittest.TestCase):
                 self.assertFalse(self.authorize("linkedin", "session_navigate", url).allowed)
         self.assertTrue(matches_scope("https://www.linkedin.com/jobs/view/42",
                                       {"https://www.linkedin.com": ("/jobs",)}))
+
+    def test_derived_subdomain_inherits_only_parent_paths_and_operations(self):
+        for host in ("linkedin.com", "fr.linkedin.com", "jobs.fr.linkedin.com"):
+            self.assertTrue(self.authorize("linkedin", "session_navigate",
+                                           f"https://{host}/jobs/view/1").allowed)
+            self.assertFalse(self.authorize("linkedin", "session_navigate",
+                                            f"https://{host}/login").allowed)
+            self.assertTrue(self.authorize("linkedin", "connect_account",
+                                           f"https://{host}/login").allowed)
+        self.assertFalse(self.authorize("linkedin", "login_redirect",
+                                        "https://nested.accounts.google.com/o/oauth2/start").allowed)
+
+    def test_indeed_fr_derived_host_but_not_sibling_country_domain(self):
+        board = row("indeed", "Indeed", "https://www.indeed.com/jobs", "indeed",
+                    enabled="true", approval="approved", mcp_platform="indeed.com",
+                    auth_mode="preferred",
+                    search_scopes='{"https://www.indeed.com":["/jobs","/viewjob"]}',
+                    login_scopes='{"https://secure.indeed.com":["/auth"]}',
+                    sso_scopes="{}", auth_operations='["open_session","connect_account"]')
+        self.publish([board], ("indeed",))
+        self.assertTrue(self.authorize("indeed", "open_session",
+                                       "https://fr.indeed.com/jobs?q=engineer").allowed)
+        self.assertTrue(self.authorize("indeed", "open_session",
+                                       "https://uk.indeed.com/viewjob?jk=abc").allowed)
+        self.assertFalse(self.authorize("indeed", "open_session",
+                                        "https://www.indeed.co.uk/jobs").allowed)
+        self.assertFalse(self.authorize("indeed", "open_session",
+                                        "https://www.indeed.fr/jobs").allowed)
+        self.assertFalse(self.authorize("indeed", "connect_account",
+                                        "https://secure.indeed.co.uk/auth").allowed)
+
+    def test_external_exact_scope_and_public_suffix_do_not_expand(self):
+        data = dict(self.linkedin, search_scopes='{"https://www.linkedin.com":["/jobs"],'
+                                                  '"https://external.example":["/details"]}')
+        self.publish([data], ("linkedin",))
+        self.assertTrue(self.authorize("linkedin", "open_session",
+                                       "https://external.example/details/1").allowed)
+        for url in ("https://sub.external.example/details/1",
+                    "https://fr.linkedin.com/details/1"):
+            self.assertFalse(self.authorize("linkedin", "open_session", url).allowed)
+        data = dict(self.linkedin, mcp_platform="co.uk",
+                    search_scopes='{"https://owner.co.uk":["/jobs"]}')
+        self.publish([data], ("linkedin",))
+        self.assertTrue(self.authorize("linkedin", "open_session",
+                                       "https://owner.co.uk/jobs").allowed)
+        self.assertFalse(self.authorize("linkedin", "open_session",
+                                        "https://another.co.uk/jobs").allowed)
 
     def test_login_sso_scopes_are_separate(self):
         self.assertTrue(self.authorize("linkedin", "connect_account",
@@ -204,6 +253,8 @@ class PlatformAccessTests(unittest.TestCase):
         self.publish([workday], ("workday",))
         self.assertTrue(self.authorize("workday", "open_session",
                                        "https://example.myworkdayjobs.com/en-US/tenant-a/job/1").allowed)
+        self.assertFalse(self.authorize("workday", "open_session",
+                                        "https://other.example.myworkdayjobs.com/en-US/tenant-a/job/1").allowed)
         changed = dict(workday, login_scopes='{"https://another.myworkdayjobs.com":["/tenant-a"]}')
         self.publish([changed], ("workday",))
         self.assertFalse(self.authorize("workday", "list_accounts").allowed)

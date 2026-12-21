@@ -16,3 +16,5 @@ Use Markdown reports, actual execution logs and structured manifests as evidence
 
 
 When an approved source requires authentication, invoke the platform-authentication-agent contract and the conditional authentication skills in AGENTS.md. Require the authenticated-search client access contract and the current approved platform CSV. If unavailable, report partial coverage; never access the protected authentication storage directly.
+
+For an explicit authenticated observation, invoke the scoped client via the existing search CLI command observe-authenticated-target with one approved platform, market and optional planned target ID. If authentication is unavailable, the result must remain partial. Use the existing receipt contract to verify complete discovery; do not infer native filter coverage from the generic MCP page response.

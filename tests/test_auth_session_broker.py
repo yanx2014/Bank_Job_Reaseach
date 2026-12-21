@@ -153,6 +153,31 @@ class SessionRetryBrokerTests(unittest.TestCase):
         self.assertEqual(result.state, AttemptState.RECONCILE)
         self.assertFalse(self.reserve().may_dispatch)
 
+    def test_mutation_guard_persists_across_new_operation_and_restart(self):
+        first = self.broker.reserve_mutation(self.operation_id, self.scope)
+        self.assertTrue(first.may_dispatch)
+        self.broker.complete(first.ticket, OutcomeCode.COMMAND_TIMEOUT)
+        self.broker = self.reopen()
+        second = self.broker.reserve_mutation(uuid4().hex, self.scope)
+        self.assertFalse(second.may_dispatch)
+        self.assertEqual(second.ticket, first.ticket)
+        self.assertEqual(second.state, AttemptState.RECONCILE)
+        self.assertFalse(self.broker.reserve(uuid4().hex, self.scope).may_dispatch)
+
+    def test_mutation_guard_can_only_release_after_definitive_result(self):
+        first = self.broker.reserve_mutation(self.operation_id, self.scope)
+        self.broker.complete(first.ticket, OutcomeCode.COMMAND_TIMEOUT)
+        self.broker.reconcile(first.ticket, ReconciliationCode.UNKNOWN)
+        self.assertFalse(self.broker.reserve_mutation(uuid4().hex, self.scope).may_dispatch)
+        result = self.broker.reconcile(first.ticket, ReconciliationCode.VERIFIED_NOT_EXECUTED)
+        self.assertEqual(result.state, AttemptState.TERMINAL)
+        self.assertFalse(self.broker.reserve_mutation(self.operation_id, self.scope).may_dispatch)
+        second = self.broker.reserve_mutation(uuid4().hex, self.scope)
+        self.assertTrue(second.may_dispatch)
+        result = self.broker.complete(second.ticket, OutcomeCode.USER_CANCELLED)
+        self.assertEqual(result.state, AttemptState.TERMINAL)
+        self.assertTrue(self.broker.reserve_mutation(uuid4().hex, self.scope).may_dispatch)
+
     def test_retry_after_is_honored_and_excessive_cooldown_stops(self):
         first = self.reserve().ticket
         result = self.broker.complete(first, OutcomeCode.RATE_LIMITED_NO_EFFECT, retry_after=120)

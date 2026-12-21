@@ -8,7 +8,7 @@ The approved specification is tracked under issue #10 and private plan history. 
 .\.venv\Scripts\python.exe -m ats_automation.search.platform_access --root . linkedin list_accounts
 ```
 
-Legacy CSV rows permit public search and lack explicit authenticated access scope. Authorization fields are mcp_platform, auth_mode, search_scopes, login_scopes, sso_scopes, and auth_operations. Scope maps bind exact HTTPS origins to explicit path prefixes. To prepare reviewed authorization fields, use the proposal command with a JSON policy file containing the six fields. Run the existing board approval command only after explicit user approval. A proposal does not activate authentication.
+Legacy CSV rows permit public search and lack explicit authenticated access scope. Authorization fields are mcp_platform, auth_mode, search_scopes, login_scopes, sso_scopes, and auth_operations. Scope maps bind HTTPS origins to operation-specific path prefixes. Derived hosts within the same reviewed approved platform parent domain inherit those paths without per-link approval. Separate registered domains and SSO origins require explicit policy authority. To prepare reviewed authorization fields, use the proposal command with a JSON policy file containing the six fields. Run the existing board approval command only after explicit user approval. A proposal does not activate authentication.
 
 ```powershell
 .\.venv\Scripts\python.exe -m ats_automation.search.platform_access --root . linkedin propose-auth --policy <reviewed-policy.json>
@@ -26,6 +26,8 @@ The native project hook denies direct raw account-server calls. Use the reviewed
 ## Live use and search coverage
 
 Validate existing MCP registration or an approved connection to the unchanged server. The external tool may require hands-on account authentication. Use provider-specific approved login/search scopes, user login where required, an owned session, bounded retries and safe cleanup. Do not retry an uncertain operation until the result is reconciled. Preserve user cancellation and MFA/CAPTCHA/terms handoff. No new account registration.
+
+For bounded existing-account observations use `python -m ats_automation.search.cli observe-authenticated-target linkedin --market US` (or `indeed`). The command uses an existing unambiguous account only, closes its scoped browser, and reports missing inventory/selection explicitly. It does not initiate a login. `--target-id` can scope the probe to a planned search target. Each explicit account inventory read has at most three total attempts, including the first; ambiguous login/session-open outcomes remain durably blocked until reconciled.
 
 Existing MCP page reads return general text and lack typed search filters, result enumeration, pagination/expansion and verified completeness. Treat that access as partial unless the approved existing browser or source-receipt workflow independently proves the exact search scope and full description. Do not claim authenticated identity from a successful session-open response alone. Search remains read-only. Report unavailable providers, native hook acceptance and actual source coverage separately from synthetic tests.
 

@@ -137,6 +137,13 @@ class SessionRetryBroker:
                     PRIMARY KEY (operation_id, attempt_number)
                 )
             """)
+            db.execute("""
+                CREATE TABLE IF NOT EXISTS auth_mutation_guards (
+                    scope_digest TEXT PRIMARY KEY,
+                    operation_id TEXT NOT NULL REFERENCES auth_operations(operation_id),
+                    attempt_id TEXT NOT NULL REFERENCES auth_attempts(attempt_id)
+                )
+            """)
 
     @contextmanager
     def _transaction(self):
@@ -192,6 +199,12 @@ class SessionRetryBroker:
     def reserve(self, operation_id: str, scope_digest: str) -> AttemptDecision:
         with self._transaction() as db:
             row = self._latest(db, operation_id, scope_digest)
+            guarded = db.execute(
+                "SELECT operation_id FROM auth_mutation_guards WHERE scope_digest=?", (scope_digest,)
+            ).fetchone()
+            if guarded is not None:
+                return self._decision(self._latest(db, guarded["operation_id"], scope_digest),
+                                      scope_digest)
             now = self.clock()
             if row is None:
                 db.execute("INSERT INTO auth_operations VALUES (?, ?)", (operation_id, scope_digest))
@@ -214,6 +227,51 @@ class SessionRetryBroker:
             return self._decision(
                 self._latest(db, operation_id, scope_digest), scope_digest, may_dispatch=True
             )
+
+    def reserve_mutation(self, operation_id: str, scope_digest: str) -> AttemptDecision:
+        """Reserve one guarded mutation in a scope until a definitive outcome.
+
+        This intentionally has no automatic retry path. A new opaque operation ID
+        cannot bypass an unresolved guard, including after process restart. The
+        caller may derive a coarse resource scope (e.g. platform) to serialize
+        operations when the legacy transport cannot correlate effects reliably.
+        """
+        with self._transaction() as db:
+            self._validate_scope(operation_id, scope_digest)
+            guarded = db.execute(
+                "SELECT operation_id FROM auth_mutation_guards WHERE scope_digest=?",
+                (scope_digest,),
+            ).fetchone()
+            if guarded is not None:
+                row = self._latest(db, guarded["operation_id"], scope_digest)
+                return self._decision(row, scope_digest)
+            existing = self._latest(db, operation_id, scope_digest)
+            if existing is not None:
+                return self._decision(existing, scope_digest)
+            now = self.clock()
+            attempt_id = uuid.uuid4().hex
+            db.execute("INSERT INTO auth_operations VALUES (?, ?)", (operation_id, scope_digest))
+            db.execute(
+                """INSERT INTO auth_attempts
+                   (operation_id, attempt_number, attempt_id, state, reserved_at, updated_at)
+                   VALUES (?, 1, ?, ?, ?, ?)""",
+                (operation_id, attempt_id, AttemptState.RESERVED, now, now),
+            )
+            db.execute("INSERT INTO auth_mutation_guards VALUES (?, ?, ?)",
+                       (scope_digest, operation_id, attempt_id))
+            return self._decision(self._latest(db, operation_id, scope_digest), scope_digest,
+                                  may_dispatch=True)
+
+    def _release_mutation(self, db, ticket: AttemptTicket, state: AttemptState) -> None:
+        # A guard is released only as part of the same durable transaction as a
+        # definite outcome. Pending and uncertain attempts retain the guard.
+        if state in {AttemptState.SUCCEEDED, AttemptState.TERMINAL, AttemptState.EXHAUSTED}:
+            db.execute("DELETE FROM auth_mutation_guards WHERE attempt_id=?", (ticket.attempt_id,))
+
+    @staticmethod
+    def _guarded(db, ticket: AttemptTicket) -> bool:
+        return db.execute("SELECT 1 FROM auth_mutation_guards WHERE attempt_id=?",
+                          (ticket.attempt_id,)).fetchone() is not None
 
     def _attempt(self, db, ticket: AttemptTicket):
         latest = self._latest(db, ticket.operation_id, ticket.scope_digest)
@@ -263,7 +321,11 @@ class SessionRetryBroker:
             now = self.clock()
             retry_at = None
             if outcome in self._TRANSIENT:
-                state, retry_at = self._retry_state(ticket.attempt_number, now, retry_after)
+                if self._guarded(db, ticket):
+                    self._retry_delay(retry_after)
+                    state = AttemptState.TERMINAL
+                else:
+                    state, retry_at = self._retry_state(ticket.attempt_number, now, retry_after)
             elif outcome == OutcomeCode.VERIFIED_SUCCESS:
                 state = AttemptState.SUCCEEDED
             elif outcome in self._AMBIGUOUS:
@@ -274,6 +336,7 @@ class SessionRetryBroker:
                 """UPDATE auth_attempts SET state=?, outcome=?, updated_at=?, retry_at=?
                    WHERE attempt_id=?""", (state, outcome, now, retry_at, ticket.attempt_id),
             )
+            self._release_mutation(db, ticket, state)
             return self._decision(self._latest(db, ticket.operation_id, ticket.scope_digest),
                                   ticket.scope_digest)
 
@@ -303,7 +366,11 @@ class SessionRetryBroker:
             if result == ReconciliationCode.VERIFIED_SUCCESS:
                 state = AttemptState.SUCCEEDED
             elif result == ReconciliationCode.VERIFIED_NOT_EXECUTED:
-                state, retry_at = self._retry_state(ticket.attempt_number, now, retry_after)
+                if self._guarded(db, ticket):
+                    self._retry_delay(retry_after)
+                    state = AttemptState.TERMINAL
+                else:
+                    state, retry_at = self._retry_state(ticket.attempt_number, now, retry_after)
             elif result == ReconciliationCode.VERIFIED_TERMINAL_FAILURE:
                 state = AttemptState.TERMINAL
             else:
@@ -312,5 +379,6 @@ class SessionRetryBroker:
                 """UPDATE auth_attempts SET state=?, reconciliation=?, updated_at=?, retry_at=?
                    WHERE attempt_id=?""", (state, result, now, retry_at, ticket.attempt_id),
             )
+            self._release_mutation(db, ticket, state)
             return self._decision(self._latest(db, ticket.operation_id, ticket.scope_digest),
                                   ticket.scope_digest)
