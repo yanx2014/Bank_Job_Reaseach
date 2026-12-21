@@ -1,0 +1,6 @@
+---
+name: search-tracked-companies
+description: Search explicitly approved tracked company career sites asynchronously by priority, count, names, or all, and resume a prior company search run.
+---
+# Search tracked companies
+Read AGENTS.md and docs/JOB_SEARCH_RUNBOOK.md in the canonical project. Run `python -m ats_automation.search.cli tracked --count 100`, pass names or `--all` for explicitly requested scope; use `--background` for a durable run ID. Approve AI proposals only after user approval. Report outcomes and trace/manifest links; use status/resume for partial runs. The shared engine invokes the analyst and mandatory hook.

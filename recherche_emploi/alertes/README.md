@@ -1,5 +1,7 @@
 # Alertes offres emploi — Yann
 
+> Référence de la veille bancaire historique. Pour la recherche active IA, appliquer les [critères actuels](../config/linkedin_search_criteria.yaml) (0 à 1 an d’expérience obligatoire au maximum).
+
 **Règles dédiées du 18 septembre 2026.** Ce dossier gouverne la veille d'offres, indépendamment de la campagne de contacts. Il remplace, pour cette veille seulement, les anciens mots-clés et critères contradictoires. Les plafonds d'emails, listes de prospects et échéances de septembre de la campagne ne s'appliquent pas ici.
 
 ## Deux entrées, une seule liste

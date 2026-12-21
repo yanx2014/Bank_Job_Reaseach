@@ -1,0 +1,306 @@
+{
+  "type": "object",
+  "properties": {
+    "active": {
+      "type": "boolean"
+    },
+    "posting_date": {
+      "type": "string"
+    },
+    "role_family": {
+      "type": "string"
+    },
+    "contract_type": {
+      "type": "string"
+    },
+    "employer_headquarters_country": {
+      "type": "string"
+    },
+    "employer_global_employee_count": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "employer_employee_band": {
+      "type": "string"
+    },
+    "legal_entity": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string"
+    },
+    "market": {
+      "type": "string"
+    },
+    "work_arrangement": {
+      "type": "string"
+    },
+    "work_country": {
+      "type": "string"
+    },
+    "mandatory_experience_years": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "verified_relevant_experience_years": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "salary_disclosure": {
+      "type": "string",
+      "enum": [
+        "disclosed",
+        "not_disclosed",
+        "unknown"
+      ]
+    },
+    "salary_base_annual_max": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "salary_currency": {
+      "type": "string"
+    },
+    "salary_conversion_rate": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "salary_conversion_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "required_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "language_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "language": {
+            "type": "string"
+          },
+          "mandatory": {
+            "type": "boolean"
+          },
+          "minimum_level": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "language",
+          "mandatory",
+          "minimum_level"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "indispensable_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "mandatory": {
+            "type": "boolean"
+          },
+          "candidate_meets": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "mandatory",
+          "candidate_meets"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "posting_language": {
+      "type": "string",
+      "enum": ["en", "fr", "unknown"]
+    },
+    "sponsorship_available": {
+      "type": "string",
+      "enum": [
+        "available",
+        "not_available",
+        "not_stated",
+        "unknown"
+      ]
+    },
+    "fit": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "type": "string"
+        },
+        "posting_date": {
+          "type": "string"
+        },
+        "role_family": {
+          "type": "string"
+        },
+        "contract_type": {
+          "type": "string"
+        },
+        "employer_headquarters_country": {
+          "type": "string"
+        },
+        "employer_global_employee_count": {
+          "type": "string"
+        },
+        "employer_employee_band": {
+          "type": "string"
+        },
+        "legal_entity": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "market": {
+          "type": "string"
+        },
+        "work_arrangement": {
+          "type": "string"
+        },
+        "work_country": {
+          "type": "string"
+        },
+        "mandatory_experience_years": {
+          "type": "string"
+        },
+        "verified_relevant_experience_years": {
+          "type": "string"
+        },
+        "salary_disclosure": {
+          "type": "string"
+        },
+        "salary_base_annual_max": {
+          "type": "string"
+        },
+        "salary_currency": {
+          "type": "string"
+        },
+        "salary_conversion_rate": {
+          "type": "string"
+        },
+        "salary_conversion_evidence": {
+          "type": "string"
+        },
+        "required_skills": {
+          "type": ["string", "array"],
+          "items": {"type": "string"}
+        },
+        "language_requirements": {
+          "type": ["string", "array"],
+          "items": {"type": "string"}
+        },
+        "indispensable_requirements": {
+          "type": ["string", "array"],
+          "items": {"type": "string"}
+        },
+        "posting_language": {
+          "type": "string"
+        },
+        "sponsorship_available": {
+          "type": "string"
+        },
+        "fit": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "active",
+        "posting_date",
+        "role_family",
+        "contract_type",
+        "employer_headquarters_country",
+        "employer_global_employee_count",
+        "employer_employee_band",
+        "legal_entity",
+        "city",
+        "region",
+        "market",
+        "work_arrangement",
+        "work_country",
+        "mandatory_experience_years",
+        "verified_relevant_experience_years",
+        "salary_disclosure",
+        "salary_base_annual_max",
+        "salary_currency",
+        "salary_conversion_rate",
+        "salary_conversion_evidence",
+        "required_skills",
+        "language_requirements",
+        "indispensable_requirements",
+        "posting_language",
+        "sponsorship_available",
+        "fit"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "active",
+    "posting_date",
+    "role_family",
+    "contract_type",
+    "employer_headquarters_country",
+    "employer_global_employee_count",
+    "employer_employee_band",
+    "legal_entity",
+    "city",
+    "region",
+    "market",
+    "work_arrangement",
+    "work_country",
+    "mandatory_experience_years",
+    "verified_relevant_experience_years",
+    "salary_disclosure",
+    "salary_base_annual_max",
+    "salary_currency",
+    "salary_conversion_rate",
+    "salary_conversion_evidence",
+    "required_skills",
+    "language_requirements",
+    "indispensable_requirements",
+    "posting_language",
+    "sponsorship_available",
+    "fit",
+    "evidence"
+  ],
+  "additionalProperties": false
+}

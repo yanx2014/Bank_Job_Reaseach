@@ -26,3 +26,7 @@ Classify before editing, raise the risk level when scope changes, resolve blocke
 ## Retrieval
 
 Use README and the handbook to locate current requirements and interfaces. Search GitHub issues and PRs by change ID or keyword. For code history use `git log -- <path>`, `git blame <path>`, `git show <sha>` and `git log --all --grep=<issue>`. For previous releases use `git tag --list` and `git show <tag>`. Keep decisions linked from the index and their originating issue. Restore in an isolated checkout first. For runtime state use the documented private backup procedure.
+
+## Approved Plan-mode records
+
+Maintain project-scoped plan files and approval revisions under `runtime/private/plan_history/`. Use `docs/plans/` for public-safe summaries and artifact manifests linked to issue, commit, PR and release evidence. Capture actual changes and verification outcomes. Temporary visual evidence expires after 24 hours on the next project run; preserve durable capture metadata and test results.

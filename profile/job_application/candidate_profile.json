@@ -230,13 +230,14 @@
       "qualification": "Read exact permit/notification wording."
     },
     "United Kingdom": {
-      "authorized": false,
-      "sponsorship_required": true
+      "authorized": true,
+      "sponsorship_required": true,
+      "qualification": "User-confirmed status; verify exact visa or unrestricted-authorization question independently."
     },
     "United States": {
-      "authorized": null,
-      "sponsorship_required": null,
-      "qualification": "Ask for exact form wording and current immigration status."
+      "authorized": true,
+      "sponsorship_required": true,
+      "qualification": "User-confirmed status; verify exact visa or unrestricted-authorization question independently."
     }
   },
   "documents": {
@@ -508,9 +509,9 @@
     ],
     "countries": [
       "US",
-      "FR"
+      "FR",
+      "GB"
     ],
-    "france_employers": "American technology companies",
     "work_arrangements": [
       "remote",
       "hybrid",
@@ -518,16 +519,44 @@
     ],
     "relocation": [
       "FR",
-      "US"
+      "US",
+      "GB"
     ],
     "experience_years": {
       "minimum": 0,
-      "maximum": 3
+      "maximum": 1
     },
+    "experience_range_basis": "minimum",
     "employment_type": "full_time",
-    "minimum_annual_base_salary_usd": 120000,
-    "salary_unknown": "salary_to_verify",
-    "maximum_posting_age_days": 30
+    "salary_unknown": "pass",
+    "salary_range_basis": "maximum",
+    "maximum_posting_age_days": 30,
+    "employer_headquarters_country": "US",
+    "minimum_global_employees_by_market": {
+      "US": 0,
+      "FR": 1000,
+      "GB": 1000
+    },
+    "remote_us_employer_work_locations": [
+      "US",
+      "FR"
+    ],
+    "minimum_annual_base_salary_by_market": {
+      "US": {
+        "amount": 120000,
+        "currency": "USD"
+      },
+      "FR": {
+        "amount": 48000,
+        "currency": "EUR"
+      },
+      "GB": {
+        "amount": 48000,
+        "currency": "GBP"
+      }
+    },
+    "max_confirmed_applications_per_legal_entity_city": 2,
+    "sponsorship_not_stated": "pass"
   },
   "projects": [
     {

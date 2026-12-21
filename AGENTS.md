@@ -80,3 +80,26 @@ report the conflict. Never silently choose a convenient interpretation.
 - Add a regression test for every corrected failure mode.
 - Keep safe audit records free of secret values and sensitive URLs.
 - Preserve historical records and acceptance reports; do not delete or archive them without an approved reviewed scope.
+
+
+## Project-scoped plans and naming
+
+- Store every Plan-mode draft and approved plan for this repository in the canonical AI_Application checkout, under `runtime/private/plan_history/<plan_id>/`. The project-local Markdown file is the authoritative planning document. Do not use a user-wide plan store as the canonical source.
+- Give every plan an explicit descriptive title in English unless requested otherwise. Use a stable plan ID with format `YYYY-MM-DD-<descriptive-kebab-case-topic>-<short-unique-id>` and the filename `PLAN_<plan_id>.md`. Store the plan title, ID, state, scope, baseline and approval revision in the document. Maintain supporting documents beside it.
+- Update the existing project-local draft while planning. Record explicit approval and freeze the approved revision; archive amendments with their own revision and approval evidence. Keep public-safe plan summaries and artifact manifests under `docs/plans/<plan_id>/` and link them from `docs/plans/README.md`. Full plans and private evidence remain in the ignored runtime area.
+- On completion, record created, modified, deleted and renamed artifacts, actual QA results, commits/PRs, release and recovery references. Preserve the existing risk-based engineering workflow and private backup strategy. Once the planned `record-approved-plan` skill is implemented and accepted, register its conditional invocation link in this file.
+
+## Search skill invocation
+
+At each project coding request, execute `python scripts/cleanup_visual_evidence.py --repo <canonical-project-root>` if a trusted native run-start hook did not execute. Search CLI entry points invoke the same deterministic cleanup. Report limitations if the native hook is not active.
+
+| Request or workflow condition | Skill |
+| --- | --- |
+| Search one to three chosen company career websites | [search-company](skills/search-company/SKILL.md) |
+| Search or resume tracked companies by priority, count, names or all | [search-tracked-companies](skills/search-tracked-companies/SKILL.md) |
+| Search approved job platforms | [search-job-platforms](skills/search-job-platforms/SKILL.md) |
+| Validate or refresh company or job-board links | [check-search-source-links](skills/check-search-source-links/SKILL.md) |
+
+Gmail job-alert discovery is deferred from the current search plan.
+
+Use the shared deterministic engine. Every distinct surviving offer invokes the [Job Offer Analyst](skills/search-common/references/job-offer-analyst.md) contract; the qualification hook controls promotion. Rotate sessions after ten analyses and preserve traces. The search-only workflow must be read-only externally; low LinkedIn fit is rejected locally. Keep source sessions and evidence private, report incomplete coverage and verify approved provider access before claiming live acceptance.

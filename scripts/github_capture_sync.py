@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import re
+import os
 import subprocess
 import tempfile
 from contextlib import contextmanager
@@ -51,7 +52,7 @@ class GitHubCaptureSynchronizer:
         branch = str(config["branch"])
         if branch == "current":
             result = subprocess.run(["git", "branch", "--show-current"], cwd=root,
-                                    capture_output=True, text=True, check=True)
+                                    capture_output=True, text=True, check=True, env=dict(os.environ))
             branch = result.stdout.strip()
             if not branch:
                 raise GitHubSyncError("github_sync_detached_head")
@@ -76,6 +77,7 @@ class GitHubCaptureSynchronizer:
         result = subprocess.run(
             ["git", *args],
             cwd=self.root,
+            env=dict(os.environ),
             capture_output=True,
             text=True,
             encoding="utf-8",

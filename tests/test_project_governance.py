@@ -109,6 +109,40 @@ class GovernanceTests(unittest.TestCase):
             self.assertEqual(recovered.execute("SELECT label,status FROM campaign_authorizations").fetchone(),
                              ("wal committed", "revoked"))
 
+    def test_search_and_plan_history_backup_excludes_media(self):
+        from ats_automation.search.store import SearchStore
+
+        search = self.runtime / "private/search"
+        plan = self.runtime / "private/plan_history/2026-12-20-test-plan-123"
+        visual = self.runtime / "private/verification/visual/test-run/screenshots"
+        search.mkdir(parents=True)
+        plan.mkdir(parents=True)
+        visual.mkdir(parents=True)
+        store = SearchStore(search / "search.sqlite3")
+        run = store.create_run({"source": "fixture"}, [{"id": "fixture"}])
+        (search / "tracked_companies.csv").write_text("id\nfixture\n", encoding="utf-8")
+        (search / "tracked_companies.approvals.json").write_text("{}", encoding="utf-8")
+        (search / "approved_job_boards.approvals.json").write_text("{}", encoding="utf-8")
+        (search / "browser_selectors.json").write_text("{}", encoding="utf-8")
+        with closing(sqlite3.connect(search / "search.sqlite3")) as connection, connection:
+            connection.execute("INSERT INTO run_leases VALUES (?, ?, ?)", (run, "fixture", "2030-01-01"))
+        (plan / "approval.json").write_text('{"fixture":true}', encoding="utf-8")
+        (plan / "visual-evidence-test-run.json").write_text("{}", encoding="utf-8")
+        (visual / "proof.png").write_bytes(b"not-backed-up")
+        backup(self.runtime, self.output, "test-ref", self.password)
+        destination = self.root / "search-recovery"
+        restore(self.output, destination, self.password)
+        recovered = destination / "quarantine"
+        with closing(sqlite3.connect(recovered / "private/search/search.sqlite3")) as connection:
+            self.assertEqual(connection.execute("SELECT id FROM runs").fetchone()[0], run)
+            self.assertEqual(connection.execute("SELECT COUNT(*) FROM run_leases").fetchone()[0], 0)
+        self.assertTrue((recovered / "private/search/tracked_companies.csv").is_file())
+        for name in ("tracked_companies.approvals.json", "approved_job_boards.approvals.json", "browser_selectors.json"):
+            self.assertTrue((recovered / "private/search" / name).is_file())
+        self.assertTrue((recovered / "private/plan_history/2026-12-20-test-plan-123/approval.json").is_file())
+        self.assertTrue((recovered / "private/plan_history/2026-12-20-test-plan-123/visual-evidence-test-run.json").is_file())
+        self.assertFalse((recovered / "private/verification").exists())
+
     def test_invalid_archive_paths(self):
         for name in ("../escape.json", "private/capture_outbox/receipt-x\\..\\escape.json",
                      "private/capture_outbox/receipt-x:ads.json", "private/browser-profile/cookies.json"):

@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Visual evidence manifest",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "plan_id": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "commit": {
+      "type": "string"
+    },
+    "finalized": {
+      "type": "boolean"
+    },
+    "captures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "capture_id",
+          "path",
+          "kind",
+          "scenario",
+          "test_id",
+          "outcome",
+          "coverage",
+          "created_at",
+          "expires_at",
+          "sha256",
+          "status"
+        ],
+        "properties": {
+          "capture_id": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "screenshot",
+              "video"
+            ]
+          },
+          "scenario": {
+            "type": "string"
+          },
+          "test_id": {
+            "type": "string"
+          },
+          "outcome": {
+            "type": "string"
+          },
+          "coverage": {
+            "enum": [
+              "fixture",
+              "mock",
+              "live"
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "status": {
+            "enum": [
+              "available",
+              "expired"
+            ]
+          }
+        }
+      }
+    },
+    "audit": {
+      "type": "array"
+    },
+    "presentation": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "plan_id",
+    "run_id",
+    "commit",
+    "finalized",
+    "captures",
+    "audit"
+  ],
+  "additionalProperties": true
+}

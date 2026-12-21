@@ -10,13 +10,32 @@
   "posting_date": "2026-09-22",
   "contract_type": "full_time",
   "description": "Permanent analyst role using Python and SQL.",
-  "required_skills": ["Python", "SQL", "Excel"],
+  "required_skills": [
+    "Python",
+    "SQL",
+    "Excel"
+  ],
   "posting_language": "English",
   "mandatory_experience_years": null,
   "verified_relevant_experience_years": null,
   "language_requirements": [
-    {"language": "English", "mandatory": true, "minimum_level": "B2"}
+    {
+      "language": "English",
+      "mandatory": true,
+      "minimum_level": "B2"
+    }
   ],
   "indispensable_requirements": [],
-  "sponsorship_available": "unknown"
+  "sponsorship_available": "not_stated",
+  "salary_disclosure": "not_disclosed",
+  "employer_headquarters_country": "US",
+  "employer_global_employee_count": 3000,
+  "employer_evidence": [
+    "https://example.test/company/about"
+  ],
+  "work_arrangement": "hybrid",
+  "work_country": "FR",
+  "work_location_evidence": [
+    "https://jobs.example.test/apply/example-001"
+  ]
 }

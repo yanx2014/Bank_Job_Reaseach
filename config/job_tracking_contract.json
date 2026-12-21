@@ -71,6 +71,12 @@
         "source_platform": [
           "linkedin",
           "company_site",
+          "indeed",
+          "greenhouse",
+          "lever",
+          "ashby",
+          "workday",
+          "gmail_alerts",
           "recruiter",
           "referral",
           "other"
@@ -447,6 +453,9 @@
           "linkedin_classic"
         ],
         "target_market": [
+          "United States",
+          "France",
+          "United Kingdom",
           "New York",
           "London",
           "Switzerland",

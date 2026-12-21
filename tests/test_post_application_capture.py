@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 import subprocess
 import tempfile
 import unittest
@@ -109,7 +110,7 @@ class PostApplicationCaptureTests(unittest.TestCase):
     def _prepare_isolated_git(self):
         def git(root, *args):
             return subprocess.run(["git", *args], cwd=root, capture_output=True,
-                                  text=True, check=True).stdout.strip()
+                                  text=True, check=True, env=dict(os.environ)).stdout.strip()
         remote = Path(self.directory.name) / "remote.git"
         git(self.root, "init", "--bare", str(remote))
         git(self.root, "init", "-b", "main")
@@ -244,6 +245,7 @@ class PostApplicationCaptureTests(unittest.TestCase):
         result = subprocess.run(
             ["git", "ls-files", "*.csv"],
             cwd=job_tracking.REPO_ROOT,
+            env=dict(os.environ),
             check=True,
             capture_output=True,
             text=True,

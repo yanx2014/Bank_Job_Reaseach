@@ -18,6 +18,10 @@ class CampaignAuthorizationError(RuntimeError):
 
 _COUNTRY_ALIASES = {
     "france": "France",
+    "fr": "France",
+    "gb": "United Kingdom",
+    "royaume-uni": "United Kingdom",
+    "britain": "United Kingdom",
     "uk": "United Kingdom",
     "united kingdom": "United Kingdom",
     "great britain": "United Kingdom",

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Approved plan change manifest",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "plan_id": {
+      "type": "string"
+    },
+    "state": {
+      "enum": [
+        "PARTIAL",
+        "FAILED",
+        "IMPLEMENTED",
+        "ACCEPTED"
+      ]
+    },
+    "baseline": {
+      "type": "string"
+    },
+    "tested_ref": {
+      "type": "string"
+    },
+    "acceptance_sha256": {
+      "type": "string"
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "operation",
+          "type"
+        ],
+        "properties": {
+          "operation": {
+            "enum": [
+              "created",
+              "modified",
+              "deleted",
+              "renamed"
+            ]
+          },
+          "type": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "change_ref": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "plan_id",
+    "state",
+    "baseline",
+    "tested_ref",
+    "acceptance_sha256",
+    "artifacts"
+  ],
+  "additionalProperties": true
+}

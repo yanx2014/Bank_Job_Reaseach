@@ -1,0 +1,1954 @@
+{
+  "schema_version": 1,
+  "plan_id": "2026-12-20-job-search-algorithm-2a8dc6c3",
+  "state": "PARTIAL",
+  "baseline": "7ec931911148a74a8e2c74adb648448650cb29d8",
+  "tested_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+  "artifacts": [
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": ".codex/hooks.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": ".github/workflows/ats-automation-ci.yml",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "AGENTS.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "README.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "config/JOB_QUALIFICATION_POLICY.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "config/eligibility_policy.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "config/job_tracking_contract.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "config/search_elimination_rules.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "config/search_runtime.example.toml",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "docs/ENGINEERING_WORKFLOW.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "docs/JOB_SEARCH_ACCEPTANCE.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "docs/JOB_SEARCH_ARCHITECTURE.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "docs/JOB_SEARCH_RUNBOOK.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "docs/JOB_SEARCH_STRATEGY.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "docs/JOB_TRACKING_COLLECTION_RULES.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "docs/LOCAL_PRODUCTION.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "docs/README.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "docs/decisions/0004-search-engine-and-criteria.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "docs/decisions/README.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "docs/plans/2026-12-20-job-search-algorithm-2a8dc6c3/artifacts.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "docs/plans/2026-12-20-job-search-algorithm-2a8dc6c3/summary.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "docs/plans/README.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "examples/job_preflight.example.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "profile/APPLICATION_KNOWLEDGE_BASE.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "profile/job_application/candidate_profile.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "profile/job_application/project_story_catalog.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "pyproject.toml",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "recherche_emploi/README.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "recherche_emploi/config/job_search_keywords.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "recherche_emploi/config/linkedin_search_criteria.yaml",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "recherche_emploi/regles/REGLES_CANDIDATURES.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "recherche_emploi/regles/REGLES_LINKEDIN_INTERNATIONAL.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "schemas/candidate_skill_inventory.schema.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "schemas/job_preflight.schema.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "schemas/plan_change_manifest.schema.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "schemas/search_offer_checklist.schema.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "schemas/search_request.schema.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "schemas/search_run.schema.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "schemas/search_source_catalog.schema.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "schemas/search_trace.schema.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "schemas/visual_evidence_manifest.schema.json",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "scripts/cleanup_visual_evidence.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "scripts/codex_search_start.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "scripts/github_capture_sync.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "scripts/job_search_policy.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "scripts/plan_history.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "scripts/private_backup.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "skills/check-search-source-links/SKILL.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "skills/search-common/references/job-offer-analyst.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "skills/search-company/SKILL.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "skills/search-job-platforms/SKILL.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "skills/search-tracked-companies/SKILL.md",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "src/ats_automation/eligibility.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/__init__.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/__init__.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/ashby.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/base.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/company_site.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/gmail_alerts.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/greenhouse.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/indeed.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/lever.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/linkedin.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/playwright_port.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/source_receipt.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/adapters/workday.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/agent_runtime.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/catalog.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/checklist.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/cli.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/concurrency.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/discovery.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/engine.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/health.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/identity.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/prefilter.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/query_plan.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/rule_learning.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/rule_promotion.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/skills_inventory.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/store.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "src/ats_automation/search/visual_evidence.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/search_visual_smoke.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "tests/test_candidate_update.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "tests/test_eligibility.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "tests/test_github_capture_sync.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_gmail_receipt.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_plan_history.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "tests/test_post_application_capture.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "repository_file",
+      "path": "tests/test_project_governance.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_search_adapters.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_search_adaptive_engine.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_search_checklist.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_search_concurrency.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_search_e2e.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_search_health.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_search_query_plan.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_search_rule_learning.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_search_rule_promotion.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_search_skills_inventory.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_search_source_receipt.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_visual_evidence.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "created",
+      "type": "repository_file",
+      "path": "tests/test_visual_evidence_cleanup.py",
+      "change_ref": "abad7942ce604a2deebaecaa55bf622dc4994725",
+      "reason": "Approved implementation diff",
+      "review_relevance": true,
+      "evidence": "Git name-status diff"
+    },
+    {
+      "operation": "modified",
+      "type": "private_or_external",
+      "reference": "a5582b33c88222c1",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "uncommitted",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "modified",
+      "type": "private_or_external",
+      "reference": "c74fd36350324d36",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "uncommitted",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "modified",
+      "type": "private_or_external",
+      "reference": "43c0b20a6070f96a",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "uncommitted",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "ba66e6dc41057809",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "1efc09fce9fa4440",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "59ee4f8470cbf638",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "9d2cd0ae0f9cc083",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "00d9ecb5053971b2",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "212eeb157d9475ee",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "900af62a08d8ead4",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "0981c7f036824bd8",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "4195dfed17b1c7c1",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "d16df4fc25e708c5",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "39a90380ee620600",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "074bb8447ccffe61",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "d845832a675bb82f",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "12d3c9b64642782c",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "6ab1878a2412766b",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "b25655c7a0e6239a",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "3e789e6659561385",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "c9c1e21355d0c3ba",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "1572947debdbb9ea",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "2d369ceac29a8ca5",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "66b20921061f6dd5",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "2d487c812e781b72",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "94f65db2e4a46d54",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "c683832a822fe30c",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "0c0621aeef573626",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "50e31d35c19f6031",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "78bc36ae45d8ebab",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "5e1ec770f531eab3",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "06a40155769997a9",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "448e1eca79707375",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "e4f5fc7fa8c4e21b",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "e95439c9dcaf2060",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "a74acf1af70266d6",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "495e451668b8f9a6",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "b29f9c2d1807f2ef",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "74689e7fb98881ce",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "f7577d4201c6de0b",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "da8d0d0cef4e2280",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "89b9e60cc59ebfd6",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "20897eca4a46aa4d",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "10cd76dd34ea9a1e",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "23154ddfc2110f94",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "7b12720dbecb66e9",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "45c6c9055c542e7b",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "b41494aa6f70a8bf",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "05509a7",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "7b7c85c39f6671d2",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "c26792646cb121f8",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "7ab67f59fe1ee9a9",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "d27b1b77bfbf8a5d",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "2e253dcf423ca87e",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "67c163380c039720",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "cdc6e983d807780b",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "d4327b6fd775ddef",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "1c8fdf87329cb558",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "c0c277c6363caee9",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "81d2efc890987738",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "9922def2b3dd1171",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "b9e39be4966c4b88",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "ef76c5b41e450d34",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "ebef88d1655e47c5",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "b899e6a165676cb7",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "04bda277e6353ba3",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "99ef60990fb682fe",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a6e9258",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "e23270d4b7fe5d90",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "54940eae5b8b2163",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "21a01315874c451d",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "d078146794d58dab",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "d5f0886ef1a6a603",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "74e6bba87f9afaa7",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "98eb434bd1ce8cfb",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "77dde2d1dea33846",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "73e307cba841ba3a",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "7d25dba2a3131b70",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "f2d0a93ff9995606",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "db68581bdb5e030e",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "730f1d1932818e31",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "c810793e138f46bc",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "cfd596c233bd113c",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "b982d295791e71a8",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "c32236ea73421789",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "157c9c84c6e3715e",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "4777858b363d6c91",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "04edd14ed90eba77",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "7d34f3a8c869706e",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "7181a63a5cf3bca3",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "b26693a2fd5499ff",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "a148da4f164e1c62",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "4a48547f74339ad5",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "c2d7fc06d3d13cf4",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "ab39bec1d8523cd6",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "432db25956b95a38",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "8a949bbe0e7a614d",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "58798db6e740368f",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "63f5dd325f8f366c",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "698c0228b5359a78",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "bd18e2f6ecc92f5c",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "a65ab17154f54fa4",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "1ccf30e6f767fa4e",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "d82e12fa61fad022",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "cf9471e1228ccff9",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "f3270517380d8c83",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "cd6c8e968d732d4d",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "ce0537bb937b6041",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "bd2eb1972570fd04",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "modified",
+      "type": "private_or_external",
+      "reference": "900af62a08d8ead4",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "modified",
+      "type": "private_or_external",
+      "reference": "45c6c9055c542e7b",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "a1651d0",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "modified",
+      "type": "private_or_external",
+      "reference": "00d9ecb5053971b2",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "abad794",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "modified",
+      "type": "private_or_external",
+      "reference": "212eeb157d9475ee",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "abad794",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "modified",
+      "type": "private_or_external",
+      "reference": "45c6c9055c542e7b",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "abad794",
+      "evidence": "Private acceptance manifest"
+    },
+    {
+      "operation": "created",
+      "type": "private_or_external",
+      "reference": "c3be032daf6364f6",
+      "reason": "Implementation evidence retained privately",
+      "review_relevance": true,
+      "change_ref": "abad794",
+      "evidence": "Private acceptance manifest"
+    }
+  ],
+  "acceptance_sha256": "37cdc33f2c8d009b2986806203b8fc8b8462a6a445b4739d70c6285e723c467c"
+}

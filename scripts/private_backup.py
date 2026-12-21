@@ -12,6 +12,7 @@ import os
 import re
 import sqlite3
 import zipfile
+from contextlib import closing
 from datetime import UTC, datetime
 from pathlib import Path, PurePosixPath
 
@@ -20,23 +21,64 @@ from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
 MAGIC = b"AIAPP-BACKUP-1\n"
 DATABASE = "ats_automation.db"
+SEARCH_DATABASE = "private/search/search.sqlite3"
 PRIVATE_FILES = {
     "private/mailbox_sync.json",
     "private/cdpq_question_answers.json",
     "private/cdpq_resume_experience.json",
     "private/contacts_bancaires.csv",
+    "private/search/tracked_companies.csv",
+    "private/search/approved_job_boards.csv",
+    "private/search/candidate_skills.md",
+    "private/search/candidate_skills.json",
+    "private/search/tracked_companies.approvals.json",
+    "private/search/approved_job_boards.approvals.json",
+    "private/search/browser_selectors.json",
+    "private/search/analyst_data_authorization.json",
 }
 REPO = Path(__file__).resolve().parents[1]
 
 
 def allowed(name: str) -> bool:
+    """Allow only explicitly named durable records; never include temporary media."""
     path = PurePosixPath(name)
-    return name == DATABASE or name in PRIVATE_FILES or (
-        len(path.parts) == 3
-        and path.parts[:2] == ("private", "capture_outbox")
-        and re.fullmatch(r"receipt-[A-Za-z0-9_-]+\.json", path.name) is not None
-        and name == path.as_posix()
-    )
+    if name != path.as_posix() or ".." in path.parts or "\\" in name or ":" in name:
+        return False
+    if name in {DATABASE, SEARCH_DATABASE} or name in PRIVATE_FILES:
+        return True
+    if len(path.parts) == 3 and path.parts[:2] == ("private", "capture_outbox"):
+        return re.fullmatch(r"receipt-[A-Za-z0-9_-]+\.json", path.name) is not None
+    if len(path.parts) == 4 and path.parts[:3] == ("private", "search", "source_receipts"):
+        return re.fullmatch(r"[a-f0-9]{64}\.json", path.name) is not None
+    if len(path.parts) == 5 and path.parts[:3] == ("private", "verification", "results"):
+        return (re.fullmatch(r"[A-Za-z0-9_-]+", path.parts[3]) is not None and path.name == "test-output.txt")
+    if len(path.parts) == 5 and path.parts[:3] == ("private", "search", "runs"):
+        return (re.fullmatch(r"[A-Za-z0-9_-]+", path.parts[3]) is not None and
+                path.name in {"trace.jsonl", "manifest.json", "report.md", "rule-proposals.json",
+                              "eligible_offers.csv", "refused_offers.csv", "needs_review_offers.csv"})
+    if len(path.parts) == 5 and path.parts[:2] == ("private", "plan_history"):
+        return (re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9-]+", path.parts[2]) is not None and
+                re.fullmatch(r"approved-r\d+-supporting", path.parts[3]) is not None and
+                re.fullmatch(r"[A-Za-z0-9_-]+\.md", path.name) is not None)
+    if len(path.parts) == 4 and path.parts[:2] == ("private", "plan_history"):
+        identifier = path.parts[2]
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9-]+", identifier):
+            return False
+        return (path.name in {f"PLAN_{identifier}.md", "repository-integration.md",
+                              "approval.json", "artifacts.private.json", "acceptance.md",
+                              "visual-evidence.json"} or
+                re.fullmatch(r"(?:approved-r\d+\.md|visual-evidence-[A-Za-z0-9_-]+\.json)", path.name) is not None)
+    return False
+
+
+def validate_search_db(connection: sqlite3.Connection) -> int:
+    """Check the search store's durable table contract as well as SQLite integrity."""
+    if connection.execute("PRAGMA integrity_check").fetchall() != [("ok",)]:
+        raise ValueError("Search database integrity check failed")
+    tables = {row[0] for row in connection.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    if not {"runs", "tasks", "offers", "aliases", "evaluations", "run_offers", "trace_events"} <= tables:
+        raise ValueError("Unsupported search database schema")
+    return 2 if {"run_leases", "run_offer_scopes"} <= tables else 1
 
 
 def cipher(password: str, salt: bytes) -> Fernet:
@@ -55,12 +97,12 @@ def validate_db(connection: sqlite3.Connection) -> int:
     return version
 
 
-def snapshot_database(path: Path) -> tuple[bytes, int]:
+def snapshot_database(path: Path, validator=validate_db) -> tuple[bytes, int]:
     source = sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
     target = sqlite3.connect(":memory:")
     try:
         source.backup(target)
-        version = validate_db(target)
+        version = validator(target)
         # A WAL source can retain WAL read/write header flags in the in-memory
         # snapshot, which has no WAL sidecar. SQLite backup has already copied all
         # committed pages; mark the serialized standalone file as rollback-journal.
@@ -112,10 +154,19 @@ def backup(runtime: Path, output: Path, ref: str, password: str) -> dict:
         raise ValueError("The runtime database is missing or redirected")
     database, version = snapshot_database(db_path)
     files = {DATABASE: database}
+    search_db = runtime / SEARCH_DATABASE
+    search_version = None
+    if search_db.exists():
+        if not search_db.is_file() or search_db.resolve() != search_db:
+            raise ValueError("Search database is redirected or invalid")
+        files[SEARCH_DATABASE], search_version = snapshot_database(search_db, validate_search_db)
     candidates = [runtime / name for name in sorted(PRIVATE_FILES)]
     candidates.extend((runtime / "private/capture_outbox").glob("receipt-*.json"))
+    candidates.extend((runtime / "private/search/runs").glob("*/*"))
+    candidates.extend((runtime / "private/plan_history").glob("*/*"))
+    candidates.extend((runtime / "private/plan_history").glob("*/approved-r*-supporting/*.md"))
     for path in candidates:
-        if path.exists():
+        if path.exists() and allowed(path.relative_to(runtime).as_posix()):
             if not path.is_file() or path.resolve() != path:
                 raise ValueError("Private backup source is redirected or invalid")
             name = path.relative_to(runtime).as_posix()
@@ -126,6 +177,7 @@ def backup(runtime: Path, output: Path, ref: str, password: str) -> dict:
         "release": ref,
         "created_at": datetime.now(UTC).isoformat(),
         "schema_version": version,
+        "search_schema_version": search_version,
         "files": {name: hashlib.sha256(data).hexdigest() for name, data in files.items()},
     }
     buffer = io.BytesIO()
@@ -176,6 +228,16 @@ def restore(source: Path, destination: Path, password: str) -> dict:
         if any(hashlib.sha256(data).hexdigest() != hashes[name] for name, data in files.items()):
             raise ValueError("Backup integrity check failed")
     files[DATABASE] = quarantined_database(files[DATABASE], manifest["schema_version"])
+    if SEARCH_DATABASE in files:
+        with closing(sqlite3.connect(":memory:")) as connection:
+            connection.deserialize(files[SEARCH_DATABASE])
+            if validate_search_db(connection) != manifest.get("search_schema_version"):
+                raise ValueError("Search database schema metadata mismatch")
+            if manifest.get("search_schema_version") == 2:
+                with connection:
+                    connection.execute("DELETE FROM run_leases")
+                files[SEARCH_DATABASE] = connection.serialize()
+            connection.close()
     destination.mkdir()
     # Never create a runtime directory in the expected production layout.
     quarantine = destination / "quarantine"

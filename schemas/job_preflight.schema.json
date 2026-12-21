@@ -33,7 +33,7 @@
       "uniqueItems": true
     },
     "posting_language": {"type": "string", "minLength": 2},
-    "mandatory_experience_years": {"type": ["number", "null"], "minimum": 0},
+    "mandatory_experience_years": {"type": ["number", "null"], "minimum": 0, "description": "Mandatory minimum years. For a stated experience range use the lower endpoint, e.g. 0–3 => 0 and 1–5 => 1. Null means no stated mandatory duration."},
     "verified_relevant_experience_years": {"type": ["number", "null"], "minimum": 0},
     "language_requirements": {
       "type": "array",
@@ -61,8 +61,20 @@
         }
       }
     },
+    "employer_headquarters_country": {"type": "string"},
+    "employer_global_employee_count": {"type": ["integer", "null"], "minimum": 0},
+    "employer_employee_band": {"enum": ["", "unknown", "below_501", "501_1000", "1001_5000", "5001_10000", "10001_plus"]},
+    "work_arrangement": {"enum": ["", "unknown", "remote", "hybrid", "on_site"]},
+    "work_country": {"type": "string"},
+    "work_location_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "employer_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "salary_disclosure": {"enum": ["disclosed", "not_disclosed", "unknown"]},
+    "salary_base_annual_max": {"type": ["number", "null"], "minimum": 0},
+    "salary_currency": {"type": "string"},
+    "salary_conversion_rate": {"type": ["number", "null"], "exclusiveMinimum": 0},
+    "salary_conversion_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
     "sponsorship_available": {
-      "enum": ["available", "not_available", "unknown"]
+      "enum": ["available", "not_available", "unknown", "not_stated"]
     }
   }
 }

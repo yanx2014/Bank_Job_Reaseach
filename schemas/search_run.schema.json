@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "properties": {
+    "run_id": {
+      "type": "string"
+    },
+    "tasks": {
+      "type": "array"
+    },
+    "counts": {
+      "type": "object"
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "run_id",
+    "tasks",
+    "counts",
+    "artifacts"
+  ]
+}

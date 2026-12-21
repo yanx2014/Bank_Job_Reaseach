@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import tempfile
 import unittest
@@ -42,7 +43,7 @@ class GitHubCaptureSynchronizerTests(unittest.TestCase):
     @staticmethod
     def _git(root: Path, *args: str) -> subprocess.CompletedProcess[str]:
         return subprocess.run(
-            ["git", *args], cwd=root, check=True, capture_output=True, text=True
+            ["git", *args], cwd=root, check=True, capture_output=True, text=True, env=dict(os.environ)
         )
 
     def _write_contract(self) -> None:

@@ -35,10 +35,27 @@ class CandidateUpdateTests(unittest.TestCase):
                      "recherche_emploi/config/job_search_keywords.json"):
             data = json.loads((ROOT / path).read_text(encoding="utf-8"))
             scope = next(value for value in data.values() if isinstance(value, dict)
-                         and "minimum_annual_base_salary_usd" in value)
-            self.assertEqual(scope["minimum_annual_base_salary_usd"], 120000)
+                         and "minimum_annual_base_salary_by_market" in value)
+            self.assertEqual(scope["minimum_annual_base_salary_by_market"], {
+                "US": {"amount": 120000, "currency": "USD"},
+                "FR": {"amount": 48000, "currency": "EUR"},
+                "GB": {"amount": 48000, "currency": "GBP"},
+            })
+            self.assertEqual(scope["max_confirmed_applications_per_legal_entity_city"], 2)
             self.assertEqual(scope["salary_unknown"], "pass")
             self.assertEqual(scope["salary_range_basis"], "maximum")
+
+    def test_search_experience_preferences_match_across_projections(self):
+        for path, key in (
+            ("config/eligibility_policy.json", "search_preferences"),
+            ("recherche_emploi/config/job_search_keywords.json", "scope"),
+            ("profile/job_application/candidate_profile.json", "career_preferences"),
+        ):
+            scope = json.loads((ROOT / path).read_text(encoding="utf-8"))[key]
+            self.assertEqual(scope["experience_years"], {"minimum": 0, "maximum": 1})
+            self.assertEqual(scope["experience_range_basis"], "minimum")
+        from scripts.job_search_policy import render
+        self.assertIn("mandatory_experience_at_most_1_year", render(ROOT))
 
     def test_bilingual_projection_matches_validated_pdfs(self):
         self.assertEqual(validate_sources(ROOT)["experience_records"], 4)

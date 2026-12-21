@@ -1,0 +1,7 @@
+# Job search engine
+
+The read-only search package lives in `src/ats_automation/search/`. The existing eligibility engine and active search policy remain shared with ATS preflight. The engine receives canonical listings from source adapters, uses indexed local SQLite identity and evaluation records, applies deterministic prefilters, and invokes a Job Offer Analyst for complete snapshots not eliminated by rules. Its checklist hook decides eligible, refused or needs-review. The coordinator renders persisted results, rather than evaluating offers itself.
+
+Tracked and approved platform catalogs store explicit approval, priority and health. Run targets are snapshotted. Async discovery and offer workers are bounded by the configured worker limit. Evaluations use source and governing version fingerprints; runner state and session events are persisted locally. Incomplete source access and ambiguous evidence stay visible. Public provider APIs, selector-configured read-only browser adapters and a mailbox connector interface use the same normalized listing/snapshot contract.
+
+Search is separate from application execution and recruitment tracking. Preserve existing historical records; read application history for the composite legal-entity/city cap. Private state and full plans live under runtime/private; durable non-sensitive implementation summaries link the plan, issue and tested commit. Acceptance is contingent on actual tested provider access; fixture tests establish only the fixture-supported contract.

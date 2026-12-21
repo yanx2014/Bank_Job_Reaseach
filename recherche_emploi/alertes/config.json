@@ -3,6 +3,8 @@
   "timezone": "Europe/Paris",
   "purpose": "Alertes Data Analyst dans ChatGPT et suivi léger dans ce dossier, sans candidature automatique.",
   "independent_of_outreach_campaign": true,
+  "active_ai_search_policy": "../config/linkedin_search_criteria.yaml",
+  "scope_note": "Configuration historique de veille bancaire. Pour la recherche active IA, appliquer la politique canonique, avec exigence minimale obligatoire de 0 à 1 an.",
   "end_date": null,
   "automations": {
     "bpce_existing_gmail_event_id": "6aaa8300458481918589d232e38b7991",

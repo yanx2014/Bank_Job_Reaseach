@@ -32,10 +32,10 @@ Il n'est pas supprimé ni écrasé par cette version.
 
 Appliquer la [politique de recherche canonique](../recherche_emploi/config/linkedin_search_criteria.yaml),
 la [stratégie générée](JOB_SEARCH_STRATEGY.md) et les [règles de qualification](../config/JOB_QUALIFICATION_POLICY.md).
-Chercher États-Unis puis France, par métier (Forward Deployed Engineer, Applied
+Chercher États-Unis, France, puis Royaume-Uni, par métier (Forward Deployed Engineer, Applied
 AI Engineer, Software Engineer et titres associés), sur LinkedIn, Indeed, sites
-carrière, Greenhouse, Lever, Ashby, Workday et alertes Gmail. Temps plein, 30 jours,
-0–3 ans, sans filtre de niveau si pertinent. Enregistrer chaque run et sa frontière.
+carrière, Greenhouse, Lever, Ashby et Workday. Les alertes Gmail sont reportées. Temps plein, 30 jours,
+0–1 an, sans filtre de niveau si pertinent. Enregistrer chaque run et sa frontière.
 Le mode Easy Apply conserve les mêmes critères avec le filtre propre au canal.
 
 ### Frontière des résultats exacts
@@ -104,22 +104,24 @@ l'entreprise : domaine, entité juridique, groupe parent, secteur et tranche
 d'effectif. Les abonnés LinkedIn, le chiffre d'affaires ou la réputation ne prouvent
 pas l'effectif.
 
-- toute taille et tout secteur pertinent ; en France, entreprise technologique américaine ;
-- conserver les colonnes historiques de taille, secteur et conseil pour compatibilité sans en faire des exclusions générales ;
-- maximum deux candidatures confirmées par entité juridique.
+- siège du groupe parent aux États-Unis ; toute taille aux États-Unis, au moins 1 000 salariés dans le monde pour la France et le Royaume-Uni ;
+- siège ou effectif requis non prouvé : revue ; tranche 501–1 000 ambiguë sans preuve du seuil exact ;
+- conserver les colonnes historiques de secteur et conseil pour compatibilité sans en faire des exclusions générales ;
+- enregistrer le siège, la preuve et l’effectif mondial dans decision_detail ; utiliser policy_version=13 et company_size_gate=pass aux États-Unis (sans seuil), fail en cas de seuil non atteint, unknown en cas de preuve manquante. Une décision apply exige pass pour company_size_gate et experience_gate (version 11 et suivantes).
+- maximum deux candidatures confirmées par entité juridique et par ville, sans limite globale entre villes distinctes.
 
-Le nombre de candidatures par entité est calculé depuis `applications.csv`; il ne
+Le nombre de candidatures par entité et ville normalisées est calculé depuis `applications.csv`; il ne
 doit pas être enregistré comme compteur statique dans l'offre.
 
 ### Étape D — compatibilité et qualification
 
 - compatibilité LinkedIn `low` ou `faible` : décision `skip`, motif
-  `LOW_LINKEDIN_FIT`, aucune candidature ni invitation; masquer l'offre par interaction autorisée si disponible ;
+  `LOW_LINKEDIN_FIT`, aucune candidature ni invitation; enregistrer le refus localement ;
 - `medium`, `moyen`, `high` ou `élevé` : lancer les portes objectives ;
 - score absent, ambigu ou non lié à l'offre courante : appliquer la qualification
   détaillée complète.
 
-Les portes obligatoires sont celles de la politique canonique : offre active, marché, rôle, récence, temps plein, localisation et mode de travail, employeur compatible, salaire annuel de base ou maximum de fourchette au moins 120 000 USD équivalent (salaire non communiqué accepté), expérience obligatoire 0–3 ans, deux compétences vérifiées, langue, autorisation/sponsoring, autres exigences, limite par entité et absence de doublon.
+Les portes obligatoires sont celles de la politique canonique : offre active, marché, rôle, récence, temps plein, localisation et mode de travail, employeur compatible, salaire annuel de base ou maximum de fourchette au moins 120 000 USD (US), 48 000 EUR (France), 48 000 GBP (Royaume-Uni) (salaire non communiqué accepté), expérience minimale obligatoire 0–1 an (fourchettes 0–3, 1–3, 1–5 acceptées ; prendre la borne inférieure), deux compétences vérifiées, langue, autorisation/sponsoring (disponible ou non communiqué aux États-Unis et Royaume-Uni, refus explicite interdit), autres exigences, limite par entité et par ville et absence de doublon.
 
 Chaque décision reçoit `apply`, `skip` ou `review`, un code contrôlé et la version
 des règles. Une offre refusée est enregistrée; une nouvelle évaluation exige une modification pertinente ou une nouvelle politique.
