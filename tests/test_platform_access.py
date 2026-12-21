@@ -96,6 +96,32 @@ class PlatformAccessTests(unittest.TestCase):
         self.assertFalse(self.authorize("linkedin", "session_navigate",
                                         "https://accounts.google.com/o/oauth2/start").allowed)
 
+    def test_login_url_resolves_unique_approved_platform(self):
+        target = "https://www.linkedin.com/login"
+        decision = self.access.authorize_url("connect_account", target,
+                                             extra_origins=("https://accounts.google.com",))
+        self.assertTrue(decision.allowed)
+        self.assertEqual(decision.platform_id, "linkedin")
+        self.assertEqual(decision.mcp_platform, "linkedin.com")
+        self.assertFalse(self.access.authorize_url("open_session", target).allowed)
+        self.assertFalse(self.access.authorize_url("connect_account",
+                                                  "https://example.com/login").allowed)
+        self.assertFalse(self.access.authorize_url("connect_account", target,
+                                                  extra_origins=("https://google.com",)).allowed)
+        self.assertEqual(self.access.authorize_url("connect_account", target,
+                                                   expected_revision="stale").reason,
+                         "stale_catalog_revision")
+
+    def test_shared_login_url_does_not_resolve_ambiguous_platform(self):
+        second = row("indeed", "Indeed", "https://www.indeed.com/jobs", "indeed",
+                     **{field: value for field, value in self.linkedin.items() if field not in LEGACY_FIELDS},
+                     enabled="true", approval="approved")
+        second["mcp_platform"] = "indeed.com"
+        self.publish([self.linkedin, second], ("linkedin", "indeed"))
+        self.assertEqual(self.access.authorize_url("connect_account",
+                                                   "https://www.linkedin.com/login").reason,
+                         "unknown_or_ambiguous_platform")
+
     def test_ledger_binds_authorization_fields_and_revision(self):
         decision = self.authorize("linkedin", "list_accounts")
         changed = dict(self.linkedin, login_scopes='{"https://example.com":["/"]}')

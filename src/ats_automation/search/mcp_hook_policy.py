@@ -2,7 +2,7 @@
 
 The pre-hook binds a scoped inventory call to the current catalog revision;
 the post-hook consumes that binding and validates the server's safe projection.
-The service must enforce the same policy for callers outside Codex.
+The project-owned client validates its own dispatch and safe projection; the external service is unchanged.
 """
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ from typing import Mapping
 
 from .platform_access import PlatformAccess
 
-SERVER_PREFIX = "mcp__accounts_connection__"
+SERVER_PREFIX = "mcp__application_accounts__"
 ALIAS_PATTERN = re.compile(r"[A-Za-z0-9_-]{16,128}\Z")
 
 
@@ -136,7 +136,7 @@ def project_inventory(response, platform: str) -> dict:
 
 
 def pre_tool_use(event: Mapping, access: PlatformAccess, approvals: InventoryApprovals) -> dict:
-    """Require a validated platform and revision; deny unintegrated session tools."""
+    """Require a validated platform and revision; reserve scoped inventory approval."""
     try:
         if event.get("hook_event_name") != "PreToolUse":
             return blocked("invalid_hook_event")
@@ -144,20 +144,43 @@ def pre_tool_use(event: Mapping, access: PlatformAccess, approvals: InventoryApp
         if not isinstance(name, str) or not name.startswith(SERVER_PREFIX):
             return blocked("unknown_mcp_tool")
         operation = name.removeprefix(SERVER_PREFIX)
+        if operation == "session_screenshot":
+            return blocked("operation_not_authorized")
         if operation != "list_accounts":
-            # Validate explicit platform and destination even while deployment is
-            # unavailable. Session-bound actions remain denied until the broker
-            # supplies verified ownership and current-origin information.
-            if operation in {"connect_account", "open_session"}:
-                arguments = event.get("tool_input")
-                if not isinstance(arguments, dict):
-                    return blocked("invalid_platform_arguments")
-                decision = access.authorize(arguments.get("platform"), operation,
-                                            arguments.get("url"),
-                                            expected_revision=arguments.get("expected_revision"))
-                if not decision.allowed:
-                    return blocked("platform_not_authorized")
-            return blocked("authenticated_session_broker_unavailable")
+            arguments = event.get("tool_input")
+            if not isinstance(arguments, dict):
+                return blocked("invalid_platform_arguments")
+            if operation not in {"connect_account", "open_session", "session_navigate",
+                                 "session_read_page", "list_sessions", "close_session"}:
+                return blocked("unknown_mcp_operation")
+            platform = arguments.get("platform")
+            revision = arguments.get("expected_revision")
+            if not isinstance(platform, str) or not isinstance(revision, str):
+                return blocked("explicit_platform_and_revision_required")
+            url = arguments.get("url")
+            if operation == "session_read_page":
+                url = arguments.get("current_url")
+            if operation in {"connect_account", "open_session", "session_navigate", "session_read_page"} and not isinstance(url, str):
+                return blocked("explicit_destination_required")
+            if operation == "session_navigate" and not isinstance(arguments.get("current_url"), str):
+                return blocked("current_session_scope_required")
+            if operation == "session_navigate":
+                current = access.authorize(platform, operation, arguments["current_url"],
+                                           expected_revision=revision)
+                if not current.allowed:
+                    return blocked("current_session_scope_denied")
+            if operation == "close_session":
+                # Cleanup must remain possible after revocation. The client
+                # independently verifies ownership of the opaque handle.
+                if not isinstance(arguments.get("session_id"), str):
+                    return blocked("session_scope_required")
+                return {}
+            decision = access.authorize(platform, operation, url,
+                                        extra_origins=arguments.get("extra_origins", ()),
+                                        expected_revision=revision)
+            if not decision.allowed or platform != decision.mcp_platform or revision != decision.revision:
+                return blocked("platform_not_authorized")
+            return {}
         arguments = event["tool_input"]
         if not isinstance(arguments, dict) or set(arguments) != {"platform", "expected_revision"}:
             return blocked("explicit_platform_and_revision_required")
@@ -176,7 +199,7 @@ def post_tool_use(event: Mapping, access: PlatformAccess, approvals: InventoryAp
     """Block any inventory that differs from its single-platform safe projection.
 
     Codex does not currently support replacing MCP output with arbitrary JSON.
-    The service returns the scoped projection; the hook independently verifies
+    The project client returns the scoped projection; the hook independently verifies
     it and blocks mixed/unsafe/invalid responses instead of exposing them.
     """
     try:

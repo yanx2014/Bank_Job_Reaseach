@@ -8,4 +8,4 @@ Work in the canonical AI_Application project. Read AGENTS.md and docs/JOB_SEARCH
 Use Markdown reports, actual execution logs and structured manifests as evidence; do not generate visual proof artifacts.
 
 
-When an approved source requires authentication, invoke the platform-authentication-agent contract and the conditional authentication skills in AGENTS.md. Require the authenticated-search deployment gate and the current approved platform CSV. If unavailable, report partial coverage; never access the protected authentication storage directly.
+When an approved source requires authentication, invoke the platform-authentication-agent contract and the conditional authentication skills in AGENTS.md. Require the authenticated-search client access contract and the current approved platform CSV. If unavailable, report partial coverage; never access the protected authentication storage directly.

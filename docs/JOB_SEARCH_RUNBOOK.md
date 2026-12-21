@@ -53,4 +53,4 @@ For planned manual receipts, record the observed native-filter map separately on
 Workday uses an approved browser when configured. Without one it may read a sitemap explicitly advertised by the same employer tenant in a verified robots document, respecting access restrictions and bounded traversal. Sitemap records are candidate URLs only with unverified titles, never complete native search output or complete descriptions. An access failure or rate limit remains partial.
 
 
-Authenticated platform integration is in development under issue #10. Use the [authenticated search runbook](AUTHENTICATED_SEARCH_RUNBOOK.md) for CSV validation and deployment requirements. The production session route remains unavailable until its security and native-hook gates pass.
+Authenticated platform integration is in development under issue #10. Use the [authenticated search runbook](AUTHENTICATED_SEARCH_RUNBOOK.md) for CSV validation and client integration requirements. Live authenticated provider acceptance remains subject to existing tool access and native-hook verification.

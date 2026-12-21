@@ -1,14 +1,20 @@
-"""Codex PreToolUse entry point for the approved-platform MCP policy."""
+"""PreToolUse dispatch for the project-owned account MCP client."""
+from pathlib import Path
 import json
 import sys
 
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+
 def main():
-    """Fail closed even if local policy dependencies are unavailable."""
+    """Use the approved CSV and one-use hook binding, denying malformed events."""
     try:
-        json.load(sys.stdin)
-        # Source-only development must never dispatch against real storage.
-        # A reviewed isolated broker registration will replace this gate.
-        result = {"decision": "block", "reason": "isolated_mcp_service_not_accepted"}
+        from ats_automation.search.mcp_hook_policy import InventoryApprovals, pre_tool_use
+        from ats_automation.search.platform_access import PlatformAccess
+        event = json.load(sys.stdin)
+        approvals = InventoryApprovals(ROOT / "runtime/private/search/mcp_hook_approvals.sqlite3")
+        result = pre_tool_use(event, PlatformAccess(ROOT), approvals)
     except Exception:
         result = {"decision": "block", "reason": "authorization_unavailable"}
     print(json.dumps(result))

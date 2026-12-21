@@ -109,7 +109,7 @@ Use the shared deterministic engine. Every distinct surviving offer invokes the 
 
 ## Authenticated search development gate
 
-Use the canonical approved platform CSV and approval ledger for every account MCP operation. The account connection and authenticated search integration remains gated until broker isolation, native Codex hooks and authenticated provider acceptance are verified. The agent must never directly access the two protected authentication roots. Account registration is outside this search workflow.
+Use the canonical approved platform CSV and approval ledger for every account MCP operation. The account MCP server is externally maintained. Use only its existing tools through the project-owned client. Native hook acceptance and live authenticated provider coverage remain separate verification gates. The agent must never directly access the two protected authentication roots. Account registration is outside this search workflow.
 
 | Request or workflow condition | Skill |
 | --- | --- |
@@ -118,4 +118,4 @@ Use the canonical approved platform CSV and approval ledger for every account MC
 | Open or recover an authenticated browsing session | [open-authenticated-session](skills/open-authenticated-session/SKILL.md) |
 | Inspect or close a scoped session | [manage-platform-sessions](skills/manage-platform-sessions/SKILL.md) |
 
-Before authenticated account tools, require the [deployment gate](docs/AUTHENTICATED_SEARCH_RUNBOOK.md), applicable trusted hooks and the [Platform Authentication Agent](skills/search-common/references/platform-authentication-agent.md) contract. Use a single approved platform per inventory request, enforce matching pre/post invocation context, and retain only opaque scoped account aliases. Never persist raw account inventory. If deployment is unavailable, report partial source coverage.
+Before authenticated account tools, require the [client access contract](docs/AUTHENTICATED_SEARCH_RUNBOOK.md), applicable trusted hooks and the [Platform Authentication Agent](skills/search-common/references/platform-authentication-agent.md) contract. Use a single approved platform per inventory request, enforce matching pre/post invocation context, and retain only opaque scoped account aliases. Never persist raw account inventory. If deployment is unavailable, report partial source coverage.

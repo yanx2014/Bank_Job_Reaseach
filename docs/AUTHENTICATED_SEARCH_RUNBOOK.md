@@ -1,34 +1,32 @@
 # Authenticated job search integration
 
-The approved specification is tracked under issue #10 and private plan history. The search-only authentication subsystem requires the existing approved job-board CSV, its exact approval ledger, a reviewed isolated account MCP broker and trusted hooks.
+The approved specification is tracked under issue #10 and private plan history. The search-only authentication subsystem uses the existing approved job-board CSV, its exact approval ledger, project-owned client controls and existing external account MCP tools. The external server is maintained separately.
 
-## Current development state
-
-The local validator is available for read-only inspection. The deployed authenticated browser service is pending. The native MCP pre-hook blocks every account-server operation until a reviewed isolated service is registered. The deterministic CSV admission and post-hook projection logic are exercised separately with synthetic fixtures. No real vault or browser is opened by these commands.
+## Check the policy
 
 ```powershell
 .\.venv\Scripts\python.exe -m ats_automation.search.platform_access --root . linkedin list_accounts
 ```
 
-Use the canonical root. Legacy CSV rows permit public search and lack explicit authenticated access scope. Authorization fields are mcp_platform, auth_mode, search_scopes, login_scopes, sso_scopes, and auth_operations. Scope maps bind exact HTTPS origins to explicit path prefixes. An approved policy edit requires an explicit ledger update. To prepare reviewed authorization fields, use the proposal command with a JSON policy file containing the six fields. Run the existing board approval command only after explicit user approval; a proposal does not activate authentication.
+Legacy CSV rows permit public search and lack explicit authenticated access scope. Authorization fields are mcp_platform, auth_mode, search_scopes, login_scopes, sso_scopes, and auth_operations. Scope maps bind exact HTTPS origins to explicit path prefixes. To prepare reviewed authorization fields, use the proposal command with a JSON policy file containing the six fields. Run the existing board approval command only after explicit user approval. A proposal does not activate authentication.
 
 ```powershell
 .\.venv\Scripts\python.exe -m ats_automation.search.platform_access --root . linkedin propose-auth --policy <reviewed-policy.json>
 .\.venv\Scripts\python.exe -m ats_automation.search.cli --root . approve boards linkedin
 ```
 
-Do not invent regional login/search endpoints. A service-controlled policy publication process remains mandatory to prevent agent-side changes from granting privileges.
+## Client and existing MCP tools
 
-## Account inventory contract
+The project-owned account client maintains a persistent connection to existing account tools and enforces the approved CSV. Its scoped inventory request binds the exact MCP platform mapping and expected catalog revision. Internally it calls the external server tool with that tool's existing signature. The client projects only matching account records into opaque aliases and availability metadata. No raw inventory or session identifiers are logged or stored. The PostToolUse hook independently validates the pre-call approval and the actual scoped response. Current documented Codex hooks lack direct arbitrary MCP result replacement, so filtering occurs within the project client before the model sees the result. The post-hook blocks unsafe results with the supported denial mechanism. Verify native hook delivery in the installed runtime before acceptance.
 
-After the approved CSV lookup, call list_accounts with the exact MCP platform mapping and expected_revision. The service returns a structured wrapper plus JSON text with status, count and a scoped accounts array. Successful records contain platform, account_alias and persistent only. The PostToolUse gate independently revalidates the recorded pre-call approval and the actual response. Unexpected fields or another platform's data cause rejection. Current documented Codex hooks cannot directly replace arbitrary structured MCP output, so the broker must sanitize and filter before returning the result. The post-hook blocks unsafe results using the supported block mechanism. Native hook acceptance still needs an observed synthetic test in the installed runtime.
+The client facade uses the project's MCP extra. A reviewed launch configuration must use the canonical project Python for `python -m ats_automation.search.account_mcp_facade --root <project-root> --executable <external-server-python> --server-script <existing-external-server-entrypoint>`. The external script is a trusted dependency path supplied at launch. Register the client as `application_accounts` so its hooks match. A separate raw MCP registration is unnecessary for this workflow. Verify the registered project connection and trust of the reviewed hooks before live account calls. Machine-local configuration is ignored by Git.
 
-## Production prerequisites
+The native project hook denies direct raw account-server calls. Use the reviewed client entry point and the conditional skills. Never access protected authentication storage directly. The filesystem lexical guard is supplemental; OS-level isolation and server-side browser origin/identity guarantees are external and unverified. No administrator action, server configuration change or server source change is part of this project.
 
-- A reviewed account MCP service release under a distinct Windows identity or an equivalent demonstrably isolated broker. Restrict its executable, configuration and approved policy snapshot to service-controlled permissions. The agent and arbitrary child processes must not be able to access the protected authentication directories.
-- Provisioning requires an authorized administrator. Establish recovery and user-facing interactive login handoff first. Existing DPAPI-encrypted material is user-bound; the deployment must use a supported supervised migration or fresh existing-account authentication. Never copy key material into the search repository.
-- Verify safe migration on synthetic storage and test the actual effective identity/ACL boundary. Do not run real account tools or install the live MCP integration until the boundary is confirmed.
-- Register the reviewed server endpoint on Codex after deployment. Review/trust exact project hook definitions and verify all native pre/post behavior using synthetic responses.
-- Approve the exact provider-specific auth/search scopes in the canonical CSV and publish reviewed policy. Then validate persistent identity and authorized read-only job discovery.
+## Live use and search coverage
 
-Record original text logs, exact tested versions and Markdown acceptance evidence. A lexical path hook is supplemental to OS isolation. No screenshot or video proof.
+Validate existing MCP registration or an approved connection to the unchanged server. The external tool may require hands-on account authentication. Use provider-specific approved login/search scopes, user login where required, an owned session, bounded retries and safe cleanup. Do not retry an uncertain operation until the result is reconciled. Preserve user cancellation and MFA/CAPTCHA/terms handoff. No new account registration.
+
+Existing MCP page reads return general text and lack typed search filters, result enumeration, pagination/expansion and verified completeness. Treat that access as partial unless the approved existing browser or source-receipt workflow independently proves the exact search scope and full description. Do not claim authenticated identity from a successful session-open response alone. Search remains read-only. Report unavailable providers, native hook acceptance and actual source coverage separately from synthetic tests.
+
+Use Markdown reports, test output logs and structured manifests. No image, screenshot or video proof.

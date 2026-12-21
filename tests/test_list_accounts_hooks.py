@@ -2,8 +2,6 @@
 from __future__ import annotations
 
 import json
-import subprocess
-import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -20,9 +18,11 @@ class FakeAccess:
     revision = "a" * 64
     enabled = True
 
-    def authorize(self, platform, operation, url=None, *, expected_revision=None):
+    def authorize(self, platform, operation, url=None, *, extra_origins=(), expected_revision=None):
         allowed = (self.enabled and platform == "linkedin.com"
-                   and operation == "list_accounts" and expected_revision == self.revision)
+                   and operation in {"list_accounts", "connect_account", "open_session", "session_navigate", "session_read_page", "list_sessions"}
+                   and expected_revision == self.revision
+                   and (url is None or url.startswith("https://www.linkedin.com/")))
         return SimpleNamespace(allowed=allowed, mcp_platform="linkedin.com", revision=self.revision)
 
 
@@ -111,13 +111,33 @@ class HookTests(unittest.TestCase):
             self.assertEqual(self.pre(), {})
             self.assertEqual(self.post(result)["decision"], "block")
 
-    def test_native_launcher_blocks_before_deployment(self):
-        root = Path(__file__).resolve().parents[1]
-        result = subprocess.run([sys.executable, str(root / "scripts/guard_mcp_platform_access.py")],
-                                input=json.dumps(self.event), text=True, capture_output=True, check=True)
-        self.assertEqual(json.loads(result.stdout), {
-            "decision": "block", "reason": "isolated_mcp_service_not_accepted",
-        })
+    def test_connection_and_session_preapproval_scope(self):
+        base = {"platform": "linkedin.com", "expected_revision": self.access.revision}
+        allowed_url = "https://www.linkedin.com/jobs/"
+        for operation, extra in (
+            ("connect_account", {"url": "https://www.linkedin.com/login"}),
+            ("open_session", {"url": allowed_url, "account_alias": "a" * 24}),
+            ("session_navigate", {"url": allowed_url, "current_url": allowed_url, "session_id": "s"}),
+            ("session_read_page", {"current_url": allowed_url, "session_id": "s"}),
+            ("list_sessions", {}),
+        ):
+            with self.subTest(operation=operation):
+                self.assertEqual(self.pre(tool_name=SERVER_PREFIX + operation,
+                                          tool_input=base | extra), {})
+        self.assertEqual(self.pre(tool_name=SERVER_PREFIX + "connect_account",
+                                  tool_input=base | {"url": "https://www.indeed.com/"})["decision"], "block")
+        self.assertEqual(self.pre(tool_name=SERVER_PREFIX + "session_navigate",
+                                  tool_input=base | {"url": allowed_url})["decision"], "block")
+        self.assertEqual(self.pre(tool_name=SERVER_PREFIX + "session_screenshot",
+                                  tool_input=base)["decision"], "block")
+        self.access.enabled = False
+        self.assertEqual(self.pre(tool_name=SERVER_PREFIX + "close_session",
+                                  tool_input=base | {"session_id": "s"}), {})
+
+    def test_raw_external_mcp_tool_is_blocked(self):
+        direct = {**self.event, "tool_name": "mcp__accounts_connection__list_accounts"}
+        self.assertEqual(pre_tool_use(direct, self.access, self.approvals)["reason"],
+                         "unknown_mcp_tool")
 
     def test_storage_guard_direct_paths_and_nested_values(self):
         for value in ("AI_Application_Auth_Keys", "ai_application_auth_tokens",

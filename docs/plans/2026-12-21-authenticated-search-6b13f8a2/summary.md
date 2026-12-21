@@ -1,6 +1,6 @@
 # Secure Account Connection and Authenticated Job Search Integration
 
-State: PARTIAL — local foundation and synthetic components under review. Production deployment, native hook acceptance and live authenticated discovery remain open.
+State: PARTIAL — local foundation and synthetic components under review. Client-only revision approved. Native hook acceptance, existing external MCP availability and live authenticated discovery remain open. The MCP server is an externally maintained dependency.
 
 - Issue: [#10](https://github.com/yanx2014/Bank_Job_Reaseach/issues/10)
 - Baseline: 81e6cd502e812fae2713f35e84eced2249c6a226

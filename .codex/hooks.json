@@ -25,7 +25,7 @@
         ]
       },
       {
-        "matcher": "^mcp__accounts_connection__.*$",
+        "matcher": "^mcp__(accounts_connection|application_accounts)__.*$",
         "hooks": [
           {
             "type": "command",
@@ -38,7 +38,7 @@
     ],
     "PostToolUse": [
       {
-        "matcher": "^mcp__accounts_connection__list_accounts$",
+        "matcher": "^mcp__application_accounts__list_accounts$",
         "hooks": [
           {
             "type": "command",

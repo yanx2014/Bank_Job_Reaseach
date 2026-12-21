@@ -139,6 +139,38 @@ class PlatformAccess:
     def __init__(self, root: Path):
         self.catalog_path = Path(root).absolute() / "runtime/private/search/approved_job_boards.csv"
 
+    def authorize_url(self, operation: str, url: str, *,
+                      extra_origins: tuple[str, ...] = (),
+                      expected_revision: str | None = None) -> AccessDecision:
+        """Resolve an original MCP login request lacking a platform argument.
+
+        Bind the choice to the same catalog revision across authorization
+        checks. A shared login URL cannot confer authority to either platform.
+        The native tool receives its original URL and domain inputs only.
+        """
+        if operation != "connect_account":
+            return AccessDecision(False, "explicit_platform_required")
+        try:
+            ledger_path = self.catalog_path.with_suffix(".approvals.json")
+            if (self.catalog_path.resolve(strict=True) != self.catalog_path
+                    or ledger_path.resolve(strict=True) != ledger_path):
+                return AccessDecision(False, "invalid_catalog_path")
+            rows, policy_revision = authorization_snapshot(self.catalog_path)
+            if expected_revision is not None and expected_revision != policy_revision:
+                return AccessDecision(False, "stale_catalog_revision")
+            approved = []
+            for row in rows:
+                decision = self.authorize(row["id"], operation, url,
+                                          extra_origins=extra_origins,
+                                          expected_revision=policy_revision)
+                if decision.allowed:
+                    approved.append(decision)
+            if len(approved) != 1:
+                return AccessDecision(False, "unknown_or_ambiguous_platform")
+            return approved[0]
+        except (OSError, ValueError, UnicodeError, TypeError, KeyError):
+            return AccessDecision(False, "invalid_catalog_authorization")
+
     def authorize(self, platform: str, operation: str, url: str | None = None, *,
                   extra_origins: tuple[str, ...] = (),
                   expected_revision: str | None = None,
