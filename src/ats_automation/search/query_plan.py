@@ -122,13 +122,17 @@ def verify_pages(plan: dict, pages: list, coverage: dict, rows: list) -> bool:
     if not isinstance(pages, list) or len(pages) != coverage["pages"]:
         return False
     seen = set()
+    seen_urls = set()
     for i, page in enumerate(pages, 1):
-        if not isinstance(page, dict) or set(page) != {"number", "url", "fingerprint", "exact_count"}:
+        if not isinstance(page, dict) or not {"number", "url", "fingerprint", "exact_count"} <= set(page) <= {"number", "url", "fingerprint", "exact_count", "observed_scope"}:
             return False
         if type(page["number"]) is not int or page["number"] != i:
             return False
         if not isinstance(page["url"], str):
             return False
+        if coverage["complete"] and page["url"] in seen_urls:
+            return False
+        seen_urls.add(page["url"])
         parsed = urlsplit(page["url"])
         query = parse_qs(parsed.query)
         # A complete observation must remain scoped to the planned term. The
@@ -143,7 +147,7 @@ def verify_pages(plan: dict, pages: list, coverage: dict, rows: list) -> bool:
         else:
             scope_matches = parsed.hostname == expected_indeed and location == [plan["location"]] and not geography
         if coverage["complete"] and (query.get("q", []) + query.get("keywords", []) != [plan["keywords"]]
-                or not scope_matches):
+                or not scope_matches or not verify_observed_scope(plan, page.get("observed_scope"))):
             return False
         fingerprint = page["fingerprint"]
         if (not isinstance(fingerprint, str) or len(fingerprint) != 64

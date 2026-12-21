@@ -100,6 +100,9 @@ class SearchE2E(unittest.TestCase):
         self.assertEqual(outcomes.count("ELIGIBLE_QUEUED"), 10)
         self.assertIn("REFUSED", outcomes)
         self.assertIn("NEEDS_REVIEW", outcomes)
+        completed_events = [json.loads(e["detail"]) for e in engine.store.events(run) if e["event"] == "offer_completed"]
+        self.assertTrue(any(event["analyst_used"] is False for event in completed_events))
+        self.assertTrue(all(event["analyst_session"] is None for event in completed_events if not event["analyst_used"]))
         rotations = [event for event in engine.store.events(run) if event["event"] == "session_rotation"]
         self.assertEqual(len(rotations), 1)
         self.assertEqual(json.loads(rotations[0]["detail"])["count"], 10)
@@ -159,6 +162,21 @@ class SearchE2E(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             engine.store.finish(run, "complete")
         takeover.release(run, "second")
+
+    def test_failed_analyst_attempt_is_visible_without_counting_rotation(self):
+        class OneOffer(Adapter):
+            def discover(self, target):
+                return SimpleNamespace(listings=[listing()], complete=True, reason="fixture", pages=1)
+        class FailingAnalyst:
+            def analyze(self, *args):
+                raise TimeoutError("simulated timeout")
+        engine = Engine(self.root, lambda _: OneOffer(), FailingAnalyst, workers=1)
+        run = asyncio.run(engine.execute([{"provider": "company_site"}]))
+        event = next(json.loads(e["detail"]) for e in engine.store.events(run) if e["event"] == "offer_completed")
+        self.assertTrue(event["analyst_used"])
+        self.assertFalse(event["analyst_completed"])
+        self.assertIsNone(event["analyst_session"])
+        self.assertEqual(event["outcome"], "NEEDS_REVIEW")
 
     def test_partial_source_is_resumable(self):
         class Incomplete(Adapter):

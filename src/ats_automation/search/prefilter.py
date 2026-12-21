@@ -7,21 +7,33 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import date
+from datetime import date, datetime, timezone
 from decimal import Decimal
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from .checklist import result
 from .identity import normalize_url, digest
 
 
-CONTEXT_KINDS = {"mandatory_experience", "explicit_no_sponsorship", "annual_base_salary"}
+CONTEXT_KINDS = {"mandatory_experience", "explicit_no_sponsorship", "annual_base_salary",
+                 "mandatory_qualification_bullet_years"}
 SOURCE_NAMES = {"company_site", "linkedin", "indeed", "greenhouse", "lever", "ashby", "workday"}
 _EXPERIENCE = re.compile(
     r"^(?:minimum(?: of)?|at least|required(?: experience)?[: ]|"
     r"expérience minimale(?: de)?|au moins)\s+(\d+(?:\.\d+)?)\s*(?:\+\s*)?(?:years?|ans?)"
     r"(?:\s+of\s+(?:relevant |professional |work )?experience|\s+d['’]expérience)[.!]?$", re.I
 )
+# Verified Thread AI Ashby layout separates qualifications from optional items.
+_QUALIFICATION_HEADING = re.compile(r"what we['’]re looking for:?", re.I)
+_OPTIONAL_HEADING = re.compile(r"nice to haves?:?", re.I)
+_FIRST_EXPERIENCE_BULLET = re.compile(r"[-•]\s+(\d+(?:\.\d+)?)\+\s+years?\s+of\s+"
+                                     r"(?:[^\n]*?\bexperience\b)[^\n]*", re.I)
+_EXPERIENCE_WAIVER = re.compile(r"\b(?:equivalent|comparable|alternative|instead|waiv\w*|"
+                                r"not required|not a hard requirement|not (?:essential|mandatory|strictly required)|"
+                                r"(?:less|fewer) (?:years? (?:of )?)?experience|flexible|may substitute|degree in lieu)\b", re.I)
+_OPTIONAL_BULLET = re.compile(r"\b(?:or|preferred|ideally|bonus|nice to have|desirable|"
+                              r"optional|a plus|helpful|not required)\b", re.I)
 _NO_SPONSORSHIP = re.compile(
     r"^(?:(?:visa\s+)?sponsorship (?:is |will be )?not (?:available|provided|offered|supported)|"
     r"(?:visa\s+)?sponsorship (?:is )?unavailable|"
@@ -83,6 +95,89 @@ def _verified_snapshot(listing: dict, snapshot: dict) -> bool:
         return False
 
 
+def valid_context_scope(rule: dict) -> bool:
+    """The learned handler supports only the observed tenant and source layout."""
+    if (rule.get("kind") not in CONTEXT_KINDS or not isinstance(rule.get("sources"), list)
+            or not rule["sources"] or not set(rule["sources"]) <= SOURCE_NAMES):
+        return False
+    if rule.get("market") not in (None, "", "US", "FR", "GB"):
+        return False
+    if rule["kind"] == "mandatory_qualification_bullet_years":
+        return rule["sources"] == ["ashby"] and rule.get("tenant") == "thread-ai"
+    return "tenant" not in rule
+
+
+def _qualification_bullet(listing: dict, text: str, rule: dict):
+    url = urlsplit(listing["canonical_url"])
+    identifier = listing.get("source_job_id", "")
+    if (not valid_context_scope(rule) or listing.get("provider_tenant") != rule["tenant"]
+            or url.netloc.lower() != "jobs.ashbyhq.com" or not isinstance(identifier, str)
+            or not re.fullmatch(r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}", identifier)
+            or url.path.strip("/").split("/") != [rule["tenant"], identifier]):
+        return None
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    headings = [index for index, line in enumerate(lines) if _QUALIFICATION_HEADING.fullmatch(line)]
+    if len(headings) != 1:
+        return None
+    start = headings[0] + 1
+    ends = [index for index in range(start, len(lines)) if _OPTIONAL_HEADING.fullmatch(lines[index])]
+    if len(ends) != 1 or not start < ends[0]:
+        return None
+    section = lines[start:ends[0]]
+    if (not all(line.startswith(("- ", "• ")) for line in section)
+            or _EXPERIENCE_WAIVER.search(text) or _OPTIONAL_BULLET.search(section[0])
+            or any(re.match(r"[-•]\s+or\b", line, re.I) for line in section[1:])
+            or any(re.search(r"\bor\s+(?:\d+|one|two|three|four|five|six|an?\s+degree|equivalent)\b",
+                                line, re.I) for line in section[1:])):
+        return None
+    match = _FIRST_EXPERIENCE_BULLET.fullmatch(section[0])
+    if not match:
+        return None
+    return match[1], lines[start - 1] + "\n" + section[0]
+
+
+def _publication_age(listing: dict, snapshot: dict, today: date) -> tuple[str, str, int] | None:
+    """Use publication metadata only; creation, edit and unknown dates are inconclusive."""
+    meta = snapshot.get("metadata") or {}
+    source = listing.get("source")
+    url = urlsplit(listing["canonical_url"])
+    tenant, identifier = listing.get("provider_tenant"), listing.get("source_job_id")
+    provider_field = None
+    if source == "greenhouse" and url.netloc.lower() in {
+        "boards.greenhouse.io", "job-boards.greenhouse.io", "job-boards.eu.greenhouse.io"
+    } and tenant and identifier and str(identifier).isdecimal():
+        if url.path.strip("/").split("/") == [tenant, "jobs", str(identifier)]:
+            provider_field = "first_published"
+    elif source == "ashby" and url.netloc.lower() == "jobs.ashbyhq.com" and tenant and identifier:
+        if url.path.strip("/").split("/") == [tenant, str(identifier)]:
+            provider_field = "publishedAt"
+    fields = ["publication_date", "datePosted"]
+    if provider_field:
+        fields.insert(0, provider_field)
+    values = [(field, meta[field]) for field in fields if meta.get(field) not in (None, "")]
+    if not values:
+        return None
+    dates = set()
+    for _, value in values:
+        if not isinstance(value, str):
+            return None
+        try:
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+                dates.add(date.fromisoformat(value))
+            elif re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})", value):
+                timestamp = datetime.fromisoformat(value.replace("Z", "+00:00"))
+                dates.update((timestamp.date(), timestamp.astimezone(timezone.utc).date()))
+            else:
+                return None
+        except ValueError:
+            return None
+    # Conflicting or timezone-ambiguous publication dates are sent to analysis.
+    if len(dates) != 1:
+        return None
+    age = (today - next(iter(dates))).days
+    return values[0][0], values[0][1], age
+
+
 def prefilter(listing: dict, snapshot: dict, rules: dict, *, today: date) -> dict | None:
     """Only conclusive source facts are refusals; ambiguous free text falls through."""
     meta = snapshot.get("metadata") or {}
@@ -95,14 +190,12 @@ def prefilter(listing: dict, snapshot: dict, rules: dict, *, today: date) -> dic
         return None
     if meta.get("active") is False:
         return reject("inactive", "INACTIVE_JOB", "active", "active=false")
-    if meta.get("publication_date"):
-        try:
-            age = (today - date.fromisoformat(meta["publication_date"])).days
-        except (ValueError, TypeError):
-            age = -1
-        if age > rules["max_age_days"]:
-            return reject("publication_age", "POSTING_TOO_OLD", "recency",
-                          meta["publication_date"], age=age)
+    publication = _publication_age(listing, snapshot, today)
+    if publication and publication[2] > rules["max_age_days"]:
+        field, value, age = publication
+        return reject("publication_age", "POSTING_TOO_OLD", "recency",
+                      f"{field}={value}", age=age, publication_field=field,
+                      evaluated_on=today.isoformat())
     employment = str(meta.get("employment_type", "")).casefold()
     if employment in rules["excluded_employment_types"]:
         return reject("structured_employment_type", "EXCLUDED_EMPLOYMENT", "contract",
@@ -119,6 +212,12 @@ def prefilter(listing: dict, snapshot: dict, rules: dict, *, today: date) -> dic
         if rule.get("market") and rule["market"] != market:
             continue
         kind = rule["kind"]
+        if kind == "mandatory_qualification_bullet_years":
+            found = _qualification_bullet(listing, text, rule)
+            if found and Decimal(found[0]) > rules["maximum_required_experience_years"]:
+                return reject(rule["id"], "MANDATORY_EXPERIENCE_EXCEEDED", "experience", found[1],
+                              minimum_years=found[0], tenant=rule["tenant"])
+            continue
         for clause in _lines(text):
             if kind == "mandatory_experience":
                 match = _EXPERIENCE.fullmatch(clause)
@@ -166,8 +265,7 @@ def load_rules(path: Path) -> dict:
     ]
     seen = set()
     for entry in rules.get("context_rules", []):
-        if (entry["kind"] not in CONTEXT_KINDS or entry["id"] in seen or not entry["sources"]
-                or not set(entry["sources"]) <= SOURCE_NAMES):
+        if not valid_context_scope(entry) or entry["id"] in seen:
             raise ValueError("Invalid contextual rule")
         seen.add(entry["id"])
     return rules

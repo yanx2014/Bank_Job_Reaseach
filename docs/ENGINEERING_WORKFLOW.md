@@ -29,4 +29,4 @@ Use README and the handbook to locate current requirements and interfaces. Searc
 
 ## Approved Plan-mode records
 
-Maintain project-scoped plan files and approval revisions under `runtime/private/plan_history/`. Use `docs/plans/` for public-safe summaries and artifact manifests linked to issue, commit, PR and release evidence. Capture actual changes and verification outcomes. Temporary visual evidence expires after 24 hours on the next project run; preserve durable capture metadata and test results.
+Maintain project-scoped plan files and approval revisions under `runtime/private/plan_history/`. Use `docs/plans/` for public-safe summaries and artifact manifests linked to issue, commit, PR and release evidence. Record actual changes and verification outcomes using Markdown, original test-output logs, manifests and traces. No new visual proof is generated. Existing registered temporary visual evidence expires after 24 hours on the next project run; preserve durable historical capture metadata and test results.

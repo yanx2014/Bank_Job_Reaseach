@@ -7,7 +7,7 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-from .prefilter import CONTEXT_KINDS, SOURCE_NAMES
+from .prefilter import SOURCE_NAMES, valid_context_scope
 
 GATE_KINDS = {
     "experience": "mandatory_experience",
@@ -87,10 +87,8 @@ def reviewed_rule(proposal: dict, approval: dict) -> dict:
             or not approval["reviewer"] or approval["reviewer"] == approval["author"]):
         raise ValueError("Independent review and passing test evidence required")
     scope = proposal.get("scope")
-    if not scope or scope != approval["reviewed_scope"] or scope["kind"] not in CONTEXT_KINDS:
+    if not scope or scope != approval["reviewed_scope"] or not valid_context_scope(scope):
         raise ValueError("Approved scope does not bind to a supported handler")
-    if not scope["sources"] or not set(scope["sources"]) <= SOURCE_NAMES:
-        raise ValueError("Invalid source scope")
     if not proposal.get("observations") or not all(item.get("excerpt") and item.get("content_hash")
                                                    for item in proposal["observations"]):
         raise ValueError("Actual source refusal evidence required")

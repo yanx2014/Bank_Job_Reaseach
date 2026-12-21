@@ -65,7 +65,7 @@ class QueryPlanningTests(unittest.TestCase):
                          "terminal_evidence":"No results","terminal_url":scope["url"],
                          "observed_scope": observed,
                          "page_observations":[{"number":1,"url":scope["url"],
-                                               "fingerprint":"a"*64,"exact_count":0}]},
+                                               "fingerprint":"a"*64,"exact_count":0, "observed_scope": observed}]},
                        "listings":[]}
             filename = receipt_path(path, "linkedin", first)
             port = SourceReceiptPort(path)
@@ -74,6 +74,10 @@ class QueryPlanningTests(unittest.TestCase):
             persist()
             self.assertTrue(port.discover("linkedin",first).complete)
             self.assertFalse(port.discover("linkedin",second).complete)
+            receipt["coverage"]["page_observations"][0]["observed_scope"] = {**observed, "native_filters": {}}
+            persist()
+            self.assertFalse(port.discover("linkedin",first).complete)
+            receipt["coverage"]["page_observations"][0]["observed_scope"] = observed
             receipt["coverage"]["observed_scope"] = {**observed, "location":"United Kingdom"}
             persist()
             self.assertFalse(port.discover("linkedin",first).complete)
@@ -102,3 +106,35 @@ class QueryPlanningTests(unittest.TestCase):
             persist()
             self.assertFalse(port.discover("linkedin",first).complete)
             self.assertEqual(port.discover("linkedin",first).reason, "incomplete")
+
+    def test_repeated_page_url_cannot_prove_complete_pagination(self):
+        row = planned_targets([target("linkedin")], POLICY)[0]
+        scope = scope_for("linkedin", row)
+        observed = {key: row["query_plan"][key] for key in ("keywords", "location", "native_filters")}
+        base = {"url": scope["url"], "exact_count": 0, "observed_scope": observed}
+        first = {**base, "number": 1, "fingerprint": "a" * 64}
+        second = {**base, "number": 2, "fingerprint": "b" * 64}
+        receipt = {"version": 1, "scope": scope, "captured_at": datetime.now(timezone.utc).isoformat(),
+                   "capture_method": "authorized_codex_readonly_browser",
+                   "coverage": {"complete": True, "pages": 2, "terminal": "exhausted",
+                                "terminal_evidence": "Last page", "terminal_url": scope["url"],
+                                "observed_scope": observed, "page_observations": [first, second]},
+                   "listings": []}
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp)
+            filename = receipt_path(path, "linkedin", row)
+            port = SourceReceiptPort(path)
+            def persist():
+                filename.write_text(json.dumps(receipt), encoding="utf-8")
+            persist()
+            self.assertFalse(port.discover("linkedin", row).complete)
+            receipt["coverage"]["complete"] = False
+            receipt["coverage"]["terminal"] = "incomplete"
+            persist()
+            self.assertEqual(port.discover("linkedin", row).reason, "incomplete")
+            receipt["coverage"]["complete"] = True
+            receipt["coverage"]["terminal"] = "exhausted"
+            second["url"] = scope["url"] + "&start=25"
+            receipt["coverage"]["terminal_url"] = second["url"]
+            persist()
+            self.assertTrue(port.discover("linkedin", row).complete)
