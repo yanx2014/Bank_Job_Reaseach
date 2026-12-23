@@ -9,3 +9,6 @@ Use Markdown reports, actual execution logs and structured manifests as evidence
 
 
 When an approved source requires authentication, invoke the platform-authentication-agent contract and the conditional authentication skills in AGENTS.md. Require the authenticated-search client access contract and the current approved platform CSV. If unavailable, report partial coverage; never access the protected authentication storage directly.
+
+
+The current MCP session tools provide navigation and lifecycle information only. Use independently authorized read-only browser observations and verified source receipts for complete job content, filter evidence and result coverage. Keep MCP-only search results partial and screenshots disabled.

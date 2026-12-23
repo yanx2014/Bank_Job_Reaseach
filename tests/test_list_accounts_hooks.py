@@ -20,7 +20,7 @@ class FakeAccess:
 
     def authorize(self, platform, operation, url=None, *, extra_origins=(), expected_revision=None):
         allowed = (self.enabled and platform == "linkedin.com"
-                   and operation in {"list_accounts", "connect_account", "open_session", "session_navigate", "session_read_page", "list_sessions"}
+                   and operation in {"list_accounts", "connect_account", "open_session", "session_navigate", "session_status", "list_sessions", "close_session"}
                    and expected_revision == self.revision
                    and (url is None or url.startswith("https://www.linkedin.com/")))
         return SimpleNamespace(allowed=allowed, mcp_platform="linkedin.com", revision=self.revision)
@@ -117,9 +117,10 @@ class HookTests(unittest.TestCase):
         for operation, extra in (
             ("connect_account", {"url": "https://www.linkedin.com/login"}),
             ("open_session", {"url": allowed_url, "account_alias": "a" * 24}),
-            ("session_navigate", {"url": allowed_url, "current_url": allowed_url, "session_id": "s"}),
-            ("session_read_page", {"current_url": allowed_url, "session_id": "s"}),
+            ("session_navigate", {"url": allowed_url, "current_url": allowed_url, "session_id": "s" * 24}),
+            ("session_status", {"current_url": allowed_url, "session_id": "s" * 24}),
             ("list_sessions", {}),
+            ("close_session", {"session_id": "s" * 24}),
         ):
             with self.subTest(operation=operation):
                 self.assertEqual(self.pre(tool_name=SERVER_PREFIX + operation,
@@ -130,9 +131,26 @@ class HookTests(unittest.TestCase):
                                   tool_input=base | {"url": allowed_url})["decision"], "block")
         self.assertEqual(self.pre(tool_name=SERVER_PREFIX + "session_screenshot",
                                   tool_input=base)["decision"], "block")
+        for refused_operation in ("session_read_page", "session_health", "session_screenshot"):
+            self.assertEqual(self.pre(tool_name=SERVER_PREFIX + refused_operation,
+                                      tool_input=base | {"current_url": allowed_url,
+                                                         "session_id": "s" * 24})["decision"], "block")
+        for extra in (
+            {"current_url": "https://www.indeed.com/jobs/", "session_id": "s" * 24},
+            {"current_url": allowed_url},
+            {"current_url": allowed_url, "session_id": "not-an-alias"},
+            {"session_id": "s" * 24},
+        ):
+            self.assertEqual(self.pre(tool_name=SERVER_PREFIX + "session_status",
+                                      tool_input=base | extra)["decision"], "block")
         self.access.enabled = False
+        # The facade's internal cleanup may reconcile owned revoked sessions.
+        # External hook invocations do not bypass current authorization.
         self.assertEqual(self.pre(tool_name=SERVER_PREFIX + "close_session",
-                                  tool_input=base | {"session_id": "s"}), {})
+                                  tool_input=base | {"session_id": "s" * 24})["decision"], "block")
+        self.assertEqual(self.pre(tool_name=SERVER_PREFIX + "session_status",
+                                  tool_input=base | {"current_url": allowed_url,
+                                                     "session_id": "s" * 24})["decision"], "block")
 
     def test_raw_external_mcp_tool_is_blocked(self):
         direct = {**self.event, "tool_name": "mcp__accounts_connection__list_accounts"}

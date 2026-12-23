@@ -1,0 +1,114 @@
+{
+  "plan_id": "2026-12-21-authenticated-search-6b13f8a2",
+  "revision": 3,
+  "baseline": "f41fb2e1d3b8856d3486ef587842dbea95323430",
+  "issue": 10,
+  "pull_request": 11,
+  "artifacts": [
+    {
+      "change": "M",
+      "path": "AGENTS.md"
+    },
+    {
+      "change": "M",
+      "path": "docs/AUTHENTICATED_SEARCH_RUNBOOK.md"
+    },
+    {
+      "change": "M",
+      "path": "docs/JOB_SEARCH_ACCEPTANCE.md"
+    },
+    {
+      "change": "M",
+      "path": "docs/JOB_SEARCH_RUNBOOK.md"
+    },
+    {
+      "change": "M",
+      "path": "docs/plans/2026-12-21-authenticated-search-6b13f8a2/summary.md"
+    },
+    {
+      "change": "M",
+      "path": "skills/check-platform-access/SKILL.md"
+    },
+    {
+      "change": "M",
+      "path": "skills/connect-platform-account/SKILL.md"
+    },
+    {
+      "change": "M",
+      "path": "skills/manage-platform-sessions/SKILL.md"
+    },
+    {
+      "change": "M",
+      "path": "skills/open-authenticated-session/SKILL.md"
+    },
+    {
+      "change": "M",
+      "path": "skills/search-common/references/platform-authentication-agent.md"
+    },
+    {
+      "change": "M",
+      "path": "skills/search-company/SKILL.md"
+    },
+    {
+      "change": "M",
+      "path": "skills/search-job-platforms/SKILL.md"
+    },
+    {
+      "change": "M",
+      "path": "skills/search-tracked-companies/SKILL.md"
+    },
+    {
+      "change": "M",
+      "path": "src/ats_automation/search/account_mcp_client.py"
+    },
+    {
+      "change": "M",
+      "path": "src/ats_automation/search/account_mcp_facade.py"
+    },
+    {
+      "change": "M",
+      "path": "src/ats_automation/search/adapters/authenticated_search_session.py"
+    },
+    {
+      "change": "M",
+      "path": "src/ats_automation/search/adapters/legacy_authenticated_port.py"
+    },
+    {
+      "change": "M",
+      "path": "src/ats_automation/search/mcp_hook_policy.py"
+    },
+    {
+      "change": "M",
+      "path": "src/ats_automation/search/platform_access.py"
+    },
+    {
+      "change": "M",
+      "path": "tests/test_account_mcp_client.py"
+    },
+    {
+      "change": "M",
+      "path": "tests/test_account_mcp_facade.py"
+    },
+    {
+      "change": "M",
+      "path": "tests/test_authenticated_search_session.py"
+    },
+    {
+      "change": "M",
+      "path": "tests/test_legacy_authenticated_port.py"
+    },
+    {
+      "change": "M",
+      "path": "tests/test_list_accounts_hooks.py"
+    },
+    {
+      "change": "M",
+      "path": "tests/test_platform_access.py"
+    },
+    {
+      "change": "A",
+      "path": "docs/plans/2026-12-21-authenticated-search-6b13f8a2/artifacts-r3.json"
+    }
+  ],
+  "private_artifacts": "Exact approved plan, acceptance evidence, test logs and hashes are retained in the private project plan history."
+}

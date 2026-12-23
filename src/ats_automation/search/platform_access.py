@@ -21,11 +21,14 @@ from .catalog import (
 AUTH_MODES = {"required", "preferred", "when-needed"}
 INVENTORY_OPERATIONS = {"list_accounts", "list_sessions"}
 LOGIN_OPERATIONS = {"connect_account", "login_redirect"}
-SEARCH_OPERATIONS = {
-    "open_session", "session_navigate", "session_read_page", "session_health",
-    "session_search", "session_apply_filters", "session_enumerate_results",
-    "session_next_page", "session_expand_description", "session_extract_detail",
-    "session_inspect",
+SEARCH_OPERATIONS = {"open_session", "session_navigate", "session_status"}
+# Earlier revisions proposed content/interactive operations that are absent
+# from the observed external MCP contract. The CSV migration never turns them
+# into newly approved operations.
+OBSOLETE_OPERATIONS = {
+    "session_read_page", "session_health", "session_search",
+    "session_apply_filters", "session_enumerate_results", "session_next_page",
+    "session_expand_description", "session_extract_detail", "session_inspect",
 }
 OPERATIONS = INVENTORY_OPERATIONS | LOGIN_OPERATIONS | SEARCH_OPERATIONS | {"close_session"}
 PLATFORM_NAME = re.compile(r"[a-z0-9][a-z0-9._-]{0,126}")
@@ -316,6 +319,39 @@ def propose_authentication(root: Path, platform: str, policy: dict) -> str:
     return revision(path)
 
 
+def migrate_status_policy(root: Path) -> int:
+    """Stage contract-compatible CSV operations without adding approvals.
+
+    A previous page-read permission can be proposed as lifecycle-only status.
+    Other retired operations are removed. A changed auth fingerprint must
+    remain pending until explicitly authorized under the current contract.
+    """
+    path = PlatformAccess(root).catalog_path
+    current_revision = revision(path)
+    rows = load_catalog(path)
+    changed = 0
+    for row in rows:
+        if not row["auth_operations"]:
+            continue
+        operations = json.loads(row["auth_operations"])
+        if (not isinstance(operations, list)
+                or any(not isinstance(item, str) for item in operations)
+                or len(set(operations)) != len(operations)
+                or not set(operations) <= OPERATIONS | OBSOLETE_OPERATIONS):
+            raise ValueError("invalid_migration_operation")
+        migrated = list(dict.fromkeys(
+            "session_status" if item == "session_read_page" else item
+            for item in operations
+            if item not in OBSOLETE_OPERATIONS or item == "session_read_page"
+        ))
+        if migrated != operations:
+            row["auth_operations"] = json.dumps(migrated, separators=(",", ":"))
+            changed += 1
+    if changed:
+        write_catalog(path, rows, current_revision)
+    return changed
+
+
 def main(argv: list[str] | None = None) -> int:
     """Inspect access or explicitly stage a policy proposal without approval."""
     import argparse
@@ -329,6 +365,16 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--policy", type=Path,
                         help="JSON file for a propose-auth operation; does not approve")
     args = parser.parse_args(argv)
+    if args.operation == "migrate-status-policy":
+        if args.platform != "all" or args.policy is not None or args.url is not None:
+            parser.error("migrate-status-policy requires platform all and no additional arguments")
+        try:
+            changed = migrate_status_policy(args.root)
+        except (OSError, ValueError, TypeError, KeyError, RuntimeError):
+            print(json.dumps({"status": "error", "reason": "migration_rejected"}))
+            return 1
+        print(json.dumps({"status": "migrated", "rows_changed": changed}))
+        return 0
     if args.operation == "propose-auth":
         if args.policy is None or args.url is not None:
             parser.error("propose-auth requires --policy and no --url")

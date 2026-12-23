@@ -2,15 +2,15 @@
 
 Keep one client context open for the entire worker lifetime. The client owns
 an in-memory mapping of account aliases and session references; raw identifiers,
-provider URLs returned by the service, and page bodies never leave that mapping
-or enter reports. No vault files are opened here. The original, reviewed MCP
+provider URLs and account metadata returned by the service never leave that mapping
+or enter reports. No vault files are opened here. The current, reviewed MCP
 contract is required; protocol failures never trigger a different tool path.
 
-Legacy responses do not prove authenticated identity, complete offer extraction,
+Current responses do not prove authenticated identity, complete offer extraction,
 or pre-navigation redirect enforcement. The client returns only observed session
 metadata and incomplete coverage. It never submits forms or retries ambiguous
 operations automatically. An authorized existing connection is required before
-using this client. Legacy login may allow its own configured SSO defaults.
+using this client. External login may allow its own configured SSO defaults.
 """
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ import os
 import re
 import uuid
 from contextlib import AsyncExitStack, asynccontextmanager
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import AsyncIterator, Protocol, Callable, Awaitable
 
@@ -40,6 +40,7 @@ class _TransportUnavailable(AccountMcpError):
 
 class ToolTransport(Protocol):
     async def call_tool(self, name: str, arguments: dict) -> object: ...
+    async def list_tools(self) -> object: ...
 
 
 @dataclass(frozen=True)
@@ -55,6 +56,8 @@ class _Session:
     raw_session: str
     revision: str
     url: str
+    raw_account: str
+    owner_pid: int | None = None
 
 
 @dataclass(frozen=True)
@@ -65,6 +68,71 @@ class SessionScope:
     revision: str
     current_url: str
 
+
+# The reviewed external tool names and argument schemas. Screenshot is recognized
+# for handshake compatibility only, and is never admitted by the client.
+_TOOL_SCHEMAS = {
+    "connect_account": ({"url"}, {
+        "url": "string", "timeout_seconds": "integer", "extra_allowed_domains": "nullable_string_array",
+    }),
+    "list_accounts": (set(), {"platform": "nullable_string"}),
+    "open_session": ({"platform", "account"}, {
+        "platform": "string", "account": "string", "url": "nullable_string", "headless": "boolean",
+    }),
+    "session_navigate": ({"session_id", "url"}, {"session_id": "string", "url": "string"}),
+    "session_screenshot": ({"session_id"}, {"session_id": "string"}),
+    "close_session": ({"session_id"}, {"session_id": "string"}),
+    "session_status": ({"session_id"}, {"session_id": "string"}),
+    "list_sessions": (set(), {}),
+}
+_CLOSED_REASONS = {"user", "hard_cap", "idle_timeout", "closed", "error"}
+
+
+def _schema_kind(schema) -> str:
+    """Normalize only the reviewed FastMCP scalar and nullable schemas."""
+    if not isinstance(schema, dict):
+        raise ValueError("invalid_schema")
+    if "anyOf" in schema:
+        members = schema["anyOf"]
+        if not isinstance(members, list) or len(members) != 2:
+            raise ValueError("invalid_schema")
+        kinds = {_schema_kind(member) for member in members}
+        if kinds == {"null", "string"}:
+            return "nullable_string"
+        if kinds == {"null", "string_array"}:
+            return "nullable_string_array"
+        raise ValueError("invalid_schema")
+    kind = schema.get("type")
+    if kind == "array" and _schema_kind(schema.get("items")) == "string":
+        return "string_array"
+    if kind in {"string", "integer", "boolean", "null"}:
+        return kind
+    raise ValueError("invalid_schema")
+
+
+def _validate_capabilities(response) -> None:
+    """Reject removed, missing, added or incompatible tools before dispatch."""
+    if hasattr(response, "model_dump"):
+        response = response.model_dump(by_alias=True, exclude_none=True)
+    if not isinstance(response, dict) or response.get("nextCursor") or not isinstance(response.get("tools"), list):
+        raise ValueError("invalid_capability_inventory")
+    tools = response["tools"]
+    seen = set()
+    for tool in tools:
+        if not isinstance(tool, dict) or tool.get("name") not in _TOOL_SCHEMAS or tool["name"] in seen:
+            raise ValueError("unexpected_tool")
+        name, schema = tool["name"], tool.get("inputSchema")
+        seen.add(name)
+        required, properties = _TOOL_SCHEMAS[name]
+        if (not isinstance(schema, dict) or schema.get("type") != "object"
+                or set(schema.get("required", [])) != required
+                or not isinstance(schema.get("properties"), dict)
+                or set(schema["properties"]) != set(properties)):
+            raise ValueError("incompatible_tool_schema")
+        if any(_schema_kind(schema["properties"][key]) != kind for key, kind in properties.items()):
+            raise ValueError("incompatible_tool_schema")
+    if seen != set(_TOOL_SCHEMAS):
+        raise ValueError("missing_tool")
 
 _LEGACY_ACCOUNT_FIELDS = {
     "platform", "account", "email", "login_url", "captured_at", "persistent",
@@ -123,6 +191,7 @@ class AccountMcpClient:
         self._connection_uncertain = False
         self._lock = asyncio.Lock()
         self._closed = False
+        self._contract_verified = False
 
     def _authorize(self, platform: str, operation: str, revision: str,
                    url: str | None = None, extra_origins: tuple[str, ...] = ()) -> AccessDecision:
@@ -141,7 +210,20 @@ class AccountMcpClient:
             raise AccountMcpError("platform_not_authorized")
         return decision
 
+    async def verify_contract(self) -> None:
+        """Discover the exact external API before issuing any account operation."""
+        if self._contract_verified:
+            return
+        try:
+            _validate_capabilities(await self._transport.list_tools())
+        except Exception:
+            raise AccountMcpError("account_mcp_contract_changed") from None
+        self._contract_verified = True
+
     async def _invoke(self, name: str, arguments: dict) -> dict:
+        if name not in _TOOL_SCHEMAS or name == "session_screenshot":
+            raise AccountMcpError("operation_not_authorized")
+        await self.verify_contract()
         try:
             response = await self._transport.call_tool(name, arguments)
             if hasattr(response, "model_dump"):
@@ -153,11 +235,23 @@ class AccountMcpClient:
             raise _TransportUnavailable("unverifiable_tool_response") from None
         except Exception:
             raise AccountMcpError("unverifiable_tool_response") from None
-        if result["status"] != "ok":
-            code = result.get("error_code")
-            raise AccountMcpError(code if isinstance(code, str) and code in _SAFE_ERRORS
-                                  else "tool_failed")
-        if result["error_code"] is not None or result["retryable"] is not False:
+        status, code = result["status"], result["error_code"]
+        if (status not in ("ok", "error") or type(result["retryable"]) is not bool
+                or not isinstance(result["reason"], str)):
+            raise AccountMcpError("unverifiable_tool_response")
+        if status == "error":
+            # A malformed error envelope must never release the durable mutation guard.
+            if not isinstance(code, str) or not code:
+                raise AccountMcpError("unverifiable_tool_response")
+            if code in _DEFINITE_MUTATION_FAILURES:
+                expected_retryable = code in {"USER_CANCELLED", "SESSION_LIMIT_REACHED"}
+                if result["retryable"] is not expected_retryable:
+                    raise AccountMcpError("unverifiable_tool_response")
+            raise AccountMcpError(code if code in _SAFE_ERRORS else "tool_failed")
+        if code is not None or result["retryable"] is not False:
+            raise AccountMcpError("unverifiable_tool_response")
+        # A non-persistent login capture may include a documented warning.
+        if result["reason"] and (name != "connect_account" or result.get("persistent") is not False):
             raise AccountMcpError("unverifiable_tool_response")
         return result
 
@@ -277,6 +371,7 @@ class AccountMcpClient:
                 raise AccountMcpError("invalid_connection_timeout")
             args = {"url": url, "timeout_seconds": timeout_seconds,
                     "extra_allowed_domains": [origin.removeprefix("https://") for origin in extra_origins]}
+            await self.verify_contract()
             ticket = self._reserve_mutation(platform)
             try:
                 data = await self._invoke("connect_account", args)
@@ -303,6 +398,19 @@ class AccountMcpClient:
                 raise AccountMcpError("account_scope_mismatch")
             if len(self._sessions) >= 3:
                 raise AccountMcpError("session_limit_reached")
+            await self.verify_contract()
+            # Machine-wide inventory is advisory, never an ownership grant.
+            try:
+                self._authorize(platform, "list_sessions", expected_revision)
+            except AccountMcpError as exc:
+                if str(exc) != "platform_not_authorized":
+                    raise
+            else:
+                total, _ = await self._server_sessions()
+                self._authorize(platform, "list_sessions", expected_revision)
+                if total >= 3:
+                    raise AccountMcpError("session_limit_reached")
+            self._authorize(platform, "open_session", expected_revision, url)
             arguments = {"platform": platform, "account": account.raw_account,
                          "url": url, "headless": headless}
             ticket = self._reserve_mutation(platform)
@@ -316,6 +424,11 @@ class AccountMcpClient:
                         or session.get("closed") is not False
                         or any(record.raw_session == raw_session for record in self._sessions.values())):
                     raise AccountMcpError("invalid_session_result")
+                if session.get("external", False) is not False:
+                    raise AccountMcpError("invalid_session_result")
+                owner_pid = session.get("owner_pid")
+                if owner_pid is not None and (type(owner_pid) is not int or owner_pid <= 0):
+                    raise AccountMcpError("invalid_session_result")
                 page = session.get("page")
                 self._verify_page(page, platform, expected_revision, "open_session", url)
             except BaseException as exc:
@@ -323,9 +436,9 @@ class AccountMcpClient:
                 raise
             self._finish_mutation(ticket)
             alias = uuid.uuid4().hex
-            self._sessions[alias] = _Session(platform, raw_session, expected_revision, url)
+            self._sessions[alias] = _Session(platform, raw_session, expected_revision, url, account.raw_account, owner_pid)
             return _ok(session_id=alias, platform=platform, authentication_verified=False,
-                       coverage="partial")
+                       destination_verified=True, coverage="partial")
 
     def _verify_page(self, page, platform: str, revision: str, operation: str, target: str) -> None:
         # A legacy goto failure can leave the prior page open. Require exact
@@ -366,71 +479,161 @@ class AccountMcpClient:
             except BaseException:
                 self._quarantined.add(session_id)
                 raise
-            self._sessions[session_id] = _Session(session.platform, session.raw_session, session.revision, url)
+            self._sessions[session_id] = replace(session, url=url)
             return _ok(session_id=session_id, destination_verified=True, coverage="partial")
 
-    async def session_read_page(self, session_id: str, *,
-                                expected_scope: SessionScope | None = None) -> dict:
-        """Check the session destination; withhold unverified generic page content."""
+    def _validate_owned_info(self, info, session: _Session, *, require_owner: bool = True) -> int | None:
+        """Check identity and process ownership before any status projection."""
+        if (not isinstance(info, dict) or info.get("session_id") != session.raw_session
+                or info.get("platform") != session.platform or info.get("account") != session.raw_account
+                or type(info.get("closed")) is not bool):
+            raise AccountMcpError("session_scope_mismatch")
+        owner_pid = info.get("owner_pid")
+        if ((require_owner and info.get("external") is not False)
+                or (not require_owner and info.get("external", False) is not False)
+                or (require_owner and (type(owner_pid) is not int or owner_pid <= 0))
+                or (owner_pid is not None and (type(owner_pid) is not int or owner_pid <= 0))
+                or (owner_pid is not None and session.owner_pid is not None and owner_pid != session.owner_pid)):
+            raise AccountMcpError("session_scope_mismatch")
+        return owner_pid
+
+    def _retire(self, session_id: str) -> None:
+        self._sessions.pop(session_id, None)
+        self._quarantined.discard(session_id)
+        self._cleanup_uncertain.discard(session_id)
+
+    def _lifecycle(self, session_id: str, info: dict, session: _Session, *,
+                   require_owner: bool = True) -> dict:
+        owner_pid = self._validate_owned_info(info, session, require_owner=require_owner)
+        closed = info["closed"]
+        reason = info.get("closed_by")
+        if closed:
+            reason = reason if isinstance(reason, str) and reason in _CLOSED_REASONS else "unknown"
+            self._retire(session_id)
+        else:
+            reason = None
+            if owner_pid is not None:
+                self._sessions[session_id] = replace(session, owner_pid=owner_pid)
+        return _ok(session_id=session_id, platform=session.platform, closed=closed,
+                   closed_by=reason, lifecycle_verified=True, authentication_verified=False,
+                   coverage="partial")
+
+    async def _owned_status(self, session_id: str, session: _Session) -> dict:
+        """Query only an already bound raw ID; absence is never terminal proof."""
+        try:
+            result = await self._invoke("session_status", {"session_id": session.raw_session})
+            return self._lifecycle(session_id, result.get("session"), session)
+        except BaseException:
+            self._quarantined.add(session_id)
+            raise
+
+    async def session_status(self, session_id: str, *, expected_scope: SessionScope | None = None,
+                             reconciliation: bool = False) -> dict:
+        """Verify lifecycle of an owned session, without implying current page access.
+
+        Reconciliation is limited to already owned handles, including cleanup
+        after catalog revocation. It cannot grant browsing or expose raw metadata.
+        """
         async with self._lock:
             session = self._checked_session(session_id, expected_scope)
-            if session_id in self._quarantined:
-                raise AccountMcpError("session_reconciliation_required")
-            self._authorize(session.platform, "session_read_page", session.revision, session.url)
-            try:
-                result = await self._invoke("session_read_page", {"session_id": session.raw_session})
-                if result.get("session_id") != session.raw_session:
-                    raise AccountMcpError("session_scope_mismatch")
-                page = result.get("page")
-                self._verify_page(page, session.platform, session.revision, "session_read_page", session.url)
-                if not isinstance(page.get("text"), str) or type(page.get("truncated")) is not bool:
-                    raise AccountMcpError("invalid_page_result")
-            except BaseException:
-                self._quarantined.add(session_id)
-                raise
-            return _ok(session_id=session_id, destination_verified=True,
-                       complete=False, authentication_verified=False, truncated=page["truncated"],
-                       coverage="partial")
+            if not reconciliation:
+                self._authorize(session.platform, "session_status", session.revision, session.url)
+                if session_id in self._quarantined:
+                    raise AccountMcpError("session_reconciliation_required")
+            result = await self._owned_status(session_id, session)
+            if not reconciliation and not result["closed"]:
+                self._authorize(session.platform, "session_status", session.revision, session.url)
+            return result
+
+    async def _server_sessions(self) -> tuple[int, dict[str, dict]]:
+        """Validate global inventory, retaining raw data only for local decisions."""
+        result = await self._invoke("list_sessions", {})
+        records = result.get("sessions")
+        if (not isinstance(records, list) or type(result.get("count")) is not int
+                or result["count"] != len(records)):
+            raise AccountMcpError("session_inventory_rejected")
+        own = {}
+        seen = set()
+        for entry in records:
+            if (not isinstance(entry, dict) or not _safe_id(entry.get("session_id"))
+                    or not _safe_id(entry.get("platform")) or not _safe_id(entry.get("account"))
+                    or type(entry.get("external")) is not bool or type(entry.get("owner_pid")) is not int
+                    or entry["owner_pid"] <= 0 or entry.get("closed") is not False
+                    or entry["session_id"] in seen):
+                raise AccountMcpError("session_inventory_rejected")
+            seen.add(entry["session_id"])
+            if not entry["external"]:
+                own[entry["session_id"]] = entry
+        return len(records), own
 
     async def list_sessions(self, platform: str, expected_revision: str) -> dict:
-        """Return this worker's local handles; never expose global server inventory."""
+        """Project only active, locally known sessions from machine-wide inventory."""
         async with self._lock:
             self._authorize(platform, "list_sessions", expected_revision)
-            sessions = [{"session_id": alias, "platform": platform,
-                         "quarantined": alias in self._quarantined, "health_verified": False}
-                        for alias, value in self._sessions.items()
-                        if value.platform == platform and value.revision == expected_revision]
+            _, own = await self._server_sessions()
+            self._authorize(platform, "list_sessions", expected_revision)
+            sessions = []
+            for alias, session in list(self._sessions.items()):
+                if session.platform != platform or session.revision != expected_revision:
+                    continue
+                info = own.get(session.raw_session)
+                if info is None:
+                    # Registry absence is not evidence that a session ended.
+                    self._quarantined.add(alias)
+                    continue
+                owner_pid = self._validate_owned_info(info, session)
+                self._sessions[alias] = replace(session, owner_pid=owner_pid)
+                sessions.append({"session_id": alias, "platform": platform,
+                                 "quarantined": alias in self._quarantined, "lifecycle_verified": True})
             return _ok(count=len(sessions), sessions=sessions)
+
+    async def _reconcile_close(self, session_id: str, session: _Session) -> dict | None:
+        """A terminal status can confirm cleanup without replaying the close."""
+        try:
+            result = await self._owned_status(session_id, session)
+        except AccountMcpError:
+            return None
+        return result if result["closed"] else None
 
     async def _close(self, session_id: str) -> dict:
         session = self._session(session_id)
         if session_id in self._cleanup_uncertain:
+            resolved = await self._reconcile_close(session_id, session)
+            if resolved is not None:
+                return resolved
             raise AccountMcpError("session_cleanup_unverified")
         # Ownership authorizes resource cleanup even after catalog revocation.
         try:
             result = await self._invoke("close_session", {"session_id": session.raw_session})
             data = result.get("session")
-            if (not isinstance(data, dict) or data.get("session_id") != session.raw_session
-                    or data.get("closed") is not True):
+            self._validate_owned_info(data, session, require_owner=False)
+            if data["closed"] is not True:
                 raise AccountMcpError("session_cleanup_unverified")
-        except BaseException:
+        except BaseException as exc:
             self._quarantined.add(session_id)
             self._cleanup_uncertain.add(session_id)
+            if isinstance(exc, AccountMcpError):
+                resolved = await self._reconcile_close(session_id, session)
+                if resolved is not None:
+                    return resolved
             raise
-        del self._sessions[session_id]
-        self._quarantined.discard(session_id)
-        return _ok(session_id=session_id, closed=True)
+        return self._lifecycle(session_id, data, session, require_owner=False)
 
     async def close_session(self, session_id: str, *,
-                            expected_scope: SessionScope | None = None) -> dict:
+                            expected_scope: SessionScope | None = None,
+                            reconciliation: bool = False) -> dict:
+        """Close owned sessions, allowing explicit internal teardown after revocation."""
         async with self._lock:
-            self._checked_session(session_id, expected_scope)
+            session = self._checked_session(session_id, expected_scope)
+            if not reconciliation:
+                self._authorize(session.platform, "close_session", session.revision)
             return await self._close(session_id)
 
     async def aclose(self) -> None:
         async with self._lock:
             if self._closed:
                 return
+            unverified = False
             try:
                 for alias in list(self._sessions):
                     try:
@@ -438,6 +641,7 @@ class AccountMcpClient:
                     except AccountMcpError:
                         # Closing the owned stdio process is the remaining
                         # lifecycle fallback. Do not retry unverified cleanup.
+                        unverified = True
                         continue
             finally:
                 self._sessions.clear()
@@ -445,6 +649,8 @@ class AccountMcpClient:
                 self._quarantined.clear()
                 self._cleanup_uncertain.clear()
                 self._closed = True
+            if unverified:
+                raise AccountMcpError("session_cleanup_unverified")
 
 
 @asynccontextmanager
@@ -473,6 +679,7 @@ async def account_mcp_stdio(access: PlatformAccess, *, executable: Path,
             if retry_broker is None:
                 retry_broker = SessionRetryBroker(access.catalog_path.parent / "account_mcp_attempts.sqlite3")
             client = AccountMcpClient(access, session, retry_broker=retry_broker)
+            await client.verify_contract()
             try:
                 yield client
             finally:

@@ -151,30 +151,32 @@ def pre_tool_use(event: Mapping, access: PlatformAccess, approvals: InventoryApp
             if not isinstance(arguments, dict):
                 return blocked("invalid_platform_arguments")
             if operation not in {"connect_account", "open_session", "session_navigate",
-                                 "session_read_page", "list_sessions", "close_session"}:
+                                 "session_status", "list_sessions", "close_session"}:
                 return blocked("unknown_mcp_operation")
             platform = arguments.get("platform")
             revision = arguments.get("expected_revision")
             if not isinstance(platform, str) or not isinstance(revision, str):
                 return blocked("explicit_platform_and_revision_required")
             url = arguments.get("url")
-            if operation == "session_read_page":
+            if operation == "session_status":
                 url = arguments.get("current_url")
-            if operation in {"connect_account", "open_session", "session_navigate", "session_read_page"} and not isinstance(url, str):
+            if operation in {"connect_account", "open_session", "session_navigate", "session_status"} and not isinstance(url, str):
                 return blocked("explicit_destination_required")
+            if operation in {"session_navigate", "session_status", "close_session"}:
+                handle = arguments.get("session_id")
+                if not isinstance(handle, str) or ALIAS_PATTERN.fullmatch(handle) is None:
+                    return blocked("session_scope_required")
             if operation == "session_navigate" and not isinstance(arguments.get("current_url"), str):
                 return blocked("current_session_scope_required")
             if operation == "session_navigate":
                 current = access.authorize(platform, operation, arguments["current_url"],
                                            expected_revision=revision)
-                if not current.allowed:
+                if (not current.allowed or current.mcp_platform != platform
+                        or current.revision != revision):
                     return blocked("current_session_scope_denied")
-            if operation == "close_session":
-                # Cleanup must remain possible after revocation. The client
-                # independently verifies ownership of the opaque handle.
-                if not isinstance(arguments.get("session_id"), str):
-                    return blocked("session_scope_required")
-                return {}
+            # The hook has no trusted ownership mapping. Revoked sessions may
+            # be released by the already-owning client's internal cleanup path,
+            # while external facade calls still require current authorization.
             decision = access.authorize(platform, operation, url,
                                         extra_origins=arguments.get("extra_origins", ()),
                                         expected_revision=revision)

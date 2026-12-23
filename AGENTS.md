@@ -119,3 +119,6 @@ Use the canonical approved platform CSV and approval ledger for every account MC
 | Inspect or close a scoped session | [manage-platform-sessions](skills/manage-platform-sessions/SKILL.md) |
 
 Before authenticated account tools, require the [client access contract](docs/AUTHENTICATED_SEARCH_RUNBOOK.md), applicable trusted hooks and the [Platform Authentication Agent](skills/search-common/references/platform-authentication-agent.md) contract. Use a single approved platform per inventory request, enforce matching pre/post invocation context, and retain only opaque scoped account aliases. Never persist raw account inventory. If deployment is unavailable, report partial source coverage.
+
+
+Current external account tool contract: validate session_status for lifecycle only, and use only owned handles when managing machine-wide inventory. Do not call removed page-read operations or session_screenshot. Never access protected authentication files. Require independently verified job observations for complete search coverage.

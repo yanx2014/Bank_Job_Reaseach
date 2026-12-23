@@ -46,7 +46,8 @@ class LegacyAuthenticatedPortTests(unittest.TestCase):
                                        "metadata": {"active": True, "work_country": "US"}}}],
         }
         self.response = {"status": "ok", "destination_verified": True,
-                         "truncated": False, "complete": False,
+                         "destination_evidence": "prior_open_or_navigation",
+                         "lifecycle_verified": True,
                          "authentication_verified": False, "coverage": "partial"}
         self.calls = []
         self.receipts = SourceReceiptPort(self.root, now=lambda: self.now)
@@ -61,7 +62,7 @@ class LegacyAuthenticatedPortTests(unittest.TestCase):
         self.calls.append(url)
         return self.response
 
-    def test_generic_page_cannot_prove_listing_scope_or_completeness(self):
+    def test_status_cannot_prove_listing_scope_or_completeness(self):
         self.response.update(title="synthetic@example.invalid", body="Apply now. Python. 123",
                              native_filters=self.target["query_plan"]["native_filters"],
                              complete=True, authentication_verified=True)
@@ -69,7 +70,8 @@ class LegacyAuthenticatedPortTests(unittest.TestCase):
         self.assertEqual(self.calls, [self.target["url"]])
         self.assertFalse(result.complete)
         self.assertEqual(result.listings, [])
-        self.assertEqual(result.reason, "mcp_native_scope_or_detail_unverified")
+        self.assertEqual(result.pages, 0)
+        self.assertEqual(result.reason, "mcp_job_content_unavailable")
         self.assertNotIn("synthetic", repr(result))
         detail = self.port.detail("linkedin", {"canonical_url": self.detail_url})
         self.assertFalse(detail["complete"])
@@ -93,16 +95,21 @@ class LegacyAuthenticatedPortTests(unittest.TestCase):
         result = self.port.discover("linkedin", self.target)
         self.assertFalse(result.complete)
         self.assertEqual(result.listings, [])
-        self.assertEqual(result.reason, "mcp_native_scope_or_detail_unverified")
+        self.assertEqual(result.pages, 0)
+        self.assertEqual(result.reason, "mcp_job_content_unavailable")
 
-    def test_truncation_and_destination_fail_closed_even_with_receipt(self):
-        self.response["truncated"] = True
-        self.assertEqual(self.port.discover("linkedin", self.target).reason, "mcp_page_truncated")
+    def test_lifecycle_and_destination_fail_closed_even_with_receipt(self):
+        self.response["lifecycle_verified"] = False
+        self.assertEqual(self.port.discover("linkedin", self.target).reason, "mcp_session_lifecycle_unverified")
         self.write()
         self.response["destination_verified"] = False
         result = self.port.discover("linkedin", self.target)
         self.assertFalse(result.complete)
         self.assertEqual(result.reason, "mcp_destination_unverified")
+
+    def test_status_only_claimed_destination_does_not_replace_navigation(self):
+        del self.response["destination_evidence"]
+        self.assertEqual(self.port.discover("linkedin", self.target).reason, "mcp_destination_unverified")
 
     def test_changed_receipt_does_not_promote_detail(self):
         self.write()

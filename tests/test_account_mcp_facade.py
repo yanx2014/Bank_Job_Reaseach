@@ -29,6 +29,10 @@ class FakeClient:
     def session_scope(self, session_id):
         return SessionScope("linkedin.com", "r1", "https://www.linkedin.com/jobs/")
 
+    async def session_status(self, session_id, *, expected_scope):
+        self.calls.append((session_id, expected_scope))
+        return {"status": "ok", "closed": False, "lifecycle_verified": True, "authentication_verified": False}
+
     async def session_navigate(self, session_id, url, *, expected_scope):
         self.calls.append((session_id, url, expected_scope))
         return {"status": "ok"}
@@ -50,10 +54,21 @@ class FacadeTests(unittest.IsolatedAsyncioTestCase):
         tools = await self.server.list_tools()
         self.assertEqual({tool.name for tool in tools}, {
             "list_accounts", "connect_account", "open_session", "session_navigate",
-            "session_read_page", "list_sessions", "close_session",
+            "session_status", "list_sessions", "close_session",
         })
         listed = next(tool for tool in tools if tool.name == "list_accounts")
         self.assertEqual(set(listed.inputSchema["properties"]), {"platform", "expected_revision"})
+
+    async def test_status_scope_and_lifecycle_projection(self):
+        status = self.server._tool_manager.get_tool("session_status").fn
+        denied = json.loads(await status("indeed.com", "r1", "owned", "https://www.linkedin.com/jobs/", self.ctx))
+        self.assertEqual(denied["error_code"], "session_scope_mismatch")
+        result = json.loads(await status("linkedin.com", "r1", "owned", "https://www.linkedin.com/jobs/", self.ctx))
+        self.assertTrue(result["lifecycle_verified"])
+        self.assertFalse(result["authentication_verified"])
+        self.assertNotIn("text", result)
+        self.assertNotIn("destination_verified", result)
+        self.assertEqual(len(self.client.calls), 1)
 
     async def test_real_stdio_facade_inventory_envelope(self):
         from mcp import ClientSession, StdioServerParameters

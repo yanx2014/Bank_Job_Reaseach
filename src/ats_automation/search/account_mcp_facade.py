@@ -1,6 +1,6 @@
 """Project-owned MCP facade for the unchanged external account tools.
 
-The facade opens one persistent legacy MCP connection for its own lifetime.
+The facade opens one persistent MCP connection for its own lifetime.
 Only typed scoped operations and sanitized responses are exposed to Codex.
 """
 from __future__ import annotations
@@ -83,23 +83,23 @@ def create_facade(client_context):
         return await safe_call(run)
 
     @server.tool()
-    async def session_read_page(platform: str, expected_revision: str, session_id: str,
+    async def session_status(platform: str, expected_revision: str, session_id: str,
                                 current_url: str, ctx: Context) -> str:
-        """Inspect an owned session without exposing unrelated private page content."""
+        """Inspect lifecycle of an owned session; never expose raw account metadata or claim page content."""
         c = client(ctx)
         async def run():
             scope = scoped(c, session_id, platform, expected_revision, current_url)
-            return await c.session_read_page(session_id, expected_scope=scope)
+            return await c.session_status(session_id, expected_scope=scope)
         return await safe_call(run)
 
     @server.tool()
     async def list_sessions(platform: str, expected_revision: str, ctx: Context) -> str:
-        """List scoped local session references owned by this connection."""
+        """List only scoped owned session references projected from the external inventory."""
         return await safe_call(client(ctx).list_sessions, platform, expected_revision)
 
     @server.tool()
     async def close_session(platform: str, expected_revision: str, session_id: str, ctx: Context) -> str:
-        """Release an owned session, including cleanup after policy revocation."""
+        """Release an owned session under current platform authorization."""
         c = client(ctx)
         async def run():
             scope = scoped(c, session_id, platform, expected_revision)

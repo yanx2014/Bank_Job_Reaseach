@@ -54,3 +54,6 @@ Workday uses an approved browser when configured. Without one it may read a site
 
 
 Authenticated platform integration is in development under issue #10. Use the [authenticated search runbook](AUTHENTICATED_SEARCH_RUNBOOK.md) for CSV validation and client integration requirements. Live authenticated provider acceptance remains subject to existing tool access and native-hook verification.
+
+
+Current accounts MCP contract: session_status verifies session lifecycle, and open/navigate validate returned destination. Session-based search content is unavailable directly through the current tools. Use an independently authorized browser and verified source receipt for full job evidence; never infer content from session status. Keep screenshot capture denied and filter machine-wide session inventory to owned handles.

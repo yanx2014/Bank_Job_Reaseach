@@ -33,8 +33,8 @@ class PlatformAccessTests(unittest.TestCase):
             login_scopes=json.dumps({"https://www.linkedin.com": ["/login", "/jobs"]}),
             sso_scopes=json.dumps({"https://accounts.google.com": ["/o/oauth2"]}),
             auth_operations=json.dumps(["list_accounts", "connect_account", "login_redirect",
-                "open_session", "session_navigate", "session_read_page", "session_health",
-                "list_sessions", "close_session", "session_search"]),
+                "open_session", "session_navigate", "session_status",
+                "list_sessions", "close_session"]),
         )
         values.update(overrides)
         return row("linkedin", "LinkedIn", "https://www.linkedin.com/jobs", "linkedin", **values)
@@ -282,6 +282,68 @@ class PlatformAccessTests(unittest.TestCase):
         with redirect_stdout(io.StringIO()):
             self.assertEqual(search_main(["--root", str(self.root), "approve", "boards", "linkedin"]), 0)
         self.assertTrue(self.authorize("linkedin", "list_accounts").allowed)
+
+    def test_status_is_current_scoped_lifecycle_not_content(self):
+        target = "https://www.linkedin.com/jobs/view/42"
+        self.assertTrue(self.authorize("linkedin", "session_status", target).allowed)
+        for operation in ("session_read_page", "session_health", "session_screenshot", "session_search"):
+            self.assertFalse(self.authorize("linkedin", operation, target).allowed)
+        self.assertFalse(self.authorize("linkedin", "session_status").allowed)
+        self.assertFalse(self.authorize("linkedin", "session_status",
+                                        "https://www.linkedin.com/login").allowed)
+
+    def test_migration_preserves_public_approval_without_activating_auth(self):
+        from ats_automation.search.platform_access import migrate_status_policy
+
+        retired = dict(self.linkedin,
+                       auth_operations='["list_accounts","open_session","session_read_page","session_health"]')
+        # A proposed CSV can retain public search eligibility without an
+        # authentication approval fingerprint.
+        self.publish([retired])
+        self.assertFalse(self.authorize("linkedin", "list_accounts").allowed)
+        self.assertEqual(migrate_status_policy(self.root), 1)
+        migrated = load_catalog(self.path)[0]
+        self.assertEqual((migrated["approval"], migrated["enabled"]), ("approved", "true"))
+        self.assertEqual(json.loads(migrated["auth_operations"]),
+                         ["list_accounts", "open_session", "session_status"])
+        self.assertFalse(self.authorize("linkedin", "session_status",
+                                        "https://www.linkedin.com/jobs").allowed)
+        self.assertEqual(migrate_status_policy(self.root), 0)
+
+    def test_migration_invalidates_changed_auth_fingerprint_and_deduplicates_rename(self):
+        from ats_automation.search.platform_access import migrate_status_policy
+
+        retired = dict(self.linkedin,
+                       auth_operations='["list_accounts","session_read_page","session_status"]')
+        self.publish([retired], ("linkedin",))
+        self.assertEqual(migrate_status_policy(self.root), 1)
+        migrated = load_catalog(self.path)[0]
+        self.assertEqual(json.loads(migrated["auth_operations"]), ["list_accounts", "session_status"])
+        self.assertEqual(migrated["approval"], "approved")
+        # A changed operation must not receive implicit auth approval.
+        self.assertFalse(self.authorize("linkedin", "list_accounts").allowed)
+        self.assertEqual(migrate_status_policy(self.root), 0)
+        malformed = dict(migrated, auth_operations='["list_accounts","list_accounts"]')
+        self.publish([malformed])
+        before = self.path.read_bytes()
+        with self.assertRaises(ValueError):
+            migrate_status_policy(self.root)
+        self.assertEqual(self.path.read_bytes(), before)
+
+    def test_migration_does_not_edit_legacy_catalog(self):
+        from ats_automation.search.platform_access import migrate_status_policy
+
+        legacy = {key: self.linkedin[key] for key in LEGACY_FIELDS}
+        with self.path.open("w", newline="", encoding="utf-8") as handle:
+            writer = csv.DictWriter(handle, LEGACY_FIELDS)
+            writer.writeheader()
+            writer.writerow(legacy)
+        ledger = {"linkedin": {"identity": identity(legacy), "approved_at": "2026-01-01T00:00:00Z"}}
+        self.path.with_suffix(".approvals.json").write_text(json.dumps(ledger), encoding="utf-8")
+        before = self.path.read_bytes()
+        self.assertEqual(migrate_status_policy(self.root), 0)
+        self.assertEqual(self.path.read_bytes(), before)
+        self.assertEqual(load_catalog(self.path)[0]["approval"], "approved")
 
     def test_removed_approval_does_not_restore_on_reinsert(self):
         self.publish([])
