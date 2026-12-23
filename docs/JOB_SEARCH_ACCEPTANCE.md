@@ -22,3 +22,5 @@ The current scope requires text-only evidence. The private evidence Markdown lin
 
 
 Authenticated search integration revision 3 adapts to the current externally maintained accounts MCP contract (issue #10, draft PR #11). Session status and final destination establish lifecycle and destination observations only. Full authenticated job-content coverage depends on independently authorized browser observations. Screenshots remain disabled. Native hook acceptance, account enablement and live-provider results remain open until verified.
+
+Revision 4: account connection and lifecycle verification are accepted separately from job-content coverage. Native scoped account inventory passed for LinkedIn and Indeed; Indeed bounded lifecycle observation passed; LinkedIn requires reconciliation and a controlled visible test. The parent search plan retains authenticated job-content acceptance through the future separate MCP server. PRs #11 and #13 have merged; full live acceptance is partial.
