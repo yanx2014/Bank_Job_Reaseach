@@ -27,7 +27,7 @@ from typing import AsyncIterator, Protocol, Callable, Awaitable
 
 from .mcp_hook_policy import _payload
 from .platform_access import AccessDecision, PlatformAccess
-from .session_broker import AttemptState, AttemptTicket, OutcomeCode, SessionRetryBroker
+from .session_broker import AttemptState, AttemptTicket, OutcomeCode, ReconciliationCode, SessionRetryBroker
 
 
 class AccountMcpError(RuntimeError):
@@ -187,6 +187,7 @@ class AccountMcpClient:
         self._accounts: dict[str, _Account] = {}
         self._sessions: dict[str, _Session] = {}
         self._quarantined: set[str] = set()
+        self._unpublished: set[str] = set()
         self._cleanup_uncertain: set[str] = set()
         self._connection_uncertain = False
         self._lock = asyncio.Lock()
@@ -429,14 +430,28 @@ class AccountMcpClient:
                 owner_pid = session.get("owner_pid")
                 if owner_pid is not None and (type(owner_pid) is not int or owner_pid <= 0):
                     raise AccountMcpError("invalid_session_result")
-                page = session.get("page")
-                self._verify_page(page, platform, expected_revision, "open_session", url)
             except BaseException as exc:
                 self._finish_mutation(ticket, exc)
                 raise
-            self._finish_mutation(ticket)
             alias = uuid.uuid4().hex
             self._sessions[alias] = _Session(platform, raw_session, expected_revision, url, account.raw_account, owner_pid)
+            # Keep verified ownership even when the destination cannot be accepted.
+            self._unpublished.add(alias)
+            try:
+                self._verify_page(session.get("page"), platform, expected_revision, "open_session", url)
+            except BaseException:
+                self._quarantined.add(alias)
+                self._finish_mutation(ticket, AccountMcpError("unexpected_browser_destination"))
+                try:
+                    await self._close(alias)
+                except AccountMcpError:
+                    raise AccountMcpError("session_cleanup_unverified") from None
+                if ticket is not None:
+                    self._retry_broker.reconcile(ticket, ReconciliationCode.VERIFIED_TERMINAL_FAILURE)
+                self._connection_uncertain = False
+                raise
+            self._finish_mutation(ticket)
+            self._unpublished.discard(alias)
             return _ok(session_id=alias, platform=platform, authentication_verified=False,
                        destination_verified=True, coverage="partial")
 
@@ -500,6 +515,7 @@ class AccountMcpClient:
     def _retire(self, session_id: str) -> None:
         self._sessions.pop(session_id, None)
         self._quarantined.discard(session_id)
+        self._unpublished.discard(session_id)
         self._cleanup_uncertain.discard(session_id)
 
     def _lifecycle(self, session_id: str, info: dict, session: _Session, *,
@@ -574,7 +590,7 @@ class AccountMcpClient:
             self._authorize(platform, "list_sessions", expected_revision)
             sessions = []
             for alias, session in list(self._sessions.items()):
-                if session.platform != platform or session.revision != expected_revision:
+                if (alias in self._unpublished or session.platform != platform or session.revision != expected_revision):
                     continue
                 info = own.get(session.raw_session)
                 if info is None:
@@ -647,6 +663,7 @@ class AccountMcpClient:
                 self._sessions.clear()
                 self._accounts.clear()
                 self._quarantined.clear()
+                self._unpublished.clear()
                 self._cleanup_uncertain.clear()
                 self._closed = True
             if unverified:
