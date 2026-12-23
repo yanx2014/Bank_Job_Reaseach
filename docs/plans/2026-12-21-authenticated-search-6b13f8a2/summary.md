@@ -1,6 +1,6 @@
 # Secure Account Connection and Authenticated Job Search Integration
 
-State: PARTIAL — revision 4 limits acceptance to existing-account connection, scoped session lifecycle and hook enforcement. Both platform inventories passed native pre/post gates and Indeed passed bounded lifecycle observation. LinkedIn requires authoritative reconciliation of a previous rejected open. Screenshots remain disabled. Authenticated job-content coverage is assigned to the future separate search MCP under the parent plan.
+State: ACCEPTED — revision 4 existing-account connection scope. Both approved platform inventories passed native pre/post gates. LinkedIn and Indeed both passed visible existing-account open, exact destination, lifecycle and terminal closure. The user confirmed both signed-in accounts. The earlier LinkedIn operation was reconciled and there are no unresolved platform mutation guards. Independent completion review passed. Screenshots remain disabled. Full authenticated job-content coverage belongs to the future separate search MCP under the parent plan.
 
 - Issue: [#10](https://github.com/yanx2014/Bank_Job_Reaseach/issues/10)
 - Baseline: 81e6cd502e812fae2713f35e84eced2249c6a226
