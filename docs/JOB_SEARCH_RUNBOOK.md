@@ -53,7 +53,7 @@ For planned manual receipts, record the observed native-filter map separately on
 Workday uses an approved browser when configured. Without one it may read a sitemap explicitly advertised by the same employer tenant in a verified robots document, respecting access restrictions and bounded traversal. Sitemap records are candidate URLs only with unverified titles, never complete native search output or complete descriptions. An access failure or rate limit remains partial.
 
 
-Authenticated platform integration is in development under issue #10. Use the [authenticated search runbook](AUTHENTICATED_SEARCH_RUNBOOK.md) for CSV validation and client integration requirements. Live authenticated provider acceptance remains subject to existing tool access and native-hook verification.
+Existing-account connection and lifecycle integration is accepted under issue #10. Use the [authenticated search runbook](AUTHENTICATED_SEARCH_RUNBOOK.md) for CSV validation, Code Mode discovery and native hook requirements. Keep authenticated job-content coverage partial until the separate content integration is independently verified.
 
 
 Current accounts MCP contract: session_status verifies session lifecycle, and open/navigate validate returned destination. Session-based search content is unavailable directly through the current tools. Use an independently authorized browser and verified source receipt for full job evidence; never infer content from session status. Keep screenshot capture denied and filter machine-wide session inventory to owned handles.

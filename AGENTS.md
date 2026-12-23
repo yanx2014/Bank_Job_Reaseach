@@ -118,6 +118,8 @@ Use the canonical approved platform CSV and approval ledger for every account MC
 | Open or recover an authenticated browsing session | [open-authenticated-session](skills/open-authenticated-session/SKILL.md) |
 | Inspect or close a scoped session | [manage-platform-sessions](skills/manage-platform-sessions/SKILL.md) |
 
+For Codex account MCP calls, discover and invoke the reviewed application_accounts facade exclusively through Code Mode. Require tool discovery and the existing native pre/post hooks; stop with partial coverage if unavailable. The explicitly scoped client-only verification command has separate CSV checks and is not evidence of native hook delivery.
+
 Before authenticated account tools, require the [client access contract](docs/AUTHENTICATED_SEARCH_RUNBOOK.md), applicable trusted hooks and the [Platform Authentication Agent](skills/search-common/references/platform-authentication-agent.md) contract. Use a single approved platform per inventory request, enforce matching pre/post invocation context, and retain only opaque scoped account aliases. Never persist raw account inventory. If deployment is unavailable, report partial source coverage.
 
 
