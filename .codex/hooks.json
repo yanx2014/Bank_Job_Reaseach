@@ -11,6 +11,43 @@
           }
         ]
       }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "statusMessage": "Checking protected authentication storage",
+            "command": "python -c \"import pathlib,subprocess,runpy; root=pathlib.Path(subprocess.check_output(['git','rev-parse','--show-toplevel'],text=True).strip()); runpy.run_path(str(root / 'scripts/guard_auth_storage.py'),run_name='__main__')\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__(accounts_connection|application_accounts)__.*$",
+        "hooks": [
+          {
+            "type": "command",
+            "statusMessage": "Checking approved MCP platform",
+            "command": "python -c \"import pathlib,subprocess,runpy; root=pathlib.Path(subprocess.check_output(['git','rev-parse','--show-toplevel'],text=True).strip()); runpy.run_path(str(root / 'scripts/guard_mcp_platform_access.py'),run_name='__main__')\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^mcp__application_accounts__list_accounts$",
+        "hooks": [
+          {
+            "type": "command",
+            "statusMessage": "Checking scoped account inventory",
+            "command": "python -c \"import pathlib,subprocess,runpy; root=pathlib.Path(subprocess.check_output(['git','rev-parse','--show-toplevel'],text=True).strip()); runpy.run_path(str(root / 'scripts/filter_mcp_list_accounts.py'),run_name='__main__')\"",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   }
 }

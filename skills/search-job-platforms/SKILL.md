@@ -13,3 +13,11 @@ If no verified selector/session route exists for LinkedIn, Indeed or Workday, us
 Run `python -m ats_automation.search.cli plan-platforms [names...]` before capture. Follow each distinct planned query/market/filter target; observe actual native filter values and page counts. Use the planned source receipt coverage fields in the runbook. Require verified exhaustive Indeed pagination and the actual LinkedIn exact-result boundary or exhaustion. Keep incomplete coverage partial.
 
 Use Markdown reports, actual execution logs and structured manifests as evidence; do not generate visual proof artifacts.
+
+
+When an approved source requires authentication, invoke the platform-authentication-agent contract and the conditional authentication skills in AGENTS.md. Require the authenticated-search client access contract and the current approved platform CSV. If unavailable, report partial coverage; never access the protected authentication storage directly.
+
+For an explicit authenticated observation, invoke the scoped client via the existing search CLI command observe-authenticated-target with one approved platform, market and optional planned target ID. If authentication is unavailable, the result must remain partial. Use the existing receipt contract to verify complete discovery; do not infer native filter coverage from the session status or navigation response.
+
+
+The current MCP session tools provide navigation and lifecycle information only. Use independently authorized read-only browser observations and verified source receipts for complete job content, filter evidence and result coverage. Keep MCP-only search results partial and screenshots disabled.

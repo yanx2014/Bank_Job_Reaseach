@@ -28,3 +28,6 @@ dist/
 # Approved private CSV relocation (normal deletion, history retained)
 data/contacts_bancaires.csv
 data/job_tracking/recruiter_actions.csv
+
+# Machine-local MCP client registration (private paths)
+.codex/config.toml

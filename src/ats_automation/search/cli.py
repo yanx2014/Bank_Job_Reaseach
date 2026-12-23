@@ -59,6 +59,10 @@ def main(argv=None):
     commands.add_parser("init")
     plan = commands.add_parser("plan-platforms")
     plan.add_argument("names", nargs="*")
+    observation = commands.add_parser("observe-authenticated-target")
+    observation.add_argument("platform", choices=("linkedin", "indeed"))
+    observation.add_argument("--market", choices=("US", "FR", "GB"), default="US")
+    observation.add_argument("--target-id")
     for mode in ("company", "tracked", "platforms"):
         command = commands.add_parser(mode)
         command.add_argument("names", nargs="*")
@@ -100,6 +104,11 @@ def main(argv=None):
                                 names=tuple(args.names))
         print(json.dumps(planned_targets(rows, load_query_policy(root)), indent=2))
         return 0
+    if args.command == "observe-authenticated-target":
+        from .live_account_search import observe_configured_target
+        result = asyncio.run(observe_configured_target(root, args.platform, args.market, args.target_id))
+        print(json.dumps(result, sort_keys=True))
+        return 0 if result.get("destination_verified") is True else 1
     if args.command in ("propose", "approve"):
         path = catalog_paths[args.catalog]
         current_revision = revision(path)
