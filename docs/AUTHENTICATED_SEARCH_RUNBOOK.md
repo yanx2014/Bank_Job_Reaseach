@@ -37,3 +37,22 @@ Use Markdown reports, test output logs and structured manifests. No image, scree
 ## Revision 4 acceptance boundary
 
 Verify approved account inventory, existing-account connection or reuse, exact approved destination, owned session status, and terminal cleanup. Confirm actual signed-in identity through a visible user-assisted session when required. An earlier ambiguous mutation requires authoritative evidence bound to that operation before reconciliation. Complete job-content capture, native filter execution and pagination belong to the separately planned job-search MCP under the parent search plan. Existing account tools and screenshot denial remain unchanged.
+
+## Code Mode account MCP exposure
+
+The verified machine-local project configuration uses:
+
+```toml
+[features]
+code_mode = true
+code_mode_tool_search = true
+
+[mcp_servers.application_accounts]
+omit_tools_from = ["direct", "deferred"]
+```
+
+These settings belong to the existing ignored .codex/config.toml registration; preserve its reviewed launch arguments. In Codex, discover the seven permitted facade tools with Code Mode tool search and invoke them through Code Mode. Require the existing platform and protected-storage PreToolUse hooks and the scoped list_accounts PostToolUse hook for native account operations. If discovery, trusted hook delivery or authorization cannot be verified, report blocked or partial coverage. Keep the approved CSV, scoped aliases, ownership, reconciliation, and screenshot denial in force.
+
+The explicit observe-authenticated-target project CLI remains a separate client-only verification route with independent CSV and client checks. Its results cannot prove native Code Mode hook delivery. Code Mode exposure is a Codex configuration boundary; the existing filesystem guard remains supplemental to OS access control.
+
+The current native Code Mode smoke verified six distinct existing-account lifecycle tools on LinkedIn, native unauthorized-platform and protected-storage denials, scoped inventory binding, and terminal cleanup. The seven-tool inventory includes connect_account, whose synthetic and authorization cases passed; a new live login was not repeated. The separate future job-search MCP still requires its own transport, ownership and authorization specification. See the [acceptance record](JOB_SEARCH_ACCEPTANCE.md).

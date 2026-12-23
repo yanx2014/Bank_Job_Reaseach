@@ -11,3 +11,5 @@ State: ACCEPTED — revision 4 existing-account connection scope. Both approved 
 Existing account connection is in scope. Account registration is excluded. No new visual proof is generated.
 - [Parent search plan and future MCP dependency](../2026-12-20-job-search-algorithm-2a8dc6c3/summary.md)
 - [Account lifecycle corrective PR #13](https://github.com/yanx2014/Bank_Job_Reaseach/pull/13)
+
+Code Mode follow-up (issue #16): native smoke verified discovery, scoped LinkedIn lifecycle and authorization denials with 86 focused regressions passing. See [additional acceptance evidence](../../JOB_SEARCH_ACCEPTANCE.md). The accepted revision 4 scope and historical evidence are retained.
