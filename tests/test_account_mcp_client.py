@@ -1,6 +1,7 @@
 """Synthetic current MCP boundary tests. No external server or vault is started."""
 from __future__ import annotations
 
+import asyncio
 import json
 import sqlite3
 import sys
@@ -246,6 +247,110 @@ class AccountMcpClientTests(unittest.IsolatedAsyncioTestCase):
             await self.client.session_navigate(handle, URL + "/view/1")
         with self.assertRaisesRegex(AccountMcpError, "^session_reconciliation_required$"):
             await self.client.session_status(handle)
+
+    async def test_rejected_open_closes_owned_browser_and_releases_guard(self):
+        reopen, path, _ = self.durable_client()
+        client = reopen()
+        inventory = await client.list_accounts(PLATFORM, REVISION)
+        self.transport.overrides["open_session"] = ok(session=self.transport.session_info(
+            page={"url": "https://unapproved.invalid/jobs"}))
+        with self.assertRaisesRegex(AccountMcpError, "^unexpected_browser_destination$"):
+            await client.open_session(PLATFORM, inventory["accounts"][0]["account_alias"], URL, REVISION)
+        self.assertEqual([name for name, _ in self.transport.calls].count("close_session"), 1)
+        self.assertEqual(await client.list_sessions(PLATFORM, REVISION), ok(count=0, sessions=[]))
+        with closing(sqlite3.connect(path)) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM auth_mutation_guards").fetchone()[0], 0)
+        self.transport.overrides.clear()
+        next_client = reopen()
+        inventory = await next_client.list_accounts(PLATFORM, REVISION)
+        result = await next_client.open_session(PLATFORM, inventory["accounts"][0]["account_alias"], URL, REVISION)
+        self.assertTrue(result["destination_verified"])
+
+    async def test_failed_rejected_open_cleanup_keeps_guard_and_hides_handle(self):
+        reopen, path, _ = self.durable_client()
+        client = reopen()
+        inventory = await client.list_accounts(PLATFORM, REVISION)
+        self.transport.opened = True
+        self.transport.overrides["open_session"] = ok(session=self.transport.session_info(
+            page={"url": "https://unapproved.invalid/jobs"}))
+        self.transport.overrides["close_session"] = TimeoutError("synthetic timeout")
+        with self.assertRaisesRegex(AccountMcpError, "^session_cleanup_unverified$"):
+            await client.open_session(PLATFORM, inventory["accounts"][0]["account_alias"], URL, REVISION)
+        self.assertEqual((await client.list_sessions(PLATFORM, REVISION))["count"], 0)
+        with closing(sqlite3.connect(path)) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM auth_mutation_guards").fetchone()[0], 1)
+        with self.assertRaisesRegex(AccountMcpError, "^connection_reconciliation_required$"):
+            await client.open_session(PLATFORM, inventory["accounts"][0]["account_alias"], URL, REVISION)
+        with self.assertRaisesRegex(AccountMcpError, "^session_cleanup_unverified$"):
+            await client.aclose()
+        self.assertEqual([name for name, _ in self.transport.calls].count("close_session"), 1)
+
+    async def test_rejected_open_with_mismatched_account_never_closes_unowned_session(self):
+        reopen, path, _ = self.durable_client()
+        client = reopen()
+        inventory = await client.list_accounts(PLATFORM, REVISION)
+        self.transport.overrides["open_session"] = ok(session=self.transport.session_info(
+            account="other", page={"url": "https://unapproved.invalid/jobs"}))
+        with self.assertRaisesRegex(AccountMcpError, "^invalid_session_result$"):
+            await client.open_session(PLATFORM, inventory["accounts"][0]["account_alias"], URL, REVISION)
+        self.assertNotIn("close_session", [name for name, _ in self.transport.calls])
+        with closing(sqlite3.connect(path)) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM auth_mutation_guards").fetchone()[0], 1)
+
+    async def test_revocation_during_open_still_closes_owned_browser(self):
+        reopen, path, _ = self.durable_client()
+        client = reopen()
+        inventory = await client.list_accounts(PLATFORM, REVISION)
+        original = self.transport.call_tool
+
+        async def revoke_after_open(name, arguments):
+            result = await original(name, arguments)
+            if name == "open_session":
+                self.access.enabled = False
+            return result
+
+        self.transport.call_tool = revoke_after_open
+        with self.assertRaisesRegex(AccountMcpError, "^platform_not_authorized$"):
+            await client.open_session(PLATFORM, inventory["accounts"][0]["account_alias"], URL, REVISION)
+        self.assertEqual([name for name, _ in self.transport.calls].count("close_session"), 1)
+        with closing(sqlite3.connect(path)) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM auth_mutation_guards").fetchone()[0], 0)
+
+    async def test_rejected_open_terminal_status_reconciles_close_timeout(self):
+        reopen, path, _ = self.durable_client()
+        client = reopen()
+        inventory = await client.list_accounts(PLATFORM, REVISION)
+        self.transport.overrides["open_session"] = ok(session=self.transport.session_info(
+            page={"url": "https://unapproved.invalid/jobs"}))
+        self.transport.overrides["close_session"] = TimeoutError("synthetic timeout")
+        self.transport.overrides["session_status"] = ok(session=self.transport.session_info(closed=True, reason="user"))
+        with self.assertRaisesRegex(AccountMcpError, "^unexpected_browser_destination$"):
+            await client.open_session(PLATFORM, inventory["accounts"][0]["account_alias"], URL, REVISION)
+        self.assertEqual([name for name, _ in self.transport.calls].count("close_session"), 1)
+        with closing(sqlite3.connect(path)) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM auth_mutation_guards").fetchone()[0], 0)
+
+    async def test_cancelled_rejected_open_cleanup_keeps_guard_without_replay(self):
+        reopen, path, _ = self.durable_client()
+        client = reopen()
+        inventory = await client.list_accounts(PLATFORM, REVISION)
+        self.transport.overrides["open_session"] = ok(session=self.transport.session_info(
+            page={"url": "https://unapproved.invalid/jobs"}))
+        original = self.transport.call_tool
+
+        async def cancel_close(name, arguments):
+            if name == "close_session":
+                self.transport.calls.append((name, arguments))
+                raise asyncio.CancelledError()
+            return await original(name, arguments)
+
+        self.transport.call_tool = cancel_close
+        with self.assertRaises(asyncio.CancelledError):
+            await client.open_session(PLATFORM, inventory["accounts"][0]["account_alias"], URL, REVISION)
+        await client.aclose()
+        self.assertEqual([name for name, _ in self.transport.calls].count("close_session"), 1)
+        with closing(sqlite3.connect(path)) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM auth_mutation_guards").fetchone()[0], 1)
 
     async def test_session_scope_checked_under_lock_before_dispatch(self):
         handle = (await self.open())["session_id"]
@@ -501,6 +606,7 @@ class AccountMcpClientTests(unittest.IsolatedAsyncioTestCase):
         except ImportError:
             self.skipTest("MCP optional package not installed")
         fixture = r"""
+import asyncio
 import json
 from mcp.server.fastmcp import FastMCP
 
