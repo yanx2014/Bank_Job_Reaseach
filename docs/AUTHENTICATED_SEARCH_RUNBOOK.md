@@ -34,3 +34,6 @@ The existing MCP tools provide session lifecycle and final URL/title from openin
 Use independently authorized read-only browser observations and validated source receipts to establish exact search constraints, native filters, pagination, listings and full descriptions. Attribute separate browser observations to their actual context. MCP lifecycle-only coverage remains partial and does not establish authentication or job content. Search remains read-only. Report unavailable providers, native hook acceptance and actual source coverage separately from synthetic tests.
 
 Use Markdown reports, test output logs and structured manifests. No image, screenshot or video proof.
+## Revision 4 acceptance boundary
+
+Verify approved account inventory, existing-account connection or reuse, exact approved destination, owned session status, and terminal cleanup. Confirm actual signed-in identity through a visible user-assisted session when required. An earlier ambiguous mutation requires authoritative evidence bound to that operation before reconciliation. Complete job-content capture, native filter execution and pagination belong to the separately planned job-search MCP under the parent search plan. Existing account tools and screenshot denial remain unchanged.
